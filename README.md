@@ -16,12 +16,21 @@ Each folder is expected to contain:
 - `proofs/`: proof summaries or copied proof artifacts used in the text.
 - `demos/`: reproducible scripts, fixtures, or demo notes.
 
-The original publication handoff is also copied under `source_handoff/`. Build
-all papers with:
+The original publication handoff is also copied under `source_handoff/`. The
+GitHub remote is configured as:
+
+```text
+https://github.com/Tahlor/rsa-factorization-paper-portfolio
+```
+
+Build all papers with:
 
 ```sh
 make
 ```
 
-The repository is initialized locally as a Git repository. The GitHub remote is
-not configured here because the GitHub CLI is not installed in this environment.
+Check the package contract with:
+
+```sh
+python3 scripts/verify_package.py
+```

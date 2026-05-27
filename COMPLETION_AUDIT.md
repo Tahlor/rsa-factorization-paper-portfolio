@@ -13,10 +13,10 @@ to the completed documents and the repository.
 
 | Requirement | Evidence |
 | --- | --- |
-| New GitHub repository | `https://github.com/Tahlor/rsa-factorization-paper-portfolio`, branch `main`, commit `726f60dcf44a55b5bde803c9c8034fb24546637c` |
+| New GitHub repository | `https://github.com/Tahlor/rsa-factorization-paper-portfolio`, branch `main`; `git ls-remote origin refs/heads/main` verified the pushed branch |
 | One folder per paper | `papers/certificate_multiplier_controls`, `papers/fermat_carry_gap_barriers`, `papers/lattice_coppersmith_barriers`, `papers/source_interval_contracts`, `papers/cross_family_controls` |
 | One written LaTeX document per paper | Each folder has `paper.tex` and a built `paper.pdf` |
-| Sources included and checked | Each folder has `references.bib`, `source_audit.md`, and `novelty_review.md`; bibliography keys were verified by `scripts/verify_package.py` |
+| Sources included and checked | Each folder has `references.bib`, `source_audit.md`, and `novelty_review.md`; bibliography keys were verified by `scripts/verify_package.py`; external bibliography URLs and DOI/Crossref endpoints were probed on 2026-05-27 UTC |
 | Demos included | Each folder has at least one runnable Python demo under `demos/`; all demos were run successfully |
 | Proofs included | Each folder has `proofs/proof_summary.md`; selected folders also include representative Lean proof files copied from source artifacts |
 | Resources included | Each folder has `resources/manifest.json`, `resources/evidence_index.json`, `resources/graph_slice.json`, `resources/selected_records.md`, `resources/selected_evidence/`, and `resources/claim_artifacts/` |
@@ -43,3 +43,17 @@ for demo in papers/*/demos/*.py; do python3 "$demo" >/tmp/demo.out || exit 1; do
 ```
 
 All three checks passed on 2026-05-27 UTC.
+
+## Source-Link Verification
+
+The bibliography audit checked both internal citation coverage and external
+link reachability. The package verifier confirmed that every LaTeX citation key
+is present in the corresponding `references.bib`. A separate URL/DOI probe over
+the unique bibliography links returned HTTP 200 for the public source URLs,
+Springer/IACR/arXiv/AMS/IEEE/Lean/Crossref targets, HAC, Shoup's book page, and
+the MIT-hosted RSA PDF.
+
+Two ACM DOI URLs returned HTTP 403 from this host when fetched directly:
+`10.1145/357980.358017` and `10.1145/263699.263712`. Crossref metadata lookups
+for both DOIs returned HTTP 200, so the audit treats them as access-blocked
+publisher endpoints rather than invalid references.
