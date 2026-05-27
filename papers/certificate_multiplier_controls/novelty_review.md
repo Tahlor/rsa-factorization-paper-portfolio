@@ -26,6 +26,20 @@ Live searches run:
 - `Lean theorem prover mathematical formalization official Lean 4 paper`
 - `RSA public key cryptosystem original paper factorization`
 
+Live source refresh on 2026-05-27:
+
+- Exact artifact-name searches for `certificate_multiplier_controls`,
+  `squareCongruenceMulLeftTransfer`, and `Factor Certificate Source Union Lean
+  Guard` returned no obvious public duplicate of the local package. This is
+  only a negative web-search signal, not proof of global novelty.
+- Standard-source checks used the RSA original paper
+  (`https://people.csail.mit.edu/rivest/Rsapaper.pdf`), the Handbook of
+  Applied Cryptography page (`https://cacr.uwaterloo.ca/hac/`), Shoup's number
+  theory book page (`https://shoup.net/ntb/`), Necula/Lee proof-carrying-code
+  material hosted by USENIX, and the Lean project site
+  (`https://lean-lang.org/`). These support the manuscript's background
+  framing, not a new cryptanalytic claim.
+
 ## Standard Background
 
 The following are standard and are not claimed as novel:

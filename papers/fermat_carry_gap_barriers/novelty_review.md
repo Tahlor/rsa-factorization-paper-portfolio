@@ -9,6 +9,10 @@ manuscript claim was weakened wherever novelty or scope could not be verified.
 
 Queries:
 
+- `"Fermat, Square-Gap, Carry, and Mixed-Radix Barriers"`
+- `"balanced-gap Fermat offset lower bound" RSA`
+- `"mixed-radix leakage" "Coppersmith" RSA "public-N"`
+- `"proof-carrying factor certificate kernel" RSA`
 - `Fermat factorization method RSA close primes square gap barrier mixed radix leakage Coppersmith theorem`
 - `Coppersmith small roots partial key exposure RSA bits known theorem`
 - `Boneh Durfee Frankel RSA partial key exposure low bits high bits prime factors Coppersmith`
@@ -33,6 +37,12 @@ Sources checked:
   https://eudml.org/doc/182903
 - IACR CryptoDB Coppersmith univariate record:
   https://www.iacr.org/cryptodb/data/paper.php?pubkey=2167
+
+The exact-title and named-local-artifact searches did not locate a matching
+public paper or a matching priority claim in the top returned results.  The
+results instead pointed to standard Fermat, Coppersmith, partial-key-exposure,
+and proof-carrying-assurance material, so the manuscript keeps novelty limited
+to local artifact packaging and audit boundaries.
 
 ## Standard Background, Not Claimed as Novel
 

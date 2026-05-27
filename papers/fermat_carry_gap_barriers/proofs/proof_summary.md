@@ -11,6 +11,9 @@ so that provenance and upstream manifests remain intact.
   W02 fixture file is also Lean-checked.
 - P025: `balanced_gap_offset_lower_bound.lean` checks the finite Fermat offset
   lower bound from explicit gap and balance inequalities.
+- P013: `minimal_pair_fermat_certificate.lean` and
+  `odd_positive_side_condition_closure.lean` check the finite Fermat
+  first-success endpoint certificate used to audit exact midpoint rows.
 - P034: `factor_pair_offset_transfer.lean` checks the supplied same-parity
   factor-pair midpoint identity, offset transfer, and explicit no-earlier-row
   first-success boundary.
@@ -30,6 +33,8 @@ so that provenance and upstream manifests remain intact.
 - P012 W01/W02: deterministic Python and JSON artifacts cover 1,125 supplied
   mixed-radix rows and reproduce CRT candidate semantics with zero mismatches.
 - P034 W01: replay of 240 retained P017 multiplier rows has zero mismatches.
+- P013 W01: deterministic generated odd semiprime fixtures validate the
+  divisor-pair midpoint identity at 32, 48, 64, and 80 bits.
 - P006 W01: bounded adaptive residue transcript benchmark covers 504 rows and
   504 periodicity audits.
 - P016 W01/W02: bounded lift-tree grid records retained true midpoint residues

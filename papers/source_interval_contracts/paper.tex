@@ -85,16 +85,20 @@ rows lacking those fields fail closed.
 
 \section{Intervals, Quotients, and Reciprocals}
 
-P029, P031, and P063 package reciprocal and quotient side-information into
-floor-inequality and interval endpoint theorems.  The intuition is this: if a
-summary gives a narrow interval for $p$, then checking divisibility of the
-few candidates may factor $N$.  But the source of the interval matters.  A
-public interval computed from $N$ is very different from an interval supplied
-by hidden leakage.  The paper therefore treats interval evidence as
+P027 records the source taxonomy that separates public rewrites, explicit
+leak systems, exact certificates, direct interval enumeration, and independent
+sources.  P029 turns reciprocal and quotient side-information into
+floor-inequality product bounds; P031 supplies the square-root-free endpoint
+conversion from checked product bounds to $p$-intervals; and P063 composes the
+reciprocal and quotient bands with declared factor ranges.  The intuition is
+this: if a summary gives a narrow interval for $p$, then checking divisibility
+of the few candidates may factor $N$.  But the source of the interval matters.
+A public interval computed from $N$ is very different from an interval
+supplied by hidden leakage.  The paper therefore treats interval evidence as
 contractual: the interval, its source, and its exact endpoint theorem must be
 present together.
 
-\section{$\phi/\lambda$ and Discriminant Summaries}
+\section{\texorpdfstring{$\phi/\lambda$}{phi/lambda} and Discriminant Summaries}
 
 P074 formalizes finite cofactor candidates for $\lambda(N)$ information.
 P088 separates supplied $\phi/\lambda$ consistency from bare-$\lambda$

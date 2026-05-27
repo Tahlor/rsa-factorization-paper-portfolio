@@ -61,6 +61,30 @@ Representative verification recorded upstream:
 - `python3 problem_25_balanced_gap_fermat_offset_lower_bound/workstreams/P025-W01-balanced-gap-offset-lower-bound/generate_balanced_gap_fixtures.py --self-test --write-json`
 - `python3 -m json.tool problem_25_balanced_gap_fermat_offset_lower_bound/workstreams/P025-W01-balanced-gap-offset-lower-bound/balanced_gap_fixtures.json >/dev/null`
 
+### P013: Fermat first-success minimal-pair certificate
+
+Promoted claim: P013 supplies a finite Lean-checked first-success certificate
+that turns a minimal eligible odd factor-pair midpoint into exact Fermat
+endpoint evidence, with deterministic toy-semiprime fixtures.  It does not
+generate factors or assert a distributional prime-gap theorem.
+
+Evidence:
+
+- `prime_factorization/rsa_factorization/problem_13_fermat_first_success_minimal_pair_certificate/CLAIMS.yaml`
+- `prime_factorization/rsa_factorization/problem_13_fermat_first_success_minimal_pair_certificate/STATUS.md`
+- `prime_factorization/rsa_factorization/problem_13_fermat_first_success_minimal_pair_certificate/workstreams/P013-W01-minimal-pair-fermat-certificate/minimal_pair_fermat_certificate.lean`
+- `prime_factorization/rsa_factorization/problem_13_fermat_first_success_minimal_pair_certificate/workstreams/P013-W01-minimal-pair-fermat-certificate/minimal_pair_fixture.py`
+- `prime_factorization/rsa_factorization/problem_13_fermat_first_success_minimal_pair_certificate/artifacts/P013-W01-minimal-pair-fixture.json`
+- `prime_factorization/rsa_factorization/problem_13_fermat_first_success_minimal_pair_certificate/workstreams/P013-W02-odd-positive-side-condition-closure/odd_positive_side_condition_closure.lean`
+- `prime_factorization/rsa_factorization/problem_13_fermat_first_success_minimal_pair_certificate/artifacts/manifest.json`
+
+Representative verification recorded upstream:
+
+- `lean problem_13_fermat_first_success_minimal_pair_certificate/workstreams/P013-W01-minimal-pair-fermat-certificate/minimal_pair_fermat_certificate.lean`
+- `python3 problem_13_fermat_first_success_minimal_pair_certificate/workstreams/P013-W01-minimal-pair-fermat-certificate/minimal_pair_fixture.py`
+- `python3 -m json.tool problem_13_fermat_first_success_minimal_pair_certificate/artifacts/P013-W01-minimal-pair-fixture.json >/dev/null`
+- `lean problem_13_fermat_first_success_minimal_pair_certificate/workstreams/P013-W02-odd-positive-side-condition-closure/odd_positive_side_condition_closure.lean`
+
 ### P012: independent mixed-radix leakage thresholds
 
 Promoted claim: the tested supplied mixed-radix residues define finite CRT

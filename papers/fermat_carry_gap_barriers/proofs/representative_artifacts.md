@@ -7,6 +7,8 @@ All paths below are relative to `/home/ubuntu/Projects/prime_factorization`.
 - `prime_factorization/rsa_factorization/problem_25_balanced_gap_fermat_offset_lower_bound/workstreams/P025-W01-balanced-gap-offset-lower-bound/balanced_gap_offset_lower_bound.lean`
 - `prime_factorization/rsa_factorization/problem_25_balanced_gap_fermat_offset_lower_bound/workstreams/P025-W01-balanced-gap-offset-lower-bound/balanced_gap_fixtures.json`
 - `prime_factorization/rsa_factorization/problem_13_fermat_first_success_minimal_pair_certificate/STATUS.md`
+- `prime_factorization/rsa_factorization/problem_13_fermat_first_success_minimal_pair_certificate/workstreams/P013-W01-minimal-pair-fermat-certificate/minimal_pair_fermat_certificate.lean`
+- `prime_factorization/rsa_factorization/problem_13_fermat_first_success_minimal_pair_certificate/workstreams/P013-W02-odd-positive-side-condition-closure/odd_positive_side_condition_closure.lean`
 - `prime_factorization/rsa_factorization/problem_55_close_prime_square_method_fermat_gate/STATUS.md`
 
 ## Carry and Mixed-Radix

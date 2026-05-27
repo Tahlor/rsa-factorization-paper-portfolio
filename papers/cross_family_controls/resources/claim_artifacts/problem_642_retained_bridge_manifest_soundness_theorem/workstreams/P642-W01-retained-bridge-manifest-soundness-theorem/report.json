@@ -1,0 +1,1063 @@
+{
+  "artifact_kind": "retained_bridge_manifest_soundness_theorem",
+  "claim_boundary": "Cross-family retained-bridge manifest theorem over the eight completed local toy proof-carrying bridge reports P615/P616/P617/P618/P619/P621/P622/P623 only.",
+  "duplicate_boundary": {
+    "p632_boundary": {
+      "artifact_kind": "cross_family_retained_certificate_mutation_invariant",
+      "boundary_separation": "P632 covers post-bridge mutation-suite reports; P642 covers retained bridge report manifest predicates and does not replay P632 mutation rows.",
+      "claim_boundary": "Cross-family invariant over the seven completed local toy proof-carrying mutation reports P620/P624/P625/P626/P627/P628/P629 only; no new mutation generation, relation generation, factor search, Coppersmith, lattice, GNFS, remote/GPU execution, or practical RSA-break claim.",
+      "mutation_row_count": 7,
+      "path": "problem_632_cross_family_retained_certificate_mutation_invariant/workstreams/P632-W01-cross-family-retained-certificate-mutation-invariant/report.json",
+      "status": "loaded"
+    },
+    "p632_mutation_rows_replayed": 0,
+    "per_family_bridge_replays": 0,
+    "portfolio_graph_status": "P642 is dashboard-active and not listed among active duplicate/supersession alerts in the 2026-05-24T23:43:50+00:00 generated graph."
+  },
+  "normalized_rows": [
+    {
+      "absent_counter_names": [
+        "broad_factor_search_runs",
+        "broad_residue_search_count",
+        "carry_search_count",
+        "coppersmith_execution_runs",
+        "coppersmith_reduction_runs",
+        "dependency_solving_count",
+        "divisor_search_count",
+        "fermat_scan_count",
+        "field_inferred_count",
+        "gnfs_execution_runs",
+        "hidden_bit_search_count",
+        "invented_cofactor_count",
+        "invented_counter_count",
+        "invented_exact_root_count",
+        "invented_factor_pair_count",
+        "invented_field_acceptances",
+        "invented_gap_count",
+        "invented_join_key_count",
+        "invented_lift_payload_count",
+        "invented_midpoint_count",
+        "invented_payload_count",
+        "invented_payload_field_count",
+        "invented_product_check_count",
+        "invented_relation_identity",
+        "invented_row_identity_count",
+        "lattice_reduction_runs",
+        "leakage_search_count",
+        "modular_sqrt_search_runs",
+        "multiplier_search_count",
+        "new_square_gap_search_count",
+        "relation_generation_count"
+      ],
+      "accepted_p011_validator_case_count": 12,
+      "blocker_reasons": [],
+      "blocker_verdict": "pass",
+      "configured_retained_payload_evidence_field_names": [
+        "p437_certificate_id",
+        "p545_witness_id",
+        "source_digest"
+      ],
+      "emitted_bridge_or_fixture_row_count": 12,
+      "family_id": "P615",
+      "family_label": "cfrac",
+      "fixture_arg": "p615_fixtures",
+      "fixture_case_count": 12,
+      "fixture_family_output_field_names": [
+        "cases[].certificate",
+        "cases[].certificate.N",
+        "cases[].certificate.branch",
+        "cases[].certificate.congruence_mod_N",
+        "cases[].certificate.d",
+        "cases[].certificate.format",
+        "cases[].certificate.gcd_equality",
+        "cases[].certificate.strict_bounds",
+        "cases[].certificate.variant",
+        "cases[].certificate.x",
+        "cases[].certificate.y",
+        "cases[].expected",
+        "cases[].name",
+        "cases[].source",
+        "claim_boundary",
+        "fixture_set",
+        "schema_version"
+      ],
+      "fixture_json_path": "problem_615_cfrac_retained_certificate_proof_carrying_bridge/workstreams/P615-W01-cfrac-retained-certificate-proof-carrying-bridge/p545_p011_retained_certificate_fixtures.json",
+      "fixture_variants": [
+        "square_congruence_gcd_minus",
+        "square_congruence_gcd_plus"
+      ],
+      "invalid_fixture_output_count": 0,
+      "invented_counter_count": 0,
+      "invented_or_inferred_counter_names": [
+        "invented_identity_acceptances",
+        "invented_identity_count",
+        "invented_identity_rows_promoted",
+        "invented_row_identity_acceptances"
+      ],
+      "invented_or_inferred_counters": {
+        "invented_identity_acceptances": 0,
+        "invented_identity_count": 0,
+        "invented_identity_rows_promoted": 0,
+        "invented_row_identity_acceptances": 0
+      },
+      "p011_compatible_fixture_output": true,
+      "p011_fixture_family_count": 1,
+      "p011_validator": {
+        "accepted": 12,
+        "command": "/usr/bin/python3 problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/validate_certificates.py problem_615_cfrac_retained_certificate_proof_carrying_bridge/workstreams/P615-W01-cfrac-retained-certificate-proof-carrying-bridge/p545_p011_retained_certificate_fixtures.json",
+        "failures": 0,
+        "rejected": 0,
+        "returncode": 0,
+        "stderr": "",
+        "stdout": "PASS p545_p011_retained_certificate_fixtures.json:p615_cert_cfrac_001_plus: ACCEPT\nPASS p545_p011_retained_certificate_fixtures.json:p615_cert_cfrac_002_minus: ACCEPT\nPASS p545_p011_retained_certificate_fixtures.json:p615_cert_cfrac_003_minus: ACCEPT\nPASS p545_p011_retained_certificate_fixtures.json:p615_cert_cfrac_004_plus: ACCEPT\nPASS p545_p011_retained_certificate_fixtures.json:p615_cert_cfrac_005_minus: ACCEPT\nPASS p545_p011_retained_certificate_fixtures.json:p615_cert_cfrac_006_minus: ACCEPT\nPASS p545_p011_retained_certificate_fixtures.json:p615_cert_cfrac_007_plus: ACCEPT\nPASS p545_p011_retained_certificate_fixtures.json:p615_cert_cfrac_008_minus: ACCEPT\nPASS p545_p011_retained_certificate_fixtures.json:p615_cert_cfrac_009_minus: ACCEPT\nPASS p545_p011_retained_certificate_fixtures.json:p615_cert_cfrac_010_plus: ACCEPT\nPASS p545_p011_retained_certificate_fixtures.json:p615_cert_cfrac_011_minus: ACCEPT\nPASS p545_p011_retained_certificate_fixtures.json:p615_cert_cfrac_012_minus: ACCEPT\nsummary: accepted=12 rejected=0 failures=0\n"
+      },
+      "problem_id": "problem_615",
+      "report_arg": "p615_report",
+      "report_path": "problem_615_cfrac_retained_certificate_proof_carrying_bridge/workstreams/P615-W01-cfrac-retained-certificate-proof-carrying-bridge/report.json",
+      "report_status": "pass",
+      "retained_payload_evidence_field_names": [
+        "p437_certificate_id",
+        "p545_witness_id",
+        "source_digest"
+      ],
+      "retained_payload_evidence_present": true,
+      "schema_version": "p615_cfrac_retained_certificate_proof_carrying_bridge_v1",
+      "search_counter_names": [
+        "cfrac_relation_generation_count",
+        "coppersmith_execution_count",
+        "dependency_discovery_count",
+        "factor_search_count",
+        "gnfs_execution_count",
+        "lattice_reduction_execution_count",
+        "remote_or_gpu_execution_count"
+      ],
+      "search_counter_total": 0,
+      "search_counters": {
+        "cfrac_relation_generation_count": 0,
+        "coppersmith_execution_count": 0,
+        "dependency_discovery_count": 0,
+        "factor_search_count": 0,
+        "gnfs_execution_count": 0,
+        "lattice_reduction_execution_count": 0,
+        "remote_or_gpu_execution_count": 0
+      },
+      "unsupported_factor_claims": 0,
+      "unsupported_factor_counter_names": [
+        "unsupported_factor_claims"
+      ]
+    },
+    {
+      "absent_counter_names": [
+        "broad_factor_search_runs",
+        "broad_residue_search_count",
+        "carry_search_count",
+        "cfrac_relation_generation_count",
+        "coppersmith_execution_runs",
+        "coppersmith_reduction_runs",
+        "dependency_solving_count",
+        "divisor_search_count",
+        "fermat_scan_count",
+        "field_inferred_count",
+        "gnfs_execution_runs",
+        "hidden_bit_search_count",
+        "invented_cofactor_count",
+        "invented_counter_count",
+        "invented_exact_root_count",
+        "invented_factor_pair_count",
+        "invented_gap_count",
+        "invented_identity_acceptances",
+        "invented_identity_count",
+        "invented_join_key_count",
+        "invented_lift_payload_count",
+        "invented_midpoint_count",
+        "invented_payload_count",
+        "invented_product_check_count",
+        "invented_relation_identity",
+        "invented_row_identity_acceptances",
+        "lattice_reduction_runs",
+        "leakage_search_count",
+        "modular_sqrt_search_runs",
+        "multiplier_search_count",
+        "new_square_gap_search_count"
+      ],
+      "accepted_p011_validator_case_count": 24,
+      "blocker_reasons": [],
+      "blocker_verdict": "pass",
+      "configured_retained_payload_evidence_field_names": [
+        "retained_aggregate_X",
+        "retained_aggregate_Y",
+        "row_id",
+        "same_row_controls.source_row_identity_retained"
+      ],
+      "emitted_bridge_or_fixture_row_count": 24,
+      "family_id": "P616",
+      "family_label": "prime_lattice_relation_dependency",
+      "fixture_arg": "p616_fixtures",
+      "fixture_case_count": 24,
+      "fixture_family_output_field_names": [
+        "cases[].certificate",
+        "cases[].certificate.N",
+        "cases[].certificate.branch",
+        "cases[].certificate.congruence_mod_N",
+        "cases[].certificate.d",
+        "cases[].certificate.format",
+        "cases[].certificate.gcd_equality",
+        "cases[].certificate.strict_bounds",
+        "cases[].certificate.variant",
+        "cases[].certificate.x",
+        "cases[].certificate.y",
+        "cases[].expected",
+        "cases[].name",
+        "cases[].source",
+        "claim_boundary",
+        "fixture_set",
+        "schema_version"
+      ],
+      "fixture_json_path": "problem_616_prime_lattice_retained_dependency_proof_carrying_bridge/workstreams/P616-W01-prime-lattice-retained-dependency-proof-carrying-bridge/p546_p011_retained_dependency_fixtures.json",
+      "fixture_variants": [
+        "square_congruence_gcd_minus"
+      ],
+      "invalid_fixture_output_count": 0,
+      "invented_counter_count": 0,
+      "invented_or_inferred_counter_names": [
+        "invented_field_acceptances",
+        "invented_payload_field_count",
+        "invented_row_identity_count"
+      ],
+      "invented_or_inferred_counters": {
+        "invented_field_acceptances": 0,
+        "invented_payload_field_count": 0,
+        "invented_row_identity_count": 0
+      },
+      "p011_compatible_fixture_output": true,
+      "p011_fixture_family_count": 1,
+      "p011_validator": {
+        "accepted": 24,
+        "command": "/usr/bin/python3 problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/validate_certificates.py problem_616_prime_lattice_retained_dependency_proof_carrying_bridge/workstreams/P616-W01-prime-lattice-retained-dependency-proof-carrying-bridge/p546_p011_retained_dependency_fixtures.json",
+        "failures": 0,
+        "rejected": 0,
+        "returncode": 0,
+        "stderr": "",
+        "stdout": "PASS p546_p011_retained_dependency_fixtures.json:p616_P436_PC_001_minus: ACCEPT\nPASS p546_p011_retained_dependency_fixtures.json:p616_P436_PC_002_minus: ACCEPT\nPASS p546_p011_retained_dependency_fixtures.json:p616_P436_PC_003_minus: ACCEPT\nPASS p546_p011_retained_dependency_fixtures.json:p616_P436_PC_004_minus: ACCEPT\nPASS p546_p011_retained_dependency_fixtures.json:p616_P436_PC_005_minus: ACCEPT\nPASS p546_p011_retained_dependency_fixtures.json:p616_P436_PC_006_minus: ACCEPT\nPASS p546_p011_retained_dependency_fixtures.json:p616_P436_PC_007_minus: ACCEPT\nPASS p546_p011_retained_dependency_fixtures.json:p616_P436_PC_008_minus: ACCEPT\nPASS p546_p011_retained_dependency_fixtures.json:p616_P436_PC_009_minus: ACCEPT\nPASS p546_p011_retained_dependency_fixtures.json:p616_P436_PC_010_minus: ACCEPT\nPASS p546_p011_retained_dependency_fixtures.json:p616_P436_PC_011_minus: ACCEPT\nPASS p546_p011_retained_dependency_fixtures.json:p616_P436_PC_012_minus: ACCEPT\nPASS p546_p011_retained_dependency_fixtures.json:p616_P436_PC_013_minus: ACCEPT\nPASS p546_p011_retained_dependency_fixtures.json:p616_P436_PC_014_minus: ACCEPT\nPASS p546_p011_retained_dependency_fixtures.json:p616_P436_PC_015_minus: ACCEPT\nPASS p546_p011_retained_dependency_fixtures.json:p616_P436_PC_016_minus: ACCEPT\nPASS p546_p011_retained_dependency_fixtures.json:p616_P436_PC_017_minus: ACCEPT\nPASS p546_p011_retained_dependency_fixtures.json:p616_P436_PC_018_minus: ACCEPT\nPASS p546_p011_retained_dependency_fixtures.json:p616_P436_PC_019_minus: ACCEPT\nPASS p546_p011_retained_dependency_fixtures.json:p616_P436_PC_020_minus: ACCEPT\nPASS p546_p011_retained_dependency_fixtures.json:p616_P436_PC_021_minus: ACCEPT\nPASS p546_p011_retained_dependency_fixtures.json:p616_P436_PC_022_minus: ACCEPT\nPASS p546_p011_retained_dependency_fixtures.json:p616_P436_PC_023_minus: ACCEPT\nPASS p546_p011_retained_dependency_fixtures.json:p616_P436_PC_024_minus: ACCEPT\nsummary: accepted=24 rejected=0 failures=0\n"
+      },
+      "problem_id": "problem_616",
+      "report_arg": "p616_report",
+      "report_path": "problem_616_prime_lattice_retained_dependency_proof_carrying_bridge/workstreams/P616-W01-prime-lattice-retained-dependency-proof-carrying-bridge/report.json",
+      "report_status": "pass",
+      "retained_payload_evidence_field_names": [
+        "retained_aggregate_X",
+        "retained_aggregate_Y",
+        "row_id",
+        "same_row_controls.source_row_identity_retained"
+      ],
+      "retained_payload_evidence_present": true,
+      "schema_version": "p616_prime_lattice_retained_dependency_proof_carrying_bridge_v1",
+      "search_counter_names": [
+        "coppersmith_execution_count",
+        "dependency_discovery_count",
+        "factor_search_count",
+        "gnfs_execution_count",
+        "lattice_reduction_execution_count",
+        "relation_generation_count",
+        "remote_or_gpu_execution_count"
+      ],
+      "search_counter_total": 0,
+      "search_counters": {
+        "coppersmith_execution_count": 0,
+        "dependency_discovery_count": 0,
+        "factor_search_count": 0,
+        "gnfs_execution_count": 0,
+        "lattice_reduction_execution_count": 0,
+        "relation_generation_count": 0,
+        "remote_or_gpu_execution_count": 0
+      },
+      "unsupported_factor_claims": 0,
+      "unsupported_factor_counter_names": [
+        "unsupported_factor_claims"
+      ]
+    },
+    {
+      "absent_counter_names": [
+        "broad_factor_search_runs",
+        "broad_residue_search_count",
+        "carry_search_count",
+        "cfrac_relation_generation_count",
+        "coppersmith_execution_runs",
+        "coppersmith_reduction_runs",
+        "dependency_discovery_count",
+        "dependency_solving_count",
+        "divisor_search_count",
+        "fermat_scan_count",
+        "gnfs_execution_runs",
+        "hidden_bit_search_count",
+        "invented_cofactor_count",
+        "invented_counter_count",
+        "invented_factor_pair_count",
+        "invented_field_acceptances",
+        "invented_gap_count",
+        "invented_identity_acceptances",
+        "invented_identity_count",
+        "invented_lift_payload_count",
+        "invented_midpoint_count",
+        "invented_payload_count",
+        "invented_payload_field_count",
+        "invented_product_check_count",
+        "invented_relation_identity",
+        "invented_row_identity_acceptances",
+        "lattice_reduction_runs",
+        "leakage_search_count",
+        "modular_sqrt_search_runs",
+        "multiplier_search_count",
+        "new_square_gap_search_count",
+        "relation_generation_count"
+      ],
+      "accepted_p011_validator_case_count": 24,
+      "blocker_reasons": [],
+      "blocker_verdict": "pass",
+      "configured_retained_payload_evidence_field_names": [
+        "root_payload_source_id",
+        "source_p506_fixture_row_id",
+        "witness_id"
+      ],
+      "emitted_bridge_or_fixture_row_count": 24,
+      "family_id": "P617",
+      "family_label": "coppersmith",
+      "fixture_arg": "p617_fixtures",
+      "fixture_case_count": 24,
+      "fixture_family_output_field_names": [
+        "cases[].certificate",
+        "cases[].certificate.N",
+        "cases[].certificate.d",
+        "cases[].certificate.e",
+        "cases[].certificate.format",
+        "cases[].certificate.product_equality",
+        "cases[].certificate.strict_bounds",
+        "cases[].certificate.variant",
+        "cases[].expected",
+        "cases[].name",
+        "cases[].source_p506_fixture_row_id",
+        "cases[].source_problem",
+        "cases[].source_witness_id",
+        "claim_boundary",
+        "fixture_set"
+      ],
+      "fixture_json_path": "problem_617_coppersmith_retained_exact_root_factor_certificate_bridge/workstreams/P617-W01-coppersmith-retained-exact-root-factor-certificate-bridge/p519_p011_exact_root_fixtures.json",
+      "fixture_variants": [
+        "direct_product"
+      ],
+      "invalid_fixture_output_count": 0,
+      "invented_counter_count": 0,
+      "invented_or_inferred_counter_names": [
+        "field_inferred_count",
+        "invented_exact_root_count",
+        "invented_join_key_count",
+        "invented_row_identity_count"
+      ],
+      "invented_or_inferred_counters": {
+        "field_inferred_count": 0,
+        "invented_exact_root_count": 0,
+        "invented_join_key_count": 0,
+        "invented_row_identity_count": 0
+      },
+      "p011_compatible_fixture_output": true,
+      "p011_fixture_family_count": 1,
+      "p011_validator": {
+        "accepted": 24,
+        "command": "/usr/bin/python3 problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/validate_certificates.py problem_617_coppersmith_retained_exact_root_factor_certificate_bridge/workstreams/P617-W01-coppersmith-retained-exact-root-factor-certificate-bridge/p519_p011_exact_root_fixtures.json",
+        "failures": 0,
+        "rejected": 0,
+        "returncode": 0,
+        "stderr": "",
+        "stdout": "PASS p519_p011_exact_root_fixtures.json:p617_p519_p011_exact_root_001_p519_witness_001: ACCEPT\nPASS p519_p011_exact_root_fixtures.json:p617_p519_p011_exact_root_002_p519_witness_002: ACCEPT\nPASS p519_p011_exact_root_fixtures.json:p617_p519_p011_exact_root_003_p519_witness_003: ACCEPT\nPASS p519_p011_exact_root_fixtures.json:p617_p519_p011_exact_root_004_p519_witness_004: ACCEPT\nPASS p519_p011_exact_root_fixtures.json:p617_p519_p011_exact_root_005_p519_witness_005: ACCEPT\nPASS p519_p011_exact_root_fixtures.json:p617_p519_p011_exact_root_006_p519_witness_006: ACCEPT\nPASS p519_p011_exact_root_fixtures.json:p617_p519_p011_exact_root_007_p519_witness_007: ACCEPT\nPASS p519_p011_exact_root_fixtures.json:p617_p519_p011_exact_root_008_p519_witness_008: ACCEPT\nPASS p519_p011_exact_root_fixtures.json:p617_p519_p011_exact_root_009_p519_witness_009: ACCEPT\nPASS p519_p011_exact_root_fixtures.json:p617_p519_p011_exact_root_010_p519_witness_010: ACCEPT\nPASS p519_p011_exact_root_fixtures.json:p617_p519_p011_exact_root_011_p519_witness_011: ACCEPT\nPASS p519_p011_exact_root_fixtures.json:p617_p519_p011_exact_root_012_p519_witness_012: ACCEPT\nPASS p519_p011_exact_root_fixtures.json:p617_p519_p011_exact_root_013_p519_witness_013: ACCEPT\nPASS p519_p011_exact_root_fixtures.json:p617_p519_p011_exact_root_014_p519_witness_014: ACCEPT\nPASS p519_p011_exact_root_fixtures.json:p617_p519_p011_exact_root_015_p519_witness_015: ACCEPT\nPASS p519_p011_exact_root_fixtures.json:p617_p519_p011_exact_root_016_p519_witness_016: ACCEPT\nPASS p519_p011_exact_root_fixtures.json:p617_p519_p011_exact_root_017_p519_witness_017: ACCEPT\nPASS p519_p011_exact_root_fixtures.json:p617_p519_p011_exact_root_018_p519_witness_018: ACCEPT\nPASS p519_p011_exact_root_fixtures.json:p617_p519_p011_exact_root_019_p519_witness_019: ACCEPT\nPASS p519_p011_exact_root_fixtures.json:p617_p519_p011_exact_root_020_p519_witness_020: ACCEPT\nPASS p519_p011_exact_root_fixtures.json:p617_p519_p011_exact_root_021_p519_witness_021: ACCEPT\nPASS p519_p011_exact_root_fixtures.json:p617_p519_p011_exact_root_022_p519_witness_022: ACCEPT\nPASS p519_p011_exact_root_fixtures.json:p617_p519_p011_exact_root_023_p519_witness_023: ACCEPT\nPASS p519_p011_exact_root_fixtures.json:p617_p519_p011_exact_root_024_p519_witness_024: ACCEPT\nsummary: accepted=24 rejected=0 failures=0\n"
+      },
+      "problem_id": "problem_617",
+      "report_arg": "p617_report",
+      "report_path": "problem_617_coppersmith_retained_exact_root_factor_certificate_bridge/workstreams/P617-W01-coppersmith-retained-exact-root-factor-certificate-bridge/report.json",
+      "report_status": "pass",
+      "retained_payload_evidence_field_names": [
+        "root_payload_source_id",
+        "source_p506_fixture_row_id",
+        "witness_id"
+      ],
+      "retained_payload_evidence_present": true,
+      "schema_version": "p617_coppersmith_p011_bridge_report_v1",
+      "search_counter_names": [
+        "coppersmith_execution_count",
+        "factor_search_count",
+        "gnfs_execution_count",
+        "lattice_reduction_execution_count",
+        "remote_or_gpu_execution_count"
+      ],
+      "search_counter_total": 0,
+      "search_counters": {
+        "coppersmith_execution_count": 0,
+        "factor_search_count": 0,
+        "gnfs_execution_count": 0,
+        "lattice_reduction_execution_count": 0,
+        "remote_or_gpu_execution_count": 0
+      },
+      "unsupported_factor_claims": 0,
+      "unsupported_factor_counter_names": [
+        "unsupported_factor_claims"
+      ]
+    },
+    {
+      "absent_counter_names": [
+        "broad_factor_search_runs",
+        "broad_residue_search_count",
+        "carry_search_count",
+        "cfrac_relation_generation_count",
+        "coppersmith_execution_count",
+        "coppersmith_execution_runs",
+        "coppersmith_reduction_runs",
+        "dependency_discovery_count",
+        "dependency_solving_count",
+        "divisor_search_count",
+        "fermat_scan_count",
+        "gnfs_execution_count",
+        "gnfs_execution_runs",
+        "hidden_bit_search_count",
+        "invented_cofactor_count",
+        "invented_counter_count",
+        "invented_exact_root_count",
+        "invented_factor_pair_count",
+        "invented_field_acceptances",
+        "invented_gap_count",
+        "invented_identity_acceptances",
+        "invented_identity_count",
+        "invented_join_key_count",
+        "invented_lift_payload_count",
+        "invented_midpoint_count",
+        "invented_payload_field_count",
+        "invented_product_check_count",
+        "invented_relation_identity",
+        "invented_row_identity_acceptances",
+        "invented_row_identity_count",
+        "lattice_reduction_execution_count",
+        "lattice_reduction_runs",
+        "leakage_search_count",
+        "modular_sqrt_search_runs",
+        "new_square_gap_search_count",
+        "relation_generation_count"
+      ],
+      "accepted_p011_validator_case_count": 288,
+      "blocker_reasons": [],
+      "blocker_verdict": "pass",
+      "configured_retained_payload_evidence_field_names": [
+        "p465_row_id",
+        "p523_source_row_represented",
+        "fixture_id"
+      ],
+      "emitted_bridge_or_fixture_row_count": 288,
+      "family_id": "P618",
+      "family_label": "multiplier_factor_certificate",
+      "fixture_arg": "p618_fixtures",
+      "fixture_case_count": 288,
+      "fixture_family_output_field_names": [
+        "cases[].certificate",
+        "cases[].certificate.N",
+        "cases[].certificate.d",
+        "cases[].certificate.e",
+        "cases[].certificate.format",
+        "cases[].certificate.product_equality",
+        "cases[].certificate.strict_bounds",
+        "cases[].certificate.variant",
+        "cases[].expected",
+        "cases[].name",
+        "cases[].source",
+        "claim_boundary",
+        "fixture_set",
+        "schema_version"
+      ],
+      "fixture_json_path": "problem_618_multiplier_retained_direct_gcd_proof_carrying_bridge/workstreams/P618-W01-multiplier-retained-direct-gcd-proof-carrying-bridge/multiplier_p011_direct_product_fixtures.json",
+      "fixture_variants": [
+        "direct_product"
+      ],
+      "invalid_fixture_output_count": 0,
+      "invented_counter_count": 0,
+      "invented_or_inferred_counter_names": [
+        "field_inferred_count",
+        "invented_payload_count"
+      ],
+      "invented_or_inferred_counters": {
+        "field_inferred_count": 0,
+        "invented_payload_count": 0
+      },
+      "p011_compatible_fixture_output": true,
+      "p011_fixture_family_count": 1,
+      "p011_validator": {
+        "accepted": 288,
+        "command": "/usr/bin/python3 problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/validate_certificates.py problem_618_multiplier_retained_direct_gcd_proof_carrying_bridge/workstreams/P618-W01-multiplier-retained-direct-gcd-proof-carrying-bridge/multiplier_p011_direct_product_fixtures.json",
+        "failures": 0,
+        "rejected": 0,
+        "returncode": 0,
+        "stderr": "",
+        "stdout": "PASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0001_b00_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0001_b01_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0003_b00_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0005_b04_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0009_b02_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0009_b03_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0011_b01_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0011_b02_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0013_b00_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0015_b04_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0019_b02_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0019_b03_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0021_b01_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0021_b02_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0023_b00_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0023_b01_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0025_b04_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0029_b02_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0029_b03_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0031_b01_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0031_b02_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0033_b00_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0033_b01_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0035_b00_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0039_b02_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0039_b03_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0041_b01_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0041_b02_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0043_b00_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0043_b01_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0045_b00_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0047_b04_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0049_b02_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0049_b03_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0051_b01_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0051_b02_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0053_b00_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0053_b01_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0055_b00_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0057_b04_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0061_b01_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0061_b02_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0063_b00_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0063_b01_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0065_b00_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0067_b04_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0071_b02_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0071_b03_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0075_b03_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0077_b02_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0077_b03_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0079_b01_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0079_b02_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0081_b00_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0081_b01_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0083_b00_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0085_b03_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0087_b02_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0087_b03_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0089_b01_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0089_b02_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0091_b00_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0091_b01_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0093_b00_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0097_b02_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0097_b03_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0099_b01_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0099_b02_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0101_b00_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0101_b01_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0103_b00_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0107_b03_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0109_b01_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0109_b02_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0111_b00_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0111_b01_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0113_b00_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0117_b03_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0119_b02_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0119_b03_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0121_b00_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0121_b01_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0123_b00_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0127_b03_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0129_b02_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0129_b03_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0131_b01_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0131_b02_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0133_b00_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0137_b03_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0139_b02_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0139_b03_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0141_b01_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0141_b02_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0143_b00_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0143_b01_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0145_b02_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0147_b01_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0147_b02_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0149_b00_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0149_b01_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0151_b00_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0155_b03_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0155_b04_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0157_b01_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0157_b02_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0159_b00_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0159_b01_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0161_b00_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0165_b03_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0165_b04_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0167_b02_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0169_b00_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0169_b01_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0171_b00_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0175_b03_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0175_b04_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0177_b02_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0179_b01_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0179_b02_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0181_b00_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0185_b03_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0185_b04_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0187_b02_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0189_b01_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0189_b02_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0191_b00_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0191_b01_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0195_b03_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0195_b04_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0197_b02_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0199_b01_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0199_b02_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0201_b00_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0201_b01_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0203_b00_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0205_b03_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0205_b04_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0207_b02_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0209_b01_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0209_b02_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0211_b00_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0211_b01_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0213_b00_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0217_b00_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0217_b01_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0219_b00_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0221_b04_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0225_b02_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0225_b03_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0227_b01_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0227_b02_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0229_b00_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0231_b04_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0235_b02_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0235_b03_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0237_b01_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0237_b02_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0239_b00_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0239_b01_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0241_b04_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0245_b02_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0245_b03_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0247_b01_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0247_b02_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0249_b00_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0249_b01_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0251_b00_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0255_b02_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0255_b03_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0257_b01_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0257_b02_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0259_b00_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0259_b01_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0261_b00_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0263_b04_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0265_b02_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0265_b03_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0267_b01_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0267_b02_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0269_b00_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0269_b01_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0271_b00_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0273_b04_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0277_b01_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0277_b02_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0279_b00_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0279_b01_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0281_b00_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0283_b04_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0287_b02_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0287_b03_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0291_b03_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0293_b02_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0293_b03_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0295_b01_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0295_b02_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0297_b00_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0297_b01_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0299_b00_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0301_b03_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0303_b02_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0303_b03_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0305_b01_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0305_b02_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0307_b00_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0307_b01_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0309_b00_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0313_b02_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0313_b03_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0315_b01_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0315_b02_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0317_b00_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0317_b01_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0319_b00_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0323_b03_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0325_b01_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0325_b02_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0327_b00_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0327_b01_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0329_b00_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0333_b03_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0335_b02_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0335_b03_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0337_b00_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0337_b01_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0339_b00_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0343_b03_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0345_b02_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0345_b03_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0347_b01_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0347_b02_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0349_b00_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0353_b03_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0355_b02_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0355_b03_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0357_b01_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0357_b02_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0359_b00_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0359_b01_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0361_b02_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0363_b01_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0363_b02_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0365_b00_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0365_b01_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0367_b00_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0371_b03_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0371_b04_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0373_b01_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0373_b02_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0375_b00_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0375_b01_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0377_b00_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0381_b03_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0381_b04_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0383_b02_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0385_b00_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0385_b01_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0387_b00_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0391_b03_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0391_b04_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0393_b02_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0395_b01_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0395_b02_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0397_b00_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0401_b03_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0401_b04_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0403_b02_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0405_b01_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0405_b02_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0407_b00_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0407_b01_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0411_b03_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0411_b04_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0413_b02_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0415_b01_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0415_b02_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0417_b00_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0417_b01_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0419_b00_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0421_b03_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0421_b04_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0423_b02_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0425_b01_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0425_b02_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0427_b00_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0427_b01_direct_product: ACCEPT\nPASS multiplier_p011_direct_product_fixtures.json:p618_p465_row_0429_b00_direct_product: ACCEPT\nsummary: accepted=288 rejected=0 failures=0\n"
+      },
+      "problem_id": "problem_618",
+      "report_arg": "p618_report",
+      "report_path": "problem_618_multiplier_retained_direct_gcd_proof_carrying_bridge/workstreams/P618-W01-multiplier-retained-direct-gcd-proof-carrying-bridge/report.json",
+      "report_status": "pass",
+      "retained_payload_evidence_field_names": [
+        "p465_row_id",
+        "p523_source_row_represented",
+        "fixture_id"
+      ],
+      "retained_payload_evidence_present": true,
+      "schema_version": "p618_multiplier_retained_direct_gcd_proof_carrying_bridge_v1",
+      "search_counter_names": [
+        "factor_search_count",
+        "multiplier_search_count",
+        "remote_or_gpu_execution_count"
+      ],
+      "search_counter_total": 0,
+      "search_counters": {
+        "factor_search_count": 0,
+        "multiplier_search_count": 0,
+        "remote_or_gpu_execution_count": 0
+      },
+      "unsupported_factor_claims": 0,
+      "unsupported_factor_counter_names": [
+        "unsupported_factor_claims"
+      ]
+    },
+    {
+      "absent_counter_names": [
+        "broad_factor_search_runs",
+        "broad_residue_search_count",
+        "carry_search_count",
+        "cfrac_relation_generation_count",
+        "coppersmith_execution_count",
+        "coppersmith_execution_runs",
+        "coppersmith_reduction_runs",
+        "dependency_discovery_count",
+        "dependency_solving_count",
+        "divisor_search_count",
+        "field_inferred_count",
+        "gnfs_execution_count",
+        "gnfs_execution_runs",
+        "hidden_bit_search_count",
+        "invented_cofactor_count",
+        "invented_counter_count",
+        "invented_exact_root_count",
+        "invented_factor_pair_count",
+        "invented_field_acceptances",
+        "invented_identity_acceptances",
+        "invented_identity_count",
+        "invented_join_key_count",
+        "invented_lift_payload_count",
+        "invented_payload_count",
+        "invented_payload_field_count",
+        "invented_relation_identity",
+        "invented_row_identity_acceptances",
+        "lattice_reduction_execution_count",
+        "lattice_reduction_runs",
+        "leakage_search_count",
+        "modular_sqrt_search_runs",
+        "multiplier_search_count",
+        "relation_generation_count"
+      ],
+      "accepted_p011_validator_case_count": 24,
+      "blocker_reasons": [],
+      "blocker_verdict": "pass",
+      "configured_retained_payload_evidence_field_names": [
+        "source.exact_witness_payload",
+        "source.source_status",
+        "source.row_id"
+      ],
+      "emitted_bridge_or_fixture_row_count": 24,
+      "family_id": "P619",
+      "family_label": "square_gap_fermat",
+      "fixture_arg": "p619_fixtures",
+      "fixture_case_count": 24,
+      "fixture_family_output_field_names": [
+        "acceptance_predicate",
+        "cases[].certificate",
+        "cases[].certificate.N",
+        "cases[].certificate.d",
+        "cases[].certificate.e",
+        "cases[].certificate.format",
+        "cases[].certificate.product_equality",
+        "cases[].certificate.strict_bounds",
+        "cases[].certificate.variant",
+        "cases[].expected",
+        "cases[].name",
+        "cases[].source",
+        "fixture_set",
+        "format",
+        "problem_id",
+        "work_order_id"
+      ],
+      "fixture_json_path": "problem_619_square_gap_retained_exact_witness_factor_certificate_bridge/workstreams/P619-W01-square-gap-retained-exact-witness-factor-certificate-bridge/p562_p011_exact_witness_fixtures.json",
+      "fixture_variants": [
+        "direct_product"
+      ],
+      "invalid_fixture_output_count": 0,
+      "invented_counter_count": 0,
+      "invented_or_inferred_counter_names": [
+        "invented_gap_count",
+        "invented_midpoint_count",
+        "invented_product_check_count",
+        "invented_row_identity_count"
+      ],
+      "invented_or_inferred_counters": {
+        "invented_gap_count": 0,
+        "invented_midpoint_count": 0,
+        "invented_product_check_count": 0,
+        "invented_row_identity_count": 0
+      },
+      "p011_compatible_fixture_output": true,
+      "p011_fixture_family_count": 1,
+      "p011_validator": {
+        "accepted": 24,
+        "command": "/usr/bin/python3 problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/validate_certificates.py problem_619_square_gap_retained_exact_witness_factor_certificate_bridge/workstreams/P619-W01-square-gap-retained-exact-witness-factor-certificate-bridge/p562_p011_exact_witness_fixtures.json",
+        "failures": 0,
+        "rejected": 0,
+        "returncode": 0,
+        "stderr": "",
+        "stdout": "PASS p562_p011_exact_witness_fixtures.json:p562_exact_gap_positive_01_direct_product: ACCEPT\nPASS p562_p011_exact_witness_fixtures.json:p562_exact_gap_positive_02_direct_product: ACCEPT\nPASS p562_p011_exact_witness_fixtures.json:p562_exact_gap_positive_03_direct_product: ACCEPT\nPASS p562_p011_exact_witness_fixtures.json:p562_exact_gap_positive_04_direct_product: ACCEPT\nPASS p562_p011_exact_witness_fixtures.json:p562_exact_gap_positive_05_direct_product: ACCEPT\nPASS p562_p011_exact_witness_fixtures.json:p562_exact_gap_positive_06_direct_product: ACCEPT\nPASS p562_p011_exact_witness_fixtures.json:p562_exact_gap_positive_07_direct_product: ACCEPT\nPASS p562_p011_exact_witness_fixtures.json:p562_exact_gap_positive_08_direct_product: ACCEPT\nPASS p562_p011_exact_witness_fixtures.json:p562_exact_gap_positive_09_direct_product: ACCEPT\nPASS p562_p011_exact_witness_fixtures.json:p562_exact_gap_positive_10_direct_product: ACCEPT\nPASS p562_p011_exact_witness_fixtures.json:p562_exact_gap_positive_11_direct_product: ACCEPT\nPASS p562_p011_exact_witness_fixtures.json:p562_exact_gap_positive_12_direct_product: ACCEPT\nPASS p562_p011_exact_witness_fixtures.json:p562_exact_midpoint_positive_01_direct_product: ACCEPT\nPASS p562_p011_exact_witness_fixtures.json:p562_exact_midpoint_positive_02_direct_product: ACCEPT\nPASS p562_p011_exact_witness_fixtures.json:p562_exact_midpoint_positive_03_direct_product: ACCEPT\nPASS p562_p011_exact_witness_fixtures.json:p562_exact_midpoint_positive_04_direct_product: ACCEPT\nPASS p562_p011_exact_witness_fixtures.json:p562_exact_midpoint_positive_05_direct_product: ACCEPT\nPASS p562_p011_exact_witness_fixtures.json:p562_exact_midpoint_positive_06_direct_product: ACCEPT\nPASS p562_p011_exact_witness_fixtures.json:p562_exact_midpoint_positive_07_direct_product: ACCEPT\nPASS p562_p011_exact_witness_fixtures.json:p562_exact_midpoint_positive_08_direct_product: ACCEPT\nPASS p562_p011_exact_witness_fixtures.json:p562_exact_midpoint_positive_09_direct_product: ACCEPT\nPASS p562_p011_exact_witness_fixtures.json:p562_exact_midpoint_positive_10_direct_product: ACCEPT\nPASS p562_p011_exact_witness_fixtures.json:p562_exact_midpoint_positive_11_direct_product: ACCEPT\nPASS p562_p011_exact_witness_fixtures.json:p562_exact_midpoint_positive_12_direct_product: ACCEPT\nsummary: accepted=24 rejected=0 failures=0\n"
+      },
+      "problem_id": "problem_619",
+      "report_arg": "p619_report",
+      "report_path": "problem_619_square_gap_retained_exact_witness_factor_certificate_bridge/workstreams/P619-W01-square-gap-retained-exact-witness-factor-certificate-bridge/report.json",
+      "report_status": "pass",
+      "retained_payload_evidence_field_names": [
+        "source.exact_witness_payload",
+        "source.source_status",
+        "source.row_id"
+      ],
+      "retained_payload_evidence_present": true,
+      "schema_version": "p619_square_gap_p011_bridge_report_v1",
+      "search_counter_names": [
+        "factor_search_count",
+        "fermat_scan_count",
+        "new_square_gap_search_count",
+        "remote_or_gpu_execution_count"
+      ],
+      "search_counter_total": 0,
+      "search_counters": {
+        "factor_search_count": 0,
+        "fermat_scan_count": 0,
+        "new_square_gap_search_count": 0,
+        "remote_or_gpu_execution_count": 0
+      },
+      "unsupported_factor_claims": 0,
+      "unsupported_factor_counter_names": [
+        "unsupported_factor_claims"
+      ]
+    },
+    {
+      "absent_counter_names": [
+        "broad_factor_search_runs",
+        "carry_search_count",
+        "cfrac_relation_generation_count",
+        "coppersmith_execution_count",
+        "coppersmith_execution_runs",
+        "coppersmith_reduction_runs",
+        "dependency_discovery_count",
+        "dependency_solving_count",
+        "divisor_search_count",
+        "fermat_scan_count",
+        "gnfs_execution_count",
+        "gnfs_execution_runs",
+        "hidden_bit_search_count",
+        "invented_cofactor_count",
+        "invented_counter_count",
+        "invented_exact_root_count",
+        "invented_field_acceptances",
+        "invented_gap_count",
+        "invented_identity_acceptances",
+        "invented_identity_count",
+        "invented_join_key_count",
+        "invented_midpoint_count",
+        "invented_payload_count",
+        "invented_payload_field_count",
+        "invented_product_check_count",
+        "invented_relation_identity",
+        "invented_row_identity_acceptances",
+        "invented_row_identity_count",
+        "lattice_reduction_execution_count",
+        "lattice_reduction_runs",
+        "leakage_search_count",
+        "multiplier_search_count",
+        "new_square_gap_search_count",
+        "relation_generation_count"
+      ],
+      "accepted_p011_validator_case_count": 64,
+      "blocker_reasons": [],
+      "blocker_verdict": "pass",
+      "configured_retained_payload_evidence_field_names": [
+        "p480_witness_id",
+        "p524_witness_id",
+        "source_label",
+        "source_p466_row_id"
+      ],
+      "emitted_bridge_or_fixture_row_count": 64,
+      "family_id": "P621",
+      "family_label": "residue_modular_sqrt_discriminant",
+      "fixture_arg": "p621_fixtures",
+      "fixture_case_count": 64,
+      "fixture_family_output_field_names": [
+        "cases[].certificate",
+        "cases[].certificate.N",
+        "cases[].certificate.d",
+        "cases[].certificate.e",
+        "cases[].certificate.format",
+        "cases[].certificate.product_equality",
+        "cases[].certificate.strict_bounds",
+        "cases[].certificate.variant",
+        "cases[].expected",
+        "cases[].name",
+        "cases[].source",
+        "fixture_set",
+        "schema_version",
+        "work_order_id"
+      ],
+      "fixture_json_path": "problem_621_residue_retained_crt_lift_factor_certificate_bridge/workstreams/P621-W01-residue-retained-crt-lift-factor-certificate-bridge/residue_p011_direct_product_fixtures.json",
+      "fixture_variants": [
+        "direct_product"
+      ],
+      "invalid_fixture_output_count": 0,
+      "invented_counter_count": 0,
+      "invented_or_inferred_counter_names": [
+        "field_inferred_count",
+        "invented_factor_pair_count",
+        "invented_lift_payload_count"
+      ],
+      "invented_or_inferred_counters": {
+        "field_inferred_count": 0,
+        "invented_factor_pair_count": 0,
+        "invented_lift_payload_count": 0
+      },
+      "p011_compatible_fixture_output": true,
+      "p011_fixture_family_count": 1,
+      "p011_validator": {
+        "accepted": 64,
+        "command": "/usr/bin/python3 problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/validate_certificates.py problem_621_residue_retained_crt_lift_factor_certificate_bridge/workstreams/P621-W01-residue-retained-crt-lift-factor-certificate-bridge/residue_p011_direct_product_fixtures.json",
+        "failures": 0,
+        "rejected": 0,
+        "returncode": 0,
+        "stderr": "",
+        "stdout": "PASS residue_p011_direct_product_fixtures.json:p621_retained_residue_direct_product_0000: ACCEPT\nPASS residue_p011_direct_product_fixtures.json:p621_retained_residue_direct_product_0001: ACCEPT\nPASS residue_p011_direct_product_fixtures.json:p621_retained_residue_direct_product_0002: ACCEPT\nPASS residue_p011_direct_product_fixtures.json:p621_retained_residue_direct_product_0003: ACCEPT\nPASS residue_p011_direct_product_fixtures.json:p621_retained_residue_direct_product_0004: ACCEPT\nPASS residue_p011_direct_product_fixtures.json:p621_retained_residue_direct_product_0005: ACCEPT\nPASS residue_p011_direct_product_fixtures.json:p621_retained_residue_direct_product_0006: ACCEPT\nPASS residue_p011_direct_product_fixtures.json:p621_retained_residue_direct_product_0007: ACCEPT\nPASS residue_p011_direct_product_fixtures.json:p621_retained_residue_direct_product_0008: ACCEPT\nPASS residue_p011_direct_product_fixtures.json:p621_retained_residue_direct_product_0009: ACCEPT\nPASS residue_p011_direct_product_fixtures.json:p621_retained_residue_direct_product_0010: ACCEPT\nPASS residue_p011_direct_product_fixtures.json:p621_retained_residue_direct_product_0011: ACCEPT\nPASS residue_p011_direct_product_fixtures.json:p621_retained_residue_direct_product_0012: ACCEPT\nPASS residue_p011_direct_product_fixtures.json:p621_retained_residue_direct_product_0013: ACCEPT\nPASS residue_p011_direct_product_fixtures.json:p621_retained_residue_direct_product_0014: ACCEPT\nPASS residue_p011_direct_product_fixtures.json:p621_retained_residue_direct_product_0015: ACCEPT\nPASS residue_p011_direct_product_fixtures.json:p621_retained_residue_direct_product_0016: ACCEPT\nPASS residue_p011_direct_product_fixtures.json:p621_retained_residue_direct_product_0017: ACCEPT\nPASS residue_p011_direct_product_fixtures.json:p621_retained_residue_direct_product_0018: ACCEPT\nPASS residue_p011_direct_product_fixtures.json:p621_retained_residue_direct_product_0019: ACCEPT\nPASS residue_p011_direct_product_fixtures.json:p621_retained_residue_direct_product_0020: ACCEPT\nPASS residue_p011_direct_product_fixtures.json:p621_retained_residue_direct_product_0021: ACCEPT\nPASS residue_p011_direct_product_fixtures.json:p621_retained_residue_direct_product_0022: ACCEPT\nPASS residue_p011_direct_product_fixtures.json:p621_retained_residue_direct_product_0023: ACCEPT\nPASS residue_p011_direct_product_fixtures.json:p621_retained_residue_direct_product_0024: ACCEPT\nPASS residue_p011_direct_product_fixtures.json:p621_retained_residue_direct_product_0025: ACCEPT\nPASS residue_p011_direct_product_fixtures.json:p621_retained_residue_direct_product_0026: ACCEPT\nPASS residue_p011_direct_product_fixtures.json:p621_retained_residue_direct_product_0027: ACCEPT\nPASS residue_p011_direct_product_fixtures.json:p621_retained_residue_direct_product_0028: ACCEPT\nPASS residue_p011_direct_product_fixtures.json:p621_retained_residue_direct_product_0029: ACCEPT\nPASS residue_p011_direct_product_fixtures.json:p621_retained_residue_direct_product_0030: ACCEPT\nPASS residue_p011_direct_product_fixtures.json:p621_retained_residue_direct_product_0031: ACCEPT\nPASS residue_p011_direct_product_fixtures.json:p621_retained_residue_direct_product_0032: ACCEPT\nPASS residue_p011_direct_product_fixtures.json:p621_retained_residue_direct_product_0033: ACCEPT\nPASS residue_p011_direct_product_fixtures.json:p621_retained_residue_direct_product_0034: ACCEPT\nPASS residue_p011_direct_product_fixtures.json:p621_retained_residue_direct_product_0035: ACCEPT\nPASS residue_p011_direct_product_fixtures.json:p621_retained_residue_direct_product_0036: ACCEPT\nPASS residue_p011_direct_product_fixtures.json:p621_retained_residue_direct_product_0037: ACCEPT\nPASS residue_p011_direct_product_fixtures.json:p621_retained_residue_direct_product_0038: ACCEPT\nPASS residue_p011_direct_product_fixtures.json:p621_retained_residue_direct_product_0039: ACCEPT\nPASS residue_p011_direct_product_fixtures.json:p621_retained_residue_direct_product_0040: ACCEPT\nPASS residue_p011_direct_product_fixtures.json:p621_retained_residue_direct_product_0041: ACCEPT\nPASS residue_p011_direct_product_fixtures.json:p621_retained_residue_direct_product_0042: ACCEPT\nPASS residue_p011_direct_product_fixtures.json:p621_retained_residue_direct_product_0043: ACCEPT\nPASS residue_p011_direct_product_fixtures.json:p621_retained_residue_direct_product_0044: ACCEPT\nPASS residue_p011_direct_product_fixtures.json:p621_retained_residue_direct_product_0045: ACCEPT\nPASS residue_p011_direct_product_fixtures.json:p621_retained_residue_direct_product_0046: ACCEPT\nPASS residue_p011_direct_product_fixtures.json:p621_retained_residue_direct_product_0047: ACCEPT\nPASS residue_p011_direct_product_fixtures.json:p621_retained_residue_direct_product_0048: ACCEPT\nPASS residue_p011_direct_product_fixtures.json:p621_retained_residue_direct_product_0049: ACCEPT\nPASS residue_p011_direct_product_fixtures.json:p621_retained_residue_direct_product_0050: ACCEPT\nPASS residue_p011_direct_product_fixtures.json:p621_retained_residue_direct_product_0051: ACCEPT\nPASS residue_p011_direct_product_fixtures.json:p621_retained_residue_direct_product_0052: ACCEPT\nPASS residue_p011_direct_product_fixtures.json:p621_retained_residue_direct_product_0053: ACCEPT\nPASS residue_p011_direct_product_fixtures.json:p621_retained_residue_direct_product_0054: ACCEPT\nPASS residue_p011_direct_product_fixtures.json:p621_retained_residue_direct_product_0055: ACCEPT\nPASS residue_p011_direct_product_fixtures.json:p621_retained_residue_direct_product_0056: ACCEPT\nPASS residue_p011_direct_product_fixtures.json:p621_retained_residue_direct_product_0057: ACCEPT\nPASS residue_p011_direct_product_fixtures.json:p621_retained_residue_direct_product_0058: ACCEPT\nPASS residue_p011_direct_product_fixtures.json:p621_retained_residue_direct_product_0059: ACCEPT\nPASS residue_p011_direct_product_fixtures.json:p621_retained_residue_direct_product_0060: ACCEPT\nPASS residue_p011_direct_product_fixtures.json:p621_retained_residue_direct_product_0061: ACCEPT\nPASS residue_p011_direct_product_fixtures.json:p621_retained_residue_direct_product_0062: ACCEPT\nPASS residue_p011_direct_product_fixtures.json:p621_retained_residue_direct_product_0063: ACCEPT\nsummary: accepted=64 rejected=0 failures=0\n"
+      },
+      "problem_id": "problem_621",
+      "report_arg": "p621_report",
+      "report_path": "problem_621_residue_retained_crt_lift_factor_certificate_bridge/workstreams/P621-W01-residue-retained-crt-lift-factor-certificate-bridge/report.json",
+      "report_status": "passed",
+      "retained_payload_evidence_field_names": [
+        "p480_witness_id",
+        "p524_witness_id",
+        "source_label",
+        "source_p466_row_id"
+      ],
+      "retained_payload_evidence_present": true,
+      "schema_version": "p621_residue_retained_crt_lift_p011_bridge_v1",
+      "search_counter_names": [
+        "broad_residue_search_count",
+        "factor_search_count",
+        "modular_sqrt_search_runs",
+        "remote_or_gpu_execution_count"
+      ],
+      "search_counter_total": 0,
+      "search_counters": {
+        "broad_residue_search_count": 0,
+        "factor_search_count": 0,
+        "modular_sqrt_search_runs": 0,
+        "remote_or_gpu_execution_count": 0
+      },
+      "unsupported_factor_claims": 0,
+      "unsupported_factor_counter_names": [
+        "unsupported_factor_claims"
+      ]
+    },
+    {
+      "absent_counter_names": [
+        "broad_factor_search_runs",
+        "broad_residue_search_count",
+        "cfrac_relation_generation_count",
+        "coppersmith_execution_count",
+        "coppersmith_execution_runs",
+        "coppersmith_reduction_runs",
+        "dependency_discovery_count",
+        "dependency_solving_count",
+        "divisor_search_count",
+        "fermat_scan_count",
+        "gnfs_execution_count",
+        "gnfs_execution_runs",
+        "invented_cofactor_count",
+        "invented_counter_count",
+        "invented_exact_root_count",
+        "invented_factor_pair_count",
+        "invented_field_acceptances",
+        "invented_gap_count",
+        "invented_identity_acceptances",
+        "invented_identity_count",
+        "invented_join_key_count",
+        "invented_lift_payload_count",
+        "invented_midpoint_count",
+        "invented_payload_field_count",
+        "invented_product_check_count",
+        "invented_relation_identity",
+        "invented_row_identity_acceptances",
+        "invented_row_identity_count",
+        "lattice_reduction_execution_count",
+        "lattice_reduction_runs",
+        "leakage_search_count",
+        "modular_sqrt_search_runs",
+        "multiplier_search_count",
+        "new_square_gap_search_count",
+        "relation_generation_count"
+      ],
+      "accepted_p011_validator_case_count": 47,
+      "blocker_reasons": [],
+      "blocker_verdict": "pass",
+      "configured_retained_payload_evidence_field_names": [
+        "p529_partition_row_id",
+        "source_p456_row_id",
+        "window_pattern"
+      ],
+      "emitted_bridge_or_fixture_row_count": 47,
+      "family_id": "P622",
+      "family_label": "carry_bits_mixed_radix",
+      "fixture_arg": "p622_fixtures",
+      "fixture_case_count": 47,
+      "fixture_family_output_field_names": [
+        "cases[].certificate",
+        "cases[].certificate.N",
+        "cases[].certificate.d",
+        "cases[].certificate.e",
+        "cases[].certificate.format",
+        "cases[].certificate.product_equality",
+        "cases[].certificate.strict_bounds",
+        "cases[].certificate.variant",
+        "cases[].expected",
+        "cases[].name",
+        "cases[].source"
+      ],
+      "fixture_json_path": "problem_622_carry_retained_nonlinear_singleton_factor_certificate_bridge/workstreams/P622-W01-carry-retained-nonlinear-singleton-factor-certificate-bridge/carry_p011_direct_product_fixtures.json",
+      "fixture_variants": [
+        "direct_product"
+      ],
+      "invalid_fixture_output_count": 0,
+      "invented_counter_count": 0,
+      "invented_or_inferred_counter_names": [
+        "field_inferred_count",
+        "invented_payload_count"
+      ],
+      "invented_or_inferred_counters": {
+        "field_inferred_count": 0,
+        "invented_payload_count": 0
+      },
+      "p011_compatible_fixture_output": true,
+      "p011_fixture_family_count": 1,
+      "p011_validator": {
+        "accepted": 47,
+        "command": "/usr/bin/python3 problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/validate_certificates.py problem_622_carry_retained_nonlinear_singleton_factor_certificate_bridge/workstreams/P622-W01-carry-retained-nonlinear-singleton-factor-certificate-bridge/carry_p011_direct_product_fixtures.json",
+        "failures": 0,
+        "rejected": 0,
+        "returncode": 0,
+        "stderr": "",
+        "stdout": "PASS carry_p011_direct_product_fixtures.json:p622_carry_retained_direct_product_0001: ACCEPT\nPASS carry_p011_direct_product_fixtures.json:p622_carry_retained_direct_product_0002: ACCEPT\nPASS carry_p011_direct_product_fixtures.json:p622_carry_retained_direct_product_0003: ACCEPT\nPASS carry_p011_direct_product_fixtures.json:p622_carry_retained_direct_product_0004: ACCEPT\nPASS carry_p011_direct_product_fixtures.json:p622_carry_retained_direct_product_0005: ACCEPT\nPASS carry_p011_direct_product_fixtures.json:p622_carry_retained_direct_product_0006: ACCEPT\nPASS carry_p011_direct_product_fixtures.json:p622_carry_retained_direct_product_0007: ACCEPT\nPASS carry_p011_direct_product_fixtures.json:p622_carry_retained_direct_product_0008: ACCEPT\nPASS carry_p011_direct_product_fixtures.json:p622_carry_retained_direct_product_0009: ACCEPT\nPASS carry_p011_direct_product_fixtures.json:p622_carry_retained_direct_product_0010: ACCEPT\nPASS carry_p011_direct_product_fixtures.json:p622_carry_retained_direct_product_0011: ACCEPT\nPASS carry_p011_direct_product_fixtures.json:p622_carry_retained_direct_product_0012: ACCEPT\nPASS carry_p011_direct_product_fixtures.json:p622_carry_retained_direct_product_0013: ACCEPT\nPASS carry_p011_direct_product_fixtures.json:p622_carry_retained_direct_product_0014: ACCEPT\nPASS carry_p011_direct_product_fixtures.json:p622_carry_retained_direct_product_0015: ACCEPT\nPASS carry_p011_direct_product_fixtures.json:p622_carry_retained_direct_product_0016: ACCEPT\nPASS carry_p011_direct_product_fixtures.json:p622_carry_retained_direct_product_0017: ACCEPT\nPASS carry_p011_direct_product_fixtures.json:p622_carry_retained_direct_product_0018: ACCEPT\nPASS carry_p011_direct_product_fixtures.json:p622_carry_retained_direct_product_0019: ACCEPT\nPASS carry_p011_direct_product_fixtures.json:p622_carry_retained_direct_product_0020: ACCEPT\nPASS carry_p011_direct_product_fixtures.json:p622_carry_retained_direct_product_0021: ACCEPT\nPASS carry_p011_direct_product_fixtures.json:p622_carry_retained_direct_product_0022: ACCEPT\nPASS carry_p011_direct_product_fixtures.json:p622_carry_retained_direct_product_0023: ACCEPT\nPASS carry_p011_direct_product_fixtures.json:p622_carry_retained_direct_product_0024: ACCEPT\nPASS carry_p011_direct_product_fixtures.json:p622_carry_retained_direct_product_0025: ACCEPT\nPASS carry_p011_direct_product_fixtures.json:p622_carry_retained_direct_product_0026: ACCEPT\nPASS carry_p011_direct_product_fixtures.json:p622_carry_retained_direct_product_0027: ACCEPT\nPASS carry_p011_direct_product_fixtures.json:p622_carry_retained_direct_product_0028: ACCEPT\nPASS carry_p011_direct_product_fixtures.json:p622_carry_retained_direct_product_0029: ACCEPT\nPASS carry_p011_direct_product_fixtures.json:p622_carry_retained_direct_product_0030: ACCEPT\nPASS carry_p011_direct_product_fixtures.json:p622_carry_retained_direct_product_0031: ACCEPT\nPASS carry_p011_direct_product_fixtures.json:p622_carry_retained_direct_product_0032: ACCEPT\nPASS carry_p011_direct_product_fixtures.json:p622_carry_retained_direct_product_0033: ACCEPT\nPASS carry_p011_direct_product_fixtures.json:p622_carry_retained_direct_product_0034: ACCEPT\nPASS carry_p011_direct_product_fixtures.json:p622_carry_retained_direct_product_0035: ACCEPT\nPASS carry_p011_direct_product_fixtures.json:p622_carry_retained_direct_product_0036: ACCEPT\nPASS carry_p011_direct_product_fixtures.json:p622_carry_retained_direct_product_0037: ACCEPT\nPASS carry_p011_direct_product_fixtures.json:p622_carry_retained_direct_product_0038: ACCEPT\nPASS carry_p011_direct_product_fixtures.json:p622_carry_retained_direct_product_0039: ACCEPT\nPASS carry_p011_direct_product_fixtures.json:p622_carry_retained_direct_product_0040: ACCEPT\nPASS carry_p011_direct_product_fixtures.json:p622_carry_retained_direct_product_0041: ACCEPT\nPASS carry_p011_direct_product_fixtures.json:p622_carry_retained_direct_product_0042: ACCEPT\nPASS carry_p011_direct_product_fixtures.json:p622_carry_retained_direct_product_0043: ACCEPT\nPASS carry_p011_direct_product_fixtures.json:p622_carry_retained_direct_product_0044: ACCEPT\nPASS carry_p011_direct_product_fixtures.json:p622_carry_retained_direct_product_0045: ACCEPT\nPASS carry_p011_direct_product_fixtures.json:p622_carry_retained_direct_product_0046: ACCEPT\nPASS carry_p011_direct_product_fixtures.json:p622_carry_retained_direct_product_0047: ACCEPT\nsummary: accepted=47 rejected=0 failures=0\n"
+      },
+      "problem_id": "problem_622",
+      "report_arg": "p622_report",
+      "report_path": "problem_622_carry_retained_nonlinear_singleton_factor_certificate_bridge/workstreams/P622-W01-carry-retained-nonlinear-singleton-factor-certificate-bridge/report.json",
+      "report_status": "complete",
+      "retained_payload_evidence_field_names": [
+        "p529_partition_row_id",
+        "source_p456_row_id",
+        "window_pattern"
+      ],
+      "retained_payload_evidence_present": true,
+      "schema_version": "p622_carry_p011_bridge_report_v1",
+      "search_counter_names": [
+        "carry_search_count",
+        "factor_search_count",
+        "hidden_bit_search_count",
+        "remote_or_gpu_execution_count"
+      ],
+      "search_counter_total": 0,
+      "search_counters": {
+        "carry_search_count": 0,
+        "factor_search_count": 0,
+        "hidden_bit_search_count": 0,
+        "remote_or_gpu_execution_count": 0
+      },
+      "unsupported_factor_claims": 0,
+      "unsupported_factor_counter_names": [
+        "unsupported_factor_claims"
+      ]
+    },
+    {
+      "absent_counter_names": [
+        "broad_factor_search_runs",
+        "broad_residue_search_count",
+        "carry_search_count",
+        "cfrac_relation_generation_count",
+        "coppersmith_execution_count",
+        "coppersmith_execution_runs",
+        "coppersmith_reduction_runs",
+        "dependency_discovery_count",
+        "dependency_solving_count",
+        "fermat_scan_count",
+        "gnfs_execution_count",
+        "gnfs_execution_runs",
+        "hidden_bit_search_count",
+        "invented_counter_count",
+        "invented_exact_root_count",
+        "invented_factor_pair_count",
+        "invented_field_acceptances",
+        "invented_gap_count",
+        "invented_identity_acceptances",
+        "invented_identity_count",
+        "invented_join_key_count",
+        "invented_lift_payload_count",
+        "invented_midpoint_count",
+        "invented_payload_count",
+        "invented_payload_field_count",
+        "invented_product_check_count",
+        "invented_relation_identity",
+        "invented_row_identity_acceptances",
+        "lattice_reduction_execution_count",
+        "lattice_reduction_runs",
+        "modular_sqrt_search_runs",
+        "multiplier_search_count",
+        "new_square_gap_search_count",
+        "relation_generation_count"
+      ],
+      "accepted_p011_validator_case_count": 88,
+      "blocker_reasons": [],
+      "blocker_verdict": "pass",
+      "configured_retained_payload_evidence_field_names": [
+        "source_problem",
+        "source_row_id",
+        "leakage_kind"
+      ],
+      "emitted_bridge_or_fixture_row_count": 88,
+      "family_id": "P623",
+      "family_label": "phi_lambda_reciprocal",
+      "fixture_arg": "p623_fixtures",
+      "fixture_case_count": 88,
+      "fixture_family_output_field_names": [
+        "cases[].certificate",
+        "cases[].certificate.N",
+        "cases[].certificate.d",
+        "cases[].certificate.e",
+        "cases[].certificate.format",
+        "cases[].certificate.product_equality",
+        "cases[].certificate.strict_bounds",
+        "cases[].certificate.variant",
+        "cases[].expected",
+        "cases[].name",
+        "cases[].source",
+        "fixture_set",
+        "problem_id",
+        "schema_version",
+        "work_order_id"
+      ],
+      "fixture_json_path": "problem_623_phi_lambda_retained_exact_leakage_factor_certificate_bridge/workstreams/P623-W01-phi-lambda-retained-exact-leakage-factor-certificate-bridge/phi_lambda_p011_direct_product_fixtures.json",
+      "fixture_variants": [
+        "direct_product"
+      ],
+      "invalid_fixture_output_count": 0,
+      "invented_counter_count": 0,
+      "invented_or_inferred_counter_names": [
+        "field_inferred_count",
+        "invented_cofactor_count",
+        "invented_leakage_count",
+        "invented_row_identity_count"
+      ],
+      "invented_or_inferred_counters": {
+        "field_inferred_count": 0,
+        "invented_cofactor_count": 0,
+        "invented_leakage_count": 0,
+        "invented_row_identity_count": 0
+      },
+      "p011_compatible_fixture_output": true,
+      "p011_fixture_family_count": 1,
+      "p011_validator": {
+        "accepted": 88,
+        "command": "/usr/bin/python3 problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/validate_certificates.py problem_623_phi_lambda_retained_exact_leakage_factor_certificate_bridge/workstreams/P623-W01-phi-lambda-retained-exact-leakage-factor-certificate-bridge/phi_lambda_p011_direct_product_fixtures.json",
+        "failures": 0,
+        "rejected": 0,
+        "returncode": 0,
+        "stderr": "",
+        "stdout": "PASS phi_lambda_p011_direct_product_fixtures.json:p623_p552_retained_phi_lambda_direct_product_0000: ACCEPT\nPASS phi_lambda_p011_direct_product_fixtures.json:p623_p552_retained_phi_lambda_direct_product_0001: ACCEPT\nPASS phi_lambda_p011_direct_product_fixtures.json:p623_p552_retained_phi_lambda_direct_product_0002: ACCEPT\nPASS phi_lambda_p011_direct_product_fixtures.json:p623_p552_retained_phi_lambda_direct_product_0003: ACCEPT\nPASS phi_lambda_p011_direct_product_fixtures.json:p623_p552_retained_phi_lambda_direct_product_0004: ACCEPT\nPASS phi_lambda_p011_direct_product_fixtures.json:p623_p552_retained_phi_lambda_direct_product_0005: ACCEPT\nPASS phi_lambda_p011_direct_product_fixtures.json:p623_p552_retained_phi_lambda_direct_product_0006: ACCEPT\nPASS phi_lambda_p011_direct_product_fixtures.json:p623_p552_retained_phi_lambda_direct_product_0007: ACCEPT\nPASS phi_lambda_p011_direct_product_fixtures.json:p623_p552_retained_phi_lambda_direct_product_0008: ACCEPT\nPASS phi_lambda_p011_direct_product_fixtures.json:p623_p552_retained_phi_lambda_direct_product_0009: ACCEPT\nPASS phi_lambda_p011_direct_product_fixtures.json:p623_p552_retained_phi_lambda_direct_product_0010: ACCEPT\nPASS phi_lambda_p011_direct_product_fixtures.json:p623_p552_retained_phi_lambda_direct_product_0011: ACCEPT\nPASS phi_lambda_p011_direct_product_fixtures.json:p623_p552_retained_phi_lambda_direct_product_0012: ACCEPT\nPASS phi_lambda_p011_direct_product_fixtures.json:p623_p552_retained_phi_lambda_direct_product_0013: ACCEPT\nPASS phi_lambda_p011_direct_product_fixtures.json:p623_p552_retained_phi_lambda_direct_product_0014: ACCEPT\nPASS phi_lambda_p011_direct_product_fixtures.json:p623_p552_retained_phi_lambda_direct_product_0015: ACCEPT\nPASS phi_lambda_p011_direct_product_fixtures.json:p623_p533_retained_lambda_cofactor_direct_product_0000: ACCEPT\nPASS phi_lambda_p011_direct_product_fixtures.json:p623_p533_retained_lambda_cofactor_direct_product_0001: ACCEPT\nPASS phi_lambda_p011_direct_product_fixtures.json:p623_p533_retained_lambda_cofactor_direct_product_0002: ACCEPT\nPASS phi_lambda_p011_direct_product_fixtures.json:p623_p533_retained_lambda_cofactor_direct_product_0003: ACCEPT\nPASS phi_lambda_p011_direct_product_fixtures.json:p623_p533_retained_lambda_cofactor_direct_product_0004: ACCEPT\nPASS phi_lambda_p011_direct_product_fixtures.json:p623_p533_retained_lambda_cofactor_direct_product_0005: ACCEPT\nPASS phi_lambda_p011_direct_product_fixtures.json:p623_p533_retained_lambda_cofactor_direct_product_0006: ACCEPT\nPASS phi_lambda_p011_direct_product_fixtures.json:p623_p533_retained_lambda_cofactor_direct_product_0007: ACCEPT\nPASS phi_lambda_p011_direct_product_fixtures.json:p623_p533_retained_lambda_cofactor_direct_product_0008: ACCEPT\nPASS phi_lambda_p011_direct_product_fixtures.json:p623_p533_retained_lambda_cofactor_direct_product_0009: ACCEPT\nPASS phi_lambda_p011_direct_product_fixtures.json:p623_p533_retained_lambda_cofactor_direct_product_0010: ACCEPT\nPASS phi_lambda_p011_direct_product_fixtures.json:p623_p533_retained_lambda_cofactor_direct_product_0011: ACCEPT\nPASS phi_lambda_p011_direct_product_fixtures.json:p623_p533_retained_lambda_cofactor_direct_product_0012: ACCEPT\nPASS phi_lambda_p011_direct_product_fixtures.json:p623_p533_retained_lambda_cofactor_direct_product_0013: ACCEPT\nPASS phi_lambda_p011_direct_product_fixtures.json:p623_p533_retained_lambda_cofactor_direct_product_0014: ACCEPT\nPASS phi_lambda_p011_direct_product_fixtures.json:p623_p533_retained_lambda_cofactor_direct_product_0015: ACCEPT\nPASS phi_lambda_p011_direct_product_fixtures.json:p623_p533_retained_lambda_cofactor_direct_product_0016: ACCEPT\nPASS phi_lambda_p011_direct_product_fixtures.json:p623_p533_retained_lambda_cofactor_direct_product_0017: ACCEPT\nPASS phi_lambda_p011_direct_product_fixtures.json:p623_p533_retained_lambda_cofactor_direct_product_0018: ACCEPT\nPASS phi_lambda_p011_direct_product_fixtures.json:p623_p533_retained_lambda_cofactor_direct_product_0019: ACCEPT\nPASS phi_lambda_p011_direct_product_fixtures.json:p623_p533_retained_lambda_cofactor_direct_product_0020: ACCEPT\nPASS phi_lambda_p011_direct_product_fixtures.json:p623_p533_retained_lambda_cofactor_direct_product_0021: ACCEPT\nPASS phi_lambda_p011_direct_product_fixtures.json:p623_p533_retained_lambda_cofactor_direct_product_0022: ACCEPT\nPASS phi_lambda_p011_direct_product_fixtures.json:p623_p533_retained_lambda_cofactor_direct_product_0023: ACCEPT\nPASS phi_lambda_p011_direct_product_fixtures.json:p623_p533_retained_lambda_cofactor_direct_product_0024: ACCEPT\nPASS phi_lambda_p011_direct_product_fixtures.json:p623_p533_retained_lambda_cofactor_direct_product_0025: ACCEPT\nPASS phi_lambda_p011_direct_product_fixtures.json:p623_p533_retained_lambda_cofactor_direct_product_0026: ACCEPT\nPASS phi_lambda_p011_direct_product_fixtures.json:p623_p533_retained_lambda_cofactor_direct_product_0027: ACCEPT\nPASS phi_lambda_p011_direct_product_fixtures.json:p623_p533_retained_lambda_cofactor_direct_product_0028: ACCEPT\nPASS phi_lambda_p011_direct_product_fixtures.json:p623_p533_retained_lambda_cofactor_direct_product_0029: ACCEPT\nPASS phi_lambda_p011_direct_product_fixtures.json:p623_p533_retained_lambda_cofactor_direct_product_0030: ACCEPT\nPASS phi_lambda_p011_direct_product_fixtures.json:p623_p533_retained_lambda_cofactor_direct_product_0031: ACCEPT\nPASS phi_lambda_p011_direct_product_fixtures.json:p623_p533_retained_lambda_cofactor_direct_product_0032: ACCEPT\nPASS phi_lambda_p011_direct_product_fixtures.json:p623_p533_retained_lambda_cofactor_direct_product_0033: ACCEPT\nPASS phi_lambda_p011_direct_product_fixtures.json:p623_p533_retained_lambda_cofactor_direct_product_0034: ACCEPT\nPASS phi_lambda_p011_direct_product_fixtures.json:p623_p533_retained_lambda_cofactor_direct_product_0035: ACCEPT\nPASS phi_lambda_p011_direct_product_fixtures.json:p623_p533_retained_lambda_cofactor_direct_product_0036: ACCEPT\nPASS phi_lambda_p011_direct_product_fixtures.json:p623_p533_retained_lambda_cofactor_direct_product_0037: ACCEPT\nPASS phi_lambda_p011_direct_product_fixtures.json:p623_p533_retained_lambda_cofactor_direct_product_0038: ACCEPT\nPASS phi_lambda_p011_direct_product_fixtures.json:p623_p533_retained_lambda_cofactor_direct_product_0039: ACCEPT\nPASS phi_lambda_p011_direct_product_fixtures.json:p623_p533_retained_lambda_cofactor_direct_product_0040: ACCEPT\nPASS phi_lambda_p011_direct_product_fixtures.json:p623_p533_retained_lambda_cofactor_direct_product_0041: ACCEPT\nPASS phi_lambda_p011_direct_product_fixtures.json:p623_p533_retained_lambda_cofactor_direct_product_0042: ACCEPT\nPASS phi_lambda_p011_direct_product_fixtures.json:p623_p533_retained_lambda_cofactor_direct_product_0043: ACCEPT\nPASS phi_lambda_p011_direct_product_fixtures.json:p623_p533_retained_lambda_cofactor_direct_product_0044: ACCEPT\nPASS phi_lambda_p011_direct_product_fixtures.json:p623_p533_retained_lambda_cofactor_direct_product_0045: ACCEPT\nPASS phi_lambda_p011_direct_product_fixtures.json:p623_p533_retained_lambda_cofactor_direct_product_0046: ACCEPT\nPASS phi_lambda_p011_direct_product_fixtures.json:p623_p533_retained_lambda_cofactor_direct_product_0047: ACCEPT\nPASS phi_lambda_p011_direct_product_fixtures.json:p623_p533_retained_lambda_cofactor_direct_product_0048: ACCEPT\nPASS phi_lambda_p011_direct_product_fixtures.json:p623_p533_retained_lambda_cofactor_direct_product_0049: ACCEPT\nPASS phi_lambda_p011_direct_product_fixtures.json:p623_p533_retained_lambda_cofactor_direct_product_0050: ACCEPT\nPASS phi_lambda_p011_direct_product_fixtures.json:p623_p533_retained_lambda_cofactor_direct_product_0051: ACCEPT\nPASS phi_lambda_p011_direct_product_fixtures.json:p623_p533_retained_lambda_cofactor_direct_product_0052: ACCEPT\nPASS phi_lambda_p011_direct_product_fixtures.json:p623_p533_retained_lambda_cofactor_direct_product_0053: ACCEPT\nPASS phi_lambda_p011_direct_product_fixtures.json:p623_p533_retained_lambda_cofactor_direct_product_0054: ACCEPT\nPASS phi_lambda_p011_direct_product_fixtures.json:p623_p533_retained_lambda_cofactor_direct_product_0055: ACCEPT\nPASS phi_lambda_p011_direct_product_fixtures.json:p623_p533_retained_lambda_cofactor_direct_product_0056: ACCEPT\nPASS phi_lambda_p011_direct_product_fixtures.json:p623_p533_retained_lambda_cofactor_direct_product_0057: ACCEPT\nPASS phi_lambda_p011_direct_product_fixtures.json:p623_p533_retained_lambda_cofactor_direct_product_0058: ACCEPT\nPASS phi_lambda_p011_direct_product_fixtures.json:p623_p533_retained_lambda_cofactor_direct_product_0059: ACCEPT\nPASS phi_lambda_p011_direct_product_fixtures.json:p623_p533_retained_lambda_cofactor_direct_product_0060: ACCEPT\nPASS phi_lambda_p011_direct_product_fixtures.json:p623_p533_retained_lambda_cofactor_direct_product_0061: ACCEPT\nPASS phi_lambda_p011_direct_product_fixtures.json:p623_p533_retained_lambda_cofactor_direct_product_0062: ACCEPT\nPASS phi_lambda_p011_direct_product_fixtures.json:p623_p533_retained_lambda_cofactor_direct_product_0063: ACCEPT\nPASS phi_lambda_p011_direct_product_fixtures.json:p623_p533_retained_lambda_cofactor_direct_product_0064: ACCEPT\nPASS phi_lambda_p011_direct_product_fixtures.json:p623_p533_retained_lambda_cofactor_direct_product_0065: ACCEPT\nPASS phi_lambda_p011_direct_product_fixtures.json:p623_p533_retained_lambda_cofactor_direct_product_0066: ACCEPT\nPASS phi_lambda_p011_direct_product_fixtures.json:p623_p533_retained_lambda_cofactor_direct_product_0067: ACCEPT\nPASS phi_lambda_p011_direct_product_fixtures.json:p623_p533_retained_lambda_cofactor_direct_product_0068: ACCEPT\nPASS phi_lambda_p011_direct_product_fixtures.json:p623_p533_retained_lambda_cofactor_direct_product_0069: ACCEPT\nPASS phi_lambda_p011_direct_product_fixtures.json:p623_p533_retained_lambda_cofactor_direct_product_0070: ACCEPT\nPASS phi_lambda_p011_direct_product_fixtures.json:p623_p533_retained_lambda_cofactor_direct_product_0071: ACCEPT\nsummary: accepted=88 rejected=0 failures=0\n"
+      },
+      "problem_id": "problem_623",
+      "report_arg": "p623_report",
+      "report_path": "problem_623_phi_lambda_retained_exact_leakage_factor_certificate_bridge/workstreams/P623-W01-phi-lambda-retained-exact-leakage-factor-certificate-bridge/report.json",
+      "report_status": "passed",
+      "retained_payload_evidence_field_names": [
+        "source_problem",
+        "source_row_id",
+        "leakage_kind"
+      ],
+      "retained_payload_evidence_present": true,
+      "schema_version": "p623_phi_lambda_p011_bridge_v1",
+      "search_counter_names": [
+        "divisor_search_count",
+        "factor_search_count",
+        "leakage_search_count",
+        "remote_or_gpu_execution_count"
+      ],
+      "search_counter_total": 0,
+      "search_counters": {
+        "divisor_search_count": 0,
+        "factor_search_count": 0,
+        "leakage_search_count": 0,
+        "remote_or_gpu_execution_count": 0
+      },
+      "unsupported_factor_claims": 0,
+      "unsupported_factor_counter_names": [
+        "unsupported_factor_claims"
+      ]
+    }
+  ],
+  "outputs": {
+    "lean_file": "problem_642_retained_bridge_manifest_soundness_theorem/workstreams/P642-W01-retained-bridge-manifest-soundness-theorem/RetainedBridgeManifestSoundness.lean",
+    "report_json": "problem_642_retained_bridge_manifest_soundness_theorem/workstreams/P642-W01-retained-bridge-manifest-soundness-theorem/report.json",
+    "retained_bridge_manifest_rows_csv": "problem_642_retained_bridge_manifest_soundness_theorem/workstreams/P642-W01-retained-bridge-manifest-soundness-theorem/retained_bridge_manifest_rows.csv"
+  },
+  "problem_id": "problem_642",
+  "schema_version": "p642_retained_bridge_manifest_soundness_v1",
+  "soundness_predicate": {
+    "defined_before_totals": true,
+    "optional_counter_absence_policy": "record absent_counter_names without inventing values",
+    "required_counter_absence_policy": "blocker_row",
+    "required_fields": [
+      "report_status",
+      "fixture output path",
+      "retained-payload evidence",
+      "invalid-fixture counter",
+      "factor-search counter",
+      "unsupported-factor counter"
+    ],
+    "row_satisfies_p642_if": [
+      "retained certificate payload source is present",
+      "P011-compatible direct-product or square-congruence fixture output is present",
+      "invalid fixture output count is zero",
+      "factor-search and factor-recovery counters are zero",
+      "Coppersmith/lattice/GNFS/search execution counters are zero",
+      "unsupported factor claims are zero",
+      "invented-field or inferred-field acceptances are zero",
+      "no blocker row is recorded"
+    ]
+  },
+  "status": "pass",
+  "totals": {
+    "accepted_p011_validator_case_count": 571,
+    "blocker_row_count": 0,
+    "bridge_count": 8,
+    "fixture_case_count": 571,
+    "invalid_fixture_output_total": 0,
+    "invented_counter_count": 0,
+    "missing_fixture_count": 0,
+    "missing_report_count": 0,
+    "p011_fixture_family_count": 8,
+    "retained_payload_missing_count": 0,
+    "search_counter_total": 0,
+    "unsupported_factor_claims_total": 0
+  },
+  "work_order_id": "P642-W01-retained-bridge-manifest-soundness-theorem"
+}
