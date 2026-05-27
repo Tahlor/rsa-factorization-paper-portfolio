@@ -1,0 +1,32 @@
+{
+  "cases": [
+    {
+      "name": "accepted_nontrivial_gcd_transfer",
+      "k": 2,
+      "N": 15,
+      "x": 11,
+      "y": 1,
+      "expect": "accept",
+      "expect_nontrivial": true,
+      "selected_branch": "minus"
+    },
+    {
+      "name": "accepted_transfer_only_trivial_gcd_branches",
+      "k": 2,
+      "N": 15,
+      "x": 1,
+      "y": 1,
+      "expect": "accept",
+      "expect_nontrivial": false
+    },
+    {
+      "name": "rejected_invalid_kN_transfer",
+      "k": 2,
+      "N": 15,
+      "x": 4,
+      "y": 1,
+      "expect": "reject",
+      "expect_reason": "kN_congruence_failed"
+    }
+  ]
+}

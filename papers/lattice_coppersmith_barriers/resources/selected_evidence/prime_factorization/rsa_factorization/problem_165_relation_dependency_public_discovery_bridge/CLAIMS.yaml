@@ -1,0 +1,69 @@
+claims:
+  - id: P165-W01-C1
+    status: checked
+    kind: finite_replay
+    statement: >-
+      The P165 W01 replay covers exactly the named finite P142 and P144 source
+      reports, mapping all 61 P142 rows and all 67 P144 rows into the closed
+      P165 constructor vocabulary with zero missing source row ids, zero
+      invented provenance rows, zero inherited drift, and zero denied
+      constructors labelled as public-discovery allowed.
+    evidence:
+      - problem_165_relation_dependency_public_discovery_bridge/workstreams/P165-W01-public-discovery-relation-dependency-bridge/p165_public_discovery_bridge.py
+      - problem_165_relation_dependency_public_discovery_bridge/workstreams/P165-W01-public-discovery-relation-dependency-bridge/p165_public_discovery_bridge_report.json
+      - problem_165_relation_dependency_public_discovery_bridge/workstreams/P165-W01-public-discovery-relation-dependency-bridge/p165_public_discovery_bridge_summary.csv
+      - problem_165_relation_dependency_public_discovery_bridge/artifacts/manifest.json
+    verification:
+      - python3 problem_165_relation_dependency_public_discovery_bridge/workstreams/P165-W01-public-discovery-relation-dependency-bridge/p165_public_discovery_bridge.py --self-test
+      - python3 problem_165_relation_dependency_public_discovery_bridge/workstreams/P165-W01-public-discovery-relation-dependency-bridge/p165_public_discovery_bridge.py --self-test --update-manifest
+      - python3 -m json.tool problem_165_relation_dependency_public_discovery_bridge/workstreams/P165-W01-public-discovery-relation-dependency-bridge/p165_public_discovery_bridge_report.json >/dev/null
+    counts:
+      p142_rows: 61
+      p144_rows: 67
+      p165_rows: 128
+      p165_permissions:
+        allow_public_discovery_endpoint: 4
+        deny_public_discovery_endpoint: 124
+      p165_constructors:
+        aggregate_relation_only: 93
+        replay_fields_missing: 6
+        dependency_mask_supplied_only: 4
+        endpoint_without_dependency_replay: 13
+        factor_payload_present: 5
+        replayable_dependency_endpoint: 4
+        unsupported_discovered_relation_endpoint: 3
+        source_drift_or_unknown: 0
+    boundary: >-
+      Finite retained P142/P144 rows and named local predecessor artifacts only;
+      this is not relation discovery, dependency discovery, public-N factor
+      recovery, a solver benchmark, an asymptotic claim, or a practical RSA
+      break.
+  - id: P165-W01-C2
+    status: checked
+    kind: lean_theorem
+    statement: >-
+      The Std-only Lean bridge defines the finite P165 evidence constructors
+      and proves public-discovery denial lemmas for aggregate-only,
+      replay-fields-missing, supplied-mask-only, endpoint-without-replay,
+      factor-payload-present without replay, unsupported, and drift/unknown
+      constructors. It also proves that public-discovery permission requires
+      the replayable dependency endpoint constructor together with retained
+      replay evidence, accepted nontrivial endpoint payload evidence,
+      predecessor replayable-endpoint permission, and drift-free evidence.
+    theorem_names:
+      - P165PublicDiscovery.aggregateRelationOnly_denied
+      - P165PublicDiscovery.replayFieldsMissing_denied
+      - P165PublicDiscovery.dependencyMaskSuppliedOnly_denied
+      - P165PublicDiscovery.endpointWithoutDependencyReplay_denied
+      - P165PublicDiscovery.factorPayloadPresent_denied
+      - P165PublicDiscovery.unsupportedDiscoveredRelationEndpoint_denied
+      - P165PublicDiscovery.sourceDriftOrUnknown_denied
+      - P165PublicDiscovery.publicDiscoveryRequiresReplayableEndpointAcceptedPayload
+    evidence:
+      - problem_165_relation_dependency_public_discovery_bridge/workstreams/P165-W01-public-discovery-relation-dependency-bridge/public_discovery_permission_bridge.lean
+    verification:
+      - lean problem_165_relation_dependency_public_discovery_bridge/workstreams/P165-W01-public-discovery-relation-dependency-bridge/public_discovery_permission_bridge.lean
+      - rg -n "s[o]rry|adm[i]t|ax[i]om|uns[a]fe" problem_165_relation_dependency_public_discovery_bridge/workstreams/P165-W01-public-discovery-relation-dependency-bridge
+    boundary: >-
+      Constructor-level finite permission theorem only; it does not import
+      predecessor theorem files and does not prove a general factoring method.

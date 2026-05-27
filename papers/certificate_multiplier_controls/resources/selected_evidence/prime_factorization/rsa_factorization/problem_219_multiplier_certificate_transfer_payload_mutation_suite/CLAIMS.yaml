@@ -1,0 +1,47 @@
+claims:
+  - id: P219-W01-finite-p204-payload-source-mutation-denial
+    status: supported
+    evidence_kind: empirical_replay
+    evidence:
+      work_order_id: P219-W01-p204-payload-source-mutation-suite
+      report: problem_219_multiplier_certificate_transfer_payload_mutation_suite/workstreams/P219-W01-p204-payload-source-mutation-suite/p219_payload_source_mutation_report.json
+      mutation_table: problem_219_multiplier_certificate_transfer_payload_mutation_suite/workstreams/P219-W01-p204-payload-source-mutation-suite/p219_payload_source_mutation_table.csv
+      manifest: problem_219_multiplier_certificate_transfer_payload_mutation_suite/artifacts/manifest.json
+      p204_seed_report: problem_204_multiplier_certificate_transfer_source_union/workstreams/P204-W01-multiplier-certificate-source-union-lean-bridge/p204_endpoint_source_report.json
+      predecessors:
+        - problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/multiplier_payload_completeness_report.json
+        - problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/multiplier_fermat_source_policy_join_report.json
+        - problem_148_multiplier_payload_source_permission_barrier/workstreams/P148-W01-multiplier-payload-source-permission-linter/multiplier_payload_source_permission_report.json
+        - problem_175_multiplier_certificate_transfer_permission_kernel/workstreams/P175-W01-multiplier-certificate-transfer-permission-kernel/p175_permission_replay_report.json
+        - problem_188_multiplier_offset_payload_source_matrix/workstreams/P188-W01-multiplier-offset-payload-source-matrix/multiplier_offset_payload_source_matrix_report.json
+        - problem_204_multiplier_certificate_transfer_source_union/workstreams/P204-W01-multiplier-certificate-source-union-lean-bridge/p204_endpoint_source_bridge.lean
+    statement: >-
+      Over 160 deterministic payload/source mutations seeded from the 20
+      retained P204 endpoint/source rows, the replay denies transfer-only,
+      source-policy-only, missing-payload, erased-source, unsupported endpoint,
+      exact-square-without-certificate, and certificate-without-payload-or-square
+      variants. No mutation is promoted to endpoint permission, and no transfer-only
+      or source-policy-only mutation is accepted.
+    counts:
+      p204_seed_rows: 20
+      mutations: 160
+      mutation_families: 8
+      transfer_only_acceptances: 0
+      source_policy_only_acceptances: 0
+      exact_square_rows_without_payload_complete: 0
+      endpoint_promotion_count: 0
+      endpoint_promotions_without_exact_square_or_endpoint_certificate: 0
+      expected_actual_mismatches: 0
+      inherited_p204_silent_drops: 0
+      inherited_p204_endpoint_certificate_rows: 0
+      inherited_p204_endpoint_source_allowed_rows: 0
+      inherited_p204_denied_constructor_promotions: 0
+      inherited_p204_fail_closed_guard_violations: 0
+    boundary: >-
+      Finite deterministic mutation evidence over retained P204 rows and named
+      P105/P116/P148/P175/P188/P204 local artifacts only. No factor recovery,
+      public multiplier discovery, public near-square detector, small-root,
+      lattice, Coppersmith, or GNFS handoff, asymptotic speed-up, hidden leakage,
+      GPU or remote compute relevance, paid API use, private credentials,
+      bounties, leaderboards, routine parameter tuning, or practical RSA breakage
+      is claimed.

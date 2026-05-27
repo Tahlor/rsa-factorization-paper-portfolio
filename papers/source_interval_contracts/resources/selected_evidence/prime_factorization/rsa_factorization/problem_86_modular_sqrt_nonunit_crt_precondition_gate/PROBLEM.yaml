@@ -1,0 +1,53 @@
+problem:
+  id: problem_86
+  title: "Modular Sqrt Nonunit CRT Precondition Gate"
+  slug: modular_sqrt_nonunit_crt_precondition_gate
+  created_at: 2026-05-22T12:41:18Z
+  source_candidate: "candidate_modular_sqrt_nonunit_crt_precondition_gate_20260522T113946Z"
+  contribution_route: "unpublished_formalization"
+  source_type: "self_originated"
+  summary: |-
+    Make nonunit gcd preconditions explicit for modular-square-root CRT branch claims.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "lean_proof"
+  success_metric: |-
+    A replay table covers at least 40 small rows with zero classification mismatches, and Lean checks or precisely blocks one gcd-precondition lemma for the square-root CRT predicate.
+  baseline: |-
+    P075 modular sqrt CRT branch-product gate, P076 nonunit product-residue gcd precondition gate, P016 modular square-root lift gate, and P062 public-predicate ambiguity Lean gate.
+  selection_score: "8"
+  selection_rationale: |-
+    It blocks a specific overclaim at the boundary of CRT branch products and nonunit moduli.
+  first_artifact: |-
+    Create a finite replay table that separates coprime CRT square-root branch ambiguity from nonunit modulus rows where gcd(N,M)>1 is the direct baseline.
+  claim_boundary: |-
+    Claims are limited to supplied finite modular-square-root predicates and gcd precondition classification. No factor recovery beyond direct gcd detection, hidden leakage, Coppersmith applicability, or practical RSA break is claimed.
+  stop_condition: |-
+    Stop if all reusable rows are coprime-only, if P076 already covers the exact square-root predicate case, or if nonunit rows require invented examples with no source value.
+  paper_potential: |-
+    Publishable as a short precondition appendix for modular-square-root factoring barriers.
+  next_thread_to_tug: |-
+    Generate or select small CRT square-root rows with gcd(N,M)=1 and gcd(N,M)>1 cases, then emit reason codes for branch ambiguity versus direct gcd baseline.
+  right_problem_rationale: |-
+    Fits the frontier as a precise factorization-barrier candidate adjacent to modular-square-root lift mechanisms.
+  deprecation_check: |-
+    Deprecate before promotion if an active or closed problem already covers this exact gate, if the first artifact cannot remain CPU-local or Lean-checkable, or if the claim would require bounties, leaderboards, routine GNFS tuning, GPU/remote acceleration, paid APIs, private credentials, or a practical RSA-break assertion beyond the stated boundary.
+  source_motivation: |-
+    P075 proved a coprime CRT branch-product gate and P076 made gcd(N,M)=1 explicit for product residues. Square-root lift proposals need the same nonunit precondition before branch counts are treated as leakage.
+  data_and_compute_plan: |-
+    CPU generation of small modulus examples plus optional Lean gcd/CRT predicate skeleton; no remote compute, GPU work, paid APIs, private credentials, or GNFS/lattice tuning.
+  source_paths_or_urls:
+    - problem_75_modular_sqrt_crt_branch_product_gate/STATUS.md
+    - problem_75_modular_sqrt_crt_branch_product_gate/workstreams/P075-W01-crt-composed-branch-product-gate/crt_composed_branch_product_replay.json
+    - problem_75_modular_sqrt_crt_branch_product_gate/workstreams/P075-W02-crt-public-predicate-product-lemma/crt_public_predicate_product_lemma.lean
+    - problem_76_nonunit_product_residue_gcd_precondition_gate/STATUS.md
+    - problem_16_modular_square_root_lift_gate/STATUS.md
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: "2026-05-22T12:53:24Z"
+  closed_by: "problem_86_manager"
+  close_reason: "success metric met; modular-square-root nonunit gcd precondition gate complete"
+  close_decision_basis: |-
+    P086-W01 produced the intended predicate-specific CPU/Lean gate. The deterministic replay generated 44 toy RSA-style semiprime rows, including 24 coprime CRT square-root branch-ambiguity rows and 20 nonunit direct-gcd baseline rows, with zero classification mismatches and passing self-tests. Coprime rows verify component public-predicate witnesses and distinct CRT product branches under gcd(N, M1*M2) = 1; nonunit rows verify d = gcd(N, M), 1 < d, d | N, and d | M. The standalone Std-only Lean file checks P086W01.sqrt_nonunit_precondition_common_divisor_of_one_lt and P086W01.sqrt_nonunit_precondition_nontrivial_divisor_of_one_lt_of_lt, with no proof-placeholder or unsafe-token matches. Manager verification on 2026-05-22T12:53:24Z re-ran the replay, Lean check, forbidden-token scan, JSON validation, and manifest SHA256 verification successfully. No narrow successor remains without restating the same precondition gate or widening into unsupported square-root leakage, factor recovery beyond direct gcd, hidden leakage, asymptotic speedup, Coppersmith/lattice/GNFS relevance, GPU, remote-compute, paid-API, private-credential, or practical RSA-break scope.

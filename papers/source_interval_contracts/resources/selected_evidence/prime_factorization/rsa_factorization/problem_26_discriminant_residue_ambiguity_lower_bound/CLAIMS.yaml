@@ -1,0 +1,50 @@
+claims:
+- id: P026-C01-residue16-candidate-ambiguity
+  status: verified_cpu_artifact
+  statement: >-
+    In the selected P015 residue family with explicit side information
+    D mod 16 = r, each recorded balanced-semiprime candidate-discriminant
+    interval [L,H] contains at least two natural-number candidate D values
+    satisfying the same residue predicate; therefore the residue predicate
+    leaves a non-singleton candidate-discriminant set for those named
+    intervals.
+  evidence:
+  - problem_26_discriminant_residue_ambiguity_lower_bound/workstreams/P026-W01-residue-ambiguity-family/extract_residue_ambiguity_family.py
+  - problem_26_discriminant_residue_ambiguity_lower_bound/workstreams/P026-W01-residue-ambiguity-family/residue_ambiguity_witnesses.json
+  - problem_26_discriminant_residue_ambiguity_lower_bound/workstreams/P026-W01-residue-ambiguity-family/THEOREM_TARGET.md
+  - problem_26_discriminant_residue_ambiguity_lower_bound/workstreams/P026-W01-residue-ambiguity-family/RESULT.md
+  verification:
+    commands:
+    - python3 problem_26_discriminant_residue_ambiguity_lower_bound/workstreams/P026-W01-residue-ambiguity-family/extract_residue_ambiguity_family.py --self-test
+    - python3 problem_26_discriminant_residue_ambiguity_lower_bound/workstreams/P026-W01-residue-ambiguity-family/extract_residue_ambiguity_family.py --input problem_15_discriminant_residue_ambiguity_barrier/workstreams/P015-W01-discriminant-residue-catalogue/discriminant_residue_catalogue_results.json
+    selected_modulus: 16
+    selected_rows: 15
+    selected_bit_sizes: [32, 48, 64, 80, 96]
+    minimum_recomputed_congruence_count: 67104768
+  boundaries:
+  - Candidate D values are verified only as interval members satisfying D mod 16 = r.
+  - No ordinary RSA leakage of D is claimed.
+  - No factorization method, Coppersmith applicability, GNFS relevance, GPU result, or remote-compute result is claimed.
+  - Multiple valid factor-pair discriminants are not claimed because square, parity, and multiplication conditions were not verified for the candidate examples.
+- id: P026-C02-lean-witness-nonsingleton
+  status: verified_lean_artifact
+  statement: >-
+    For natural numbers L, H, M, r, d1, and d2, if d1 and d2 are distinct,
+    both lie in the closed interval [L,H], and both satisfy the same explicit
+    residue predicate d % M = r, then the predicate-level residue candidate set
+    for [L,H], M, and r is non-singleton.
+  evidence:
+  - problem_26_discriminant_residue_ambiguity_lower_bound/workstreams/P026-W02-residue-candidate-lean-formalization/residue_candidate_certificate.lean
+  - problem_26_discriminant_residue_ambiguity_lower_bound/workstreams/P026-W02-residue-candidate-lean-formalization/RESULT.md
+  verification:
+    commands:
+    - lean problem_26_discriminant_residue_ambiguity_lower_bound/workstreams/P026-W02-residue-candidate-lean-formalization/residue_candidate_certificate.lean
+    - rg -n "sorry|admit|axiom|unsafe" problem_26_discriminant_residue_ambiguity_lower_bound/workstreams/P026-W02-residue-candidate-lean-formalization
+    checked_theorems:
+    - residueCandidates_nonSingleton_of_two_witnesses
+    - p026_w01_compact_row_nonSingleton
+  boundaries:
+  - The Lean certificate formalizes the witness-form natural-number implication only.
+  - The finite P015-family instantiation remains supported by the W01 CPU artifact, not by Lean parsing of the witness JSON.
+  - No ordinary RSA leakage of D is claimed.
+  - No factorization method, factor-pair ambiguity, asymptotic speed-up, Coppersmith applicability, GNFS relevance, GPU result, or remote-compute result is claimed.

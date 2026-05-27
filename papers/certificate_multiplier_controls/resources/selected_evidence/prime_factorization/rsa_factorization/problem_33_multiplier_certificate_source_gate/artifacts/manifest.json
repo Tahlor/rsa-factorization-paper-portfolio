@@ -1,0 +1,146 @@
+{
+  "artifacts": [
+    {
+      "command": "python3 -m json.tool problem_33_multiplier_certificate_source_gate/workstreams/P033-W01-source-precondition-gate/fixtures.json >/dev/null",
+      "kind": "cpu_fixture_data",
+      "parameters": {
+        "case_count": 12,
+        "seed_source": "P028 W01/W02 fixtures plus local isolated mutations"
+      },
+      "path": "problem_33_multiplier_certificate_source_gate/workstreams/P033-W01-source-precondition-gate/fixtures.json",
+      "sha256": "d0fca48c4318d6f9e1e39b9f8a56306012df737135089813db94064f0fd2193a"
+    },
+    {
+      "command": "python3 problem_33_multiplier_certificate_source_gate/workstreams/P033-W01-source-precondition-gate/validate_source_gate.py --self-test",
+      "kind": "cpu_validator",
+      "parameters": {
+        "mismatch_count": 0,
+        "required_minimum_cases": 12
+      },
+      "path": "problem_33_multiplier_certificate_source_gate/workstreams/P033-W01-source-precondition-gate/validate_source_gate.py",
+      "sha256": "99539e0cb3f0e6aea03b824fdc55b199209f425af286d160914fb5486eed963a"
+    },
+    {
+      "command": "python3 problem_33_multiplier_certificate_source_gate/workstreams/P033-W01-source-precondition-gate/validate_source_gate.py --emit-preconditions",
+      "kind": "lean_ready_precondition_metadata",
+      "parameters": {
+        "accepted_rows": 5,
+        "theorem_target": "squareCongruenceMulLeftTransfer"
+      },
+      "path": "problem_33_multiplier_certificate_source_gate/workstreams/P033-W01-source-precondition-gate/lean_preconditions.json",
+      "sha256": "799eb9a52050f6090de8903266eb65f164e56527d976b8b626d81101f1991bf0"
+    },
+    {
+      "command": "sed -n '1,220p' problem_33_multiplier_certificate_source_gate/workstreams/P033-W01-source-precondition-gate/RESULT.md",
+      "kind": "structured_worker_result",
+      "parameters": {
+        "work_order": "P033-W01-source-precondition-gate"
+      },
+      "path": "problem_33_multiplier_certificate_source_gate/workstreams/P033-W01-source-precondition-gate/RESULT.md",
+      "sha256": "0702faca1ca090d4effbfd4505c6c1fb6245b6c1a9f19a63df601fe85cc011b8"
+    },
+    {
+      "command": "sed -n '1,220p' problem_33_multiplier_certificate_source_gate/CLAIMS.yaml",
+      "kind": "claim_ledger_update",
+      "parameters": {
+        "claims": [
+          "P033-C01",
+          "P033-C02"
+        ]
+      },
+      "path": "problem_33_multiplier_certificate_source_gate/CLAIMS.yaml",
+      "sha256": "fdf60c002da5d682a4abd611c83ca8f03a8252eb33442c58193bd1db52fef3fb"
+    },
+    {
+      "command": "sed -n '1,220p' problem_33_multiplier_certificate_source_gate/STATUS.md",
+      "kind": "durable_status_update",
+      "parameters": {
+        "latest_work_order_status": "complete",
+        "lifecycle": "closed"
+      },
+      "path": "problem_33_multiplier_certificate_source_gate/STATUS.md",
+      "sha256": "4ae2d16a3fdca00809c910e5d828420dfe0c0214bfb18c0c23d172db6e131e9b"
+    },
+    {
+      "command": "sed -n '1,220p' problem_33_multiplier_certificate_source_gate/HANDOFF.md",
+      "kind": "durable_handoff_update",
+      "parameters": {
+        "next_reader": "scheduler",
+        "lifecycle": "closed"
+      },
+      "path": "problem_33_multiplier_certificate_source_gate/HANDOFF.md",
+      "sha256": "1598ad4618227af71022e93399eb4986f33c873f913ee7d9707c6cdf3b438f56"
+    },
+    {
+      "command": "sed -n '1,220p' problem_33_multiplier_certificate_source_gate/PAPER_PLAN.md",
+      "kind": "paper_plan_update",
+      "parameters": {
+        "paper_effect": "finite verifier appendix claim evidenced",
+        "next_thread": "none_inside_p033"
+      },
+      "path": "problem_33_multiplier_certificate_source_gate/PAPER_PLAN.md",
+      "sha256": "5976a2d123a7de755d683f151aee7c09209da89b71c6cd7198fa8dd831229181"
+    },
+    {
+      "command": "sed -n '1,220p' problem_33_multiplier_certificate_source_gate/WORKING_PAPER.md",
+      "kind": "working_paper_update",
+      "parameters": {
+        "section": "Appendix Draft: Multiplier Certificate Source Gate"
+      },
+      "path": "problem_33_multiplier_certificate_source_gate/WORKING_PAPER.md",
+      "sha256": "0c49eedb24a41fcb816cde5e8274633050331609fa3114256d98ea664872ed5e"
+    },
+    {
+      "command": "sed -n '1,240p' problem_33_multiplier_certificate_source_gate/work_orders/P033-W01-source-precondition-gate.yaml",
+      "kind": "work_order_status_update",
+      "parameters": {
+        "status": "complete"
+      },
+      "path": "problem_33_multiplier_certificate_source_gate/work_orders/P033-W01-source-precondition-gate.yaml",
+      "sha256": "f04fe2ef8a881e5008e7ce6af91f670e777d4befac8660eab13e9bddd6d1f609"
+    },
+    {
+      "command": "sed -n '1,120p' problem_33_multiplier_certificate_source_gate/PROBLEM.yaml",
+      "kind": "problem_lifecycle_update",
+      "parameters": {
+        "lifecycle": "closed",
+        "closed_at": "2026-05-22T06:04:32Z",
+        "close_reason": "success metric met; supplied multiplier certificate source gate route complete"
+      },
+      "path": "problem_33_multiplier_certificate_source_gate/PROBLEM.yaml",
+      "sha256": "0e75817a8c5d025ef98fdf1862ea9bd359019c454b745ed9edfaf52448264624"
+    },
+    {
+      "command": "sed -n '1,160p' problem_33_multiplier_certificate_source_gate/BACKLOG.md",
+      "kind": "backlog_closure_update",
+      "parameters": {
+        "active_items_remaining": 0
+      },
+      "path": "problem_33_multiplier_certificate_source_gate/BACKLOG.md",
+      "sha256": "1801f8650a0b5fc2775a8a573351e0a5b847e8bc56e0367c173e0abf3840eaaf"
+    },
+    {
+      "command": "sed -n '1,200p' problem_33_multiplier_certificate_source_gate/DEAD_END_LEDGER.md",
+      "kind": "closure_decision_note",
+      "parameters": {
+        "dead_end": false,
+        "closure_basis": "W01 success metric met"
+      },
+      "path": "problem_33_multiplier_certificate_source_gate/DEAD_END_LEDGER.md",
+      "sha256": "83c8c93a03777991415873d23196488b8066d8d1f40dc81e74ae5f0c01c3faf3"
+    },
+    {
+      "command": "sed -n '1,240p' problem_33_multiplier_certificate_source_gate/manager_reviews/20260522T060432Z_manager_closure.md",
+      "kind": "manager_closure_review",
+      "parameters": {
+        "status": "closed",
+        "new_work_order_created": false
+      },
+      "path": "problem_33_multiplier_certificate_source_gate/manager_reviews/20260522T060432Z_manager_closure.md",
+      "sha256": "871925ca453ff519fb8ef57f161900b38e8787664a63b9b4195ee26a9596aeff"
+    }
+  ],
+  "created_at": "2026-05-22T05:53:30Z",
+  "updated_at": "2026-05-22T06:04:32Z",
+  "problem": "problem_33"
+}

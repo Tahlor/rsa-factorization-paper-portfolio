@@ -1,0 +1,37 @@
+claims:
+  - id: P618-C1
+    status: supported
+    statement: >-
+      The P618-W01 bridge emits exactly 288 retained P465/P523 direct-GCD
+      product branches as P011 `direct_product` factor-certificate fixtures
+      using row-local `N`, `gcd_value`, `cofactor`, divisibility, product, and
+      strict-bound payloads only, and the generated Lean fixture file checks
+      against the P011 kernel.
+    evidence:
+      - problem_618_multiplier_retained_direct_gcd_proof_carrying_bridge/workstreams/P618-W01-multiplier-retained-direct-gcd-proof-carrying-bridge/multiplier_p011_direct_product_fixtures.json
+      - problem_618_multiplier_retained_direct_gcd_proof_carrying_bridge/workstreams/P618-W01-multiplier-retained-direct-gcd-proof-carrying-bridge/generated_multiplier_p011_fixtures.lean
+      - problem_618_multiplier_retained_direct_gcd_proof_carrying_bridge/workstreams/P618-W01-multiplier-retained-direct-gcd-proof-carrying-bridge/report.json
+    checked_by:
+      - lean problem_618_multiplier_retained_direct_gcd_proof_carrying_bridge/workstreams/P618-W01-multiplier-retained-direct-gcd-proof-carrying-bridge/generated_multiplier_p011_fixtures.lean
+      - python3 problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/validate_certificates.py problem_618_multiplier_retained_direct_gcd_proof_carrying_bridge/workstreams/P618-W01-multiplier-retained-direct-gcd-proof-carrying-bridge/multiplier_p011_direct_product_fixtures.json
+    claim_boundary: >-
+      Supplied toy multiplier direct-product certificate verification through
+      P011 only; no public multiplier discovery, multiplier search, factor
+      search, public unknown-N recovery, Coppersmith/lattice/GNFS work, or
+      practical RSA-break claim.
+  - id: P618-C2
+    status: supported
+    statement: >-
+      The P618-W01 report emits zero control fixtures and rejects the named
+      control classes before Lean emission: 36 P523 branch-summary controls,
+      19,440 P579 source-union import rows, 918 P535 cross-component swap rows,
+      and 288 P611 imported-payload/source-union matrix rows.
+    evidence:
+      - problem_618_multiplier_retained_direct_gcd_proof_carrying_bridge/workstreams/P618-W01-multiplier-retained-direct-gcd-proof-carrying-bridge/report.json
+    checked_by:
+      - python3 -m json.tool problem_618_multiplier_retained_direct_gcd_proof_carrying_bridge/workstreams/P618-W01-multiplier-retained-direct-gcd-proof-carrying-bridge/report.json
+    claim_boundary: >-
+      P523 branch summaries, P535 cross-component rows, P579 source-union rows,
+      and P611 imported-payload/source-union rows are rejection and
+      duplicate-boundary inputs only, not positive multiplier certificate
+      evidence sources.

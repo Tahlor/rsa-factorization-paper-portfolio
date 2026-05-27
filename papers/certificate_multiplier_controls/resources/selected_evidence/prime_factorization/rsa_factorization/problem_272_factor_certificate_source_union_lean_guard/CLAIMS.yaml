@@ -1,0 +1,82 @@
+claims:
+  - id: P272-W01-C1
+    status: checked
+    evidence_kind: mixed_finite_replay_and_formal_verification
+    artifact: problem_272_factor_certificate_source_union_lean_guard/workstreams/P272-W01-factor-certificate-source-union-lean-guard/p272_source_union_guard_report.json
+    statement: |-
+      The P272 W01 replay maps the named local P246/P262 factor-certificate
+      source-union evidence into the closed P272 constructor vocabulary over 42
+      P246 row-level mutation records and five P246 bucket-level schema records.
+      It reports zero silent drops, zero unmapped certificate labels, zero
+      invented source paths, zero invented endpoint payload fields, zero
+      invented row joins, zero unsupported endpoint promotions, zero
+      schema-supported denied records, and zero guard-verdict mismatches.
+    evidence:
+      - problem_272_factor_certificate_source_union_lean_guard/workstreams/P272-W01-factor-certificate-source-union-lean-guard/p272_source_union_guard_report.json
+      - problem_272_factor_certificate_source_union_lean_guard/workstreams/P272-W01-factor-certificate-source-union-lean-guard/p272_source_union_guard_table.csv
+      - problem_272_factor_certificate_source_union_lean_guard/workstreams/P272-W01-factor-certificate-source-union-lean-guard/p272_source_union_guard_replay.py
+      - problem_272_factor_certificate_source_union_lean_guard/artifacts/manifest.json
+    verification:
+      self_test: python3 problem_272_factor_certificate_source_union_lean_guard/workstreams/P272-W01-factor-certificate-source-union-lean-guard/p272_source_union_guard_replay.py --self-test
+      manifest_update_self_test: python3 problem_272_factor_certificate_source_union_lean_guard/workstreams/P272-W01-factor-certificate-source-union-lean-guard/p272_source_union_guard_replay.py --self-test --update-manifest
+      report_json_parse: python3 -m json.tool problem_272_factor_certificate_source_union_lean_guard/workstreams/P272-W01-factor-certificate-source-union-lean-guard/p272_source_union_guard_report.json >/dev/null
+      manifest_json_parse: python3 -m json.tool problem_272_factor_certificate_source_union_lean_guard/artifacts/manifest.json >/dev/null
+    exact_facts:
+      p246_row_level_records: 42
+      p246_bucket_level_records: 5
+      mapping_records: 47
+      guard_allowed_records: 4
+      guard_denied_records: 43
+      private_control_only_constructors: 6
+      public_discovery_without_payload_constructors: 3
+      payload_deleted_constructors: 3
+      invalid_certificate_mutation_constructors: 27
+      schema_denied_constructors: 4
+      unsupported_certificate_claim_constructors: 3
+      positive_local_control_constructors: 3
+      retained_endpoint_payload_constructors: 1
+    boundary: |-
+      Finite CPU-local replay over named local P216/P224/P232/P236/P246/P262
+      artifacts only. The result does not claim new factor discovery,
+      certificate generation, public-N factor recovery, relation generation,
+      Coppersmith/lattice/GNFS progress, asymptotic speed-up, GPU or remote
+      compute relevance, paid API use, private credentials, bounties,
+      leaderboards, or practical RSA breakage.
+  - id: P272-W01-C2
+    status: checked
+    evidence_kind: formal_verification
+    artifact: problem_272_factor_certificate_source_union_lean_guard/workstreams/P272-W01-factor-certificate-source-union-lean-guard/P272SourceUnionGuard.lean
+    statement: |-
+      The Std-only P272 Lean guard defines the closed source-union constructor
+      vocabulary and proves named theorem coverage denying
+      `private_control_only`, `public_discovery_without_payload`,
+      `payload_deleted`, `invalid_certificate_mutation`, `schema_denied`, and
+      `unsupported_certificate_claim` rows, plus positive theorem coverage for
+      `positive_local_control` and `retained_endpoint_payload` evidence.
+    evidence:
+      - problem_272_factor_certificate_source_union_lean_guard/workstreams/P272-W01-factor-certificate-source-union-lean-guard/P272SourceUnionGuard.lean
+      - problem_272_factor_certificate_source_union_lean_guard/workstreams/P272-W01-factor-certificate-source-union-lean-guard/p272_source_union_guard_report.json
+    verification:
+      lean: lean problem_272_factor_certificate_source_union_lean_guard/workstreams/P272-W01-factor-certificate-source-union-lean-guard/P272SourceUnionGuard.lean
+      proof_escape_scan: rg -n "s[o]rry|adm[i]t|ax[i]om|const[a]nt|uns[a]fe" problem_272_factor_certificate_source_union_lean_guard/workstreams/P272-W01-factor-certificate-source-union-lean-guard
+    theorem_names:
+      - private_control_only_rows_denied
+      - public_discovery_without_payload_rows_denied
+      - payload_deleted_rows_denied
+      - invalid_certificate_mutation_rows_denied
+      - schema_denied_rows_denied
+      - unsupported_certificate_claim_rows_denied
+      - positive_local_control_rows_supported
+      - retained_endpoint_payload_rows_supported
+      - private_control_constructor_denied
+      - public_discovery_without_payload_constructor_denied
+      - payload_deleted_constructor_denied
+      - invalid_certificate_mutation_constructor_denied
+      - schema_denied_constructor_denied
+      - unsupported_certificate_claim_constructor_denied
+      - positive_local_control_constructor_supported
+      - retained_endpoint_payload_constructor_supported
+    boundary: |-
+      Formal endpoint-guard theorem coverage only. The guard models finite
+      source-union evidence classes and does not prove any RSA factor recovery,
+      certificate discovery, relation generation, or asymptotic factoring claim.

@@ -1,0 +1,48 @@
+claims:
+  - id: P085-W01-zero-mismatch-joined-readiness-table
+    status: supported
+    statement: >-
+      The P085-W01 linter joins all 9 P024 source-audit rows into the 12-row
+      P057 support/direct-baseline table, joins all 7 P079 replay rows into
+      P057, and records zero P024/P079 join failures.
+    evidence:
+      - problem_85_coppersmith_template_support_readiness_gate/workstreams/P085-W01-coppersmith-template-readiness-linter/coppersmith_template_readiness_verdicts.json
+      - problem_85_coppersmith_template_support_readiness_gate/workstreams/P085-W01-coppersmith-template-readiness-linter/RESULT.md
+    scope: >-
+      Finite row-level join/accounting fact for the named P024/P057/P079 rows
+      only.
+    limitations: >-
+      Does not assert a lattice construction, Coppersmith recovery theorem, root
+      recovery, ordinary-RSA leakage, practical factorization, or any
+      row-general result beyond the named inputs.
+  - id: P085-W01-inherited-mismatch-counters-zero
+    status: supported
+    statement: >-
+      The P085-W01 linter verifies the inherited fail-closed counters required
+      for verdict emission: P057 p020_w01_mismatch_count is 0, P057
+      p027_w01_mismatch_count is 0, P057 selected_rows_missing_required_fields
+      is empty, and P079 metric_mismatch_count is 0.
+    evidence:
+      - problem_85_coppersmith_template_support_readiness_gate/workstreams/P085-W01-coppersmith-template-readiness-linter/coppersmith_template_readiness_verdicts.json
+      - problem_85_coppersmith_template_support_readiness_gate/artifacts/manifest.json
+    scope: >-
+      Checked input-artifact consistency gates before row verdict emission.
+    limitations: >-
+      Treats P079 Lean theorem names only as inherited coverage metadata and
+      does not perform a Lean proof check.
+  - id: P085-W01-finite-verdict-counts
+    status: supported
+    statement: >-
+      The generated verdict table classifies 12 P057 rows as 5
+      reject_public_rewrite, 2 reject_redundant_source, 2
+      reject_direct_baseline_dominated, and 3 control_declared_source_only,
+      with zero rows classified as ready_for_narrow_followup.
+    evidence:
+      - problem_85_coppersmith_template_support_readiness_gate/workstreams/P085-W01-coppersmith-template-readiness-linter/coppersmith_template_readiness_verdicts.json
+      - problem_85_coppersmith_template_support_readiness_gate/workstreams/P085-W01-coppersmith-template-readiness-linter/coppersmith_template_readiness_summary.csv
+    scope: >-
+      Finite readiness classification under the P085-W01 fixed verdict and
+      reason-code vocabulary.
+    limitations: >-
+      A rejection/control verdict is a readiness-gate classification only, not
+      a proof about all Coppersmith templates or RSA instances.

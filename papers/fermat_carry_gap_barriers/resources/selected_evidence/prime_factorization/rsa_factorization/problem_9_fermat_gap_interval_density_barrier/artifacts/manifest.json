@@ -1,0 +1,65 @@
+{
+  "artifacts": [
+    {
+      "path": "rsa_factorization/problem_9_fermat_gap_interval_density_barrier/workstreams/P009-W01-fermat-step-gap-lower-bound/fermat_step_gap_witnesses.py",
+      "kind": "witness_script",
+      "work_order_id": "P009-W01-fermat-step-gap-lower-bound",
+      "verification": "python3 rsa_factorization/problem_9_fermat_gap_interval_density_barrier/workstreams/P009-W01-fermat-step-gap-lower-bound/fermat_step_gap_witnesses.py --self-test --write-json"
+    },
+    {
+      "path": "rsa_factorization/problem_9_fermat_gap_interval_density_barrier/artifacts/fermat_step_gap_witnesses.json",
+      "kind": "witness_table",
+      "work_order_id": "P009-W01-fermat-step-gap-lower-bound",
+      "sample_bit_sizes": [40, 64, 96, 128, 160],
+      "rows": 5,
+      "verification": "python3 -m json.tool rsa_factorization/problem_9_fermat_gap_interval_density_barrier/artifacts/fermat_step_gap_witnesses.json >/dev/null"
+    },
+    {
+      "path": "rsa_factorization/problem_9_fermat_gap_interval_density_barrier/workstreams/P009-W01-fermat-step-gap-lower-bound/fermat_step_gap_certificate.lean",
+      "kind": "lean_certificate_and_skeleton",
+      "work_order_id": "P009-W01-fermat-step-gap-lower-bound",
+      "lean_checked": true,
+      "proved_theorems": [
+        "half_sum_of_explicit_gap",
+        "square_gap_identity",
+        "fermat_success_at_explicit_gap",
+        "scan_length_unfold"
+      ],
+      "skeleton_targets": [
+        "FermatFirstSuccessTarget"
+      ],
+      "verification": "lean rsa_factorization/problem_9_fermat_gap_interval_density_barrier/workstreams/P009-W01-fermat-step-gap-lower-bound/fermat_step_gap_certificate.lean"
+    },
+    {
+      "path": "rsa_factorization/problem_9_fermat_gap_interval_density_barrier/workstreams/P009-W01-fermat-step-gap-lower-bound/RESULT.md",
+      "kind": "worker_result",
+      "work_order_id": "P009-W01-fermat-step-gap-lower-bound"
+    },
+    {
+      "path": "rsa_factorization/problem_9_fermat_gap_interval_density_barrier/workstreams/P009-W02-first-success-ceil-witness-proof/fermat_first_success_reduction.lean",
+      "kind": "lean_reduction_certificate",
+      "work_order_id": "P009-W02-first-success-ceil-witness-proof",
+      "lean_checked": true,
+      "proved_theorems": [
+        "ceil_square_lower",
+        "ceil_square_previous_lt",
+        "half_sum_of_explicit_gap",
+        "square_gap_identity",
+        "fermat_success_at_explicit_gap",
+        "scan_length_unfold",
+        "no_earlier_square_from_gap_minimality",
+        "first_success_from_explicit_gap_minimality"
+      ],
+      "blocked_target": "first-success theorem from odd factors p <= q, N = p*q, A = (p + q) / 2, and IsCeilSqrtWitness s N without an extra factor-pair minimality assumption",
+      "verification": "lean rsa_factorization/problem_9_fermat_gap_interval_density_barrier/workstreams/P009-W02-first-success-ceil-witness-proof/fermat_first_success_reduction.lean"
+    },
+    {
+      "path": "rsa_factorization/problem_9_fermat_gap_interval_density_barrier/workstreams/P009-W02-first-success-ceil-witness-proof/RESULT.md",
+      "kind": "worker_result",
+      "work_order_id": "P009-W02-first-success-ceil-witness-proof"
+    }
+  ],
+  "created_at": "2026-05-21T18:03:51Z",
+  "problem": "problem_9",
+  "updated_at": "2026-05-21T18:20:00Z"
+}

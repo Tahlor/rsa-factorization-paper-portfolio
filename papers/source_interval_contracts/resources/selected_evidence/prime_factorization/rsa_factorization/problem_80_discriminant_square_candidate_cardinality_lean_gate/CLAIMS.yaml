@@ -1,0 +1,32 @@
+claims:
+  - id: P080-C01-lean-supplied-first-enumeration
+    status: supported
+    artifact: problem_80_discriminant_square_candidate_cardinality_lean_gate/workstreams/P080-W01-congruence-cardinality-lean-and-30-row-replay/CongruenceCandidateCount.lean
+    verification:
+      command: lean problem_80_discriminant_square_candidate_cardinality_lean_gate/workstreams/P080-W01-congruence-cardinality-lean-and-30-row-replay/CongruenceCandidateCount.lean
+      result: passed
+    statement: |-
+      For a supplied first representative `first` satisfying `lo <= first <= hi`
+      and `first % M = residue % M`, the checked P080 Lean file proves that
+      the explicit arithmetic-progression candidate list has length
+      `((hi - first) / M) + 1` and every generated value is inside the closed
+      interval and in the specified congruence class.
+    boundaries:
+      - Does not prove the full Finset filtered-interval cardinality theorem.
+      - Does not derive the first representative from the Python formula.
+      - Does not claim square-filtered discriminant cardinality.
+  - id: P080-C02-30-row-congruence-replay-zero-mismatch
+    status: supported
+    artifact: problem_80_discriminant_square_candidate_cardinality_lean_gate/workstreams/P080-W01-congruence-cardinality-lean-and-30-row-replay/p080_w01_replay_report.json
+    verification:
+      command: python3 problem_80_discriminant_square_candidate_cardinality_lean_gate/workstreams/P080-W01-congruence-cardinality-lean-and-30-row-replay/replay_congruence_counts.py --self-test
+      result: passed
+    statement: |-
+      Replaying all 15 stored P058 rows for `M = 105` and all 15 stored P058
+      rows for `M = 256` recomputes `induced_D_mod_M` and
+      `discriminant_candidate_count` with zero row mismatches and zero P064
+      grouped-summary mismatches.
+    boundaries:
+      - The replayed `discriminant_candidate_count` is a congruence candidate
+        count over `candidate_d_bounds`.
+      - The source fields do not establish a square-filtered count.

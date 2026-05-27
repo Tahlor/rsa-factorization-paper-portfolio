@@ -1,0 +1,32 @@
+claims:
+  - id: P741-C1
+    status: checked
+    statement: >-
+      Over the fixed local P722/P723/P730/P732 evidence, all 18,240,480
+      two-donor mixed source-plus-witness/payload package grafts are
+      non-admissible certificate evidence: 13,651,680 accepted-recipient tests
+      keep an accepted P732 recipient identity fixed while using pairwise
+      distinct accepted source and payload donors, and 4,588,800 denied-recipient
+      tests keep a P723 denied recipient identity fixed while using distinct
+      accepted source and payload donors. The aggregate has
+      donor_family_pair_count=1296, family_pair_exception_rows=0,
+      mixed_graft_admission_count=0,
+      p011_validator_acceptance_after_mixed_graft_count=0,
+      invented_source_or_payload_field_count=0, inferred_row_identity_count=0,
+      same_donor_full_package_rows_replayed=0,
+      single_component_swap_rows_replayed=0,
+      predecessor_rows_promoted_as_new_factor_evidence=0, all solver/search
+      counters at zero, and unsupported_factor_claims=0.
+    evidence:
+      - problem_741_p679_two_donor_mixed_package_graft_falsifier/workstreams/P741-W01-p679-two-donor-mixed-package-graft-falsifier/report.json
+      - problem_741_p679_two_donor_mixed_package_graft_falsifier/workstreams/P741-W01-p679-two-donor-mixed-package-graft-falsifier/two_donor_family_pair_rows.csv
+      - problem_741_p679_two_donor_mixed_package_graft_falsifier/workstreams/P741-W01-p679-two-donor-mixed-package-graft-falsifier/two_donor_exception_rows.csv
+      - problem_741_p679_two_donor_mixed_package_graft_falsifier/workstreams/P741-W01-p679-two-donor-mixed-package-graft-falsifier/P679TwoDonorMixedPackageGraft.lean
+      - problem_741_p679_two_donor_mixed_package_graft_falsifier/workstreams/P741-W01-p679-two-donor-mixed-package-graft-falsifier/RESULT.md
+    claim_boundary: >-
+      Finite two-donor mixed-package graft test over completed toy
+      RSA-semiprime P722, P723, P730, P732, and P735-P740 artifacts only; no
+      certificate discovery, factor search, witness construction, relation
+      generation, Coppersmith/lattice/GNFS execution, GPU/remote compute, paid
+      API, private credential, bounty, leaderboard, or practical RSA-break
+      claim.

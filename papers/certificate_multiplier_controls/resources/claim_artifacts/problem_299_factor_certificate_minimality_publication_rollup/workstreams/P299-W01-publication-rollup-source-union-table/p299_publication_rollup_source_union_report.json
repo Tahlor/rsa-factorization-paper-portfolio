@@ -1,0 +1,195 @@
+{
+  "claim_boundary": "Finite CPU-local rollup over the named P285/P272/P290 factor-certificate artifacts only; no new certificate generation, factor recovery from public N, hidden-source discovery, Coppersmith/lattice/GNFS progress, GPU or remote-compute relevance, paid API use, private credentials, bounties, leaderboards, or practical RSA breakage is claimed.",
+  "duplicate_or_supersession_assessment": {
+    "against_p290": "not a duplicate; P290 supplies source-union/dictionary coverage, but it does not carry P285 minimality classes or P285 publication_rollup_bucket counts in the joined row spine. P299 adds the bounded publication rollup table over the same local predecessor artifacts.",
+    "manager_recommendation": "continue as appendix/section material unless the manager decides this bounded rollup is sufficient to close P299"
+  },
+  "generated_at": "deterministic_no_runtime_timestamp",
+  "input_paths": {
+    "p272_lean": {
+      "path": "problem_272_factor_certificate_source_union_lean_guard/workstreams/P272-W01-factor-certificate-source-union-lean-guard/P272SourceUnionGuard.lean",
+      "sha256": "cbd4dbab7654aebdec34cf4ef62e68d995387aa7564a6b0c851dea86d0f7be8a"
+    },
+    "p272_report": {
+      "path": "problem_272_factor_certificate_source_union_lean_guard/workstreams/P272-W01-factor-certificate-source-union-lean-guard/p272_source_union_guard_report.json",
+      "sha256": "a2d7f4008a3892c03d4fbc2e3f58e0103429376ea26bb648302dcd119295a4ff"
+    },
+    "p272_table": {
+      "path": "problem_272_factor_certificate_source_union_lean_guard/workstreams/P272-W01-factor-certificate-source-union-lean-guard/p272_source_union_guard_table.csv",
+      "sha256": "b6b8e7a11ead24f13f57ff1ced5138698da439f24883fdff5bc6cf205b80c732"
+    },
+    "p285_report": {
+      "path": "problem_285_factor_certificate_mutation_guard_independent_minimality_table/workstreams/P285-W01-factor-certificate-minimality-table/p285_factor_certificate_minimality_report.json",
+      "sha256": "6c61f36467b978ec8562123566a4e917671d88637425802a606f8ee1829847c6"
+    },
+    "p285_table": {
+      "path": "problem_285_factor_certificate_mutation_guard_independent_minimality_table/workstreams/P285-W01-factor-certificate-minimality-table/p285_factor_certificate_minimality_table.csv",
+      "sha256": "aab2b6c0f19b19a247911c9dbcd772105bf14502585efcddc2dae45f24766507"
+    },
+    "p290_report": {
+      "path": "problem_290_factor_certificate_dictionary_source_union_coverage_audit/workstreams/P290-W01-source-union-coverage-matrix/p290_source_union_coverage_report.json",
+      "sha256": "b1dcd7d0a736f452c456a78a52a7996a80e452e0be307149ad21a4613ac8639a"
+    },
+    "p290_table": {
+      "path": "problem_290_factor_certificate_dictionary_source_union_coverage_audit/workstreams/P290-W01-source-union-coverage-matrix/p290_source_union_coverage_matrix.csv",
+      "sha256": "6456343541eee5586775a67395e66d05b55c42266fda13008f5cf54394941959"
+    }
+  },
+  "joined_counts": {
+    "p272_guard_verdict_counts_over_p285_spine": {
+      "allowed": 3,
+      "denied": 39
+    },
+    "p285_class_to_p290_coverage_counts": {
+      "payload_deleted_control|denied": 3,
+      "positive_control_retained_payload|allowed": 3,
+      "private_control_only|denied": 6,
+      "schema_invalid_or_malformed_control|denied": 27,
+      "unsupported_certificate_claim|denied": 3
+    },
+    "p285_publication_to_p272_guard_counts": {
+      "not_public_factor_evidence|denied": 39,
+      "public_certificate_payload|allowed": 3
+    },
+    "p290_accepted_denied_counts_over_p285_spine": {
+      "allowed": 3,
+      "denied": 39
+    },
+    "p290_coverage_reason_counts_over_p285_spine": {
+      "p272_actual_guard_verdict": 42
+    },
+    "source_path_checks": {
+      "p272_joined_path_references_checked": 546,
+      "p290_joined_path_references_checked": 546
+    },
+    "zero_drift_counters": {
+      "extra_p272_row_ids": 0,
+      "extra_p290_row_ids": 0,
+      "missing_p285_ids_in_p272": 0,
+      "missing_p285_ids_in_p290": 0,
+      "p272_invented_source_paths": 0,
+      "p272_p290_constructor_mismatches": 0,
+      "p272_p290_evidence_path_mismatches": 0,
+      "p272_p290_fail_closed_reason_mismatches": 0,
+      "p272_p290_verdict_mismatches": 0,
+      "p285_p272_evidence_path_mismatches": 0,
+      "p290_invented_source_paths": 0
+    }
+  },
+  "output_paths": {
+    "manifest": {
+      "path": "problem_299_factor_certificate_minimality_publication_rollup/artifacts/manifest.json"
+    },
+    "report": {
+      "path": "problem_299_factor_certificate_minimality_publication_rollup/workstreams/P299-W01-publication-rollup-source-union-table/p299_publication_rollup_source_union_report.json"
+    },
+    "result": {
+      "path": "problem_299_factor_certificate_minimality_publication_rollup/workstreams/P299-W01-publication-rollup-source-union-table/RESULT.md"
+    },
+    "rollup_table": {
+      "path": "problem_299_factor_certificate_minimality_publication_rollup/workstreams/P299-W01-publication-rollup-source-union-table/p299_publication_rollup_source_union_table.csv"
+    },
+    "summary": {
+      "path": "problem_299_factor_certificate_minimality_publication_rollup/workstreams/P299-W01-publication-rollup-source-union-table/p299_publication_rollup_source_union_summary.md"
+    },
+    "verifier": {
+      "path": "problem_299_factor_certificate_minimality_publication_rollup/workstreams/P299-W01-publication-rollup-source-union-table/p299_publication_rollup_source_union_verifier.py"
+    }
+  },
+  "p272_report_guard_verdict_counts_all_records": {
+    "allowed": 4,
+    "denied": 43
+  },
+  "p285_class_counts": {
+    "payload_deleted_control": 3,
+    "positive_control_retained_payload": 3,
+    "private_control_only": 6,
+    "schema_invalid_or_malformed_control": 27,
+    "unsupported_certificate_claim": 3
+  },
+  "p285_drift_checks": {
+    "duplicate_mutation_ids": {
+      "p216": 0,
+      "p232": 0,
+      "p262": 0
+    },
+    "missing_or_extra_ids": {
+      "p216_p232": [],
+      "p216_p262": []
+    },
+    "p262_mismatch_rows": [],
+    "permission_drift_rows": [],
+    "row_count_drift": 0,
+    "unmapped_mutation_operator_rows": [],
+    "verdict_drift_rows": []
+  },
+  "p285_promotion_counters": {
+    "endpoint_payload_deleted_rows_promoted_to_public_factor_evidence": 0,
+    "private_control_only_rows_promoted_to_public_factor_evidence": 0,
+    "schema_invalid_or_malformed_rows_promoted_to_public_factor_evidence": 0,
+    "unsupported_certificate_claim_rows_promoted_to_public_factor_evidence": 0
+  },
+  "p285_publication_rollup_counts": {
+    "not_public_factor_evidence": 39,
+    "public_certificate_payload": 3
+  },
+  "p285_row_counts": {
+    "denied_rows": 39,
+    "mismatch_rows": 0,
+    "p216_rows": 42,
+    "p232_rows": 42,
+    "p262_rows": 42,
+    "payload_deleted_control_rows": 3,
+    "private_control_only_rows": 6,
+    "retained_payload_rows": 3,
+    "schema_invalid_or_malformed_control_rows": 27,
+    "total_rows": 42,
+    "unsupported_certificate_claim_rows": 3
+  },
+  "p285_verdict_counts": {
+    "p216": {
+      "public_discovery": 3,
+      "rejected_endpoint_payload_missing": 3,
+      "rejected_private_seeded_only": 6,
+      "rejected_schema_invalid": 27,
+      "rejected_unsupported_public_claim": 3
+    },
+    "p232": {
+      "public_discovery": 3,
+      "rejected_endpoint_payload_missing": 3,
+      "rejected_private_seeded_only": 6,
+      "rejected_schema_invalid": 27,
+      "rejected_unsupported_public_claim": 3
+    }
+  },
+  "p290_matrix_section_counts": {
+    "p216_certificate_mutation_labels": 42,
+    "p236_p216_constructor_buckets": 5,
+    "p247_endpoint_dictionary_rows": 48,
+    "p272_source_union_records": 47
+  },
+  "predecessor_status": {
+    "p272_lean_status": "passed",
+    "p272_status": "passed",
+    "p285_status": "passed",
+    "p290_status": "passed"
+  },
+  "problem_id": "problem_299",
+  "promotion_checks": {
+    "promoted_to_public_factor_evidence_rows": 0,
+    "public_certificate_payload_rows": 3,
+    "unsupported_or_control_promotions_to_public_factor_evidence": 0
+  },
+  "represented_row_counts": {
+    "p272_bucket_records_summarized_not_joined": 5,
+    "p272_joined_row_records": 42,
+    "p285_spine_rows": 42,
+    "p290_bucket_records_summarized_not_joined": 5,
+    "p290_joined_row_records": 42,
+    "rollup_table_rows": 42
+  },
+  "schema": "p299_publication_rollup_source_union_report_v1",
+  "self_test_status": "passed",
+  "status": "passed",
+  "work_order_id": "P299-W01-publication-rollup-source-union-table"
+}

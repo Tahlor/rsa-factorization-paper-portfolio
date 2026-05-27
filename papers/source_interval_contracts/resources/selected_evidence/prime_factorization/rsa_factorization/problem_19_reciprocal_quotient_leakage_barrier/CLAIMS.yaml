@@ -1,0 +1,23 @@
+claims:
+  - id: P019-C01
+    status: supported_by_finite_catalogue
+    statement: >-
+      On the deterministic P019-W01 generated balanced semiprime catalogue
+      covering 32, 48, 64, 80, and 96-bit moduli with three samples per bit
+      size, exact and high-bit truncated reciprocal leaks floor(2^T/p),
+      floor(2^T/q), and quotient leaks floor(2^U*q/p) reduce to induced factor
+      intervals, and the recorded Coppersmith-style accounting proxy gives no
+      tested row family with a 10x improvement over direct interval
+      enumeration.
+    evidence:
+      - workstreams/P019-W01-reciprocal-quotient-leakage-catalogue/reciprocal_quotient_catalogue.py
+      - workstreams/P019-W01-reciprocal-quotient-leakage-catalogue/reciprocal_quotient_catalogue.json
+      - workstreams/P019-W01-reciprocal-quotient-leakage-catalogue/RESULT.md
+    scope:
+      - Explicitly supplied side information only.
+      - Generated CPU-local balanced semiprime samples only.
+      - Finite catalogue evidence, not a proof for all semiprimes.
+    exclusions:
+      - No claim that ordinary RSA leaks reciprocal or quotient values.
+      - No practical RSA break claim.
+      - No completed Coppersmith attack claim.

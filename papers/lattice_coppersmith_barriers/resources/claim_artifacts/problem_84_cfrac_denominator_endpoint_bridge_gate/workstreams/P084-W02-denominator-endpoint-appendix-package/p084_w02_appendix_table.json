@@ -1,0 +1,53 @@
+{
+  "expected_vs_observed_mismatch_count": 0,
+  "paper_boundary": "Bridge starts from supplied denominator-free CFRAC aggregate rows and checks endpoint classification. It does not generate relations, discover dependencies, improve smoothness yield, tune GNFS, or claim practical RSA breakage.",
+  "rows": [
+    {
+      "N": 2386591561,
+      "limitation": "Finite supplied toy RSA-style CFRAC fixture row over N=2386591561; endpoint classification is checked from supplied row values only.",
+      "minus_endpoint_class": "nontrivial",
+      "minus_gcd": 47609,
+      "mismatch_count": 0,
+      "plus_endpoint_class": "nontrivial",
+      "plus_gcd": 50129,
+      "reason_code": "selected_branch_nontrivial_factor",
+      "row_id": "w04_compact_repair_32-0_factor_recovery_sample_0",
+      "selected_branch": "minus",
+      "source_row_id": "32-0:factor_recovery_sample[0]",
+      "square_congruence_status": "valid",
+      "theorem_evidence": [
+        "p084_w01_denominator_free_square_congruence",
+        "p084_w01_denominator_free_minus_nontrivial_endpoint",
+        "p084_w01_denominator_free_minus_nontrivial_factor"
+      ],
+      "x": 2162071595,
+      "x_square_mod_N": 489482672,
+      "y": 1811955009,
+      "y_square_mod_N": 489482672
+    },
+    {
+      "N": 2386591561,
+      "limitation": "Finite supplied toy RSA-style CFRAC fixture row over N=2386591561; endpoint classification is checked from supplied row values only.",
+      "minus_endpoint_class": null,
+      "minus_gcd": null,
+      "mismatch_count": 0,
+      "plus_endpoint_class": null,
+      "plus_gcd": null,
+      "reason_code": "SQUARE_CONGRUENCE_MISMATCH",
+      "row_id": "w03_original_malformed_32-0_factor_recovery_sample_0",
+      "selected_branch": null,
+      "source_row_id": "32-0:factor_recovery_sample[0]",
+      "square_congruence_status": "mismatch",
+      "theorem_evidence": [],
+      "x": 2162071595,
+      "x_square_mod_N": 489482672,
+      "y": 2097791289,
+      "y_square_mod_N": 2375084726
+    }
+  ],
+  "rows_checked": 2,
+  "schema_version": 1,
+  "source_report": "problem_84_cfrac_denominator_endpoint_bridge_gate/workstreams/P084-W01-denominator-endpoint-bridge-gate/p084_denominator_endpoint_bridge_report.json",
+  "source_report_sha256": "f5e021783ec8e6c7d7729d2e40ccab30b250b1b2548750306bf6098ff8341899",
+  "work_order_id": "P084-W02-denominator-endpoint-appendix-package"
+}

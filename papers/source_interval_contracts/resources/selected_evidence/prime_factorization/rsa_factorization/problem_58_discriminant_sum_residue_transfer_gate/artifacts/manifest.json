@@ -1,0 +1,28 @@
+{
+  "artifacts": [
+    {
+      "description": "Deterministic CPU-local script for the P058-W01 sum-residue to discriminant-residue transfer catalogue.",
+      "path": "problem_58_discriminant_sum_residue_transfer_gate/workstreams/P058-W01-sum-residue-discriminant-transfer-catalogue/sum_residue_discriminant_transfer_catalogue.py",
+      "sha256": "54aea249b6019ae1d81a5b99a69b649c383078527b92253340fc435405be250e",
+      "type": "script",
+      "work_order_id": "P058-W01-sum-residue-discriminant-transfer-catalogue"
+    },
+    {
+      "description": "JSON catalogue covering 15 P015 fixture samples, 11 moduli, and 165 explicit sum-residue rows.",
+      "path": "problem_58_discriminant_sum_residue_transfer_gate/workstreams/P058-W01-sum-residue-discriminant-transfer-catalogue/sum_residue_discriminant_transfer_catalogue_results.json",
+      "sha256": "d8e7a7cba7ece5947b9f1e3343c43efe61fd65efad89465474993dce544c7e6a",
+      "type": "catalogue_json",
+      "work_order_id": "P058-W01-sum-residue-discriminant-transfer-catalogue"
+    },
+    {
+      "description": "Structured result note with commands, pass/fail criteria, row summaries, claim boundary, and recommendation.",
+      "path": "problem_58_discriminant_sum_residue_transfer_gate/workstreams/P058-W01-sum-residue-discriminant-transfer-catalogue/RESULT.md",
+      "sha256": "a9f6508905c510ca74b671f5ada7a96ba02dedfee46cfe31766b9a6b7817115c",
+      "type": "result_note",
+      "work_order_id": "P058-W01-sum-residue-discriminant-transfer-catalogue"
+    }
+  ],
+  "created_at": "2026-05-22T07:40:57Z",
+  "problem": "problem_58",
+  "updated_at": "2026-05-22T07:52:52Z"
+}

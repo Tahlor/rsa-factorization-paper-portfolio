@@ -1,0 +1,24 @@
+claims:
+  - id: P739-C1
+    status: checked
+    statement: >-
+      Over the fixed 80 P723 minimal denied representatives and the 240 accepted
+      P732 source-plus-witness/payload donor packages selected from 136 P722
+      original accepted rows and 104 P730 extension accepted rows, all 19,200
+      denied-row full-package grafts are non-admissible certificate evidence:
+      zero full-package graft admissions, zero P011 validator acceptances after
+      graft, zero donor/recipient identity collisions, zero denied-class
+      misclassifications, zero invented source or payload fields, zero inferred
+      row identities, zero predecessor-row promotions, zero solver/search
+      executions, and zero unsupported factor claims.
+    evidence:
+      - problem_739_p679_denied_full_package_graft_nonpromotion_falsifier/workstreams/P739-W01-p679-denied-full-package-graft-nonpromotion-falsifier/report.json
+      - problem_739_p679_denied_full_package_graft_nonpromotion_falsifier/workstreams/P739-W01-p679-denied-full-package-graft-nonpromotion-falsifier/denied_full_package_graft_rows.csv
+      - problem_739_p679_denied_full_package_graft_nonpromotion_falsifier/workstreams/P739-W01-p679-denied-full-package-graft-nonpromotion-falsifier/P679DeniedFullPackageGraft.lean
+      - problem_739_p679_denied_full_package_graft_nonpromotion_falsifier/workstreams/P739-W01-p679-denied-full-package-graft-nonpromotion-falsifier/RESULT.md
+    claim_boundary: >-
+      Finite adversarial denied-row source-plus-witness/payload full-package
+      graft test over completed toy RSA-semiprime P722, P723, P730, P732, P735,
+      and P738 artifacts only; no new certificate construction, factor search,
+      relation generation, Coppersmith/lattice/GNFS execution, GPU/remote
+      compute, or practical RSA-break claim.

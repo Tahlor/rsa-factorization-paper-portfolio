@@ -1,0 +1,71 @@
+claims:
+  - id: P366-C01
+    status: supported
+    evidence_kind: mixed_replay_and_formal_verification
+    evidence:
+      work_order_id: P366-W01-multiplier-supersession-lean-boundary
+      report: problem_366_multiplier_payload_supersession_lean_boundary/workstreams/P366-W01-multiplier-supersession-lean-boundary/p366_multiplier_supersession_report.json
+      row_table: problem_366_multiplier_payload_supersession_lean_boundary/workstreams/P366-W01-multiplier-supersession-lean-boundary/p366_multiplier_supersession_table.csv
+      lean_boundary: problem_366_multiplier_payload_supersession_lean_boundary/workstreams/P366-W01-multiplier-supersession-lean-boundary/p366_multiplier_supersession_boundary.lean
+      manifest: problem_366_multiplier_payload_supersession_lean_boundary/artifacts/manifest.json
+      predecessors:
+        - problem_300_multiplier_payload_source_supersession_audit/workstreams/P300-W01-multiplier-supersession-audit/p300_multiplier_supersession_audit_report.json
+        - problem_300_multiplier_payload_source_supersession_audit/workstreams/P300-W01-multiplier-supersession-audit/p300_multiplier_supersession_table.csv
+        - problem_241_multiplier_payload_source_mutation_lean_guard/workstreams/P241-W01-multiplier-payload-source-lean-guard/p241_multiplier_payload_source_guard_report.json
+        - problem_241_multiplier_payload_source_mutation_lean_guard/workstreams/P241-W01-multiplier-payload-source-lean-guard/p241_multiplier_payload_source_mapping.csv
+        - problem_241_multiplier_payload_source_mutation_lean_guard/workstreams/P241-W01-multiplier-payload-source-lean-guard/p241_multiplier_payload_source_guard.lean
+        - problem_254_multiplier_payload_source_independent_verifier/workstreams/P254-W01-p219-p241-independent-verifier/p254_p219_p241_independent_verification_report.json
+        - problem_224_endpoint_payload_deletion_monotonicity_formal_barrier/workstreams/P224-W01-endpoint-payload-deletion-monotonicity/p224_endpoint_payload_deletion_monotonicity_report.json
+        - problem_224_endpoint_payload_deletion_monotonicity_formal_barrier/workstreams/P224-W01-endpoint-payload-deletion-monotonicity/p224_endpoint_payload_deletion_monotonicity.lean
+    statement: >-
+      Over the named finite local P300/P241/P254/P224 multiplier payload/source
+      artifacts, W01 replays exactly 20 P300/P241 mapping rows once each,
+      preserves P300 gap counts of 15 fully_superseded rows and 5
+      out_of_scope_for_p300 rows with zero P241 mapping gaps, zero P254
+      verifier gaps, zero certificate-coverage gaps, and zero source-path gaps,
+      and checks a Std-only Lean boundary showing that fully_superseded rows
+      without retained endpoint support do not provide endpoint support. The
+      checked examples cover transfer_only, payload_deleted, source_policy_only,
+      and unsupported_multiplier_claim denials, while retained positive controls
+      and out-of-scope summary rows are not promoted as new factor evidence.
+    theorem_names:
+      - fully_superseded_without_retained_support_denied
+      - transfer_only_denial_example
+      - payload_deleted_denial_example
+      - source_policy_only_denial_example
+      - unsupported_multiplier_claim_denial_example
+      - p219_mutation_family_not_promoted_without_retained_support
+      - p224_denied_bookkeeping_not_promoted
+      - retained_positive_control_not_new_factor_evidence
+      - out_of_scope_summary_not_new_factor_evidence
+      - transfer_only_not_promoted_as_factor_evidence
+      - payload_deleted_not_promoted_as_factor_evidence
+      - source_policy_only_not_promoted_as_factor_evidence
+      - unsupported_multiplier_claim_not_promoted_as_factor_evidence
+    counts:
+      p300_p241_mapping_rows: 20
+      p219_family_rows: 8
+      p224_retained_control_rows: 4
+      p224_denied_bookkeeping_rows: 7
+      p227_summary_rows: 1
+      fully_superseded_rows: 15
+      out_of_scope_for_p300_rows: 5
+      p241_mapping_gaps: 0
+      p254_verifier_gaps: 0
+      certificate_coverage_gaps: 0
+      source_path_gaps: 0
+      transfer_only_promotions: 0
+      payload_deleted_promotions: 0
+      unsupported_multiplier_claim_promotions: 0
+      lean_returncode: 0
+      p241_lean_local_returncode: 0
+      self_test_status: passed
+      manifest_consistency_status: passed
+      proof_token_scan_status: passed
+    boundary: >-
+      Finite local P300/P241/P254/P224 multiplier payload/source bookkeeping
+      artifacts only. No multiplier search, certificate discovery, relation
+      generation, factor recovery, public leakage, hidden leakage, asymptotic
+      speed-up, Coppersmith/lattice/GNFS progress, GPU or remote compute
+      relevance, paid API use, private credentials, bounties, leaderboards,
+      routine tuning, or practical RSA breakage is claimed.

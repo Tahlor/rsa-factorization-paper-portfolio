@@ -1,0 +1,126 @@
+{
+  "artifacts": [
+    {
+      "path": "problem_71_supplied_prime_bits_interval_formal_gate/workstreams/P071-W01-supplied-bit-interval-formal-gate/supplied_bit_interval_gate.lean",
+      "kind": "lean_certificate",
+      "sha256": "72b3de5d06b0313c1767d492f58d05b9886b7cbd70e5b9dbac2d164ae0dacf23",
+      "command": "lean problem_71_supplied_prime_bits_interval_formal_gate/workstreams/P071-W01-supplied-bit-interval-formal-gate/supplied_bit_interval_gate.lean",
+      "parameters": {
+        "theorem_names": [
+          "P071.highBits_from_suffix",
+          "P071.lowBits_from_quotient",
+          "P071.mixedBits_intro"
+        ]
+      }
+    },
+    {
+      "path": "problem_71_supplied_prime_bits_interval_formal_gate/workstreams/P071-W01-supplied-bit-interval-formal-gate/replay_supplied_bit_rows.py",
+      "kind": "cpu_replay_script",
+      "sha256": "e9c8eb9b548566da16db7edff0a1df89fa8930f7102f55a2abc8d5db6c8be5ca",
+      "command": "python3 problem_71_supplied_prime_bits_interval_formal_gate/workstreams/P071-W01-supplied-bit-interval-formal-gate/replay_supplied_bit_rows.py --write-json",
+      "parameters": {
+        "selected_rows": [
+          "P038:supplied_p_high_256_bits",
+          "P043:supplied_low_bits_p_univariate",
+          "P038:supplied_p_high_256_low_256_mixed_bits"
+        ]
+      }
+    },
+    {
+      "path": "problem_71_supplied_prime_bits_interval_formal_gate/workstreams/P071-W01-supplied-bit-interval-formal-gate/supplied_bit_replay_report.json",
+      "kind": "cpu_replay_report",
+      "sha256": "4045d2aadff85132b7138c9af4a2663ae4485ccc07601aa2e993e79ab2510fc9",
+      "command": "python3 -m json.tool problem_71_supplied_prime_bits_interval_formal_gate/workstreams/P071-W01-supplied-bit-interval-formal-gate/supplied_bit_replay_report.json >/dev/null",
+      "parameters": {
+        "selected_row_count": 3,
+        "mismatch_count": 0,
+        "blocker_count": 0
+      }
+    },
+        {
+            "path": "problem_71_supplied_prime_bits_interval_formal_gate/workstreams/P071-W01-supplied-bit-interval-formal-gate/RESULT.md",
+            "kind": "worker_result",
+            "sha256": "8d68c9d990e1d2a68fc0a8af1945b4b10f705ea6e9782921e5effabca94a1c69",
+            "command": "manual review",
+            "parameters": {
+                "work_order": "P071-W01-supplied-bit-interval-formal-gate"
+            }
+        },
+        {
+            "path": "problem_71_supplied_prime_bits_interval_formal_gate/workstreams/P071-W02-row-instantiated-appendix-bridge/row_instantiated_appendix_bridge.lean",
+            "kind": "lean_certificate",
+            "sha256": "1e4bb9de817307c4b6eccc00b10556f96aaa4b7f2acca7694b356acac2288aaa",
+            "command": "lean problem_71_supplied_prime_bits_interval_formal_gate/workstreams/P071-W02-row-instantiated-appendix-bridge/row_instantiated_appendix_bridge.lean",
+            "source_paths": [
+                "problem_71_supplied_prime_bits_interval_formal_gate/workstreams/P071-W01-supplied-bit-interval-formal-gate/supplied_bit_interval_gate.lean",
+                "problem_71_supplied_prime_bits_interval_formal_gate/workstreams/P071-W01-supplied-bit-interval-formal-gate/supplied_bit_replay_report.json"
+            ],
+            "parameters": {
+                "theorem_names": [
+                    "P071.W02.P038_supplied_p_high_256_bits_fixture",
+                    "P071.W02.P043_supplied_low_bits_p_univariate_fixture",
+                    "P071.W02.P043_supplied_low_bits_p_univariate_direct_count",
+                    "P071.W02.P038_supplied_p_high_256_low_256_mixed_bits_fixture"
+                ],
+                "selected_rows": [
+                    "P038:supplied_p_high_256_bits",
+                    "P043:supplied_low_bits_p_univariate",
+                    "P038:supplied_p_high_256_low_256_mixed_bits"
+                ],
+                "widths": {
+                    "P038:supplied_p_high_256_bits": {
+                        "total_bits": 1024,
+                        "high_bits": 256,
+                        "suffix_bits": 768
+                    },
+                    "P043:supplied_low_bits_p_univariate": {
+                        "low_bits": 16
+                    },
+                    "P038:supplied_p_high_256_low_256_mixed_bits": {
+                        "total_bits": 1024,
+                        "high_bits": 256,
+                        "low_bits": 256,
+                        "middle_bits": 512
+                    }
+                }
+            }
+        },
+        {
+            "path": "problem_71_supplied_prime_bits_interval_formal_gate/workstreams/P071-W02-row-instantiated-appendix-bridge/appendix_bridge_table.md",
+            "kind": "appendix_table",
+            "sha256": "09a2fe8283bffeac8e3b7a0697266c5f26511fae4e106b958df9c6c70f9c92eb",
+            "command": "manual table built from W01 replay report",
+            "source_paths": [
+                "problem_71_supplied_prime_bits_interval_formal_gate/workstreams/P071-W01-supplied-bit-interval-formal-gate/supplied_bit_replay_report.json",
+                "problem_38_supplied_prime_bits_coppersmith_boundary/workstreams/P038-W01-supplied-prime-bit-boundary-audit/supplied_prime_bit_boundary_audit_report.json",
+                "problem_43_supplied_prime_bits_coppersmith_boundary/workstreams/P043-W01-supplied-prime-bit-boundary-audit/supplied_prime_bit_boundary_audit_report.json"
+            ],
+            "parameters": {
+                "selected_row_count": 3,
+                "mismatch_count": 0,
+                "blocker_count": 0,
+                "direct_counts": {
+                    "P038:supplied_p_high_256_bits": "2^768 symbolic",
+                    "P043:supplied_low_bits_p_univariate": "65536 exact; 2^16 symbolic",
+                    "P038:supplied_p_high_256_low_256_mixed_bits": "2^512 symbolic"
+                }
+            }
+        },
+        {
+            "path": "problem_71_supplied_prime_bits_interval_formal_gate/workstreams/P071-W02-row-instantiated-appendix-bridge/RESULT.md",
+            "kind": "worker_result",
+            "sha256": "cd0b4fe03d4ab483364448b1d232de5b5ffd24518e7eb3cfd6e0b45685a0897e",
+            "command": "manual review",
+            "source_paths": [
+                "problem_71_supplied_prime_bits_interval_formal_gate/work_orders/P071-W02-row-instantiated-appendix-bridge.yaml"
+            ],
+            "parameters": {
+                "work_order": "P071-W02-row-instantiated-appendix-bridge",
+                "status": "complete"
+            }
+        }
+    ],
+    "created_at": "2026-05-22T09:22:45Z",
+    "problem": "problem_71",
+    "updated_at": "2026-05-22T10:12:00Z"
+}

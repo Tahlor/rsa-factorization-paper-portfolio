@@ -1,0 +1,79 @@
+{
+  "artifacts": [
+    {
+      "work_order_id": "P070-W01-public-product-residue-multiplicity-lean-barrier",
+      "updated_at": "2026-05-22T09:26:59Z",
+      "command_lines": [
+        "lean problem_70_public_product_residue_multiplicity_lean_barrier/workstreams/P070-W01-public-product-residue-multiplicity-lean-barrier/PublicProductResidueMultiplicity.lean",
+        "rg -n \"s[o]rry|adm[i]t|ax[i]om|uns[a]fe\" problem_70_public_product_residue_multiplicity_lean_barrier/workstreams/P070-W01-public-product-residue-multiplicity-lean-barrier",
+        "python3 problem_70_public_product_residue_multiplicity_lean_barrier/workstreams/P070-W01-public-product-residue-multiplicity-lean-barrier/replay_p056_product_only.py --write-json",
+        "python3 -m json.tool problem_70_public_product_residue_multiplicity_lean_barrier/workstreams/P070-W01-public-product-residue-multiplicity-lean-barrier/p056_product_only_replay.json >/dev/null"
+      ],
+      "outputs": [
+        {
+          "path": "problem_70_public_product_residue_multiplicity_lean_barrier/workstreams/P070-W01-public-product-residue-multiplicity-lean-barrier/PublicProductResidueMultiplicity.lean",
+          "sha256": "07d0bbfc6b30047b4e648e5c9546c5193a7596a2c5ac4c748be01d03ab15a70b",
+          "bytes": 1100,
+          "description": "Standalone Lean 4 predicate and checked finite non-singleton theorem for M=15, residue=4."
+        },
+        {
+          "path": "problem_70_public_product_residue_multiplicity_lean_barrier/workstreams/P070-W01-public-product-residue-multiplicity-lean-barrier/replay_p056_product_only.py",
+          "sha256": "c600fe2c1f5d980565f359a17aa09617957efe7646efca4d0c123f151acf3db0",
+          "bytes": 4857,
+          "description": "Deterministic pure-Python replay of P056 product-only rows for M=15 and M=21."
+        },
+        {
+          "path": "problem_70_public_product_residue_multiplicity_lean_barrier/workstreams/P070-W01-public-product-residue-multiplicity-lean-barrier/p056_product_only_replay.json",
+          "sha256": "05738db82c6e88708e293cb6b13b02b65ac7719e7cba92394c922b537c8f4c89",
+          "bytes": 6608,
+          "description": "Compact replay report: 12 rows, zero phi(M), P056 count, or product_only_count mismatches."
+        },
+        {
+          "path": "problem_70_public_product_residue_multiplicity_lean_barrier/workstreams/P070-W01-public-product-residue-multiplicity-lean-barrier/RESULT.md",
+          "sha256": "d2165cd1b1da15e334f93341c813ca9f9eb28e3c6679dabf0446ef2656087abf",
+          "bytes": 4126,
+          "description": "Workstream result note with commands, assumptions, pass/fail criteria, and claim boundaries."
+        }
+      ],
+      "parameters": {
+        "lean_version": "4.29.1",
+        "lean_imports": ["Std"],
+        "lean_theorem": "M15_residue4_public_product_non_singleton",
+        "selected_moduli": [15, 21],
+        "p056_product_only_rows_replayed": 12
+      }
+    },
+    {
+      "work_order_id": "P070-W02-unit-projection-bijection-lean-theorem",
+      "updated_at": "2026-05-22T09:40:01Z",
+      "command_lines": [
+        "lean problem_70_public_product_residue_multiplicity_lean_barrier/workstreams/P070-W02-unit-projection-bijection-lean-theorem/UnitProjectionBijection.lean",
+        "rg -n \"s[o]rry|adm[i]t|ax[i]om|uns[a]fe\" problem_70_public_product_residue_multiplicity_lean_barrier/workstreams/P070-W02-unit-projection-bijection-lean-theorem",
+        "python3 -m json.tool problem_70_public_product_residue_multiplicity_lean_barrier/artifacts/manifest.json >/dev/null"
+      ],
+      "outputs": [
+        {
+          "path": "problem_70_public_product_residue_multiplicity_lean_barrier/workstreams/P070-W02-unit-projection-bijection-lean-theorem/UnitProjectionBijection.lean",
+          "sha256": "b3e45b2e59dbb9cb4edaff8b9679430f41bbf300eebe2dc907cb8543344d22c2",
+          "bytes": 3205,
+          "description": "Standalone Lean 4 projection-bijection theorem for public product-compatible unit pairs under an explicit unique-partner source gate."
+        },
+        {
+          "path": "problem_70_public_product_residue_multiplicity_lean_barrier/workstreams/P070-W02-unit-projection-bijection-lean-theorem/RESULT.md",
+          "sha256": "c19bdee317a2a046eeb518134b8f3a47ae4f0596933a21d641d53638528b418a",
+          "bytes": 3233,
+          "description": "Workstream result note with checked theorem statement, commands, paper effect, and bounded claim boundary."
+        }
+      ],
+      "parameters": {
+        "lean_version": "4.29.1",
+        "lean_imports": ["Std"],
+        "lean_theorem": "publicProductUnit_firstProjection_bijective_of_unique_second",
+        "conditional_assumption": "HasUniqueCompatibleSecond M n"
+      }
+    }
+  ],
+  "created_at": "2026-05-22T09:19:43Z",
+  "problem": "problem_70",
+  "updated_at": "2026-05-22T09:40:01Z"
+}

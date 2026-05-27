@@ -1,0 +1,115 @@
+{
+  "artifacts": [
+    {
+      "artifact_type": "square_gap_fermat_source_policy_linter",
+      "command_lines": [
+        "python3 problem_126_square_gap_fermat_source_policy_join_gate/workstreams/P126-W01-square-gap-fermat-source-policy-linter/source_policy_linter.py --self-test",
+        "python3 problem_126_square_gap_fermat_source_policy_join_gate/workstreams/P126-W01-square-gap-fermat-source-policy-linter/source_policy_linter.py --self-test --update-manifest"
+      ],
+      "inputs": [
+        {
+          "path": "problem_2_square_gap_residue_filters/artifacts/square_gap_filter_results.json",
+          "sha256": "b8733663e055b0cba8d7d3d906d5fa0318a7cc1953fdf56995eaca06395411b9"
+        },
+        {
+          "path": "problem_6_adaptive_square_gap_filter_barrier/artifacts/adaptive_transcript_results.json",
+          "sha256": "9967ceede9425286b8505abecc73d6bc90ddadcc6ce487514ec8b8ffd697758f"
+        },
+        {
+          "path": "problem_9_fermat_gap_interval_density_barrier/artifacts/fermat_step_gap_witnesses.json",
+          "sha256": "3ad49316ab49ab1125bd1626e1cff54a4476a67516a167fb17422b4161f7b952"
+        },
+        {
+          "path": "problem_25_balanced_gap_fermat_offset_lower_bound/workstreams/P025-W01-balanced-gap-offset-lower-bound/balanced_gap_fixtures.json",
+          "sha256": "0e42ad47c6f66fd06beb5feab9e68027d4807ba8fed856d9833c250400b98f12"
+        },
+        {
+          "path": "problem_67_supplied_balance_ratio_fermat_lower_bound/workstreams/P067-W01-supplied-balance-ratio-fermat-table/supplied_balance_ratio_fermat_table.json",
+          "sha256": "6e388a38143b06a066bacc643c15477fdff0673035e7b7528cf2d079092f0bdf"
+        },
+        {
+          "path": "problem_78_close_prime_square_method_first_success_lean_gate/workstreams/P078-W01-close-prime-first-success-lean-replay/p055_replay_report.json",
+          "sha256": "dabf9c5887f2781f12cc218b202a14c44446f04f7e5c563712315a06941193f6"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "problem_126_square_gap_fermat_source_policy_join_gate/workstreams/P126-W01-square-gap-fermat-source-policy-linter/source_policy_linter.py",
+          "sha256": "70051aae0ac4799d2ba0c7fc60917fd31af66ddd8630e065ed32dd238cfdd3a8"
+        },
+        {
+          "path": "problem_126_square_gap_fermat_source_policy_join_gate/workstreams/P126-W01-square-gap-fermat-source-policy-linter/source_policy_verdicts.json",
+          "sha256": "4ec6d3a1531728f8a28add80f195ae50ceac8ad50c203af8d2580837a80e0f4d"
+        },
+        {
+          "path": "problem_126_square_gap_fermat_source_policy_join_gate/workstreams/P126-W01-square-gap-fermat-source-policy-linter/source_policy_verdicts.csv",
+          "sha256": "3ad3e218f38b33244352a248cfd05d59b9facbb5108edccfec89224ccded0549"
+        },
+        {
+          "path": "problem_126_square_gap_fermat_source_policy_join_gate/workstreams/P126-W01-square-gap-fermat-source-policy-linter/source_policy_summary.md",
+          "sha256": "588bcf30f6b25e2d43f20d1ffe86d4d4ceb9f8549578cb904f6645e1c57b7b12"
+        },
+        {
+          "path": "problem_126_square_gap_fermat_source_policy_join_gate/workstreams/P126-W01-square-gap-fermat-source-policy-linter/RESULT.md",
+          "sha256": "8139d084fd372ca4de3eea49ef7746fdedafda6eacb351b3e95e3bdc1c1da2b1"
+        }
+      ],
+      "parameters": {
+        "expected_source_row_counts": {
+          "P002": 108,
+          "P006": 504,
+          "P009": 5,
+          "P025": 8,
+          "P067": 90,
+          "P078": 5
+        },
+        "verdict_vocabulary": [
+          "adaptive_transcript_no_public_gain",
+          "close_prime_first_success",
+          "fermat_gap_lower_bound_witness",
+          "public_fixed_predicate_barrier",
+          "supplied_balance_ratio_endpoint",
+          "unsupported_public_speedup"
+        ]
+      },
+      "summary": {
+        "close_prime_public_n_shortcut_promotion_count": 0,
+        "final_verdict_counts": {
+          "adaptive_transcript_no_public_gain": 504,
+          "close_prime_first_success": 5,
+          "fermat_gap_lower_bound_witness": 5,
+          "public_fixed_predicate_barrier": 108,
+          "supplied_balance_ratio_endpoint": 98
+        },
+        "finite_claim_inherited_drift_count": 0,
+        "inherited_drift_status_counts": {
+          "audit_false_negative": 216,
+          "zero_drift": 504
+        },
+        "row_count": 720,
+        "source_class_counts": {
+          "adaptive_transcript": 504,
+          "close_prime_family_replay": 5,
+          "fermat_gap_witness": 5,
+          "public_fixed_predicate": 108,
+          "supplied_balance_or_ratio": 98
+        },
+        "source_row_counts": {
+          "P002": 108,
+          "P006": 504,
+          "P009": 5,
+          "P025": 8,
+          "P067": 90,
+          "P078": 5
+        },
+        "supplied_source_public_speedup_promotion_count": 0,
+        "unsupported_public_speedup_count": 0
+      },
+      "updated_at": "2026-05-22T23:13:24Z",
+      "work_order_id": "P126-W01-square-gap-fermat-source-policy-linter"
+    }
+  ],
+  "created_at": "2026-05-22T23:03:41Z",
+  "problem": "problem_126",
+  "updated_at": "2026-05-22T23:13:24Z"
+}

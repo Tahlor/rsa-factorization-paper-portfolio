@@ -1,0 +1,110 @@
+{
+  "artifacts": [
+    {
+      "command": "python3 -m py_compile problem_10_symmetric_leakage_thresholds/workstreams/P010-W01-symmetric-leakage-threshold-catalogue/symmetric_leakage_threshold_catalogue.py",
+      "description": "Deterministic symmetric leakage threshold benchmark harness",
+      "path": "problem_10_symmetric_leakage_thresholds/workstreams/P010-W01-symmetric-leakage-threshold-catalogue/symmetric_leakage_threshold_catalogue.py",
+      "sample_parameters": {
+        "bit_sizes": [
+          32,
+          48,
+          64,
+          80,
+          96
+        ],
+        "default_enumeration_cap": 65536,
+        "known_bit_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75,
+          1.0
+        ],
+        "samples_per_bits_default": 3,
+        "seed": 20260521181313
+      },
+      "sha256": "d1b06eb9e22b826753371040a50e0cdde6cef28c8463a0b8846bc43a4475e33f"
+    },
+    {
+      "command": "python3 problem_10_symmetric_leakage_thresholds/workstreams/P010-W01-symmetric-leakage-threshold-catalogue/symmetric_leakage_threshold_catalogue.py --samples-per-bits 3 --enumeration-cap 65536",
+      "description": "Symmetric leakage threshold benchmark JSON result",
+      "path": "problem_10_symmetric_leakage_thresholds/workstreams/P010-W01-symmetric-leakage-threshold-catalogue/symmetric_leakage_threshold_results.json",
+      "sample_parameters": {
+        "bit_sizes": [
+          32,
+          48,
+          64,
+          80,
+          96
+        ],
+        "enumeration_cap": 65536,
+        "known_bit_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75,
+          1.0
+        ],
+        "samples_per_bits": 3,
+        "seed": 20260521181313
+      },
+      "sha256": "42497c89d9303c700ed22640bcb49665a4d91c4852b6031f4de9f53448f71169"
+    },
+    {
+      "command": "manual workstream writeup after benchmark verification",
+      "description": "Worker result note with commands, claim boundaries, and recommendation",
+      "path": "problem_10_symmetric_leakage_thresholds/workstreams/P010-W01-symmetric-leakage-threshold-catalogue/RESULT.md",
+      "sample_parameters": {
+        "bit_sizes": [
+          32,
+          48,
+          64,
+          80,
+          96
+        ],
+        "enumeration_cap": 65536,
+        "rows": 450,
+        "samples": 15
+      },
+      "sha256": "d475be2192d1dc73b92d910c3c52d60c05e4cbfa2b06ba62f8575161bd904080"
+    },
+    {
+      "command": "manual hand-checkable proof-note writeup for P010-W02",
+      "description": "Exact symmetric leak semantics proof note for fixed-N factor equivalence and truncated candidate spaces",
+      "path": "problem_10_symmetric_leakage_thresholds/workstreams/P010-W02-exact-leak-semantics-proof-note/exact_leak_semantics_note.md",
+      "sample_parameters": {
+        "leak_types": [
+          "sum",
+          "phi",
+          "absdiff"
+        ],
+        "semantics": [
+          "fixed_N_exact_leak_factor_equivalence",
+          "high_bit_interval_candidates",
+          "low_bit_congruence_candidates"
+        ],
+        "source_rows": 450
+      },
+      "sha256": "01737bfb4dd3fa51bf84a9256c72d2b550fb86e163d7b2217868f61782937b8d"
+    },
+    {
+      "command": "manual workstream result after proof-note verification",
+      "description": "P010-W02 worker result note with commands, claim boundaries, and closure recommendation",
+      "path": "problem_10_symmetric_leakage_thresholds/workstreams/P010-W02-exact-leak-semantics-proof-note/RESULT.md",
+      "sample_parameters": {
+        "leak_types": [
+          "sum",
+          "phi",
+          "absdiff"
+        ],
+        "source_rows": 450,
+        "workstream_id": "P010-W02-exact-leak-semantics-proof-note"
+      },
+      "sha256": "c8073e638429f547b1c8967d77b3995e8bdd18f2ceb9256693c19d6dba99dde6"
+    }
+  ],
+  "created_at": "2026-05-21T18:11:52Z",
+  "problem": "problem_10",
+  "updated_by": "problem_10_worker_1",
+  "workstream_id": "P010-W02-exact-leak-semantics-proof-note"
+}

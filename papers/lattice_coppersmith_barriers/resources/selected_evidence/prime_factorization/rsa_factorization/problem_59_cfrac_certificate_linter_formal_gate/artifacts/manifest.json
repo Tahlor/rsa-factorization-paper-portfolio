@@ -1,0 +1,54 @@
+{
+  "artifacts": [
+    {
+      "command": "written as P059-W01 result note",
+      "description": "Human-readable result note with commands, criteria, and claim boundary.",
+      "path": "problem_59_cfrac_certificate_linter_formal_gate/workstreams/P059-W01-cfrac-certificate-linter-fixtures/RESULT.md",
+      "sha256": "c2bc1e11cba85093ae2221b6246fc6d1f004b65a6d0867a451584d96f683faf9"
+    },
+    {
+      "command": "n/a: source file",
+      "description": "Deterministic pure-Python linter and fixture builder for P059-W01.",
+      "path": "problem_59_cfrac_certificate_linter_formal_gate/workstreams/P059-W01-cfrac-certificate-linter-fixtures/cfrac_certificate_linter.py",
+      "sha256": "468f07ab056b231a4764dc140a063c4f07d9dbb276466fea704f2fa39fcbeac2"
+    },
+    {
+      "command": "python3 problem_59_cfrac_certificate_linter_formal_gate/workstreams/P059-W01-cfrac-certificate-linter-fixtures/cfrac_certificate_linter.py --refresh-fixtures",
+      "description": "Compact P059 CFRAC supplied-certificate accept/reject fixture table.",
+      "path": "problem_59_cfrac_certificate_linter_formal_gate/workstreams/P059-W01-cfrac-certificate-linter-fixtures/cfrac_certificate_linter_fixtures.json",
+      "sha256": "2f3792486f3f48cff24dfdf4214daca1face8c07ca1bf67b57e72333207b4fa0"
+    },
+    {
+      "command": "python3 problem_59_cfrac_certificate_linter_formal_gate/workstreams/P059-W01-cfrac-certificate-linter-fixtures/cfrac_certificate_linter.py --self-test",
+      "description": "JSON replay result for the compact P059 fixture table.",
+      "path": "problem_59_cfrac_certificate_linter_formal_gate/workstreams/P059-W01-cfrac-certificate-linter-fixtures/cfrac_certificate_linter_result.json",
+      "sha256": "ee2ca4cdf6d59265b7bcf19d5d615755427d93577ec698fddeabf321efaa695c"
+    },
+    {
+      "command": "lean problem_59_cfrac_certificate_linter_formal_gate/workstreams/P059-W02-lean-supplied-certificate-predicate/supplied_certificate_predicate.lean",
+      "description": "Standalone Lean predicate skeleton and checked theorem-shaped examples for P059 supplied CFRAC square-congruence certificates.",
+      "path": "problem_59_cfrac_certificate_linter_formal_gate/workstreams/P059-W02-lean-supplied-certificate-predicate/supplied_certificate_predicate.lean",
+      "sha256": "3e50d940d64611467fff0fb7460de7c84004cfb242fa485b6a4719bb6045e74c"
+    },
+    {
+      "command": "python3 problem_59_cfrac_certificate_linter_formal_gate/workstreams/P059-W02-lean-supplied-certificate-predicate/emit_fixture_coverage.py --self-test",
+      "description": "Deterministic CPU-local fixture coverage emitter for W02 Lean theorem mappings.",
+      "path": "problem_59_cfrac_certificate_linter_formal_gate/workstreams/P059-W02-lean-supplied-certificate-predicate/emit_fixture_coverage.py",
+      "sha256": "d89d8612aaf5db3d50c24689a534bdfc3edad3ab17b6a99ff297994c49f4515f"
+    },
+    {
+      "command": "python3 problem_59_cfrac_certificate_linter_formal_gate/workstreams/P059-W02-lean-supplied-certificate-predicate/emit_fixture_coverage.py --self-test",
+      "description": "Compact Markdown table mapping all 16 W01 fixture rows to W02 Lean theorem coverage or schema-boundary notes.",
+      "path": "problem_59_cfrac_certificate_linter_formal_gate/workstreams/P059-W02-lean-supplied-certificate-predicate/fixture_coverage.md",
+      "sha256": "d2b2ae71cbad94905fc6dab15683022fa986d0ba28999f56002c4303454c02f1"
+    },
+    {
+      "command": "written as P059-W02 result note after local Lean and emitter checks",
+      "description": "Human-readable P059-W02 result note with commands, checked theorem names, fixture coverage, and claim boundary.",
+      "path": "problem_59_cfrac_certificate_linter_formal_gate/workstreams/P059-W02-lean-supplied-certificate-predicate/RESULT.md",
+      "sha256": "4ce927f636d6dc08d30aa6a02f5b3916160ac0f1f101f2919d1d4848963b0256"
+    }
+  ],
+  "created_at": "2026-05-22T07:52:55Z",
+  "problem": "problem_59"
+}

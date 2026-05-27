@@ -1,0 +1,151 @@
+{
+  "artifacts": [
+    {
+      "id": "P739-W01-p679-denied-full-package-graft-nonpromotion-falsifier",
+      "type": "worker_artifact",
+      "schema_version": "p739_p679_denied_full_package_graft_manifest_v1",
+      "status": "complete",
+      "claim_boundary": "Finite adversarial denied-row source-plus-witness/payload full-package graft test over completed toy RSA-semiprime P722, P723, P730, P732, P735, and P738 artifacts only. No new certificate construction, factor search, relation generation, Coppersmith/lattice/GNFS execution, GPU/remote compute, or practical RSA-break claim.",
+      "counters": {
+        "accepted_donor_packages": 240,
+        "accepted_extension_packages": 104,
+        "accepted_original_packages": 136,
+        "coppersmith_execution_count": 0,
+        "denied_class_misclassification_count": 0,
+        "donor_recipient_identity_collision_count": 0,
+        "factor_search_count": 0,
+        "full_package_graft_admission_count": 0,
+        "generated_full_package_graft_mutations": 19200,
+        "gnfs_execution_count": 0,
+        "inferred_row_identity_count": 0,
+        "invented_source_or_payload_field_count": 0,
+        "lattice_reduction_execution_count": 0,
+        "missing_input_count": 0,
+        "p011_validator_acceptance_after_full_package_graft_count": 0,
+        "p723_minimal_denial_rows": 80,
+        "predecessor_rows_promoted_as_new_factor_evidence": 0,
+        "remote_or_gpu_execution_count": 0,
+        "solver_execution_count": 0,
+        "unparsable_input_count": 0,
+        "unsupported_factor_claims": 0
+      },
+      "duplicate_boundary": {
+        "borrowed_full_packages_promoted_as_same_row_evidence": 0,
+        "nonduplicate_delta": "denied-row accepted source-plus-witness/payload full-package graft corpus over P723 minimal denied rows and P722/P730/P732 accepted packages",
+        "p723_denied_rows_promoted": 0,
+        "p735_and_p738_used_as_duplicate_sensitive_controls_only": true,
+        "predecessor_rows_promoted_as_new_factor_evidence": 0
+      },
+      "input_paths": [
+        "agent_scheduler/RESEARCH_AGENT_SYSTEM.md",
+        "agent_scheduler/PAPER_DEVELOPMENT_PROTOCOL.md",
+        "agent_scheduler/prompts/worker_turn_v2.md",
+        "../reports/portfolio_graph/portfolio_graph.md",
+        "../reports/portfolio_graph/duplicate_risk_report.md",
+        "../reports/portfolio_graph/watch_status.json",
+        "../reports/research_directions/research_directions.md",
+        "../reports/research_directions/archive_index.md",
+        "../reports/research_directions/research_directions.json",
+        "../reports/research_directions/papers/certificate_multiplier_controls.md",
+        "problem_723_p679_denial_reason_minimal_counterexample_corpus/workstreams/P723-W01-p679-denial-reason-minimal-counterexample-corpus/report.json",
+        "problem_723_p679_denial_reason_minimal_counterexample_corpus/workstreams/P723-W01-p679-denial-reason-minimal-counterexample-corpus/p679_minimal_denial_rows.csv",
+        "problem_722_p679_accepted_witness_validator_replay_manifest/workstreams/P722-W01-p679-accepted-witness-validator-replay/report.json",
+        "problem_722_p679_accepted_witness_validator_replay_manifest/workstreams/P722-W01-p679-accepted-witness-validator-replay/p679_validator_replay_rows.csv",
+        "problem_730_p679_family_adapter_extension_partition/workstreams/P730-W01-p679-family-adapter-extension-partition/report.json",
+        "problem_730_p679_family_adapter_extension_partition/workstreams/P730-W01-p679-family-adapter-extension-partition/extension_partition_rows.csv",
+        "problem_732_p679_original_extension_certificate_admission_surface/workstreams/P732-W01-p679-original-extension-certificate-admission-surface/report.json",
+        "problem_732_p679_original_extension_certificate_admission_surface/workstreams/P732-W01-p679-original-extension-certificate-admission-surface/p679_admission_surface_rows.csv",
+        "problem_735_p679_denied_source_splice_nonpromotion_falsifier/workstreams/P735-W01-p679-denied-source-splice-nonpromotion-falsifier/report.json",
+        "problem_738_p679_denied_payload_splice_nonpromotion_falsifier/workstreams/P738-W01-p679-denied-payload-splice-nonpromotion-falsifier/report.json"
+      ],
+      "output_paths": [
+        {
+          "kind": "builder",
+          "path": "problem_739_p679_denied_full_package_graft_nonpromotion_falsifier/workstreams/P739-W01-p679-denied-full-package-graft-nonpromotion-falsifier/build_p679_denied_full_package_graft.py",
+          "sha256": "8ad363b8662de766663985767f8718d86bdce9641967b3574fa5721654a68e8c"
+        },
+        {
+          "kind": "report_json",
+          "path": "problem_739_p679_denied_full_package_graft_nonpromotion_falsifier/workstreams/P739-W01-p679-denied-full-package-graft-nonpromotion-falsifier/report.json",
+          "sha256": "8a6f074ae60ee85f1c44299fa2fd74847ffcb8c0d8088b56d2b24fdf3c978ff4"
+        },
+        {
+          "kind": "denied_full_package_graft_rows_csv",
+          "path": "problem_739_p679_denied_full_package_graft_nonpromotion_falsifier/workstreams/P739-W01-p679-denied-full-package-graft-nonpromotion-falsifier/denied_full_package_graft_rows.csv",
+          "rows": 19200,
+          "sha256": "ce04b130345e2f90f5c1dcac9f42ee3b6aa98ca34d939de74319a588b31da896"
+        },
+        {
+          "kind": "lean_skeleton",
+          "path": "problem_739_p679_denied_full_package_graft_nonpromotion_falsifier/workstreams/P739-W01-p679-denied-full-package-graft-nonpromotion-falsifier/P679DeniedFullPackageGraft.lean",
+          "sha256": "80438019c249d380a08f63235032374d2c532192d067d10e6c2de1034016efa8"
+        },
+        {
+          "kind": "result_note",
+          "path": "problem_739_p679_denied_full_package_graft_nonpromotion_falsifier/workstreams/P739-W01-p679-denied-full-package-graft-nonpromotion-falsifier/RESULT.md",
+          "sha256": "1125f8a2f2a15e008377024593ab311cfa842da24080050846cc3cf32c5bffcc"
+        },
+        {
+          "kind": "status",
+          "path": "problem_739_p679_denied_full_package_graft_nonpromotion_falsifier/STATUS.md",
+          "sha256": "a1033d283ad1da49fcda9063b04e36a5d9e75bc20ea60020985e2dc3addf24d1"
+        },
+        {
+          "kind": "claims",
+          "path": "problem_739_p679_denied_full_package_graft_nonpromotion_falsifier/CLAIMS.yaml",
+          "sha256": "fb2f13221a580bdf12324ade326ff6c4117bd08a8d704339fa7ad7325ad60a93"
+        },
+        {
+          "kind": "backlog",
+          "path": "problem_739_p679_denied_full_package_graft_nonpromotion_falsifier/BACKLOG.md",
+          "sha256": "6439f7dc62123031bf464a5438aa18b5b659d4d7de160e829f21b6d0697c5ae5"
+        },
+        {
+          "kind": "handoff",
+          "path": "problem_739_p679_denied_full_package_graft_nonpromotion_falsifier/HANDOFF.md",
+          "sha256": "5ac6569d22429d8c848805f7d5fde956cd0de5d9ea6e2603a60e76a6b636c098"
+        },
+        {
+          "kind": "paper_plan",
+          "path": "problem_739_p679_denied_full_package_graft_nonpromotion_falsifier/PAPER_PLAN.md",
+          "sha256": "3369a96e33170091f4af501f0bd03cf6090a6cc333ea2c1ed29dc797c5fb4dc8"
+        },
+        {
+          "kind": "working_paper",
+          "path": "problem_739_p679_denied_full_package_graft_nonpromotion_falsifier/WORKING_PAPER.md",
+          "sha256": "68d37fd5a3bacdae966248b4164fdb0b9967f17b4a30f9f604267813c831cc29"
+        },
+        {
+          "kind": "dead_end_ledger",
+          "path": "problem_739_p679_denied_full_package_graft_nonpromotion_falsifier/DEAD_END_LEDGER.md",
+          "sha256": "37f368f1ee440ae25b46db2fac611c704a0db131c6df117cfe41f6197e52b91f"
+        },
+        {
+          "kind": "problem_state",
+          "path": "problem_739_p679_denied_full_package_graft_nonpromotion_falsifier/PROBLEM.yaml",
+          "sha256": "558b5d976a4959aafe7ad1311fbfb852a6a69c0b0f81fea49db82b4e80d0be6e"
+        },
+        {
+          "kind": "work_order",
+          "path": "problem_739_p679_denied_full_package_graft_nonpromotion_falsifier/work_orders/P739-W01-p679-denied-full-package-graft-nonpromotion-falsifier.yaml",
+          "sha256": "565017007fed85563a662e305ac1cf9780dfbfe308e82258ad2f40ba0ce76aab"
+        }
+      ],
+      "publication_effect": "adds mixed JSON/CSV/Lean nonpromotion evidence for the certificate_multiplier_controls lane",
+      "validation": [
+        "python3 -m py_compile build_p679_denied_full_package_graft.py",
+        "python3 build_p679_denied_full_package_graft.py with the work-order arguments",
+        "python3 -m json.tool report.json",
+        "python3 CSV header and 19,200-row parse check",
+        "lean P679DeniedFullPackageGraft.lean",
+        "python3 -m json.tool artifacts/manifest.json",
+        "rg forbidden-token scan over W01 workstream"
+      ],
+      "blockers": []
+    }
+  ],
+  "created_at": "2026-05-25T15:10:16Z",
+  "problem": "problem_739",
+  "updated_at": "2026-05-25T15:23:15Z",
+  "work_order_id": "P739-W01-p679-denied-full-package-graft-nonpromotion-falsifier"
+}

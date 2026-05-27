@@ -1,0 +1,143 @@
+{
+  "artifacts": [
+    {
+      "artifact_id": "P187-W01-row-level-endpoint-audit",
+      "commands": [
+        "python3 problem_187_fermat_rounding_policy_row_level_endpoint_audit/workstreams/P187-W01-row-level-endpoint-audit/p187_row_level_endpoint_audit.py --self-test --update-manifest"
+      ],
+      "created_at": "2026-05-23T03:36:45Z",
+      "description": "Row-level endpoint audit replay over P111 variants plus retained P174 and P179 rows/aggregate units.",
+      "guard_counters": {
+        "aggregate_units_row_expanded_by_guess": 0,
+        "balance_only_rows_promoted": 0,
+        "inherited_drift": 0,
+        "p111_variants_silently_dropped": 0,
+        "p174_inherited_drift_counters": {
+          "p078_mismatch_count": 0,
+          "p090_recurrence_mismatch_count": 0,
+          "p111_endpoint_source_mismatch_count": 0
+        },
+        "p174_rows_silently_dropped": 0,
+        "p179_guard_totals": {
+          "P067_arithmetic_mismatch_total": 0,
+          "P126_close_prime_public_n_shortcut_promotion_count": 0,
+          "P126_finite_claim_inherited_drift_count": 0,
+          "P126_supplied_source_public_speedup_promotion_count": 0,
+          "P126_unsupported_public_speedup_count": 0,
+          "P129_promoted_finite_label_inherited_drift_count": 0,
+          "P129_supplied_or_endpoint_public_speedup_promotion_count": 0,
+          "P129_total_inherited_drift_rows": 0,
+          "P129_unsupported_public_fermat_claim_count": 0,
+          "P152_p126_unsupported_public_speedup_count": 0,
+          "P152_p129_unsupported_public_fermat_claim_count": 0,
+          "P171_mismatch_counter_count": 0,
+          "P171_unsupported_factor_claim_rows": 0
+        },
+        "p179_rows_silently_dropped": 0,
+        "public_window_only_rows_promoted": 0,
+        "residue_density_only_rows_promoted": 0,
+        "rounding_policy_only_rows_promoted": 0,
+        "source_only_rows_promoted": 0,
+        "total_endpoint_rows_by_endpoint_evidence_family": {
+          "exact_first_success_endpoint": 65,
+          "exact_square_witness_endpoint": 73,
+          "retained_factor_payload_endpoint": 90
+        },
+        "unsupported_fermat_endpoint_rows_promoted": 0
+      },
+      "input_paths": [
+        "problem_111_fermat_window_rounding_endpoint_policy_gate/workstreams/P111-W01-rounding-endpoint-policy-linter/rounding_endpoint_variant_specs.json",
+        "problem_111_fermat_window_rounding_endpoint_policy_gate/workstreams/P111-W01-rounding-endpoint-policy-linter/rounding_endpoint_linter_report.json",
+        "problem_174_fermat_window_endpoint_normal_form_kernel/workstreams/P174-W01-fermat-endpoint-normal-form-lean-bridge/fermat_endpoint_normal_form_report.json",
+        "problem_179_square_gap_balance_source_endpoint_regression/workstreams/P179-W01-cross-source-endpoint-regression/p179_w01_endpoint_regression_report.json"
+      ],
+      "label_counts": {
+        "aggregate_cross_check": 1,
+        "balance_only": 660,
+        "exact_first_success_endpoint": 65,
+        "exact_square_witness_endpoint": 73,
+        "public_window_only": 95,
+        "residue_density_only": 7,
+        "retained_factor_payload_endpoint": 90,
+        "rounding_policy_only": 135,
+        "source_only": 1842,
+        "unjoined_fail_closed": 3,
+        "unsupported_fermat_endpoint": 1
+      },
+      "output_paths": [
+        "problem_187_fermat_rounding_policy_row_level_endpoint_audit/workstreams/P187-W01-row-level-endpoint-audit/p187_row_level_endpoint_audit.py",
+        "problem_187_fermat_rounding_policy_row_level_endpoint_audit/workstreams/P187-W01-row-level-endpoint-audit/p187_w01_row_level_endpoint_audit_report.json",
+        "problem_187_fermat_rounding_policy_row_level_endpoint_audit/workstreams/P187-W01-row-level-endpoint-audit/p187_w01_endpoint_audit_table.md",
+        "problem_187_fermat_rounding_policy_row_level_endpoint_audit/workstreams/P187-W01-row-level-endpoint-audit/RESULT.md"
+      ],
+      "predecessor_coverage": {
+        "normalized_total_rows": 2972,
+        "p111_variant_rows": 405,
+        "p174_aggregate_cross_checks": 1,
+        "p174_p111_aggregate_multiplicity": 405,
+        "p174_retained_rows": 33,
+        "p179_aggregate_only_units": 11,
+        "p179_retained_rows_or_aggregate_units": 2534
+      },
+      "sha256": {
+        "problem_111_fermat_window_rounding_endpoint_policy_gate/workstreams/P111-W01-rounding-endpoint-policy-linter/rounding_endpoint_linter_report.json": "d0ae5db5328d5a624a0a81b564feb264f353e2c53ee30f4a0ed36719c09019b3",
+        "problem_111_fermat_window_rounding_endpoint_policy_gate/workstreams/P111-W01-rounding-endpoint-policy-linter/rounding_endpoint_variant_specs.json": "4e866876c3fbf58708cc2c69d9c09a3bf20634040cea7c1a4d8571e637827f3a",
+        "problem_174_fermat_window_endpoint_normal_form_kernel/workstreams/P174-W01-fermat-endpoint-normal-form-lean-bridge/fermat_endpoint_normal_form_report.json": "139b1193fce34bb8e6ab39ae2e151c05d8228e047c5be019f1d5bc6ceac46620",
+        "problem_179_square_gap_balance_source_endpoint_regression/workstreams/P179-W01-cross-source-endpoint-regression/p179_w01_endpoint_regression_report.json": "09cc4958884aa7131304f56a999f958ad4b72dc1ca9e357f956a2e32958a6737",
+        "problem_187_fermat_rounding_policy_row_level_endpoint_audit/workstreams/P187-W01-row-level-endpoint-audit/RESULT.md": "d09978c55e8848bddfca54ca452a8803b8fc000c484fd8e0ee68a9528f836e3e",
+        "problem_187_fermat_rounding_policy_row_level_endpoint_audit/workstreams/P187-W01-row-level-endpoint-audit/p187_row_level_endpoint_audit.py": "873e4783d56321c3fc3000e6ee5cafa4f750506e8cca92d9488916df0afece97",
+        "problem_187_fermat_rounding_policy_row_level_endpoint_audit/workstreams/P187-W01-row-level-endpoint-audit/p187_w01_endpoint_audit_table.md": "db107fcd19a10ce7c96952f46c05ae6ba11b54222e72382a2094e780a5e4ec98",
+        "problem_187_fermat_rounding_policy_row_level_endpoint_audit/workstreams/P187-W01-row-level-endpoint-audit/p187_w01_row_level_endpoint_audit_report.json": "b294b0970b53531481e966cd91b2cc2db0f2eb0fcc65126501da17da1032be06"
+      },
+      "verdict_counts": {
+        "endpoint_rows": 228,
+        "fail_closed_rows": 3,
+        "nonendpoint_rows": 2741
+      }
+    },
+    {
+      "artifact_id": "P187-W02-row-table-independent-verifier",
+      "commands": [
+        "python3 problem_187_fermat_rounding_policy_row_level_endpoint_audit/workstreams/P187-W02-row-table-independent-verifier/p187_w02_independent_verifier.py --self-test --update-manifest"
+      ],
+      "created_at": "2026-05-23T03:46:20Z",
+      "description": "Independent verifier for W01 row-level endpoint audit report, compact table, manifest digests, and predecessor count/digest assumptions.",
+      "input_paths": [
+        "problem_187_fermat_rounding_policy_row_level_endpoint_audit/workstreams/P187-W01-row-level-endpoint-audit/p187_w01_row_level_endpoint_audit_report.json",
+        "problem_187_fermat_rounding_policy_row_level_endpoint_audit/workstreams/P187-W01-row-level-endpoint-audit/p187_w01_endpoint_audit_table.md",
+        "problem_111_fermat_window_rounding_endpoint_policy_gate/workstreams/P111-W01-rounding-endpoint-policy-linter/rounding_endpoint_variant_specs.json",
+        "problem_111_fermat_window_rounding_endpoint_policy_gate/workstreams/P111-W01-rounding-endpoint-policy-linter/rounding_endpoint_linter_report.json",
+        "problem_174_fermat_window_endpoint_normal_form_kernel/workstreams/P174-W01-fermat-endpoint-normal-form-lean-bridge/fermat_endpoint_normal_form_report.json",
+        "problem_179_square_gap_balance_source_endpoint_regression/workstreams/P179-W01-cross-source-endpoint-regression/p179_w01_endpoint_regression_report.json"
+      ],
+      "output_paths": [
+        "problem_187_fermat_rounding_policy_row_level_endpoint_audit/workstreams/P187-W02-row-table-independent-verifier/p187_w02_independent_verifier.py",
+        "problem_187_fermat_rounding_policy_row_level_endpoint_audit/workstreams/P187-W02-row-table-independent-verifier/p187_w02_verification_report.json",
+        "problem_187_fermat_rounding_policy_row_level_endpoint_audit/workstreams/P187-W02-row-table-independent-verifier/RESULT.md"
+      ],
+      "pass_fail_counters": {
+        "aggregate_only_promotions": 0,
+        "failure_count": 0,
+        "hash_paths_checked": 8,
+        "non_endpoint_label_promotions": 0,
+        "normalized_rows_checked": 2972,
+        "unjoined_fail_closed_policy_mismatches": 0
+      },
+      "self_referential_manifest_note": "The manifest file itself is parsed by the verifier but is not included in this artifact sha256 map to avoid a self-referential digest.",
+      "sha256": {
+        "problem_111_fermat_window_rounding_endpoint_policy_gate/workstreams/P111-W01-rounding-endpoint-policy-linter/rounding_endpoint_linter_report.json": "d0ae5db5328d5a624a0a81b564feb264f353e2c53ee30f4a0ed36719c09019b3",
+        "problem_111_fermat_window_rounding_endpoint_policy_gate/workstreams/P111-W01-rounding-endpoint-policy-linter/rounding_endpoint_variant_specs.json": "4e866876c3fbf58708cc2c69d9c09a3bf20634040cea7c1a4d8571e637827f3a",
+        "problem_174_fermat_window_endpoint_normal_form_kernel/workstreams/P174-W01-fermat-endpoint-normal-form-lean-bridge/fermat_endpoint_normal_form_report.json": "139b1193fce34bb8e6ab39ae2e151c05d8228e047c5be019f1d5bc6ceac46620",
+        "problem_179_square_gap_balance_source_endpoint_regression/workstreams/P179-W01-cross-source-endpoint-regression/p179_w01_endpoint_regression_report.json": "09cc4958884aa7131304f56a999f958ad4b72dc1ca9e357f956a2e32958a6737",
+        "problem_187_fermat_rounding_policy_row_level_endpoint_audit/workstreams/P187-W01-row-level-endpoint-audit/p187_w01_endpoint_audit_table.md": "db107fcd19a10ce7c96952f46c05ae6ba11b54222e72382a2094e780a5e4ec98",
+        "problem_187_fermat_rounding_policy_row_level_endpoint_audit/workstreams/P187-W01-row-level-endpoint-audit/p187_w01_row_level_endpoint_audit_report.json": "b294b0970b53531481e966cd91b2cc2db0f2eb0fcc65126501da17da1032be06",
+        "problem_187_fermat_rounding_policy_row_level_endpoint_audit/workstreams/P187-W02-row-table-independent-verifier/RESULT.md": "6be9f103d3718beb1d67ce0eede9b2a6925698fe3f020fea22c86931d8e65c45",
+        "problem_187_fermat_rounding_policy_row_level_endpoint_audit/workstreams/P187-W02-row-table-independent-verifier/p187_w02_independent_verifier.py": "5c9f3929431e7d0d5beb8aaa97d560115685001ee45e2a269e2398e3a2f4aa3c",
+        "problem_187_fermat_rounding_policy_row_level_endpoint_audit/workstreams/P187-W02-row-table-independent-verifier/p187_w02_verification_report.json": "f5ec71be0027c3a7987900e1863b1ba196f90c40a91a5f335adb751e272c34ea"
+      },
+      "verification_status": "passed"
+    }
+  ],
+  "created_at": "2026-05-23T03:32:49Z",
+  "problem": "problem_187"
+}

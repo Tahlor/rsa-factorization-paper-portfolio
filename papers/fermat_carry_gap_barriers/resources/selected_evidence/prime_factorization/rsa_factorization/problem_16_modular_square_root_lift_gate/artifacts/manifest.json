@@ -1,0 +1,92 @@
+{
+  "artifacts": [
+    {
+      "path": "problem_16_modular_square_root_lift_gate/workstreams/P016-W01-lift-tree-density-enumerator/lift_tree_density_enumerator.py",
+      "kind": "script",
+      "work_order_id": "P016-W01-lift-tree-density-enumerator",
+      "sha256": "1186e13dcf2fcc5132d392c617f759d137da743c5376f420244d382f7437a9c5",
+      "command_lines": [
+        "python3 problem_16_modular_square_root_lift_gate/workstreams/P016-W01-lift-tree-density-enumerator/lift_tree_density_enumerator.py --self-test",
+        "python3 problem_16_modular_square_root_lift_gate/workstreams/P016-W01-lift-tree-density-enumerator/lift_tree_density_enumerator.py --samples-per-bits 2"
+      ],
+      "sample_parameters": {
+        "seed": 1601,
+        "bit_sizes": [32, 48, 64],
+        "samples_per_bits": 2,
+        "modulus_families": [
+          "pow2_to_2^8",
+          "pow2_to_2^10",
+          "pow3_to_3^5",
+          "pow5_to_5^4",
+          "mixed_3^3_5^2"
+        ]
+      }
+    },
+    {
+      "path": "problem_16_modular_square_root_lift_gate/workstreams/P016-W01-lift-tree-density-enumerator/lift_tree_density_results.json",
+      "kind": "result_json",
+      "work_order_id": "P016-W01-lift-tree-density-enumerator",
+      "sha256": "8e43340746978395ee223614ee6f41770810af39e48edf855cdd4a0011c9161a",
+      "command_lines": [
+        "python3 problem_16_modular_square_root_lift_gate/workstreams/P016-W01-lift-tree-density-enumerator/lift_tree_density_enumerator.py --samples-per-bits 2",
+        "python3 -m json.tool problem_16_modular_square_root_lift_gate/workstreams/P016-W01-lift-tree-density-enumerator/lift_tree_density_results.json >/dev/null"
+      ],
+      "sample_parameters": {
+        "seed": 1601,
+        "bit_sizes": [32, 48, 64],
+        "samples_per_bits": 2,
+        "row_count": 192
+      }
+    },
+    {
+      "path": "problem_16_modular_square_root_lift_gate/workstreams/P016-W01-lift-tree-density-enumerator/RESULT.md",
+      "kind": "workstream_result",
+      "work_order_id": "P016-W01-lift-tree-density-enumerator",
+      "sha256": "771eebf9756156f6489923dc6ba6a8180a4eb5009a13efc3565acf509946d718"
+    },
+    {
+      "path": "problem_16_modular_square_root_lift_gate/workstreams/P016-W02-final-row-ambiguity-certificate/final_row_ambiguity_verifier.py",
+      "kind": "script",
+      "work_order_id": "P016-W02-final-row-ambiguity-certificate",
+      "sha256": "f616acdfea6805c74048ca2428088c497871386b2bd00a12edffc56fed89a5b6",
+      "command_lines": [
+        "python3 problem_16_modular_square_root_lift_gate/workstreams/P016-W02-final-row-ambiguity-certificate/final_row_ambiguity_verifier.py --self-test",
+        "python3 problem_16_modular_square_root_lift_gate/workstreams/P016-W02-final-row-ambiguity-certificate/final_row_ambiguity_verifier.py"
+      ],
+      "input_paths": [
+        "problem_16_modular_square_root_lift_gate/workstreams/P016-W01-lift-tree-density-enumerator/lift_tree_density_results.json"
+      ]
+    },
+    {
+      "path": "problem_16_modular_square_root_lift_gate/workstreams/P016-W02-final-row-ambiguity-certificate/final_row_ambiguity_certificate.json",
+      "kind": "certificate_json",
+      "work_order_id": "P016-W02-final-row-ambiguity-certificate",
+      "sha256": "84023b526799cc8c11aae2a3f824a3a1ef6e69fd54a85185dc8c59e016b446f8",
+      "command_lines": [
+        "python3 problem_16_modular_square_root_lift_gate/workstreams/P016-W02-final-row-ambiguity-certificate/final_row_ambiguity_verifier.py",
+        "python3 -m json.tool problem_16_modular_square_root_lift_gate/workstreams/P016-W02-final-row-ambiguity-certificate/final_row_ambiguity_certificate.json >/dev/null"
+      ],
+      "summary": {
+        "verified_final_level_rows": 30,
+        "rows_with_true_midpoint_allowed": 30,
+        "rows_with_distinct_allowed_witness": 30,
+        "all_verification_flags_passed": true
+      }
+    },
+    {
+      "path": "problem_16_modular_square_root_lift_gate/workstreams/P016-W02-final-row-ambiguity-certificate/FINITE_AMBIGUITY_THEOREM_TARGET.md",
+      "kind": "theorem_target_note",
+      "work_order_id": "P016-W02-final-row-ambiguity-certificate",
+      "sha256": "94f92767cdbc77e7427629111daf9923397f637dd0d2faebbb3e8a18a47623ad"
+    },
+    {
+      "path": "problem_16_modular_square_root_lift_gate/workstreams/P016-W02-final-row-ambiguity-certificate/RESULT.md",
+      "kind": "workstream_result",
+      "work_order_id": "P016-W02-final-row-ambiguity-certificate",
+      "sha256": "992eeb8bf9ae7a079dd0ad52ca723a5fb7175844217f5cabbe68eb7abd42298f"
+    }
+  ],
+  "created_at": "2026-05-21T22:35:21Z",
+  "problem": "problem_16",
+  "updated_at": "2026-05-21T22:48:38Z"
+}

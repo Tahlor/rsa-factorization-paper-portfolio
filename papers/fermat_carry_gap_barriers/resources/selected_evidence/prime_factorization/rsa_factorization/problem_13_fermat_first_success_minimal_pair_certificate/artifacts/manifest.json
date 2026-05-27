@@ -1,0 +1,45 @@
+{
+  "artifact_status": "p013_closed_success_metric_met",
+  "artifacts": [
+    {
+      "id": "P013-W01-lean-certificate",
+      "path": "workstreams/P013-W01-minimal-pair-fermat-certificate/minimal_pair_fermat_certificate.lean",
+      "type": "lean_certificate",
+      "description": "No-sorry finite minimal-midpoint odd factor-pair Fermat certificate."
+    },
+    {
+      "id": "P013-W01-fixture-generator",
+      "path": "workstreams/P013-W01-minimal-pair-fermat-certificate/minimal_pair_fixture.py",
+      "type": "cpu_fixture_generator",
+      "description": "Deterministic known-semiprime divisor-pair midpoint fixture generator."
+    },
+    {
+      "id": "P013-W01-fixture-json",
+      "path": "artifacts/P013-W01-minimal-pair-fixture.json",
+      "type": "json_fixture",
+      "description": "Generated 32, 48, 64, and 80 bit known odd semiprime midpoint identity table."
+    },
+    {
+      "id": "P013-W01-result",
+      "path": "workstreams/P013-W01-minimal-pair-fermat-certificate/RESULT.md",
+      "type": "workstream_result",
+      "description": "Worker result with checked theorem names, commands, boundaries, and paper impact."
+    },
+    {
+      "id": "P013-W02-lean-positive-odd-closure",
+      "path": "workstreams/P013-W02-odd-positive-side-condition-closure/odd_positive_side_condition_closure.lean",
+      "type": "lean_certificate",
+      "description": "No-placeholder finite positive-odd closure for P013-W01 square-gap side conditions."
+    },
+    {
+      "id": "P013-W02-result",
+      "path": "workstreams/P013-W02-odd-positive-side-condition-closure/RESULT.md",
+      "type": "workstream_result",
+      "description": "Worker result with checked P013-W02 theorem names, commands, boundaries, and paper impact."
+    }
+  ],
+  "closed_at": "2026-05-21T19:23:43Z",
+  "closure_summary": "P013-W01 and P013-W02 meet the finite Fermat first-success minimal-pair certificate success metric; no further P013 solver order remains in scope.",
+  "created_at": "2026-05-21T18:59:34Z",
+  "problem": "problem_13"
+}

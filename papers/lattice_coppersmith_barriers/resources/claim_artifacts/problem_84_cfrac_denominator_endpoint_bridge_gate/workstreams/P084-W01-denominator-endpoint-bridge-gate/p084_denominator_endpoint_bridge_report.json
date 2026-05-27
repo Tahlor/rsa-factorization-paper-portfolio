@@ -1,0 +1,91 @@
+{
+  "claim_boundary": "Finite replay only for the two named P072 supplied toy RSA-style CFRAC fixtures over N=2386591561. The replay verifies square congruence status and P082-style endpoint reason codes; it does not claim relation generation, smoothness yield, asymptotic speed-up, GNFS improvement, or practical RSA breakage.",
+  "rows": [
+    {
+      "expected": {
+        "minus_endpoint_class": "nontrivial",
+        "minus_gcd": 47609,
+        "plus_endpoint_class": "nontrivial",
+        "plus_gcd": 50129,
+        "reason_code": "selected_branch_nontrivial_factor",
+        "selected_branch": "minus",
+        "square_congruence_valid": true,
+        "x_square_mod_N": 489482672,
+        "y_square_mod_N": 489482672
+      },
+      "inputs": {
+        "N": 2386591561,
+        "declared_branch": "minus",
+        "declared_d": 47609,
+        "minus_branch_subtraction": "Nat.sub/max(x-y,0)",
+        "x": 2162071595,
+        "y": 1811955009
+      },
+      "mismatches": [],
+      "observed": {
+        "minus_endpoint_class": "nontrivial",
+        "minus_gcd": 47609,
+        "plus_endpoint_class": "nontrivial",
+        "plus_gcd": 50129,
+        "reason_code": "selected_branch_nontrivial_factor",
+        "selected_branch": "minus",
+        "square_congruence_valid": true,
+        "x_square_mod_N": 489482672,
+        "y_square_mod_N": 489482672
+      },
+      "row_class": "w04_repairable_corrected_compact",
+      "row_id": "w04_compact_repair_32-0_factor_recovery_sample_0",
+      "source_row_id": "32-0:factor_recovery_sample[0]"
+    },
+    {
+      "expected": {
+        "endpoint_classification": "skipped_square_congruence_mismatch",
+        "reason_code": "SQUARE_CONGRUENCE_MISMATCH",
+        "square_congruence_valid": false,
+        "x_square_mod_N": 489482672,
+        "y_square_mod_N": 2375084726
+      },
+      "inputs": {
+        "N": 2386591561,
+        "declared_branch": "plus",
+        "declared_d": 47609,
+        "minus_branch_subtraction": "Nat.sub/max(x-y,0)",
+        "x": 2162071595,
+        "y": 2097791289
+      },
+      "mismatches": [],
+      "observed": {
+        "endpoint_classification": "skipped_square_congruence_mismatch",
+        "reason_code": "SQUARE_CONGRUENCE_MISMATCH",
+        "square_congruence_valid": false,
+        "x_square_mod_N": 489482672,
+        "y_square_mod_N": 2375084726
+      },
+      "row_class": "w03_original_malformed_compact",
+      "row_id": "w03_original_malformed_32-0_factor_recovery_sample_0",
+      "source_row_id": "32-0:factor_recovery_sample[0]"
+    }
+  ],
+  "schema_version": 1,
+  "source_paths": [
+    "problem_72_cfrac_denominator_free_equivalence_gate/workstreams/P072-W01-denominator-free-equivalence-gate/p072_denominator_free_gate_result.json",
+    "problem_72_cfrac_denominator_free_equivalence_gate/workstreams/P072-W02-general-denominator-free-product-lemma/denominator_free_product_lemma.lean",
+    "problem_82_square_congruence_trivial_endpoint_boundary/workstreams/P082-W01-square-congruence-endpoint-classifier/square_endpoint_classifier.lean",
+    "problem_82_square_congruence_trivial_endpoint_boundary/workstreams/P082-W01-square-congruence-endpoint-classifier/square_endpoint_replay_report.json"
+  ],
+  "source_sha256": {
+    "problem_72_cfrac_denominator_free_equivalence_gate/workstreams/P072-W01-denominator-free-equivalence-gate/p072_denominator_free_gate_result.json": "5f32815a7272718d37de3953f9f451e57b8ab44469a790234c897004be51c973",
+    "problem_72_cfrac_denominator_free_equivalence_gate/workstreams/P072-W02-general-denominator-free-product-lemma/denominator_free_product_lemma.lean": "8e74d18326d166d947c3a78c34d1be75df53a809f847027afb73e635391382da",
+    "problem_82_square_congruence_trivial_endpoint_boundary/workstreams/P082-W01-square-congruence-endpoint-classifier/square_endpoint_classifier.lean": "5e8201683c9c78e7d10a4533353665e4a67b4f705d988a57cc2c819a40bc4f5a",
+    "problem_82_square_congruence_trivial_endpoint_boundary/workstreams/P082-W01-square-congruence-endpoint-classifier/square_endpoint_replay_report.json": "bb20d7db31d711c35064edcac139ea0e04e7a49569ef37d59d52e169c809ffb9"
+  },
+  "status": "passed",
+  "summary": {
+    "accepted_row_id": "w04_compact_repair_32-0_factor_recovery_sample_0",
+    "expected_vs_observed_mismatch_count": 0,
+    "rejected_row_id": "w03_original_malformed_32-0_factor_recovery_sample_0",
+    "rows_checked": 2,
+    "zero_mismatches": true
+  },
+  "work_order_id": "P084-W01-denominator-endpoint-bridge-gate"
+}

@@ -1,0 +1,1414 @@
+{
+  "edge_count": 68,
+  "edges": [
+    {
+      "contexts": [
+        "tifact_delta` against the generated portfolio graph, duplicate-risk report, and closed P403 theorem-index result. 3. Done 2026-05-24T05:13:54Z worker turn: ran `work_orders/P409-"
+      ],
+      "count": 1,
+      "relation": "evidence_reference",
+      "source": "P409",
+      "source_docs": [
+        "BACKLOG.md"
+      ],
+      "target": "P403",
+      "target_known": true
+    },
+    {
+      "contexts": [
+        "0 source-union Lean surface, P319 publication spine, P330 boundary replay, and the closed P403 theorem/citation index as a duplicate-risk boundary. ## Figure/Table/Theorem Plan - D...",
+        "te-Risk Outcome W01 was not duplicate packaging as executed. It used P376/P377/P360/P383/P403 as fixed predecessor evidence and added the P409-owned delta: a deterministic checker...",
+        "s or active problem folders outside the allowed write scope. - Do not rerun P376, P383, P403, P377, or P360 as the whole deliverable; use them only as fixed predecessor evidence. -"
+      ],
+      "count": 3,
+      "relation": "predecessor_spine",
+      "source": "P409",
+      "source_docs": [
+        "PAPER_PLAN.md",
+        "DEAD_END_LEDGER.md",
+        "prime_factorization/rsa_factorization/problem_409_public_private_positive_control_risk_lean_surface/work_orders/P409-W01-p383-public-private-risk-lean-surface.yaml"
+      ],
+      "target": "P403",
+      "target_known": true
+    },
+    {
+      "contexts": [
+        "already supplies the 143-row public/private join audit plus W02 reviewer-risk table, and P403 supplies the P376 theorem/citation Lean index. W01 stayed inside the allowed nonduplic...",
+        "P383 reviewer-risk Lean surface; it does not only rebuild the P376 ledger, P383 CSV, or P403 theorem/citation index. - Formalization risk: the Lean surface is paired with exact P38...",
+        "assembly or manager closure. Another solver work order should not rebuild P376, P383, or P403 surfaces unless a manager records a new nonduplicate delta."
+      ],
+      "count": 6,
+      "relation": "reference",
+      "source": "P409",
+      "source_docs": [
+        "STATUS.md",
+        "PAPER_PLAN.md",
+        "HANDOFF.md",
+        "DEAD_END_LEDGER.md",
+        "BACKLOG.md"
+      ],
+      "target": "P403",
+      "target_known": true
+    },
+    {
+      "contexts": [
+        "-family, and positive-control predicates. Rebuilding the P376 ledger, P383 join audit, or P403 theorem/citation index would be duplicate packaging. graph_new_artifact_delta: |- N",
+        "lication triage or manuscript assembly; a second solver task that only rebuilds P376/P383/P403 tables would be duplicate packaging.",
+        "solver task that only rebuilds the P376 ledger, P383 join audit, P383 W02 risk table, or P403 theorem/citation bridge should be rejected as duplicate packaging."
+      ],
+      "count": 3,
+      "relation": "supersession_or_duplicate",
+      "source": "P409",
+      "source_docs": [
+        "PROBLEM.yaml",
+        "STATUS.md",
+        "DEAD_END_LEDGER.md"
+      ],
+      "target": "P403",
+      "target_known": true
+    },
+    {
+      "contexts": [
+        "ace, P383 supplies the 143-row public/private join audit and W02 reviewer-risk table, and P403 has closed the P376 theorem/citation Lean index. P409-W01 stayed inside the allowed n...",
+        "repackage the P376 ledger, P377/P360 source-union surface, P383 join audit/risk table, or P403 theorem/citation bridge.\" stop_category: goal_achieved stop_label: \"W01 P383 revi",
+        "n surface; P383 owns the 143-row public/private join audit and W02 reviewer-risk table; P403 owns the P376 theorem/citation Lean index. P409 is allowed only as a P383-owned reviewe"
+      ],
+      "count": 3,
+      "relation": "work_order_reference",
+      "source": "P409",
+      "source_docs": [
+        "PROBLEM.yaml",
+        "prime_factorization/rsa_factorization/problem_409_public_private_positive_control_risk_lean_surface/work_orders/P409-W01-p383-public-private-risk-lean-surface.yaml"
+      ],
+      "target": "P403",
+      "target_known": true
+    },
+    {
+      "contexts": [
+        "create identities or endpoint claims. ## Core Claim Supported W01 claim: over the fixed P403 theorem/citation bridge, deterministic corruptions of theorem labels, source-problem id...",
+        "on count, and identity-inference flag. A small summary table should preserve the original P403 counters and report 404/404 fail-closed mutations. Evidence paths: - `workstreams/P41...",
+        "nters and report 404/404 fail-closed mutations. Evidence paths: - `workstreams/P411-W01-p403-theorem-mutation-suite/p411_p403_theorem_mutation_report.json` - `workstreams/P411-W01-..."
+      ],
+      "count": 17,
+      "relation": "evidence_reference",
+      "source": "P411",
+      "source_docs": [
+        "PAPER_PLAN.md",
+        "WORKING_PAPER.md",
+        "HANDOFF.md",
+        "BACKLOG.md",
+        "prime_factorization/rsa_factorization/problem_411_cross_family_positive_control_theorem_mutation_suite/workstreams/P411-W01-p403-theorem-mutation-suite/RESULT.md"
+      ],
+      "target": "P403",
+      "target_known": true
+    },
+    {
+      "contexts": [
+        "ns=0, rows_with_direct_or_source_labels=76, rows_missing_explicit_labels=25, and original P403 counters preserved. baseline: |- P403 positive-control theorem index, P376 cross-fa",
+        "rows_missing_explicit_labels=25, and original P403 counters preserved. baseline: |- P403 positive-control theorem index, P376 cross-family endpoint positive-control ledger, P383",
+        "em labels must not create identities or endpoint claims. next_thread_to_tug: |- Use P403's 101-row theorem index as the fixture and mutate source-problem ids, theorem labels, cit"
+      ],
+      "count": 14,
+      "relation": "predecessor_spine",
+      "source": "P411",
+      "source_docs": [
+        "PROBLEM.yaml",
+        "STATUS.md",
+        "CLAIMS.yaml",
+        "PAPER_PLAN.md",
+        "prime_factorization/rsa_factorization/problem_411_cross_family_positive_control_theorem_mutation_suite/work_orders/P411-W01-p403-theorem-mutation-suite.yaml"
+      ],
+      "target": "P403",
+      "target_known": true
+    },
+    {
+      "contexts": [
+        "ivate reviewer-risk Lean surface. P411 remains nonduplicate only if W01 mutates the fixed P403 bridge and proves corrupted theorem labels, source-problem ids, citation keys, and at...",
+        "es or unsupported endpoint/factor promotion. Completed Work Order: `work_orders/P411-W01-p403-theorem-mutation-suite.yaml`. W01 Result: `P411-W01-p403-theorem-mutation-suite` produ...",
+        "rk Order: `work_orders/P411-W01-p403-theorem-mutation-suite.yaml`. W01 Result: `P411-W01-p403-theorem-mutation-suite` produced a deterministic standard-library Python checker, comp..."
+      ],
+      "count": 27,
+      "relation": "reference",
+      "source": "P411",
+      "source_docs": [
+        "STATUS.md",
+        "HANDOFF.md",
+        "DEAD_END_LEDGER.md",
+        "BACKLOG.md",
+        "prime_factorization/rsa_factorization/problem_411_cross_family_positive_control_theorem_mutation_suite/workstreams/P411-W01-p403-theorem-mutation-suite/RESULT.md"
+      ],
+      "target": "P403",
+      "target_known": true
+    },
+    {
+      "contexts": [
+        "problem_403_cross_family_positive_control_theorem_index/workstreams/P403-W01-positive-control-theorem-index/p403_positive_control_theorem_index_report.json",
+        "problem_403_cross_family_positive_control_theorem_index/workstreams/P403-W01-positive-control-theorem-index/p403_positive_control_theorem_index.csv",
+        "problem_403_cross_family_positive_control_theorem_index/workstreams/P403-W01-positive-control-theorem-index/P403PositiveControlTheoremIndex.lean"
+      ],
+      "count": 9,
+      "relation": "source_path",
+      "source": "P411",
+      "source_docs": [
+        "PROBLEM.yaml:source_paths_or_urls"
+      ],
+      "target": "P403",
+      "target_known": true
+    },
+    {
+      "contexts": [
+        "outine tuning, or practical RSA-break claim is in scope. stop_condition: |- Stop if P403 row or label counts drift, if mutation logic duplicates P409 public/private predicates, o",
+        "ent addition; further solver work visible from the graph would only repackage P376, P383, P403, P409, or the completed P411 matrix unless a new artifact delta is named.\" stop_categ",
+        "the 101-row theorem/citation bridge over P376, and the duplicate-risk report says further P403 work would duplicate the P376 ledger, P383 join audit, or completed P403 bridge. P409..."
+      ],
+      "count": 15,
+      "relation": "supersession_or_duplicate",
+      "source": "P411",
+      "source_docs": [
+        "PROBLEM.yaml",
+        "STATUS.md",
+        "PAPER_PLAN.md",
+        "DEAD_END_LEDGER.md",
+        "prime_factorization/rsa_factorization/problem_411_cross_family_positive_control_theorem_mutation_suite/work_orders/P411-W01-p403-theorem-mutation-suite.yaml"
+      ],
+      "target": "P403",
+      "target_known": true
+    },
+    {
+      "contexts": [
+        "ibution_route: \"barrier_result\" source_type: \"self_originated\" summary: |- Mutate P403 cross-family positive-control theorem labels and citation keys so unsupported joins fail",
+        "e-problem swap, duplicate citation-key, and attachment-status flip mutations over all 101 P403 rows. Success requires mutated_cases=404, fail_closed_mutations=404, unsupported_endp...",
+        "s theorem labels, source problem ids, structural attachment classes, and citation keys in P403, requiring no inferred cross-family identity and no unsupported endpoint or factor pr..."
+      ],
+      "count": 67,
+      "relation": "work_order_reference",
+      "source": "P411",
+      "source_docs": [
+        "PROBLEM.yaml",
+        "CLAIMS.yaml",
+        "prime_factorization/rsa_factorization/problem_411_cross_family_positive_control_theorem_mutation_suite/work_orders/P411-W01-p403-theorem-mutation-suite.yaml"
+      ],
+      "target": "P403",
+      "target_known": true
+    },
+    {
+      "contexts": [
+        "tnote empirical replay evidence unless a distinct checkable artifact delta beyond P403/P409 is named."
+      ],
+      "count": 1,
+      "relation": "evidence_reference",
+      "source": "P411",
+      "source_docs": [
+        "BACKLOG.md"
+      ],
+      "target": "P409",
+      "target_known": true
+    },
+    {
+      "contexts": [
+        "ve problem folders outside the allowed write scope. - Do not rerun P376, P383, P403, or P409 as the whole deliverable; use them only as fixed predecessor evidence. - Do not invent"
+      ],
+      "count": 1,
+      "relation": "predecessor_spine",
+      "source": "P411",
+      "source_docs": [
+        "prime_factorization/rsa_factorization/problem_411_cross_family_positive_control_theorem_mutation_suite/work_orders/P411-W01-p403-theorem-mutation-suite.yaml"
+      ],
+      "target": "P409",
+      "target_known": true
+    },
+    {
+      "contexts": [
+        "he cross-family positive-control ledger, P383 supplies the public/private join audit, and P409 is active for a separate P383-owned reviewer-risk Lean surface. ## Figure/Table/Theor...",
+        "high. W01 must not become another P376 ledger, P383 join audit, P403 theorem index, or P409 reviewer-risk surface. - Rows with missing theorem labels are allowed only as explicit f...",
+        "icit labels, and original P403 counters preserved. Do not rebuild P376, P383, P403, or P409 as a successor deliverable. Manager closure as appendix/footnote empirical replay eviden..."
+      ],
+      "count": 4,
+      "relation": "reference",
+      "source": "P411",
+      "source_docs": [
+        "PAPER_PLAN.md",
+        "HANDOFF.md",
+        "prime_factorization/rsa_factorization/problem_411_cross_family_positive_control_theorem_mutation_suite/workstreams/P411-W01-p403-theorem-mutation-suite/RESULT.md"
+      ],
+      "target": "P409",
+      "target_known": true
+    },
+    {
+      "contexts": [
+        "op_condition: |- Stop if P403 row or label counts drift, if mutation logic duplicates P409 public/private predicates, or if source identities must be inferred rather than read from",
+        "-problem ids, citation keys, and attachment statuses. Rebuilding any predecessor table or P409 surface is duplicate packaging. graph_new_artifact_delta: |- New artifact is a theo",
+        "dition; further solver work visible from the graph would only repackage P376, P383, P403, P409, or the completed P411 matrix unless a new artifact delta is named.\" stop_category: g"
+      ],
+      "count": 6,
+      "relation": "supersession_or_duplicate",
+      "source": "P411",
+      "source_docs": [
+        "PROBLEM.yaml",
+        "STATUS.md",
+        "DEAD_END_LEDGER.md",
+        "prime_factorization/rsa_factorization/problem_411_cross_family_positive_control_theorem_mutation_suite/work_orders/P411-W01-p403-theorem-mutation-suite.yaml"
+      ],
+      "target": "P409",
+      "target_known": true
+    },
+    {
+      "contexts": [
+        "st artifact over completed finite tables. deprecation_check: |- Deprecate if active P409's public/private positive-control risk surface absorbs the same P403 theorem-label mutati",
+        "the positive-control ledger; P383 already owns the public/private join audit; and active P409 is limited to a P383 reviewer-risk Lean surface. P411 remains active only for a P403-o...",
+        "owns the positive-control ledger, P383 owns the public/private join audit, and active P409 is limited to a P383 reviewer-risk Lean surface. P411 is allowed only as a P403-owned t"
+      ],
+      "count": 3,
+      "relation": "work_order_reference",
+      "source": "P411",
+      "source_docs": [
+        "PROBLEM.yaml",
+        "prime_factorization/rsa_factorization/problem_411_cross_family_positive_control_theorem_mutation_suite/work_orders/P411-W01-p403-theorem-mutation-suite.yaml"
+      ],
+      "target": "P409",
+      "target_known": true
+    },
+    {
+      "contexts": [
+        "reopen unless a future manager can name a nonduplicate artifact that is not the P411/P412 P403 theorem mutation matrix. Blocker: duplicate promotion. P412 duplicated P411, which wa...",
+        "e identities or endpoint claims. ## Core Claim Supported by W01: over the fixed 101-row P403 theorem/citation index, theorem-label deletion, source-problem swap, duplicate citation...",
+        "l-Closed Matrix P412-W01 tests a finite negative-control boundary over the fixed 101-row P403 positive-control theorem/citation index. The checker first validates the P403 report..."
+      ],
+      "count": 12,
+      "relation": "evidence_reference",
+      "source": "P412",
+      "source_docs": [
+        "STATUS.md",
+        "PAPER_PLAN.md",
+        "WORKING_PAPER.md",
+        "DEAD_END_LEDGER.md",
+        "prime_factorization/rsa_factorization/problem_412_cross_family_positive_control_theorem_mutation_suite/workstreams/P412-W01-p403-theorem-mutation-fail-closed-suite/RESULT.md"
+      ],
+      "target": "P403",
+      "target_known": true
+    },
+    {
+      "contexts": [
+        "ns=0, rows_with_direct_or_source_labels=76, rows_missing_explicit_labels=25, and original P403 counters preserved. baseline: |- P403 positive-control theorem index, P376 cross-fa",
+        "rows_missing_explicit_labels=25, and original P403 counters preserved. baseline: |- P403 positive-control theorem index, P376 cross-family endpoint positive-control ledger, P383",
+        "xternal data. graph_family: |- interval_endpoint_schema predecessor_spine: |- P403 cross-family positive-control theorem index, P376 cross-family endpoint positive-control"
+      ],
+      "count": 12,
+      "relation": "predecessor_spine",
+      "source": "P412",
+      "source_docs": [
+        "PROBLEM.yaml",
+        "STATUS.md",
+        "PAPER_PLAN.md",
+        "prime_factorization/rsa_factorization/problem_412_cross_family_positive_control_theorem_mutation_suite/work_orders/P412-W01-p403-theorem-mutation-fail-closed-suite.yaml"
+      ],
+      "target": "P403",
+      "target_known": true
+    },
+    {
+      "contexts": [
+        "9 owns the P383 public/private reviewer-risk Lean surface. P412 is kept active only for a P403-owned theorem-label/source-problem/ citation-key/attachment-status mutation matrix. A...",
+        "so P412 is preserved only as audit history. Completed Work Order: `work_orders/P412-W01-p403-theorem-mutation-fail-closed-suite.yaml`. Result: W01 produced the CPU-local standard-l...",
+        "es=404`, `fail_closed_mutations=404`, each of the four mutation families covering all 101 P403 rows, `unsupported_endpoint_or_factor_promotions=0`, `inferred_cross_family_identitie..."
+      ],
+      "count": 24,
+      "relation": "reference",
+      "source": "P412",
+      "source_docs": [
+        "STATUS.md",
+        "PAPER_PLAN.md",
+        "WORKING_PAPER.md",
+        "HANDOFF.md",
+        "BACKLOG.md",
+        "prime_factorization/rsa_factorization/problem_412_cross_family_positive_control_theorem_mutation_suite/workstreams/P412-W01-p403-theorem-mutation-fail-closed-suite/RESULT.md"
+      ],
+      "target": "P403",
+      "target_known": true
+    },
+    {
+      "contexts": [
+        "problem_403_cross_family_positive_control_theorem_index/workstreams/P403-W01-positive-control-theorem-index/p403_positive_control_theorem_index_report.json",
+        "problem_403_cross_family_positive_control_theorem_index/workstreams/P403-W01-positive-control-theorem-index/p403_positive_control_theorem_index.csv",
+        "problem_403_cross_family_positive_control_theorem_index/workstreams/P403-W01-positive-control-theorem-index/P403PositiveControlTheoremIndex.lean"
+      ],
+      "count": 9,
+      "relation": "source_path",
+      "source": "P412",
+      "source_docs": [
+        "PROBLEM.yaml:source_paths_or_urls"
+      ],
+      "target": "P403",
+      "target_known": true
+    },
+    {
+      "contexts": [
+        "outine tuning, or practical RSA-break claim is in scope. stop_condition: |- Stop if P403 row or label counts drift, if mutation logic duplicates P409 public/private predicates, o",
+        "r Risks - High duplicate risk: P412 must not rebuild the P376 ledger, P383 join audit, P403 theorem/citation bridge, or P409 reviewer-risk surface. - Mutation rows must preserve ex...",
+        "drops, and zero silent additions. The manifest and claims cite the W01 outputs and fixed P403 inputs. No solver work order is open. P412 is closed as duplicate-promotion cleanup: P..."
+      ],
+      "count": 3,
+      "relation": "supersession_or_duplicate",
+      "source": "P412",
+      "source_docs": [
+        "PROBLEM.yaml",
+        "PAPER_PLAN.md",
+        "HANDOFF.md"
+      ],
+      "target": "P403",
+      "target_known": true
+    },
+    {
+      "contexts": [
+        "ibution_route: \"barrier_result\" source_type: \"self_originated\" summary: |- Mutate P403 cross-family positive-control theorem labels and citation keys so unsupported joins fail",
+        "e-problem swap, duplicate citation-key, and attachment-status flip mutations over all 101 P403 rows. Success requires mutated_cases=404, fail_closed_mutations=404, unsupported_endp...",
+        "s theorem labels, source problem ids, structural attachment classes, and citation keys in P403, requiring no inferred cross-family identity and no unsupported endpoint or factor pr..."
+      ],
+      "count": 78,
+      "relation": "work_order_reference",
+      "source": "P412",
+      "source_docs": [
+        "PROBLEM.yaml",
+        "CLAIMS.yaml",
+        "prime_factorization/rsa_factorization/problem_412_cross_family_positive_control_theorem_mutation_suite/work_orders/P412-W01-p403-theorem-mutation-fail-closed-suite.yaml"
+      ],
+      "target": "P403",
+      "target_known": true
+    },
+    {
+      "contexts": [
+        "plicate-risk report closes P403 against further ledger/join/index repackaging, and active P409 owns the P383 public/private reviewer-risk Lean surface. P412 is kept active only for..."
+      ],
+      "count": 1,
+      "relation": "evidence_reference",
+      "source": "P412",
+      "source_docs": [
+        "STATUS.md"
+      ],
+      "target": "P409",
+      "target_known": true
+    },
+    {
+      "contexts": [
+        "dger rows, with P376/P383/P319/P330/ P360/P364/P371/P372 as fixed predecessor context and P409 as a separate public/private reviewer-risk surface. ## Figure/Table/Theorem Plan - Ta...",
+        "ve problem folders outside the allowed write scope. - Do not rerun P376, P383, P403, or P409 as the whole deliverable; use them only as fixed predecessor evidence. - Do not invent"
+      ],
+      "count": 2,
+      "relation": "predecessor_spine",
+      "source": "P412",
+      "source_docs": [
+        "PAPER_PLAN.md",
+        "prime_factorization/rsa_factorization/problem_412_cross_family_positive_control_theorem_mutation_suite/work_orders/P412-W01-p403-theorem-mutation-fail-closed-suite.yaml"
+      ],
+      "target": "P409",
+      "target_known": true
+    },
+    {
+      "contexts": [
+        "412 must not rebuild the P376 ledger, P383 join audit, P403 theorem/citation bridge, or P409 reviewer-risk surface. - Mutation rows must preserve explicit P403 row identities and s...",
+        "regenerate the P376 ledger, the P383 join audit, the completed P403 bridge, or the active P409 reviewer-risk Lean surface. ## Source Paths - `problem_403_cross_family_positive_cont..."
+      ],
+      "count": 2,
+      "relation": "reference",
+      "source": "P412",
+      "source_docs": [
+        "PAPER_PLAN.md",
+        "prime_factorization/rsa_factorization/problem_412_cross_family_positive_control_theorem_mutation_suite/workstreams/P412-W01-p403-theorem-mutation-fail-closed-suite/RESULT.md"
+      ],
+      "target": "P409",
+      "target_known": true
+    },
+    {
+      "contexts": [
+        "op_condition: |- Stop if P403 row or label counts drift, if mutation logic duplicates P409 public/private predicates, or if source identities must be inferred rather than read from"
+      ],
+      "count": 1,
+      "relation": "supersession_or_duplicate",
+      "source": "P412",
+      "source_docs": [
+        "PROBLEM.yaml"
+      ],
+      "target": "P409",
+      "target_known": true
+    },
+    {
+      "contexts": [
+        "st artifact over completed finite tables. deprecation_check: |- Deprecate if active P409's public/private positive-control risk surface absorbs the same P403 theorem-label mutati",
+        "ledger, P383 join audit, or completed P403 theorem/citation bridge. They also list active P409 as a distinct P383 public/private reviewer-risk Lean surface. P412 remains active onl...",
+        "sed behavior under adversarial corruption; it should close if W01 rebuilds P376/P383/P403/P409 artifacts or needs inferred identities. graph_new_artifact_delta: |- New artifact i"
+      ],
+      "count": 5,
+      "relation": "work_order_reference",
+      "source": "P412",
+      "source_docs": [
+        "PROBLEM.yaml",
+        "CLAIMS.yaml",
+        "prime_factorization/rsa_factorization/problem_412_cross_family_positive_control_theorem_mutation_suite/work_orders/P412-W01-p403-theorem-mutation-fail-closed-suite.yaml"
+      ],
+      "target": "P409",
+      "target_known": true
+    },
+    {
+      "contexts": [
+        "2. Do not reopen unless a future manager can name a nonduplicate artifact that is not the P411/P412 P403 theorem mutation matrix. Blocker: duplicate promotion. P412 duplicated P411..."
+      ],
+      "count": 1,
+      "relation": "evidence_reference",
+      "source": "P412",
+      "source_docs": [
+        "STATUS.md"
+      ],
+      "target": "P411",
+      "target_known": true
+    },
+    {
+      "contexts": [
+        "t_row_additions=0. Monitor review then closed P412 as duplicate-promotion cleanup because P411 was already promoted from the same candidate id and slug and completed the same P403..."
+      ],
+      "count": 1,
+      "relation": "predecessor_spine",
+      "source": "P412",
+      "source_docs": [
+        "PROBLEM.yaml"
+      ],
+      "target": "P411",
+      "target_known": true
+    },
+    {
+      "contexts": [
+        "te: closed by monitor review at 2026-05-24T05:40:55Z as duplicate promotion cleanup after P411 completed the same candidate id and slug. Graph/Duplicate Check: the 2026-05-24T05:15...",
+        "problem/ citation-key/attachment-status mutation matrix. A later monitor check found that P411 was already promoted from the same candidate id and slug and had completed the same m...",
+        "he P411/P412 P403 theorem mutation matrix. Blocker: duplicate promotion. P412 duplicated P411, which was already promoted from `candidate_cross_family_positive_control_theorem_muta..."
+      ],
+      "count": 4,
+      "relation": "reference",
+      "source": "P412",
+      "source_docs": [
+        "STATUS.md",
+        "BACKLOG.md"
+      ],
+      "target": "P411",
+      "target_known": true
+    },
+    {
+      "contexts": [
+        "403 inputs. No solver work order is open. P412 is closed as duplicate-promotion cleanup: P411 had already been promoted from the same candidate id and slug and completed the same m..."
+      ],
+      "count": 1,
+      "relation": "supersession_or_duplicate",
+      "source": "P412",
+      "source_docs": [
+        "HANDOFF.md"
+      ],
+      "target": "P411",
+      "target_known": true
+    },
+    {
+      "contexts": [
+        "rom candidate_cross_family_positive_control_theorem_mutation_suite_20260524T051123Z after P411 had already been promoted from the same candidate id and slug. P411 completed the sam...",
+        "0260524T051123Z after P411 had already been promoted from the same candidate id and slug. P411 completed the same P403 theorem/citation mutation fail-closed matrix. P412 duplicated..."
+      ],
+      "count": 2,
+      "relation": "work_order_reference",
+      "source": "P412",
+      "source_docs": [
+        "PROBLEM.yaml"
+      ],
+      "target": "P411",
+      "target_known": true
+    },
+    {
+      "contexts": [
+        "ay, P360 source-union Lean surface, P319/P330 publication-boundary replays, and P411/P425 P403 theorem/citation mutation evidence. ## Figure/Table/Theorem Plan W01 table complete..."
+      ],
+      "count": 1,
+      "relation": "evidence_reference",
+      "source": "P427",
+      "source_docs": [
+        "PAPER_PLAN.md"
+      ],
+      "target": "P403",
+      "target_known": true
+    },
+    {
+      "contexts": [
+        "376/P377/P360 for fixed predecessor positive-control/source-union evidence, P411/P425 for P403 theorem/citation mutation work, and P420/P424 for nearby factor-certificate mutation...",
+        "Z: use P409 outputs as fixed input evidence. Do not rebuild P409, P383, P376, P377, P360, P403, P411, P425, P420, or P424. Do not run Lean unless a later order explicitly asks for...",
+        "-risk table. P376/P377/P360/P319/P330 are fixed predecessor evidence. P411/P425 cover P403 theorem/citation mutations, while P420/P424 cover nearby factor-certificate mutation ro"
+      ],
+      "count": 5,
+      "relation": "predecessor_spine",
+      "source": "P427",
+      "source_docs": [
+        "STATUS.md",
+        "HANDOFF.md",
+        "prime_factorization/rsa_factorization/problem_427_public_private_positive_control_risk_mutation_suite/work_orders/P427-W01-p409-risk-public-private-mutation-suite.yaml",
+        "prime_factorization/rsa_factorization/problem_427_public_private_positive_control_risk_mutation_suite/workstreams/P427-W01-p409-risk-public-private-mutation-suite/RESULT.md"
+      ],
+      "target": "P403",
+      "target_known": true
+    },
+    {
+      "contexts": [
+        "ay, P360 source-union Lean surface, P319/P330 publication-boundary replays, and P411/P425 P403 theorem-mutation comparison evidence. selection_score: \"8\" selection_rationale: |-",
+        "source-union Lean surface, P319/P330 cross-family publication-boundary replays, P411/P425 P403 theorem-mutation comparison evidence graph_duplicate_check: |- The 2026-05-24T05:59",
+        "rtificate family. P409 already supplies a Lean no-overpromotion surface; P411/P425 target P403 theorem/citation mutations. This candidate is nonduplicate only if it creates a P409-..."
+      ],
+      "count": 6,
+      "relation": "work_order_reference",
+      "source": "P427",
+      "source_docs": [
+        "PROBLEM.yaml",
+        "prime_factorization/rsa_factorization/problem_427_public_private_positive_control_risk_mutation_suite/work_orders/P427-W01-p409-risk-public-private-mutation-suite.yaml"
+      ],
+      "target": "P403",
+      "target_known": true
+    },
+    {
+      "contexts": [
+        "risk-class summary CSV, manifest update, and `RESULT.md`. The checker validated the named P409 report, projection CSV, risk table, RESULT.md, and manifest first, generated exactly...",
+        "manufacturing RSA factor evidence. ## Core Claim Supported by P427-C01. Over the fixed P409 143-row projection and six reviewer-risk classes, five deterministic corruption families",
+        "sk Mutations P427-C01 supports a bounded negative evidence-handling claim over the fixed P409 public/private positive-control projection. The W01 checker validates the retained P40..."
+      ],
+      "count": 17,
+      "relation": "evidence_reference",
+      "source": "P427",
+      "source_docs": [
+        "STATUS.md",
+        "PAPER_PLAN.md",
+        "WORKING_PAPER.md",
+        "HANDOFF.md",
+        "DEAD_END_LEDGER.md",
+        "BACKLOG.md",
+        "prime_factorization/rsa_factorization/problem_427_public_private_positive_control_risk_mutation_suite/workstreams/P427-W01-p409-risk-public-private-mutation-suite/RESULT.md"
+      ],
+      "target": "P409",
+      "target_known": true
+    },
+    {
+      "contexts": [
+        "_attachment_promotions=0, invented_row_identity_count=0, silent_row_drops=0, and original P409/P383/P314 counters preserved. baseline: |- P409 public/private positive-control ris",
+        "0, silent_row_drops=0, and original P409/P383/P314 counters preserved. baseline: |- P409 public/private positive-control risk Lean surface, P383 W01/W02 public/private positive-c",
+        "lerator. graph_family: |- multiplier_factor_certificate predecessor_spine: |- P409 public/private positive-control risk Lean surface, P383 public/private positive-control j"
+      ],
+      "count": 13,
+      "relation": "predecessor_spine",
+      "source": "P427",
+      "source_docs": [
+        "PROBLEM.yaml",
+        "STATUS.md",
+        "PAPER_PLAN.md",
+        "HANDOFF.md",
+        "prime_factorization/rsa_factorization/problem_427_public_private_positive_control_risk_mutation_suite/work_orders/P427-W01-p409-risk-public-private-mutation-suite.yaml",
+        "prime_factorization/rsa_factorization/problem_427_public_private_positive_control_risk_mutation_suite/workstreams/P427-W01-p409-risk-public-private-mutation-suite/RESULT.md"
+      ],
+      "target": "P409",
+      "target_known": true
+    },
+    {
+      "contexts": [
+        "nd P420/P424 for nearby factor-certificate mutation routes. P427 remains useful only as a P409-specific CPU-local mutation matrix over the fixed 143-row projection and six reviewer...",
+        "ow projection and six reviewer-risk classes. Completed Work Order: `work_orders/P427-W01-p409-risk-public-private-mutation-suite.yaml`. W01 Result: `P427-W01-p409-risk-public-priva...",
+        "ork_orders/P427-W01-p409-risk-public-private-mutation-suite.yaml`. W01 Result: `P427-W01-p409-risk-public-private-mutation-suite` produced a deterministic standard-library Python c..."
+      ],
+      "count": 16,
+      "relation": "reference",
+      "source": "P427",
+      "source_docs": [
+        "STATUS.md",
+        "PAPER_PLAN.md",
+        "HANDOFF.md",
+        "BACKLOG.md",
+        "prime_factorization/rsa_factorization/problem_427_public_private_positive_control_risk_mutation_suite/workstreams/P427-W01-p409-risk-public-private-mutation-suite/RESULT.md"
+      ],
+      "target": "P409",
+      "target_known": true
+    },
+    {
+      "contexts": [
+        "problem_409_public_private_positive_control_risk_lean_surface/workstreams/P409-W01-p383-public-private-risk-lean-surface/p409_p383_public_private_risk_surface_report.json",
+        "problem_409_public_private_positive_control_risk_lean_surface/workstreams/P409-W01-p383-public-private-risk-lean-surface/p409_p383_row_class_projection.csv",
+        "problem_409_public_private_positive_control_risk_lean_surface/workstreams/P409-W01-p383-public-private-risk-lean-surface/p409_p383_reviewer_risk_table.csv"
+      ],
+      "count": 12,
+      "relation": "source_path",
+      "source": "P427",
+      "source_docs": [
+        "PROBLEM.yaml:source_paths_or_urls"
+      ],
+      "target": "P409",
+      "target_known": true
+    },
+    {
+      "contexts": [
+        "blic-private row is accepted as endpoint or factor evidence, or if the work only restates P409's Lean theorems or P383's risk table. paper_potential: |- Appendix potential: publi",
+        "is exact mutation matrix before promotion, if P411/P425 is incorrectly broadened to cover P409 reviewer-risk fields, or if the route can only repackage the P383 risk table. source_...",
+        "elds, or if the route can only repackage the P383 risk table. source_motivation: |- P409 W01 validated P383 W01/W02 and represented 143 audit rows, public payload ids mut_006/mut"
+      ],
+      "count": 10,
+      "relation": "supersession_or_duplicate",
+      "source": "P427",
+      "source_docs": [
+        "PROBLEM.yaml",
+        "STATUS.md",
+        "PAPER_PLAN.md",
+        "HANDOFF.md",
+        "DEAD_END_LEDGER.md",
+        "BACKLOG.md"
+      ],
+      "target": "P409",
+      "target_known": true
+    },
+    {
+      "contexts": [
+        "\"barrier_result\" source_type: \"self_originated\" summary: |- Adversarially mutate P409 reviewer-risk and public/private positive-control fields to test fail-closed evidence han",
+        "empirical_demo\" success_metric: |- Generate exactly five mutation families over 143 P409 projection rows for mutated_cases=715 and fail_closed_mutations=715, with endpoint_promot",
+        "cal empirical barrier rather than another Lean surface. It targets a concrete gap left by P409: adversarial corruption of reviewer-risk and public/private fields, while explicitly..."
+      ],
+      "count": 107,
+      "relation": "work_order_reference",
+      "source": "P427",
+      "source_docs": [
+        "PROBLEM.yaml",
+        "CLAIMS.yaml",
+        "prime_factorization/rsa_factorization/problem_427_public_private_positive_control_risk_mutation_suite/work_orders/P427-W01-p409-risk-public-private-mutation-suite.yaml"
+      ],
+      "target": "P409",
+      "target_known": true
+    },
+    {
+      "contexts": [
+        "d-out replay, P360 source-union Lean surface, P319/P330 publication-boundary replays, and P411/P425 P403 theorem/citation mutation evidence. ## Figure/Table/Theorem Plan W01 table...",
+        "P409 outputs as fixed input evidence. Do not rebuild P409, P383, P376, P377, P360, P403, P411, P425, P420, or P424. Do not run Lean unless a later order explicitly asks for it. W01..."
+      ],
+      "count": 2,
+      "relation": "evidence_reference",
+      "source": "P427",
+      "source_docs": [
+        "PAPER_PLAN.md",
+        "HANDOFF.md"
+      ],
+      "target": "P411",
+      "target_known": true
+    },
+    {
+      "contexts": [
+        "join audit, P376/P377/P360 for fixed predecessor positive-control/source-union evidence, P411/P425 for P403 theorem/citation mutation work, and P420/P424 for nearby factor-certific...",
+        "audit and reviewer-risk table. P376/P377/P360/P319/P330 are fixed predecessor evidence. P411/P425 cover P403 theorem/citation mutations, while P420/P424 cover nearby factor-certifi",
+        "s_swap`. Each family must cover all 143 P409 projection rows exactly once. - Do not use P411, P425, P403, P420, or P424 as canonical inputs. They are only duplicate-boundary contex"
+      ],
+      "count": 4,
+      "relation": "predecessor_spine",
+      "source": "P427",
+      "source_docs": [
+        "STATUS.md",
+        "prime_factorization/rsa_factorization/problem_427_public_private_positive_control_risk_mutation_suite/work_orders/P427-W01-p409-risk-public-private-mutation-suite.yaml",
+        "prime_factorization/rsa_factorization/problem_427_public_private_positive_control_risk_mutation_suite/workstreams/P427-W01-p409-risk-public-private-mutation-suite/RESULT.md"
+      ],
+      "target": "P411",
+      "target_known": true
+    },
+    {
+      "contexts": [
+        "plicate packaging risk: W01 must not restate P409's Lean surface, P383's risk table, or P411/P425 theorem-citation mutations. - Row-identity risk: missing fields must fail closed..."
+      ],
+      "count": 1,
+      "relation": "reference",
+      "source": "P427",
+      "source_docs": [
+        "PAPER_PLAN.md"
+      ],
+      "target": "P411",
+      "target_known": true
+    },
+    {
+      "contexts": [
+        "op. Remaining route risk: further visible solver work would likely repackage P409, P383, P411/P425, or nearby P420/P424 mutation routes unless a new nonduplicate P409 reviewer-risk..."
+      ],
+      "count": 1,
+      "relation": "supersession_or_duplicate",
+      "source": "P427",
+      "source_docs": [
+        "DEAD_END_LEDGER.md"
+      ],
+      "target": "P411",
+      "target_known": true
+    },
+    {
+      "contexts": [
+        "d-out replay, P360 source-union Lean surface, P319/P330 publication-boundary replays, and P411/P425 P403 theorem-mutation comparison evidence. selection_score: \"8\" selection_ration",
+        "ersarial corruption of reviewer-risk and public/private fields, while explicitly avoiding P411/P425 theorem-citation duplication. first_artifact: |- A CPU-local mutation matrix o",
+        "|- Deprecate if P409 is extended with this exact mutation matrix before promotion, if P411/P425 is incorrectly broadened to cover P409 reviewer-risk fields, or if the route can onl"
+      ],
+      "count": 9,
+      "relation": "work_order_reference",
+      "source": "P427",
+      "source_docs": [
+        "PROBLEM.yaml",
+        "prime_factorization/rsa_factorization/problem_427_public_private_positive_control_risk_mutation_suite/work_orders/P427-W01-p409-risk-public-private-mutation-suite.yaml"
+      ],
+      "target": "P411",
+      "target_known": true
+    },
+    {
+      "contexts": [
+        "|- other predecessor_spine: |- P427, P409, P383, P376, P377, P360, P319, P330, P403, P411, P425, P420, P428 graph_duplicate_check: |- The 2026-05-24T06:45:30 generated",
+        "ment`, and `unsupported_public_search_promotion`. - P383, P376, P377, P360, P319, P330, P403, P411, P425, P420, and P428 are predecessor or comparison context only. Do not modify t"
+      ],
+      "count": 2,
+      "relation": "predecessor_spine",
+      "source": "P435",
+      "source_docs": [
+        "PROBLEM.yaml",
+        "prime_factorization/rsa_factorization/problem_435_public_private_risk_mutation_lean_surface/work_orders/P435-W01-p427-risk-mutation-lean-surface.yaml"
+      ],
+      "target": "P403",
+      "target_known": true
+    },
+    {
+      "contexts": [
+        "owns the base public/private positive-control reviewer-risk Lean surface. P425 owns P411/P403 theorem/citation mutation Lean coverage, and P428 owns P420/P410 agreement-bridge muta..."
+      ],
+      "count": 1,
+      "relation": "reference",
+      "source": "P435",
+      "source_docs": [
+        "PAPER_PLAN.md"
+      ],
+      "target": "P403",
+      "target_known": true
+    },
+    {
+      "contexts": [
+        "problem_403_cross_family_positive_control_theorem_index/workstreams/P403-W01-positive-control-theorem-index/P403PositiveControlTheoremIndex.lean"
+      ],
+      "count": 3,
+      "relation": "source_path",
+      "source": "P435",
+      "source_docs": [
+        "PROBLEM.yaml:source_paths_or_urls"
+      ],
+      "target": "P403",
+      "target_known": true
+    },
+    {
+      "contexts": [
+        "A-break claim is in scope. stop_condition: |- Stop if P427/P409/P383/P376/P377/P360/P403/P425/P428 counters or digests drift, if P425 or P428 already subsumes the exact P427 revi",
+        "xtended with the same mutation theorem surface, or if promotion would only repackage P409/P403/P425/P428 prose or tables. source_motivation: |- P427 validates fixed P409/P383 inp"
+      ],
+      "count": 2,
+      "relation": "supersession_or_duplicate",
+      "source": "P435",
+      "source_docs": [
+        "PROBLEM.yaml"
+      ],
+      "target": "P403",
+      "target_known": true
+    },
+    {
+      "contexts": [
+        "ive-control ledger, P377/P360 factor-certificate source-union held-out and Lean surfaces, P403/P411/P425 positive-control theorem mutation surfaces, and P420/P428 factor-certificat...",
+        ", while the duplicate-risk report records P427 as complete in the `other` family and P409/P403/P425/P428 as nearby completed theorem or mutation surfaces. This candidate is nondupl...",
+        "-risk/public-private mutation matrix; it must not restate the P409 base risk surface, the P403/P425 positive-control theorem mutation surface, the P420/P428 agreement-bridge mutati..."
+      ],
+      "count": 7,
+      "relation": "work_order_reference",
+      "source": "P435",
+      "source_docs": [
+        "PROBLEM.yaml",
+        "prime_factorization/rsa_factorization/problem_435_public_private_risk_mutation_lean_surface/work_orders/P435-W01-p427-risk-mutation-lean-surface.yaml"
+      ],
+      "target": "P403",
+      "target_known": true
+    },
+    {
+      "contexts": [
+        "27 report, 715-row mutation matrix, six-row risk-class summary, P427 result/manifest, and P409 comparison report/CSVs/Lean file. It emitted a deterministic stdlib-only validator/ge...",
+        "oducing RSA factor evidence. ## Core Claim Supported by `P435-C01`: over the fixed P427/P409 local artifacts, the five public/private reviewer-risk mutation families produce 715 fa...",
+        "apping each promoted P435 theorem to a P427 report key, P427 matrix-derived counter, or P409 source counter. - Std-only Lean surface with finite constructors for five mutation fami..."
+      ],
+      "count": 6,
+      "relation": "evidence_reference",
+      "source": "P435",
+      "source_docs": [
+        "STATUS.md",
+        "PAPER_PLAN.md",
+        "prime_factorization/rsa_factorization/problem_435_public_private_risk_mutation_lean_surface/workstreams/P435-W01-p427-risk-mutation-lean-surface/RESULT.md"
+      ],
+      "target": "P409",
+      "target_known": true
+    },
+    {
+      "contexts": [
+        "silent_row_drops=0. baseline: |- P427 public/private reviewer-risk mutation suite, P409 public/private positive-control risk Lean surface, P383 independent join replay/reviewer-",
+        "family identity inference. graph_family: |- other predecessor_spine: |- P427, P409, P383, P376, P377, P360, P319, P330, P403, P411, P425, P420, P428 graph_duplicate_check",
+        "t_017/mut_028. ## Baseline P427 owns the empirical 715-case mutation matrix and report. P409 owns the base public/private positive-control reviewer-risk Lean surface. P425 owns P41..."
+      ],
+      "count": 7,
+      "relation": "predecessor_spine",
+      "source": "P435",
+      "source_docs": [
+        "PROBLEM.yaml",
+        "PAPER_PLAN.md",
+        "WORKING_PAPER.md",
+        "prime_factorization/rsa_factorization/problem_435_public_private_risk_mutation_lean_surface/work_orders/P435-W01-p427-risk-mutation-lean-surface.yaml"
+      ],
+      "target": "P409",
+      "target_known": true
+    },
+    {
+      "contexts": [
+        "remains high outside the P427-specific surface: P427 owns the empirical mutation matrix, P409 owns the base public/private risk surface, and P425/P428 own nearby mutation surfaces...",
+        "ial unless a manager identifies a new nonduplicate theorem gap not already owned by P427, P409, P425, or P428.",
+        "theorem-index CSV and Std-only Lean surface. The validated surface covers 143 represented P409 source rows, five 143-case mutation families, six reviewer-risk classes, 715 mutation..."
+      ],
+      "count": 5,
+      "relation": "reference",
+      "source": "P435",
+      "source_docs": [
+        "STATUS.md",
+        "PAPER_PLAN.md",
+        "WORKING_PAPER.md",
+        "DEAD_END_LEDGER.md",
+        "prime_factorization/rsa_factorization/problem_435_public_private_risk_mutation_lean_surface/workstreams/P435-W01-p427-risk-mutation-lean-surface/RESULT.md"
+      ],
+      "target": "P409",
+      "target_known": true
+    },
+    {
+      "contexts": [
+        "problem_427_public_private_positive_control_risk_mutation_suite/workstreams/P427-W01-p409-risk-public-private-mutation-suite/p427_p409_risk_public_private_mutation_report.json",
+        "problem_427_public_private_positive_control_risk_mutation_suite/workstreams/P427-W01-p409-risk-public-private-mutation-suite/p427_p409_risk_public_private_mutation_matrix.csv",
+        "problem_427_public_private_positive_control_risk_mutation_suite/workstreams/P427-W01-p409-risk-public-private-mutation-suite/p427_p409_risk_class_summary.csv"
+      ],
+      "count": 15,
+      "relation": "source_path",
+      "source": "P435",
+      "source_docs": [
+        "PROBLEM.yaml:source_paths_or_urls"
+      ],
+      "target": "P409",
+      "target_known": true
+    },
+    {
+      "contexts": [
+        "is extended with the same mutation theorem surface, or if promotion would only repackage P409/P403/P425/P428 prose or tables. source_motivation: |- P427 validates fixed P409/P38",
+        "scan status. ## Reviewer Risks - Duplicate risk: a theorem surface that merely restates P409, P425, P428, or P427 prose/matrix output should be closed as packaging. - Formalization"
+      ],
+      "count": 2,
+      "relation": "supersession_or_duplicate",
+      "source": "P435",
+      "source_docs": [
+        "PROBLEM.yaml",
+        "PAPER_PLAN.md"
+      ],
+      "target": "P409",
+      "target_known": true
+    },
+    {
+      "contexts": [
+        "m-index CSV encoding P427 five mutation families, six reviewer-risk classes, 143 retained P409 rows, 715 fail-closed mutation cases, and zero endpoint/factor/unsupported-promotion...",
+        "speed-up, or practical RSA-break claim is in scope. stop_condition: |- Stop if P427/P409/P383/P376/P377/P360/P403/P425/P428 counters or digests drift, if P425 or P428 already sub",
+        "izes the exact P427 five-family 715-case reviewer-risk/public-private mutation matrix, if P409 is extended with the same mutation theorem surface, or if promotion would only repack..."
+      ],
+      "count": 74,
+      "relation": "work_order_reference",
+      "source": "P435",
+      "source_docs": [
+        "PROBLEM.yaml",
+        "CLAIMS.yaml",
+        "prime_factorization/rsa_factorization/problem_435_public_private_risk_mutation_lean_surface/work_orders/P435-W01-p427-risk-mutation-lean-surface.yaml"
+      ],
+      "target": "P409",
+      "target_known": true
+    },
+    {
+      "contexts": [
+        "other predecessor_spine: |- P427, P409, P383, P376, P377, P360, P319, P330, P403, P411, P425, P420, P428 graph_duplicate_check: |- The 2026-05-24T06:45:30 generated graph",
+        "and `unsupported_public_search_promotion`. - P383, P376, P377, P360, P319, P330, P403, P411, P425, P420, and P428 are predecessor or comparison context only. Do not modify those f"
+      ],
+      "count": 2,
+      "relation": "predecessor_spine",
+      "source": "P435",
+      "source_docs": [
+        "PROBLEM.yaml",
+        "prime_factorization/rsa_factorization/problem_435_public_private_risk_mutation_lean_surface/work_orders/P435-W01-p427-risk-mutation-lean-surface.yaml"
+      ],
+      "target": "P411",
+      "target_known": true
+    },
+    {
+      "contexts": [
+        "P409 owns the base public/private positive-control reviewer-risk Lean surface. P425 owns P411/P403 theorem/citation mutation Lean coverage, and P428 owns P420/P410 agreement-bridge..."
+      ],
+      "count": 1,
+      "relation": "reference",
+      "source": "P435",
+      "source_docs": [
+        "PAPER_PLAN.md"
+      ],
+      "target": "P411",
+      "target_known": true
+    },
+    {
+      "contexts": [
+        "problem_425_cross_family_positive_control_theorem_mutation_lean_surface/workstreams/P425-W01-p411-theorem-mutation-lean-surface/P425CrossFamilyPositiveControlTheoremMutationLeanSurface.lean"
+      ],
+      "count": 1,
+      "relation": "source_path",
+      "source": "P435",
+      "source_docs": [
+        "PROBLEM.yaml:source_paths_or_urls"
+      ],
+      "target": "P411",
+      "target_known": true
+    },
+    {
+      "contexts": [
+        "ontrol ledger, P377/P360 factor-certificate source-union held-out and Lean surfaces, P403/P411/P425 positive-control theorem mutation surfaces, and P420/P428 factor-certificate agr...",
+        "blem_425_cross_family_positive_control_theorem_mutation_lean_surface/workstreams/P425-W01-p411-theorem-mutation-lean-surface/P425CrossFamilyPositiveControlTheoremMutationLeanSurfac...",
+        "pirical mutation matrix; P409 owns the base public/private risk Lean surface; P425 owns P411/P403 theorem mutation coverage; P428 owns P420/P410 agreement-bridge mutation coverage."
+      ],
+      "count": 3,
+      "relation": "work_order_reference",
+      "source": "P435",
+      "source_docs": [
+        "PROBLEM.yaml",
+        "prime_factorization/rsa_factorization/problem_435_public_private_risk_mutation_lean_surface/work_orders/P435-W01-p427-risk-mutation-lean-surface.yaml"
+      ],
+      "target": "P411",
+      "target_known": true
+    },
+    {
+      "contexts": [
+        "# Status Current State: W01 complete as of 2026-05-24T07:00:02Z. `P435-W01-p427-risk-mutation-lean-surface` validated the fixed P427 report, 715-row mutation matrix, six",
+        "of 2026-05-24T07:00:02Z. `P435-W01-p427-risk-mutation-lean-surface` validated the fixed P427 report, 715-row mutation matrix, six-row risk-class summary, P427 result/manifest, and...",
+        "ce` validated the fixed P427 report, 715-row mutation matrix, six-row risk-class summary, P427 result/manifest, and P409 comparison report/CSVs/Lean file. It emitted a deterministi..."
+      ],
+      "count": 14,
+      "relation": "evidence_reference",
+      "source": "P435",
+      "source_docs": [
+        "STATUS.md",
+        "PAPER_PLAN.md",
+        "WORKING_PAPER.md",
+        "HANDOFF.md",
+        "prime_factorization/rsa_factorization/problem_435_public_private_risk_mutation_lean_surface/workstreams/P435-W01-p427-risk-mutation-lean-surface/RESULT.md"
+      ],
+      "target": "P427",
+      "target_known": true
+    },
+    {
+      "contexts": [
+        "t_promotions=0, invented_row_identity_count=0, and silent_row_drops=0. baseline: |- P427 public/private reviewer-risk mutation suite, P409 public/private positive-control risk Le",
+        "cross-family identity inference. graph_family: |- other predecessor_spine: |- P427, P409, P383, P376, P377, P360, P319, P330, P403, P411, P425, P420, P428 graph_duplicate",
+        "rves the P314 3/39 counters and public payload ids mut_006/mut_017/mut_028. ## Baseline P427 owns the empirical 715-case mutation matrix and report. P409 owns the base public/priva..."
+      ],
+      "count": 6,
+      "relation": "predecessor_spine",
+      "source": "P435",
+      "source_docs": [
+        "PROBLEM.yaml",
+        "PAPER_PLAN.md",
+        "WORKING_PAPER.md",
+        "prime_factorization/rsa_factorization/problem_435_public_private_risk_mutation_lean_surface/work_orders/P435-W01-p427-risk-mutation-lean-surface.yaml"
+      ],
+      "target": "P427",
+      "target_known": true
+    },
+    {
+      "contexts": [
+        "material unless a manager identifies a new nonduplicate theorem gap not already owned by P427, P409, P425, or P428.",
+        "ote packaging unless a manager identifies a new nonduplicate theorem gap beyond the fixed P427 reviewer-risk/public-private mutation surface.",
+        "pletion W01 recorded no execution blocker. The useful negative result is appendix-scale: P427's five reviewer-risk/public-private mutation families are bound to a checked finite Le..."
+      ],
+      "count": 13,
+      "relation": "reference",
+      "source": "P435",
+      "source_docs": [
+        "PAPER_PLAN.md",
+        "HANDOFF.md",
+        "DEAD_END_LEDGER.md",
+        "BACKLOG.md",
+        "prime_factorization/rsa_factorization/problem_435_public_private_risk_mutation_lean_surface/workstreams/P435-W01-p427-risk-mutation-lean-surface/RESULT.md"
+      ],
+      "target": "P427",
+      "target_known": true
+    },
+    {
+      "contexts": [
+        "problem_427_public_private_positive_control_risk_mutation_suite/workstreams/P427-W01-p409-risk-public-private-mutation-suite/p427_p409_risk_public_private_mutation_report.json",
+        "problem_427_public_private_positive_control_risk_mutation_suite/workstreams/P427-W01-p409-risk-public-private-mutation-suite/p427_p409_risk_public_private_mutation_matrix.csv",
+        "problem_427_public_private_positive_control_risk_mutation_suite/workstreams/P427-W01-p409-risk-public-private-mutation-suite/p427_p409_risk_class_summary.csv"
+      ],
+      "count": 9,
+      "relation": "source_path",
+      "source": "P435",
+      "source_docs": [
+        "PROBLEM.yaml:source_paths_or_urls"
+      ],
+      "target": "P427",
+      "target_known": true
+    },
+    {
+      "contexts": [
+        "P360/P403/P425/P428 counters or digests drift, if P425 or P428 already subsumes the exact P427 reviewer-risk mutation theorem surface, if any mutation is accepted as endpoint/facto...",
+        "ion would only repackage P409/P403/P425/P428 prose or tables. source_motivation: |- P427 validates fixed P409/P383 inputs and generates five deterministic mutation families over",
+        "st. Supported Claim: `P435-C01`. Blocker: none. Duplicate risk remains high outside the P427-specific surface: P427 owns the empirical mutation matrix, P409 owns the base public/pr..."
+      ],
+      "count": 5,
+      "relation": "supersession_or_duplicate",
+      "source": "P435",
+      "source_docs": [
+        "PROBLEM.yaml",
+        "STATUS.md",
+        "PAPER_PLAN.md"
+      ],
+      "target": "P427",
+      "target_known": true
+    },
+    {
+      "contexts": [
+        "\"unpublished_formalization\" source_type: \"self_originated\" summary: |- Formalize P427 public/private reviewer-risk mutation outcomes as a checked no-factor-evidence surface.",
+        "r evidence. first_artifact: |- A Std-only Lean file plus theorem-index CSV encoding P427 five mutation families, six reviewer-risk classes, 143 retained P409 rows, 715 fail-close",
+        "otic speed-up, or practical RSA-break claim is in scope. stop_condition: |- Stop if P427/P409/P383/P376/P377/P360/P403/P425/P428 counters or digests drift, if P425 or P428 alread"
+      ],
+      "count": 102,
+      "relation": "work_order_reference",
+      "source": "P435",
+      "source_docs": [
+        "PROBLEM.yaml",
+        "CLAIMS.yaml",
+        "prime_factorization/rsa_factorization/problem_435_public_private_risk_mutation_lean_surface/work_orders/P435-W01-p427-risk-mutation-lean-surface.yaml"
+      ],
+      "target": "P427",
+      "target_known": true
+    },
+    {
+      "contexts": [
+        "P679, P722, P732, P733, P735, P736, P737, P738, P739, P740, P741, P742, P743, P744, P745, P746, P747, P748, P749, P750 graph_duplicate_check: |- new artifact delta: non-duplicate"
+      ],
+      "count": 1,
+      "relation": "work_order_reference",
+      "source": "P751",
+      "source_docs": [
+        "PROBLEM.yaml"
+      ],
+      "target": "P746",
+      "target_known": true
+    }
+  ],
+  "generated_at": "2026-05-26T06:40:39Z",
+  "node_count": 11,
+  "nodes": [
+    {
+      "claim_boundary": "Claims are limited to explicitly close-prime toy families and the equivalence of the named square-method recurrence to Fermat first-success accounting. No average-case RSA claim, public close-prime detector, GNFS relevance, or practical RSA break is claimed.",
+      "claim_count": 2,
+      "claim_status_counts": {
+        "checked": 2
+      },
+      "contribution_route": "unpublished_formalization",
+      "directory": "prime_factorization/rsa_factorization/problem_78_close_prime_square_method_first_success_lean_gate",
+      "family": "other",
+      "has_manifest": true,
+      "id": "P078",
+      "lifecycle": "closed",
+      "local_id": "problem_78",
+      "manager_review_count": 2,
+      "number": 78,
+      "paper_candidate_ids": [
+        "cross_family_controls"
+      ],
+      "paper_potential": "Publishable as a narrow RSA semiprime factorization-barrier note if the first artifact turns the sourced ambiguity or certificate boundary into reproducible CPU evidence or a Lean-checkable statement.",
+      "primary_paper_id": "cross_family_controls",
+      "primary_paper_title": "Cross-Family Controls and Research-Context Hygiene",
+      "progress_mode": "lean_proof",
+      "slug": "close_prime_square_method_first_success_lean_gate",
+      "summary": "Formalize the first-success equivalence behind the close-prime square-method gate.",
+      "title": "Close-Prime Square-Method First-Success Lean Gate",
+      "work_order_count": 1,
+      "workstream_count": 1
+    },
+    {
+      "claim_boundary": "Finite cross-family endpoint-publication rows, nonexact attachment cells, missing identity joins, endpoint fanout blockers, projection join keys, and aggregate Coppersmith joins only. No factor search, endpoint discovery, Coppersmith execution, lattice/GNFS work, remote/GPU compute, paid/private resource, bounty, leade...",
+      "claim_count": 1,
+      "claim_status_counts": {
+        "supported": 1
+      },
+      "contribution_route": "unpublished_formalization",
+      "directory": "prime_factorization/rsa_factorization/problem_355_cross_family_missing_identity_blocker_lean_surface",
+      "family": "other",
+      "has_manifest": true,
+      "id": "P355",
+      "lifecycle": "closed",
+      "local_id": "problem_355",
+      "manager_review_count": 2,
+      "number": 355,
+      "paper_candidate_ids": [
+        "cross_family_controls"
+      ],
+      "paper_potential": "Section potential: cross-family missing-identity blocker Lean surface. It would let a paper state, in checked form, that evidence families do not combine unless an exact identity key exists; otherwise every attachment remains a named fail-closed blocker.",
+      "primary_paper_id": "cross_family_controls",
+      "primary_paper_title": "Cross-Family Controls and Research-Context Hygiene",
+      "progress_mode": "lean_proof",
+      "slug": "cross_family_missing_identity_blocker_lean_surface",
+      "summary": "Formalize cross-family missing-identity blocker classes in Lean.",
+      "title": "Cross-Family Missing-Identity Blocker Lean Surface",
+      "work_order_count": 1,
+      "workstream_count": 1
+    },
+    {
+      "claim_boundary": "Finite cross-family endpoint-positive-control, source-family, theorem-name, and unsupported-promotion rows only. No endpoint discovery, relation generation, factor witness creation, Coppersmith/lattice/GNFS work, remote/GPU compute, paid/private resource, bounty, leaderboard, or practical RSA-break claim is in scope.",
+      "claim_count": 1,
+      "claim_status_counts": {
+        "checked": 1
+      },
+      "contribution_route": "unpublished_formalization",
+      "directory": "prime_factorization/rsa_factorization/problem_403_cross_family_positive_control_theorem_index",
+      "family": "other",
+      "has_manifest": true,
+      "id": "P403",
+      "lifecycle": "closed",
+      "local_id": "problem_403",
+      "manager_review_count": 2,
+      "number": 403,
+      "paper_candidate_ids": [
+        "cross_family_controls"
+      ],
+      "paper_potential": "Appendix potential: cross-family positive-control theorem index. It would help readers distinguish finite inherited controls from unsupported endpoint claims across factor certificates, supplied bits, prime-lattice labels, and mutation families.",
+      "primary_paper_id": "cross_family_controls",
+      "primary_paper_title": "Cross-Family Controls and Research-Context Hygiene",
+      "progress_mode": "lean_proof",
+      "slug": "cross_family_positive_control_theorem_index",
+      "summary": "Turn the cross-family positive-control ledger into a compact theorem/citation index.",
+      "title": "Cross-Family Positive-Control Theorem Index",
+      "work_order_count": 1,
+      "workstream_count": 1
+    },
+    {
+      "claim_boundary": "Finite public/private source-union, positive-control identity, source-family key, reviewer-risk, and unsupported-promotion rows only. No endpoint discovery, factor witness creation, public factor search, relation generation, Coppersmith/lattice/GNFS work, remote/GPU compute, paid/private resource, bounty, leaderboard...",
+      "claim_count": 1,
+      "claim_status_counts": {
+        "checked": 1
+      },
+      "contribution_route": "unpublished_formalization",
+      "directory": "prime_factorization/rsa_factorization/problem_409_public_private_positive_control_risk_lean_surface",
+      "family": "other",
+      "has_manifest": true,
+      "id": "P409",
+      "lifecycle": "complete",
+      "local_id": "problem_409",
+      "manager_review_count": 1,
+      "number": 409,
+      "paper_candidate_ids": [
+        "cross_family_controls"
+      ],
+      "paper_potential": "Appendix potential: public/private positive-control risk Lean surface. It would make P383's source-tag and positive-control audit citable as a checked no-overpromotion guard.",
+      "primary_paper_id": "cross_family_controls",
+      "primary_paper_title": "Cross-Family Controls and Research-Context Hygiene",
+      "progress_mode": "lean_proof",
+      "slug": "public_private_positive_control_risk_lean_surface",
+      "summary": "Formalize P383's public/private positive-control join audit and reviewer-risk table as a compact Lean surface.",
+      "title": "Public/Private Positive-Control Risk Lean Surface",
+      "work_order_count": 1,
+      "workstream_count": 1
+    },
+    {
+      "claim_boundary": "Finite cross-family positive-control, theorem-label, source-problem, citation-key, structural attachment, and fail-closed label rows only. No endpoint discovery, factor recovery, hidden leakage, relation generation, public-N factoring, Coppersmith/lattice/GNFS progress, GPU/remote compute, paid/private resource, bounty...",
+      "claim_count": 1,
+      "claim_status_counts": {
+        "supported": 1
+      },
+      "contribution_route": "barrier_result",
+      "directory": "prime_factorization/rsa_factorization/problem_411_cross_family_positive_control_theorem_mutation_suite",
+      "family": "other",
+      "has_manifest": true,
+      "id": "P411",
+      "lifecycle": "complete",
+      "local_id": "problem_411",
+      "manager_review_count": 1,
+      "number": 411,
+      "paper_candidate_ids": [
+        "cross_family_controls"
+      ],
+      "paper_potential": "Appendix potential: cross-family positive-control theorem mutation suite. Non-specialist triage: positive controls are sanity checks, not a new factorization route; corrupted cross-family theorem labels must not create identities or endpoint claims.",
+      "primary_paper_id": "cross_family_controls",
+      "primary_paper_title": "Cross-Family Controls and Research-Context Hygiene",
+      "progress_mode": "empirical_demo",
+      "slug": "cross_family_positive_control_theorem_mutation_suite",
+      "summary": "Mutate P403 cross-family positive-control theorem labels and citation keys so unsupported joins fail closed.",
+      "title": "Cross-Family Positive-Control Theorem Mutation Suite",
+      "work_order_count": 1,
+      "workstream_count": 1
+    },
+    {
+      "claim_boundary": "Finite cross-family positive-control, theorem-label, source-problem, citation-key, structural attachment, and fail-closed label rows only. No endpoint discovery, factor recovery, hidden leakage, relation generation, public-N factoring, Coppersmith/lattice/GNFS progress, GPU/remote compute, paid/private resource, bounty...",
+      "claim_count": 2,
+      "claim_status_counts": {
+        "supported": 2
+      },
+      "contribution_route": "barrier_result",
+      "directory": "prime_factorization/rsa_factorization/problem_412_cross_family_positive_control_theorem_mutation_suite",
+      "family": "other",
+      "has_manifest": true,
+      "id": "P412",
+      "lifecycle": "closed",
+      "local_id": "problem_412",
+      "manager_review_count": 1,
+      "number": 412,
+      "paper_candidate_ids": [
+        "cross_family_controls"
+      ],
+      "paper_potential": "Appendix potential: cross-family positive-control theorem mutation suite. Non-specialist triage: positive controls are sanity checks, not a new factorization route; corrupted cross-family theorem labels must not create identities or endpoint claims.",
+      "primary_paper_id": "cross_family_controls",
+      "primary_paper_title": "Cross-Family Controls and Research-Context Hygiene",
+      "progress_mode": "empirical_demo",
+      "slug": "cross_family_positive_control_theorem_mutation_suite",
+      "summary": "Mutate P403 cross-family positive-control theorem labels and citation keys so unsupported joins fail closed.",
+      "title": "Cross-Family Positive-Control Theorem Mutation Suite",
+      "work_order_count": 1,
+      "workstream_count": 1
+    },
+    {
+      "claim_boundary": "Finite public/private positive-control row-class, risk-class, source-family, public payload id, attachment-status, and unsupported-promotion mutation semantics only. No endpoint discovery, factor witness creation, public factor search, relation generation, Coppersmith/lattice/GNFS work, remote/GPU compute, paid/private...",
+      "claim_count": 1,
+      "claim_status_counts": {
+        "supported": 1
+      },
+      "contribution_route": "barrier_result",
+      "directory": "prime_factorization/rsa_factorization/problem_427_public_private_positive_control_risk_mutation_suite",
+      "family": "other",
+      "has_manifest": true,
+      "id": "P427",
+      "lifecycle": "complete",
+      "local_id": "problem_427",
+      "manager_review_count": 1,
+      "number": 427,
+      "paper_candidate_ids": [
+        "cross_family_controls"
+      ],
+      "paper_potential": "Appendix potential: public/private positive-control risk mutation suite. Non-specialist triage: positive controls are checks on evidence handling, not a factorization method; this experiment would show that corrupted public/private labels, source-family keys, and reviewer-risk tags fail closed instead of manufacturing...",
+      "primary_paper_id": "cross_family_controls",
+      "primary_paper_title": "Cross-Family Controls and Research-Context Hygiene",
+      "progress_mode": "empirical_demo",
+      "slug": "public_private_positive_control_risk_mutation_suite",
+      "summary": "Adversarially mutate P409 reviewer-risk and public/private positive-control fields to test fail-closed evidence handling.",
+      "title": "Public/Private Positive-Control Risk Mutation Suite",
+      "work_order_count": 1,
+      "workstream_count": 1
+    },
+    {
+      "claim_boundary": "Finite public/private positive-control row-class, reviewer-risk, source-family, attachment-status, mutation-family, and unsupported-promotion semantics over named local artifacts only. No bounties, generic math intake, leaderboard work, routine GNFS tuning, GPU-dependent work, paid APIs, private credentials, remote acc...",
+      "claim_count": 1,
+      "claim_status_counts": {
+        "supported": 1
+      },
+      "contribution_route": "unpublished_formalization",
+      "directory": "prime_factorization/rsa_factorization/problem_435_public_private_risk_mutation_lean_surface",
+      "family": "other",
+      "has_manifest": true,
+      "id": "P435",
+      "lifecycle": "complete",
+      "local_id": "problem_435",
+      "manager_review_count": 1,
+      "number": 435,
+      "paper_candidate_ids": [
+        "cross_family_controls"
+      ],
+      "paper_potential": "Appendix potential: public/private reviewer-risk mutation Lean surface. For a non-specialist reader, the result would show that positive controls and reviewer-risk labels are safeguards around evidence handling, not factor certificates; even systematic mutations of those fields fail closed instead of producing RSA fact...",
+      "primary_paper_id": "cross_family_controls",
+      "primary_paper_title": "Cross-Family Controls and Research-Context Hygiene",
+      "progress_mode": "lean_proof",
+      "slug": "public_private_risk_mutation_lean_surface",
+      "summary": "Formalize P427 public/private reviewer-risk mutation outcomes as a checked no-factor-evidence surface.",
+      "title": "Public/Private Risk Mutation Lean Surface",
+      "work_order_count": 1,
+      "workstream_count": 1
+    },
+    {
+      "claim_boundary": "Finite manifest and theorem skeleton over completed local retained bridges only; no new relation generation, endpoint discovery, leakage discovery, factor search, Coppersmith/lattice/GNFS execution, GPU, remote compute, paid APIs, bounties, leaderboard work, or practical RSA-break claim.",
+      "claim_count": 1,
+      "claim_status_counts": {
+        "supported": 1
+      },
+      "contribution_route": "unpublished_formalization",
+      "directory": "prime_factorization/rsa_factorization/problem_642_retained_bridge_manifest_soundness_theorem",
+      "family": "other",
+      "has_manifest": true,
+      "id": "P642",
+      "lifecycle": "closed",
+      "local_id": "problem_642",
+      "manager_review_count": 2,
+      "number": 642,
+      "paper_candidate_ids": [
+        "cross_family_controls"
+      ],
+      "paper_potential": "Section potential: a readable certificate-manifest theorem explaining that retained toy factor evidence is only admitted when a bridge emits P011-compatible fixtures and records zero search or unsupported-claim counters across the main RSA-semiprime mechanism families.",
+      "primary_paper_id": "cross_family_controls",
+      "primary_paper_title": "Cross-Family Controls and Research-Context Hygiene",
+      "progress_mode": "lean_proof",
+      "slug": "retained_bridge_manifest_soundness_theorem",
+      "summary": "Build a cross-family manifest checker and Lean skeleton showing that completed retained bridges emit only P011-compatible direct-product or square-congruence fixtures, with no hidden search or unsupported factor claims.",
+      "title": "Retained Bridge Manifest Soundness Theorem",
+      "work_order_count": 1,
+      "workstream_count": 1
+    },
+    {
+      "claim_boundary": "Finite aggregate/count-signature nonpromotion test over completed toy RSA-semiprime P679/P011/P732/P742-P745 local artifacts only; no statistical cryptanalysis claim, certificate discovery, factor search, leakage discovery, relation generation, Coppersmith/lattice/GNFS execution, GPU/remote compute, paid APIs, private...",
+      "claim_count": 1,
+      "claim_status_counts": {
+        "checked": 1
+      },
+      "contribution_route": "barrier_result",
+      "directory": "prime_factorization/rsa_factorization/problem_746_p679_aggregate_count_signature_nonpromotion_falsifier",
+      "family": "other",
+      "has_manifest": true,
+      "id": "P746",
+      "lifecycle": "complete",
+      "local_id": "problem_746",
+      "manager_review_count": 1,
+      "number": 746,
+      "paper_candidate_ids": [
+        "cross_family_controls"
+      ],
+      "paper_potential": "Appendix or short section for certificate_multiplier_controls: a non-specialist reader can see why aggregate counts and compact histograms are useful audit summaries but cannot replace row-local certificate facts. The result is a falsifiable barrier around an evidence-compression shortcut, not an RSA break.",
+      "primary_paper_id": "cross_family_controls",
+      "primary_paper_title": "Cross-Family Controls and Research-Context Hygiene",
+      "progress_mode": "empirical_demo",
+      "slug": "p679_aggregate_count_signature_nonpromotion_falsifier",
+      "summary": "Construct aggregate/count-only signatures over accepted P679 package-integrity evidence and verify that cardinality summaries, guard-count vectors, admission-class counts, or row-order-free bags never substitute for row-local package evidence.",
+      "title": "P679 Aggregate-Count Signature Nonpromotion Falsifier",
+      "work_order_count": 1,
+      "workstream_count": 1
+    },
+    {
+      "claim_boundary": "Finite local barrier over completed toy RSA-semiprime P679/P011/P643/P722/P732/P742/P743/P744/P750 artifacts only; no certificate discovery, factor search, leakage discovery, relation generation, Coppersmith/lattice/GNFS execution, GPU/remote compute, paid APIs, private credentials, bounties, leaderboards, routine tuni...",
+      "claim_count": 1,
+      "claim_status_counts": {
+        "supported": 1
+      },
+      "contribution_route": "barrier_result",
+      "directory": "prime_factorization/rsa_factorization/problem_751_p679_composite_guard_cutset_lean_surface",
+      "family": "other",
+      "has_manifest": true,
+      "id": "P751",
+      "lifecycle": "complete",
+      "local_id": "problem_751",
+      "manager_review_count": 1,
+      "number": 751,
+      "paper_candidate_ids": [
+        "cross_family_controls"
+      ],
+      "paper_potential": "Short appendix or section for Factor-Certificate and Multiplier Control Surfaces: it turns the P750 closure result into a readable certificate-control theorem explaining, for each composed shortcut class, which explicit row-local guard prevents non-evidence from becoming P679/P011 factor-certificate evidence.",
+      "primary_paper_id": "cross_family_controls",
+      "primary_paper_title": "Cross-Family Controls and Research-Context Hygiene",
+      "progress_mode": "lean_proof",
+      "slug": "p679_composite_guard_cutset_lean_surface",
+      "summary": "Build a CPU-local report/CSV and Std-only Lean skeleton that maps every P750 composite non-evidence closure state to the minimal P742 package-integrity guard cutsets that block admission, linking transition closure to the P743/P744 guard irredundancy and subset evidence without promoting any predecessor row as factor e...",
+      "title": "P679 Composite Guard-Cutset Lean Surface",
+      "work_order_count": 1,
+      "workstream_count": 1
+    }
+  ],
+  "paper_id": "cross_family_controls",
+  "schema_version": "prime_factorization_paper_graph_slice_v1"
+}

@@ -1,0 +1,150 @@
+{
+  "artifacts": [
+    {
+      "id": "P738-W01-p679-denied-payload-splice-nonpromotion-falsifier",
+      "type": "worker_artifact",
+      "schema_version": "p738_p679_denied_payload_splice_manifest_v1",
+      "status": "complete",
+      "claim_boundary": "Finite adversarial denied-row witness/payload splice test over completed toy RSA-semiprime P722, P723, P730, P732, P735, and P737 artifacts only. No new certificate construction, factor search, relation generation, Coppersmith/lattice/GNFS execution, GPU/remote compute, or practical RSA-break claim.",
+      "counters": {
+        "accepted_extension_payload_packages": 104,
+        "accepted_original_payload_packages": 136,
+        "accepted_payload_packages": 240,
+        "coppersmith_execution_count": 0,
+        "denied_class_misclassification_count": 0,
+        "factor_search_count": 0,
+        "generated_denied_payload_splice_mutations": 19200,
+        "gnfs_execution_count": 0,
+        "inferred_row_identity_count": 0,
+        "invented_payload_field_count": 0,
+        "lattice_reduction_execution_count": 0,
+        "missing_input_count": 0,
+        "p011_validator_acceptance_after_payload_splice_count": 0,
+        "p723_minimal_denial_rows": 80,
+        "payload_splice_admission_count": 0,
+        "predecessor_rows_promoted_as_new_factor_evidence": 0,
+        "remote_or_gpu_execution_count": 0,
+        "solver_execution_count": 0,
+        "unparsable_input_count": 0,
+        "unsupported_factor_claims": 0
+      },
+      "duplicate_boundary": {
+        "borrowed_payload_packages_promoted_as_same_row_evidence": 0,
+        "nonduplicate_delta": "denied-row accepted witness/payload-package splice corpus over P723 minimal denied rows and P722/P730/P732 accepted packages",
+        "p723_denied_rows_promoted": 0,
+        "p735_and_p737_used_as_duplicate_sensitive_controls_only": true,
+        "predecessor_rows_promoted_as_new_factor_evidence": 0
+      },
+      "input_paths": [
+        "agent_scheduler/RESEARCH_AGENT_SYSTEM.md",
+        "agent_scheduler/PAPER_DEVELOPMENT_PROTOCOL.md",
+        "agent_scheduler/prompts/worker_turn_v2.md",
+        "../reports/portfolio_graph/portfolio_graph.md",
+        "../reports/portfolio_graph/duplicate_risk_report.md",
+        "../reports/portfolio_graph/watch_status.json",
+        "../reports/research_directions/research_directions.md",
+        "../reports/research_directions/archive_index.md",
+        "../reports/research_directions/research_directions.json",
+        "../reports/research_directions/papers/certificate_multiplier_controls.md",
+        "problem_723_p679_denial_reason_minimal_counterexample_corpus/workstreams/P723-W01-p679-denial-reason-minimal-counterexample-corpus/report.json",
+        "problem_723_p679_denial_reason_minimal_counterexample_corpus/workstreams/P723-W01-p679-denial-reason-minimal-counterexample-corpus/p679_minimal_denial_rows.csv",
+        "problem_722_p679_accepted_witness_validator_replay_manifest/workstreams/P722-W01-p679-accepted-witness-validator-replay/report.json",
+        "problem_722_p679_accepted_witness_validator_replay_manifest/workstreams/P722-W01-p679-accepted-witness-validator-replay/p679_validator_replay_rows.csv",
+        "problem_730_p679_family_adapter_extension_partition/workstreams/P730-W01-p679-family-adapter-extension-partition/report.json",
+        "problem_730_p679_family_adapter_extension_partition/workstreams/P730-W01-p679-family-adapter-extension-partition/extension_partition_rows.csv",
+        "problem_732_p679_original_extension_certificate_admission_surface/workstreams/P732-W01-p679-original-extension-certificate-admission-surface/report.json",
+        "problem_732_p679_original_extension_certificate_admission_surface/workstreams/P732-W01-p679-original-extension-certificate-admission-surface/p679_admission_surface_rows.csv",
+        "problem_735_p679_denied_source_splice_nonpromotion_falsifier/workstreams/P735-W01-p679-denied-source-splice-nonpromotion-falsifier/report.json",
+        "problem_737_p679_accepted_payload_swap_nonpromotion_falsifier/workstreams/P737-W01-p679-accepted-payload-swap-nonpromotion-falsifier/report.json"
+      ],
+      "output_paths": [
+        {
+          "kind": "builder",
+          "path": "problem_738_p679_denied_payload_splice_nonpromotion_falsifier/workstreams/P738-W01-p679-denied-payload-splice-nonpromotion-falsifier/build_p679_denied_payload_splice.py",
+          "sha256": "07f40c8a5609f5fedb72ecb99e3c339244069749c9bbdf0d6c311d97f2bb8db2"
+        },
+        {
+          "kind": "report_json",
+          "path": "problem_738_p679_denied_payload_splice_nonpromotion_falsifier/workstreams/P738-W01-p679-denied-payload-splice-nonpromotion-falsifier/report.json",
+          "sha256": "d35d1cfcd1ddd85160f736b11fd31e75c71e15fd36c7b62b40e0ccee5d40cb6e"
+        },
+        {
+          "kind": "denied_payload_splice_rows_csv",
+          "path": "problem_738_p679_denied_payload_splice_nonpromotion_falsifier/workstreams/P738-W01-p679-denied-payload-splice-nonpromotion-falsifier/denied_payload_splice_rows.csv",
+          "sha256": "caa02fa04866658c5175a7214462f538f5d16b9fbac00a97c28b24eb17a0b409",
+          "rows": 19200
+        },
+        {
+          "kind": "lean_skeleton",
+          "path": "problem_738_p679_denied_payload_splice_nonpromotion_falsifier/workstreams/P738-W01-p679-denied-payload-splice-nonpromotion-falsifier/P679DeniedPayloadSplice.lean",
+          "sha256": "f48e597c1e516e2ca13c42e26076b169d8e4f97b3bf1ae931bd81c96ea26386d"
+        },
+        {
+          "kind": "result_note",
+          "path": "problem_738_p679_denied_payload_splice_nonpromotion_falsifier/workstreams/P738-W01-p679-denied-payload-splice-nonpromotion-falsifier/RESULT.md",
+          "sha256": "3f8a79804f11024dab69cb4b47da39ca0a2d3e1272a424efc2510afbd94d205a"
+        },
+        {
+          "kind": "status",
+          "path": "problem_738_p679_denied_payload_splice_nonpromotion_falsifier/STATUS.md",
+          "sha256": "69e38596c532d8feaeac208b46a364f3163ad6669fb0ed168e73925534cbb11d"
+        },
+        {
+          "kind": "claims",
+          "path": "problem_738_p679_denied_payload_splice_nonpromotion_falsifier/CLAIMS.yaml",
+          "sha256": "c56d458ea7ea3acf5a7f57f46b9220839fb9895f00ead14edb71ee48028c25c2"
+        },
+        {
+          "kind": "backlog",
+          "path": "problem_738_p679_denied_payload_splice_nonpromotion_falsifier/BACKLOG.md",
+          "sha256": "025d249c3f8ed050a0ca82e28aaddd2e2003e0f7fb830dfe09b1107672ecce02"
+        },
+        {
+          "kind": "handoff",
+          "path": "problem_738_p679_denied_payload_splice_nonpromotion_falsifier/HANDOFF.md",
+          "sha256": "89d09860e7dc5b0beb0e061c90f65c311c239ff0b0e9eab251a0b1b0058b65d4"
+        },
+        {
+          "kind": "paper_plan",
+          "path": "problem_738_p679_denied_payload_splice_nonpromotion_falsifier/PAPER_PLAN.md",
+          "sha256": "88dc312116d3965caaae129dd4cc9da4b62349ab3acb371c0a1e338558274ed8"
+        },
+        {
+          "kind": "working_paper",
+          "path": "problem_738_p679_denied_payload_splice_nonpromotion_falsifier/WORKING_PAPER.md",
+          "sha256": "0128ab1240eb5c17d66a05d19af948b7602b91cf054915682838d07a7eff92be"
+        },
+        {
+          "kind": "dead_end_ledger",
+          "path": "problem_738_p679_denied_payload_splice_nonpromotion_falsifier/DEAD_END_LEDGER.md",
+          "sha256": "97af7cbe9d5d10be7af2581a4e447efb243ede7cde839d33c056578bdcfd7c4d"
+        },
+        {
+          "kind": "problem_state",
+          "path": "problem_738_p679_denied_payload_splice_nonpromotion_falsifier/PROBLEM.yaml",
+          "sha256": "1176567717c88a6318010797e4b24197b287c84be5f0a2eb4c3a9ec3605517b9"
+        },
+        {
+          "kind": "work_order",
+          "path": "problem_738_p679_denied_payload_splice_nonpromotion_falsifier/work_orders/P738-W01-p679-denied-payload-splice-nonpromotion-falsifier.yaml",
+          "sha256": "b6ce2a0446975311fa9eca3c8c8eb943611996c1f405ab55428ef8f9ce3f91a0"
+        }
+      ],
+      "publication_effect": "adds mixed JSON/CSV/Lean nonpromotion evidence for the certificate_multiplier_controls lane",
+      "validation": [
+        "python3 -m py_compile build_p679_denied_payload_splice.py",
+        "python3 build_p679_denied_payload_splice.py with the work-order arguments",
+        "python3 -m json.tool report.json",
+        "python3 CSV header and 19,200-row parse check",
+        "lean P679DeniedPayloadSplice.lean",
+        "python3 -m json.tool artifacts/manifest.json",
+        "rg forbidden-token scan over W01 workstream"
+      ],
+      "blockers": []
+    }
+  ],
+  "created_at": "2026-05-25T14:33:52Z",
+  "problem": "problem_738",
+  "updated_at": "2026-05-25T14:50:15Z",
+  "work_order_id": "P738-W01-p679-denied-payload-splice-nonpromotion-falsifier"
+}

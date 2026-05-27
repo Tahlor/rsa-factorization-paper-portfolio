@@ -1,0 +1,51 @@
+claims:
+  - id: P087-W01-lean-exact-row-offset
+    status: checked
+    evidence_type: lean_theorem
+    evidence:
+      path: problem_87_multiplier_certificate_offset_normal_form_gate/workstreams/P087-W01-certificate-offset-normal-form-gate/certificate_offset_normal_form_gate.lean
+      command: lean problem_87_multiplier_certificate_offset_normal_form_gate/workstreams/P087-W01-certificate-offset-normal-form-gate/certificate_offset_normal_form_gate.lean
+      placeholder_token_check: rg -n "s[o]rry|adm[i]t|ax[i]om|uns[a]fe" problem_87_multiplier_certificate_offset_normal_form_gate/workstreams/P087-W01-certificate-offset-normal-form-gate
+    theorem_names:
+      - exact_certificate_row_at_offset
+      - exact_row_induces_same_parity_factor_pair
+      - exact_certificate_first_success_from_minimum_midpoint
+    statement: >-
+      For a supplied target T = k*N, a row with an exact
+      difference-of-squares condition x*x = T + y*y, ceil-square-root witness
+      s, and s <= x is a Fermat offset row at offset x - s; with a P069-style
+      minimum same-parity midpoint premise it is the first Fermat success
+      offset.
+    boundary: >-
+      This theorem evidence requires the exact row equality. It does not
+      promote generic modulo-T square congruence rows into Fermat offset rows.
+  - id: P087-W01-p033-zero-mismatch-normal-form-classifier
+    status: checked
+    evidence_type: cpu_fixture_replay
+    evidence:
+      path: problem_87_multiplier_certificate_offset_normal_form_gate/workstreams/P087-W01-certificate-offset-normal-form-gate/certificate_offset_normal_form_report.json
+      command: python3 problem_87_multiplier_certificate_offset_normal_form_gate/workstreams/P087-W01-certificate-offset-normal-form-gate/classify_certificate_offset_normal_form.py --self-test --write-json
+    statement: >-
+      The P087 classifier covers all 12 P033 fixture rows and all 5 P033
+      emitted precondition rows with zero source/gate/emitted-row mismatches;
+      the five accepted/emitted P033 rows are classified as transfer-only
+      non-Fermat rows because none satisfies x*x == k*N + y*y.
+    boundary: >-
+      Finite CPU-local P033 fixtures only. This is separate from Lean theorem
+      evidence and does not claim useful multiplier discovery.
+  - id: P087-W01-p034-p069-zero-mismatch-offset-replay
+    status: checked
+    evidence_type: cpu_fixture_replay
+    evidence:
+      path: problem_87_multiplier_certificate_offset_normal_form_gate/workstreams/P087-W01-certificate-offset-normal-form-gate/certificate_offset_normal_form_report.json
+      command: python3 problem_87_multiplier_certificate_offset_normal_form_gate/workstreams/P087-W01-certificate-offset-normal-form-gate/classify_certificate_offset_normal_form.py --self-test --write-json
+    statement: >-
+      The P087 replay joins all 240 retained P034/P069 rows, includes all 51
+      square-found rows as selected offset fixtures, and reports zero
+      first-offset/minimum-offset and pair-projection mismatches for those 51
+      square-found rows.
+    boundary: >-
+      Retained toy P034/P069 rows only. The 70 kN == 2 mod 4 rows remain a
+      separate no-same-parity/no-square obstruction, and the 119
+      scan-cap-exhausted rows record only P069's exact minimum-offset
+      classification without claiming P017 scanned beyond its cap.

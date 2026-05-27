@@ -1,0 +1,109 @@
+{
+  "artifacts": [
+    {
+      "claim_boundary": "Finite replay bridge over named local P012/P146/P172/P190 artifacts only; no public-N leakage, hidden bit discovery, root recovery, factor search, asymptotic claim, or RSA break.",
+      "commands_run": [
+        "python3 problem_222_supplied_bit_mixed_radix_permission_compaction/workstreams/P222-W01-supplied-bit-mixed-radix-permission-lean-bridge/replay_bridge.py --self-test",
+        "python3 problem_222_supplied_bit_mixed_radix_permission_compaction/workstreams/P222-W01-supplied-bit-mixed-radix-permission-lean-bridge/replay_bridge.py --self-test --update-manifest",
+        "lean problem_222_supplied_bit_mixed_radix_permission_compaction/workstreams/P222-W01-supplied-bit-mixed-radix-permission-lean-bridge/p222_permission_bridge.lean",
+        "python3 -m json.tool problem_222_supplied_bit_mixed_radix_permission_compaction/workstreams/P222-W01-supplied-bit-mixed-radix-permission-lean-bridge/p222_bridge_report.json",
+        "python3 -m json.tool problem_222_supplied_bit_mixed_radix_permission_compaction/artifacts/manifest.json"
+      ],
+      "constructor_counts": {
+        "endpoint_payload_present": 90,
+        "independent_source_denied": 4816,
+        "mixed_radix_source": 4520,
+        "public_source_only": 46,
+        "singleton_direct_divisibility": 90,
+        "supplied_prime_bits": 79,
+        "unsupported_supplied_bit_endpoint": 6
+      },
+      "guard_counters": {
+        "endpoint_allowed_rows": 90,
+        "endpoint_allowed_without_payload_or_witness": 0,
+        "endpoint_allowed_without_singleton": 0,
+        "fail_closed_blocker_groups": 2,
+        "fail_closed_blocker_rows": 184,
+        "independent_source_denied_rows_promoted": 0,
+        "p190_inherited_drift": 0,
+        "p190_silent_drops": 0,
+        "public_source_only_rows_promoted": 0,
+        "unsupported_rows_promoted": 0
+      },
+      "input_paths": {
+        "p012_semantics": "problem_12_independent_mixed_radix_leakage_thresholds/workstreams/P012-W02-mixed-radix-residue-semantics-barrier/mixed_radix_semantics_check.json",
+        "p012_threshold": "problem_12_independent_mixed_radix_leakage_thresholds/workstreams/P012-W01-independent-mixed-radix-threshold-catalogue/mixed_radix_threshold_results.json",
+        "p146_lean": "problem_146_mixed_radix_public_source_formal_permission_gate/workstreams/P146-W01-mixed-radix-public-source-formal-permission-gate/mixed_radix_permission_gate.lean",
+        "p146_report": "problem_146_mixed_radix_public_source_formal_permission_gate/workstreams/P146-W01-mixed-radix-public-source-formal-permission-gate/mixed_radix_permission_report.json",
+        "p172_appendix": "problem_172_supplied_prime_bit_source_permission_matrix/workstreams/P172-W02-reviewer-facing-appendix-table/reviewer_appendix_derivation_summary.json",
+        "p172_matrix": "problem_172_supplied_prime_bit_source_permission_matrix/workstreams/P172-W01-supplied-source-permission-matrix/supplied_source_permission_matrix.json",
+        "p190_report": "problem_190_supplied_prime_bit_endpoint_permission_compaction/workstreams/P190-W01-supplied-source-endpoint-compaction/endpoint_permission_compaction_report.json"
+      },
+      "input_sha256": {
+        "p012_semantics": "65b4c69ff4eda91ba18ba873ec5c3509cfb6dab7210b8fff5747d76ede220aeb",
+        "p012_threshold": "37f4ef898829e1dbcaf79b5bca539d69d0f19907b6af8e3565460977d4b7d7ae",
+        "p146_lean": "3f09a293848ef29aa39bac5b185371583879b552c5a008f196cecf9c98c24d12",
+        "p146_report": "b233f5fee06d127f12b3a30ddc446fbdc88550661f557e885ee5d8d73085a5c2",
+        "p172_appendix": "fd6662112b1735ea9797d59e93008c8e3928cd0df5745cd7b5eb389851ff6654",
+        "p172_matrix": "00dff9e4571758194a74e9480635fe36b9988ff817d75a4cd674d1554524c6bc",
+        "p190_report": "d644b82a461d79674828683e0c63d1e63de518d807baadc9525546624c48ab92"
+      },
+      "lean_theorem_names": [
+        "endpoint_permission_requires_singleton_and_payload",
+        "public_source_only_denied",
+        "independent_source_denied_denied",
+        "mixed_radix_source_without_endpoint_payload_denied",
+        "supplied_prime_bits_without_endpoint_payload_denied",
+        "unsupported_supplied_bit_endpoint_denied"
+      ],
+      "output_paths": [
+        "problem_222_supplied_bit_mixed_radix_permission_compaction/workstreams/P222-W01-supplied-bit-mixed-radix-permission-lean-bridge/p222_bridge_report.json",
+        "problem_222_supplied_bit_mixed_radix_permission_compaction/workstreams/P222-W01-supplied-bit-mixed-radix-permission-lean-bridge/p222_constructor_table.csv",
+        "problem_222_supplied_bit_mixed_radix_permission_compaction/workstreams/P222-W01-supplied-bit-mixed-radix-permission-lean-bridge/p222_permission_bridge.lean",
+        "problem_222_supplied_bit_mixed_radix_permission_compaction/workstreams/P222-W01-supplied-bit-mixed-radix-permission-lean-bridge/RESULT.md"
+      ],
+      "output_sha256": {
+        "problem_222_supplied_bit_mixed_radix_permission_compaction/workstreams/P222-W01-supplied-bit-mixed-radix-permission-lean-bridge/RESULT.md": "20de402a18c20f5c03b62e320e562d77522b5cc74ac2e4572936f7308a7a756e",
+        "problem_222_supplied_bit_mixed_radix_permission_compaction/workstreams/P222-W01-supplied-bit-mixed-radix-permission-lean-bridge/p222_bridge_report.json": "7b651baed844aeda13485bf048a1f9f44bf991cfbef4fca44e44bfe5dff0c19a",
+        "problem_222_supplied_bit_mixed_radix_permission_compaction/workstreams/P222-W01-supplied-bit-mixed-radix-permission-lean-bridge/p222_constructor_table.csv": "d95cce717c4473b33432af7764800e4c7b0875baf289bedc3d9ffd799b8d447b",
+        "problem_222_supplied_bit_mixed_radix_permission_compaction/workstreams/P222-W01-supplied-bit-mixed-radix-permission-lean-bridge/p222_permission_bridge.lean": "cefbd791433d10da5f2cb66d68d06ace5360526ff9ba9e3d58e4e60248b5f50d"
+      },
+      "predecessor_count_checks": {
+        "p012_semantics_mismatch_count": 0,
+        "p012_semantics_rows": 1125,
+        "p012_source_type_coverage": {
+          "gap_mod_m": 375,
+          "p_mod_m_control": 375,
+          "sum_mod_m": 375
+        },
+        "p146_rows": 1253,
+        "p172_expected_predecessor_row_counts": {
+          "P037": 14,
+          "P038": 14,
+          "P043": 12,
+          "P071": 3,
+          "P096": 90,
+          "P123": 1253,
+          "P146": 1253
+        },
+        "p172_observed_predecessor_row_counts": {
+          "P037": 14,
+          "P038": 14,
+          "P043": 12,
+          "P071": 3,
+          "P096": 90,
+          "P123": 1253,
+          "P146": 1253
+        },
+        "p172_rows": 2641,
+        "p190_group_count": 42,
+        "p190_represented_source_rows": 2641
+      },
+      "status": "complete",
+      "updated_at": "2026-05-23T06:05:35Z",
+      "work_order_id": "P222-W01-supplied-bit-mixed-radix-permission-lean-bridge"
+    }
+  ],
+  "created_at": "2026-05-23T05:55:32Z",
+  "problem": "problem_222"
+}

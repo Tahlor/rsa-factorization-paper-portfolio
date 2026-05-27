@@ -1,0 +1,137 @@
+claims:
+  - id: P014-W02-C1
+    status: supported
+    statement: >-
+      On the deterministic W02 CPU-local benchmark grid with seed 20260521,
+      two balanced semiprime samples at each of 32, 40, 48, and 56 bits,
+      public factor-base bound 97, and 100000 continued-fraction convergents
+      per sample, the optimized CFRAC-style relation source produced
+      aggregate relation yields of 16325.500, 2756.000, 556.500, and
+      234.500 relations per 100k convergents, respectively.
+    evidence:
+      - problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W02-optimized-cfrac-benchmark/optimized_cfrac_results.json
+      - problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W02-optimized-cfrac-benchmark/RESULT.md
+      - problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W03-cfrac-certificate-check/cfrac_certificate_result.json
+      - problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W03-cfrac-certificate-check/RESULT.md
+    boundary: >-
+      Relation-yield comparison only for this deterministic 32-56 bit toy grid;
+      not an asymptotic result, practical RSA break, GNFS result, or hidden
+      factor-derived parameter-selection claim.
+  - id: P014-W02-C2
+    status: supported
+    statement: >-
+      The W02 aggregate relation yields clear the predeclared adjacent-bit
+      3x continuation gate against the stricter of the P003-W02 and P004-W01
+      local baselines at adjacent pairs 32-40, 40-48, and 48-56.
+    evidence:
+      - problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W02-optimized-cfrac-benchmark/optimized_cfrac_results.json
+      - problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W02-optimized-cfrac-benchmark/RESULT.md
+      - problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W03-cfrac-certificate-check/cfrac_certificate_result.json
+      - problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W03-cfrac-certificate-check/RESULT.md
+    boundary: >-
+      Continuation-gate claim only; it does not claim practical factorization
+      capability or general scaling beyond the recorded benchmark.
+  - id: P014-W02-C3
+    status: downgraded
+    statement: >-
+      W02 recorded four compact nontrivial gcd records in the 32-bit benchmark
+      rows and no such records in the 40, 48, or 56-bit rows, but W03 refutes
+      treating those compact records as square-congruence factor-recovery
+      certificates because all four fail `x^2 == y^2 (mod N)`.
+    evidence:
+      - problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W02-optimized-cfrac-benchmark/optimized_cfrac_results.json
+      - problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W03-cfrac-certificate-check/cfrac_certificate_result.json
+      - problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W03-cfrac-certificate-check/RESULT.md
+    boundary: >-
+      This is not a certified factor-recovery claim. W03 verifies the recorded
+      named gcd sides and factor/cofactor multiplication, but the recorded
+      `x_mod_N,y_mod_N` pairs are not square congruences and cannot support a
+      factor-recovery certificate without correction.
+  - id: P014-W03-C1
+    status: supported
+    statement: >-
+      The independent W03 verifier reproduces the W02 deterministic toy-grid
+      relation counts, smoothness rates, dependency counts, aggregate yields,
+      and adjacent-bit 3x relation-yield gate, while reporting four compact
+      factor-recovery square-congruence mismatches.
+    evidence:
+      - problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W03-cfrac-certificate-check/cfrac_certificate_check.py
+      - problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W03-cfrac-certificate-check/cfrac_certificate_result.json
+      - problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W03-cfrac-certificate-check/RESULT.md
+    boundary: >-
+      Certificate claim only for the recorded W02 32-56 bit toy grid and its
+      mismatch records; it does not support practical RSA breakage,
+      asymptotic improvement, GNFS success, larger sweeps, or certified
+      factor recovery from the compact W02 samples.
+  - id: P014-W04-C1
+    status: supported
+    statement: >-
+      Replaying the deterministic W02 32-56 bit CFRAC toy grid with the
+      corrected no-denominator dependency certificate formula
+      `x = prod(p_k) mod N` and `y = sqrt(prod(r_k)) mod N` preserves the
+      W03-certified relation counts, dependency counts, smoothness rates,
+      aggregate yields, and adjacent-bit 3x gate with zero drift, and emits
+      19772 square-congruence-valid nontrivial-gcd certificates. Corrected
+      certificate counts by bit size are 16334, 2717, 519, and 202 at
+      32, 40, 48, and 56 bits, respectively.
+    evidence:
+      - problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W04-cfrac-y-construction-correction/cfrac_y_correction.py
+      - problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W04-cfrac-y-construction-correction/cfrac_y_correction_result.json
+      - problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W04-cfrac-y-construction-correction/RESULT.md
+    boundary: >-
+      Corrected factor-recovery certificate claim only for the deterministic
+      W02 32-56 bit toy grid with seed 20260521, two samples per bit size,
+      factor-base bound 97, and 100000 convergents per sample. This is not a
+      practical RSA break, asymptotic improvement, GNFS result, larger sweep,
+      hidden factor-derived parameter-selection claim, or Lean proof claim.
+  - id: P014-W04-C2
+    status: supported
+    statement: >-
+      Of the four W02 compact factor-recovery samples rejected by W03 as
+      written, W04 finds that two are repairable by replacing `y` with the
+      corrected no-denominator value, while two become valid square
+      congruences but yield only trivial gcds and remain excluded.
+    evidence:
+      - problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W04-cfrac-y-construction-correction/cfrac_y_correction_result.json
+      - problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W04-cfrac-y-construction-correction/RESULT.md
+    boundary: >-
+      Compact-record comparison only for the four W02 sample records; it does
+      not rehabilitate the original recorded `y_mod_N` values or support claims
+      outside the corrected W04 toy-grid replay.
+  - id: P014-W05-C1
+    status: supported
+    statement: >-
+      W05 extracts a compact paper appendix from the existing W02/W03/W04
+      artifacts and validates all 19772 W04 corrected nontrivial-gcd
+      certificates with zero mismatches, while preserving separation between
+      W03-certified relation-yield evidence and W04 corrected factor-recovery
+      certificate evidence.
+    evidence:
+      - problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W05-certificate-appendix-table/extract_certificate_appendix.py
+      - problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W05-certificate-appendix-table/cfrac_certificate_appendix_summary.json
+      - problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W05-certificate-appendix-table/cfrac_certificate_appendix.md
+      - problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W05-certificate-appendix-table/RESULT.md
+    boundary: >-
+      Appendix extraction and validation only for the deterministic W02 32-56
+      bit toy grid with seed 20260521, two samples per bit size, factor-base
+      bound 97, and 100000 convergents per sample. This is not a practical RSA
+      break, asymptotic improvement, GNFS result, larger sweep,
+      hidden-factor-derived parameter-selection claim, lattice/Coppersmith
+      pivot, or Lean proof claim.
+  - id: P014-MGR-CLOSE-20260521T232459Z
+    status: supported
+    statement: >-
+      Problem 14 is closed as a bounded continued-fraction relation-yield and
+      corrected certificate appendix route; W02 through W05 meet the recorded
+      toy-grid success metric and no non-speculative RSA-factorization successor
+      remains inside the current claim boundary.
+    evidence:
+      - problem_14_continued_fraction_square_relation_barrier/manager_reviews/20260521T232459Z_manager_closure.md
+      - problem_14_continued_fraction_square_relation_barrier/PROBLEM.yaml
+      - problem_14_continued_fraction_square_relation_barrier/STATUS.md
+      - problem_14_continued_fraction_square_relation_barrier/BACKLOG.md
+    boundary: >-
+      Manager lifecycle claim only. It does not add mathematical evidence beyond
+      W02/W03/W04/W05 and does not support larger sweeps, GNFS,
+      lattice/Coppersmith pivots, hidden-factor parameter selection, Lean work,
+      asymptotic factorization, or practical RSA breakage.

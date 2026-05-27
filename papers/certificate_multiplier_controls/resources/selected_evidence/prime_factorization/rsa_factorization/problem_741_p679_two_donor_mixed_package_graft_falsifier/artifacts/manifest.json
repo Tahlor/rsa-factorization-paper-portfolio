@@ -1,0 +1,165 @@
+{
+  "artifacts": [
+    {
+      "blockers": [],
+      "claim_boundary": "Finite two-donor mixed-package graft test over completed toy RSA-semiprime P722, P723, P730, P732, and P735-P740 artifacts only. No new certificate construction, factor search, relation generation, Coppersmith/lattice/GNFS execution, GPU/remote compute, paid API, private credential, bounty, leaderboard, or practical RSA-break claim.",
+      "counters": {
+        "accepted_pairwise_distinct_mixed_grafts": 13651680,
+        "accepted_payload_donors": 240,
+        "accepted_recipients": 240,
+        "accepted_source_donors": 240,
+        "coppersmith_execution_count": 0,
+        "denied_two_donor_mixed_grafts": 4588800,
+        "donor_family_pair_count": 1296,
+        "factor_search_count": 0,
+        "family_pair_exception_rows": 0,
+        "gnfs_execution_count": 0,
+        "inferred_row_identity_count": 0,
+        "invented_source_or_payload_field_count": 0,
+        "lattice_reduction_execution_count": 0,
+        "missing_input_count": 0,
+        "mixed_graft_admission_count": 0,
+        "p011_validator_acceptance_after_mixed_graft_count": 0,
+        "p723_denied_recipients": 80,
+        "predecessor_rows_promoted_as_new_factor_evidence": 0,
+        "remote_or_gpu_execution_count": 0,
+        "same_donor_full_package_rows_replayed": 0,
+        "single_component_swap_rows_replayed": 0,
+        "solver_execution_count": 0,
+        "total_mixed_grafts_streamed": 18240480,
+        "unparsable_input_count": 0,
+        "unsupported_factor_claims": 0
+      },
+      "duplicate_boundary": {
+        "nonduplicate_delta": "two-donor mixed source-plus-witness/payload package aggregate over accepted and P723-denied recipients",
+        "p735_p738_single_component_denied_splices_replayed": 0,
+        "p736_p737_single_component_accepted_swaps_replayed": 0,
+        "p739_p740_same_donor_full_package_rows_replayed": 0,
+        "predecessor_rows_promoted_as_new_factor_evidence": 0
+      },
+      "id": "P741-W01-p679-two-donor-mixed-package-graft-falsifier",
+      "input_paths": [
+        "agent_scheduler/RESEARCH_AGENT_SYSTEM.md",
+        "agent_scheduler/PAPER_DEVELOPMENT_PROTOCOL.md",
+        "agent_scheduler/prompts/worker_turn_v2.md",
+        "../reports/portfolio_graph/portfolio_graph.md",
+        "../reports/portfolio_graph/duplicate_risk_report.md",
+        "../reports/portfolio_graph/watch_status.json",
+        "../reports/research_directions/research_directions.md",
+        "../reports/research_directions/archive_index.md",
+        "../reports/research_directions/research_directions.json",
+        "../reports/research_directions/papers/certificate_multiplier_controls.md",
+        "problem_741_p679_two_donor_mixed_package_graft_falsifier/work_orders/P741-W01-p679-two-donor-mixed-package-graft-falsifier.yaml",
+        "problem_722_p679_accepted_witness_validator_replay_manifest/workstreams/P722-W01-p679-accepted-witness-validator-replay/report.json",
+        "problem_722_p679_accepted_witness_validator_replay_manifest/workstreams/P722-W01-p679-accepted-witness-validator-replay/p679_validator_replay_rows.csv",
+        "problem_723_p679_denial_reason_minimal_counterexample_corpus/workstreams/P723-W01-p679-denial-reason-minimal-counterexample-corpus/report.json",
+        "problem_723_p679_denial_reason_minimal_counterexample_corpus/workstreams/P723-W01-p679-denial-reason-minimal-counterexample-corpus/p679_minimal_denial_rows.csv",
+        "problem_730_p679_family_adapter_extension_partition/workstreams/P730-W01-p679-family-adapter-extension-partition/report.json",
+        "problem_730_p679_family_adapter_extension_partition/workstreams/P730-W01-p679-family-adapter-extension-partition/extension_partition_rows.csv",
+        "problem_732_p679_original_extension_certificate_admission_surface/workstreams/P732-W01-p679-original-extension-certificate-admission-surface/report.json",
+        "problem_732_p679_original_extension_certificate_admission_surface/workstreams/P732-W01-p679-original-extension-certificate-admission-surface/p679_admission_surface_rows.csv",
+        "problem_735_p679_denied_source_splice_nonpromotion_falsifier/workstreams/P735-W01-p679-denied-source-splice-nonpromotion-falsifier/report.json",
+        "problem_736_p679_accepted_source_swap_nonpromotion_falsifier/workstreams/P736-W01-p679-accepted-source-swap-nonpromotion-falsifier/report.json",
+        "problem_737_p679_accepted_payload_swap_nonpromotion_falsifier/workstreams/P737-W01-p679-accepted-payload-swap-nonpromotion-falsifier/report.json",
+        "problem_738_p679_denied_payload_splice_nonpromotion_falsifier/workstreams/P738-W01-p679-denied-payload-splice-nonpromotion-falsifier/report.json",
+        "problem_739_p679_denied_full_package_graft_nonpromotion_falsifier/workstreams/P739-W01-p679-denied-full-package-graft-nonpromotion-falsifier/report.json",
+        "problem_740_p679_accepted_full_package_graft_identity_falsifier/workstreams/P740-W01-p679-accepted-full-package-graft-identity-falsifier/report.json"
+      ],
+      "output_paths": [
+        {
+          "kind": "builder",
+          "path": "problem_741_p679_two_donor_mixed_package_graft_falsifier/workstreams/P741-W01-p679-two-donor-mixed-package-graft-falsifier/build_p679_two_donor_mixed_package_graft.py",
+          "sha256": "90ff1dc98e2b44c0c53530b7f7d2809b978844e509ffb766131f440ece2ca15c"
+        },
+        {
+          "kind": "report_json",
+          "path": "problem_741_p679_two_donor_mixed_package_graft_falsifier/workstreams/P741-W01-p679-two-donor-mixed-package-graft-falsifier/report.json",
+          "sha256": "c92f8aaf7bde861c66d71892bcfd51f64e138767eebe83a5fa56bcd25f8fe0a0"
+        },
+        {
+          "kind": "two_donor_family_pair_rows_csv",
+          "path": "problem_741_p679_two_donor_mixed_package_graft_falsifier/workstreams/P741-W01-p679-two-donor-mixed-package-graft-falsifier/two_donor_family_pair_rows.csv",
+          "rows": 1296,
+          "sha256": "2aa9e69f63f43b41e9a41075bfd8d7bf88075da1d70fabf7ea7cd2196a1b900e"
+        },
+        {
+          "kind": "two_donor_exception_rows_csv",
+          "path": "problem_741_p679_two_donor_mixed_package_graft_falsifier/workstreams/P741-W01-p679-two-donor-mixed-package-graft-falsifier/two_donor_exception_rows.csv",
+          "rows": 0,
+          "sha256": "e29005f7a26196506173c7f80474102151d61a439d113bfe41d9189c53309ab5"
+        },
+        {
+          "kind": "lean_skeleton",
+          "path": "problem_741_p679_two_donor_mixed_package_graft_falsifier/workstreams/P741-W01-p679-two-donor-mixed-package-graft-falsifier/P679TwoDonorMixedPackageGraft.lean",
+          "sha256": "5ad647b9c74a1a79e24d8447daa69c5b8e7dbdde9917dd540fc4a570cc817f90"
+        },
+        {
+          "kind": "result_note",
+          "path": "problem_741_p679_two_donor_mixed_package_graft_falsifier/workstreams/P741-W01-p679-two-donor-mixed-package-graft-falsifier/RESULT.md",
+          "sha256": "265aa7c39321136f65e3add2696ab6920fb93c539f169bfa5a3d446cde337036"
+        },
+        {
+          "kind": "status",
+          "path": "problem_741_p679_two_donor_mixed_package_graft_falsifier/STATUS.md",
+          "sha256": "2c245a96b14414b846df2b7c97c2e7171f01c872168b10a55233a5de25e7c3bc"
+        },
+        {
+          "kind": "claims",
+          "path": "problem_741_p679_two_donor_mixed_package_graft_falsifier/CLAIMS.yaml",
+          "sha256": "2100fcdb63e0e33e8bd380325498843b7430bac6851b461bf25f8365d4e0f334"
+        },
+        {
+          "kind": "backlog",
+          "path": "problem_741_p679_two_donor_mixed_package_graft_falsifier/BACKLOG.md",
+          "sha256": "1f511fe498d5c32815574a1fa997c21802de890e07a17db8a7810328ee029185"
+        },
+        {
+          "kind": "handoff",
+          "path": "problem_741_p679_two_donor_mixed_package_graft_falsifier/HANDOFF.md",
+          "sha256": "eb2be7333636d9bd294fb8f871d240897f0a16b625f40bb9661f6388060e8525"
+        },
+        {
+          "kind": "paper_plan",
+          "path": "problem_741_p679_two_donor_mixed_package_graft_falsifier/PAPER_PLAN.md",
+          "sha256": "864c90a9aa67d166ee10646cc90cc673541513e6d17fead313a5b9372f065f87"
+        },
+        {
+          "kind": "working_paper",
+          "path": "problem_741_p679_two_donor_mixed_package_graft_falsifier/WORKING_PAPER.md",
+          "sha256": "5da069428dd991a090a9e92e9961bcd8f179c86576a3f49abb5afbe0f30650e1"
+        },
+        {
+          "kind": "dead_end_ledger",
+          "path": "problem_741_p679_two_donor_mixed_package_graft_falsifier/DEAD_END_LEDGER.md",
+          "sha256": "be19fe5ff63f801f4f137a1f49d7a5b0649f843803e31a79ab88f15741964c00"
+        },
+        {
+          "kind": "problem_state",
+          "path": "problem_741_p679_two_donor_mixed_package_graft_falsifier/PROBLEM.yaml",
+          "sha256": "6108a8b355da2dc1641d9c449bd88098274788c56d29dbda6959d6b3d3cdb239"
+        },
+        {
+          "kind": "work_order",
+          "path": "problem_741_p679_two_donor_mixed_package_graft_falsifier/work_orders/P741-W01-p679-two-donor-mixed-package-graft-falsifier.yaml",
+          "sha256": "b042159c08283f8ffa43206ae54543afa4c6213ae4aba7ef3d47f00283962468"
+        }
+      ],
+      "publication_effect": "adds mixed JSON/CSV/Lean nonpromotion evidence for the certificate_multiplier_controls lane",
+      "schema_version": "p741_p679_two_donor_mixed_package_graft_manifest_v1",
+      "status": "complete",
+      "type": "worker_artifact",
+      "validation": [
+        "python3 build_p679_two_donor_mixed_package_graft.py with the work-order arguments",
+        "python3 -m json.tool report.json",
+        "python3 CSV header and zero exception-row parse check",
+        "lean P679TwoDonorMixedPackageGraft.lean",
+        "python3 -m json.tool artifacts/manifest.json",
+        "rg forbidden-token scan over W01 workstream"
+      ]
+    }
+  ],
+  "created_at": "2026-05-25T16:27:27Z",
+  "problem": "problem_741",
+  "updated_at": "2026-05-25T16:40:05Z",
+  "work_order_id": "P741-W01-p679-two-donor-mixed-package-graft-falsifier"
+}

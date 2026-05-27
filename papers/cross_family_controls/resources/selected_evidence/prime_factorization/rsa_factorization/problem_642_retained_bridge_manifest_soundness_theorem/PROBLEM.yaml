@@ -1,0 +1,90 @@
+problem:
+  id: problem_642
+  title: "Retained Bridge Manifest Soundness Theorem"
+  slug: retained_bridge_manifest_soundness_theorem
+  created_at: 2026-05-24T23:41:19Z
+  source_candidate: "candidate_retained_bridge_manifest_soundness_theorem_20260524T230000Z"
+  contribution_route: "unpublished_formalization"
+  source_type: "self_originated"
+  summary: |-
+    Build a cross-family manifest checker and Lean skeleton showing that completed retained bridges emit only P011-compatible direct-product or square-congruence fixtures, with no hidden search or unsupported factor claims.
+  domain: "formal_methods"
+  field: "formal_methods"
+  progress_mode: "lean_proof"
+  success_metric: |-
+    Report covers exactly eight completed retained bridges P615/P616/P617/P618/P619/P621/P622/P623, bridge_count=8, p011_fixture_family_count>=8, missing_fixture_family_count=0, retained_payload_missing_count=0, search_counter_total=0, unsupported_factor_claims_total=0, invented_counter_count=0, and Lean checks theorem stubs for bridge manifest soundness.
+  baseline: |-
+    P011 certificate kernel and completed retained bridge artifacts P615/P616/P617/P618/P619/P621/P622/P623; P632 covers mutation-suite invariants but not a retained-bridge manifest theorem.
+  selection_score: "8"
+  selection_rationale: |-
+    Ranked first among new candidates because the graph shows bridge and mutation families are now crowded, while no generated node provides a single bridge-level soundness manifest connecting retained-payload evidence to P011 fixture output across families. The artifact is useful for publication triage as a short cross-family theorem rather than another import-denial matrix.
+  first_artifact: |-
+    A CPU-local bridge-manifest report plus Lean file that normalizes completed retained bridge reports P615/P616/P617/P618/P619/P621/P622/P623 and proves every fixture family declares a retained certificate payload, a P011 fixture output, and zero search counters.
+  claim_boundary: |-
+    Finite manifest and theorem skeleton over completed local retained bridges only; no new relation generation, endpoint discovery, leakage discovery, factor search, Coppersmith/lattice/GNFS execution, GPU, remote compute, paid APIs, bounties, leaderboard work, or practical RSA-break claim.
+  stop_condition: |-
+    Stop after one normalized manifest report and Lean skeleton, or earlier if a bridge report is missing, a fixture family lacks retained-payload evidence, any search or unsupported-claim counter is nonzero, or the work becomes only publication packaging of existing bridge prose.
+  paper_potential: |-
+    Section potential: a readable certificate-manifest theorem explaining that retained toy factor evidence is only admitted when a bridge emits P011-compatible fixtures and records zero search or unsupported-claim counters across the main RSA-semiprime mechanism families.
+  next_thread_to_tug: |-
+    Open W01 for Retained Bridge Manifest Soundness Theorem: parse P615/P616/P617/P618/P619/P621/P622/P623 reports and fixture JSONs, normalize retained-payload and P011-output fields, emit a JSON manifest plus Lean theorem skeleton, and fail closed on missing or nonzero forbidden counters.
+  right_problem_rationale: |-
+    This is a precise RSA-semiprime factor-certificate boundary: it checks the retained bridge layer that admits factor evidence, rather than doing generic repository audit or manuscript assembly.
+  deprecation_check: |-
+    Not solved or superseded in the generated graph: P615/P616/P617/P618/P619/P621/P622/P623 are per-family bridges and P632 is a mutation invariant, but no node emits a cross-family bridge manifest theorem. Deprecate if the worker only summarizes bridge prose or edits existing problem folders without a new machine-checkable manifest and Lean file.
+  source_motivation: |-
+    The graph hubs around P011 and the recent bridge nodes show a common retained-certificate pattern, while duplicate-risk warnings say new per-family bridge work would be packaging. A single bridge-manifest theorem is the remaining nonduplicate artifact at that layer.
+  data_and_compute_plan: |-
+    Run python3 workstreams/W01-retained-bridge-manifest-soundness-theorem/build_bridge_manifest.py --p615-report problem_615_cfrac_retained_certificate_proof_carrying_bridge/workstreams/P615-W01-cfrac-retained-certificate-proof-carrying-bridge/report.json --p616-report problem_616_prime_lattice_retained_dependency_proof_carrying_bridge/workstreams/P616-W01-prime-lattice-retained-dependency-proof-carrying-bridge/report.json --p617-report problem_617_coppersmith_retained_exact_root_factor_certificate_bridge/workstreams/P617-W01-coppersmith-retained-exact-root-factor-certificate-bridge/report.json --p618-report problem_618_multiplier_retained_direct_gcd_proof_carrying_bridge/workstreams/P618-W01-multiplier-retained-direct-gcd-proof-carrying-bridge/report.json --p619-report problem_619_square_gap_retained_exact_witness_factor_certificate_bridge/workstreams/P619-W01-square-gap-retained-exact-witness-factor-certificate-bridge/report.json --p621-report problem_621_residue_retained_crt_lift_factor_certificate_bridge/workstreams/P621-W01-residue-retained-crt-lift-factor-certificate-bridge/report.json --p622-report problem_622_carry_retained_nonlinear_singleton_factor_certificate_bridge/workstreams/P622-W01-carry-retained-nonlinear-singleton-factor-certificate-bridge/report.json --p623-report problem_623_phi_lambda_retained_exact_leakage_factor_certificate_bridge/workstreams/P623-W01-phi-lambda-retained-exact-leakage-factor-certificate-bridge/report.json --out-json workstreams/W01-retained-bridge-manifest-soundness-theorem/report.json --out-lean workstreams/W01-retained-bridge-manifest-soundness-theorem/RetainedBridgeManifestSoundness.lean; lean workstreams/W01-retained-bridge-manifest-soundness-theorem/RetainedBridgeManifestSoundness.lean; python3 -m json.tool workstreams/W01-retained-bridge-manifest-soundness-theorem/report.json >/tmp/retained_bridge_manifest_check.json.
+  graph_family: |-
+    other
+  predecessor_spine: |-
+    P011, P615, P616, P617, P618, P619, P621, P622, P623, P632
+  graph_duplicate_check: |-
+    closure check 2026-05-24: generated graph nodes cover per-family bridges and mutation suites, and P632 is a mutation invariant. P642-W01 supplied the one nonduplicate bridge-level manifest soundness checker and Lean theorem skeleton over all completed retained bridge reports. Further solver work would now be duplicate packaging.
+  graph_new_artifact_delta: |-
+    Completed cross-family retained-bridge manifest JSON and Lean skeleton tying retained-payload fields to P011 fixture output and zero forbidden search counters across completed bridges.
+  close_decision_basis: |-
+    Close as goal achieved after P642-W01. The 2026-05-24T23:52:15Z portfolio graph and duplicate-risk report now list P642 as active with duplicate-packaging risk, and the checked W01 artifact already provides the only nonduplicate delta: an eight-bridge manifest JSON/CSV, local P011 fixture validation over 571 cases, and a Std-only Lean skeleton. No additional RSA-factorization solver route remains without replaying per-family bridge artifacts, P632 mutation invariants, theorem-label packaging, or publication prose.
+  source_paths_or_urls:
+    - agent_system.yaml
+    - agent_scheduler/RESEARCH_AGENT_SYSTEM.md
+    - agent_scheduler/PROBLEM_SELECTION_STANDARDS.md
+    - agent_scheduler/prompts/researcher_turn.md
+    - ../reports/portfolio_graph/portfolio_graph.md
+    - ../reports/portfolio_graph/duplicate_risk_report.md
+    - ../reports/portfolio_graph/watch_status.json
+    - problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/validate_certificates.py
+    - problem_615_cfrac_retained_certificate_proof_carrying_bridge/workstreams/P615-W01-cfrac-retained-certificate-proof-carrying-bridge/report.json
+    - problem_616_prime_lattice_retained_dependency_proof_carrying_bridge/workstreams/P616-W01-prime-lattice-retained-dependency-proof-carrying-bridge/report.json
+    - problem_617_coppersmith_retained_exact_root_factor_certificate_bridge/workstreams/P617-W01-coppersmith-retained-exact-root-factor-certificate-bridge/report.json
+    - problem_618_multiplier_retained_direct_gcd_proof_carrying_bridge/workstreams/P618-W01-multiplier-retained-direct-gcd-proof-carrying-bridge/report.json
+    - problem_619_square_gap_retained_exact_witness_factor_certificate_bridge/workstreams/P619-W01-square-gap-retained-exact-witness-factor-certificate-bridge/report.json
+    - problem_621_residue_retained_crt_lift_factor_certificate_bridge/workstreams/P621-W01-residue-retained-crt-lift-factor-certificate-bridge/report.json
+    - problem_622_carry_retained_nonlinear_singleton_factor_certificate_bridge/workstreams/P622-W01-carry-retained-nonlinear-singleton-factor-certificate-bridge/report.json
+    - problem_623_phi_lambda_retained_exact_leakage_factor_certificate_bridge/workstreams/P623-W01-phi-lambda-retained-exact-leakage-factor-certificate-bridge/report.json
+  publication_triage:
+    schema_version: publication_triage_v1
+    source: worker_result
+    abstract: |-
+      P642-W01 completed a CPU-local retained-bridge manifest checker and Std-only Lean skeleton over the eight completed retained bridge reports P615/P616/P617/P618/P619/P621/P622/P623. The checked report records exactly eight normalized bridge rows, eight P011 fixture families, 571 fixture cases accepted by the local P011 validator, and zero missing reports, missing fixtures, retained-payload misses, search/execution counters, unsupported factor claims, invalid fixture outputs, invented/inferred-field counters, and blocker rows. The route remains nonduplicate only as this cross-family bridge manifest; per-family bridge replay, P632 mutation-invariant replay, theorem-label packaging, or manuscript prose without the checked artifact remains duplicate packaging.
+    what_happened: "W01 built and checked the bridge-manifest JSON, CSV row table, Std-only Lean skeleton, RESULT.md, and manifest update."
+    why_it_matters: |-
+      The bridge layer is where retained toy factor evidence becomes proof-carrying P011 fixtures. A cross-family manifest theorem would give a compact publication section explaining that admission boundary across the main RSA-semiprime mechanism families without claiming a practical RSA break.
+    stopped_because: "Manager closed the route after the assigned bounded artifact completed with no blocker rows and the refreshed portfolio graph flagged any continued active solver work as duplicate packaging."
+    stop_category: goal_achieved
+    stop_label: "checked bridge-manifest theorem skeleton complete"
+    recommendation: section_in_publication
+    recommendation_label: "Use as a compact certificate-contract section"
+    meta_review_score_100: 58
+    novelty_usefulness_score_100: 78
+    progress_score_100: 82
+    confidence_score_100: 78
+    evidence_kind: mixed_evidence
+    evidence_label: "JSON/CSV manifest, local P011 fixture validation, and Std-only Lean skeleton"
+    started_at: "2026-05-24T23:41:19Z"
+    stopped_at: "2026-05-24T23:58:30Z"
+
+status:
+  lifecycle: closed
+  manager_review_required: false

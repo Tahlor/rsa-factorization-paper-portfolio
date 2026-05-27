@@ -1,0 +1,55 @@
+{
+  "schema": "p030_phi_lambda_bridge_fixtures_v1",
+  "records": [
+    {
+      "id": "valid_phi_33",
+      "kind": "phi",
+      "N": 33,
+      "phi": 20,
+      "s": 14,
+      "D": 64,
+      "g": 8,
+      "p": 3,
+      "q": 11,
+      "expect": {"accepted": true, "reason": "accepted"}
+    },
+    {
+      "id": "valid_lambda_cofactor_65",
+      "kind": "lambda_with_cofactor",
+      "N": 65,
+      "lambda": 12,
+      "cofactor": 4,
+      "phi": 48,
+      "s": 18,
+      "D": 64,
+      "g": 8,
+      "p": 5,
+      "q": 13,
+      "expect": {"accepted": true, "reason": "accepted"}
+    },
+    {
+      "id": "invalid_non_square_discriminant_35",
+      "kind": "phi",
+      "N": 35,
+      "phi": 20,
+      "s": 16,
+      "D": 116,
+      "g": 10,
+      "p": 3,
+      "q": 13,
+      "expect": {"accepted": false, "reason": "discriminant_not_square"}
+    },
+    {
+      "id": "invalid_factor_side_condition_33",
+      "kind": "phi",
+      "N": 33,
+      "phi": 20,
+      "s": 14,
+      "D": 64,
+      "g": 8,
+      "p": 3,
+      "q": 10,
+      "expect": {"accepted": false, "reason": "factor_side_condition_mismatch"}
+    }
+  ]
+}

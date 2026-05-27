@@ -1,0 +1,48 @@
+claims:
+  - id: P299-W01-C1
+    status: checked
+    evidence_kind: empirical_replay_rollup
+    artifact: problem_299_factor_certificate_minimality_publication_rollup/workstreams/P299-W01-publication-rollup-source-union-table/p299_publication_rollup_source_union_report.json
+    statement: |-
+      The P299 W01 verifier parses the named P285, P272, and P290 local
+      factor-certificate artifacts and emits a finite 42-row publication rollup
+      table using the P285 mutation ids as the row spine. Each P285 mutation id
+      is represented exactly once and joins to row-level P272 and P290 records
+      with zero missing ids, zero extra row ids, zero P272/P290 verdict
+      mismatches, zero constructor mismatches, zero fail-closed reason
+      mismatches, and zero unsupported/control promotions to public factor
+      evidence. The rollup preserves P285 class counts
+      `schema_invalid_or_malformed_control=27`, `private_control_only=6`,
+      `payload_deleted_control=3`, `unsupported_certificate_claim=3`, and
+      `positive_control_retained_payload=3`, and preserves P285 publication
+      counts `not_public_factor_evidence=39` and
+      `public_certificate_payload=3`.
+    evidence:
+      - problem_299_factor_certificate_minimality_publication_rollup/workstreams/P299-W01-publication-rollup-source-union-table/p299_publication_rollup_source_union_verifier.py
+      - problem_299_factor_certificate_minimality_publication_rollup/workstreams/P299-W01-publication-rollup-source-union-table/p299_publication_rollup_source_union_report.json
+      - problem_299_factor_certificate_minimality_publication_rollup/workstreams/P299-W01-publication-rollup-source-union-table/p299_publication_rollup_source_union_table.csv
+      - problem_299_factor_certificate_minimality_publication_rollup/workstreams/P299-W01-publication-rollup-source-union-table/RESULT.md
+      - problem_299_factor_certificate_minimality_publication_rollup/artifacts/manifest.json
+    verification:
+      self_test: python3 problem_299_factor_certificate_minimality_publication_rollup/workstreams/P299-W01-publication-rollup-source-union-table/p299_publication_rollup_source_union_verifier.py --self-test
+      manifest_update_self_test: python3 problem_299_factor_certificate_minimality_publication_rollup/workstreams/P299-W01-publication-rollup-source-union-table/p299_publication_rollup_source_union_verifier.py --self-test --update-manifest
+      report_json_parse: python3 -m json.tool problem_299_factor_certificate_minimality_publication_rollup/workstreams/P299-W01-publication-rollup-source-union-table/p299_publication_rollup_source_union_report.json >/dev/null
+      manifest_json_parse: python3 -m json.tool problem_299_factor_certificate_minimality_publication_rollup/artifacts/manifest.json >/dev/null
+    exact_facts:
+      p285_spine_rows: 42
+      p272_joined_row_records: 42
+      p290_joined_row_records: 42
+      p272_joined_allowed_rows: 3
+      p272_joined_denied_rows: 39
+      p290_joined_allowed_rows: 3
+      p290_joined_denied_rows: 39
+      p285_not_public_factor_evidence_rows: 39
+      p285_public_certificate_payload_rows: 3
+      promoted_to_public_factor_evidence_rows: 0
+    boundary: |-
+      Finite CPU-local rollup over the named P285/P272/P290
+      factor-certificate artifacts only. The result does not assert new
+      certificate generation, factor recovery from public N, hidden-source
+      discovery, Coppersmith/lattice/GNFS progress, asymptotic speed-up, GPU or
+      remote-compute relevance, paid API use, private credentials, bounties,
+      leaderboards, or practical RSA breakage.

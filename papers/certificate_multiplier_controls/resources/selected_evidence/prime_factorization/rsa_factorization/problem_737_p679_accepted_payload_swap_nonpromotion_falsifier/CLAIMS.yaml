@@ -1,0 +1,22 @@
+claims:
+  - id: P737-C1
+    status: checked
+    statement: >-
+      Over the fixed 136 original accepted and 104 extension accepted P732
+      admission rows, all 57,360 ordered nonself accepted witness/payload
+      package swaps are non-admissible certificate evidence: zero payload-swap
+      admissions, zero P011 validator acceptances after payload swap, zero
+      original/extension class misclassifications, zero invented payload
+      fields, zero inferred row identities, zero predecessor-row promotions,
+      zero solver/search executions, and zero unsupported factor claims.
+    evidence:
+      - problem_737_p679_accepted_payload_swap_nonpromotion_falsifier/workstreams/P737-W01-p679-accepted-payload-swap-nonpromotion-falsifier/report.json
+      - problem_737_p679_accepted_payload_swap_nonpromotion_falsifier/workstreams/P737-W01-p679-accepted-payload-swap-nonpromotion-falsifier/accepted_payload_swap_rows.csv
+      - problem_737_p679_accepted_payload_swap_nonpromotion_falsifier/workstreams/P737-W01-p679-accepted-payload-swap-nonpromotion-falsifier/P679AcceptedPayloadSwap.lean
+      - problem_737_p679_accepted_payload_swap_nonpromotion_falsifier/workstreams/P737-W01-p679-accepted-payload-swap-nonpromotion-falsifier/RESULT.md
+    claim_boundary: >-
+      Finite adversarial witness/payload-swap test over completed toy
+      RSA-semiprime P722, P729, P730, and P732 artifacts only, with P733, P734,
+      P735, and P736 used as duplicate-sensitive controls; no new certificate
+      construction, factor search, relation generation, Coppersmith/lattice/GNFS
+      execution, GPU/remote compute, or practical RSA-break claim.

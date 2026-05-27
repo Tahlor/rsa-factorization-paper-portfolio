@@ -1,0 +1,7 @@
+risk_class,source_rows,mutation_cases,fail_closed_mutations,endpoint_promotion_acceptances,factor_promotion_acceptances,invented_row_identity_count,silent_row_drops,risk_table_rule
+inherited_positive_control_identity,73,365,365,0,0,0,0,Only explicit positive-control identity keys count; duplicate or inferred identities fail the replay.
+supplied_private_source_union_row,39,195,195,0,0,0,0,"Denied, private, invalid, deleted, or unsupported mutation rows remain non-public and non-promoting."
+public_payload_row,3,15,15,0,0,0,0,Only the three named mutation ids have public payload permission; permission alone is not factor evidence.
+ambiguous_publication_spine_attachment,8,40,40,0,0,0,0,Ambiguous publication-spine attachments are recorded as ambiguous_fail_closed and never exact joins.
+missing_publication_spine_attachment,20,100,100,0,0,0,0,Missing attachment cells remain missing_fail_closed and cannot infer source-family identity.
+unsupported_public_search_promotion,0,0,0,0,0,0,0,Any unsupported public-search or factor-evidence promotion drift fails closed instead of promoting a claim.

@@ -1,0 +1,109 @@
+problem:
+  id: problem_165
+  title: "Relation Dependency Public-Discovery Bridge"
+  slug: relation_dependency_public_discovery_bridge
+  created_at: 2026-05-23T01:58:43Z
+  source_candidate: "candidate_relation_dependency_public_discovery_bridge_20260523T012749Z"
+  contribution_route: "unpublished_formalization"
+  source_type: "self_originated"
+  summary: |-
+    Bridge relation replay-field obligations and dependency endpoint permission into a Lean rule for public discovery claims.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "lean_proof"
+  success_metric: |-
+    Replay P094/P110/P142/P144 rows with zero silent drops and zero inherited drift; Lean must reject aggregate_relation_only, replay_fields_missing, and supplied-mask-only constructors from public discovered endpoint permission.
+  baseline: |-
+    P035 finite-gate adapter, P094 relation source-field completeness, P110 relation-payload join, P142 replay-field obligation gate, and P144 dependency endpoint permission bridge.
+  selection_score: "9"
+  selection_rationale: |-
+    The relation line is central to RSA-style factoring but easy to overclaim. This candidate makes the boundary checkable: no replay fields and endpoint payload, no discovered relation endpoint.
+  first_artifact: |-
+    Build a Lean bridge and CPU replay table for aggregate_relation_only, replay_fields_missing, dependency_mask_supplied, replayable_dependency_endpoint, factor_payload_present, and unsupported_discovered_relation_endpoint constructors.
+  claim_boundary: |-
+    Finite retained relation, lattice/CVP aggregate, replay-field, and dependency endpoint rows only; no relation discovery, CVP/lattice solver benchmark, smoothness-yield improvement, Coppersmith/GNFS handoff, GPU or remote compute, paid API, private credential, bounty, leaderboard, or practical RSA break.
+  stop_condition: |-
+    Stop if the combined theorem already exists, if source fields cannot be aligned deterministically, or if a worker would need to generate or reduce new relation matrices.
+  paper_potential: |-
+    Section potential: a relation-dependency evidence ladder. A non-specialist abstract can say aggregate relation evidence and supplied masks are not public discovery unless replay fields connect them to a nontrivial factor payload.
+  next_thread_to_tug: |-
+    Connect P142 replay-field obligation constructors to P144 dependency endpoint permission and P094/P110 source-field rows.
+  right_problem_rationale: |-
+    Fits lattice/CVP verifier-boundary and exact-certificate tracks with CPU-local replay and a Lean proof skeleton.
+  deprecation_check: |-
+    Deprecate before promotion if P142/P144 already prove the combined public-discovery permission theorem, or if row provenance cannot be joined without invention.
+  source_motivation: |-
+    P142 formalized replay-field obligations and P144 formalized dependency endpoint permission. The useful successor is a narrow bridge covering public discovery language across relation artifacts.
+  data_and_compute_plan: |-
+    CPU-local JSON replay plus Std-only Lean; no relation generation, lattice reduction, GPUs, paid APIs, private credentials, bounties, leaderboards, remote accelerators, or GNFS tuning.
+  source_paths_or_urls:
+    - problem_35_prime_lattice_relation_scarcity_formal_gate/workstreams/P035-W01-p003-finite-gate-adapter/adapted_p003_rows.json
+    - problem_94_relation_source_field_completeness_gate/workstreams/P094-W01-source-field-completeness-linter/source_field_completeness_report.json
+    - problem_110_relation_dependency_replay_payload_join_gate/workstreams/P110-W01-relation-payload-join-linter/relation_payload_join_report.json
+    - problem_142_prime_lattice_replay_field_formal_obligation_gate/workstreams/P142-W01-replay-field-obligation-lean-gate/replay_field_obligation_gate.lean
+    - problem_144_dependency_endpoint_permission_lean_bridge/workstreams/P144-W01-dependency-endpoint-permission-lean-bridge/dependency_endpoint_permission_bridge.lean
+    - problem_144_dependency_endpoint_permission_lean_bridge/workstreams/P144-W01-dependency-endpoint-permission-lean-bridge/p144_dependency_endpoint_permission_report.json
+  publication_triage:
+    schema_version: publication_triage_v1
+    source: manager_closure_20260523T021000Z
+    abstract: |-
+      Problem 165 closed after W01 completed the finite relation-dependency
+      public-discovery bridge. The CPU-local replay maps all 61 retained P142
+      rows and all 67 retained P144 rows into a closed constructor vocabulary
+      with zero missing source row ids, zero invented provenance rows, and zero
+      inherited drift. It allows exactly four replayable dependency endpoint
+      rows as public-discovery endpoints and denies 124 aggregate-only,
+      missing-replay-field, supplied-mask-only, endpoint-without-replay,
+      factor-payload-without-replay, unsupported, or drift/unknown rows. The
+      Std-only Lean bridge checks denial lemmas for the denied constructors and
+      proves the permission rule requires replayable endpoint evidence plus an
+      accepted nontrivial endpoint payload. No RSA break, relation discovery,
+      dependency discovery, solver-speed claim, or general factoring theorem is
+      made.
+    what_happened: "P165-W01 completed a deterministic replay, JSON report, CSV summary, manifest entry, and Std-only Lean bridge. Fresh manager checks re-ran the replay self-test, Lean checker, JSON parse checks, and placeholder scan."
+    why_it_matters: |-
+      A reusable relation-dependency evidence ladder would make the RSA claim
+      boundary readable: relation aggregates, supplied masks, replay evidence,
+      endpoint payloads, and public-discovery permission are different kinds of
+      evidence, and only the fully replayable nontrivial endpoint case should be
+      described as discovered public factor evidence.
+    stopped_because: "The declared finite bridge is complete: W01 conserved all P142/P144 rows, denied every non-replayable constructor, checked the Lean permission rule locally, and left no RSA-local next solver step beyond manuscript packaging or predecessor cross-reference."
+    stop_category: goal_achieved
+    stop_label: "finite public-discovery permission bridge complete"
+    recommendation: section_in_publication
+    recommendation_label: "Use as section or appendix evidence for the relation-dependency evidence ladder"
+    meta_review_score_100: 72
+    novelty_usefulness_score_100: 76
+    progress_score_100: 100
+    confidence_score_100: 88
+    evidence_kind: mixed_evidence
+    evidence_label: "CPU-local 128-row P142/P144 replay plus Std-only Lean permission bridge"
+    started_at: "2026-05-23T01:58:43Z"
+    stopped_at: "2026-05-23T02:10:00Z"
+    evidence_paths:
+      - problem_165_relation_dependency_public_discovery_bridge/workstreams/P165-W01-public-discovery-relation-dependency-bridge/p165_public_discovery_bridge.py
+      - problem_165_relation_dependency_public_discovery_bridge/workstreams/P165-W01-public-discovery-relation-dependency-bridge/p165_public_discovery_bridge_report.json
+      - problem_165_relation_dependency_public_discovery_bridge/workstreams/P165-W01-public-discovery-relation-dependency-bridge/p165_public_discovery_bridge_summary.csv
+      - problem_165_relation_dependency_public_discovery_bridge/workstreams/P165-W01-public-discovery-relation-dependency-bridge/public_discovery_permission_bridge.lean
+      - problem_165_relation_dependency_public_discovery_bridge/workstreams/P165-W01-public-discovery-relation-dependency-bridge/RESULT.md
+      - problem_165_relation_dependency_public_discovery_bridge/artifacts/manifest.json
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: "2026-05-23T02:10:00Z"
+  closed_by: "problem_165_manager"
+  close_reason: "success metric met; relation-dependency public-discovery bridge complete"
+  close_decision_basis: |-
+    P165-W01 covers exactly the retained 61 P142 rows and 67 P144 rows with
+    zero missing source row ids, zero invented provenance rows, and zero
+    inherited drift. The replay permits only the four replayable dependency
+    endpoint rows that carry retained replay evidence, accepted nontrivial
+    endpoint payload evidence, predecessor replayable-endpoint permission, and
+    zero drift. It denies the 124 aggregate-only, missing-replay-field,
+    supplied-mask-only, endpoint-without-replay,
+    factor-payload-without-replay, unsupported, and drift/unknown rows. The
+    replay self-test, JSON checks, Lean check, manifest parse, and forbidden
+    placeholder scan passed. No new solver order is opened because further work
+    would be paper packaging or cross-reference cleanup rather than a new
+    CPU-local RSA factorization mechanism.

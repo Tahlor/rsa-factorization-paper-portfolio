@@ -1,0 +1,20 @@
+claims:
+  - id: P061-W01-lean-finite-list-fold-kernel
+    status: verified
+    evidence_type: lean
+    evidence:
+      path: problem_61_finite_list_dependency_certificate_kernel/workstreams/P061-W01-finite-list-dependency-kernel/finite_list_dependency_kernel.lean
+      command: lean problem_61_finite_list_dependency_certificate_kernel/workstreams/P061-W01-finite-list-dependency-kernel/finite_list_dependency_kernel.lean
+    statement: >-
+      For a supplied finite list of relation rows satisfying x_i^2 = y_i mod N,
+      explicit aggregate x/y products, and a supplied dependency-square witness
+      for the aggregate y product, the Lean kernel proves the finite-list
+      product congruence, derives the aggregate square congruence, and can feed
+      that congruence to P011-style plus/minus gcd endpoints. The checked file
+      includes the empty-list base lemma, a reusable cons/fold step lemma, the
+      list-induction theorem, and a compact three-row modulo-15 example with a
+      nontrivial minus-gcd endpoint.
+    boundaries:
+      - Verification only; relation generation and dependency discovery are out of scope.
+      - Rows and dependency-square witnesses are supplied certificate data.
+      - No smoothness-yield, asymptotic factoring, practical RSA-break, GNFS, lattice, GPU, remote-accelerator, paid-API, private-credential, external-database, or leaderboard claim is asserted.

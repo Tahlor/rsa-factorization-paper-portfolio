@@ -1,0 +1,94 @@
+problem:
+  id: problem_203
+  title: "Interval Endpoint Provenance Lean Compaction"
+  slug: interval_endpoint_provenance_lean_compaction
+  created_at: 2026-05-23T04:46:30Z
+  source_candidate: "candidate_interval_endpoint_provenance_lean_compaction_20260523T040954Z"
+  contribution_route: "unpublished_formalization"
+  source_type: "self_originated"
+  summary: |-
+    Compact interval, singleton, and supplied-source endpoint provenance into a Lean-checkable barrier for positive-width RSA factor claims.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "lean_proof"
+  success_metric: |-
+    Replay P112/P134/P163/P169/P190 with zero inherited drift and zero silent drops; Lean must deny every positive-width or source-only constructor and accept endpoint permission only for singleton_direct_divisibility or endpoint_payload_present with provenance retained.
+  baseline: |-
+    P112 interval source-family union normal form, P134 singleton endpoint bridge, P163 endpoint normal-form kernel, P169 interval-width endpoint provenance regression, and P190 supplied-bit endpoint compaction.
+  selection_score: "8"
+  selection_rationale: |-
+    The workspace has several interval barriers that are individually clear but reviewer-facing publication needs one compact provenance statement. This candidate joins them without doing new leakage or factor search.
+  first_artifact: |-
+    Build a replay-derived Lean compaction with constructors for supplied_closed_interval, finite_candidate_set, positive_width_denied, singleton_direct_divisibility, endpoint_payload_present, source_provenance_present, and unsupported_interval_endpoint.
+  claim_boundary: |-
+    Finite retained supplied interval, finite candidate-set, singleton, direct-divisibility, endpoint-normal-form, provenance, and positive-width rows only; no hidden leakage discovery, prime enumeration, interval search, Coppersmith/lattice/GNFS handoff, GPU or remote compute, paid API, private credential, bounty, leaderboard, or practical RSA break.
+  stop_condition: |-
+    Stop if P190 already states the full theorem, if source row identities cannot be joined without inventing provenance, or if useful progress would require enumerating candidate primes.
+  paper_potential: |-
+    Section potential: an interval endpoint provenance theorem. A non-specialist abstract can say externally supplied intervals or bit constraints narrow where RSA factors could be, but a factor claim starts only when the retained evidence collapses to a singleton or direct-divisibility endpoint with clear provenance.
+  next_thread_to_tug: |-
+    Use P163 endpoint-normal-form labels as the master vocabulary, then attach P169 provenance rows and P190 supplied-bit compaction groups.
+  right_problem_rationale: |-
+    Fits supplied-source interval barriers and can start from local replay plus Lean skeleton.
+  deprecation_check: |-
+    Deprecate before promotion if P190 already includes a Lean theorem covering P112/P134/P163/P169 endpoint and provenance semantics.
+  source_motivation: |-
+    P112 and P134 formalized interval/singleton mechanics, P163 defined endpoint normal form, P169 checked endpoint provenance, and P190 compacted supplied-bit source families. A combined theorem would reduce duplicate future interval tracks.
+  data_and_compute_plan: |-
+    CPU-local JSON/CSV replay plus Std-only Lean compaction; no search over intervals or primes, GPUs, paid APIs, private credentials, bounties, leaderboards, remote accelerators, or GNFS tuning.
+  source_paths_or_urls:
+    - problem_112_interval_source_family_union_normal_form_gate/workstreams/P112-W02-lean-union-boundary-proof/SourceFamilyUnionBoundary.lean
+    - problem_134_interval_singleton_endpoint_formal_bridge/workstreams/P134-W01-formal-singleton-endpoint-bridge/SingletonEndpointBridge.lean
+    - problem_163_interval_source_endpoint_normal_form_kernel/workstreams/P163-W01-endpoint-normal-form-kernel/EndpointNormalFormKernel.lean
+    - problem_169_interval_width_endpoint_provenance_regression/workstreams/P169-W01-interval-width-endpoint-provenance-regression/p169_interval_width_endpoint_provenance_report.json
+    - problem_190_supplied_prime_bit_endpoint_permission_compaction/workstreams/P190-W01-supplied-source-endpoint-compaction/endpoint_permission_compaction_report.json
+  publication_triage:
+    schema_version: publication_triage_v1
+    source: manager_closure_20260523T045835Z
+    abstract: |-
+      Problem 203 closed as section-level interval endpoint provenance material. W01 produced a deterministic CPU-local replay and Std-only Lean compaction over the named local P163, P169, and P190 predecessor artifacts: P163 has 7 endpoint-normal-form fixture rows, P169 has 3,281 provenance rows, and P190 has 2,641 supplied-source rows represented in 42 groups. The checker records zero silent drops, zero inherited drift, and zero denied-constructor promotions. The Lean predicate permits endpoint permission only for singleton direct-divisibility or retained endpoint payload/provenance constructors, while positive-width, source-only, supplied-interval, finite-candidate-set, missing-payload, unsupported, and unjoined constructors are denied.
+    what_happened: "P203-W01 completed the CPU-local replay, compact constructor table, manifest update, and Std-only Lean theorem family; manager reran Lean, self-test, JSON parse checks, and placeholder scan before closure."
+    why_it_matters: |-
+      The result gives a compact reviewable boundary for RSA interval/source evidence: externally supplied intervals, bit constraints, and source provenance may narrow retained candidates, but they do not justify a factor endpoint unless the evidence collapses to singleton direct divisibility or carries an explicit retained endpoint payload/provenance witness. This prevents positive-width interval evidence from being overstated as factor recovery.
+    stopped_because: "The finite success metric is met. Further solver work would only repackage the completed table/proof or leave scope by running interval search, prime enumeration, Coppersmith/lattice/GNFS work, or factor recovery without retained endpoint evidence."
+    stop_category: goal_achieved
+    stop_label: "interval endpoint provenance Lean compaction complete"
+    recommendation: section_in_publication
+    recommendation_label: "Use as a section-level interval endpoint provenance theorem"
+    meta_review_score_100: 82
+    novelty_usefulness_score_100: 84
+    progress_score_100: 100
+    confidence_score_100: 88
+    evidence_kind: mixed_evidence
+    evidence_label: "CPU replay plus Std-only Lean proof over P163/P169/P190 retained evidence"
+    started_at: "2026-05-23T04:46:30Z"
+    stopped_at: "2026-05-23T04:58:35Z"
+    evidence_paths:
+      - problem_203_interval_endpoint_provenance_lean_compaction/work_orders/P203-W01-interval-endpoint-provenance-lean-compaction.yaml
+      - problem_203_interval_endpoint_provenance_lean_compaction/workstreams/P203-W01-interval-endpoint-provenance-lean-compaction/build_interval_endpoint_provenance_compaction.py
+      - problem_203_interval_endpoint_provenance_lean_compaction/workstreams/P203-W01-interval-endpoint-provenance-lean-compaction/interval_endpoint_provenance_compaction_report.json
+      - problem_203_interval_endpoint_provenance_lean_compaction/workstreams/P203-W01-interval-endpoint-provenance-lean-compaction/interval_endpoint_constructor_table.md
+      - problem_203_interval_endpoint_provenance_lean_compaction/workstreams/P203-W01-interval-endpoint-provenance-lean-compaction/IntervalEndpointProvenanceCompaction.lean
+      - problem_203_interval_endpoint_provenance_lean_compaction/workstreams/P203-W01-interval-endpoint-provenance-lean-compaction/RESULT.md
+      - problem_203_interval_endpoint_provenance_lean_compaction/artifacts/manifest.json
+      - problem_203_interval_endpoint_provenance_lean_compaction/manager_reviews/20260523T045835Z_manager_closure.md
+      - problem_163_interval_source_endpoint_normal_form_kernel/workstreams/P163-W01-endpoint-normal-form-kernel/EndpointNormalFormKernel.lean
+      - problem_169_interval_width_endpoint_provenance_regression/workstreams/P169-W01-interval-width-endpoint-provenance-regression/p169_interval_width_endpoint_provenance_report.json
+      - problem_190_supplied_prime_bit_endpoint_permission_compaction/workstreams/P190-W01-supplied-source-endpoint-compaction/endpoint_permission_compaction_report.json
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: "2026-05-23T04:58:35Z"
+  closed_by: "problem_203_manager"
+  close_reason: "success metric met; interval endpoint provenance Lean compaction complete"
+  close_decision_basis: |-
+    P203-W01 maps the retained P163, P169, and P190 predecessor evidence into
+    the closed P203 constructor vocabulary with zero silent drops, zero
+    inherited drift, and zero denied-constructor promotions. The CPU-local
+    self-test passes, JSON report and manifest parse, and the Std-only Lean
+    file checks without proof placeholders. No second solver work order is
+    opened because the finite compaction route is complete; further useful work
+    would be paper packaging or out-of-scope interval search, prime
+    enumeration, Coppersmith/lattice/GNFS work, hidden leakage discovery, or
+    factor recovery.

@@ -1,0 +1,144 @@
+{
+  "artifacts": [
+    {
+      "path": "problem_290_factor_certificate_dictionary_source_union_coverage_audit/workstreams/P290-W01-source-union-coverage-matrix/p290_source_union_coverage_verifier.py",
+      "sha256": "247d24b06dfc1e94e684cb1335e64f743479d4f9d6880c8889aed4201bf91708"
+    },
+    {
+      "path": "problem_290_factor_certificate_dictionary_source_union_coverage_audit/workstreams/P290-W01-source-union-coverage-matrix/p290_source_union_coverage_report.json",
+      "sha256": "b1dcd7d0a736f452c456a78a52a7996a80e452e0be307149ad21a4613ac8639a"
+    },
+    {
+      "path": "problem_290_factor_certificate_dictionary_source_union_coverage_audit/workstreams/P290-W01-source-union-coverage-matrix/p290_source_union_coverage_matrix.csv",
+      "sha256": "6456343541eee5586775a67395e66d05b55c42266fda13008f5cf54394941959"
+    },
+    {
+      "path": "problem_290_factor_certificate_dictionary_source_union_coverage_audit/workstreams/P290-W01-source-union-coverage-matrix/RESULT.md",
+      "sha256": "9af10400cfeb152bbf8c6a5b0a41cf5d20fe67b43f6b1253dd5c32cfab2ceccb"
+    }
+  ],
+  "claim_boundary": "Finite CPU-local coverage audit over named retained P216/P236/P247/P272 factor-certificate, endpoint-dictionary, and source-union artifacts only; no factor recovery, new certificate discovery, public leakage, relation generation, Coppersmith/lattice/GNFS progress, GPU or remote compute, paid API, private credential, bounty, leaderboard, routine tuning, or practical RSA-break claim is made.",
+  "commands": [
+    "python3 problem_290_factor_certificate_dictionary_source_union_coverage_audit/workstreams/P290-W01-source-union-coverage-matrix/p290_source_union_coverage_verifier.py --self-test",
+    "python3 problem_290_factor_certificate_dictionary_source_union_coverage_audit/workstreams/P290-W01-source-union-coverage-matrix/p290_source_union_coverage_verifier.py --self-test --update-manifest",
+    "python3 -m json.tool problem_290_factor_certificate_dictionary_source_union_coverage_audit/workstreams/P290-W01-source-union-coverage-matrix/p290_source_union_coverage_report.json >/dev/null",
+    "python3 -m json.tool problem_290_factor_certificate_dictionary_source_union_coverage_audit/artifacts/manifest.json >/dev/null"
+  ],
+  "coverage_counters": {
+    "invented_joins": 0,
+    "invented_source_paths": 0,
+    "p272_rows_without_accepted_or_denied_coverage": 0,
+    "p272_verdict_mismatches": 0,
+    "source_digest_mismatches": 0,
+    "unmapped_p216_labels": 0,
+    "unmapped_p236_buckets": 0,
+    "unmapped_p247_certificate_relevant_labels": 0,
+    "unsupported_public_discovery_promotions": 0
+  },
+  "created_at": "2026-05-23T21:31:11Z",
+  "expected_recomputed_counts": {
+    "p216_guard_totals": {
+      "invented_factor_evidence": 0,
+      "private_seeded_only_public_discovery": 0,
+      "public_claims_without_endpoint_payload": 0,
+      "schema_invalid_acceptances": 0,
+      "silent_drops": 0,
+      "unknown_taxonomy_labels": 0,
+      "unsupported_public_claims_accepted": 0
+    },
+    "p216_mutation_rows": 42,
+    "p216_verdict_counts": {
+      "public_discovery": 3,
+      "rejected_endpoint_payload_missing": 3,
+      "rejected_private_seeded_only": 6,
+      "rejected_schema_invalid": 27,
+      "rejected_unsupported_public_claim": 3
+    },
+    "p236_expected_p216_buckets": [
+      "P236-W01:bucket:0144",
+      "P236-W01:bucket:0145",
+      "P236-W01:bucket:0146",
+      "P236-W01:bucket:0147",
+      "P236-W01:bucket:0148"
+    ],
+    "p247_dictionary_rows": 48,
+    "p247_represented_source_count": 8005,
+    "p247_row_permission_counts": {
+      "allow_retained_positive_endpoint_evidence": 9,
+      "deny_no_retained_positive_endpoint_evidence": 39
+    },
+    "p272_guard_counters": {
+      "guard_verdict_mismatches": 0,
+      "invented_endpoint_payload_fields": 0,
+      "invented_row_joins": 0,
+      "invented_source_paths": 0,
+      "schema_supported_denied_records": 0,
+      "silent_drops": 0,
+      "unmapped_certificate_labels": 0,
+      "unsupported_endpoint_promotions": 0
+    },
+    "p272_guard_verdict_counts": {
+      "allowed": 4,
+      "denied": 43
+    },
+    "p272_record_type_counts": {
+      "bucket": 5,
+      "row": 42
+    },
+    "p272_source_union_records": 47
+  },
+  "matrix_section_counts": {
+    "p216_certificate_mutation_labels": 42,
+    "p236_p216_constructor_buckets": 5,
+    "p247_endpoint_dictionary_rows": 48,
+    "p272_source_union_records": 47
+  },
+  "problem": "problem_290",
+  "self_test_status": "passed",
+  "source_inputs": [
+    {
+      "expected_sha256_from_p272_when_available": "4dcde64a4face1d48efc92fd64e5f71edaec8a3c8e0526954305664616e255cf",
+      "matched_expected": true,
+      "path": "problem_216_factor_certificate_public_private_control_mutation_suite/workstreams/P216-W01-factor-certificate-control-mutation-suite/mutation_suite_report.json",
+      "sha256": "4dcde64a4face1d48efc92fd64e5f71edaec8a3c8e0526954305664616e255cf"
+    },
+    {
+      "expected_sha256_from_p272_when_available": "dbd73ab72b51668a5a63d125de49b5e947b88e25029c530c4dc4d1338ea26467",
+      "matched_expected": true,
+      "path": "problem_216_factor_certificate_public_private_control_mutation_suite/workstreams/P216-W01-factor-certificate-control-mutation-suite/mutation_table.csv",
+      "sha256": "dbd73ab72b51668a5a63d125de49b5e947b88e25029c530c4dc4d1338ea26467"
+    },
+    {
+      "expected_sha256_from_p272_when_available": "d2d038c5253a8c2cf99e9e137aa4431a99cef67190d9d71d1ab9a15ae8b61bc5",
+      "matched_expected": true,
+      "path": "problem_236_cross_family_endpoint_schema_lean_core/workstreams/P236-W01-cross-family-endpoint-schema-lean-core/p236_constructor_table.csv",
+      "sha256": "d2d038c5253a8c2cf99e9e137aa4431a99cef67190d9d71d1ab9a15ae8b61bc5"
+    },
+    {
+      "expected_sha256_from_p272_when_available": null,
+      "matched_expected": true,
+      "path": "problem_247_endpoint_mutation_label_dictionary_formalization/workstreams/P247-W01-endpoint-mutation-label-dictionary/p247_endpoint_mutation_label_dictionary_report.json",
+      "sha256": "107c98cd6793c03246e78c21cdb924ca693684f787cfa027dd65fc1b234686c2"
+    },
+    {
+      "expected_sha256_from_p272_when_available": null,
+      "matched_expected": true,
+      "path": "problem_247_endpoint_mutation_label_dictionary_formalization/workstreams/P247-W01-endpoint-mutation-label-dictionary/p247_endpoint_mutation_label_dictionary_table.csv",
+      "sha256": "787c77e108bbb0aba9e8f678d7f8d215216890e387ef68e466cca52a97ed00b4"
+    },
+    {
+      "expected_sha256_from_p272_when_available": null,
+      "matched_expected": true,
+      "path": "problem_272_factor_certificate_source_union_lean_guard/workstreams/P272-W01-factor-certificate-source-union-lean-guard/p272_source_union_guard_report.json",
+      "sha256": "a2d7f4008a3892c03d4fbc2e3f58e0103429376ea26bb648302dcd119295a4ff"
+    },
+    {
+      "expected_sha256_from_p272_when_available": null,
+      "matched_expected": true,
+      "path": "problem_272_factor_certificate_source_union_lean_guard/workstreams/P272-W01-factor-certificate-source-union-lean-guard/p272_source_union_guard_table.csv",
+      "sha256": "b6b8e7a11ead24f13f57ff1ced5138698da439f24883fdff5bc6cf205b80c732"
+    }
+  ],
+  "updated_at": "deterministic_no_runtime_timestamp",
+  "work_order_id": "P290-W01-source-union-coverage-matrix"
+}

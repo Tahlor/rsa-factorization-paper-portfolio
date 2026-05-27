@@ -1,0 +1,1526 @@
+{
+  "artifact": "P027-W01-leakage-source-taxonomy-json",
+  "claim_boundary": "Taxonomy and baseline-selection evidence only; no factoring algorithm, lattice success, Coppersmith recovery theorem, ordinary-RSA leakage, or practical RSA break is claimed.",
+  "generated_at": "2026-05-22T03:58:29Z",
+  "schema": {
+    "required_row_fields": [
+      "name",
+      "origin_problem",
+      "source_model",
+      "declared_public_symbols",
+      "declared_external_sources",
+      "rsa_semiprime_relevance",
+      "taxonomy_class",
+      "recommended_baseline",
+      "stop_rule",
+      "evidence_paths",
+      "expected_class",
+      "observed_class",
+      "matches_expected",
+      "claim_boundary"
+    ],
+    "source_model_decision_table": {
+      "declared_independent_source": "declared_independent_source",
+      "exact_symmetric_leak": "exact_factor_certificate",
+      "explicit_external_leak": "explicit_leak_system",
+      "mixed_radix_residue_leak": "crt_direct_enumeration",
+      "public_product_rewrite": "public_product_rewrite",
+      "quotient_interval_leak": "direct_interval_enumeration",
+      "reciprocal_interval_leak": "direct_interval_enumeration",
+      "redundant_overlap": "overlapping_or_redundant_leak",
+      "truncated_symmetric_leak": "direct_interval_enumeration"
+    },
+    "taxonomy_classes": [
+      "public_product_rewrite",
+      "exact_factor_certificate",
+      "direct_interval_enumeration",
+      "crt_direct_enumeration",
+      "overlapping_or_redundant_leak",
+      "explicit_leak_system",
+      "declared_independent_source"
+    ]
+  },
+  "summary": {
+    "class_counts": {
+      "crt_direct_enumeration": 3,
+      "declared_independent_source": 5,
+      "direct_interval_enumeration": 10,
+      "exact_factor_certificate": 8,
+      "explicit_leak_system": 1,
+      "overlapping_or_redundant_leak": 6,
+      "public_product_rewrite": 7
+    },
+    "mismatch_count": 0,
+    "mismatches": [],
+    "p020_inherited_rows": 23,
+    "synthetic_control_rows": 0,
+    "template_count": 40
+  },
+  "templates": [
+    {
+      "claim_boundary": "Bounded to source-gate rejection of a redundant declared leak.",
+      "declared_external_sources": [
+        {
+          "name": "p0_mod_2^16",
+          "p020_algebraically_determined_by_public_N": false,
+          "source": "declared low bits of p"
+        },
+        {
+          "name": "gap_mod_256",
+          "p020_algebraically_determined_by_public_N": false,
+          "source": "declared (q-p) mod 256",
+          "swallowed_by_stronger_declared_leak": "p0_mod_2^16 and public N determine q-p modulo 2^16 for odd p"
+        }
+      ],
+      "declared_public_symbols": [
+        "N"
+      ],
+      "evidence_paths": [
+        "problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json"
+      ],
+      "expected_class": "overlapping_or_redundant_leak",
+      "matches_expected": true,
+      "name": "P020_low_p_bits_plus_gap_lift_xd",
+      "observed_class": "overlapping_or_redundant_leak",
+      "origin_problem": "problem_20",
+      "p020_classification_reason": "at least one declared leak is algebraically swallowed by a stronger declared leak or public congruence",
+      "p020_documented_baseline_source": "P001-W01 manifest hybrid_side_information plus P001-W02 overlap semantics",
+      "p020_equations": [
+        "p = p0 + 2^16*x",
+        "g = d + 256*y"
+      ],
+      "p020_rewrite_witness": {
+        "kind": "power_of_two_overlap",
+        "normal_form_reduction": "with odd p0, q mod 2^16 is N*p0^{-1} mod 2^16, so (q-p) mod 256 is swallowed"
+      },
+      "p020_source_independence_expected_class": "overlapping_or_redundant_leak",
+      "p020_source_independence_observed_class": "overlapping_or_redundant_leak",
+      "recommended_baseline": "Reject the redundant source and keep only the strongest independent declared leak.",
+      "reduction_witness": {
+        "kind": "power_of_two_overlap",
+        "normal_form_reduction": "with odd p0, q mod 2^16 is N*p0^{-1} mod 2^16, so (q-p) mod 256 is swallowed"
+      },
+      "rsa_semiprime_relevance": "P020 source-independence normal form for RSA semiprime systems.",
+      "source_model": "redundant_overlap",
+      "stop_rule": "Stop counting the swallowed leak as an independent source.",
+      "taxonomy_class": "overlapping_or_redundant_leak"
+    },
+    {
+      "claim_boundary": "Bounded to externally supplied side information, not ordinary RSA leakage.",
+      "declared_external_sources": [
+        {
+          "name": "p0_mod_2^16",
+          "p020_algebraically_determined_by_public_N": false,
+          "source": "declared low bits of p"
+        }
+      ],
+      "declared_public_symbols": [
+        "N"
+      ],
+      "evidence_paths": [
+        "problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json"
+      ],
+      "expected_class": "explicit_leak_system",
+      "matches_expected": true,
+      "name": "P020_known_low_bits_p_univariate",
+      "observed_class": "explicit_leak_system",
+      "origin_problem": "problem_20",
+      "p020_classification_reason": "declared side information is required, so the system is an explicit leak system rather than public information",
+      "p020_documented_baseline_source": "P001-W01 manifest known_partial_prime_bits",
+      "p020_equations": [
+        "p = p0 + 2^16*x"
+      ],
+      "p020_rewrite_witness": {
+        "kind": "declared_leak_restatement",
+        "normal_form_reduction": "polynomial uses an explicit low-bit residue source for p"
+      },
+      "p020_source_independence_expected_class": "explicit_leak_system",
+      "p020_source_independence_observed_class": "explicit_leak_system",
+      "recommended_baseline": "Treat as an explicit external leak system; compare with the corresponding known-leak baseline.",
+      "reduction_witness": {
+        "kind": "declared_leak_restatement",
+        "normal_form_reduction": "polynomial uses an explicit low-bit residue source for p"
+      },
+      "rsa_semiprime_relevance": "P020 source-independence normal form for RSA semiprime systems.",
+      "source_model": "explicit_external_leak",
+      "stop_rule": "Stop if the external leak source is not declared and reproducible.",
+      "taxonomy_class": "explicit_leak_system"
+    },
+    {
+      "claim_boundary": "Bounded to source-gate rejection of a redundant declared leak.",
+      "declared_external_sources": [
+        {
+          "name": "p0_mod_2^16",
+          "p020_algebraically_determined_by_public_N": false,
+          "source": "declared low bits of p"
+        },
+        {
+          "name": "q0_mod_2^16",
+          "p020_algebraically_determined_by_public_N": false,
+          "source": "declared low bits of q",
+          "swallowed_by_stronger_declared_leak": "p0_mod_2^16 and public N determine q0 modulo 2^16 for odd p"
+        }
+      ],
+      "declared_public_symbols": [
+        "N"
+      ],
+      "evidence_paths": [
+        "problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json"
+      ],
+      "expected_class": "overlapping_or_redundant_leak",
+      "matches_expected": true,
+      "name": "P020_known_low_bits_pq_bivariate",
+      "observed_class": "overlapping_or_redundant_leak",
+      "origin_problem": "problem_20",
+      "p020_classification_reason": "at least one declared leak is algebraically swallowed by a stronger declared leak or public congruence",
+      "p020_documented_baseline_source": "P001-W01 manifest known_partial_prime_bits",
+      "p020_equations": [
+        "p = p0 + 2^16*x",
+        "q = q0 + 2^16*y"
+      ],
+      "p020_rewrite_witness": {
+        "kind": "power_of_two_overlap",
+        "normal_form_reduction": "q0 is redundant once p0 and public N are fixed modulo 2^16"
+      },
+      "p020_source_independence_expected_class": "overlapping_or_redundant_leak",
+      "p020_source_independence_observed_class": "overlapping_or_redundant_leak",
+      "recommended_baseline": "Reject the redundant source and keep only the strongest independent declared leak.",
+      "reduction_witness": {
+        "kind": "power_of_two_overlap",
+        "normal_form_reduction": "q0 is redundant once p0 and public N are fixed modulo 2^16"
+      },
+      "rsa_semiprime_relevance": "P020 source-independence normal form for RSA semiprime systems.",
+      "source_model": "redundant_overlap",
+      "stop_rule": "Stop counting the swallowed leak as an independent source.",
+      "taxonomy_class": "overlapping_or_redundant_leak"
+    },
+    {
+      "claim_boundary": "Rejected as a public-N rewrite; no independent leakage or factoring speedup is claimed.",
+      "declared_external_sources": [],
+      "declared_public_symbols": [
+        "N",
+        "C=ceil_sqrt(N)"
+      ],
+      "evidence_paths": [
+        "problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json"
+      ],
+      "expected_class": "public_product_rewrite",
+      "matches_expected": true,
+      "name": "P020_sqrt_factor_offsets_rs",
+      "observed_class": "public_product_rewrite",
+      "origin_problem": "problem_20",
+      "p020_classification_reason": "no declared external source; equations reduce to RSA public-product/Fermat identities",
+      "p020_documented_baseline_source": "P001-W01/P001-W07 no-leak rewrite baseline",
+      "p020_equations": [
+        "(C+r)(C+t)-N = 0"
+      ],
+      "p020_rewrite_witness": {
+        "kind": "public-product",
+        "normal_form_reduction": "substitute r=p-C and t=q-C to obtain p*q-N = 0",
+        "rejects_independent_source": true
+      },
+      "p020_source_independence_expected_class": "public_product_rewrite",
+      "p020_source_independence_observed_class": "public_product_rewrite",
+      "recommended_baseline": "Reject as P001/P020 public-product rewrite; compare only against Fermat-square or divisibility testing.",
+      "reduction_witness": {
+        "kind": "public-product",
+        "normal_form_reduction": "substitute r=p-C and t=q-C to obtain p*q-N = 0",
+        "rejects_independent_source": true
+      },
+      "rsa_semiprime_relevance": "P020 source-independence normal form for RSA semiprime systems.",
+      "source_model": "public_product_rewrite",
+      "stop_rule": "Stop unless a non-public source or a distinct polynomial mechanism is supplied.",
+      "taxonomy_class": "public_product_rewrite"
+    },
+    {
+      "claim_boundary": "Rejected as a public-N rewrite; no independent leakage or factoring speedup is claimed.",
+      "declared_external_sources": [],
+      "declared_public_symbols": [
+        "N",
+        "C=ceil_sqrt(N)"
+      ],
+      "evidence_paths": [
+        "problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json"
+      ],
+      "expected_class": "public_product_rewrite",
+      "matches_expected": true,
+      "name": "P020_centered_fermat_gap_uv",
+      "observed_class": "public_product_rewrite",
+      "origin_problem": "problem_20",
+      "p020_classification_reason": "no declared external source; equations reduce to RSA public-product/Fermat identities",
+      "p020_documented_baseline_source": "P001-W01/P001-W07 no-leak rewrite baseline",
+      "p020_equations": [
+        "(C+u)^2-v^2-N = 0"
+      ],
+      "p020_rewrite_witness": {
+        "kind": "Fermat-square",
+        "normal_form_reduction": "substitute u=(p+q)/2-C and v=(q-p)/2 to obtain ((p+q)^2-(q-p)^2)/4-N = 0",
+        "rejects_independent_source": true
+      },
+      "p020_source_independence_expected_class": "public_product_rewrite",
+      "p020_source_independence_observed_class": "public_product_rewrite",
+      "recommended_baseline": "Reject as P001/P020 public-product rewrite; compare only against Fermat-square or divisibility testing.",
+      "reduction_witness": {
+        "kind": "Fermat-square",
+        "normal_form_reduction": "substitute u=(p+q)/2-C and v=(q-p)/2 to obtain ((p+q)^2-(q-p)^2)/4-N = 0",
+        "rejects_independent_source": true
+      },
+      "rsa_semiprime_relevance": "P020 source-independence normal form for RSA semiprime systems.",
+      "source_model": "public_product_rewrite",
+      "stop_rule": "Stop unless a non-public source or a distinct polynomial mechanism is supplied.",
+      "taxonomy_class": "public_product_rewrite"
+    },
+    {
+      "claim_boundary": "Rejected as a public-N rewrite; no independent leakage or factoring speedup is claimed.",
+      "declared_external_sources": [],
+      "declared_public_symbols": [
+        "N",
+        "C=ceil_sqrt(N)"
+      ],
+      "evidence_paths": [
+        "problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json"
+      ],
+      "expected_class": "public_product_rewrite",
+      "matches_expected": true,
+      "name": "P020_residue_lifted_fermat_zv",
+      "observed_class": "public_product_rewrite",
+      "origin_problem": "problem_20",
+      "p020_classification_reason": "no declared external source; equations reduce to RSA public-product/Fermat identities",
+      "p020_documented_baseline_source": "P001-W01/P001-W07 no-leak rewrite baseline",
+      "p020_equations": [
+        "(C+rho+105z)^2-v^2-N = 0"
+      ],
+      "p020_rewrite_witness": {
+        "kind": "Fermat-square",
+        "normal_form_reduction": "without an external rho source, union over rho mod 105 is the original Fermat square test",
+        "rejects_independent_source": true
+      },
+      "p020_source_independence_expected_class": "public_product_rewrite",
+      "p020_source_independence_observed_class": "public_product_rewrite",
+      "recommended_baseline": "Reject as P001/P020 public-product rewrite; compare only against Fermat-square or divisibility testing.",
+      "reduction_witness": {
+        "kind": "Fermat-square",
+        "normal_form_reduction": "without an external rho source, union over rho mod 105 is the original Fermat square test",
+        "rejects_independent_source": true
+      },
+      "rsa_semiprime_relevance": "P020 source-independence normal form for RSA semiprime systems.",
+      "source_model": "public_product_rewrite",
+      "stop_rule": "Stop unless a non-public source or a distinct polynomial mechanism is supplied.",
+      "taxonomy_class": "public_product_rewrite"
+    },
+    {
+      "claim_boundary": "Bounded to candidate-search baseline selection for supplied approximate leakage.",
+      "declared_external_sources": [
+        {
+          "name": "mid",
+          "p020_algebraically_determined_by_public_N": false,
+          "source": "declared midpoint interval center"
+        }
+      ],
+      "declared_public_symbols": [
+        "N"
+      ],
+      "evidence_paths": [
+        "problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json"
+      ],
+      "expected_class": "direct_interval_enumeration",
+      "matches_expected": true,
+      "name": "P020_midpoint_interval_leak",
+      "observed_class": "direct_interval_enumeration",
+      "origin_problem": "problem_20",
+      "p020_classification_reason": "declared side information is required, so the system is an explicit leak system rather than public information",
+      "p020_documented_baseline_source": "P005 midpoint interval leakage semantics",
+      "p020_equations": [
+        "(p+q)/2 = mid + u"
+      ],
+      "p020_rewrite_witness": {
+        "kind": "declared_leak_restatement",
+        "normal_form_reduction": "uses declared midpoint interval source mid"
+      },
+      "p020_source_independence_expected_class": "explicit_leak_system",
+      "p020_source_independence_observed_class": "explicit_leak_system",
+      "recommended_baseline": "Use direct interval or candidate enumeration induced by the supplied truncation/approximation.",
+      "reduction_witness": {
+        "kind": "declared_leak_restatement",
+        "normal_form_reduction": "uses declared midpoint interval source mid"
+      },
+      "rsa_semiprime_relevance": "P020 source-independence normal form for RSA semiprime systems.",
+      "source_model": "truncated_symmetric_leak",
+      "stop_rule": "Stop unless a predeclared improvement over direct enumeration is demonstrated.",
+      "taxonomy_class": "direct_interval_enumeration"
+    },
+    {
+      "claim_boundary": "Bounded to candidate-search baseline selection for supplied approximate leakage.",
+      "declared_external_sources": [
+        {
+          "name": "g0_interval_center",
+          "p020_algebraically_determined_by_public_N": false,
+          "source": "declared gap interval center"
+        }
+      ],
+      "declared_public_symbols": [
+        "N"
+      ],
+      "evidence_paths": [
+        "problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json"
+      ],
+      "expected_class": "direct_interval_enumeration",
+      "matches_expected": true,
+      "name": "P020_gap_interval_leak",
+      "observed_class": "direct_interval_enumeration",
+      "origin_problem": "problem_20",
+      "p020_classification_reason": "declared side information is required, so the system is an explicit leak system rather than public information",
+      "p020_documented_baseline_source": "P005 gap interval leakage semantics",
+      "p020_equations": [
+        "q-p = g0 + u"
+      ],
+      "p020_rewrite_witness": {
+        "kind": "declared_leak_restatement",
+        "normal_form_reduction": "uses declared gap interval source g0"
+      },
+      "p020_source_independence_expected_class": "explicit_leak_system",
+      "p020_source_independence_observed_class": "explicit_leak_system",
+      "recommended_baseline": "Use direct interval or candidate enumeration induced by the supplied truncation/approximation.",
+      "reduction_witness": {
+        "kind": "declared_leak_restatement",
+        "normal_form_reduction": "uses declared gap interval source g0"
+      },
+      "rsa_semiprime_relevance": "P020 source-independence normal form for RSA semiprime systems.",
+      "source_model": "truncated_symmetric_leak",
+      "stop_rule": "Stop unless a predeclared improvement over direct enumeration is demonstrated.",
+      "taxonomy_class": "direct_interval_enumeration"
+    },
+    {
+      "claim_boundary": "Bounded to exact supplied leakage that is factor-equivalent for fixed N.",
+      "declared_external_sources": [
+        {
+          "name": "s0",
+          "p020_algebraically_determined_by_public_N": false,
+          "source": "declared exact p+q"
+        }
+      ],
+      "declared_public_symbols": [
+        "N"
+      ],
+      "evidence_paths": [
+        "problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json"
+      ],
+      "expected_class": "exact_factor_certificate",
+      "matches_expected": true,
+      "name": "P020_exact_sum_s_leak",
+      "observed_class": "exact_factor_certificate",
+      "origin_problem": "problem_20",
+      "p020_classification_reason": "declared side information is required, so the system is an explicit leak system rather than public information",
+      "p020_documented_baseline_source": "P010 exact p+q leak semantics",
+      "p020_equations": [
+        "s = s0"
+      ],
+      "p020_rewrite_witness": {
+        "kind": "declared-leak",
+        "normal_form_reduction": "exact s is side information; discriminant s0^2-4N factors when square"
+      },
+      "p020_source_independence_expected_class": "explicit_leak_system",
+      "p020_source_independence_observed_class": "explicit_leak_system",
+      "recommended_baseline": "Treat as an exact factor certificate for fixed N; validate by discriminant/perfect-square or direct factor recovery.",
+      "reduction_witness": {
+        "kind": "declared-leak",
+        "normal_form_reduction": "exact s is side information; discriminant s0^2-4N factors when square"
+      },
+      "rsa_semiprime_relevance": "P020 source-independence normal form for RSA semiprime systems.",
+      "source_model": "exact_symmetric_leak",
+      "stop_rule": "Stop after certificate validation; do not promote as public information.",
+      "taxonomy_class": "exact_factor_certificate"
+    },
+    {
+      "claim_boundary": "Bounded to exact supplied leakage that is factor-equivalent for fixed N.",
+      "declared_external_sources": [
+        {
+          "name": "g0",
+          "p020_algebraically_determined_by_public_N": false,
+          "source": "declared exact q-p"
+        }
+      ],
+      "declared_public_symbols": [
+        "N"
+      ],
+      "evidence_paths": [
+        "problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json"
+      ],
+      "expected_class": "exact_factor_certificate",
+      "matches_expected": true,
+      "name": "P020_exact_gap_g_leak",
+      "observed_class": "exact_factor_certificate",
+      "origin_problem": "problem_20",
+      "p020_classification_reason": "declared side information is required, so the system is an explicit leak system rather than public information",
+      "p020_documented_baseline_source": "P010 exact |p-q| leak semantics",
+      "p020_equations": [
+        "g = g0"
+      ],
+      "p020_rewrite_witness": {
+        "kind": "declared-leak",
+        "normal_form_reduction": "exact g is side information; s^2=g0^2+4N recovers the sum when square"
+      },
+      "p020_source_independence_expected_class": "explicit_leak_system",
+      "p020_source_independence_observed_class": "explicit_leak_system",
+      "recommended_baseline": "Treat as an exact factor certificate for fixed N; validate by discriminant/perfect-square or direct factor recovery.",
+      "reduction_witness": {
+        "kind": "declared-leak",
+        "normal_form_reduction": "exact g is side information; s^2=g0^2+4N recovers the sum when square"
+      },
+      "rsa_semiprime_relevance": "P020 source-independence normal form for RSA semiprime systems.",
+      "source_model": "exact_symmetric_leak",
+      "stop_rule": "Stop after certificate validation; do not promote as public information.",
+      "taxonomy_class": "exact_factor_certificate"
+    },
+    {
+      "claim_boundary": "Bounded to exact supplied leakage that is factor-equivalent for fixed N.",
+      "declared_external_sources": [
+        {
+          "name": "phi0",
+          "p020_algebraically_determined_by_public_N": false,
+          "source": "declared exact phi(N)"
+        }
+      ],
+      "declared_public_symbols": [
+        "N"
+      ],
+      "evidence_paths": [
+        "problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json"
+      ],
+      "expected_class": "exact_factor_certificate",
+      "matches_expected": true,
+      "name": "P020_exact_phi_leak",
+      "observed_class": "exact_factor_certificate",
+      "origin_problem": "problem_20",
+      "p020_classification_reason": "declared side information is required, so the system is an explicit leak system rather than public information",
+      "p020_documented_baseline_source": "P010 exact phi(N) leak semantics",
+      "p020_equations": [
+        "phi = N-s+1"
+      ],
+      "p020_rewrite_witness": {
+        "kind": "declared-leak",
+        "normal_form_reduction": "phi is converted to s=N-phi+1 before discriminant checking"
+      },
+      "p020_source_independence_expected_class": "explicit_leak_system",
+      "p020_source_independence_observed_class": "explicit_leak_system",
+      "recommended_baseline": "Treat as an exact factor certificate for fixed N; validate by discriminant/perfect-square or direct factor recovery.",
+      "reduction_witness": {
+        "kind": "declared-leak",
+        "normal_form_reduction": "phi is converted to s=N-phi+1 before discriminant checking"
+      },
+      "rsa_semiprime_relevance": "P020 source-independence normal form for RSA semiprime systems.",
+      "source_model": "exact_symmetric_leak",
+      "stop_rule": "Stop after certificate validation; do not promote as public information.",
+      "taxonomy_class": "exact_factor_certificate"
+    },
+    {
+      "claim_boundary": "Bounded to exact supplied leakage that is factor-equivalent for fixed N.",
+      "declared_external_sources": [
+        {
+          "name": "delta0_abs_gap",
+          "p020_algebraically_determined_by_public_N": false,
+          "source": "declared exact |p-q|"
+        }
+      ],
+      "declared_public_symbols": [
+        "N"
+      ],
+      "evidence_paths": [
+        "problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json"
+      ],
+      "expected_class": "exact_factor_certificate",
+      "matches_expected": true,
+      "name": "P020_abs_gap_discriminant_leak",
+      "observed_class": "exact_factor_certificate",
+      "origin_problem": "problem_20",
+      "p020_classification_reason": "declared side information is required, so the system is an explicit leak system rather than public information",
+      "p020_documented_baseline_source": "P010/P015 discriminant-style semantics",
+      "p020_equations": [
+        "s^2 = delta0^2 + 4N"
+      ],
+      "p020_rewrite_witness": {
+        "kind": "declared-leak",
+        "normal_form_reduction": "declared |p-q| is tested through the discriminant identity"
+      },
+      "p020_source_independence_expected_class": "explicit_leak_system",
+      "p020_source_independence_observed_class": "explicit_leak_system",
+      "recommended_baseline": "Treat as an exact factor certificate for fixed N; validate by discriminant/perfect-square or direct factor recovery.",
+      "reduction_witness": {
+        "kind": "declared-leak",
+        "normal_form_reduction": "declared |p-q| is tested through the discriminant identity"
+      },
+      "rsa_semiprime_relevance": "P020 source-independence normal form for RSA semiprime systems.",
+      "source_model": "exact_symmetric_leak",
+      "stop_rule": "Stop after certificate validation; do not promote as public information.",
+      "taxonomy_class": "exact_factor_certificate"
+    },
+    {
+      "claim_boundary": "Bounded to source-gate rejection of a redundant declared leak.",
+      "declared_external_sources": [
+        {
+          "name": "s0",
+          "p020_algebraically_determined_by_public_N": false,
+          "source": "declared exact p+q"
+        },
+        {
+          "name": "disc",
+          "p020_algebraically_determined_by_public_N": false,
+          "source": "declared square-discriminant root",
+          "swallowed_by_stronger_declared_leak": "s0"
+        }
+      ],
+      "declared_public_symbols": [
+        "N"
+      ],
+      "evidence_paths": [
+        "problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json"
+      ],
+      "expected_class": "overlapping_or_redundant_leak",
+      "matches_expected": true,
+      "name": "P020_explicit_discriminant_root_leak",
+      "observed_class": "overlapping_or_redundant_leak",
+      "origin_problem": "problem_20",
+      "p020_classification_reason": "at least one declared leak is algebraically swallowed by a stronger declared leak or public congruence",
+      "p020_documented_baseline_source": "P010/P015 discriminant-style semantics",
+      "p020_equations": [
+        "disc^2 = s0^2 - 4N"
+      ],
+      "p020_rewrite_witness": {
+        "kind": "declared_leak_overlap",
+        "normal_form_reduction": "disc is swallowed by exact s0 because s0^2-4N determines the discriminant test"
+      },
+      "p020_source_independence_expected_class": "overlapping_or_redundant_leak",
+      "p020_source_independence_observed_class": "overlapping_or_redundant_leak",
+      "recommended_baseline": "Reject the redundant source and keep only the strongest independent declared leak.",
+      "reduction_witness": {
+        "kind": "declared_leak_overlap",
+        "normal_form_reduction": "disc is swallowed by exact s0 because s0^2-4N determines the discriminant test"
+      },
+      "rsa_semiprime_relevance": "P020 source-independence normal form for RSA semiprime systems.",
+      "source_model": "redundant_overlap",
+      "stop_rule": "Stop counting the swallowed leak as an independent source.",
+      "taxonomy_class": "overlapping_or_redundant_leak"
+    },
+    {
+      "claim_boundary": "Bounded to candidate-search baseline selection for supplied approximate leakage.",
+      "declared_external_sources": [
+        {
+          "name": "s0_mod_2^12",
+          "p020_algebraically_determined_by_public_N": false,
+          "source": "declared low bits of p+q"
+        }
+      ],
+      "declared_public_symbols": [
+        "N"
+      ],
+      "evidence_paths": [
+        "problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json"
+      ],
+      "expected_class": "direct_interval_enumeration",
+      "matches_expected": true,
+      "name": "P020_low_bits_sum_leak",
+      "observed_class": "direct_interval_enumeration",
+      "origin_problem": "problem_20",
+      "p020_classification_reason": "declared side information is required, so the system is an explicit leak system rather than public information",
+      "p020_documented_baseline_source": "P010 low-bit p+q truncation semantics",
+      "p020_equations": [
+        "s = s0 + 2^12*m"
+      ],
+      "p020_rewrite_witness": {
+        "kind": "declared-leak",
+        "normal_form_reduction": "low bits of s define a candidate congruence class, not public N information"
+      },
+      "p020_source_independence_expected_class": "explicit_leak_system",
+      "p020_source_independence_observed_class": "explicit_leak_system",
+      "recommended_baseline": "Use direct interval or candidate enumeration induced by the supplied truncation/approximation.",
+      "reduction_witness": {
+        "kind": "declared-leak",
+        "normal_form_reduction": "low bits of s define a candidate congruence class, not public N information"
+      },
+      "rsa_semiprime_relevance": "P020 source-independence normal form for RSA semiprime systems.",
+      "source_model": "truncated_symmetric_leak",
+      "stop_rule": "Stop unless a predeclared improvement over direct enumeration is demonstrated.",
+      "taxonomy_class": "direct_interval_enumeration"
+    },
+    {
+      "claim_boundary": "Bounded to candidate-search baseline selection for supplied approximate leakage.",
+      "declared_external_sources": [
+        {
+          "name": "phi0_high_bits",
+          "p020_algebraically_determined_by_public_N": false,
+          "source": "declared high bits of phi(N)"
+        }
+      ],
+      "declared_public_symbols": [
+        "N"
+      ],
+      "evidence_paths": [
+        "problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json"
+      ],
+      "expected_class": "direct_interval_enumeration",
+      "matches_expected": true,
+      "name": "P020_high_bits_phi_leak",
+      "observed_class": "direct_interval_enumeration",
+      "origin_problem": "problem_20",
+      "p020_classification_reason": "declared side information is required, so the system is an explicit leak system rather than public information",
+      "p020_documented_baseline_source": "P010 high-bit phi(N) truncation semantics",
+      "p020_equations": [
+        "phi = phi0 + m in a high-bit window"
+      ],
+      "p020_rewrite_witness": {
+        "kind": "declared-leak",
+        "normal_form_reduction": "high bits of phi bound exact phi candidates before s=N-phi+1"
+      },
+      "p020_source_independence_expected_class": "explicit_leak_system",
+      "p020_source_independence_observed_class": "explicit_leak_system",
+      "recommended_baseline": "Use direct interval or candidate enumeration induced by the supplied truncation/approximation.",
+      "reduction_witness": {
+        "kind": "declared-leak",
+        "normal_form_reduction": "high bits of phi bound exact phi candidates before s=N-phi+1"
+      },
+      "rsa_semiprime_relevance": "P020 source-independence normal form for RSA semiprime systems.",
+      "source_model": "truncated_symmetric_leak",
+      "stop_rule": "Stop unless a predeclared improvement over direct enumeration is demonstrated.",
+      "taxonomy_class": "direct_interval_enumeration"
+    },
+    {
+      "claim_boundary": "Bounded to source-gate rejection of a redundant declared leak.",
+      "declared_external_sources": [
+        {
+          "name": "p0_mod_2^16",
+          "p020_algebraically_determined_by_public_N": false,
+          "source": "declared low bits of p"
+        },
+        {
+          "name": "gap_mod_2^8",
+          "p020_algebraically_determined_by_public_N": false,
+          "source": "declared (q-p) mod 2^8",
+          "swallowed_by_stronger_declared_leak": "p0_mod_2^16 and public N"
+        }
+      ],
+      "declared_public_symbols": [
+        "N"
+      ],
+      "evidence_paths": [
+        "problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json"
+      ],
+      "expected_class": "overlapping_or_redundant_leak",
+      "matches_expected": true,
+      "name": "P020_low_p_bits_plus_gap_mod_2_8_overlap",
+      "observed_class": "overlapping_or_redundant_leak",
+      "origin_problem": "problem_20",
+      "p020_classification_reason": "at least one declared leak is algebraically swallowed by a stronger declared leak or public congruence",
+      "p020_documented_baseline_source": "P001-W02 power-of-two overlap semantics",
+      "p020_equations": [
+        "p = p0 + 2^16*x"
+      ],
+      "p020_rewrite_witness": {
+        "kind": "power_of_two_overlap",
+        "normal_form_reduction": "2^8 gap residue divides the 2^16 low-bit modulus"
+      },
+      "p020_source_independence_expected_class": "overlapping_or_redundant_leak",
+      "p020_source_independence_observed_class": "overlapping_or_redundant_leak",
+      "recommended_baseline": "Reject the redundant source and keep only the strongest independent declared leak.",
+      "reduction_witness": {
+        "kind": "power_of_two_overlap",
+        "normal_form_reduction": "2^8 gap residue divides the 2^16 low-bit modulus"
+      },
+      "rsa_semiprime_relevance": "P020 source-independence normal form for RSA semiprime systems.",
+      "source_model": "redundant_overlap",
+      "stop_rule": "Stop counting the swallowed leak as an independent source.",
+      "taxonomy_class": "overlapping_or_redundant_leak"
+    },
+    {
+      "claim_boundary": "Bounded to source-gate rejection of a redundant declared leak.",
+      "declared_external_sources": [
+        {
+          "name": "p0_mod_2^16",
+          "p020_algebraically_determined_by_public_N": false,
+          "source": "declared low bits of p"
+        },
+        {
+          "name": "gap_mod_2^16",
+          "p020_algebraically_determined_by_public_N": false,
+          "source": "declared (q-p) mod 2^16",
+          "swallowed_by_stronger_declared_leak": "p0_mod_2^16 and public N"
+        }
+      ],
+      "declared_public_symbols": [
+        "N"
+      ],
+      "evidence_paths": [
+        "problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json"
+      ],
+      "expected_class": "overlapping_or_redundant_leak",
+      "matches_expected": true,
+      "name": "P020_low_p_bits_plus_gap_mod_2_16_overlap",
+      "observed_class": "overlapping_or_redundant_leak",
+      "origin_problem": "problem_20",
+      "p020_classification_reason": "at least one declared leak is algebraically swallowed by a stronger declared leak or public congruence",
+      "p020_documented_baseline_source": "P001-W02 power-of-two overlap semantics",
+      "p020_equations": [
+        "p = p0 + 2^16*x"
+      ],
+      "p020_rewrite_witness": {
+        "kind": "power_of_two_overlap",
+        "normal_form_reduction": "gap mod 2^16 is determined after inverting odd p0 against N mod 2^16"
+      },
+      "p020_source_independence_expected_class": "overlapping_or_redundant_leak",
+      "p020_source_independence_observed_class": "overlapping_or_redundant_leak",
+      "recommended_baseline": "Reject the redundant source and keep only the strongest independent declared leak.",
+      "reduction_witness": {
+        "kind": "power_of_two_overlap",
+        "normal_form_reduction": "gap mod 2^16 is determined after inverting odd p0 against N mod 2^16"
+      },
+      "rsa_semiprime_relevance": "P020 source-independence normal form for RSA semiprime systems.",
+      "source_model": "redundant_overlap",
+      "stop_rule": "Stop counting the swallowed leak as an independent source.",
+      "taxonomy_class": "overlapping_or_redundant_leak"
+    },
+    {
+      "claim_boundary": "Bounded to declared-independent-source controls requiring separate provenance.",
+      "declared_external_sources": [
+        {
+          "name": "gap_mod_257",
+          "p020_algebraically_determined_by_public_N": false,
+          "source": "declared odd-modulus external residue source"
+        }
+      ],
+      "declared_public_symbols": [
+        "N"
+      ],
+      "evidence_paths": [
+        "problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json"
+      ],
+      "expected_class": "declared_independent_source",
+      "matches_expected": true,
+      "name": "P020_gap_mod_257_external_source",
+      "observed_class": "declared_independent_source",
+      "origin_problem": "problem_20",
+      "p020_classification_reason": "JSON names an external source symbol not determined by public N and not swallowed by a stronger leak",
+      "p020_documented_baseline_source": "P001 odd-component boundary example",
+      "p020_equations": [
+        "g = d + 257*y"
+      ],
+      "p020_rewrite_witness": {
+        "kind": "independent-source-boundary",
+        "normal_form_reduction": "odd modulus residue is not swallowed by the 2-power low-bit source in this template"
+      },
+      "p020_source_independence_expected_class": "independent_small_root_input",
+      "p020_source_independence_observed_class": "independent_small_root_input",
+      "recommended_baseline": "Keep only as a declared-independent-source control; require provenance before algorithmic promotion.",
+      "reduction_witness": {
+        "kind": "independent-source-boundary",
+        "normal_form_reduction": "odd modulus residue is not swallowed by the 2-power low-bit source in this template"
+      },
+      "rsa_semiprime_relevance": "P020 source-independence normal form for RSA semiprime systems.",
+      "source_model": "declared_independent_source",
+      "stop_rule": "Stop if provenance for the independent source is absent.",
+      "taxonomy_class": "declared_independent_source"
+    },
+    {
+      "claim_boundary": "Bounded to declared-independent-source controls requiring separate provenance.",
+      "declared_external_sources": [
+        {
+          "name": "ell",
+          "p020_algebraically_determined_by_public_N": false,
+          "source": "declared symbolic external oracle value"
+        }
+      ],
+      "declared_public_symbols": [
+        "N"
+      ],
+      "evidence_paths": [
+        "problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json"
+      ],
+      "expected_class": "declared_independent_source",
+      "matches_expected": true,
+      "name": "P020_symbolic_oracle_linear_leak_control",
+      "observed_class": "declared_independent_source",
+      "origin_problem": "problem_20",
+      "p020_classification_reason": "JSON names an external source symbol not determined by public N and not swallowed by a stronger leak",
+      "p020_documented_baseline_source": "P020 declared independent leak control",
+      "p020_equations": [
+        "ell = p + 3q"
+      ],
+      "p020_rewrite_witness": {
+        "kind": "independent-source-boundary",
+        "normal_form_reduction": "ell is named as an external oracle source and is not algebraically determined by public N in the template"
+      },
+      "p020_source_independence_expected_class": "independent_small_root_input",
+      "p020_source_independence_observed_class": "independent_small_root_input",
+      "recommended_baseline": "Keep only as a declared-independent-source control; require provenance before algorithmic promotion.",
+      "reduction_witness": {
+        "kind": "independent-source-boundary",
+        "normal_form_reduction": "ell is named as an external oracle source and is not algebraically determined by public N in the template"
+      },
+      "rsa_semiprime_relevance": "P020 source-independence normal form for RSA semiprime systems.",
+      "source_model": "declared_independent_source",
+      "stop_rule": "Stop if provenance for the independent source is absent.",
+      "taxonomy_class": "declared_independent_source"
+    },
+    {
+      "claim_boundary": "Bounded to declared-independent-source controls requiring separate provenance.",
+      "declared_external_sources": [
+        {
+          "name": "tau",
+          "p020_algebraically_determined_by_public_N": false,
+          "source": "declared external nonce-correlation side channel"
+        }
+      ],
+      "declared_public_symbols": [
+        "N"
+      ],
+      "evidence_paths": [
+        "problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json"
+      ],
+      "expected_class": "declared_independent_source",
+      "matches_expected": true,
+      "name": "P020_nonce_correlation_tau_control",
+      "observed_class": "declared_independent_source",
+      "origin_problem": "problem_20",
+      "p020_classification_reason": "JSON names an external source symbol not determined by public N and not swallowed by a stronger leak",
+      "p020_documented_baseline_source": "P020 declared independent leak control",
+      "p020_equations": [
+        "tau = q-p from an external nonce correlation"
+      ],
+      "p020_rewrite_witness": {
+        "kind": "independent-source-boundary",
+        "normal_form_reduction": "tau is a named external source, not a public-product rewrite"
+      },
+      "p020_source_independence_expected_class": "independent_small_root_input",
+      "p020_source_independence_observed_class": "independent_small_root_input",
+      "recommended_baseline": "Keep only as a declared-independent-source control; require provenance before algorithmic promotion.",
+      "reduction_witness": {
+        "kind": "independent-source-boundary",
+        "normal_form_reduction": "tau is a named external source, not a public-product rewrite"
+      },
+      "rsa_semiprime_relevance": "P020 source-independence normal form for RSA semiprime systems.",
+      "source_model": "declared_independent_source",
+      "stop_rule": "Stop if provenance for the independent source is absent.",
+      "taxonomy_class": "declared_independent_source"
+    },
+    {
+      "claim_boundary": "Rejected as a public-N rewrite; no independent leakage or factoring speedup is claimed.",
+      "declared_external_sources": [],
+      "declared_public_symbols": [
+        "N"
+      ],
+      "evidence_paths": [
+        "problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json"
+      ],
+      "expected_class": "public_product_rewrite",
+      "matches_expected": true,
+      "name": "P020_public_sum_gap_identity",
+      "observed_class": "public_product_rewrite",
+      "origin_problem": "problem_20",
+      "p020_classification_reason": "no declared external source; equations reduce to RSA public-product/Fermat identities",
+      "p020_documented_baseline_source": "P020 RSA normal-form control",
+      "p020_equations": [
+        "s^2-g^2-4N = 0"
+      ],
+      "p020_rewrite_witness": {
+        "kind": "public-product",
+        "normal_form_reduction": "substitute s=p+q, g=q-p, and N=pq to get 0",
+        "rejects_independent_source": true
+      },
+      "p020_source_independence_expected_class": "public_product_rewrite",
+      "p020_source_independence_observed_class": "public_product_rewrite",
+      "recommended_baseline": "Reject as P001/P020 public-product rewrite; compare only against Fermat-square or divisibility testing.",
+      "reduction_witness": {
+        "kind": "public-product",
+        "normal_form_reduction": "substitute s=p+q, g=q-p, and N=pq to get 0",
+        "rejects_independent_source": true
+      },
+      "rsa_semiprime_relevance": "P020 source-independence normal form for RSA semiprime systems.",
+      "source_model": "public_product_rewrite",
+      "stop_rule": "Stop unless a non-public source or a distinct polynomial mechanism is supplied.",
+      "taxonomy_class": "public_product_rewrite"
+    },
+    {
+      "claim_boundary": "Rejected as a public-N rewrite; no independent leakage or factoring speedup is claimed.",
+      "declared_external_sources": [],
+      "declared_public_symbols": [
+        "N"
+      ],
+      "evidence_paths": [
+        "problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json"
+      ],
+      "expected_class": "public_product_rewrite",
+      "matches_expected": true,
+      "name": "P020_public_phi_sum_identity",
+      "observed_class": "public_product_rewrite",
+      "origin_problem": "problem_20",
+      "p020_classification_reason": "no declared external source; equations reduce to RSA public-product/Fermat identities",
+      "p020_documented_baseline_source": "P020 RSA normal-form control",
+      "p020_equations": [
+        "N-s+1-(p-1)(q-1)=0"
+      ],
+      "p020_rewrite_witness": {
+        "kind": "public-product",
+        "normal_form_reduction": "phi(N)=N-s+1 is an identity after substituting N=pq and s=p+q; no phi value is leaked",
+        "rejects_independent_source": true
+      },
+      "p020_source_independence_expected_class": "public_product_rewrite",
+      "p020_source_independence_observed_class": "public_product_rewrite",
+      "recommended_baseline": "Reject as P001/P020 public-product rewrite; compare only against Fermat-square or divisibility testing.",
+      "reduction_witness": {
+        "kind": "public-product",
+        "normal_form_reduction": "phi(N)=N-s+1 is an identity after substituting N=pq and s=p+q; no phi value is leaked",
+        "rejects_independent_source": true
+      },
+      "rsa_semiprime_relevance": "P020 source-independence normal form for RSA semiprime systems.",
+      "source_model": "public_product_rewrite",
+      "stop_rule": "Stop unless a non-public source or a distinct polynomial mechanism is supplied.",
+      "taxonomy_class": "public_product_rewrite"
+    },
+    {
+      "claim_boundary": "Bounded to declared-independent-source controls requiring separate provenance.",
+      "declared_external_sources": [
+        {
+          "name": "rho_mod_105",
+          "p020_algebraically_determined_by_public_N": false,
+          "source": "declared external residue of the Fermat midpoint offset"
+        }
+      ],
+      "declared_public_symbols": [
+        "N",
+        "C=ceil_sqrt(N)"
+      ],
+      "evidence_paths": [
+        "problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json"
+      ],
+      "expected_class": "declared_independent_source",
+      "matches_expected": true,
+      "name": "P020_residue_lifted_fermat_with_external_rho",
+      "observed_class": "declared_independent_source",
+      "origin_problem": "problem_20",
+      "p020_classification_reason": "JSON names an external source symbol not determined by public N and not swallowed by a stronger leak",
+      "p020_documented_baseline_source": "P001-W07 explicit residue assumption boundary",
+      "p020_equations": [
+        "(C+rho+105z)^2-v^2-N = 0"
+      ],
+      "p020_rewrite_witness": {
+        "kind": "independent-source-boundary",
+        "normal_form_reduction": "rho is an explicit external residue source; without it the same template is rejected"
+      },
+      "p020_source_independence_expected_class": "independent_small_root_input",
+      "p020_source_independence_observed_class": "independent_small_root_input",
+      "recommended_baseline": "Keep only as a declared-independent-source control; require provenance before algorithmic promotion.",
+      "reduction_witness": {
+        "kind": "independent-source-boundary",
+        "normal_form_reduction": "rho is an explicit external residue source; without it the same template is rejected"
+      },
+      "rsa_semiprime_relevance": "P020 source-independence normal form for RSA semiprime systems.",
+      "source_model": "declared_independent_source",
+      "stop_rule": "Stop if provenance for the independent source is absent.",
+      "taxonomy_class": "declared_independent_source"
+    },
+    {
+      "claim_boundary": "Rejected as a public-N rewrite; no independent leakage or factoring speedup is claimed.",
+      "declared_external_sources": [],
+      "declared_public_symbols": [
+        "N",
+        "ceil_sqrt(N)"
+      ],
+      "evidence_paths": [
+        "problem_1_coppersmith_shift_synthesis/STATUS.md",
+        "problem_1_coppersmith_shift_synthesis/workstreams/P001-W07-no-leak-rewrite-barrier-note/no_leak_rewrite_checker_results.json"
+      ],
+      "expected_class": "public_product_rewrite",
+      "matches_expected": true,
+      "name": "P001_public_centered_fermat_no_leak",
+      "observed_class": "public_product_rewrite",
+      "origin_problem": "problem_1",
+      "recommended_baseline": "Reject as P001/P020 public-product rewrite; compare only against Fermat-square or divisibility testing.",
+      "reduction_witness": {
+        "kind": "Fermat-square",
+        "reason": "Reduces to testing whether x^2 - N is a square for public N."
+      },
+      "rsa_semiprime_relevance": "No-leak Fermat midpoint/gap rewrite on RSA semiprimes.",
+      "source_model": "public_product_rewrite",
+      "stop_rule": "Stop unless a non-public source or a distinct polynomial mechanism is supplied.",
+      "taxonomy_class": "public_product_rewrite"
+    },
+    {
+      "claim_boundary": "Rejected as a public-N rewrite; no independent leakage or factoring speedup is claimed.",
+      "declared_external_sources": [],
+      "declared_public_symbols": [
+        "N",
+        "ceil_sqrt(N)"
+      ],
+      "evidence_paths": [
+        "problem_1_coppersmith_shift_synthesis/STATUS.md",
+        "problem_1_coppersmith_shift_synthesis/workstreams/P001-W07-no-leak-rewrite-barrier-note/no_leak_rewrite_checker_results.json"
+      ],
+      "expected_class": "public_product_rewrite",
+      "matches_expected": true,
+      "name": "P001_public_factor_offset_product",
+      "observed_class": "public_product_rewrite",
+      "origin_problem": "problem_1",
+      "recommended_baseline": "Reject as P001/P020 public-product rewrite; compare only against Fermat-square or divisibility testing.",
+      "reduction_witness": {
+        "kind": "public-product",
+        "reason": "Substitution of factor offsets restates p*q - N = 0."
+      },
+      "rsa_semiprime_relevance": "No-leak offset product rewrite of p*q=N.",
+      "source_model": "public_product_rewrite",
+      "stop_rule": "Stop unless a non-public source or a distinct polynomial mechanism is supplied.",
+      "taxonomy_class": "public_product_rewrite"
+    },
+    {
+      "claim_boundary": "Bounded to source-gate rejection of a redundant declared leak.",
+      "declared_external_sources": [
+        {
+          "name": "p mod 2^16",
+          "source": "declared low bits of p"
+        },
+        {
+          "name": "(q-p) mod 2^8",
+          "source": "declared gap residue swallowed by p mod 2^16 and N"
+        }
+      ],
+      "declared_public_symbols": [
+        "N"
+      ],
+      "evidence_paths": [
+        "problem_1_coppersmith_shift_synthesis/STATUS.md",
+        "problem_1_coppersmith_shift_synthesis/workstreams/P001-W07-no-leak-rewrite-barrier-note/no_leak_rewrite_checker_results.json"
+      ],
+      "expected_class": "overlapping_or_redundant_leak",
+      "matches_expected": true,
+      "name": "P001_low_p_bits_gap_mod_2_16_redundant",
+      "observed_class": "overlapping_or_redundant_leak",
+      "origin_problem": "problem_1",
+      "recommended_baseline": "Reject the redundant source and keep only the strongest independent declared leak.",
+      "reduction_witness": {
+        "kind": "power_of_two_overlap",
+        "reason": "For odd p, public N and p mod 2^16 determine q mod 2^16 and hence the lower gap residue."
+      },
+      "rsa_semiprime_relevance": "Power-of-two low-bit overlap source gate for odd RSA factors.",
+      "source_model": "redundant_overlap",
+      "stop_rule": "Stop counting the swallowed leak as an independent source.",
+      "taxonomy_class": "overlapping_or_redundant_leak"
+    },
+    {
+      "claim_boundary": "Bounded to exact supplied leakage that is factor-equivalent for fixed N.",
+      "declared_external_sources": [
+        {
+          "name": "s=p+q",
+          "source": "exact supplied symmetric leak"
+        }
+      ],
+      "declared_public_symbols": [
+        "N"
+      ],
+      "evidence_paths": [
+        "problem_10_symmetric_leakage_thresholds/STATUS.md",
+        "problem_10_symmetric_leakage_thresholds/workstreams/P010-W02-exact-leak-semantics-proof-note/exact_leak_semantics_note.md"
+      ],
+      "expected_class": "exact_factor_certificate",
+      "matches_expected": true,
+      "name": "P010_exact_sum_p_plus_q",
+      "observed_class": "exact_factor_certificate",
+      "origin_problem": "problem_10",
+      "recommended_baseline": "Treat as an exact factor certificate for fixed N; validate by discriminant/perfect-square or direct factor recovery.",
+      "reduction_witness": {
+        "kind": "exact_quadratic_certificate",
+        "reason": "Check s^2-4N is a nonnegative square."
+      },
+      "rsa_semiprime_relevance": "Exact p+q gives the quadratic X^2-sX+N for fixed N.",
+      "source_model": "exact_symmetric_leak",
+      "stop_rule": "Stop after certificate validation; do not promote as public information.",
+      "taxonomy_class": "exact_factor_certificate"
+    },
+    {
+      "claim_boundary": "Bounded to exact supplied leakage that is factor-equivalent for fixed N.",
+      "declared_external_sources": [
+        {
+          "name": "phi(N)",
+          "source": "exact supplied totient leak"
+        }
+      ],
+      "declared_public_symbols": [
+        "N"
+      ],
+      "evidence_paths": [
+        "problem_10_symmetric_leakage_thresholds/STATUS.md",
+        "problem_10_symmetric_leakage_thresholds/workstreams/P010-W02-exact-leak-semantics-proof-note/exact_leak_semantics_note.md"
+      ],
+      "expected_class": "exact_factor_certificate",
+      "matches_expected": true,
+      "name": "P010_exact_phi_totient",
+      "observed_class": "exact_factor_certificate",
+      "origin_problem": "problem_10",
+      "recommended_baseline": "Treat as an exact factor certificate for fixed N; validate by discriminant/perfect-square or direct factor recovery.",
+      "reduction_witness": {
+        "kind": "totient_to_sum_certificate",
+        "reason": "Convert phi to s=N-phi+1 and test the discriminant."
+      },
+      "rsa_semiprime_relevance": "Exact phi(N) determines p+q=N-phi(N)+1 for fixed N.",
+      "source_model": "exact_symmetric_leak",
+      "stop_rule": "Stop after certificate validation; do not promote as public information.",
+      "taxonomy_class": "exact_factor_certificate"
+    },
+    {
+      "claim_boundary": "Bounded to exact supplied leakage that is factor-equivalent for fixed N.",
+      "declared_external_sources": [
+        {
+          "name": "|p-q|",
+          "source": "exact supplied gap leak"
+        }
+      ],
+      "declared_public_symbols": [
+        "N"
+      ],
+      "evidence_paths": [
+        "problem_10_symmetric_leakage_thresholds/STATUS.md",
+        "problem_10_symmetric_leakage_thresholds/workstreams/P010-W02-exact-leak-semantics-proof-note/exact_leak_semantics_note.md"
+      ],
+      "expected_class": "exact_factor_certificate",
+      "matches_expected": true,
+      "name": "P010_exact_abs_gap",
+      "observed_class": "exact_factor_certificate",
+      "origin_problem": "problem_10",
+      "recommended_baseline": "Treat as an exact factor certificate for fixed N; validate by discriminant/perfect-square or direct factor recovery.",
+      "reduction_witness": {
+        "kind": "exact_gap_certificate",
+        "reason": "Check g^2+4N is a square equal to (p+q)^2."
+      },
+      "rsa_semiprime_relevance": "Exact absolute gap determines the Fermat square for fixed N.",
+      "source_model": "exact_symmetric_leak",
+      "stop_rule": "Stop after certificate validation; do not promote as public information.",
+      "taxonomy_class": "exact_factor_certificate"
+    },
+    {
+      "claim_boundary": "Bounded to exact supplied leakage that is factor-equivalent for fixed N.",
+      "declared_external_sources": [
+        {
+          "name": "D=(p-q)^2",
+          "source": "exact supplied discriminant-style leak"
+        }
+      ],
+      "declared_public_symbols": [
+        "N"
+      ],
+      "evidence_paths": [
+        "problem_10_symmetric_leakage_thresholds/STATUS.md",
+        "problem_10_symmetric_leakage_thresholds/workstreams/P010-W02-exact-leak-semantics-proof-note/exact_leak_semantics_note.md"
+      ],
+      "expected_class": "exact_factor_certificate",
+      "matches_expected": true,
+      "name": "P010_exact_discriminant_square",
+      "observed_class": "exact_factor_certificate",
+      "origin_problem": "problem_10",
+      "recommended_baseline": "Treat as an exact factor certificate for fixed N; validate by discriminant/perfect-square or direct factor recovery.",
+      "reduction_witness": {
+        "kind": "discriminant_certificate",
+        "reason": "Check D is a square and D+4N is a square."
+      },
+      "rsa_semiprime_relevance": "Exact discriminant-style value is a certificate once supplied.",
+      "source_model": "exact_symmetric_leak",
+      "stop_rule": "Stop after certificate validation; do not promote as public information.",
+      "taxonomy_class": "exact_factor_certificate"
+    },
+    {
+      "claim_boundary": "Bounded to candidate-search baseline selection for supplied approximate leakage.",
+      "declared_external_sources": [
+        {
+          "name": "high bits of p+q",
+          "source": "truncated supplied symmetric leak"
+        }
+      ],
+      "declared_public_symbols": [
+        "N"
+      ],
+      "evidence_paths": [
+        "problem_10_symmetric_leakage_thresholds/STATUS.md",
+        "problem_10_symmetric_leakage_thresholds/workstreams/P010-W02-exact-leak-semantics-proof-note/exact_leak_semantics_note.md"
+      ],
+      "expected_class": "direct_interval_enumeration",
+      "matches_expected": true,
+      "name": "P010_truncated_high_bits_sum",
+      "observed_class": "direct_interval_enumeration",
+      "origin_problem": "problem_10",
+      "recommended_baseline": "Use direct interval or candidate enumeration induced by the supplied truncation/approximation.",
+      "reduction_witness": {
+        "kind": "candidate_interval",
+        "reason": "Enumerate candidate sums and test s^2-4N."
+      },
+      "rsa_semiprime_relevance": "Truncated p+q leaves an interval of candidate sums for fixed N.",
+      "source_model": "truncated_symmetric_leak",
+      "stop_rule": "Stop unless a predeclared improvement over direct enumeration is demonstrated.",
+      "taxonomy_class": "direct_interval_enumeration"
+    },
+    {
+      "claim_boundary": "Bounded to candidate-search baseline selection for supplied approximate leakage.",
+      "declared_external_sources": [
+        {
+          "name": "low bits of phi(N)",
+          "source": "truncated supplied totient leak"
+        }
+      ],
+      "declared_public_symbols": [
+        "N"
+      ],
+      "evidence_paths": [
+        "problem_10_symmetric_leakage_thresholds/STATUS.md",
+        "problem_10_symmetric_leakage_thresholds/workstreams/P010-W02-exact-leak-semantics-proof-note/exact_leak_semantics_note.md"
+      ],
+      "expected_class": "direct_interval_enumeration",
+      "matches_expected": true,
+      "name": "P010_truncated_low_bits_phi",
+      "observed_class": "direct_interval_enumeration",
+      "origin_problem": "problem_10",
+      "recommended_baseline": "Use direct interval or candidate enumeration induced by the supplied truncation/approximation.",
+      "reduction_witness": {
+        "kind": "candidate_congruence",
+        "reason": "Convert phi candidates to s=N-phi+1 and test each discriminant."
+      },
+      "rsa_semiprime_relevance": "Truncated totient produces a candidate class for p+q, not public information.",
+      "source_model": "truncated_symmetric_leak",
+      "stop_rule": "Stop unless a predeclared improvement over direct enumeration is demonstrated.",
+      "taxonomy_class": "direct_interval_enumeration"
+    },
+    {
+      "claim_boundary": "Bounded to finite CRT candidate classes from explicit residue leakage.",
+      "declared_external_sources": [
+        {
+          "name": "(q-p) mod 257",
+          "source": "explicit mixed-radix gap residue"
+        }
+      ],
+      "declared_public_symbols": [
+        "N"
+      ],
+      "evidence_paths": [
+        "problem_12_independent_mixed_radix_leakage_thresholds/STATUS.md",
+        "problem_12_independent_mixed_radix_leakage_thresholds/workstreams/P012-W02-mixed-radix-residue-semantics-barrier/mixed_radix_semantics_check.json"
+      ],
+      "expected_class": "crt_direct_enumeration",
+      "matches_expected": true,
+      "name": "P012_gap_mod_257_crt_candidates",
+      "observed_class": "crt_direct_enumeration",
+      "origin_problem": "problem_12",
+      "recommended_baseline": "Use finite CRT/direct enumeration of p residues induced by the explicit residue source.",
+      "reduction_witness": {
+        "kind": "crt_candidate_class",
+        "reason": "Allowed p residues satisfy r^2 + leak*r - N = 0 mod m."
+      },
+      "rsa_semiprime_relevance": "Gap residue imposes a finite CRT candidate class for p modulo 257.",
+      "source_model": "mixed_radix_residue_leak",
+      "stop_rule": "Stop unless CRT candidate counts clear the predeclared follow-up gate.",
+      "taxonomy_class": "crt_direct_enumeration"
+    },
+    {
+      "claim_boundary": "Bounded to finite CRT candidate classes from explicit residue leakage.",
+      "declared_external_sources": [
+        {
+          "name": "(p+q) mod 17",
+          "source": "explicit mixed-radix sum residue"
+        }
+      ],
+      "declared_public_symbols": [
+        "N"
+      ],
+      "evidence_paths": [
+        "problem_12_independent_mixed_radix_leakage_thresholds/STATUS.md",
+        "problem_12_independent_mixed_radix_leakage_thresholds/workstreams/P012-W02-mixed-radix-residue-semantics-barrier/mixed_radix_semantics_check.json"
+      ],
+      "expected_class": "crt_direct_enumeration",
+      "matches_expected": true,
+      "name": "P012_sum_mod_17_crt_candidates",
+      "observed_class": "crt_direct_enumeration",
+      "origin_problem": "problem_12",
+      "recommended_baseline": "Use finite CRT/direct enumeration of p residues induced by the explicit residue source.",
+      "reduction_witness": {
+        "kind": "crt_candidate_class",
+        "reason": "Allowed p residues satisfy r^2 - leak*r + N = 0 mod m."
+      },
+      "rsa_semiprime_relevance": "Sum residue imposes a finite CRT candidate class for p modulo 17.",
+      "source_model": "mixed_radix_residue_leak",
+      "stop_rule": "Stop unless CRT candidate counts clear the predeclared follow-up gate.",
+      "taxonomy_class": "crt_direct_enumeration"
+    },
+    {
+      "claim_boundary": "Bounded to finite CRT candidate classes from explicit residue leakage.",
+      "declared_external_sources": [
+        {
+          "name": "p mod 65537",
+          "source": "explicit control residue of p"
+        }
+      ],
+      "declared_public_symbols": [
+        "N"
+      ],
+      "evidence_paths": [
+        "problem_12_independent_mixed_radix_leakage_thresholds/STATUS.md",
+        "problem_12_independent_mixed_radix_leakage_thresholds/workstreams/P012-W02-mixed-radix-residue-semantics-barrier/mixed_radix_semantics_check.json"
+      ],
+      "expected_class": "crt_direct_enumeration",
+      "matches_expected": true,
+      "name": "P012_p_mod_65537_control",
+      "observed_class": "crt_direct_enumeration",
+      "origin_problem": "problem_12",
+      "recommended_baseline": "Use finite CRT/direct enumeration of p residues induced by the explicit residue source.",
+      "reduction_witness": {
+        "kind": "direct_residue_precision",
+        "reason": "Use p congruence directly in candidate enumeration."
+      },
+      "rsa_semiprime_relevance": "Direct p residue is a finite CRT candidate class for p.",
+      "source_model": "mixed_radix_residue_leak",
+      "stop_rule": "Stop unless CRT candidate counts clear the predeclared follow-up gate.",
+      "taxonomy_class": "crt_direct_enumeration"
+    },
+    {
+      "claim_boundary": "Bounded to declared-independent-source controls requiring separate provenance.",
+      "declared_external_sources": [
+        {
+          "name": "(q-p) mod m_odd",
+          "source": "declared independent odd-modulus source"
+        }
+      ],
+      "declared_public_symbols": [
+        "N"
+      ],
+      "evidence_paths": [
+        "problem_12_independent_mixed_radix_leakage_thresholds/STATUS.md",
+        "problem_12_independent_mixed_radix_leakage_thresholds/workstreams/P012-W02-mixed-radix-residue-semantics-barrier/mixed_radix_semantics_check.json"
+      ],
+      "expected_class": "declared_independent_source",
+      "matches_expected": true,
+      "name": "P012_declared_independent_odd_gap_source",
+      "observed_class": "declared_independent_source",
+      "origin_problem": "problem_12",
+      "recommended_baseline": "Keep only as a declared-independent-source control; require provenance before algorithmic promotion.",
+      "reduction_witness": {
+        "kind": "independent-source-boundary",
+        "reason": "Classify as independent only because the source is explicitly declared."
+      },
+      "rsa_semiprime_relevance": "Control row for the source boundary P001/P012 required before promotion.",
+      "source_model": "declared_independent_source",
+      "stop_rule": "Stop if provenance for the independent source is absent.",
+      "taxonomy_class": "declared_independent_source"
+    },
+    {
+      "claim_boundary": "Bounded to candidate-search baseline selection for supplied approximate leakage.",
+      "declared_external_sources": [
+        {
+          "name": "floor(2^T/p)",
+          "source": "explicit reciprocal leak"
+        }
+      ],
+      "declared_public_symbols": [
+        "N"
+      ],
+      "evidence_paths": [
+        "problem_19_reciprocal_quotient_leakage_barrier/STATUS.md",
+        "problem_19_reciprocal_quotient_leakage_barrier/workstreams/P019-W01-reciprocal-quotient-leakage-catalogue/reciprocal_quotient_catalogue.json"
+      ],
+      "expected_class": "direct_interval_enumeration",
+      "matches_expected": true,
+      "name": "P019_reciprocal_floor_2T_over_p",
+      "observed_class": "direct_interval_enumeration",
+      "origin_problem": "problem_19",
+      "recommended_baseline": "Use direct interval or candidate enumeration induced by the supplied truncation/approximation.",
+      "reduction_witness": {
+        "kind": "reciprocal_interval",
+        "reason": "Convert floor(2^T/p)=a to 2^T/(a+1)<p<=2^T/a."
+      },
+      "rsa_semiprime_relevance": "Reciprocal leak induces an interval for p.",
+      "source_model": "reciprocal_interval_leak",
+      "stop_rule": "Stop unless a predeclared improvement over direct enumeration is demonstrated.",
+      "taxonomy_class": "direct_interval_enumeration"
+    },
+    {
+      "claim_boundary": "Bounded to candidate-search baseline selection for supplied approximate leakage.",
+      "declared_external_sources": [
+        {
+          "name": "floor(2^T/q)",
+          "source": "explicit reciprocal leak"
+        }
+      ],
+      "declared_public_symbols": [
+        "N"
+      ],
+      "evidence_paths": [
+        "problem_19_reciprocal_quotient_leakage_barrier/STATUS.md",
+        "problem_19_reciprocal_quotient_leakage_barrier/workstreams/P019-W01-reciprocal-quotient-leakage-catalogue/reciprocal_quotient_catalogue.json"
+      ],
+      "expected_class": "direct_interval_enumeration",
+      "matches_expected": true,
+      "name": "P019_reciprocal_floor_2T_over_q",
+      "observed_class": "direct_interval_enumeration",
+      "origin_problem": "problem_19",
+      "recommended_baseline": "Use direct interval or candidate enumeration induced by the supplied truncation/approximation.",
+      "reduction_witness": {
+        "kind": "reciprocal_interval",
+        "reason": "Convert reciprocal bucket to a factor interval and enumerate divisors."
+      },
+      "rsa_semiprime_relevance": "Reciprocal leak induces an interval for q and therefore p=N/q.",
+      "source_model": "reciprocal_interval_leak",
+      "stop_rule": "Stop unless a predeclared improvement over direct enumeration is demonstrated.",
+      "taxonomy_class": "direct_interval_enumeration"
+    },
+    {
+      "claim_boundary": "Bounded to candidate-search baseline selection for supplied approximate leakage.",
+      "declared_external_sources": [
+        {
+          "name": "scaled q/p approximant",
+          "source": "explicit quotient leak"
+        }
+      ],
+      "declared_public_symbols": [
+        "N"
+      ],
+      "evidence_paths": [
+        "problem_19_reciprocal_quotient_leakage_barrier/STATUS.md",
+        "problem_19_reciprocal_quotient_leakage_barrier/workstreams/P019-W01-reciprocal-quotient-leakage-catalogue/reciprocal_quotient_catalogue.json"
+      ],
+      "expected_class": "direct_interval_enumeration",
+      "matches_expected": true,
+      "name": "P019_scaled_quotient_q_over_p",
+      "observed_class": "direct_interval_enumeration",
+      "origin_problem": "problem_19",
+      "recommended_baseline": "Use direct interval or candidate enumeration induced by the supplied truncation/approximation.",
+      "reduction_witness": {
+        "kind": "quotient_interval",
+        "reason": "Convert ratio bucket to p and q intervals and enumerate candidates."
+      },
+      "rsa_semiprime_relevance": "Quotient approximation induces direct intervals around sqrt(N/ratio).",
+      "source_model": "quotient_interval_leak",
+      "stop_rule": "Stop unless a predeclared improvement over direct enumeration is demonstrated.",
+      "taxonomy_class": "direct_interval_enumeration"
+    },
+    {
+      "claim_boundary": "Bounded to candidate-search baseline selection for supplied approximate leakage.",
+      "declared_external_sources": [
+        {
+          "name": "truncated q/p bucket",
+          "source": "explicit quotient leak"
+        }
+      ],
+      "declared_public_symbols": [
+        "N"
+      ],
+      "evidence_paths": [
+        "problem_19_reciprocal_quotient_leakage_barrier/STATUS.md",
+        "problem_19_reciprocal_quotient_leakage_barrier/workstreams/P019-W01-reciprocal-quotient-leakage-catalogue/reciprocal_quotient_catalogue.json"
+      ],
+      "expected_class": "direct_interval_enumeration",
+      "matches_expected": true,
+      "name": "P019_truncated_ratio_bucket",
+      "observed_class": "direct_interval_enumeration",
+      "origin_problem": "problem_19",
+      "recommended_baseline": "Use direct interval or candidate enumeration induced by the supplied truncation/approximation.",
+      "reduction_witness": {
+        "kind": "quotient_bucket_interval",
+        "reason": "Enumerate the factor interval induced by the bucket."
+      },
+      "rsa_semiprime_relevance": "Truncated quotient data is an interval baseline, not a Coppersmith theorem.",
+      "source_model": "quotient_interval_leak",
+      "stop_rule": "Stop unless a predeclared improvement over direct enumeration is demonstrated.",
+      "taxonomy_class": "direct_interval_enumeration"
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "source": "problem_8_carry_propagation_window_barrier/workstreams/P008-W01-carry-window-propagation-benchmark/carry_window_results.json",
+  "summary_source": "problem_8_carry_propagation_window_barrier/workstreams/P008-W01-carry-window-propagation-benchmark/carry_window_summary.csv",
+  "result_source": "problem_8_carry_propagation_window_barrier/workstreams/P008-W01-carry-window-propagation-benchmark/RESULT.md",
+  "selection_rule": "First recorded ambiguity witness for each WECP-w width 2, 3, and 4 from the P008-W01 ambiguity audit.",
+  "selected_witnesses": [
+    {
+      "bit_size": 16,
+      "sample_id": 0,
+      "N": "36581",
+      "factor_bits": 8,
+      "window_width": 2,
+      "window_start": 0,
+      "window_end": 1,
+      "compatible_completion_count": 2,
+      "product_columns": [
+        {"k": 0, "N_bit": 1, "terms": ["p0*q0"]},
+        {"k": 1, "N_bit": 0, "terms": ["p0*q1", "p1*q0"]}
+      ],
+      "completion_a": {
+        "local_bits": {"p0": 1, "p1": 0, "q0": 1, "q1": 0},
+        "carry_sequence": [0, 0, 0],
+        "boundary_carries": {"left": 0, "right": 0},
+        "column_checks": [
+          {"k": 0, "carry_in": 0, "convolution_sum": 1, "total": 1, "N_bit": 1, "carry_out": 0},
+          {"k": 1, "carry_in": 0, "convolution_sum": 0, "total": 0, "N_bit": 0, "carry_out": 0}
+        ]
+      },
+      "completion_b": {
+        "local_bits": {"p0": 1, "p1": 1, "q0": 1, "q1": 1},
+        "carry_sequence": [0, 0, 1],
+        "boundary_carries": {"left": 0, "right": 1},
+        "column_checks": [
+          {"k": 0, "carry_in": 0, "convolution_sum": 1, "total": 1, "N_bit": 1, "carry_out": 0},
+          {"k": 1, "carry_in": 0, "convolution_sum": 2, "total": 2, "N_bit": 0, "carry_out": 1}
+        ]
+      },
+      "differing_factor_bits": [
+        {"bit": "p1", "completion_a": 0, "completion_b": 1},
+        {"bit": "q1", "completion_a": 0, "completion_b": 1}
+      ]
+    },
+    {
+      "bit_size": 16,
+      "sample_id": 0,
+      "N": "36581",
+      "factor_bits": 8,
+      "window_width": 3,
+      "window_start": 0,
+      "window_end": 2,
+      "compatible_completion_count": 4,
+      "product_columns": [
+        {"k": 0, "N_bit": 1, "terms": ["p0*q0"]},
+        {"k": 1, "N_bit": 0, "terms": ["p0*q1", "p1*q0"]},
+        {"k": 2, "N_bit": 1, "terms": ["p0*q2", "p1*q1", "p2*q0"]}
+      ],
+      "completion_a": {
+        "local_bits": {"p0": 1, "p1": 0, "p2": 1, "q0": 1, "q1": 0, "q2": 0},
+        "carry_sequence": [0, 0, 0, 0],
+        "boundary_carries": {"left": 0, "right": 0},
+        "column_checks": [
+          {"k": 0, "carry_in": 0, "convolution_sum": 1, "total": 1, "N_bit": 1, "carry_out": 0},
+          {"k": 1, "carry_in": 0, "convolution_sum": 0, "total": 0, "N_bit": 0, "carry_out": 0},
+          {"k": 2, "carry_in": 0, "convolution_sum": 1, "total": 1, "N_bit": 1, "carry_out": 0}
+        ]
+      },
+      "completion_b": {
+        "local_bits": {"p0": 1, "p1": 1, "p2": 1, "q0": 1, "q1": 1, "q2": 0},
+        "carry_sequence": [0, 0, 1, 1],
+        "boundary_carries": {"left": 0, "right": 1},
+        "column_checks": [
+          {"k": 0, "carry_in": 0, "convolution_sum": 1, "total": 1, "N_bit": 1, "carry_out": 0},
+          {"k": 1, "carry_in": 0, "convolution_sum": 2, "total": 2, "N_bit": 0, "carry_out": 1},
+          {"k": 2, "carry_in": 1, "convolution_sum": 2, "total": 3, "N_bit": 1, "carry_out": 1}
+        ]
+      },
+      "differing_factor_bits": [
+        {"bit": "p1", "completion_a": 0, "completion_b": 1},
+        {"bit": "q1", "completion_a": 0, "completion_b": 1}
+      ]
+    },
+    {
+      "bit_size": 16,
+      "sample_id": 0,
+      "N": "36581",
+      "factor_bits": 8,
+      "window_width": 4,
+      "window_start": 0,
+      "window_end": 3,
+      "compatible_completion_count": 8,
+      "product_columns": [
+        {"k": 0, "N_bit": 1, "terms": ["p0*q0"]},
+        {"k": 1, "N_bit": 0, "terms": ["p0*q1", "p1*q0"]},
+        {"k": 2, "N_bit": 1, "terms": ["p0*q2", "p1*q1", "p2*q0"]},
+        {"k": 3, "N_bit": 0, "terms": ["p0*q3", "p1*q2", "p2*q1", "p3*q0"]}
+      ],
+      "completion_a": {
+        "local_bits": {"p0": 1, "p1": 0, "p2": 1, "p3": 0, "q0": 1, "q1": 0, "q2": 0, "q3": 0},
+        "carry_sequence": [0, 0, 0, 0, 0],
+        "boundary_carries": {"left": 0, "right": 0},
+        "column_checks": [
+          {"k": 0, "carry_in": 0, "convolution_sum": 1, "total": 1, "N_bit": 1, "carry_out": 0},
+          {"k": 1, "carry_in": 0, "convolution_sum": 0, "total": 0, "N_bit": 0, "carry_out": 0},
+          {"k": 2, "carry_in": 0, "convolution_sum": 1, "total": 1, "N_bit": 1, "carry_out": 0},
+          {"k": 3, "carry_in": 0, "convolution_sum": 0, "total": 0, "N_bit": 0, "carry_out": 0}
+        ]
+      },
+      "completion_b": {
+        "local_bits": {"p0": 1, "p1": 1, "p2": 1, "p3": 0, "q0": 1, "q1": 1, "q2": 0, "q3": 0},
+        "carry_sequence": [0, 0, 1, 1, 1],
+        "boundary_carries": {"left": 0, "right": 1},
+        "column_checks": [
+          {"k": 0, "carry_in": 0, "convolution_sum": 1, "total": 1, "N_bit": 1, "carry_out": 0},
+          {"k": 1, "carry_in": 0, "convolution_sum": 2, "total": 2, "N_bit": 0, "carry_out": 1},
+          {"k": 2, "carry_in": 1, "convolution_sum": 2, "total": 3, "N_bit": 1, "carry_out": 1},
+          {"k": 3, "carry_in": 1, "convolution_sum": 1, "total": 2, "N_bit": 0, "carry_out": 1}
+        ]
+      },
+      "differing_factor_bits": [
+        {"bit": "p1", "completion_a": 0, "completion_b": 1},
+        {"bit": "q1", "completion_a": 0, "completion_b": 1}
+      ]
+    }
+  ]
+}

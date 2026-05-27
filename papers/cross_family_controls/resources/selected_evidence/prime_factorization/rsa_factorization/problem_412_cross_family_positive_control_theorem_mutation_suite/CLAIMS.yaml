@@ -1,0 +1,42 @@
+claims:
+  - id: P412-W01-C1
+    status: supported
+    statement: >-
+      The P412-W01 CPU-local checker validates the fixed P403 theorem/citation
+      index before mutation: P403 status, self-test, and Lean check are passed;
+      the report and CSV both preserve row_count=101, rows_with_direct_or_source_labels=76,
+      rows_missing_explicit_labels=25, finite_positive_control_endpoint_or_factor_counts=14,
+      unsupported_endpoint_or_factor_promotions=0, inferred_cross_family_identities=0,
+      duplicate citation keys empty, row drops empty, silent row additions empty,
+      ambiguous_attachment_fail_closed=8, explicit_constructor_class_fail_closed=18,
+      and missing_or_gap_attachment_fail_closed=48.
+    evidence:
+      - problem_412_cross_family_positive_control_theorem_mutation_suite/workstreams/P412-W01-p403-theorem-mutation-fail-closed-suite/p412_p403_theorem_mutation_fail_closed_report.json
+      - problem_403_cross_family_positive_control_theorem_index/workstreams/P403-W01-positive-control-theorem-index/p403_positive_control_theorem_index_report.json
+      - problem_403_cross_family_positive_control_theorem_index/workstreams/P403-W01-positive-control-theorem-index/p403_positive_control_theorem_index.csv
+      - problem_403_cross_family_positive_control_theorem_index/workstreams/P403-W01-positive-control-theorem-index/P403PositiveControlTheoremIndex.lean
+    limitations: >-
+      This claim is only a fixed-input validation claim over P403. It does not
+      regenerate P376, P383, P403, or P409 artifacts and does not infer source
+      identities beyond P403.
+  - id: P412-W01-C2
+    status: supported
+    statement: >-
+      Across exactly four deterministic mutation families over all 101 P403
+      rows, P412-W01 emits mutated_cases=404 and fail_closed_mutations=404:
+      theorem-label deletions, source-problem swaps, duplicate citation-key
+      injections, and attachment-status flips each cover 101 rows, with
+      unsupported_endpoint_or_factor_promotions=0, inferred_cross_family_identities=0,
+      row_drops=0, and silent_row_additions=0.
+    evidence:
+      - problem_412_cross_family_positive_control_theorem_mutation_suite/workstreams/P412-W01-p403-theorem-mutation-fail-closed-suite/p412_p403_theorem_mutation_fail_closed_report.json
+      - problem_412_cross_family_positive_control_theorem_mutation_suite/workstreams/P412-W01-p403-theorem-mutation-fail-closed-suite/p412_p403_theorem_mutation_matrix.csv
+      - problem_412_cross_family_positive_control_theorem_mutation_suite/workstreams/P412-W01-p403-theorem-mutation-fail-closed-suite/RESULT.md
+      - problem_412_cross_family_positive_control_theorem_mutation_suite/artifacts/manifest.json
+    limitations: >-
+      This is finite local negative-control evidence over named RSA-style
+      semiprime factorization artifacts. It does not assert endpoint discovery,
+      factor recovery, hidden leakage, relation generation, public-N factoring,
+      asymptotic speed-up, Coppersmith/lattice/GNFS progress, GPU or remote
+      compute relevance, paid API use, private credentials, bounties,
+      leaderboards, routine tuning, or practical RSA breakage.

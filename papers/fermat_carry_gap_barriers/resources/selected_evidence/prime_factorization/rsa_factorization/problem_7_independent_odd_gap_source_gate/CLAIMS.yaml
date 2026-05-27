@@ -1,0 +1,119 @@
+claims:
+  - id: P007-W01-finite-source-gate-sample
+    status: checked_sampled_result
+    statement: |-
+      For the deterministic problem_7 samples at total bit sizes 32, 48, 64,
+      and 80, with leakage model public N plus p mod 2^k for k in {8, 16},
+      the exact source-gate enumerator checked moduli {3, 5, 17, 257, 65537}.
+      The true gap residue was present in all 40 checked rows; 38 rows were
+      non-unique and include explicit distinct-gap witnesses.
+    evidence:
+      - workstreams/P007-W01-source-gate-ambiguity-harness/source_gate_ambiguity_results.json
+      - workstreams/P007-W01-source-gate-ambiguity-harness/source_gate_proof_note.md
+      - workstreams/P007-W01-source-gate-ambiguity-harness/RESULT.md
+    boundary: |-
+      Sampled finite result only. This is not a general theorem, not a
+      factorization method, not a Coppersmith/lattice result, and not a
+      practical RSA break.
+  - id: P007-W01-m3-singleton-boundary
+    status: checked_boundary_case
+    statement: |-
+      The same sample set contains two singleton boundary rows: the 64-bit
+      sample at index 0 with modulus m = 3, for both k = 8 and k = 16, has
+      N mod 3 = 1 and compatible gap residue set {0}. Public N therefore
+      determines (q-p) mod 3 on these two finite rows.
+    evidence:
+      - workstreams/P007-W01-source-gate-ambiguity-harness/source_gate_ambiguity_results.json
+      - workstreams/P007-W01-source-gate-ambiguity-harness/source_gate_proof_note.md
+    boundary: |-
+      This is a finite counterexample to the broad sampled claim that every
+      listed odd modulus is non-unique on every row. It does not identify an
+      RSA factoring method.
+  - id: P007-W02-public-product-lean-checked
+    status: lean_checked_partial_proof
+    statement: |-
+      In the P007 residue model, if N = p*q and m > 0, then the residue pair
+      (p mod m, q mod m) satisfies the public product compatibility relation
+      modulo m. The Lean proof pass also checks the finite witness
+      non-uniqueness helper and the singleton public-product boundary helper.
+    evidence:
+      - workstreams/P007-W02-lean-source-gate-proof-pass/source_gate_proof_pass.lean
+      - workstreams/P007-W02-lean-source-gate-proof-pass/RESULT.md
+    boundary: |-
+      This is a Lean-checked public-product compatibility and certificate
+      helper result only. P007-W03 separately resolves the positive odd-m
+      low-bit reachability theorem, but this public-product claim still does
+      not promote the sampled JSON table into a general theorem and does not
+      identify a factorization method.
+  - id: P007-W02-low-bit-reachability-blocker
+    status: resolved_historical_blocker
+    statement: |-
+      The P007-W02 proof pass isolated the missing ingredient for the general
+      theorem that the family p0 + 2^k*x reaches every residue modulo every
+      positive odd m: multiplication by a Nat coprime to a positive modulus
+      must be surjective on residue classes modulo that modulus. P007-W03
+      subsequently proved this ingredient and closed the low-bit reachability
+      theorem.
+    evidence:
+      - workstreams/P007-W02-lean-source-gate-proof-pass/LOW_BIT_REACHABILITY_BLOCKER.md
+      - workstreams/P007-W02-lean-source-gate-proof-pass/RESULT.md
+      - workstreams/P007-W03-coprime-mul-surjectivity-lean/coprime_mul_surjectivity.lean
+      - workstreams/P007-W03-coprime-mul-surjectivity-lean/RESULT.md
+    boundary: |-
+      This is provenance for a resolved Lean proof gap, not evidence against
+      the mathematical lemma and not evidence for any RSA factorization method.
+  - id: P007-W03-low-bit-reachability-lean-checked
+    status: lean_checked_theorem
+    statement: |-
+      In the P007 low-bit leakage model, for every positive odd modulus m,
+      every low-bit base p0, every exponent k, and every target residue r,
+      there exists x such that (p0 + 2^k*x) mod m = r mod m. The Lean proof
+      also checks the supporting lemma that multiplication by a Nat coprime to
+      a positive modulus is surjective on residue classes modulo that modulus.
+    evidence:
+      - workstreams/P007-W03-coprime-mul-surjectivity-lean/coprime_mul_surjectivity.lean
+      - workstreams/P007-W03-coprime-mul-surjectivity-lean/RESULT.md
+    boundary: |-
+      This is a Lean-checked low-bit reachability/source-gate theorem for
+      positive odd moduli. It does not by itself prove public-product
+      non-uniqueness, does not eliminate the P007-W01 m=3 singleton boundary
+      cases, and does not identify a factorization method or RSA break.
+  - id: P007-W04-bounded-claim-composition
+    status: checked_composition_note
+    statement: |-
+      P007 can be stated as a bounded source-gate composition: P007-W03
+      gives a general Lean-checked low-bit reachability theorem for positive
+      odd moduli; P007-W02 gives Lean-checked public-product compatibility
+      and certificate helpers; P007-W01 gives finite sampled public-product
+      non-uniqueness certificates for 38 of 40 checked rows, with all 40 rows
+      containing the true gap residue and two explicit singleton boundary rows
+      at m = 3, N mod 3 = 1.
+    evidence:
+      - workstreams/P007-W04-claim-composition-note/claim_composition_note.md
+      - workstreams/P007-W03-coprime-mul-surjectivity-lean/coprime_mul_surjectivity.lean
+      - workstreams/P007-W02-lean-source-gate-proof-pass/source_gate_proof_pass.lean
+      - workstreams/P007-W01-source-gate-ambiguity-harness/source_gate_ambiguity_results.json
+    boundary: |-
+      The low-bit reachability part is general for positive odd moduli, but
+      the public-product non-uniqueness part is finite and row-scoped. The
+      composition does not prove all-input public-product non-uniqueness,
+      remove the m=3 singleton boundary, or provide a way to recover factors.
+  - id: P007-W05-w01-paper-table
+    status: checked_extraction
+    statement: |-
+      The P007-W05 extractor converts the P007-W01 JSON into a paper-ready
+      finite ambiguity table grouped by modulus. Each listed modulus has 8
+      checked rows; m = 3 has 6 non-unique rows and 2 unique singleton rows,
+      while m in {5, 17, 257, 65537} has 8 non-unique rows and 0 unique rows.
+      The true gap residue is present in every checked row.
+    evidence:
+      - workstreams/P007-W05-w01-paper-table/extract_w01_table.py
+      - workstreams/P007-W05-w01-paper-table/w01_finite_ambiguity_table.md
+      - workstreams/P007-W05-w01-paper-table/w01_modulus_summary.csv
+      - workstreams/P007-W05-w01-paper-table/w01_singleton_boundaries.csv
+      - workstreams/P007-W05-w01-paper-table/RESULT.md
+    boundary: |-
+      This is an extraction from the finite P007-W01 JSON only. It preserves
+      the two m = 3, N mod 3 = 1 singleton public-product boundary rows and
+      does not claim all-input public-product non-uniqueness, an RSA
+      impossibility theorem, factor recovery, or a practical RSA break.

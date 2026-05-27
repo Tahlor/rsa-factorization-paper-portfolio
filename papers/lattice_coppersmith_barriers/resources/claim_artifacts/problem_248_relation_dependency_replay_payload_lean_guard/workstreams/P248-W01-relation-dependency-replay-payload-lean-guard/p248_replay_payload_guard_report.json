@@ -1,0 +1,397 @@
+{
+  "accepted_p236_endpoint_constructors": [
+    "direct_divisibility",
+    "exact_square_endpoint",
+    "nontrivial_gcd_endpoint",
+    "endpoint_payload_present",
+    "certificate_retained"
+  ],
+  "claim_boundary": "Finite retained RSA-style relation-dependency replay/payload rows from named local P110/P198/P234/P236 artifacts only; no relation generation, dependency solving, factor recovery, asymptotic claim, accelerator relevance, paid API, private credential, bounty, leaderboard, or practical RSA break.",
+  "closed_p248_constructor_vocabulary": [
+    "replay_field_retained",
+    "replay_field_missing",
+    "payload_join_retained",
+    "payload_join_missing",
+    "dependency_mask_only",
+    "public_discovery_present",
+    "endpoint_payload_present",
+    "unsupported_dependency_claim"
+  ],
+  "constructor_counts": {
+    "p198": {
+      "aggregate_only_dependency": 0,
+      "aggregate_only_public_discovery": 99,
+      "discovered_dependency": 0,
+      "endpoint_payload_missing": 202,
+      "endpoint_payload_present": 19,
+      "public_discovery_payload_endpoint": 1,
+      "public_discovery_provenance": 3,
+      "replayable_dependency": 0,
+      "replayable_dependency_without_public_discovery": 2,
+      "source_drift_or_unknown": 0,
+      "supplied_dependency_mask": 16,
+      "unsupported_dependency_endpoint": 3
+    },
+    "p236_constructor_row_counts": {
+      "blocker_reason_present": 381,
+      "certificate_retained": 21,
+      "direct_divisibility": 12,
+      "endpoint_payload_present": 148,
+      "exact_square_endpoint": 81,
+      "malformed_or_drifted": 30,
+      "nontrivial_gcd_endpoint": 1136,
+      "payload_deleted": 238,
+      "source_only": 9736,
+      "unsupported_public_factor_claim": 989
+    }
+  },
+  "denied_p236_endpoint_constructors": [
+    "payload_deleted",
+    "source_only",
+    "blocker_reason_present",
+    "unsupported_public_factor_claim",
+    "malformed_or_drifted"
+  ],
+  "family_summary": [
+    {
+      "accepted_dependency_endpoint_count": 18,
+      "denial_reason": "retained family rows without both replay field and payload join remain denied",
+      "endpoint_support_decision": "support accepted retained rows only",
+      "evidence_path_count": 12,
+      "evidence_paths": [
+        "problem_110_relation_dependency_replay_payload_join_gate/workstreams/P110-W01-relation-payload-join-linter/relation_payload_join_report.json",
+        "problem_110_relation_dependency_replay_payload_join_gate/workstreams/P110-W01-relation-payload-join-linter/required_field_matrix.csv",
+        "problem_113_prime_lattice_relation_retention_failure_certificate_gate/workstreams/P113-W01-retention-failure-certificate/retention_failure_certificate_report.json",
+        "problem_18_public_relation_yield_null_model/workstreams/P018-W01-public-relation-yield-null-model/public_relation_yield_null_model_results.json",
+        "problem_23_multi_relation_dependency_certificate_kernel/workstreams/P023-W01-lean-two-relation-dependency-kernel/two_relation_fixtures.json",
+        "problem_35_prime_lattice_relation_scarcity_formal_gate/workstreams/P035-W01-p003-finite-gate-adapter/adapted_p003_rows.json",
+        "problem_36_relation_matrix_rank_threshold_gate/workstreams/P036-W01-relation-rank-threshold-replay/relation_rank_threshold_report.json",
+        "problem_61_finite_list_dependency_certificate_kernel/workstreams/P061-W01-finite-list-dependency-kernel/finite_list_dependency_kernel.lean"
+      ],
+      "mapped_p248_constructors": [
+        "replay_field_retained"
+      ],
+      "mutation_family": "replay_field_retained",
+      "p234_verdict_counts": {
+        "accept_retained_replay_payload_endpoint": 18,
+        "deny_payload_join_missing": 16,
+        "deny_replay_field_missing": 925
+      },
+      "p236_alignment": [
+        "endpoint_payload_present"
+      ],
+      "represented_row_count": 959
+    },
+    {
+      "accepted_dependency_endpoint_count": 0,
+      "denial_reason": "missing replay field",
+      "endpoint_support_decision": "deny",
+      "evidence_path_count": 12,
+      "evidence_paths": [
+        "problem_110_relation_dependency_replay_payload_join_gate/workstreams/P110-W01-relation-payload-join-linter/relation_payload_join_report.json",
+        "problem_110_relation_dependency_replay_payload_join_gate/workstreams/P110-W01-relation-payload-join-linter/required_field_matrix.csv",
+        "problem_113_prime_lattice_relation_retention_failure_certificate_gate/workstreams/P113-W01-retention-failure-certificate/retention_failure_certificate_report.json",
+        "problem_18_public_relation_yield_null_model/workstreams/P018-W01-public-relation-yield-null-model/public_relation_yield_null_model_results.json",
+        "problem_23_multi_relation_dependency_certificate_kernel/workstreams/P023-W01-lean-two-relation-dependency-kernel/two_relation_fixtures.json",
+        "problem_35_prime_lattice_relation_scarcity_formal_gate/workstreams/P035-W01-p003-finite-gate-adapter/adapted_p003_rows.json",
+        "problem_36_relation_matrix_rank_threshold_gate/workstreams/P036-W01-relation-rank-threshold-replay/relation_rank_threshold_report.json",
+        "problem_61_finite_list_dependency_certificate_kernel/workstreams/P061-W01-finite-list-dependency-kernel/finite_list_dependency_kernel.lean"
+      ],
+      "mapped_p248_constructors": [
+        "replay_field_missing"
+      ],
+      "mutation_family": "replay_field_missing",
+      "p234_verdict_counts": {
+        "deny_replay_field_missing": 959
+      },
+      "p236_alignment": [],
+      "represented_row_count": 959
+    },
+    {
+      "accepted_dependency_endpoint_count": 18,
+      "denial_reason": "retained family rows without both replay field and payload join remain denied",
+      "endpoint_support_decision": "support accepted retained rows only",
+      "evidence_path_count": 12,
+      "evidence_paths": [
+        "problem_110_relation_dependency_replay_payload_join_gate/workstreams/P110-W01-relation-payload-join-linter/relation_payload_join_report.json",
+        "problem_110_relation_dependency_replay_payload_join_gate/workstreams/P110-W01-relation-payload-join-linter/required_field_matrix.csv",
+        "problem_113_prime_lattice_relation_retention_failure_certificate_gate/workstreams/P113-W01-retention-failure-certificate/retention_failure_certificate_report.json",
+        "problem_18_public_relation_yield_null_model/workstreams/P018-W01-public-relation-yield-null-model/public_relation_yield_null_model_results.json",
+        "problem_23_multi_relation_dependency_certificate_kernel/workstreams/P023-W01-lean-two-relation-dependency-kernel/two_relation_fixtures.json",
+        "problem_35_prime_lattice_relation_scarcity_formal_gate/workstreams/P035-W01-p003-finite-gate-adapter/adapted_p003_rows.json",
+        "problem_36_relation_matrix_rank_threshold_gate/workstreams/P036-W01-relation-rank-threshold-replay/relation_rank_threshold_report.json",
+        "problem_61_finite_list_dependency_certificate_kernel/workstreams/P061-W01-finite-list-dependency-kernel/finite_list_dependency_kernel.lean"
+      ],
+      "mapped_p248_constructors": [
+        "payload_join_retained"
+      ],
+      "mutation_family": "payload_join_retained",
+      "p234_verdict_counts": {
+        "accept_retained_replay_payload_endpoint": 18,
+        "deny_payload_join_missing": 16,
+        "deny_replay_field_missing": 925
+      },
+      "p236_alignment": [
+        "endpoint_payload_present"
+      ],
+      "represented_row_count": 959
+    },
+    {
+      "accepted_dependency_endpoint_count": 0,
+      "denial_reason": "missing payload join",
+      "endpoint_support_decision": "deny",
+      "evidence_path_count": 12,
+      "evidence_paths": [
+        "problem_110_relation_dependency_replay_payload_join_gate/workstreams/P110-W01-relation-payload-join-linter/relation_payload_join_report.json",
+        "problem_110_relation_dependency_replay_payload_join_gate/workstreams/P110-W01-relation-payload-join-linter/required_field_matrix.csv",
+        "problem_113_prime_lattice_relation_retention_failure_certificate_gate/workstreams/P113-W01-retention-failure-certificate/retention_failure_certificate_report.json",
+        "problem_18_public_relation_yield_null_model/workstreams/P018-W01-public-relation-yield-null-model/public_relation_yield_null_model_results.json",
+        "problem_23_multi_relation_dependency_certificate_kernel/workstreams/P023-W01-lean-two-relation-dependency-kernel/two_relation_fixtures.json",
+        "problem_35_prime_lattice_relation_scarcity_formal_gate/workstreams/P035-W01-p003-finite-gate-adapter/adapted_p003_rows.json",
+        "problem_36_relation_matrix_rank_threshold_gate/workstreams/P036-W01-relation-rank-threshold-replay/relation_rank_threshold_report.json",
+        "problem_61_finite_list_dependency_certificate_kernel/workstreams/P061-W01-finite-list-dependency-kernel/finite_list_dependency_kernel.lean"
+      ],
+      "mapped_p248_constructors": [
+        "payload_join_missing"
+      ],
+      "mutation_family": "payload_join_missing",
+      "p234_verdict_counts": {
+        "deny_payload_join_missing": 959
+      },
+      "p236_alignment": [],
+      "represented_row_count": 959
+    },
+    {
+      "accepted_dependency_endpoint_count": 0,
+      "denial_reason": "dependency mask without retained endpoint payload",
+      "endpoint_support_decision": "deny",
+      "evidence_path_count": 12,
+      "evidence_paths": [
+        "problem_110_relation_dependency_replay_payload_join_gate/workstreams/P110-W01-relation-payload-join-linter/relation_payload_join_report.json",
+        "problem_110_relation_dependency_replay_payload_join_gate/workstreams/P110-W01-relation-payload-join-linter/required_field_matrix.csv",
+        "problem_113_prime_lattice_relation_retention_failure_certificate_gate/workstreams/P113-W01-retention-failure-certificate/retention_failure_certificate_report.json",
+        "problem_18_public_relation_yield_null_model/workstreams/P018-W01-public-relation-yield-null-model/public_relation_yield_null_model_results.json",
+        "problem_23_multi_relation_dependency_certificate_kernel/workstreams/P023-W01-lean-two-relation-dependency-kernel/two_relation_fixtures.json",
+        "problem_35_prime_lattice_relation_scarcity_formal_gate/workstreams/P035-W01-p003-finite-gate-adapter/adapted_p003_rows.json",
+        "problem_36_relation_matrix_rank_threshold_gate/workstreams/P036-W01-relation-rank-threshold-replay/relation_rank_threshold_report.json",
+        "problem_61_finite_list_dependency_certificate_kernel/workstreams/P061-W01-finite-list-dependency-kernel/finite_list_dependency_kernel.lean"
+      ],
+      "mapped_p248_constructors": [
+        "dependency_mask_only"
+      ],
+      "mutation_family": "dependency_mask_only",
+      "p234_verdict_counts": {
+        "deny_dependency_mask_only": 959
+      },
+      "p236_alignment": [],
+      "represented_row_count": 959
+    },
+    {
+      "accepted_dependency_endpoint_count": 0,
+      "denial_reason": "public discovery without retained payload join",
+      "endpoint_support_decision": "deny",
+      "evidence_path_count": 12,
+      "evidence_paths": [
+        "problem_110_relation_dependency_replay_payload_join_gate/workstreams/P110-W01-relation-payload-join-linter/relation_payload_join_report.json",
+        "problem_110_relation_dependency_replay_payload_join_gate/workstreams/P110-W01-relation-payload-join-linter/required_field_matrix.csv",
+        "problem_113_prime_lattice_relation_retention_failure_certificate_gate/workstreams/P113-W01-retention-failure-certificate/retention_failure_certificate_report.json",
+        "problem_18_public_relation_yield_null_model/workstreams/P018-W01-public-relation-yield-null-model/public_relation_yield_null_model_results.json",
+        "problem_23_multi_relation_dependency_certificate_kernel/workstreams/P023-W01-lean-two-relation-dependency-kernel/two_relation_fixtures.json",
+        "problem_35_prime_lattice_relation_scarcity_formal_gate/workstreams/P035-W01-p003-finite-gate-adapter/adapted_p003_rows.json",
+        "problem_36_relation_matrix_rank_threshold_gate/workstreams/P036-W01-relation-rank-threshold-replay/relation_rank_threshold_report.json",
+        "problem_61_finite_list_dependency_certificate_kernel/workstreams/P061-W01-finite-list-dependency-kernel/finite_list_dependency_kernel.lean"
+      ],
+      "mapped_p248_constructors": [
+        "public_discovery_present"
+      ],
+      "mutation_family": "public_discovery_present",
+      "p234_verdict_counts": {
+        "deny_public_discovery_only": 959
+      },
+      "p236_alignment": [],
+      "represented_row_count": 959
+    },
+    {
+      "accepted_dependency_endpoint_count": 0,
+      "denial_reason": "endpoint payload only",
+      "endpoint_support_decision": "deny",
+      "evidence_path_count": 12,
+      "evidence_paths": [
+        "problem_110_relation_dependency_replay_payload_join_gate/workstreams/P110-W01-relation-payload-join-linter/relation_payload_join_report.json",
+        "problem_110_relation_dependency_replay_payload_join_gate/workstreams/P110-W01-relation-payload-join-linter/required_field_matrix.csv",
+        "problem_113_prime_lattice_relation_retention_failure_certificate_gate/workstreams/P113-W01-retention-failure-certificate/retention_failure_certificate_report.json",
+        "problem_18_public_relation_yield_null_model/workstreams/P018-W01-public-relation-yield-null-model/public_relation_yield_null_model_results.json",
+        "problem_23_multi_relation_dependency_certificate_kernel/workstreams/P023-W01-lean-two-relation-dependency-kernel/two_relation_fixtures.json",
+        "problem_35_prime_lattice_relation_scarcity_formal_gate/workstreams/P035-W01-p003-finite-gate-adapter/adapted_p003_rows.json",
+        "problem_36_relation_matrix_rank_threshold_gate/workstreams/P036-W01-relation-rank-threshold-replay/relation_rank_threshold_report.json",
+        "problem_61_finite_list_dependency_certificate_kernel/workstreams/P061-W01-finite-list-dependency-kernel/finite_list_dependency_kernel.lean"
+      ],
+      "mapped_p248_constructors": [
+        "endpoint_payload_present"
+      ],
+      "mutation_family": "endpoint_payload_present",
+      "p234_verdict_counts": {
+        "deny_endpoint_payload_only": 959
+      },
+      "p236_alignment": [],
+      "represented_row_count": 959
+    },
+    {
+      "accepted_dependency_endpoint_count": 0,
+      "denial_reason": "unsupported dependency claim",
+      "endpoint_support_decision": "deny",
+      "evidence_path_count": 12,
+      "evidence_paths": [
+        "problem_110_relation_dependency_replay_payload_join_gate/workstreams/P110-W01-relation-payload-join-linter/relation_payload_join_report.json",
+        "problem_110_relation_dependency_replay_payload_join_gate/workstreams/P110-W01-relation-payload-join-linter/required_field_matrix.csv",
+        "problem_113_prime_lattice_relation_retention_failure_certificate_gate/workstreams/P113-W01-retention-failure-certificate/retention_failure_certificate_report.json",
+        "problem_18_public_relation_yield_null_model/workstreams/P018-W01-public-relation-yield-null-model/public_relation_yield_null_model_results.json",
+        "problem_23_multi_relation_dependency_certificate_kernel/workstreams/P023-W01-lean-two-relation-dependency-kernel/two_relation_fixtures.json",
+        "problem_35_prime_lattice_relation_scarcity_formal_gate/workstreams/P035-W01-p003-finite-gate-adapter/adapted_p003_rows.json",
+        "problem_36_relation_matrix_rank_threshold_gate/workstreams/P036-W01-relation-rank-threshold-replay/relation_rank_threshold_report.json",
+        "problem_61_finite_list_dependency_certificate_kernel/workstreams/P061-W01-finite-list-dependency-kernel/finite_list_dependency_kernel.lean"
+      ],
+      "mapped_p248_constructors": [
+        "unsupported_dependency_claim"
+      ],
+      "mutation_family": "unsupported_dependency_claim",
+      "p234_verdict_counts": {
+        "deny_unsupported_dependency_claim": 959
+      },
+      "p236_alignment": [],
+      "represented_row_count": 959
+    }
+  ],
+  "guard_counters": {
+    "denied_row_endpoint_promotions": 0,
+    "inherited_drift": 0,
+    "invented_provenance_rows": 0,
+    "malformed_mutation_rows": 0,
+    "p198_endpoint_payload_only_promotions": 0,
+    "p198_supplied_mask_promotions": 0,
+    "p236_unsupported_public_factor_promotions": 0,
+    "retained_replay_payload_acceptances": 36,
+    "silent_drops": 0,
+    "unmapped_mutation_labels": 0
+  },
+  "input_paths": {
+    "p110_report": "problem_110_relation_dependency_replay_payload_join_gate/workstreams/P110-W01-relation-payload-join-linter/relation_payload_join_report.json",
+    "p198_lean": "problem_198_dependency_public_discovery_payload_lean_bridge/workstreams/P198-W01-public-discovery-payload-lean-bridge/public_discovery_payload_bridge.lean",
+    "p198_report": "problem_198_dependency_public_discovery_payload_lean_bridge/workstreams/P198-W01-public-discovery-payload-lean-bridge/p198_public_discovery_payload_bridge_report.json",
+    "p234_report": "problem_234_relation_dependency_replay_payload_mutation_suite/workstreams/P234-W01-replay-payload-mutation-suite/p234_replay_payload_mutation_report.json",
+    "p234_table": "problem_234_relation_dependency_replay_payload_mutation_suite/workstreams/P234-W01-replay-payload-mutation-suite/p234_replay_payload_mutation_table.csv",
+    "p236_lean": "problem_236_cross_family_endpoint_schema_lean_core/workstreams/P236-W01-cross-family-endpoint-schema-lean-core/p236_endpoint_schema_core.lean",
+    "p236_report": "problem_236_cross_family_endpoint_schema_lean_core/workstreams/P236-W01-cross-family-endpoint-schema-lean-core/p236_endpoint_schema_report.json"
+  },
+  "input_sha256": {
+    "problem_110_relation_dependency_replay_payload_join_gate/workstreams/P110-W01-relation-payload-join-linter/relation_payload_join_report.json": "02f63f2d47de310c7a9577084f09e020fd6c424b320729a22b2fdef2fb9417c0",
+    "problem_198_dependency_public_discovery_payload_lean_bridge/workstreams/P198-W01-public-discovery-payload-lean-bridge/p198_public_discovery_payload_bridge_report.json": "1ae9935967c87cc8e75f301da65cc9edee8ed35801722a21991ca00ba9dfaa05",
+    "problem_198_dependency_public_discovery_payload_lean_bridge/workstreams/P198-W01-public-discovery-payload-lean-bridge/public_discovery_payload_bridge.lean": "a95903dab4c537b628ab9194660de0833ef8fd11dafb7c99ba460a4c66f4b002",
+    "problem_234_relation_dependency_replay_payload_mutation_suite/workstreams/P234-W01-replay-payload-mutation-suite/p234_replay_payload_mutation_report.json": "3a854d03ea7a6e42ea1ef6ab23f575cf024fd34e65c6f66d3ed41cb677c614a2",
+    "problem_234_relation_dependency_replay_payload_mutation_suite/workstreams/P234-W01-replay-payload-mutation-suite/p234_replay_payload_mutation_table.csv": "ef0dea1f1619c89ef42f440bc9ac3b53900d694f88b28377f2726ca7deec42d7",
+    "problem_236_cross_family_endpoint_schema_lean_core/workstreams/P236-W01-cross-family-endpoint-schema-lean-core/p236_endpoint_schema_core.lean": "235d580f84c0c854907bed9103ed1a91943a5b615ac8a73508d2b2dd49fbea08",
+    "problem_236_cross_family_endpoint_schema_lean_core/workstreams/P236-W01-cross-family-endpoint-schema-lean-core/p236_endpoint_schema_report.json": "f59c29c7d08cb0a3f2abd5c4755730da17000091a33a4417bcca0aef2df927c5"
+  },
+  "lean": {
+    "checked_files": [
+      "problem_248_relation_dependency_replay_payload_lean_guard/workstreams/P248-W01-relation-dependency-replay-payload-lean-guard/replay_payload_guard.lean"
+    ],
+    "checker_command": "lean problem_248_relation_dependency_replay_payload_lean_guard/workstreams/P248-W01-relation-dependency-replay-payload-lean-guard/replay_payload_guard.lean",
+    "escape_scan": "passed",
+    "imports": [
+      "Std"
+    ],
+    "path": "problem_248_relation_dependency_replay_payload_lean_guard/workstreams/P248-W01-relation-dependency-replay-payload-lean-guard/replay_payload_guard.lean",
+    "theorem_names": [
+      "replay_payload_guard_supported_iff",
+      "retained_endpoint_payload_supported",
+      "direct_divisibility_supported",
+      "exact_square_endpoint_supported",
+      "nontrivial_gcd_endpoint_supported",
+      "endpoint_payload_present_p236_supported",
+      "certificate_retained_supported",
+      "replay_field_missing_denied",
+      "payload_join_missing_denied",
+      "dependency_mask_only_denied",
+      "public_discovery_only_denied",
+      "endpoint_payload_only_denied",
+      "unsupported_dependency_claim_denied",
+      "malformed_or_drifted_denied",
+      "p248_constructor_vocabulary_witness_length"
+    ]
+  },
+  "mutation_family_counts": {
+    "dependency_mask_only": 959,
+    "endpoint_payload_present": 959,
+    "payload_join_missing": 959,
+    "payload_join_retained": 959,
+    "public_discovery_present": 959,
+    "replay_field_missing": 959,
+    "replay_field_retained": 959,
+    "unsupported_dependency_claim": 959
+  },
+  "p198_p236_comparison": {
+    "p198_role": "public-discovery payload bridge; one allowed public-discovery payload endpoint and endpoint-payload-only rows denied",
+    "p236_role": "cross-family endpoint constructor schema with accepted endpoint constructors and denied deletion/source/blocker/unsupported/drift constructors",
+    "p248_adds": "P234 replay-field and payload-join deletion mutation families over the retained predecessor row spine, mapped into the endpoint guard boundary"
+  },
+  "permission_counts": {
+    "p198": {
+      "allow_public_discovery_payload_endpoint": 1,
+      "deny_public_discovery_payload_endpoint": 344
+    },
+    "p234": {
+      "accept_retained_replay_payload_endpoint": 36,
+      "deny_dependency_mask_only": 959,
+      "deny_endpoint_payload_only": 959,
+      "deny_payload_join_missing": 991,
+      "deny_public_discovery_only": 959,
+      "deny_replay_field_missing": 2809,
+      "deny_unsupported_dependency_claim": 959
+    },
+    "p236_verdict_row_counts": {
+      "schema_denied": 11138,
+      "schema_supported": 1374
+    }
+  },
+  "predecessor_coverage_counts": {
+    "P110": 7,
+    "P144": 67,
+    "P165": 128,
+    "P166": 67,
+    "P184": 345,
+    "P198": 345
+  },
+  "problem_id": "problem_248",
+  "schema_version": "p248_replay_payload_guard_v1",
+  "self_test": {
+    "checks": [
+      "exact predecessor counts and statuses",
+      "closed P248/P234/P236 vocabularies",
+      "zero unmapped mutation labels",
+      "stable P234 provenance fields",
+      "zero inherited drift",
+      "zero silent drops",
+      "zero invented provenance",
+      "zero denied-row endpoint promotions",
+      "JSON report parseability",
+      "CSV summary parseability",
+      "deterministic output",
+      "Lean command availability and proof status",
+      "Lean proof text escape scan"
+    ],
+    "failures": [],
+    "status": "passed"
+  },
+  "status": "passed",
+  "verdict_counts": {
+    "accept_retained_replay_payload_endpoint": 36,
+    "deny_dependency_mask_only": 959,
+    "deny_endpoint_payload_only": 959,
+    "deny_payload_join_missing": 991,
+    "deny_public_discovery_only": 959,
+    "deny_replay_field_missing": 2809,
+    "deny_unsupported_dependency_claim": 959
+  },
+  "work_order_id": "P248-W01-relation-dependency-replay-payload-lean-guard"
+}

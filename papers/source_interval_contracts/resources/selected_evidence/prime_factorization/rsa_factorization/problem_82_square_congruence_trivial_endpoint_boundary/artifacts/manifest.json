@@ -1,0 +1,179 @@
+{
+  "artifacts": [
+    {
+      "commands": [
+        "lean problem_82_square_congruence_trivial_endpoint_boundary/workstreams/P082-W01-square-congruence-endpoint-classifier/square_endpoint_classifier.lean"
+      ],
+      "description": "Standalone Lean endpoint classifier separating gcd=1, gcd=N, and nontrivial gcd endpoints for supplied square congruences.",
+      "parameters": {
+        "fixtures_checked": [
+          "P073/P036/P014 32-0",
+          "P073/P036/P018 32:0:uniform_residue_blake2b"
+        ],
+        "minus_branch_subtraction": "Lean Nat.sub"
+      },
+      "path": "problem_82_square_congruence_trivial_endpoint_boundary/workstreams/P082-W01-square-congruence-endpoint-classifier/square_endpoint_classifier.lean",
+      "sha256": "5e8201683c9c78e7d10a4533353665e4a67b4f705d988a57cc2c819a40bc4f5a",
+      "source_paths": [
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W01-factor-certificate-kernel/factor_certificate_kernel.lean",
+        "problem_61_finite_list_dependency_certificate_kernel/workstreams/P061-W01-finite-list-dependency-kernel/finite_list_dependency_kernel.lean"
+      ],
+      "type": "lean"
+    },
+    {
+      "commands": [
+        "python3 problem_82_square_congruence_trivial_endpoint_boundary/workstreams/P082-W01-square-congruence-endpoint-classifier/square_endpoint_replay.py --self-test"
+      ],
+      "description": "CPU-local replay script for the two required endpoint-classification fixtures.",
+      "parameters": {
+        "fixture_mode": "embedded compact explicit table",
+        "minus_branch_subtraction": "Nat.sub/max(x-y,0)",
+        "row_ids": [
+          "32-0",
+          "32:0:uniform_residue_blake2b"
+        ]
+      },
+      "path": "problem_82_square_congruence_trivial_endpoint_boundary/workstreams/P082-W01-square-congruence-endpoint-classifier/square_endpoint_replay.py",
+      "sha256": "ab85e34cfc178676572fd1bdf30e50eb26971cea2d52b8967cddfa3cb6b47bc3",
+      "source_paths": [
+        "problem_73_dependency_mask_minimality_gate/workstreams/P073-W01-supplied-mask-minimality-gate/supplied_mask_minimality_report.json"
+      ],
+      "type": "script"
+    },
+    {
+      "commands": [
+        "python3 problem_82_square_congruence_trivial_endpoint_boundary/workstreams/P082-W01-square-congruence-endpoint-classifier/square_endpoint_replay.py --self-test",
+        "python3 -m json.tool problem_82_square_congruence_trivial_endpoint_boundary/workstreams/P082-W01-square-congruence-endpoint-classifier/square_endpoint_replay_report.json >/dev/null"
+      ],
+      "description": "Machine-readable replay report with zero expected-vs-observed mismatches for one nontrivial fixture and one gcd-trivial fixture.",
+      "parameters": {
+        "expected_vs_observed_mismatch_count": 0,
+        "rows_checked": 2,
+        "zero_mismatches": true
+      },
+      "path": "problem_82_square_congruence_trivial_endpoint_boundary/workstreams/P082-W01-square-congruence-endpoint-classifier/square_endpoint_replay_report.json",
+      "sha256": "bb20d7db31d711c35064edcac139ea0e04e7a49569ef37d59d52e169c809ffb9",
+      "source_paths": [
+        "problem_73_dependency_mask_minimality_gate/workstreams/P073-W01-supplied-mask-minimality-gate/supplied_mask_minimality_report.json"
+      ],
+      "type": "report"
+    },
+    {
+      "commands": [
+        "lean problem_82_square_congruence_trivial_endpoint_boundary/workstreams/P082-W01-square-congruence-endpoint-classifier/square_endpoint_classifier.lean",
+        "rg -n \"s[o]rry|adm[i]t|ax[i]om|uns[a]fe\" problem_82_square_congruence_trivial_endpoint_boundary/workstreams/P082-W01-square-congruence-endpoint-classifier",
+        "python3 problem_82_square_congruence_trivial_endpoint_boundary/workstreams/P082-W01-square-congruence-endpoint-classifier/square_endpoint_replay.py --self-test",
+        "python3 -m json.tool problem_82_square_congruence_trivial_endpoint_boundary/workstreams/P082-W01-square-congruence-endpoint-classifier/square_endpoint_replay_report.json >/dev/null"
+      ],
+      "description": "Worker result note with commands, pass/fail status, row ids, endpoint classes, checked theorem names, claim boundaries, and recommendation.",
+      "parameters": {
+        "recommendation": "continue",
+        "work_order_id": "P082-W01-square-congruence-endpoint-classifier"
+      },
+      "path": "problem_82_square_congruence_trivial_endpoint_boundary/workstreams/P082-W01-square-congruence-endpoint-classifier/RESULT.md",
+      "sha256": "4b51e290a9e5bb5ba9e0f9212818ef6da17b0155e576bd73c64c5e081f6426b2",
+      "source_paths": [
+        "problem_82_square_congruence_trivial_endpoint_boundary/work_orders/P082-W01-square-congruence-endpoint-classifier.yaml"
+      ],
+      "type": "result_note"
+    },
+    {
+      "commands": [
+        "python3 problem_82_square_congruence_trivial_endpoint_boundary/workstreams/P082-W02-endpoint-boundary-appendix-package/verify_appendix_table.py",
+        "rg -n \"s[o]rry|adm[i]t|ax[i]om|uns[a]fe\" problem_82_square_congruence_trivial_endpoint_boundary/workstreams/P082-W02-endpoint-boundary-appendix-package"
+      ],
+      "description": "Paper-facing appendix boundary note packaging W01 checked theorem names and two replay rows without broader retained-row claims.",
+      "parameters": {
+        "row_ids": [
+          "32-0",
+          "32:0:uniform_residue_blake2b"
+        ],
+        "rows_checked": 2,
+        "zero_mismatches": true
+      },
+      "path": "problem_82_square_congruence_trivial_endpoint_boundary/workstreams/P082-W02-endpoint-boundary-appendix-package/appendix_endpoint_boundary_note.md",
+      "sha256": "f3ff6664bc84d1479b766366b31f63f620f1e1a89f020493a019227682488261",
+      "source_paths": [
+        "problem_82_square_congruence_trivial_endpoint_boundary/CLAIMS.yaml",
+        "problem_82_square_congruence_trivial_endpoint_boundary/workstreams/P082-W01-square-congruence-endpoint-classifier/RESULT.md",
+        "problem_82_square_congruence_trivial_endpoint_boundary/workstreams/P082-W01-square-congruence-endpoint-classifier/square_endpoint_replay_report.json"
+      ],
+      "type": "appendix_note"
+    },
+    {
+      "commands": [
+        "python3 -m json.tool problem_82_square_congruence_trivial_endpoint_boundary/workstreams/P082-W02-endpoint-boundary-appendix-package/appendix_boundary_table.json >/dev/null",
+        "python3 problem_82_square_congruence_trivial_endpoint_boundary/workstreams/P082-W02-endpoint-boundary-appendix-package/verify_appendix_table.py"
+      ],
+      "description": "Machine-readable W02 appendix table verified against the W01 replay report.",
+      "parameters": {
+        "expected_vs_observed_mismatch_count": 0,
+        "rows_checked": 2,
+        "zero_mismatches": true
+      },
+      "path": "problem_82_square_congruence_trivial_endpoint_boundary/workstreams/P082-W02-endpoint-boundary-appendix-package/appendix_boundary_table.json",
+      "sha256": "c8dceadacccb35ad55898bcf20b88c7d3feba397944ca75ad5ccfdc2a5b28af8",
+      "source_paths": [
+        "problem_82_square_congruence_trivial_endpoint_boundary/workstreams/P082-W01-square-congruence-endpoint-classifier/square_endpoint_replay_report.json"
+      ],
+      "type": "table_json"
+    },
+    {
+      "commands": [
+        "python3 problem_82_square_congruence_trivial_endpoint_boundary/workstreams/P082-W02-endpoint-boundary-appendix-package/verify_appendix_table.py"
+      ],
+      "description": "CPU-local verifier for matching the W02 appendix table to the W01 replay report.",
+      "parameters": {
+        "source_report": "square_endpoint_replay_report.json",
+        "table": "appendix_boundary_table.json"
+      },
+      "path": "problem_82_square_congruence_trivial_endpoint_boundary/workstreams/P082-W02-endpoint-boundary-appendix-package/verify_appendix_table.py",
+      "sha256": "d26bc6d8484309ebd1e8657d837e89eecf8277a605ff9d50ff9a6918cec4d627",
+      "source_paths": [
+        "problem_82_square_congruence_trivial_endpoint_boundary/workstreams/P082-W01-square-congruence-endpoint-classifier/square_endpoint_replay_report.json",
+        "problem_82_square_congruence_trivial_endpoint_boundary/workstreams/P082-W02-endpoint-boundary-appendix-package/appendix_boundary_table.json"
+      ],
+      "type": "verifier"
+    },
+    {
+      "commands": [
+        "rg -n \"s[o]rry|adm[i]t|ax[i]om|uns[a]fe\" problem_82_square_congruence_trivial_endpoint_boundary/workstreams/P082-W02-endpoint-boundary-appendix-package"
+      ],
+      "description": "W02 decision note explaining why no additional Lean bridge was opened beyond W01's checked classifier.",
+      "parameters": {
+        "new_w02_theorem_names": [],
+        "reason": "W02 is paper packaging; a new Lean file would duplicate W01 or promote no distinct theorem."
+      },
+      "path": "problem_82_square_congruence_trivial_endpoint_boundary/workstreams/P082-W02-endpoint-boundary-appendix-package/LEAN_BRIDGE_BLOCKER.md",
+      "sha256": "0e8f4b0d2797dfc269b67f805821ebaf120385e2333e9b8cbb628c3d807233b8",
+      "source_paths": [
+        "problem_82_square_congruence_trivial_endpoint_boundary/workstreams/P082-W01-square-congruence-endpoint-classifier/square_endpoint_classifier.lean",
+        "problem_82_square_congruence_trivial_endpoint_boundary/workstreams/P082-W01-square-congruence-endpoint-classifier/RESULT.md"
+      ],
+      "type": "lean_bridge_decision"
+    },
+    {
+      "commands": [
+        "python3 -m json.tool problem_82_square_congruence_trivial_endpoint_boundary/workstreams/P082-W01-square-congruence-endpoint-classifier/square_endpoint_replay_report.json >/dev/null",
+        "python3 -m json.tool problem_82_square_congruence_trivial_endpoint_boundary/workstreams/P082-W02-endpoint-boundary-appendix-package/appendix_boundary_table.json >/dev/null",
+        "python3 problem_82_square_congruence_trivial_endpoint_boundary/workstreams/P082-W02-endpoint-boundary-appendix-package/verify_appendix_table.py",
+        "rg -n \"s[o]rry|adm[i]t|ax[i]om|uns[a]fe\" problem_82_square_congruence_trivial_endpoint_boundary/workstreams/P082-W02-endpoint-boundary-appendix-package",
+        "python3 -m json.tool problem_82_square_congruence_trivial_endpoint_boundary/artifacts/manifest.json >/dev/null"
+      ],
+      "description": "Worker result note for the W02 appendix-boundary package.",
+      "parameters": {
+        "recommendation": "close",
+        "work_order_id": "P082-W02-endpoint-boundary-appendix-package"
+      },
+      "path": "problem_82_square_congruence_trivial_endpoint_boundary/workstreams/P082-W02-endpoint-boundary-appendix-package/RESULT.md",
+      "sha256": "dc7cf97e028791028df64d11974dbcdc6e7fb5692e99756a40864dcf8b1b7f49",
+      "source_paths": [
+        "problem_82_square_congruence_trivial_endpoint_boundary/work_orders/P082-W02-endpoint-boundary-appendix-package.yaml"
+      ],
+      "type": "result_note"
+    }
+  ],
+  "created_at": "2026-05-22T11:16:18Z",
+  "problem": "problem_82",
+  "updated_at": "2026-05-22T11:30:39Z"
+}

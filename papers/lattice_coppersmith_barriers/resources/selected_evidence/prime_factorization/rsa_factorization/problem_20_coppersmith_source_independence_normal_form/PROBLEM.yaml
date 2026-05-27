@@ -1,0 +1,48 @@
+problem:
+  id: problem_20
+  title: "Coppersmith Source-Independence Normal Form"
+  slug: coppersmith_source_independence_normal_form
+  created_at: 2026-05-21T23:15:19Z
+  source_candidate: "candidate_coppersmith_source_independence_normal_form_20260521T223521Z"
+  contribution_route: "barrier_result"
+  source_type: "self_originated"
+  summary: |-
+    Build a source-independence normal-form gate for RSA Coppersmith polynomial systems before expensive lattice or shift-synthesis work.
+  domain: "cryptanalysis"
+  field: "cryptanalysis"
+  progress_mode: "empirical_demo"
+  success_metric: |-
+    A reproducible JSON report classifies at least 20 polynomial templates from P001/P005/P010-style systems with zero mismatches against documented claim boundaries, and emits rewrite witnesses for every rejected no-leak system.
+  baseline: |-
+    P001 found that many public-N Coppersmith rewrites lacked an independent small-root source, while current leakage tracks distinguish real side information from factor-equivalent precision. The baseline is P001's no-leak rewrite barrier and monomial/shift accounting.
+  selection_score: "8"
+  selection_rationale: |-
+    Novelty/importance/tractability: consolidates P001/P005/P010 blockers into a falsifiable classifier and gives future Coppersmith claims a concrete source gate.
+  first_artifact: |-
+    Create a normal-form classifier for candidate RSA small-root systems using variables p, q, s=p+q, g=q-p, and supplied leak symbols, reporting whether each equation adds information beyond pq=N under declared leak assumptions.
+  claim_boundary: |-
+    Claims are limited to normal-form classification of proposed RSA polynomial systems as public-product rewrites, explicit-leak systems, or genuinely independent small-root inputs. No lattice success or RSA break is claimed.
+  stop_condition: |-
+    Stop if the classifier cannot distinguish P001 no-leak rewrites from explicit-leak systems, or if all useful classifications require manual judgment instead of a reproducible normal form.
+  paper_potential: |-
+    A methods note for RSA Coppersmith experiments: source-independence normal forms before lattice work, with examples from closed leakage and rewrite barriers.
+  next_thread_to_tug: |-
+    If a system survives the independence classifier, hand its monomial support to a Coppersmith accounting worker; otherwise record the rewrite-equivalence witness as a barrier.
+  right_problem_rationale: |-
+    It is RSA-specific barrier infrastructure tied to closed Coppersmith failures and can produce immediate local artifacts without forbidden compute.
+  deprecation_check: |-
+    This is not routine Coppersmith tuning: it is a precise source-independence barrier that decides whether a polynomial system has any independent RSA side information before shift synthesis.
+  source_motivation: |-
+    Closed Coppersmith and leakage tracks repeatedly show that public-product rewrites masquerade as small-root systems unless an independent source is named. A normal-form gate makes that barrier explicit.
+  data_and_compute_plan: |-
+    CPU-local symbolic normalization over small integer polynomial templates, exact monomial support accounting, and Lean-checkable examples for rewrite equivalence on natural-number factor variables. No lattice reduction unless the source gate passes.
+  source_paths_or_urls:
+    - problem_1_coppersmith_shift_synthesis/STATUS.md
+    - problem_1_coppersmith_shift_synthesis/artifacts/coppersmith_system_summary.md
+    - problem_5_interval_leakage_coppersmith_bridge/STATUS.md
+    - problem_10_symmetric_leakage_thresholds/STATUS.md
+    - RESEARCH_FRONTIER_2026-05-21.md
+
+status:
+  lifecycle: closed
+  manager_review_required: false

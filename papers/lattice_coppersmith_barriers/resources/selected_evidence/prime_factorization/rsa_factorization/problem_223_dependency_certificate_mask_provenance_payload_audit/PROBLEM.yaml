@@ -1,0 +1,80 @@
+problem:
+  id: problem_223
+  title: "Dependency Certificate Mask Provenance Payload Audit"
+  slug: dependency_certificate_mask_provenance_payload_audit
+  created_at: 2026-05-23T05:58:48Z
+  source_candidate: "candidate_dependency_certificate_mask_provenance_payload_audit_20260523T051939Z"
+  contribution_route: "unpublished_formalization"
+  source_type: "self_originated"
+  summary: |-
+    Audit dependency masks, public-discovery provenance, and endpoint payload requirements for relation-derived certificates.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "lean_proof"
+  success_metric: |-
+    Replay the P198 bridge and cited P144/P165/P166/P184 summaries with zero inherited drift and zero silent drops; Lean must allow public-discovery payload endpoints only when both public_discovery_provenance and endpoint_payload_present are retained, while mask-only and aggregate-only rows remain denied.
+  baseline: |-
+    P144 dependency endpoint permission, P165 public-discovery bridge, P166 dependency-mask minimality kernel, P184 endpoint-payload kernel, and P198 public-discovery payload bridge.
+  selection_score: "8"
+  selection_rationale: |-
+    Dependency certificates are close to positive RSA claims. This candidate sharpens the provenance and payload split without doing new relation search.
+  first_artifact: |-
+    Build a Lean audit with constructors for supplied_dependency_mask, replayable_dependency, discovered_dependency, public_discovery_provenance, endpoint_payload_present, aggregate_only_dependency, mask_only_denied, and unsupported_dependency_endpoint.
+  claim_boundary: |-
+    Finite retained relation-dependency, dependency-mask, public-discovery, replay-field, endpoint-payload, and certificate rows only; no relation generation, dependency search, new linear algebra, lattice/GNFS handoff, GPU or remote compute, paid API, private credential, bounty, leaderboard, or practical RSA break.
+  stop_condition: |-
+    Stop if P198 already contains the mask-only/provenance-only denial theorem, if row labels cannot be joined exactly, or if useful progress requires generating new relations or dependencies.
+  paper_potential: |-
+    Section potential: a dependency-certificate provenance/payload audit. A non-specialist abstract can say a relation dependency may verify a factor relation, but public discovery and endpoint payload are separate obligations; mask-only or aggregate dependency summaries are not public factorization evidence.
+  next_thread_to_tug: |-
+    Use P198 as the accepted/denied row spine, then expose P144/P165/P166/P184 constructors as separate obligations.
+  right_problem_rationale: |-
+    Fits exact-certificate verifier-boundary work with a Lean-checkable first artifact.
+  deprecation_check: |-
+    Deprecate before promotion if P198 already proves the mask/provenance/payload theorem with the requested denials.
+  source_motivation: |-
+    P144 checked dependency endpoint permission, P165 separated public-discovery provenance, P166 minimized dependency-mask endpoint permission, P184 checked endpoint payload requirements, and P198 bridged public discovery with payload. A targeted audit can isolate mask-only and public-discovery-only denials.
+  data_and_compute_plan: |-
+    CPU-local JSON replay plus Std-only Lean bridge; no relation generation, matrix solving, GPUs, paid APIs, private credentials, bounties, leaderboards, remote accelerators, or GNFS tuning.
+  source_paths_or_urls:
+    - problem_144_dependency_endpoint_permission_lean_bridge/workstreams/P144-W01-dependency-endpoint-permission-lean-bridge/dependency_endpoint_permission_bridge.lean
+    - problem_165_relation_dependency_public_discovery_bridge/workstreams/P165-W01-public-discovery-relation-dependency-bridge/public_discovery_permission_bridge.lean
+    - problem_166_dependency_mask_replay_endpoint_minimality_kernel/workstreams/P166-W01-dependency-mask-replay-endpoint-kernel/dependency_mask_replay_endpoint_kernel.lean
+    - problem_184_dependency_certificate_endpoint_payload_kernel/workstreams/P184-W01-endpoint-payload-kernel/endpoint_payload_kernel_bridge.lean
+    - problem_198_dependency_public_discovery_payload_lean_bridge/workstreams/P198-W01-public-discovery-payload-lean-bridge/p198_public_discovery_payload_bridge_report.json
+    - problem_198_dependency_public_discovery_payload_lean_bridge/workstreams/P198-W01-public-discovery-payload-lean-bridge/public_discovery_payload_bridge.lean
+  publication_triage:
+    schema_version: publication_triage_v1
+    source: manager_deprecation
+    abstract: |-
+      This proposed dependency-certificate mask/provenance/payload audit was checked against the existing P198 public-discovery payload bridge before any new worker was launched. P198 already replays the retained P165/P166/P184 rows with zero inherited drift, zero silent drops, and zero invented provenance rows, and its Lean theorem requires endpoint payload, public-discovery provenance, retained dependency/replay evidence, exact join provenance, predecessor endpoint permission, accepted nontrivial endpoint status, and drift-free status for any allowed public-discovery payload endpoint. Supplied masks, aggregate-only rows, endpoint-payload-only rows, replayable-but-not-public controls, unsupported endpoints, drifted rows, and missing-public-provenance rows have zero promotions. P223 therefore adds no new RSA-factorization workstream and is deprecated as superseded by P198.
+    what_happened: "Manager review found that P198 already covers the requested mask/provenance/payload audit and denials, so no duplicate P223 work order was opened."
+    why_it_matters: |-
+      The audit question is relevant to RSA certificate hygiene because it prevents dependency masks or aggregate summaries from being mistaken for public factorization evidence. The useful publication material should cite P198, not a duplicate P223 route.
+    stopped_because: "Superseded before first work order: P198 already proves the requested finite permission boundary and records the necessary guard counters."
+    stop_category: superseded
+    stop_label: "superseded by P198"
+    recommendation: archive_only
+    recommendation_label: "Archive; cite P198 instead"
+    meta_review_score_100: 82
+    novelty_usefulness_score_100: 20
+    progress_score_100: 100
+    confidence_score_100: 92
+    evidence_kind: formal_verification
+    evidence_label: "Superseded by checked P198 replay and Lean bridge"
+    started_at: "2026-05-23T05:58:48Z"
+    stopped_at: "2026-05-23T05:59:57Z"
+    superseded_by: problem_198
+    decision_basis_paths:
+      - problem_198_dependency_public_discovery_payload_lean_bridge/CLAIMS.yaml
+      - problem_198_dependency_public_discovery_payload_lean_bridge/manager_reviews/20260523T044443Z_manager_closure.md
+      - problem_198_dependency_public_discovery_payload_lean_bridge/workstreams/P198-W01-public-discovery-payload-lean-bridge/p198_public_discovery_payload_bridge_report.json
+      - problem_198_dependency_public_discovery_payload_lean_bridge/workstreams/P198-W01-public-discovery-payload-lean-bridge/public_discovery_payload_bridge.lean
+
+status:
+  lifecycle: deprecated
+  manager_review_required: false
+  deprecated_at: 2026-05-23T05:59:57Z
+  deprecated_by: problem_223_manager
+  superseded_by: problem_198
+  decision_basis: "P198 already satisfies the requested P223 stop-condition check: public-discovery payload permission requires endpoint payload and public-discovery provenance, with mask-only and aggregate-only controls denied."

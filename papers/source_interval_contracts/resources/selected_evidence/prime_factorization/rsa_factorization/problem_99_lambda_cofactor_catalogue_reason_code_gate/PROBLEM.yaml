@@ -1,0 +1,111 @@
+problem:
+  id: problem_99
+  title: "Lambda-Cofactor Catalogue Reason-Code Gate"
+  slug: lambda_cofactor_catalogue_reason_code_gate
+  created_at: 2026-05-22T21:03:27Z
+  source_candidate: "candidate_lambda_cofactor_catalogue_reason_code_gate_20260522T134034Z"
+  contribution_route: "barrier_result"
+  source_type: "self_originated"
+  summary: |-
+    Normalize bare-lambda and lambda-with-cofactor rows into explicit accept/reject reason codes.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "empirical_demo"
+  success_metric: |-
+    Cover all 600 generated P045 rows plus P030/P074/P088 controls with zero replay mismatches, and prove or precisely block one Lean predicate that accepted rows require explicit phi or explicit lambda plus cofactor consistency.
+  baseline: |-
+    P030 supplied phi/lambda certificate boundary, P045 bare-lambda cofactor ambiguity catalogue, P074 finite cofactor divisor-set gate, and P088 dual-source consistency gate.
+  selection_score: "8"
+  selection_rationale: |-
+    Novelty: unifies accepted supplied certificates and rejected bare-lambda controls under one finite reason-code normal form. Importance: lambda-based proposals can overclaim when the cofactor or phi consistency field is implicit. Tractability: P045 already supplies the row catalogue and the first artifact is deterministic JSON replay.
+  first_artifact: |-
+    Run a CPU-local classifier over P030, P045, P074, and P088 rows that emits accepted, missing_cofactor, phi_lambda_mismatch, nonsquare_discriminant, factor_side_condition_failure, and exact-D accepted reason codes.
+  claim_boundary: |-
+    Claims are limited to explicitly supplied phi/lambda/cofactor certificate rows and finite toy semiprime catalogues. No bare-lambda factoring method, side-channel acquisition, private-key recovery, public-N leakage, or practical RSA break is claimed.
+  stop_condition: |-
+    Stop if P045 rows lack enough reason-code metadata to classify without recomputation, if all useful rows are already fully covered by P088's six-row check, or if the output is only a manuscript table without a verifier.
+  paper_potential: |-
+    Short note potential: Normalize bare-lambda and lambda-with-cofactor rows into explicit accept/reject reason codes. The triage abstract can state that lambda-based certificates need explicit cofactor or phi consistency fields, otherwise they remain ambiguity catalogues rather than factor-recovery evidence.
+  next_thread_to_tug: |-
+    Join P045's catalogue to P030/P074/P088 controls and emit a fail-closed reason-code table for supplied lambda/cofactor certificates.
+  right_problem_rationale: |-
+    Fits the frontier as a precise factorization-barrier candidate around supplied totient/Carmichael certificate mechanisms.
+  deprecation_check: |-
+    Deprecate before promotion if an active or closed problem already covers this exact gate, if the first artifact cannot remain CPU-local or Lean-checkable, or if the claim would require bounties, leaderboards, routine GNFS tuning, GPU/remote acceleration, paid APIs, private credentials, or a practical RSA-break assertion beyond the stated boundary.
+  source_motivation: |-
+    P030 accepts supplied lambda only with an explicit cofactor, P045 records 600 generated bare-lambda/cofactor candidate rows, P074 formalizes a small divisor-set boundary, and P088 adds a six-row dual-source consistency check. A full reason-code gate would make the negative catalogue reusable rather than relying on scattered prose.
+  data_and_compute_plan: |-
+    CPU-local catalogue classifier plus optional Lean finite predicate skeleton; no remote compute, GPU, paid APIs, private credentials, Coppersmith/lattice/GNFS work, or broader key-recovery workflow.
+  source_paths_or_urls:
+    - problem_30_totient_carmichael_leak_certificate_boundary/workstreams/P030-W01-phi-lambda-bridge-certificate/results.json
+    - problem_45_bare_lambda_cofactor_ambiguity_gate/workstreams/P045-W01-bare-lambda-cofactor-catalogue/catalogue.json
+    - problem_74_lambda_cofactor_divisor_set_formal_gate/workstreams/P074-W01-lambda-cofactor-divisor-set-formal-gate/replay_report.json
+    - problem_88_phi_lambda_dual_source_consistency_gate/STATUS.md
+    - problem_30_totient_carmichael_leak_certificate_boundary/workstreams/P030-W01-phi-lambda-bridge-certificate/PhiLambdaBridge.lean
+  publication_triage:
+    schema_version: publication_triage_v1
+    source: manager_closure_20260522T211346Z
+    abstract: |-
+      Problem 99 produced a finite fail-closed reason-code gate for supplied
+      phi/lambda/cofactor certificate rows. The W01 replay classifies all 604
+      P045 rows, including all 600 generated lambda/cofactor catalogue rows and
+      four P030 replay rows, and maps 12 P030/P074/P088 controls with zero
+      baseline mismatches and zero source-field blockers. Accepted rows require
+      explicit supplied phi or supplied lambda plus cofactor consistency and
+      exact-D factor checks; bare-lambda and inconsistent rows remain rejection
+      or ambiguity evidence, not a factoring method.
+    what_happened: |-
+      P099-W01 built the planned CPU-local classifier, compact JSON report,
+      schema note, manifest, and standalone Lean finite predicate. Manager
+      verification reran the classifier self-test, Lean check, placeholder scan,
+      JSON validation, and publication-triage schema validation.
+    why_it_matters: |-
+      Lambda-based certificate proposals can overclaim if the cofactor or phi
+      consistency field is implicit. This artifact makes the boundary
+      auditable across the broader P045 catalogue rather than only the P088
+      six-row slice: exact-D acceptance is tied to explicit supplied fields,
+      while missing cofactor, phi/lambda/cofactor mismatch, non-square
+      discriminant, and factor side-condition failures fail closed.
+    stopped_because: |-
+      The stated success metric is met. W01 covers all 600 generated P045 rows,
+      all four P045/P030 replay rows, and 12 mapped P030/P074/P088 controls,
+      with zero replay mismatches and zero source-field blockers. The Lean
+      finite predicate checks representative accepted and rejected reason-code
+      cases by decide. No new solver work order is justified inside P099
+      without widening into manuscript packaging or a different theorem target.
+    stop_category: goal_achieved
+    stop_label: "finite reason-code gate complete"
+    recommendation: appendix_or_footnote
+    recommendation_label: "Use as appendix/footnote supplied-certificate boundary"
+    meta_review_score_100: 72
+    novelty_usefulness_score_100: 70
+    progress_score_100: 100
+    confidence_score_100: 91
+    evidence_kind: mixed_evidence
+    evidence_label: "deterministic CPU replay over 604 P045 rows plus 12 controls, with a Lean finite predicate"
+    started_at: "2026-05-22T21:03:27Z"
+    stopped_at: "2026-05-22T21:13:46Z"
+    evidence_paths:
+      - problem_99_lambda_cofactor_catalogue_reason_code_gate/workstreams/P099-W01-lambda-cofactor-reason-code-catalogue/p099_reason_code_catalogue.py
+      - problem_99_lambda_cofactor_catalogue_reason_code_gate/workstreams/P099-W01-lambda-cofactor-reason-code-catalogue/reason_code_report.json
+      - problem_99_lambda_cofactor_catalogue_reason_code_gate/workstreams/P099-W01-lambda-cofactor-reason-code-catalogue/P099ReasonCodeGate.lean
+      - problem_99_lambda_cofactor_catalogue_reason_code_gate/workstreams/P099-W01-lambda-cofactor-reason-code-catalogue/RESULT.md
+      - problem_99_lambda_cofactor_catalogue_reason_code_gate/artifacts/manifest.json
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: "2026-05-22T21:13:46Z"
+  closed_by: problem_99_manager
+  close_reason: "success metric met; finite lambda/cofactor reason-code gate recorded"
+  close_decision_basis: |-
+    P099-W01 met the problem success metric by classifying all 604 P045 rows,
+    including all 600 generated candidate rows and four P030 replay rows, and
+    mapping 12 P030/P074/P088 controls. The report records zero baseline
+    mismatches, zero P045 original reason-code mismatches, zero mapped-control
+    mismatches, and zero source-field blockers. The standalone Lean predicate
+    checks representative supplied-phi acceptance, lambda/cofactor acceptance,
+    missing-cofactor rejection, phi/lambda/cofactor mismatch rejection,
+    non-square-discriminant rejection, and factor-side-condition rejection by
+    decide. The remaining work is publication packaging, not a distinct narrow
+    solver task inside P099.

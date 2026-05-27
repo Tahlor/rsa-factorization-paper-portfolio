@@ -1,0 +1,246 @@
+{
+  "claim_boundary": "Finite CPU-local replay over named toy rows only. Accepted rows require explicit phi, lambda, and cofactor consistency plus exact-D recovery checks. Missing cofactor rows support only the bare-lambda ambiguity boundary, not recovery.",
+  "input_sha256": {
+    "p030_fixtures": "24a842480f71046a53e7a013955bc998108331a7325e13bacd22be2b8723bbd1",
+    "p030_results": "304bc8e5e39d611eba88daadc4ef09f41768b0be9688442433432b9d8b20b5a3",
+    "p045_catalogue": "d98c8e38430357612902452e8fd6e599de2b49a9e1e7949cb8149ab6cfad869f",
+    "p074_report": "288fe7f3429107020de53c58f98116c17a19064f13e34b7ebab55737785401da"
+  },
+  "inputs": {
+    "p030_fixtures": "problem_30_totient_carmichael_leak_certificate_boundary/workstreams/P030-W01-phi-lambda-bridge-certificate/fixtures.json",
+    "p030_results": "problem_30_totient_carmichael_leak_certificate_boundary/workstreams/P030-W01-phi-lambda-bridge-certificate/results.json",
+    "p045_catalogue": "problem_45_bare_lambda_cofactor_ambiguity_gate/workstreams/P045-W01-bare-lambda-cofactor-catalogue/catalogue.json",
+    "p074_report": "problem_74_lambda_cofactor_divisor_set_formal_gate/workstreams/P074-W01-lambda-cofactor-divisor-set-formal-gate/replay_report.json"
+  },
+  "predicate_order": [
+    "reject_missing_cofactor",
+    "reject_phi_lambda_cofactor_mismatch",
+    "reject_discriminant_not_square",
+    "reject_factor_side_condition_mismatch",
+    "accepted_dual_source_consistent"
+  ],
+  "rows": [
+    {
+      "accepted": true,
+      "baseline_accepted": true,
+      "baseline_reason": "accepted",
+      "checks": {
+        "discriminant_definition": true,
+        "factor_side_condition_check": true,
+        "half_check": true,
+        "has_cofactor": true,
+        "has_lambda": true,
+        "has_phi": true,
+        "missing_source_boundary": false,
+        "parity_check": true,
+        "phi_lambda_cofactor": true,
+        "product_check": true,
+        "square_check": true,
+        "sum_definition": true
+      },
+      "claim_limit": "Accepted only as a finite explicitly supplied phi/lambda/cofactor toy certificate row.",
+      "computed": {
+        "D": 64,
+        "g": 8,
+        "phi_from_lambda": 48,
+        "recovered": {
+          "p": 5,
+          "q": 13
+        },
+        "s": 18
+      },
+      "expected_reason": "accepted_dual_source_consistent",
+      "reason_code": "accepted_dual_source_consistent",
+      "row_id": "p030_valid_lambda_cofactor_65",
+      "source": "P030",
+      "source_profile": "fixture_lambda_with_cofactor",
+      "source_row_id": "valid_lambda_cofactor_65"
+    },
+    {
+      "accepted": true,
+      "baseline_accepted": true,
+      "baseline_reason": "accepted",
+      "checks": {
+        "discriminant_definition": true,
+        "factor_side_condition_check": true,
+        "half_check": true,
+        "has_cofactor": true,
+        "has_lambda": true,
+        "has_phi": true,
+        "missing_source_boundary": false,
+        "parity_check": true,
+        "phi_lambda_cofactor": true,
+        "product_check": true,
+        "square_check": true,
+        "sum_definition": true
+      },
+      "claim_limit": "Accepted only as a finite explicitly supplied phi/lambda/cofactor toy certificate row.",
+      "computed": {
+        "D": 64,
+        "g": 8,
+        "phi_from_lambda": 48,
+        "recovered": {
+          "p": 5,
+          "q": 13
+        },
+        "s": 18
+      },
+      "expected_reason": "accepted_dual_source_consistent",
+      "reason_code": "accepted_dual_source_consistent",
+      "row_id": "p074_p030_replay_valid_lambda_cofactor_65",
+      "source": "P074",
+      "source_profile": "replay_lambda_cofactor_candidate",
+      "source_row_id": "p030_replay_valid_lambda_cofactor_65"
+    },
+    {
+      "accepted": false,
+      "baseline_accepted": false,
+      "baseline_reason": "discriminant_not_square",
+      "checks": {
+        "discriminant_definition": true,
+        "factor_side_condition_check": null,
+        "half_check": null,
+        "has_cofactor": true,
+        "has_lambda": true,
+        "has_phi": true,
+        "missing_source_boundary": false,
+        "parity_check": null,
+        "phi_lambda_cofactor": true,
+        "product_check": null,
+        "square_check": false,
+        "sum_definition": true
+      },
+      "claim_limit": "Rejected before factor promotion because exact-D discriminant checks fail.",
+      "computed": {
+        "D": 84,
+        "g": 9,
+        "phi_from_lambda": 4,
+        "s": 12
+      },
+      "expected_reason": "reject_discriminant_not_square",
+      "reason_code": "reject_discriminant_not_square",
+      "row_id": "p074_generated_001_small_divisor_candidate",
+      "source": "P074",
+      "source_profile": "candidate_phi_small_divisor",
+      "source_row_id": "generated_001_small_divisor_candidate"
+    },
+    {
+      "accepted": false,
+      "baseline_accepted": false,
+      "baseline_reason": "factor_side_condition_mismatch",
+      "checks": {
+        "discriminant_definition": true,
+        "factor_side_condition_check": false,
+        "half_check": true,
+        "has_cofactor": true,
+        "has_lambda": true,
+        "has_phi": true,
+        "missing_source_boundary": false,
+        "parity_check": true,
+        "phi_lambda_cofactor": true,
+        "product_check": true,
+        "square_check": true,
+        "sum_definition": true
+      },
+      "claim_limit": "Rejected because exact-D factors do not satisfy the supplied factor side condition or product check.",
+      "computed": {
+        "D": 4,
+        "g": 2,
+        "phi_from_lambda": 8,
+        "recovered": {
+          "p": 3,
+          "q": 5
+        },
+        "s": 8
+      },
+      "expected_reason": "reject_factor_side_condition_mismatch",
+      "reason_code": "reject_factor_side_condition_mismatch",
+      "row_id": "p045_generated_001_product_side_condition_failure",
+      "source": "P045",
+      "source_profile": "candidate_phi_with_wrong_side_condition",
+      "source_row_id": "generated_001_product_side_condition_failure"
+    },
+    {
+      "accepted": false,
+      "baseline_accepted": false,
+      "baseline_reason": "bare_lambda_missing_cofactor",
+      "checks": {
+        "discriminant_definition": null,
+        "factor_side_condition_check": null,
+        "half_check": null,
+        "has_cofactor": false,
+        "has_lambda": true,
+        "has_phi": false,
+        "missing_source_boundary": true,
+        "parity_check": null,
+        "phi_lambda_cofactor": null,
+        "product_check": null,
+        "square_check": null,
+        "sum_definition": null
+      },
+      "claim_limit": "Rejected before exact-D promotion because phi/lambda/cofactor sources are not all explicit.",
+      "computed": {},
+      "expected_reason": "reject_missing_cofactor",
+      "reason_code": "reject_missing_cofactor",
+      "row_id": "p045_generated_001_bare_lambda_no_cofactor",
+      "source": "P045",
+      "source_profile": "bare_lambda_missing_cofactor",
+      "source_row_id": "generated_001_bare_lambda_no_cofactor"
+    },
+    {
+      "accepted": false,
+      "baseline_accepted": false,
+      "baseline_reason": "discriminant_not_square",
+      "checks": {
+        "discriminant_definition": null,
+        "factor_side_condition_check": null,
+        "half_check": null,
+        "has_cofactor": true,
+        "has_lambda": true,
+        "has_phi": true,
+        "missing_source_boundary": false,
+        "parity_check": null,
+        "phi_lambda_cofactor": false,
+        "product_check": null,
+        "square_check": null,
+        "sum_definition": null
+      },
+      "claim_limit": "Rejected because supplied phi does not equal supplied lambda times supplied cofactor.",
+      "computed": {
+        "phi_from_lambda": 4
+      },
+      "expected_reason": "reject_phi_lambda_cofactor_mismatch",
+      "reason_code": "reject_phi_lambda_cofactor_mismatch",
+      "row_id": "p045_generated_001_small_divisor_candidate_true_phi_control",
+      "source": "P045",
+      "source_profile": "true_phi_with_candidate_cofactor_control",
+      "source_row_id": "generated_001_small_divisor_candidate"
+    }
+  ],
+  "schema": "p088_dual_source_consistency_replay_v1",
+  "selected_row_ids": [
+    "p030_valid_lambda_cofactor_65",
+    "p074_p030_replay_valid_lambda_cofactor_65",
+    "p074_generated_001_small_divisor_candidate",
+    "p045_generated_001_product_side_condition_failure",
+    "p045_generated_001_bare_lambda_no_cofactor",
+    "p045_generated_001_small_divisor_candidate_true_phi_control"
+  ],
+  "summary": {
+    "accepted": 2,
+    "baseline_outcome_mismatches": [],
+    "expected_reason_mismatches": [],
+    "missing_required_reason_codes": [],
+    "rejected": 4,
+    "represented_reason_codes": [
+      "accepted_dual_source_consistent",
+      "reject_discriminant_not_square",
+      "reject_factor_side_condition_mismatch",
+      "reject_missing_cofactor",
+      "reject_phi_lambda_cofactor_mismatch"
+    ],
+    "rows": 6,
+    "status": "passed"
+  },
+  "work_order": "P088-W01-dual-source-consistency-gate"
+}

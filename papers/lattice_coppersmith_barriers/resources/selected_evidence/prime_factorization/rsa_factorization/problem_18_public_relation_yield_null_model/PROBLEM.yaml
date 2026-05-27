@@ -1,0 +1,68 @@
+problem:
+  id: problem_18
+  title: "Public Relation-Yield Null Model"
+  slug: public_relation_yield_null_model
+  created_at: 2026-05-21T23:07:39Z
+  source_candidate: "candidate_public_relation_yield_null_model_20260521T183808Z"
+  contribution_route: "barrier_result"
+  source_type: "self_originated"
+  summary: |-
+    Create a reusable finite null model for public-N-only RSA square-congruence relation yield.
+  domain: "cryptanalysis"
+  field: "cryptanalysis"
+  progress_mode: "empirical_demo"
+  success_metric: |-
+    A reproducible table and proof-note skeleton define expected relation yield for named finite candidate distributions, and future generator outputs can be compared by relation yield per 100k candidates with gcd certificate checks.
+  baseline: |-
+    P003/P004 provide empirical relation-yield collapse but no reusable null-model statement explaining what public-N-only smooth relation generators must beat.
+  selection_score: "8"
+  selection_rationale: |-
+    Novelty/importance/tractability: makes future relation claims falsifiable against a standard local baseline and derives directly from closed P003/P004 blockers.
+  first_artifact: |-
+    Construct a finite null-model benchmark that samples public-N-only candidate residues under declared distributions, computes B-smooth square-congruence yield, and emits a proof-note/Lean skeleton for the counting assumptions.
+  claim_boundary: |-
+    Claims are limited to a named finite null model for relation yield and comparison criteria for future generators. It must not assert asymptotic smoothness theorems beyond the verified finite model.
+  stop_condition: |-
+    Stop if the finite null model cannot distinguish random public candidates from the already-closed P003/P004 proxies, or if it becomes a generic benchmark without a relation-to-factor claim boundary.
+  paper_potential: |-
+    A methods note for RSA relation-generation claims: finite null-model baselines, exact smoothness tables, and certificate boundaries.
+  next_thread_to_tug: |-
+    Use the null model as a promotion gate for future lattice/CVP relation generators; if the model is too loose, keep only the empirical comparison table.
+  right_problem_rationale: |-
+    It is a precise barrier framework for RSA relation mechanisms and can start with exact local experiments plus proof skeletons.
+  deprecation_check: |-
+    This directly supports RSA relation-generation barriers by setting a proof-backed finite baseline; it is not a generic benchmark, governance task, or larger rerun of a closed proxy.
+  source_motivation: |-
+    The closed lattice and multiplier tracks each needed a distinct relation generator with fixed CPU-local comparison criteria. A public null model would make that requirement explicit and reusable.
+  data_and_compute_plan: |-
+    CPU-only enumeration of toy relation generators and finite smoothness counts, with a Lean or proof-note skeleton for the finite counting statement. No large integer factorization or GNFS parameter work.
+  source_paths_or_urls:
+    - problem_3_prime_lattice_cvp_barriers/STATUS.md
+    - problem_4_residue_guided_multiplier_relations/STATUS.md
+    - problem_3_prime_lattice_cvp_barriers/artifacts/prime_lattice_parameter_sweep_summary.md
+    - problem_11_proof_carrying_factor_certificate_kernel/STATUS.md
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: "2026-05-21T23:27:35Z"
+  closed_by: "problem_18_manager"
+  close_reason: "completed reusable finite public relation-yield gate"
+  decision_basis: >-
+    Closed by manager review 2026-05-21T23:27:35Z: P018-W01 produced a
+    deterministic CPU-local public-N-only finite null-model benchmark over
+    32, 40, 48, and 56 bit generated RSA-style semiprimes, two samples per bit
+    size, three declared public candidate distributions, 20000 candidates per
+    row, and factor-base bound 257. P018-W02 packaged the W01 parameters,
+    aggregate relation-yield table, manifest digests, and public
+    square-congruence gcd certificate checks as a reusable machine-readable
+    finite gate plus independent checker. The checker rerun on
+    2026-05-21T23:27:35Z passed, recomputing aggregate yields of 1324.166667,
+    125.833333, 125.000000, and 21.666667 relations per 100k candidates for
+    32, 40, 48, and 56 bits, checking four W01 manifest digests, checking all
+    45 recorded public gcd certificates present in the W01 JSON, and
+    demonstrating passing and failing future-row gate fixtures. No
+    non-speculative RSA-factorization successor remains inside this finite
+    null-model packaging boundary without introducing a distinct public
+    relation generator, widening into larger sweeps, hidden factor leakage,
+    GNFS tuning, remote compute, or practical RSA-break claims.

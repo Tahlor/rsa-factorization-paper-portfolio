@@ -1,0 +1,47 @@
+problem:
+  id: problem_2
+  title: "RSA Square-Gap Residue Filters"
+  slug: square_gap_residue_filters
+  created_at: 2026-05-21T05:09:23Z
+  contribution_route: "novel_solution"
+  source_type: "self_originated"
+  summary: |-
+    Test whether Fermat/square-gap search for balanced semiprimes admits nontrivial residue, recurrence, or density filters that either accelerate a meaningful RSA subfamily or yield a publishable barrier.
+  domain: "number_theory"
+  field: "integer_factorization"
+  progress_mode: "empirical_demo"
+  success_metric: |-
+    Produce a CPU-reproducible filter benchmark and proof skeleton. Positive success is a sound filter that reduces candidate square gaps by at least 10x on 80-160 bit balanced semiprimes without losing factors. Negative success is a precise density lemma or empirical barrier showing why a class of filters cannot materially improve Fermat search for RSA-like gaps.
+  baseline: |-
+    Fermat search works when p and q are close. A 2025 geometric square-based preprint reports fast convergence for close-prime semiprimes but not practical RSA-100 success.
+  selection_score: "8"
+  selection_rationale: |-
+    The route is speculative but cheap to falsify. It fits exact arithmetic, small-instance sweeps, and Lean-checkable soundness lemmas for congruence filters.
+  first_artifact: |-
+    Build a square-gap residue-filter benchmark for deterministic balanced semiprime samples, with a separate proof note stating the exact soundness condition for each filter.
+  claim_boundary: |-
+    Do not claim an asymptotic factoring improvement from finite pruning data. Claims must be limited to specific filter soundness, measured pruning ratios, and named semiprime distributions.
+  stop_condition: |-
+    Pause if filters provide only the expected 1/M residue-density pruning with no structure-dependent gain and no concise proof barrier beyond that observation.
+  paper_potential: |-
+    A number-theory note on square-gap residue filtering for semiprimes: either a new structured-subfamily attack or a formal density barrier for Fermat-style refinements.
+  next_thread_to_tug: |-
+    If a filter shows real excess pruning, test whether the residue condition can be lifted into a Coppersmith side constraint or Lean-proved density theorem.
+  right_problem_rationale: |-
+    The first experiments are tiny and exact, yet the result can still be useful: it may either uncover a semiprime structure or retire a tempting class of near-square factoring claims.
+  deprecation_check: |-
+    This is not a benchmark-only task; finite experiments must feed a proof skeleton, new conjecture, or barrier about RSA semiprime square gaps.
+  source_motivation: |-
+    Current square-based factoring variants are visibly limited to close-prime cases. A rigorous residue-filter audit can separate genuine structure from cosmetic Fermat rewrites.
+  data_and_compute_plan: |-
+    Use /home/ubuntu/Projects/shared_resources/scratch/rsa_square_gap_residue_filters for generated semiprime samples and filter tables. Keep compact summaries in the problem artifact folder. CPU-only Python and optional Lean statements.
+  source_paths_or_urls:
+    - https://arxiv.org/abs/2506.17233
+    - https://www.nature.com/articles/s41598-022-11687-7
+    - https://leanprover-community.github.io/mathlib4_docs/Mathlib/Data/Nat/Factors.html
+    - rsa_factorization/RESEARCH_FRONTIER_2026-05-21.md
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  decision_basis: "Closed by manager on 2026-05-21T17:39:45Z: P002-W01 through P002-W06 establish a bounded fixed-predicate square-gap barrier, no excess pruning or RSA speed-up claim is supported, and no solver-ready successor mechanism beyond fixed predicates on a mod M is recorded."

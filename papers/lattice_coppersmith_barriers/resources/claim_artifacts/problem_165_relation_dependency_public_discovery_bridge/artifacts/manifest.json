@@ -1,0 +1,110 @@
+{
+  "artifacts": [
+    {
+      "commands": [
+        "python3 problem_165_relation_dependency_public_discovery_bridge/workstreams/P165-W01-public-discovery-relation-dependency-bridge/p165_public_discovery_bridge.py --self-test",
+        "python3 problem_165_relation_dependency_public_discovery_bridge/workstreams/P165-W01-public-discovery-relation-dependency-bridge/p165_public_discovery_bridge.py --self-test --update-manifest",
+        "lean problem_165_relation_dependency_public_discovery_bridge/workstreams/P165-W01-public-discovery-relation-dependency-bridge/public_discovery_permission_bridge.lean"
+      ],
+      "constructor_counts": {
+        "aggregate_relation_only": 93,
+        "dependency_mask_supplied_only": 4,
+        "endpoint_without_dependency_replay": 13,
+        "factor_payload_present": 5,
+        "replay_fields_missing": 6,
+        "replayable_dependency_endpoint": 4,
+        "source_drift_or_unknown": 0,
+        "unsupported_discovered_relation_endpoint": 3
+      },
+      "denied_label_guard_counters": {
+        "aggregate_only_allowed": 0,
+        "denied_constructor_rows_labelled_allowed": 0,
+        "drift_or_unknown_allowed": 0,
+        "endpoint_without_replay_allowed": 0,
+        "factor_payload_without_replay_allowed": 0,
+        "replay_fields_missing_allowed": 0,
+        "supplied_mask_only_allowed": 0,
+        "unsupported_allowed": 0
+      },
+      "id": "P165-W01-public-discovery-relation-dependency-bridge",
+      "inherited_drift_total": 0,
+      "input_paths": [
+        "problem_142_prime_lattice_replay_field_formal_obligation_gate/workstreams/P142-W01-replay-field-obligation-lean-gate/replay_field_obligation_report.json",
+        "problem_142_prime_lattice_replay_field_formal_obligation_gate/workstreams/P142-W01-replay-field-obligation-lean-gate/replay_field_obligation_gate.lean",
+        "problem_144_dependency_endpoint_permission_lean_bridge/workstreams/P144-W01-dependency-endpoint-permission-lean-bridge/p144_dependency_endpoint_permission_report.json",
+        "problem_144_dependency_endpoint_permission_lean_bridge/workstreams/P144-W01-dependency-endpoint-permission-lean-bridge/dependency_endpoint_permission_bridge.lean",
+        "problem_94_relation_source_field_completeness_gate/workstreams/P094-W01-source-field-completeness-linter/source_field_completeness_report.json",
+        "problem_110_relation_dependency_replay_payload_join_gate/workstreams/P110-W01-relation-payload-join-linter/relation_payload_join_report.json",
+        "problem_35_prime_lattice_relation_scarcity_formal_gate/workstreams/P035-W01-p003-finite-gate-adapter/adapted_p003_rows.json"
+      ],
+      "lean_theorem_names": [
+        "P165PublicDiscovery.aggregateRelationOnly_denied",
+        "P165PublicDiscovery.replayFieldsMissing_denied",
+        "P165PublicDiscovery.dependencyMaskSuppliedOnly_denied",
+        "P165PublicDiscovery.endpointWithoutDependencyReplay_denied",
+        "P165PublicDiscovery.factorPayloadPresent_denied",
+        "P165PublicDiscovery.unsupportedDiscoveredRelationEndpoint_denied",
+        "P165PublicDiscovery.sourceDriftOrUnknown_denied",
+        "P165PublicDiscovery.publicDiscoveryRequiresReplayableEndpointAcceptedPayload"
+      ],
+      "output_paths": [
+        "problem_165_relation_dependency_public_discovery_bridge/workstreams/P165-W01-public-discovery-relation-dependency-bridge/p165_public_discovery_bridge.py",
+        "problem_165_relation_dependency_public_discovery_bridge/workstreams/P165-W01-public-discovery-relation-dependency-bridge/p165_public_discovery_bridge_report.json",
+        "problem_165_relation_dependency_public_discovery_bridge/workstreams/P165-W01-public-discovery-relation-dependency-bridge/p165_public_discovery_bridge_summary.csv",
+        "problem_165_relation_dependency_public_discovery_bridge/workstreams/P165-W01-public-discovery-relation-dependency-bridge/public_discovery_permission_bridge.lean",
+        "problem_165_relation_dependency_public_discovery_bridge/workstreams/P165-W01-public-discovery-relation-dependency-bridge/RESULT.md"
+      ],
+      "parameters": {
+        "expected_p142_verdict_counts": {
+          "aggregate_only_no_endpoint": 41,
+          "endpoint_payload_without_lattice_replay": 8,
+          "replayable_dependency_endpoint": 3,
+          "retained_rank_threshold_replay": 6,
+          "unsupported_lattice_factor_claim": 3
+        },
+        "expected_p144_verdict_counts": {
+          "aggregate_only_no_mask_replay": 52,
+          "endpoint_without_dependency_replay": 10,
+          "replayable_dependency_with_endpoint": 1,
+          "supplied_mask_minimal": 4,
+          "unsupported_discovered_dependency": 0
+        },
+        "p165_constructor_vocabulary": [
+          "aggregate_relation_only",
+          "replay_fields_missing",
+          "dependency_mask_supplied_only",
+          "endpoint_without_dependency_replay",
+          "replayable_dependency_endpoint",
+          "factor_payload_present",
+          "unsupported_discovered_relation_endpoint",
+          "source_drift_or_unknown"
+        ],
+        "permission_rule": "allow only replayable_dependency_endpoint with retained replay evidence, accepted nontrivial endpoint payload, predecessor replayable endpoint permission, and zero inherited drift"
+      },
+      "permission_counts": {
+        "allow_public_discovery_endpoint": 4,
+        "deny_public_discovery_endpoint": 124
+      },
+      "sha256": {
+        "problem_165_relation_dependency_public_discovery_bridge/workstreams/P165-W01-public-discovery-relation-dependency-bridge/RESULT.md": "129972cc66c72e9b22e9f4aa87b4931fe7fae8c71bd4a2d810e7cb5a598891e7",
+        "problem_165_relation_dependency_public_discovery_bridge/workstreams/P165-W01-public-discovery-relation-dependency-bridge/p165_public_discovery_bridge.py": "b337c08ec21efe97872ac9ad08f9bbd23f253f2edd2f0ed81600a72440818722",
+        "problem_165_relation_dependency_public_discovery_bridge/workstreams/P165-W01-public-discovery-relation-dependency-bridge/p165_public_discovery_bridge_report.json": "62ec4b7d2cfe5bec0d657521769b774eeb9ee315aee84d89b3c938a5ba348207",
+        "problem_165_relation_dependency_public_discovery_bridge/workstreams/P165-W01-public-discovery-relation-dependency-bridge/p165_public_discovery_bridge_summary.csv": "f22c80d6a0438170e0151556aa545607cb2b72ea7d893b21080a4bbd375a9658",
+        "problem_165_relation_dependency_public_discovery_bridge/workstreams/P165-W01-public-discovery-relation-dependency-bridge/public_discovery_permission_bridge.lean": "4d7364bdb49cbe2479af5831aa84296c0c59c1bdbf8101d9c0ad16ff14302f9f"
+      },
+      "source_coverage": {
+        "invented_provenance_rows": 0,
+        "missing_source_row_ids": 0,
+        "p142_rows": 61,
+        "p142_rows_mapped": 61,
+        "p144_rows": 67,
+        "p144_rows_mapped": 67,
+        "p165_rows": 128
+      },
+      "status": "complete",
+      "work_order_id": "P165-W01-public-discovery-relation-dependency-bridge"
+    }
+  ],
+  "created_at": "2026-05-23T01:58:43Z",
+  "problem": "problem_165"
+}

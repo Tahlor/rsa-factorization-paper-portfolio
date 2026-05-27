@@ -1,0 +1,68 @@
+problem:
+  id: problem_185
+  title: "CFRAC Positive-Constructor Absence Audit"
+  slug: cfrac_positive_constructor_absence_audit
+  created_at: 2026-05-23T03:24:35Z
+  source_candidate: "candidate_cfrac_positive_constructor_absence_audit_20260523T031557Z"
+  contribution_route: "barrier_result"
+  source_type: "self_originated"
+  summary: |-
+    Audit retained CFRAC certificate and recurrence rows to prove that no predecessor row instantiates the positive public endpoint constructor without invented payload fields.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "empirical_demo"
+  success_metric: |-
+    Replay P120/P136/P143/P155 with zero inherited drift; count retained rows satisfying each positive-constructor prerequisite and require zero rows satisfying all prerequisites unless the row already carries explicit endpoint payload, retained source/recurrence obligations, clean provenance, and certificate boundary.
+  baseline: |-
+    P120 CFRAC source contract, P136 CFRAC endpoint permission, P143 recurrence-field formal permission, and P155 CFRAC certificate-source kernel.
+  selection_score: "8"
+  selection_rationale: |-
+    CFRAC evidence is factorization-relevant only when relation, recurrence, source, and endpoint payload fields line up. P155 states the positive constructor synthetically; this audit would check whether any retained row actually qualifies.
+  first_artifact: |-
+    Build a CPU replay over P120/P136/P143/P155 and a compact Lean or proof-note skeleton for supplied_square_congruence_certificate, denominator_free_aggregate, recurrence_field_ready, endpoint_payload_retained, clean_provenance, positive_constructor_instantiated, and unsupported_cfrac_endpoint labels.
+  claim_boundary: |-
+    Finite CFRAC certificate, denominator-free aggregate, recurrence-field, source-contract, endpoint-payload, and permission rows only; no relation generation, continued-fraction search, dependency discovery, lattice/GNFS handoff, GPU or remote compute, paid API, private credential, bounty, leaderboard, or practical RSA break.
+  stop_condition: |-
+    Stop if P155 already records a machine-checkable absence audit over every retained predecessor row, if P120/P136/P143 identities cannot be aligned exactly, or if a positive example would need to be synthesized rather than retained.
+  paper_potential: |-
+    Appendix potential: a CFRAC positive-constructor absence audit. A non-specialist abstract can say existing CFRAC rows verify useful certificate and recurrence contracts, but none of the retained public rows currently contains all fields needed to claim a factorization endpoint.
+  next_thread_to_tug: |-
+    Start from P155's positive constructor requirements and compute prerequisite coverage over P120, P136, and P143 retained rows.
+  right_problem_rationale: |-
+    Fits exact-certificate verifier-boundary work and starts from local finite artifacts.
+  deprecation_check: |-
+    Deprecate before promotion if P155's report already has a retained-row positive-constructor absence table with all prerequisite fields.
+  source_motivation: |-
+    P155 closed the public CFRAC endpoint permission kernel and noted that the only positive constructor is synthetic. A retained-row absence audit would turn that limitation into explicit publication evidence.
+  data_and_compute_plan: |-
+    CPU-local JSON/CSV replay with optional Std-only Lean proof note; no relation generation, GPUs, paid APIs, private credentials, bounties, leaderboards, remote accelerators, or GNFS tuning.
+  source_paths_or_urls:
+    - problem_120_cfrac_certificate_endpoint_source_contract_gate/workstreams/P120-W01-cfrac-certificate-endpoint-source-contract-linter/cfrac_source_contract_report.json
+    - problem_136_cfrac_source_contract_lean_permission_gate/workstreams/P136-W01-cfrac-source-contract-lean-permission-gate/p136_cfrac_permission_report.json
+    - problem_143_cfrac_recurrence_field_formal_permission_gate/workstreams/P143-W01-recurrence-field-permission-lean-gate/p143_recurrence_field_permission_report.json
+    - problem_155_cfrac_certificate_source_kernel/workstreams/P155-W01-cfrac-certificate-source-kernel/p155_cfrac_public_endpoint_report.json
+  publication_triage:
+    schema_version: publication_triage_v1
+    source: manager_closure_review
+    abstract: |-
+      P185 completed a CPU-local audit of retained CFRAC predecessor rows from P120/P136/P143/P155 against the P155 positive public factor endpoint constructor. The replay accounts for 71 joined P120/P136/P143 retained row IDs, 3 explicit fail-closed unjoined P143 P108-layer row IDs, and the P155 synthetic positive contract separately. It found zero retained rows satisfying all positive-constructor prerequisites and zero silent drops, so the useful result is a bounded absence/barrier statement rather than a factorization endpoint.
+    what_happened: "W01 produced a rerunnable Python replay, JSON report, CSV prerequisite matrix, proof note, and manifest entry; manager review accepted the zero-retained-positive result and closed the route."
+    why_it_matters: |-
+      CFRAC certificate rows are useful RSA-factorization evidence only when certificate, source, recurrence, provenance, and endpoint-payload obligations survive in the same retained record. P185 makes the recurring "synthetic positive constructor only" limitation explicit and reviewer-checkable without implying relation generation, dependency discovery, factor recovery, or practical RSA breakage.
+    stopped_because: "The retained-row absence audit achieved exact-enough finite coverage with explicit fail-closed unjoined rows, zero silent drops, zero retained positive-constructor rows, and no surviving verifier row requiring follow-up."
+    stop_category: goal_achieved
+    stop_label: "retained-row absence audit complete"
+    recommendation: section_in_publication
+    recommendation_label: "Use as a short CFRAC barrier section or appendix table"
+    meta_review_score_100: 72
+    novelty_usefulness_score_100: 76
+    progress_score_100: 88
+    confidence_score_100: 84
+    evidence_kind: mixed_evidence
+    evidence_label: "CPU replay matrix plus prose proof note over named local predecessor artifacts"
+    started_at: "2026-05-23T03:24:35Z"
+    stopped_at: "2026-05-23T03:35:23Z"
+
+status:
+  lifecycle: closed
+  manager_review_required: false

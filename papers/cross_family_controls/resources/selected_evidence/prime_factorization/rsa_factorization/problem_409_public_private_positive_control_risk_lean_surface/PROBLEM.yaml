@@ -1,0 +1,94 @@
+problem:
+  id: problem_409
+  title: "Public/Private Positive-Control Risk Lean Surface"
+  slug: public_private_positive_control_risk_lean_surface
+  created_at: 2026-05-24T05:11:19Z
+  source_candidate: "candidate_public_private_positive_control_risk_lean_surface_20260524T041426Z"
+  contribution_route: "unpublished_formalization"
+  source_type: "self_originated"
+  summary: |-
+    Formalize P383's public/private positive-control join audit and reviewer-risk table as a compact Lean surface.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "lean_proof"
+  success_metric: |-
+    Represent all 143 P383 rows, preserve public payload ids mut_006/mut_017/mut_028, P314 allowed=3 denied=39, duplicate_positive_control_identity_keys=0, unsupported_promotion_rows=0, inferred_cross_family_identities=0, missing_source_family_keys=0, incompatible_source_union_joins=0, P330 ambiguous_attachments=8, and P330 fail_closed_missing_attachments=104.
+  baseline: |-
+    P383 W01/W02 join audit, P376 positive-control ledger, P377 source-union held-out replay, P360 source-union Lean surface, P319 publication spine, and P330 boundary replay.
+  selection_score: "9"
+  selection_rationale: |-
+    Strong publication-barrier candidate. Non-specialist triage: finite positive controls test the boundary but are not a new public RSA factoring technique.
+  first_artifact: |-
+    A Std-only Lean skeleton and small risk-table CSV proving that positive-control/source-union rows do not imply a public factoring route unless explicit source-family and public/private predicates are present.
+  claim_boundary: |-
+    Finite public/private source-union, positive-control identity, source-family key, reviewer-risk, and unsupported-promotion rows only. No endpoint discovery, factor witness creation, public factor search, relation generation, Coppersmith/lattice/GNFS work, remote/GPU compute, paid/private resource, bounty, leaderboard, or practical RSA-break claim is in scope.
+  stop_condition: |-
+    Stop if P383 W01/W02 counters disagree, if source-family keys cannot be mapped without inventing identities, or if work becomes generic publication cataloguing.
+  paper_potential: |-
+    Appendix potential: public/private positive-control risk Lean surface. It would make P383's source-tag and positive-control audit citable as a checked no-overpromotion guard.
+  next_thread_to_tug: |-
+    Encode P383's W02 reviewer-risk rows as finite constructors and map them to P360/P376/P377 evidence labels.
+  right_problem_rationale: |-
+    Fits the four-slot RSA frontier as a source-backed semiprime factorization barrier with a CPU-local first artifact or Lean-checkable proof skeleton.
+  deprecation_check: |-
+    Deprecate if P383 is reopened with an equivalent Lean theorem surface before promotion.
+  source_motivation: |-
+    P383 closed after W01/W02 independently preserved 143 audit rows, 101 P376 rows, 42 source-union rows, public payload ids exactly mut_006/mut_017/mut_028, P314 allowed=3 denied=39, duplicate positive-control identity keys=0, unsupported promotion rows=0, inferred cross-family identities=0, missing/incompatible source-union joins=0, and P330 ambiguous/missing fail-closed counters.
+  data_and_compute_plan: |-
+    CPU-local CSV/JSON/Lean-source reconciliation only; no GPU, remote accelerator, paid API, private credential, bounty, leaderboard, routine GNFS tuning, or practical RSA-break claim.
+  graph_family: |-
+    multiplier_factor_certificate
+  predecessor_spine: |-
+    P383 cross-family public/private positive-control join audit, P376 cross-family endpoint positive-control ledger, P377 factor-certificate source-union held-out replay, P360 factor-certificate public/private source-union Lean surface, P319/P330 cross-family publication-boundary replays
+  graph_duplicate_check: |-
+    Manager graph check 2026-05-24T05:12:33Z, refreshed against the 2026-05-24T05:15:47Z generated graph: P409 is present and flagged for duplicate/supersession attention because the predecessor cluster is crowded. P376 already supplies the 101-row positive-control ledger, P377/P360 supply the 42-row source-union surface, P383 supplies the 143-row public/private join audit and W02 reviewer-risk table, and P403 has closed the P376 theorem/citation Lean index. P409-W01 stayed inside the allowed nonduplicate delta by adding a P409-owned reviewer-risk/no-overpromotion Lean surface binding the W02 risk classes and W01 counters to explicit public/private, source-family, and positive-control predicates. Rebuilding the P376 ledger, P383 join audit, or P403 theorem/citation index would be duplicate packaging.
+  graph_new_artifact_delta: |-
+    New artifact is a finite Lean risk surface binding P383 W01/W02 rows to public/private positive-control predicates with a machine-checkable no-overpromotion guard.
+  source_paths_or_urls:
+    - problem_383_cross_family_public_private_positive_control_join_audit/workstreams/P383-W01-public-private-positive-control-join-audit/p383_public_private_positive_control_join_audit_report.json
+    - problem_383_cross_family_public_private_positive_control_join_audit/workstreams/P383-W01-public-private-positive-control-join-audit/p383_public_private_positive_control_join_audit.csv
+    - problem_383_cross_family_public_private_positive_control_join_audit/workstreams/P383-W02-independent-join-replay-review/p383_w02_independent_join_replay_review_summary.json
+    - problem_383_cross_family_public_private_positive_control_join_audit/workstreams/P383-W02-independent-join-replay-review/p383_w02_reviewer_risk_table.md
+    - problem_376_cross_family_endpoint_positive_control_ledger/workstreams/P376-W01-cross-family-positive-control-ledger/p376_cross_family_positive_control_ledger.csv
+    - problem_377_factor_certificate_source_union_held_out_replay/workstreams/P377-W01-held-out-source-union-replay/p377_held_out_source_union_replay.csv
+    - problem_360_factor_certificate_public_private_source_union_lean_surface/workstreams/P360-W01-lean-source-union-surface/P360SourceUnionSurface.lean
+  publication_triage:
+    schema_version: publication_triage_v1
+    source: worker_result_20260524T051354Z
+    abstract: |-
+      P409-W01 completed the narrow P383-owned reviewer-risk/no-overpromotion surface allowed by the graph duplicate boundary. The worker checker validates the P383 W01 CSV/report and W02 independent summary, preserves the exact 143-row audit counters, emits a six-class reviewer-risk table and compact 143-row projection, updates the manifest, and checks a Std-only Lean surface. The Lean file proves that valid P409 rows cannot promote endpoint or factor evidence, ambiguous/missing attachments remain fail-closed, and public payload permission alone is not factor evidence. This is finite appendix-scale boundary evidence, not an RSA break.
+    what_happened: "W01 built and self-tested the checker, compact JSON report, six-class risk table, 143-row projection, manifest entry, result note, and checked Std-only Lean no-overpromotion surface."
+    why_it_matters: |-
+      Appendix potential: public/private positive-control risk Lean surface. It would make P383's source-tag and positive-control audit citable as a checked no-overpromotion guard.
+    stopped_because: "W01 met the narrow nonduplicate artifact delta. Additional solver work would only repackage the P376 ledger, P377/P360 source-union surface, P383 join audit/risk table, or P403 theorem/citation bridge."
+    stop_category: goal_achieved
+    stop_label: "W01 P383 reviewer-risk Lean surface complete"
+    recommendation: appendix_or_footnote
+    recommendation_label: "Use as appendix/footnote reviewer-risk evidence"
+    meta_review_score_100: 64
+    novelty_usefulness_score_100: 80
+    progress_score_100: 100
+    confidence_score_100: 84
+    evidence_kind: mixed_evidence
+    evidence_label: "Deterministic P383 counter checker plus checked Std-only Lean no-overpromotion surface"
+    started_at: "2026-05-24T05:11:19Z"
+    stopped_at: "2026-05-24T05:13:54Z"
+    last_reviewed_at: "2026-05-24T05:13:54Z"
+    active_work_order: ""
+    evidence_paths:
+      - problem_409_public_private_positive_control_risk_lean_surface/manager_reviews/20260524T051233Z_initial_manager_review.md
+      - problem_409_public_private_positive_control_risk_lean_surface/work_orders/P409-W01-p383-public-private-risk-lean-surface.yaml
+      - problem_409_public_private_positive_control_risk_lean_surface/workstreams/P409-W01-p383-public-private-risk-lean-surface/p409_p383_public_private_risk_surface_report.json
+      - problem_409_public_private_positive_control_risk_lean_surface/workstreams/P409-W01-p383-public-private-risk-lean-surface/p409_p383_reviewer_risk_table.csv
+      - problem_409_public_private_positive_control_risk_lean_surface/workstreams/P409-W01-p383-public-private-risk-lean-surface/p409_p383_row_class_projection.csv
+      - problem_409_public_private_positive_control_risk_lean_surface/workstreams/P409-W01-p383-public-private-risk-lean-surface/P409PublicPrivateRiskSurface.lean
+      - problem_409_public_private_positive_control_risk_lean_surface/workstreams/P409-W01-p383-public-private-risk-lean-surface/RESULT.md
+
+status:
+  lifecycle: complete
+  manager_review_required: true
+  active_work_order: null
+  completed_at: "2026-05-24T05:13:54Z"
+  last_completed_work_order: P409-W01-p383-public-private-risk-lean-surface
+  completion_basis: |-
+    W01 completed the only nonduplicate worker artifact identified by the graph and duplicate-risk review: a P409-owned P383 reviewer-risk/no-overpromotion Lean surface over the fixed P383 W01/W02 counters. The report and manifest preserve the exact expected counters and the Lean check passes without proof escapes. A manager should decide closure/publication packaging; another solver task that rebuilds predecessor tables would be duplicate packaging.

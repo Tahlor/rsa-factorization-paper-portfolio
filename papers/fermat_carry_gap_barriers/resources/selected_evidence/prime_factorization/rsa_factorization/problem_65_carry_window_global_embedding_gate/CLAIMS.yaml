@@ -1,0 +1,21 @@
+claims:
+  - id: P065-W01-negative-bridge-table
+    status: supported
+    statement: >-
+      In the deterministic P065-W01 CPU-local benchmark over generated 24, 32,
+      and 40 total-bit balanced semiprime samples, selected P008 completion A/B
+      rows produced zero nonduplicate adjacent P021-style public-prefix
+      survivors; the only four survivor rows were window-start-0 lower-bit P008
+      duplicates.
+    evidence:
+      - problem_65_carry_window_global_embedding_gate/workstreams/P065-W01-carry-window-global-embedding-benchmark/RESULT.md
+      - problem_65_carry_window_global_embedding_gate/workstreams/P065-W01-carry-window-global-embedding-benchmark/carry_window_global_embedding_report.json
+    scope: >-
+      Bounded to the named W01 generated samples, window starts 0 through 6,
+      local widths 3 through 5, and P008 completion A/B fixtures.
+    exclusions:
+      - no practical RSA break
+      - no factor-recovery theorem
+      - no SAT/SMT solver claim
+      - no Coppersmith or lattice result
+      - no GNFS tuning or benchmark-leaderboard claim

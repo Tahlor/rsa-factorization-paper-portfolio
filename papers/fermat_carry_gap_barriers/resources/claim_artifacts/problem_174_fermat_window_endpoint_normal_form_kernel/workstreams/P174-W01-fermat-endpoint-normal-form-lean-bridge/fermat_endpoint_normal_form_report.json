@@ -1,0 +1,948 @@
+{
+  "bounded_claim_statement": "P174-W01 composes retained P078 first-success rows, P090 window-source rows, and the P111 rounding-policy aggregate into a closed finite endpoint-permission normal form. Endpoint permission is promoted only for rows cross-checked to retained exact close-prime first-success evidence; public-window-only, rounding-policy-only, adaptive/supplied/factor-seeded, lower-bound-only, unsupported, drifted, and under-specified constructors are denied.",
+  "claim_boundary": [
+    "Finite retained P078/P090/P111 predecessor artifacts and two fail-closed guard constructors only.",
+    "No public close-prime detector, broad Fermat scan, asymptotic speed-up, Coppersmith/lattice/GNFS progress, or practical RSA break is claimed.",
+    "P111 generated rounding variants are consumed as the checked aggregate report row because the P111 report does not expose all variants as per-row source records."
+  ],
+  "command_lines": [
+    "python3 problem_174_fermat_window_endpoint_normal_form_kernel/workstreams/P174-W01-fermat-endpoint-normal-form-lean-bridge/fermat_endpoint_normal_form_replay.py --self-test",
+    "python3 problem_174_fermat_window_endpoint_normal_form_kernel/workstreams/P174-W01-fermat-endpoint-normal-form-lean-bridge/fermat_endpoint_normal_form_replay.py --self-test --update-manifest",
+    "python3 -m json.tool problem_174_fermat_window_endpoint_normal_form_kernel/workstreams/P174-W01-fermat-endpoint-normal-form-lean-bridge/fermat_endpoint_normal_form_report.json >/dev/null",
+    "python3 -m json.tool problem_174_fermat_window_endpoint_normal_form_kernel/artifacts/manifest.json >/dev/null",
+    "lean problem_174_fermat_window_endpoint_normal_form_kernel/workstreams/P174-W01-fermat-endpoint-normal-form-lean-bridge/fermat_endpoint_normal_form_bridge.lean",
+    "rg -n \"s[o]rry|adm[i]t|ax[i]om|uns[a]fe\" problem_174_fermat_window_endpoint_normal_form_kernel/workstreams/P174-W01-fermat-endpoint-normal-form-lean-bridge"
+  ],
+  "constructor_counts": {
+    "adaptive_source_only": 10,
+    "balanced_gap_lower_bound": 1,
+    "exact_close_prime_endpoint": 5,
+    "first_success_certificate": 10,
+    "public_window_only": 5,
+    "rounding_policy_only": 405,
+    "unsupported_fermat_endpoint_claim": 1
+  },
+  "final_verdict_counts": {
+    "allow_exact_close_prime_first_success": 15,
+    "deny_adaptive_source_only": 10,
+    "deny_balanced_gap_lower_bound_only": 1,
+    "deny_public_window_only": 5,
+    "deny_rounding_policy_only": 405,
+    "deny_unsupported_fermat_endpoint_claim": 1
+  },
+  "generated_at": "deterministic_no_runtime_timestamp",
+  "inherited_drift_counters": {
+    "p078_mismatch_count": 0,
+    "p090_recurrence_mismatch_count": 0,
+    "p111_endpoint_source_mismatch_count": 0
+  },
+  "input_paths": {
+    "p025_balanced_gap_fixture": "problem_25_balanced_gap_fermat_offset_lower_bound/workstreams/P025-W01-balanced-gap-offset-lower-bound/balanced_gap_offset_lower_bound.lean",
+    "p078_lean": "problem_78_close_prime_square_method_first_success_lean_gate/workstreams/P078-W01-close-prime-first-success-lean-replay/close_prime_recurrence_first_success.lean",
+    "p078_report": "problem_78_close_prime_square_method_first_success_lean_gate/workstreams/P078-W01-close-prime-first-success-lean-replay/p055_replay_report.json",
+    "p090_report": "problem_90_close_prime_public_window_source_gate/workstreams/P090-W01-public-window-source-classifier/public_window_source_classifier_report.json",
+    "p111_report": "problem_111_fermat_window_rounding_endpoint_policy_gate/workstreams/P111-W01-rounding-endpoint-policy-linter/rounding_endpoint_linter_report.json"
+  },
+  "input_sha256": {
+    "p025_balanced_gap_fixture": "9305991d0e5b2fc25cc2a7455535b8acaabffc0aa84c04c83c3576954a6af4a4",
+    "p078_lean": "f4e0e4be1afe5e0609f7825393ba9885051c31bb2fad4d6d6042382adc8e5075",
+    "p078_report": "dabf9c5887f2781f12cc218b202a14c44446f04f7e5c563712315a06941193f6",
+    "p090_report": "d83a159f5030d7438808a628ee4a0134e229d77dfa01aed82b5ed75f9914da4b",
+    "p111_report": "d0ae5db5328d5a624a0a81b564feb264f353e2c53ee30f4a0ed36719c09019b3"
+  },
+  "lean": {
+    "artifact_path": "problem_174_fermat_window_endpoint_normal_form_kernel/workstreams/P174-W01-fermat-endpoint-normal-form-lean-bridge/fermat_endpoint_normal_form_bridge.lean",
+    "status": "checked",
+    "theorem_names": [
+      "endpointPermission_iff_exact_close_prime_first_success_evidence",
+      "public_window_only_denied",
+      "rounding_policy_only_denied",
+      "adaptive_source_only_denied",
+      "balanced_gap_lower_bound_only_denied",
+      "unsupported_fermat_endpoint_claim_denied"
+    ],
+    "verification_note": "lean_checked_and_bridge_text_scan_clean"
+  },
+  "parameters": {
+    "closed_constructor_vocabulary": [
+      "exact_close_prime_endpoint",
+      "first_success_certificate",
+      "balanced_gap_lower_bound",
+      "public_window_only",
+      "rounding_policy_only",
+      "adaptive_source_only",
+      "unsupported_fermat_endpoint_claim"
+    ],
+    "closed_final_verdict_vocabulary": [
+      "allow_exact_close_prime_first_success",
+      "deny_balanced_gap_lower_bound_only",
+      "deny_public_window_only",
+      "deny_rounding_policy_only",
+      "deny_adaptive_source_only",
+      "deny_unsupported_fermat_endpoint_claim"
+    ],
+    "p111_generated_variant_count_consumed_as_aggregate": 405,
+    "permission_constructors": [
+      "exact_close_prime_endpoint",
+      "first_success_certificate"
+    ]
+  },
+  "problem_id": "problem_174",
+  "row_count": 33,
+  "rows": [
+    {
+      "constructor": "first_success_certificate",
+      "details": {
+        "A": 16777221,
+        "N": 281475144478217,
+        "family": "constant_half_gap",
+        "fermat_offset": 0,
+        "first_square_offset": 0,
+        "half_gap": 68
+      },
+      "endpoint_permission": true,
+      "evidence_paths": [
+        "problem_78_close_prime_square_method_first_success_lean_gate/workstreams/P078-W01-close-prime-first-success-lean-replay/p055_replay_report.json",
+        "problem_78_close_prime_square_method_first_success_lean_gate/workstreams/P078-W01-close-prime-first-success-lean-replay/close_prime_recurrence_first_success.lean"
+      ],
+      "exact_close_prime_first_success_evidence": true,
+      "final_verdict": "allow_exact_close_prime_first_success",
+      "first_success_status": "p078_zero_mismatch_certificate_ok",
+      "multiplicity": 1,
+      "public_window_source_status": "not_public_window_row",
+      "rejection_reason": "",
+      "rounding_policy_status": "not_rounding_policy_row",
+      "row_origin": "p078_retained_source_row",
+      "source_class": "exact_close_prime_first_success",
+      "source_record_id": "p078::constant_half_gap"
+    },
+    {
+      "constructor": "first_success_certificate",
+      "details": {
+        "A": 16777224,
+        "N": 281475245107367,
+        "family": "logarithmic_half_gap",
+        "fermat_offset": 0,
+        "first_square_offset": 0,
+        "half_gap": 197
+      },
+      "endpoint_permission": true,
+      "evidence_paths": [
+        "problem_78_close_prime_square_method_first_success_lean_gate/workstreams/P078-W01-close-prime-first-success-lean-replay/p055_replay_report.json",
+        "problem_78_close_prime_square_method_first_success_lean_gate/workstreams/P078-W01-close-prime-first-success-lean-replay/close_prime_recurrence_first_success.lean"
+      ],
+      "exact_close_prime_first_success_evidence": true,
+      "final_verdict": "allow_exact_close_prime_first_success",
+      "first_success_status": "p078_zero_mismatch_certificate_ok",
+      "multiplicity": 1,
+      "public_window_source_status": "not_public_window_row",
+      "rejection_reason": "",
+      "rounding_policy_status": "not_rounding_policy_row",
+      "row_origin": "p078_retained_source_row",
+      "source_class": "exact_close_prime_first_success",
+      "source_record_id": "p078::logarithmic_half_gap"
+    },
+    {
+      "constructor": "first_success_certificate",
+      "details": {
+        "A": 16777236,
+        "N": 281475377756207,
+        "family": "power_of_two_half_gap",
+        "fermat_offset": 8,
+        "first_square_offset": 8,
+        "half_gap": 16433
+      },
+      "endpoint_permission": true,
+      "evidence_paths": [
+        "problem_78_close_prime_square_method_first_success_lean_gate/workstreams/P078-W01-close-prime-first-success-lean-replay/p055_replay_report.json",
+        "problem_78_close_prime_square_method_first_success_lean_gate/workstreams/P078-W01-close-prime-first-success-lean-replay/close_prime_recurrence_first_success.lean"
+      ],
+      "exact_close_prime_first_success_evidence": true,
+      "final_verdict": "allow_exact_close_prime_first_success",
+      "first_success_status": "p078_zero_mismatch_certificate_ok",
+      "multiplicity": 1,
+      "public_window_source_status": "not_public_window_row",
+      "rejection_reason": "",
+      "rounding_policy_status": "not_rounding_policy_row",
+      "row_origin": "p078_retained_source_row",
+      "source_class": "exact_close_prime_first_success",
+      "source_record_id": "p078::power_of_two_half_gap"
+    },
+    {
+      "constructor": "first_success_certificate",
+      "details": {
+        "A": 16777203,
+        "N": 281473934555753,
+        "family": "square_root_scale_toy_half_gap",
+        "fermat_offset": 18,
+        "first_square_offset": 18,
+        "half_gap": 24616
+      },
+      "endpoint_permission": true,
+      "evidence_paths": [
+        "problem_78_close_prime_square_method_first_success_lean_gate/workstreams/P078-W01-close-prime-first-success-lean-replay/p055_replay_report.json",
+        "problem_78_close_prime_square_method_first_success_lean_gate/workstreams/P078-W01-close-prime-first-success-lean-replay/close_prime_recurrence_first_success.lean"
+      ],
+      "exact_close_prime_first_success_evidence": true,
+      "final_verdict": "allow_exact_close_prime_first_success",
+      "first_success_status": "p078_zero_mismatch_certificate_ok",
+      "multiplicity": 1,
+      "public_window_source_status": "not_public_window_row",
+      "rejection_reason": "",
+      "rounding_policy_status": "not_rounding_policy_row",
+      "row_origin": "p078_retained_source_row",
+      "source_class": "exact_close_prime_first_success",
+      "source_record_id": "p078::square_root_scale_toy_half_gap"
+    },
+    {
+      "constructor": "first_success_certificate",
+      "details": {
+        "A": 16777220,
+        "N": 281474027662831,
+        "family": "fixed_bit_window_half_gap",
+        "fermat_offset": 32,
+        "first_square_offset": 32,
+        "half_gap": 32913
+      },
+      "endpoint_permission": true,
+      "evidence_paths": [
+        "problem_78_close_prime_square_method_first_success_lean_gate/workstreams/P078-W01-close-prime-first-success-lean-replay/p055_replay_report.json",
+        "problem_78_close_prime_square_method_first_success_lean_gate/workstreams/P078-W01-close-prime-first-success-lean-replay/close_prime_recurrence_first_success.lean"
+      ],
+      "exact_close_prime_first_success_evidence": true,
+      "final_verdict": "allow_exact_close_prime_first_success",
+      "first_success_status": "p078_zero_mismatch_certificate_ok",
+      "multiplicity": 1,
+      "public_window_source_status": "not_public_window_row",
+      "rejection_reason": "",
+      "rounding_policy_status": "not_rounding_policy_row",
+      "row_origin": "p078_retained_source_row",
+      "source_class": "exact_close_prime_first_success",
+      "source_record_id": "p078::fixed_bit_window_half_gap"
+    },
+    {
+      "constructor": "exact_close_prime_endpoint",
+      "details": {
+        "family": "constant_half_gap",
+        "kind": "baseline",
+        "policy": "p055_recurrence_replay_from_ceil_sqrt_to_first_square",
+        "recurrence_candidate_count": 1,
+        "strict_reduction_claimed": false,
+        "strict_reduction_over_inclusive_fermat": false
+      },
+      "endpoint_permission": true,
+      "evidence_paths": [
+        "problem_90_close_prime_public_window_source_gate/workstreams/P090-W01-public-window-source-classifier/public_window_source_classifier_report.json",
+        "problem_78_close_prime_square_method_first_success_lean_gate/workstreams/P078-W01-close-prime-first-success-lean-replay/p055_replay_report.json"
+      ],
+      "exact_close_prime_first_success_evidence": true,
+      "final_verdict": "allow_exact_close_prime_first_success",
+      "first_success_status": "p090_cross_checked_to_p078_first_success",
+      "multiplicity": 1,
+      "public_window_source_status": "inclusive_fermat_equivalent_not_public_window_only",
+      "rejection_reason": "",
+      "rounding_policy_status": "not_rounding_policy_row",
+      "row_origin": "p090_retained_source_record",
+      "source_class": "inclusive_fermat_equivalent",
+      "source_record_id": "p090::baseline::constant_half_gap"
+    },
+    {
+      "constructor": "exact_close_prime_endpoint",
+      "details": {
+        "family": "logarithmic_half_gap",
+        "kind": "baseline",
+        "policy": "p055_recurrence_replay_from_ceil_sqrt_to_first_square",
+        "recurrence_candidate_count": 1,
+        "strict_reduction_claimed": false,
+        "strict_reduction_over_inclusive_fermat": false
+      },
+      "endpoint_permission": true,
+      "evidence_paths": [
+        "problem_90_close_prime_public_window_source_gate/workstreams/P090-W01-public-window-source-classifier/public_window_source_classifier_report.json",
+        "problem_78_close_prime_square_method_first_success_lean_gate/workstreams/P078-W01-close-prime-first-success-lean-replay/p055_replay_report.json"
+      ],
+      "exact_close_prime_first_success_evidence": true,
+      "final_verdict": "allow_exact_close_prime_first_success",
+      "first_success_status": "p090_cross_checked_to_p078_first_success",
+      "multiplicity": 1,
+      "public_window_source_status": "inclusive_fermat_equivalent_not_public_window_only",
+      "rejection_reason": "",
+      "rounding_policy_status": "not_rounding_policy_row",
+      "row_origin": "p090_retained_source_record",
+      "source_class": "inclusive_fermat_equivalent",
+      "source_record_id": "p090::baseline::logarithmic_half_gap"
+    },
+    {
+      "constructor": "exact_close_prime_endpoint",
+      "details": {
+        "family": "power_of_two_half_gap",
+        "kind": "baseline",
+        "policy": "p055_recurrence_replay_from_ceil_sqrt_to_first_square",
+        "recurrence_candidate_count": 9,
+        "strict_reduction_claimed": false,
+        "strict_reduction_over_inclusive_fermat": false
+      },
+      "endpoint_permission": true,
+      "evidence_paths": [
+        "problem_90_close_prime_public_window_source_gate/workstreams/P090-W01-public-window-source-classifier/public_window_source_classifier_report.json",
+        "problem_78_close_prime_square_method_first_success_lean_gate/workstreams/P078-W01-close-prime-first-success-lean-replay/p055_replay_report.json"
+      ],
+      "exact_close_prime_first_success_evidence": true,
+      "final_verdict": "allow_exact_close_prime_first_success",
+      "first_success_status": "p090_cross_checked_to_p078_first_success",
+      "multiplicity": 1,
+      "public_window_source_status": "inclusive_fermat_equivalent_not_public_window_only",
+      "rejection_reason": "",
+      "rounding_policy_status": "not_rounding_policy_row",
+      "row_origin": "p090_retained_source_record",
+      "source_class": "inclusive_fermat_equivalent",
+      "source_record_id": "p090::baseline::power_of_two_half_gap"
+    },
+    {
+      "constructor": "exact_close_prime_endpoint",
+      "details": {
+        "family": "square_root_scale_toy_half_gap",
+        "kind": "baseline",
+        "policy": "p055_recurrence_replay_from_ceil_sqrt_to_first_square",
+        "recurrence_candidate_count": 19,
+        "strict_reduction_claimed": false,
+        "strict_reduction_over_inclusive_fermat": false
+      },
+      "endpoint_permission": true,
+      "evidence_paths": [
+        "problem_90_close_prime_public_window_source_gate/workstreams/P090-W01-public-window-source-classifier/public_window_source_classifier_report.json",
+        "problem_78_close_prime_square_method_first_success_lean_gate/workstreams/P078-W01-close-prime-first-success-lean-replay/p055_replay_report.json"
+      ],
+      "exact_close_prime_first_success_evidence": true,
+      "final_verdict": "allow_exact_close_prime_first_success",
+      "first_success_status": "p090_cross_checked_to_p078_first_success",
+      "multiplicity": 1,
+      "public_window_source_status": "inclusive_fermat_equivalent_not_public_window_only",
+      "rejection_reason": "",
+      "rounding_policy_status": "not_rounding_policy_row",
+      "row_origin": "p090_retained_source_record",
+      "source_class": "inclusive_fermat_equivalent",
+      "source_record_id": "p090::baseline::square_root_scale_toy_half_gap"
+    },
+    {
+      "constructor": "exact_close_prime_endpoint",
+      "details": {
+        "family": "fixed_bit_window_half_gap",
+        "kind": "baseline",
+        "policy": "p055_recurrence_replay_from_ceil_sqrt_to_first_square",
+        "recurrence_candidate_count": 33,
+        "strict_reduction_claimed": false,
+        "strict_reduction_over_inclusive_fermat": false
+      },
+      "endpoint_permission": true,
+      "evidence_paths": [
+        "problem_90_close_prime_public_window_source_gate/workstreams/P090-W01-public-window-source-classifier/public_window_source_classifier_report.json",
+        "problem_78_close_prime_square_method_first_success_lean_gate/workstreams/P078-W01-close-prime-first-success-lean-replay/p055_replay_report.json"
+      ],
+      "exact_close_prime_first_success_evidence": true,
+      "final_verdict": "allow_exact_close_prime_first_success",
+      "first_success_status": "p090_cross_checked_to_p078_first_success",
+      "multiplicity": 1,
+      "public_window_source_status": "inclusive_fermat_equivalent_not_public_window_only",
+      "rejection_reason": "",
+      "rounding_policy_status": "not_rounding_policy_row",
+      "row_origin": "p090_retained_source_record",
+      "source_class": "inclusive_fermat_equivalent",
+      "source_record_id": "p090::baseline::fixed_bit_window_half_gap"
+    },
+    {
+      "constructor": "public_window_only",
+      "details": {
+        "family": "constant_half_gap",
+        "kind": "control",
+        "policy": "k_from_0_to_predeclared_family_cap",
+        "recurrence_candidate_count": 1,
+        "strict_reduction_claimed": false,
+        "strict_reduction_over_inclusive_fermat": false
+      },
+      "endpoint_permission": false,
+      "evidence_paths": [
+        "problem_90_close_prime_public_window_source_gate/workstreams/P090-W01-public-window-source-classifier/public_window_source_classifier_report.json",
+        "problem_78_close_prime_square_method_first_success_lean_gate/workstreams/P078-W01-close-prime-first-success-lean-replay/p055_replay_report.json"
+      ],
+      "exact_close_prime_first_success_evidence": false,
+      "final_verdict": "deny_public_window_only",
+      "first_success_status": "not_promoted_from_public_window",
+      "multiplicity": 1,
+      "public_window_source_status": "public_predeclared",
+      "rejection_reason": "public_window_source_without_retained_exact_close_prime_first_success_endpoint",
+      "rounding_policy_status": "not_rounding_policy_row",
+      "row_origin": "p090_retained_source_record",
+      "source_class": "public_predeclared",
+      "source_record_id": "p090::control::constant_half_gap::public_family_cap"
+    },
+    {
+      "constructor": "adaptive_source_only",
+      "details": {
+        "family": "constant_half_gap",
+        "kind": "control",
+        "policy": "singleton_window_from_explicitly_supplied_half_gap",
+        "recurrence_candidate_count": 1,
+        "strict_reduction_claimed": false,
+        "strict_reduction_over_inclusive_fermat": false
+      },
+      "endpoint_permission": false,
+      "evidence_paths": [
+        "problem_90_close_prime_public_window_source_gate/workstreams/P090-W01-public-window-source-classifier/public_window_source_classifier_report.json",
+        "problem_78_close_prime_square_method_first_success_lean_gate/workstreams/P078-W01-close-prime-first-success-lean-replay/p055_replay_report.json"
+      ],
+      "exact_close_prime_first_success_evidence": false,
+      "final_verdict": "deny_adaptive_source_only",
+      "first_success_status": "not_promoted_from_adaptive_or_supplied_source",
+      "multiplicity": 1,
+      "public_window_source_status": "supplied_gap_window",
+      "rejection_reason": "supplied_gap_window_side_information_not_endpoint_permission",
+      "rounding_policy_status": "not_rounding_policy_row",
+      "row_origin": "p090_retained_source_record",
+      "source_class": "supplied_gap_window",
+      "source_record_id": "p090::control::constant_half_gap::supplied_gap_singleton"
+    },
+    {
+      "constructor": "adaptive_source_only",
+      "details": {
+        "family": "constant_half_gap",
+        "kind": "control",
+        "policy": "singleton_window_from_hidden_factor_midpoint",
+        "recurrence_candidate_count": 1,
+        "strict_reduction_claimed": false,
+        "strict_reduction_over_inclusive_fermat": false
+      },
+      "endpoint_permission": false,
+      "evidence_paths": [
+        "problem_90_close_prime_public_window_source_gate/workstreams/P090-W01-public-window-source-classifier/public_window_source_classifier_report.json",
+        "problem_78_close_prime_square_method_first_success_lean_gate/workstreams/P078-W01-close-prime-first-success-lean-replay/p055_replay_report.json"
+      ],
+      "exact_close_prime_first_success_evidence": false,
+      "final_verdict": "deny_adaptive_source_only",
+      "first_success_status": "not_promoted_from_adaptive_or_supplied_source",
+      "multiplicity": 1,
+      "public_window_source_status": "factor_seeded",
+      "rejection_reason": "factor_seeded_side_information_not_endpoint_permission",
+      "rounding_policy_status": "not_rounding_policy_row",
+      "row_origin": "p090_retained_source_record",
+      "source_class": "factor_seeded",
+      "source_record_id": "p090::control::constant_half_gap::factor_seeded_singleton"
+    },
+    {
+      "constructor": "first_success_certificate",
+      "details": {
+        "family": "constant_half_gap",
+        "kind": "control",
+        "policy": "k_from_0_to_first_square_offset_inclusive",
+        "recurrence_candidate_count": 1,
+        "strict_reduction_claimed": false,
+        "strict_reduction_over_inclusive_fermat": false
+      },
+      "endpoint_permission": true,
+      "evidence_paths": [
+        "problem_90_close_prime_public_window_source_gate/workstreams/P090-W01-public-window-source-classifier/public_window_source_classifier_report.json",
+        "problem_78_close_prime_square_method_first_success_lean_gate/workstreams/P078-W01-close-prime-first-success-lean-replay/p055_replay_report.json"
+      ],
+      "exact_close_prime_first_success_evidence": true,
+      "final_verdict": "allow_exact_close_prime_first_success",
+      "first_success_status": "p090_cross_checked_to_p078_first_success",
+      "multiplicity": 1,
+      "public_window_source_status": "inclusive_fermat_equivalent_not_public_window_only",
+      "rejection_reason": "",
+      "rounding_policy_status": "not_rounding_policy_row",
+      "row_origin": "p090_retained_source_record",
+      "source_class": "inclusive_fermat_equivalent",
+      "source_record_id": "p090::control::constant_half_gap::inclusive_fermat_replay"
+    },
+    {
+      "constructor": "public_window_only",
+      "details": {
+        "family": "logarithmic_half_gap",
+        "kind": "control",
+        "policy": "k_from_0_to_predeclared_family_cap",
+        "recurrence_candidate_count": 1,
+        "strict_reduction_claimed": false,
+        "strict_reduction_over_inclusive_fermat": false
+      },
+      "endpoint_permission": false,
+      "evidence_paths": [
+        "problem_90_close_prime_public_window_source_gate/workstreams/P090-W01-public-window-source-classifier/public_window_source_classifier_report.json",
+        "problem_78_close_prime_square_method_first_success_lean_gate/workstreams/P078-W01-close-prime-first-success-lean-replay/p055_replay_report.json"
+      ],
+      "exact_close_prime_first_success_evidence": false,
+      "final_verdict": "deny_public_window_only",
+      "first_success_status": "not_promoted_from_public_window",
+      "multiplicity": 1,
+      "public_window_source_status": "public_predeclared",
+      "rejection_reason": "public_window_source_without_retained_exact_close_prime_first_success_endpoint",
+      "rounding_policy_status": "not_rounding_policy_row",
+      "row_origin": "p090_retained_source_record",
+      "source_class": "public_predeclared",
+      "source_record_id": "p090::control::logarithmic_half_gap::public_family_cap"
+    },
+    {
+      "constructor": "adaptive_source_only",
+      "details": {
+        "family": "logarithmic_half_gap",
+        "kind": "control",
+        "policy": "singleton_window_from_explicitly_supplied_half_gap",
+        "recurrence_candidate_count": 1,
+        "strict_reduction_claimed": false,
+        "strict_reduction_over_inclusive_fermat": false
+      },
+      "endpoint_permission": false,
+      "evidence_paths": [
+        "problem_90_close_prime_public_window_source_gate/workstreams/P090-W01-public-window-source-classifier/public_window_source_classifier_report.json",
+        "problem_78_close_prime_square_method_first_success_lean_gate/workstreams/P078-W01-close-prime-first-success-lean-replay/p055_replay_report.json"
+      ],
+      "exact_close_prime_first_success_evidence": false,
+      "final_verdict": "deny_adaptive_source_only",
+      "first_success_status": "not_promoted_from_adaptive_or_supplied_source",
+      "multiplicity": 1,
+      "public_window_source_status": "supplied_gap_window",
+      "rejection_reason": "supplied_gap_window_side_information_not_endpoint_permission",
+      "rounding_policy_status": "not_rounding_policy_row",
+      "row_origin": "p090_retained_source_record",
+      "source_class": "supplied_gap_window",
+      "source_record_id": "p090::control::logarithmic_half_gap::supplied_gap_singleton"
+    },
+    {
+      "constructor": "adaptive_source_only",
+      "details": {
+        "family": "logarithmic_half_gap",
+        "kind": "control",
+        "policy": "singleton_window_from_hidden_factor_midpoint",
+        "recurrence_candidate_count": 1,
+        "strict_reduction_claimed": false,
+        "strict_reduction_over_inclusive_fermat": false
+      },
+      "endpoint_permission": false,
+      "evidence_paths": [
+        "problem_90_close_prime_public_window_source_gate/workstreams/P090-W01-public-window-source-classifier/public_window_source_classifier_report.json",
+        "problem_78_close_prime_square_method_first_success_lean_gate/workstreams/P078-W01-close-prime-first-success-lean-replay/p055_replay_report.json"
+      ],
+      "exact_close_prime_first_success_evidence": false,
+      "final_verdict": "deny_adaptive_source_only",
+      "first_success_status": "not_promoted_from_adaptive_or_supplied_source",
+      "multiplicity": 1,
+      "public_window_source_status": "factor_seeded",
+      "rejection_reason": "factor_seeded_side_information_not_endpoint_permission",
+      "rounding_policy_status": "not_rounding_policy_row",
+      "row_origin": "p090_retained_source_record",
+      "source_class": "factor_seeded",
+      "source_record_id": "p090::control::logarithmic_half_gap::factor_seeded_singleton"
+    },
+    {
+      "constructor": "first_success_certificate",
+      "details": {
+        "family": "logarithmic_half_gap",
+        "kind": "control",
+        "policy": "k_from_0_to_first_square_offset_inclusive",
+        "recurrence_candidate_count": 1,
+        "strict_reduction_claimed": false,
+        "strict_reduction_over_inclusive_fermat": false
+      },
+      "endpoint_permission": true,
+      "evidence_paths": [
+        "problem_90_close_prime_public_window_source_gate/workstreams/P090-W01-public-window-source-classifier/public_window_source_classifier_report.json",
+        "problem_78_close_prime_square_method_first_success_lean_gate/workstreams/P078-W01-close-prime-first-success-lean-replay/p055_replay_report.json"
+      ],
+      "exact_close_prime_first_success_evidence": true,
+      "final_verdict": "allow_exact_close_prime_first_success",
+      "first_success_status": "p090_cross_checked_to_p078_first_success",
+      "multiplicity": 1,
+      "public_window_source_status": "inclusive_fermat_equivalent_not_public_window_only",
+      "rejection_reason": "",
+      "rounding_policy_status": "not_rounding_policy_row",
+      "row_origin": "p090_retained_source_record",
+      "source_class": "inclusive_fermat_equivalent",
+      "source_record_id": "p090::control::logarithmic_half_gap::inclusive_fermat_replay"
+    },
+    {
+      "constructor": "public_window_only",
+      "details": {
+        "family": "power_of_two_half_gap",
+        "kind": "control",
+        "policy": "k_from_0_to_predeclared_family_cap",
+        "recurrence_candidate_count": 9,
+        "strict_reduction_claimed": false,
+        "strict_reduction_over_inclusive_fermat": false
+      },
+      "endpoint_permission": false,
+      "evidence_paths": [
+        "problem_90_close_prime_public_window_source_gate/workstreams/P090-W01-public-window-source-classifier/public_window_source_classifier_report.json",
+        "problem_78_close_prime_square_method_first_success_lean_gate/workstreams/P078-W01-close-prime-first-success-lean-replay/p055_replay_report.json"
+      ],
+      "exact_close_prime_first_success_evidence": false,
+      "final_verdict": "deny_public_window_only",
+      "first_success_status": "not_promoted_from_public_window",
+      "multiplicity": 1,
+      "public_window_source_status": "public_predeclared",
+      "rejection_reason": "public_window_source_without_retained_exact_close_prime_first_success_endpoint",
+      "rounding_policy_status": "not_rounding_policy_row",
+      "row_origin": "p090_retained_source_record",
+      "source_class": "public_predeclared",
+      "source_record_id": "p090::control::power_of_two_half_gap::public_family_cap"
+    },
+    {
+      "constructor": "adaptive_source_only",
+      "details": {
+        "family": "power_of_two_half_gap",
+        "kind": "control",
+        "policy": "singleton_window_from_explicitly_supplied_half_gap",
+        "recurrence_candidate_count": 1,
+        "strict_reduction_claimed": true,
+        "strict_reduction_over_inclusive_fermat": true
+      },
+      "endpoint_permission": false,
+      "evidence_paths": [
+        "problem_90_close_prime_public_window_source_gate/workstreams/P090-W01-public-window-source-classifier/public_window_source_classifier_report.json",
+        "problem_78_close_prime_square_method_first_success_lean_gate/workstreams/P078-W01-close-prime-first-success-lean-replay/p055_replay_report.json"
+      ],
+      "exact_close_prime_first_success_evidence": false,
+      "final_verdict": "deny_adaptive_source_only",
+      "first_success_status": "not_promoted_from_adaptive_or_supplied_source",
+      "multiplicity": 1,
+      "public_window_source_status": "supplied_gap_window",
+      "rejection_reason": "supplied_gap_window_side_information_not_endpoint_permission",
+      "rounding_policy_status": "not_rounding_policy_row",
+      "row_origin": "p090_retained_source_record",
+      "source_class": "supplied_gap_window",
+      "source_record_id": "p090::control::power_of_two_half_gap::supplied_gap_singleton"
+    },
+    {
+      "constructor": "adaptive_source_only",
+      "details": {
+        "family": "power_of_two_half_gap",
+        "kind": "control",
+        "policy": "singleton_window_from_hidden_factor_midpoint",
+        "recurrence_candidate_count": 1,
+        "strict_reduction_claimed": false,
+        "strict_reduction_over_inclusive_fermat": true
+      },
+      "endpoint_permission": false,
+      "evidence_paths": [
+        "problem_90_close_prime_public_window_source_gate/workstreams/P090-W01-public-window-source-classifier/public_window_source_classifier_report.json",
+        "problem_78_close_prime_square_method_first_success_lean_gate/workstreams/P078-W01-close-prime-first-success-lean-replay/p055_replay_report.json"
+      ],
+      "exact_close_prime_first_success_evidence": false,
+      "final_verdict": "deny_adaptive_source_only",
+      "first_success_status": "not_promoted_from_adaptive_or_supplied_source",
+      "multiplicity": 1,
+      "public_window_source_status": "factor_seeded",
+      "rejection_reason": "factor_seeded_side_information_not_endpoint_permission",
+      "rounding_policy_status": "not_rounding_policy_row",
+      "row_origin": "p090_retained_source_record",
+      "source_class": "factor_seeded",
+      "source_record_id": "p090::control::power_of_two_half_gap::factor_seeded_singleton"
+    },
+    {
+      "constructor": "first_success_certificate",
+      "details": {
+        "family": "power_of_two_half_gap",
+        "kind": "control",
+        "policy": "k_from_0_to_first_square_offset_inclusive",
+        "recurrence_candidate_count": 9,
+        "strict_reduction_claimed": false,
+        "strict_reduction_over_inclusive_fermat": false
+      },
+      "endpoint_permission": true,
+      "evidence_paths": [
+        "problem_90_close_prime_public_window_source_gate/workstreams/P090-W01-public-window-source-classifier/public_window_source_classifier_report.json",
+        "problem_78_close_prime_square_method_first_success_lean_gate/workstreams/P078-W01-close-prime-first-success-lean-replay/p055_replay_report.json"
+      ],
+      "exact_close_prime_first_success_evidence": true,
+      "final_verdict": "allow_exact_close_prime_first_success",
+      "first_success_status": "p090_cross_checked_to_p078_first_success",
+      "multiplicity": 1,
+      "public_window_source_status": "inclusive_fermat_equivalent_not_public_window_only",
+      "rejection_reason": "",
+      "rounding_policy_status": "not_rounding_policy_row",
+      "row_origin": "p090_retained_source_record",
+      "source_class": "inclusive_fermat_equivalent",
+      "source_record_id": "p090::control::power_of_two_half_gap::inclusive_fermat_replay"
+    },
+    {
+      "constructor": "public_window_only",
+      "details": {
+        "family": "square_root_scale_toy_half_gap",
+        "kind": "control",
+        "policy": "k_from_0_to_predeclared_family_cap",
+        "recurrence_candidate_count": 19,
+        "strict_reduction_claimed": false,
+        "strict_reduction_over_inclusive_fermat": false
+      },
+      "endpoint_permission": false,
+      "evidence_paths": [
+        "problem_90_close_prime_public_window_source_gate/workstreams/P090-W01-public-window-source-classifier/public_window_source_classifier_report.json",
+        "problem_78_close_prime_square_method_first_success_lean_gate/workstreams/P078-W01-close-prime-first-success-lean-replay/p055_replay_report.json"
+      ],
+      "exact_close_prime_first_success_evidence": false,
+      "final_verdict": "deny_public_window_only",
+      "first_success_status": "not_promoted_from_public_window",
+      "multiplicity": 1,
+      "public_window_source_status": "public_predeclared",
+      "rejection_reason": "public_window_source_without_retained_exact_close_prime_first_success_endpoint",
+      "rounding_policy_status": "not_rounding_policy_row",
+      "row_origin": "p090_retained_source_record",
+      "source_class": "public_predeclared",
+      "source_record_id": "p090::control::square_root_scale_toy_half_gap::public_family_cap"
+    },
+    {
+      "constructor": "adaptive_source_only",
+      "details": {
+        "family": "square_root_scale_toy_half_gap",
+        "kind": "control",
+        "policy": "singleton_window_from_explicitly_supplied_half_gap",
+        "recurrence_candidate_count": 1,
+        "strict_reduction_claimed": true,
+        "strict_reduction_over_inclusive_fermat": true
+      },
+      "endpoint_permission": false,
+      "evidence_paths": [
+        "problem_90_close_prime_public_window_source_gate/workstreams/P090-W01-public-window-source-classifier/public_window_source_classifier_report.json",
+        "problem_78_close_prime_square_method_first_success_lean_gate/workstreams/P078-W01-close-prime-first-success-lean-replay/p055_replay_report.json"
+      ],
+      "exact_close_prime_first_success_evidence": false,
+      "final_verdict": "deny_adaptive_source_only",
+      "first_success_status": "not_promoted_from_adaptive_or_supplied_source",
+      "multiplicity": 1,
+      "public_window_source_status": "supplied_gap_window",
+      "rejection_reason": "supplied_gap_window_side_information_not_endpoint_permission",
+      "rounding_policy_status": "not_rounding_policy_row",
+      "row_origin": "p090_retained_source_record",
+      "source_class": "supplied_gap_window",
+      "source_record_id": "p090::control::square_root_scale_toy_half_gap::supplied_gap_singleton"
+    },
+    {
+      "constructor": "adaptive_source_only",
+      "details": {
+        "family": "square_root_scale_toy_half_gap",
+        "kind": "control",
+        "policy": "singleton_window_from_hidden_factor_midpoint",
+        "recurrence_candidate_count": 1,
+        "strict_reduction_claimed": false,
+        "strict_reduction_over_inclusive_fermat": true
+      },
+      "endpoint_permission": false,
+      "evidence_paths": [
+        "problem_90_close_prime_public_window_source_gate/workstreams/P090-W01-public-window-source-classifier/public_window_source_classifier_report.json",
+        "problem_78_close_prime_square_method_first_success_lean_gate/workstreams/P078-W01-close-prime-first-success-lean-replay/p055_replay_report.json"
+      ],
+      "exact_close_prime_first_success_evidence": false,
+      "final_verdict": "deny_adaptive_source_only",
+      "first_success_status": "not_promoted_from_adaptive_or_supplied_source",
+      "multiplicity": 1,
+      "public_window_source_status": "factor_seeded",
+      "rejection_reason": "factor_seeded_side_information_not_endpoint_permission",
+      "rounding_policy_status": "not_rounding_policy_row",
+      "row_origin": "p090_retained_source_record",
+      "source_class": "factor_seeded",
+      "source_record_id": "p090::control::square_root_scale_toy_half_gap::factor_seeded_singleton"
+    },
+    {
+      "constructor": "first_success_certificate",
+      "details": {
+        "family": "square_root_scale_toy_half_gap",
+        "kind": "control",
+        "policy": "k_from_0_to_first_square_offset_inclusive",
+        "recurrence_candidate_count": 19,
+        "strict_reduction_claimed": false,
+        "strict_reduction_over_inclusive_fermat": false
+      },
+      "endpoint_permission": true,
+      "evidence_paths": [
+        "problem_90_close_prime_public_window_source_gate/workstreams/P090-W01-public-window-source-classifier/public_window_source_classifier_report.json",
+        "problem_78_close_prime_square_method_first_success_lean_gate/workstreams/P078-W01-close-prime-first-success-lean-replay/p055_replay_report.json"
+      ],
+      "exact_close_prime_first_success_evidence": true,
+      "final_verdict": "allow_exact_close_prime_first_success",
+      "first_success_status": "p090_cross_checked_to_p078_first_success",
+      "multiplicity": 1,
+      "public_window_source_status": "inclusive_fermat_equivalent_not_public_window_only",
+      "rejection_reason": "",
+      "rounding_policy_status": "not_rounding_policy_row",
+      "row_origin": "p090_retained_source_record",
+      "source_class": "inclusive_fermat_equivalent",
+      "source_record_id": "p090::control::square_root_scale_toy_half_gap::inclusive_fermat_replay"
+    },
+    {
+      "constructor": "public_window_only",
+      "details": {
+        "family": "fixed_bit_window_half_gap",
+        "kind": "control",
+        "policy": "k_from_0_to_predeclared_family_cap",
+        "recurrence_candidate_count": 33,
+        "strict_reduction_claimed": false,
+        "strict_reduction_over_inclusive_fermat": false
+      },
+      "endpoint_permission": false,
+      "evidence_paths": [
+        "problem_90_close_prime_public_window_source_gate/workstreams/P090-W01-public-window-source-classifier/public_window_source_classifier_report.json",
+        "problem_78_close_prime_square_method_first_success_lean_gate/workstreams/P078-W01-close-prime-first-success-lean-replay/p055_replay_report.json"
+      ],
+      "exact_close_prime_first_success_evidence": false,
+      "final_verdict": "deny_public_window_only",
+      "first_success_status": "not_promoted_from_public_window",
+      "multiplicity": 1,
+      "public_window_source_status": "public_predeclared",
+      "rejection_reason": "public_window_source_without_retained_exact_close_prime_first_success_endpoint",
+      "rounding_policy_status": "not_rounding_policy_row",
+      "row_origin": "p090_retained_source_record",
+      "source_class": "public_predeclared",
+      "source_record_id": "p090::control::fixed_bit_window_half_gap::public_family_cap"
+    },
+    {
+      "constructor": "adaptive_source_only",
+      "details": {
+        "family": "fixed_bit_window_half_gap",
+        "kind": "control",
+        "policy": "singleton_window_from_explicitly_supplied_half_gap",
+        "recurrence_candidate_count": 1,
+        "strict_reduction_claimed": true,
+        "strict_reduction_over_inclusive_fermat": true
+      },
+      "endpoint_permission": false,
+      "evidence_paths": [
+        "problem_90_close_prime_public_window_source_gate/workstreams/P090-W01-public-window-source-classifier/public_window_source_classifier_report.json",
+        "problem_78_close_prime_square_method_first_success_lean_gate/workstreams/P078-W01-close-prime-first-success-lean-replay/p055_replay_report.json"
+      ],
+      "exact_close_prime_first_success_evidence": false,
+      "final_verdict": "deny_adaptive_source_only",
+      "first_success_status": "not_promoted_from_adaptive_or_supplied_source",
+      "multiplicity": 1,
+      "public_window_source_status": "supplied_gap_window",
+      "rejection_reason": "supplied_gap_window_side_information_not_endpoint_permission",
+      "rounding_policy_status": "not_rounding_policy_row",
+      "row_origin": "p090_retained_source_record",
+      "source_class": "supplied_gap_window",
+      "source_record_id": "p090::control::fixed_bit_window_half_gap::supplied_gap_singleton"
+    },
+    {
+      "constructor": "adaptive_source_only",
+      "details": {
+        "family": "fixed_bit_window_half_gap",
+        "kind": "control",
+        "policy": "singleton_window_from_hidden_factor_midpoint",
+        "recurrence_candidate_count": 1,
+        "strict_reduction_claimed": false,
+        "strict_reduction_over_inclusive_fermat": true
+      },
+      "endpoint_permission": false,
+      "evidence_paths": [
+        "problem_90_close_prime_public_window_source_gate/workstreams/P090-W01-public-window-source-classifier/public_window_source_classifier_report.json",
+        "problem_78_close_prime_square_method_first_success_lean_gate/workstreams/P078-W01-close-prime-first-success-lean-replay/p055_replay_report.json"
+      ],
+      "exact_close_prime_first_success_evidence": false,
+      "final_verdict": "deny_adaptive_source_only",
+      "first_success_status": "not_promoted_from_adaptive_or_supplied_source",
+      "multiplicity": 1,
+      "public_window_source_status": "factor_seeded",
+      "rejection_reason": "factor_seeded_side_information_not_endpoint_permission",
+      "rounding_policy_status": "not_rounding_policy_row",
+      "row_origin": "p090_retained_source_record",
+      "source_class": "factor_seeded",
+      "source_record_id": "p090::control::fixed_bit_window_half_gap::factor_seeded_singleton"
+    },
+    {
+      "constructor": "first_success_certificate",
+      "details": {
+        "family": "fixed_bit_window_half_gap",
+        "kind": "control",
+        "policy": "k_from_0_to_first_square_offset_inclusive",
+        "recurrence_candidate_count": 33,
+        "strict_reduction_claimed": false,
+        "strict_reduction_over_inclusive_fermat": false
+      },
+      "endpoint_permission": true,
+      "evidence_paths": [
+        "problem_90_close_prime_public_window_source_gate/workstreams/P090-W01-public-window-source-classifier/public_window_source_classifier_report.json",
+        "problem_78_close_prime_square_method_first_success_lean_gate/workstreams/P078-W01-close-prime-first-success-lean-replay/p055_replay_report.json"
+      ],
+      "exact_close_prime_first_success_evidence": true,
+      "final_verdict": "allow_exact_close_prime_first_success",
+      "first_success_status": "p090_cross_checked_to_p078_first_success",
+      "multiplicity": 1,
+      "public_window_source_status": "inclusive_fermat_equivalent_not_public_window_only",
+      "rejection_reason": "",
+      "rounding_policy_status": "not_rounding_policy_row",
+      "row_origin": "p090_retained_source_record",
+      "source_class": "inclusive_fermat_equivalent",
+      "source_record_id": "p090::control::fixed_bit_window_half_gap::inclusive_fermat_replay"
+    },
+    {
+      "constructor": "rounding_policy_only",
+      "details": {
+        "endpoint_source_mismatch_count": 0,
+        "generated_variant_count": 405,
+        "label_counts": {
+          "factor_seeded": 90,
+          "inclusive_fermat_equivalent": 135,
+          "public_predeclared": 90,
+          "supplied_gap_window": 90
+        },
+        "p090_record_count": 25
+      },
+      "endpoint_permission": false,
+      "evidence_paths": [
+        "problem_111_fermat_window_rounding_endpoint_policy_gate/workstreams/P111-W01-rounding-endpoint-policy-linter/rounding_endpoint_linter_report.json"
+      ],
+      "exact_close_prime_first_success_evidence": false,
+      "final_verdict": "deny_rounding_policy_only",
+      "first_success_status": "aggregate_not_retained_exact_first_success_evidence",
+      "multiplicity": 405,
+      "public_window_source_status": "public_strict_reduction_count=0",
+      "rejection_reason": "rounding_policy_aggregate_is_not_endpoint_permission",
+      "rounding_policy_status": "p111_checked_rounding_endpoint_policy_aggregate",
+      "row_origin": "p111_retained_aggregate_report",
+      "source_class": "rounding_policy_endpoint_aggregate",
+      "source_record_id": "p111::rounding_endpoint_policy_variants"
+    },
+    {
+      "constructor": "balanced_gap_lower_bound",
+      "details": {
+        "fixture_role": "balanced gap lower-bound side condition"
+      },
+      "endpoint_permission": false,
+      "evidence_paths": [
+        "problem_25_balanced_gap_fermat_offset_lower_bound/workstreams/P025-W01-balanced-gap-offset-lower-bound/balanced_gap_offset_lower_bound.lean"
+      ],
+      "exact_close_prime_first_success_evidence": false,
+      "final_verdict": "deny_balanced_gap_lower_bound_only",
+      "first_success_status": "lower_bound_only_not_first_success",
+      "multiplicity": 1,
+      "public_window_source_status": "not_public_window_row",
+      "rejection_reason": "balanced_gap_lower_bound_fixture_is_not_endpoint_permission",
+      "rounding_policy_status": "not_rounding_policy_row",
+      "row_origin": "fail_closed_guard_row",
+      "source_class": "balanced_gap_lower_bound_only",
+      "source_record_id": "guard::balanced_gap_lower_bound::P025"
+    },
+    {
+      "constructor": "unsupported_fermat_endpoint_claim",
+      "details": {
+        "fixture_role": "closed-vocabulary unsupported constructor guard"
+      },
+      "endpoint_permission": false,
+      "evidence_paths": [],
+      "exact_close_prime_first_success_evidence": false,
+      "final_verdict": "deny_unsupported_fermat_endpoint_claim",
+      "first_success_status": "unsupported",
+      "multiplicity": 1,
+      "public_window_source_status": "unsupported",
+      "rejection_reason": "unsupported_constructor_has_no_retained_endpoint_evidence",
+      "rounding_policy_status": "unsupported",
+      "row_origin": "fail_closed_guard_row",
+      "source_class": "unsupported_endpoint_claim",
+      "source_record_id": "guard::unsupported_fermat_endpoint_claim"
+    }
+  ],
+  "source_row_counts": {
+    "fail_closed_guard_rows": 2,
+    "p078_rows": 5,
+    "p090_records": 25,
+    "p111_aggregate_reports": 1
+  },
+  "status": "passed",
+  "work_order_id": "P174-W01-fermat-endpoint-normal-form-lean-bridge"
+}

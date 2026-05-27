@@ -1,0 +1,18 @@
+claims:
+  - id: P651-C1
+    status: supported
+    statement: >-
+      The W01 paired checker accepts 24 retained P618/P627 row-local
+      direct-GCD/product positive witnesses and rejects 12 P636 branch-summary
+      classes as summary-only factor-certificate evidence.
+    evidence:
+      - workstreams/P651-W01-multiplier-retained-direct-gcd-summary-pairing/report.json
+      - workstreams/P651-W01-multiplier-retained-direct-gcd-summary-pairing/retained_direct_gcd_positive_rows.csv
+      - workstreams/P651-W01-multiplier-retained-direct-gcd-summary-pairing/summary_rejection_rows.csv
+      - workstreams/P651-W01-multiplier-retained-direct-gcd-summary-pairing/MultiplierRetainedDirectGcdSummaryPairing.lean
+    claim_boundary: >-
+      Finite supplied toy multiplier retained direct-GCD/product
+      factor-certificate evidence only; no multiplier discovery, factor
+      search, public-N factor recovery, asymptotic speed-up, or practical
+      RSA-break claim.
+    checked_at: "2026-05-25T00:29:05Z"

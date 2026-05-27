@@ -1,0 +1,45 @@
+claims:
+  - id: P092-C01
+    status: checked
+    type: finite_cpu_policy_normal_form_replay
+    statement: >-
+      P092-W01 normalizes all 25 P090 source-label records plus 20 deterministic
+      generated endpoint-policy specs into a compact policy normal form with
+      zero endpoint-source mismatches, zero public-only strict-reduction flags,
+      zero supplied-window public-recovery records, and zero factor-seeded
+      supported public claims.
+    evidence:
+      - path: problem_92_public_fermat_window_policy_normal_form_gate/workstreams/P092-W01-policy-normal-form-gate/policy_normal_form_gate.py
+      - path: problem_92_public_fermat_window_policy_normal_form_gate/workstreams/P092-W01-policy-normal-form-gate/policy_specs.json
+      - path: problem_92_public_fermat_window_policy_normal_form_gate/workstreams/P092-W01-policy-normal-form-gate/policy_normal_form_replay_report.json
+      - path: problem_92_public_fermat_window_policy_normal_form_gate/workstreams/P092-W01-policy-normal-form-gate/RESULT.md
+    verification:
+      - command: python3 problem_92_public_fermat_window_policy_normal_form_gate/workstreams/P092-W01-policy-normal-form-gate/policy_normal_form_gate.py --self-test
+        result: pass_25_p090_records_20_generated_specs_zero_mismatches_zero_public_strict_reductions
+      - command: python3 -m json.tool problem_92_public_fermat_window_policy_normal_form_gate/workstreams/P092-W01-policy-normal-form-gate/policy_normal_form_replay_report.json >/dev/null
+        result: pass_valid_json
+    boundaries:
+      - finite P090 records and deterministic generated policy specs only
+      - supplied-window reductions are side-information records, not public recovery from N
+      - factor-seeded endpoint policies are rejected from supported public claims
+      - no practical RSA break, public close-prime detector, average-case RSA theorem, asymptotic speed-up, GNFS/Coppersmith/lattice claim, GPU claim, or remote-compute claim
+  - id: P092-C02
+    status: checked
+    type: lean_interval_normal_form_lemma
+    statement: >-
+      The Lean theorem `inclusive_fermat_prefix_not_strict_reduction` proves
+      that a local interval window exactly equal to the inclusive Fermat prefix
+      from candidate 0 through the first square is not a strict candidate-count
+      reduction against inclusive Fermat accounting.
+    evidence:
+      - path: problem_92_public_fermat_window_policy_normal_form_gate/workstreams/P092-W01-policy-normal-form-gate/policy_normal_form.lean
+      - path: problem_92_public_fermat_window_policy_normal_form_gate/workstreams/P092-W01-policy-normal-form-gate/RESULT.md
+    verification:
+      - command: lean problem_92_public_fermat_window_policy_normal_form_gate/workstreams/P092-W01-policy-normal-form-gate/policy_normal_form.lean
+        result: pass
+      - command: rg -n "s[o]rry|adm[i]t|ax[i]om|uns[a]fe" problem_92_public_fermat_window_policy_normal_form_gate/workstreams/P092-W01-policy-normal-form-gate
+        result: no_matches
+    boundaries:
+      - local natural-number interval-count lemma only
+      - does not prove a factoring method or a public close-prime detector
+      - does not extend beyond inclusive Fermat-prefix candidate accounting

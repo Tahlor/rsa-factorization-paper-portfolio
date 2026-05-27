@@ -1,0 +1,304 @@
+{
+  "all_checks_passed": true,
+  "bounded_claim": "For the selected P056 product-only rows with M in {15, 21}, exact CPU enumeration of ordered unit residue pairs compatible with N mod M matches phi(M), P056 count, and P056 product_only_count. This is a fixture replay only and does not assert factor recovery.",
+  "command_lines": [
+    "python3 problem_70_public_product_residue_multiplicity_lean_barrier/workstreams/P070-W01-public-product-residue-multiplicity-lean-barrier/replay_p056_product_only.py --write-json"
+  ],
+  "generated_at": "2026-05-22T09:26:59Z",
+  "mismatch_counts": {
+    "p056_count_mismatch": 0,
+    "p056_product_only_count_mismatch": 0,
+    "phi_mismatch": 0
+  },
+  "problem_id": "problem_70",
+  "row_count": 12,
+  "rows": [
+    {
+      "M": 15,
+      "N_mod_M": 14,
+      "bits": 32,
+      "observed_ordered_unit_pair_count": 8,
+      "p056_count": 8,
+      "p056_count_matches": true,
+      "p056_product_only_count": 8,
+      "p056_product_only_count_matches": true,
+      "phi_M": 8,
+      "phi_matches": true,
+      "sample_id": "b32_s1",
+      "witness_pairs": [
+        [
+          1,
+          14
+        ],
+        [
+          2,
+          7
+        ]
+      ]
+    },
+    {
+      "M": 21,
+      "N_mod_M": 8,
+      "bits": 32,
+      "observed_ordered_unit_pair_count": 12,
+      "p056_count": 12,
+      "p056_count_matches": true,
+      "p056_product_only_count": 12,
+      "p056_product_only_count_matches": true,
+      "phi_M": 12,
+      "phi_matches": true,
+      "sample_id": "b32_s1",
+      "witness_pairs": [
+        [
+          1,
+          8
+        ],
+        [
+          2,
+          4
+        ]
+      ]
+    },
+    {
+      "M": 15,
+      "N_mod_M": 8,
+      "bits": 32,
+      "observed_ordered_unit_pair_count": 8,
+      "p056_count": 8,
+      "p056_count_matches": true,
+      "p056_product_only_count": 8,
+      "p056_product_only_count_matches": true,
+      "phi_M": 8,
+      "phi_matches": true,
+      "sample_id": "b32_s2",
+      "witness_pairs": [
+        [
+          1,
+          8
+        ],
+        [
+          2,
+          4
+        ]
+      ]
+    },
+    {
+      "M": 21,
+      "N_mod_M": 5,
+      "bits": 32,
+      "observed_ordered_unit_pair_count": 12,
+      "p056_count": 12,
+      "p056_count_matches": true,
+      "p056_product_only_count": 12,
+      "p056_product_only_count_matches": true,
+      "phi_M": 12,
+      "phi_matches": true,
+      "sample_id": "b32_s2",
+      "witness_pairs": [
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          13
+        ]
+      ]
+    },
+    {
+      "M": 15,
+      "N_mod_M": 8,
+      "bits": 48,
+      "observed_ordered_unit_pair_count": 8,
+      "p056_count": 8,
+      "p056_count_matches": true,
+      "p056_product_only_count": 8,
+      "p056_product_only_count_matches": true,
+      "phi_M": 8,
+      "phi_matches": true,
+      "sample_id": "b48_s1",
+      "witness_pairs": [
+        [
+          1,
+          8
+        ],
+        [
+          2,
+          4
+        ]
+      ]
+    },
+    {
+      "M": 21,
+      "N_mod_M": 17,
+      "bits": 48,
+      "observed_ordered_unit_pair_count": 12,
+      "p056_count": 12,
+      "p056_count_matches": true,
+      "p056_product_only_count": 12,
+      "p056_product_only_count_matches": true,
+      "phi_M": 12,
+      "phi_matches": true,
+      "sample_id": "b48_s1",
+      "witness_pairs": [
+        [
+          1,
+          17
+        ],
+        [
+          2,
+          19
+        ]
+      ]
+    },
+    {
+      "M": 15,
+      "N_mod_M": 11,
+      "bits": 48,
+      "observed_ordered_unit_pair_count": 8,
+      "p056_count": 8,
+      "p056_count_matches": true,
+      "p056_product_only_count": 8,
+      "p056_product_only_count_matches": true,
+      "phi_M": 8,
+      "phi_matches": true,
+      "sample_id": "b48_s2",
+      "witness_pairs": [
+        [
+          1,
+          11
+        ],
+        [
+          2,
+          13
+        ]
+      ]
+    },
+    {
+      "M": 21,
+      "N_mod_M": 17,
+      "bits": 48,
+      "observed_ordered_unit_pair_count": 12,
+      "p056_count": 12,
+      "p056_count_matches": true,
+      "p056_product_only_count": 12,
+      "p056_product_only_count_matches": true,
+      "phi_M": 12,
+      "phi_matches": true,
+      "sample_id": "b48_s2",
+      "witness_pairs": [
+        [
+          1,
+          17
+        ],
+        [
+          2,
+          19
+        ]
+      ]
+    },
+    {
+      "M": 15,
+      "N_mod_M": 8,
+      "bits": 64,
+      "observed_ordered_unit_pair_count": 8,
+      "p056_count": 8,
+      "p056_count_matches": true,
+      "p056_product_only_count": 8,
+      "p056_product_only_count_matches": true,
+      "phi_M": 8,
+      "phi_matches": true,
+      "sample_id": "b64_s1",
+      "witness_pairs": [
+        [
+          1,
+          8
+        ],
+        [
+          2,
+          4
+        ]
+      ]
+    },
+    {
+      "M": 21,
+      "N_mod_M": 20,
+      "bits": 64,
+      "observed_ordered_unit_pair_count": 12,
+      "p056_count": 12,
+      "p056_count_matches": true,
+      "p056_product_only_count": 12,
+      "p056_product_only_count_matches": true,
+      "phi_M": 12,
+      "phi_matches": true,
+      "sample_id": "b64_s1",
+      "witness_pairs": [
+        [
+          1,
+          20
+        ],
+        [
+          2,
+          10
+        ]
+      ]
+    },
+    {
+      "M": 15,
+      "N_mod_M": 1,
+      "bits": 64,
+      "observed_ordered_unit_pair_count": 8,
+      "p056_count": 8,
+      "p056_count_matches": true,
+      "p056_product_only_count": 8,
+      "p056_product_only_count_matches": true,
+      "phi_M": 8,
+      "phi_matches": true,
+      "sample_id": "b64_s2",
+      "witness_pairs": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          8
+        ]
+      ]
+    },
+    {
+      "M": 21,
+      "N_mod_M": 10,
+      "bits": 64,
+      "observed_ordered_unit_pair_count": 12,
+      "p056_count": 12,
+      "p056_count_matches": true,
+      "p056_product_only_count": 12,
+      "p056_product_only_count_matches": true,
+      "phi_M": 12,
+      "phi_matches": true,
+      "sample_id": "b64_s2",
+      "witness_pairs": [
+        [
+          1,
+          10
+        ],
+        [
+          2,
+          5
+        ]
+      ]
+    }
+  ],
+  "selected_moduli": [
+    15,
+    21
+  ],
+  "source_paths": {
+    "p056_report": "problem_56_product_plus_sum_residue_source_gate/workstreams/P056-W01-product-plus-sum-residue-source-gate/product_plus_source_gate_report.json"
+  },
+  "source_sha256": {
+    "p056_report": "ab400eb2909c848370f3d793e064bc93692e06675aaac681a32425c128f5e0fc"
+  },
+  "work_order_id": "P070-W01-public-product-residue-multiplicity-lean-barrier"
+}

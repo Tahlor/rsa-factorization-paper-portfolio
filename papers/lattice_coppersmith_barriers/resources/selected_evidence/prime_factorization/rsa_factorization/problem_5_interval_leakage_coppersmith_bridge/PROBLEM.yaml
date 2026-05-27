@@ -1,0 +1,51 @@
+problem:
+  id: problem_5
+  title: "Interval-Leakage Coppersmith Bridge"
+  slug: interval_leakage_coppersmith_bridge
+  created_at: 2026-05-21T17:40:59Z
+  source_candidate: "candidate_interval_leakage_coppersmith_bridge_20260521T173740Z"
+  contribution_route: "novel_factorization_route"
+  source_type: "self_originated"
+  summary: |-
+    Catalogue Coppersmith-style polynomial systems that use explicit midpoint or gap interval leakage, with a barrier when the interval is not strong enough.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "empirical_demo"
+  success_metric: |-
+    A reproducible benchmark manifest showing either a new interval-width threshold where the Coppersmith proxy beats Fermat enumeration by at least 10x on small samples, or a certified comparison proving it does not beat the named baselines.
+  baseline: |-
+    The baseline is current Coppersmith shift synthesis accounting plus the square-gap fixed-predicate barrier; neither converts midpoint/gap interval hints into a new RSA small-root family without independent side information.
+  selection_score: "8"
+  selection_rationale: |-
+    Novelty/importance/tractability: combines two current frontier strands around a precise leakage model, could produce a useful threshold theorem, and starts with exact local accounting.
+  first_artifact: |-
+    Build a reproducible benchmark catalogue for polynomial systems using bounded midpoint or gap interval side information, reporting lattice dimension proxy, determinant-bound proxy, runtime, and recovered-factor count on 32-96 bit samples.
+  claim_boundary: |-
+    Claims are limited to exact bound accounting and small CPU demonstrations for named interval-leakage models; no claim applies to ordinary RSA moduli without the stated interval source.
+  stop_condition: |-
+    Stop if interval widths must be so small that Fermat search alone already dominates, or if the systems reproduce known partial-information attacks without a better bound.
+  paper_potential: |-
+    A bounded cryptanalysis note on when midpoint or gap interval leakage becomes enough for Coppersmith-assisted semiprime factoring.
+  next_thread_to_tug: |-
+    If a system beats the no-leak and fixed-predicate baselines, hand it to Coppersmith shift synthesis; otherwise record the interval-width threshold as a barrier.
+  right_problem_rationale: |-
+    It proposes a new RSA-specific polynomial-system family with a named side-information boundary and a CPU-local catalogue as the first artifact.
+  deprecation_check: |-
+    This is not routine GNFS tuning or generic Coppersmith intake; it tests a precise RSA interval-side-information mechanism against existing Coppersmith and Fermat barriers.
+  source_motivation: |-
+    Current Coppersmith work needs independent side information, and square-gap work has a formal barrier for fixed residues; interval leakage is a concrete bridge to test.
+  data_and_compute_plan: |-
+    Pure Python symbolic monomial/shift accounting and small balanced-semiprime generation; use shared scratch for generated catalogues and leave only compact manifests in artifacts if promoted.
+  source_paths_or_urls:
+    - rsa_factorization/problem_1_coppersmith_shift_synthesis/STATUS.md
+    - rsa_factorization/problem_2_square_gap_residue_filters/STATUS.md
+    - https://artifacts.iacr.org/eurocrypt/2025/a13/index.html
+    - https://iacr.org/cryptodb/data/paper.php?pubkey=35638
+    - rsa_factorization/RESEARCH_FRONTIER_2026-05-21.md
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: "2026-05-21T18:02:04Z"
+  closed_by: "problem_5_manager"
+  decision_basis: "Closed by manager review 2026-05-21T18:02:04Z: P005-W01 is complete; the deterministic midpoint/gap interval catalogue has 90 rows over 15 balanced semiprime samples, direct interval enumeration recovered every row, and no Coppersmith-style proxy row cleared the feasible-plus-10x-better comparison against Fermat. The problem stop condition is triggered for the named interval models, and no distinct solver-ready leakage model is recorded."

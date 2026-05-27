@@ -1,0 +1,87 @@
+{
+  "problem_id": "problem_2",
+  "artifact_status": "p002_w06_complete",
+  "created_at": "2026-05-21T05:09:23Z",
+  "updated_at": "2026-05-21T07:59:00Z",
+  "artifacts": [
+    {
+      "path": "rsa_factorization/problem_2_square_gap_residue_filters/artifacts/square_gap_filter_benchmark.py",
+      "kind": "benchmark_script",
+      "verification": "python3 rsa_factorization/problem_2_square_gap_residue_filters/artifacts/square_gap_filter_benchmark.py --self-test"
+    },
+    {
+      "path": "rsa_factorization/problem_2_square_gap_residue_filters/artifacts/square_gap_filter_results.json",
+      "kind": "benchmark_results",
+      "rows": 108
+    },
+    {
+      "path": "rsa_factorization/problem_2_square_gap_residue_filters/artifacts/square_gap_filter_summary.md",
+      "kind": "summary"
+    },
+    {
+      "path": "rsa_factorization/problem_2_square_gap_residue_filters/artifacts/square_gap_filter_proof_note.md",
+      "kind": "proof_note"
+    },
+    {
+      "path": "rsa_factorization/problem_2_square_gap_residue_filters/workstreams/P002-W02-square-gap-soundness-formalization/square_gap_soundness_certificate.lean",
+      "kind": "lean_certificate",
+      "verification": "lean rsa_factorization/problem_2_square_gap_residue_filters/workstreams/P002-W02-square-gap-soundness-formalization/square_gap_soundness_certificate.lean"
+    },
+    {
+      "path": "rsa_factorization/problem_2_square_gap_residue_filters/workstreams/P002-W02-square-gap-soundness-formalization/period_density_baseline_note.md",
+      "kind": "proof_note",
+      "verification": "review note; period-density baseline is not Lean-checked"
+    },
+    {
+      "path": "rsa_factorization/problem_2_square_gap_residue_filters/workstreams/P002-W02-square-gap-soundness-formalization/RESULT.md",
+      "kind": "worker_result"
+    },
+    {
+      "path": "rsa_factorization/problem_2_square_gap_residue_filters/workstreams/P002-W03-period-density-lean-baseline/period_density_baseline_certificate.lean",
+      "kind": "lean_certificate",
+      "verification": "lean rsa_factorization/problem_2_square_gap_residue_filters/workstreams/P002-W03-period-density-lean-baseline/period_density_baseline_certificate.lean"
+    },
+    {
+      "path": "rsa_factorization/problem_2_square_gap_residue_filters/workstreams/P002-W03-period-density-lean-baseline/period_density_square_gap_note.md",
+      "kind": "proof_note",
+      "verification": "review note; square-gap predicate is connected to the generic fixed-predicate theorem"
+    },
+    {
+      "path": "rsa_factorization/problem_2_square_gap_residue_filters/workstreams/P002-W03-period-density-lean-baseline/RESULT.md",
+      "kind": "worker_result"
+    },
+    {
+      "path": "rsa_factorization/problem_2_square_gap_residue_filters/workstreams/P002-W04-arbitrary-interval-density-bound/interval_density_bound_certificate.lean",
+      "kind": "lean_certificate",
+      "verification": "lean rsa_factorization/problem_2_square_gap_residue_filters/workstreams/P002-W04-arbitrary-interval-density-bound/interval_density_bound_certificate.lean"
+    },
+    {
+      "path": "rsa_factorization/problem_2_square_gap_residue_filters/workstreams/P002-W04-arbitrary-interval-density-bound/interval_density_square_gap_note.md",
+      "kind": "proof_note",
+      "verification": "review note; arbitrary interval bound is connected to Fermat candidate windows"
+    },
+    {
+      "path": "rsa_factorization/problem_2_square_gap_residue_filters/workstreams/P002-W04-arbitrary-interval-density-bound/RESULT.md",
+      "kind": "worker_result"
+    },
+    {
+      "path": "rsa_factorization/problem_2_square_gap_residue_filters/workstreams/P002-W05-fixed-predicate-barrier-writeup/fixed_predicate_barrier_note.md",
+      "kind": "proof_note",
+      "verification": "review note; packages P002-W01 through P002-W04 into a bounded fixed-predicate barrier statement"
+    },
+    {
+      "path": "rsa_factorization/problem_2_square_gap_residue_filters/workstreams/P002-W05-fixed-predicate-barrier-writeup/RESULT.md",
+      "kind": "worker_result"
+    },
+    {
+      "path": "rsa_factorization/problem_2_square_gap_residue_filters/WORKING_PAPER.md",
+      "kind": "manuscript_draft",
+      "verification": "review note; theorem/proposition dependencies cite P002-W01 through P002-W05 artifacts and commands"
+    },
+    {
+      "path": "rsa_factorization/problem_2_square_gap_residue_filters/workstreams/P002-W06-short-note-manuscript-polish/RESULT.md",
+      "kind": "worker_result"
+    }
+  ],
+  "shared_scratch": "/home/ubuntu/Projects/shared_resources/scratch/rsa_square_gap_residue_filters"
+}

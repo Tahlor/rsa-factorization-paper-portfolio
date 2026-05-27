@@ -1,0 +1,27 @@
+claims:
+  - id: P248-W01-finite-replay-payload-guard
+    status: supported
+    statement: >-
+      For the named local P110/P198/P234/P236 predecessor artifacts, the P248
+      W01 replay checker and Std-only Lean guard support endpoint evidence only
+      when retained replay/payload endpoint evidence or an accepted P236 endpoint
+      constructor remains; replay-field missing, payload-join missing,
+      dependency-mask-only, public-discovery-only, endpoint-payload-only,
+      unsupported dependency-claim, and malformed/drift rows are denied.
+    evidence_kind: mixed_replay_and_formal_guard
+    scope: >-
+      Finite retained RSA-style relation-dependency replay/payload rows from the
+      named local predecessor artifacts only.
+    evidence:
+      - problem_248_relation_dependency_replay_payload_lean_guard/workstreams/P248-W01-relation-dependency-replay-payload-lean-guard/p248_replay_payload_guard_report.json
+      - problem_248_relation_dependency_replay_payload_lean_guard/workstreams/P248-W01-relation-dependency-replay-payload-lean-guard/p248_replay_payload_guard_summary.csv
+      - problem_248_relation_dependency_replay_payload_lean_guard/workstreams/P248-W01-relation-dependency-replay-payload-lean-guard/replay_payload_guard.lean
+      - problem_248_relation_dependency_replay_payload_lean_guard/workstreams/P248-W01-relation-dependency-replay-payload-lean-guard/RESULT.md
+      - problem_248_relation_dependency_replay_payload_lean_guard/artifacts/manifest.json
+    commands:
+      - lean problem_248_relation_dependency_replay_payload_lean_guard/workstreams/P248-W01-relation-dependency-replay-payload-lean-guard/replay_payload_guard.lean
+      - python3 problem_248_relation_dependency_replay_payload_lean_guard/workstreams/P248-W01-relation-dependency-replay-payload-lean-guard/p248_replay_payload_guard.py --self-test --update-manifest
+    exclusions: >-
+      Does not assert relation generation, dependency solving, factor recovery,
+      asymptotic speed-up, accelerator relevance, paid API use, private
+      credentials, bounties, leaderboards, or practical RSA breakage.

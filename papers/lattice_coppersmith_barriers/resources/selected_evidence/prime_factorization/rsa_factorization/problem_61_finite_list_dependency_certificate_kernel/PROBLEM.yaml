@@ -1,0 +1,51 @@
+problem:
+  id: problem_61
+  title: "Finite-List Dependency Certificate Kernel"
+  slug: finite_list_dependency_certificate_kernel
+  created_at: 2026-05-22T08:00:57Z
+  source_candidate: "candidate_finite_list_dependency_certificate_kernel_20260522T063837Z"
+  contribution_route: "unpublished_formalization"
+  source_type: "self_originated"
+  summary: |-
+    Generalize the two-relation dependency endpoint into a finite-list Lean certificate kernel for supplied square-congruence relation dependencies.
+  domain: "formal_methods"
+  field: "formal_methods"
+  progress_mode: "lean_proof"
+  success_metric: |-
+    Lean checks a finite-list base case and one nontrivial induction or fold lemma, or records the exact proof blocker, with a reproducible fixture replay matching P036 dependency rows.
+  baseline: |-
+    P023 two-relation dependency kernel, P036 rank-threshold replay, and P011 factor-certificate kernel.
+  selection_score: "8"
+  selection_rationale: |-
+    It strengthens proof-carrying certificate infrastructure at the exact point where relation mechanisms hand off to factors.
+  first_artifact: |-
+    Create a Lean skeleton for a finite list of supplied relation rows plus a dependency mask, deriving an aggregate square congruence before invoking P011-style gcd endpoints.
+  claim_boundary: |-
+    Claims are limited to supplied finite relation rows and supplied dependency masks. No relation generation, dependency discovery speed-up, smoothness yield, asymptotic factoring, or practical RSA break is claimed.
+  stop_condition: |-
+    Stop if the finite-list statement cannot be kept generator-independent or if it is fully subsumed by P023 plus handwritten two-row composition.
+  paper_potential: |-
+    A reusable Lean appendix theorem for finite square-congruence dependency certificates, covering variable-length supplied masks.
+  next_thread_to_tug: |-
+    Start with a three-row dependency fixture from P036, then state the list fold invariant before proving the general theorem.
+  right_problem_rationale: |-
+    Fits the frontier as exact certificate infrastructure for RSA semiprime square-congruence factoring mechanisms.
+  deprecation_check: |-
+    Deprecate if no reusable finite-list proof target remains after importing P023/P011, or if the work becomes generic proof-engineering without RSA factor-certificate semantics.
+  source_motivation: |-
+    P023 proves a compact two-relation dependency kernel and P036 shows rank-threshold dependencies in finite relation matrices. A finite-list kernel would provide the exact certificate endpoint for supplied dependency masks.
+  data_and_compute_plan: |-
+    Lean proof skeleton plus CPU replay of existing finite dependency fixtures. No new relation generation, larger sweeps, remote accelerators, paid APIs, private credentials, GPU work, or GNFS tuning.
+  source_paths_or_urls:
+    - problem_23_multi_relation_dependency_certificate_kernel/STATUS.md
+    - problem_23_multi_relation_dependency_certificate_kernel/workstreams/P023-W01-lean-two-relation-dependency-kernel/two_relation_dependency_kernel.lean
+    - problem_36_relation_matrix_rank_threshold_gate/STATUS.md
+    - problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W01-factor-certificate-kernel/factor_certificate_kernel.lean
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: "2026-05-22T08:10:14Z"
+  closed_by: "problem_61_manager"
+  close_reason: "success metric met; finite-list supplied dependency certificate kernel complete"
+  decision_basis: "Closed by manager review 2026-05-22T08:10:14Z: P061-W01 is complete; Lean checks a placeholder-free finite-list supplied dependency kernel with empty-list base, reusable cons/fold step, arbitrary-list product congruence, aggregate square-congruence derivation, and P011-style plus/minus gcd endpoints. The artifact includes a compact three-row modulo-15 fixture with a nontrivial minus-gcd endpoint. No further narrow P61 solver order is justified without broadening into paper packaging, richer mask syntax, larger fixture replay, relation generation, dependency discovery, smoothness-yield claims, or practical RSA-break claims."

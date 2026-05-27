@@ -1,0 +1,154 @@
+{
+  "artifacts": [
+    {
+      "path": "rsa_factorization/problem_7_independent_odd_gap_source_gate/workstreams/P007-W01-source-gate-ambiguity-harness/source_gate_ambiguity_harness.py",
+      "kind": "source_gate_ambiguity_checker",
+      "work_order_id": "P007-W01-source-gate-ambiguity-harness",
+      "verification": "python3 rsa_factorization/problem_7_independent_odd_gap_source_gate/workstreams/P007-W01-source-gate-ambiguity-harness/source_gate_ambiguity_harness.py --self-test"
+    },
+    {
+      "path": "rsa_factorization/problem_7_independent_odd_gap_source_gate/workstreams/P007-W01-source-gate-ambiguity-harness/source_gate_ambiguity_results.json",
+      "kind": "source_gate_ambiguity_results",
+      "work_order_id": "P007-W01-source-gate-ambiguity-harness",
+      "sample_bit_sizes": [32, 48, 64, 80],
+      "low_bit_exponents_k": [8, 16],
+      "moduli": [3, 5, 17, 257, 65537],
+      "checked_rows": 40,
+      "nonunique_rows": 38,
+      "unique_rows": 2,
+      "verification": "python3 -m json.tool rsa_factorization/problem_7_independent_odd_gap_source_gate/workstreams/P007-W01-source-gate-ambiguity-harness/source_gate_ambiguity_results.json >/dev/null"
+    },
+    {
+      "path": "rsa_factorization/problem_7_independent_odd_gap_source_gate/workstreams/P007-W01-source-gate-ambiguity-harness/source_gate_proof_note.md",
+      "kind": "source_gate_proof_note",
+      "work_order_id": "P007-W01-source-gate-ambiguity-harness"
+    },
+    {
+      "path": "rsa_factorization/problem_7_independent_odd_gap_source_gate/workstreams/P007-W01-source-gate-ambiguity-harness/source_gate_statement_targets.lean",
+      "kind": "lean_statement_skeleton",
+      "work_order_id": "P007-W01-source-gate-ambiguity-harness",
+      "lean_checked": true,
+      "sorry_count": 2,
+      "verification": "lean rsa_factorization/problem_7_independent_odd_gap_source_gate/workstreams/P007-W01-source-gate-ambiguity-harness/source_gate_statement_targets.lean"
+    },
+    {
+      "path": "rsa_factorization/problem_7_independent_odd_gap_source_gate/workstreams/P007-W01-source-gate-ambiguity-harness/RESULT.md",
+      "kind": "worker_result",
+      "work_order_id": "P007-W01-source-gate-ambiguity-harness"
+    },
+    {
+      "path": "rsa_factorization/problem_7_independent_odd_gap_source_gate/workstreams/P007-W02-lean-source-gate-proof-pass/source_gate_proof_pass.lean",
+      "kind": "lean_proof_pass",
+      "work_order_id": "P007-W02-lean-source-gate-proof-pass",
+      "lean_checked": true,
+      "placeholder_count": 0,
+      "proved_theorems": [
+        "public_product_leaves_only_compatible_relation",
+        "finite_witness_nonunique_gap_certificate",
+        "singleton_gap_condition_is_public_product_boundary",
+        "low_bits_reachability_from_explicit_witness",
+        "low_bits_reachability_mod_one"
+      ],
+      "blocked_theorems": [
+        "low_bits_impose_no_fixed_odd_residue"
+      ],
+      "verification": "lean rsa_factorization/problem_7_independent_odd_gap_source_gate/workstreams/P007-W02-lean-source-gate-proof-pass/source_gate_proof_pass.lean"
+    },
+    {
+      "path": "rsa_factorization/problem_7_independent_odd_gap_source_gate/workstreams/P007-W02-lean-source-gate-proof-pass/LOW_BIT_REACHABILITY_BLOCKER.md",
+      "kind": "lean_blocker_note",
+      "work_order_id": "P007-W02-lean-source-gate-proof-pass",
+      "blocked_theorem": "low_bits_impose_no_fixed_odd_residue",
+      "missing_lemma": "coprime_mul_mod_surjective"
+    },
+    {
+      "path": "rsa_factorization/problem_7_independent_odd_gap_source_gate/workstreams/P007-W02-lean-source-gate-proof-pass/RESULT.md",
+      "kind": "worker_result",
+      "work_order_id": "P007-W02-lean-source-gate-proof-pass"
+    },
+    {
+      "path": "rsa_factorization/problem_7_independent_odd_gap_source_gate/workstreams/P007-W03-coprime-mul-surjectivity-lean/coprime_mul_surjectivity.lean",
+      "kind": "lean_proof_pass",
+      "work_order_id": "P007-W03-coprime-mul-surjectivity-lean",
+      "lean_checked": true,
+      "placeholder_count": 0,
+      "proved_theorems": [
+        "coprime_mul_mod_surjective",
+        "pow_two_coprime_of_odd",
+        "low_bits_impose_no_fixed_odd_residue"
+      ],
+      "verification": "lean rsa_factorization/problem_7_independent_odd_gap_source_gate/workstreams/P007-W03-coprime-mul-surjectivity-lean/coprime_mul_surjectivity.lean"
+    },
+    {
+      "path": "rsa_factorization/problem_7_independent_odd_gap_source_gate/workstreams/P007-W03-coprime-mul-surjectivity-lean/RESULT.md",
+      "kind": "worker_result",
+      "work_order_id": "P007-W03-coprime-mul-surjectivity-lean"
+    },
+    {
+      "path": "rsa_factorization/problem_7_independent_odd_gap_source_gate/workstreams/P007-W04-claim-composition-note/claim_composition_note.md",
+      "kind": "claim_composition_note",
+      "work_order_id": "P007-W04-claim-composition-note",
+      "composes_evidence": [
+        "P007-W01-source-gate-ambiguity-harness",
+        "P007-W02-lean-source-gate-proof-pass",
+        "P007-W03-coprime-mul-surjectivity-lean"
+      ],
+      "claim_boundary": "General low-bit reachability is Lean-checked for positive odd moduli; public-product non-uniqueness remains finite and row-scoped to P007-W01 certificates."
+    },
+    {
+      "path": "rsa_factorization/problem_7_independent_odd_gap_source_gate/workstreams/P007-W04-claim-composition-note/RESULT.md",
+      "kind": "worker_result",
+      "work_order_id": "P007-W04-claim-composition-note"
+    },
+    {
+      "path": "rsa_factorization/problem_7_independent_odd_gap_source_gate/workstreams/P007-W05-w01-paper-table/extract_w01_table.py",
+      "kind": "table_extractor",
+      "work_order_id": "P007-W05-w01-paper-table",
+      "source": "rsa_factorization/problem_7_independent_odd_gap_source_gate/workstreams/P007-W01-source-gate-ambiguity-harness/source_gate_ambiguity_results.json",
+      "verification": "python3 rsa_factorization/problem_7_independent_odd_gap_source_gate/workstreams/P007-W05-w01-paper-table/extract_w01_table.py"
+    },
+    {
+      "path": "rsa_factorization/problem_7_independent_odd_gap_source_gate/workstreams/P007-W05-w01-paper-table/w01_finite_ambiguity_table.md",
+      "kind": "paper_table_markdown",
+      "work_order_id": "P007-W05-w01-paper-table",
+      "checked_rows": 40,
+      "nonunique_rows": 38,
+      "unique_rows": 2,
+      "singleton_boundary_rows": 2,
+      "claim_boundary": "Finite extraction from P007-W01 JSON; public-product non-uniqueness remains row-scoped."
+    },
+    {
+      "path": "rsa_factorization/problem_7_independent_odd_gap_source_gate/workstreams/P007-W05-w01-paper-table/w01_modulus_summary.csv",
+      "kind": "paper_table_csv",
+      "work_order_id": "P007-W05-w01-paper-table",
+      "columns": [
+        "m",
+        "checked_row_count",
+        "nonunique_row_count",
+        "unique_row_count",
+        "compatible_gap_count_range",
+        "every_true_gap_present"
+      ]
+    },
+    {
+      "path": "rsa_factorization/problem_7_independent_odd_gap_source_gate/workstreams/P007-W05-w01-paper-table/w01_singleton_boundaries.csv",
+      "kind": "boundary_table_csv",
+      "work_order_id": "P007-W05-w01-paper-table",
+      "columns": [
+        "sample_bits",
+        "sample_index",
+        "k",
+        "m",
+        "N_mod_m",
+        "true_gap_residue"
+      ]
+    },
+    {
+      "path": "rsa_factorization/problem_7_independent_odd_gap_source_gate/workstreams/P007-W05-w01-paper-table/RESULT.md",
+      "kind": "worker_result",
+      "work_order_id": "P007-W05-w01-paper-table"
+    }
+  ],
+  "created_at": "2026-05-21T17:40:59Z",
+  "problem": "problem_7"
+}

@@ -1,0 +1,92 @@
+{
+  "artifacts": [
+    {
+      "path": "problem_48_approx_phi_interval_direct_baseline_gate/workstreams/P048-W01-approx-phi-interval-catalogue/approx_phi_interval_catalogue.py",
+      "kind": "deterministic pure-Python harness",
+      "sha256": "e927e5ecaca082371ef8b9cd6461573593717467cae819ddfdd518e1511b7ef6"
+    },
+    {
+      "path": "problem_48_approx_phi_interval_direct_baseline_gate/workstreams/P048-W01-approx-phi-interval-catalogue/approx_phi_interval_catalogue.json",
+      "kind": "compact JSON catalogue",
+      "sha256": "ffecc6b3287a0b40e8ebff7fca1948360223c4193bf5a911b8ba952930044210"
+    },
+    {
+      "path": "problem_48_approx_phi_interval_direct_baseline_gate/workstreams/P048-W01-approx-phi-interval-catalogue/RESULT.md",
+      "kind": "worker result note",
+      "sha256": "8c7d28e5a2e499671d02129fc2a314e8e122a348540ba69ecd462cc4f2505789"
+    },
+    {
+      "path": "problem_48_approx_phi_interval_direct_baseline_gate/workstreams/P048-W02-direct-baseline-derivation-table/replay_direct_baseline_table.py",
+      "kind": "pure-Python W02 direct-baseline replay script",
+      "sha256": "885341da20df932221659fd45e37824d8ecfcadabd3c503c2bc067469b2fb5a1"
+    },
+    {
+      "path": "problem_48_approx_phi_interval_direct_baseline_gate/workstreams/P048-W02-direct-baseline-derivation-table/direct_baseline_10x_table.json",
+      "kind": "compact JSON table for W01 beats_direct_10x rows",
+      "sha256": "45dbcfa41b0d3c7449cdfd7e07c1434cd05396c2cc4c89a313f7b7edd6d4e905"
+    },
+    {
+      "path": "problem_48_approx_phi_interval_direct_baseline_gate/workstreams/P048-W02-direct-baseline-derivation-table/DIRECT_BASELINE_NOTE.md",
+      "kind": "direct factor-interval derivation and claim-boundary note",
+      "sha256": "2ad79ed1d434a1bc955b00157a5eb7bdadeb7bcb1f41df73725f1eaf989d1224"
+    },
+    {
+      "path": "problem_48_approx_phi_interval_direct_baseline_gate/workstreams/P048-W02-direct-baseline-derivation-table/RESULT.md",
+      "kind": "W02 worker result note",
+      "sha256": "c4f8d1d51eb8a9e0a0a22be6298544c97706f7cc86a7993943d6023ba23cdd40"
+    }
+  ],
+  "created_at": "2026-05-22T06:52:50Z",
+  "parameters": {
+    "bit_sizes": [
+      32,
+      48,
+      64,
+      80,
+      96
+    ],
+    "direct_enumeration_cap": 10000,
+    "error_radii": [
+      0,
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64
+    ],
+    "samples_per_bits": 3,
+    "seed": 20260522,
+    "ten_x_metric_rule": "accepted_factor_pairs is nonempty and direct_candidate_space_size >= 10 * s_values_tested"
+  },
+  "problem": "problem_48",
+  "updated_at": "2026-05-22T07:28:08Z",
+  "verification_commands": [
+    "python3 problem_48_approx_phi_interval_direct_baseline_gate/workstreams/P048-W01-approx-phi-interval-catalogue/approx_phi_interval_catalogue.py --self-test",
+    "python3 problem_48_approx_phi_interval_direct_baseline_gate/workstreams/P048-W01-approx-phi-interval-catalogue/approx_phi_interval_catalogue.py",
+    "python3 -m json.tool problem_48_approx_phi_interval_direct_baseline_gate/workstreams/P048-W01-approx-phi-interval-catalogue/approx_phi_interval_catalogue.json >/dev/null",
+    "python3 problem_48_approx_phi_interval_direct_baseline_gate/workstreams/P048-W02-direct-baseline-derivation-table/replay_direct_baseline_table.py",
+    "python3 -m json.tool problem_48_approx_phi_interval_direct_baseline_gate/workstreams/P048-W02-direct-baseline-derivation-table/direct_baseline_10x_table.json >/dev/null",
+    "python3 -m json.tool problem_48_approx_phi_interval_direct_baseline_gate/artifacts/manifest.json >/dev/null"
+  ],
+  "w02_parameters": {
+    "replay_source": "problem_48_approx_phi_interval_direct_baseline_gate/workstreams/P048-W01-approx-phi-interval-catalogue/approx_phi_interval_catalogue.json",
+    "replayed_fields": [
+      "N",
+      "s_low",
+      "s_high",
+      "s_values_tested",
+      "accepted_factor_pairs"
+    ],
+    "checks": [
+      "direct_factor_interval",
+      "direct_candidate_space_size",
+      "beats_direct_10x"
+    ],
+    "rows_replayed": 122,
+    "mismatch_count": 0,
+    "compact_table_rows": 25
+  },
+  "work_order_id": "P048-W02-direct-baseline-derivation-table"
+}

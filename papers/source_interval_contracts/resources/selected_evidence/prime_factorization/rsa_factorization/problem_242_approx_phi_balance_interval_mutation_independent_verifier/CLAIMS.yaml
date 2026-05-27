@@ -1,0 +1,37 @@
+claims:
+  - id: P242-W01-independent-p217-verification
+    status: supported
+    evidence_kind: empirical_replay
+    statement: >-
+      A standard-library, CPU-local verifier independently parses P217's retained
+      JSON report and CSV mutation table, accounts for all 45 mutation rows,
+      recomputes the expected source-family, mutation-label, endpoint-permission,
+      and zero forbidden-promotion counters, verifies P217 manifest SHA256
+      coverage for named local P129/P153/P167/P191/P203 inputs and P217 outputs,
+      and checks available predecessor coverage summaries without importing,
+      invoking, or mechanically reusing P217's mutation implementation.
+    evidence:
+      - problem_242_approx_phi_balance_interval_mutation_independent_verifier/workstreams/P242-W01-p217-mutation-independent-verifier/p242_p217_independent_verifier.py
+      - problem_242_approx_phi_balance_interval_mutation_independent_verifier/workstreams/P242-W01-p217-mutation-independent-verifier/p242_p217_independent_verification_report.json
+      - problem_242_approx_phi_balance_interval_mutation_independent_verifier/workstreams/P242-W01-p217-mutation-independent-verifier/p242_p217_row_classification_table.csv
+      - problem_242_approx_phi_balance_interval_mutation_independent_verifier/workstreams/P242-W01-p217-mutation-independent-verifier/RESULT.md
+      - problem_217_approx_phi_balance_interval_mutation_suite/workstreams/P217-W01-approx-phi-balance-interval-mutation-suite/approx_phi_balance_interval_mutation_report.json
+      - problem_217_approx_phi_balance_interval_mutation_suite/workstreams/P217-W01-approx-phi-balance-interval-mutation-suite/mutation_table.csv
+      - problem_217_approx_phi_balance_interval_mutation_suite/artifacts/manifest.json
+      - problem_129_balance_ratio_phi_fermat_endpoint_boundary/workstreams/P129-W01-balance-phi-endpoint-boundary-linter/balance_phi_endpoint_boundary_report.json
+      - problem_153_approx_phi_singleton_permission_bridge/workstreams/P153-W01-approx-phi-singleton-permission-bridge/approx_phi_singleton_permission_bridge_report.json
+      - problem_167_approx_phi_width_endpoint_regression/workstreams/P167-W01-cross-source-endpoint-regression/cross_source_endpoint_regression_report.json
+      - problem_191_approx_phi_width_regression_lean_bridge/workstreams/P191-W01-approx-phi-width-regression-lean-bridge/approx_phi_width_regression_bridge_report.json
+      - problem_203_interval_endpoint_provenance_lean_compaction/workstreams/P203-W01-interval-endpoint-provenance-lean-compaction/interval_endpoint_provenance_compaction_report.json
+    verification_command: >-
+      python3 problem_242_approx_phi_balance_interval_mutation_independent_verifier/workstreams/P242-W01-p217-mutation-independent-verifier/p242_p217_independent_verifier.py --self-test
+    limitations:
+      - >-
+        P203 does not retain one mapping row per aggregate predecessor row; P242
+        verifies P217's P203 coverage against P203 retained top-level
+        constructor, verdict, guard, predecessor-coverage, and self-test fields.
+      - >-
+        The claim is finite retained-artifact verification only and does not
+        assert hidden phi leakage, new interval generation, public-N factor
+        recovery, asymptotic speed-up, Coppersmith/lattice/GNFS progress, remote
+        compute relevance, or practical RSA breakage.

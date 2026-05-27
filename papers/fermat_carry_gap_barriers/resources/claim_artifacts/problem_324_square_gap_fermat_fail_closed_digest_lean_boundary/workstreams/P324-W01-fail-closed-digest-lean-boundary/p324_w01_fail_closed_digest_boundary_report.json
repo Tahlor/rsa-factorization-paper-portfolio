@@ -1,0 +1,109 @@
+{
+  "claim_boundary": [
+    "Finite P294/P310/P259 row-label boundary only.",
+    "Digest mismatch, fail-closed, and non-endpoint classes do not support endpoint factor evidence in the closed P324 vocabulary.",
+    "No factor recovery, new square-gap discovery, public-N factoring, Coppersmith/lattice/GNFS progress, remote compute, paid API, private credential, bounty, leaderboard, or practical RSA-break claim."
+  ],
+  "class_counts": {
+    "digest_mismatch_provenance_blocker": 0,
+    "fail_closed_row": 11,
+    "nonendpoint_denied": 87,
+    "retained_direct_divisibility": 10,
+    "retained_endpoint_payload": 8,
+    "retained_exact_square": 10
+  },
+  "commands": [
+    "python3 problem_324_square_gap_fermat_fail_closed_digest_lean_boundary/workstreams/P324-W01-fail-closed-digest-lean-boundary/p324_w01_fail_closed_digest_boundary.py --self-test",
+    "python3 problem_324_square_gap_fermat_fail_closed_digest_lean_boundary/workstreams/P324-W01-fail-closed-digest-lean-boundary/p324_w01_fail_closed_digest_boundary.py --self-test --update-manifest",
+    "python3 -m json.tool problem_324_square_gap_fermat_fail_closed_digest_lean_boundary/workstreams/P324-W01-fail-closed-digest-lean-boundary/p324_w01_fail_closed_digest_boundary_report.json >/dev/null",
+    "lean problem_324_square_gap_fermat_fail_closed_digest_lean_boundary/workstreams/P324-W01-fail-closed-digest-lean-boundary/p324_w01_fail_closed_digest_boundary.lean",
+    "rg -n \"s[o]rry|adm[i]t|ax[i]om|const[a]nt|uns[a]fe\" problem_324_square_gap_fermat_fail_closed_digest_lean_boundary/workstreams/P324-W01-fail-closed-digest-lean-boundary",
+    "python3 -m json.tool problem_324_square_gap_fermat_fail_closed_digest_lean_boundary/artifacts/manifest.json >/dev/null"
+  ],
+  "digest_gate": {
+    "actual_sha256": "e00b2417129388767bc0221df9cf81db7f70d4b4a84a09991f6d47af8d09184b",
+    "classification": "fail_closed_manifest_digest_mismatch",
+    "current_actual_sha256": "e00b2417129388767bc0221df9cf81db7f70d4b4a84a09991f6d47af8d09184b",
+    "effect": "provenance_blocker_not_endpoint_factor_evidence",
+    "expected_sha256": "e7e3b283d5a43c57d41c2ca486b08ebc3e804f6867684d2469d4cd4bc210c678",
+    "path": "problem_259_square_gap_fermat_policy_mutation_lean_guard/workstreams/P259-W01-square-gap-fermat-policy-mutation-lean-guard/p259_w01_policy_guard_report.json",
+    "status": "mismatch"
+  },
+  "failures": [],
+  "input_paths": {
+    "p259_digest_gate_report": "problem_259_square_gap_fermat_policy_mutation_lean_guard/workstreams/P259-W01-square-gap-fermat-policy-mutation-lean-guard/p259_w01_policy_guard_report.json",
+    "p294_matrix_csv": "problem_294_square_gap_fermat_policy_guard_mismatch_matrix/workstreams/P294-W01-mismatch-aware-count-matrix/p294_w01_p230_p259_matrix.csv",
+    "p294_report": "problem_294_square_gap_fermat_policy_guard_mismatch_matrix/workstreams/P294-W01-mismatch-aware-count-matrix/p294_w01_mismatch_aware_report.json",
+    "p310_certificate": "problem_310_square_gap_fermat_digest_mismatch_boundary_certificate/workstreams/P310-W01-provenance-boundary-certificate/p310_w01_provenance_boundary_certificate.json",
+    "p310_compact_csv": "problem_310_square_gap_fermat_digest_mismatch_boundary_certificate/workstreams/P310-W01-provenance-boundary-certificate/p310_w01_provenance_boundary_rows.csv"
+  },
+  "input_sha256": {
+    "p259_digest_gate_report": "e00b2417129388767bc0221df9cf81db7f70d4b4a84a09991f6d47af8d09184b",
+    "p294_matrix_csv": "6d3cba1a9dee4c43b7d335eb08d693c9c2716bc971dae2ea3e4f1ed4181d21aa",
+    "p294_report": "06b621a8c6bbf1131eac4caf756cdfbfb928c5c60db4dfaa9e8235b5f6bd9943",
+    "p310_certificate": "194d9b26ff1259e84bd19a1bde7c4ef7d37b3c8add4ba8dd6f85a8a44d21e1e1",
+    "p310_compact_csv": "7674094fd3967053d5044ee3e4cf214be93e76f014a8bb12e0f5da30acfe6900"
+  },
+  "lean": {
+    "command": "lean problem_324_square_gap_fermat_fail_closed_digest_lean_boundary/workstreams/P324-W01-fail-closed-digest-lean-boundary/p324_w01_fail_closed_digest_boundary.lean",
+    "returncode": 0,
+    "status": "checked",
+    "stderr": "",
+    "stdout": "",
+    "theorem_names": [
+      "nonendpoint_denied_no_endpoint_evidence",
+      "fail_closed_row_no_endpoint_evidence",
+      "digest_mismatch_provenance_blocker_no_endpoint_evidence",
+      "retained_endpoint_class_bounded",
+      "allRows_length",
+      "retainedEndpointRows_length",
+      "failClosedRows_length",
+      "nonendpointDeniedRows_length",
+      "no_forbidden_endpoint_promotion",
+      "forbidden_endpoint_promotion_bool_false",
+      "all_rows_no_forbidden_endpoint_promotion",
+      "forbiddenEndpointPromotionRows_length"
+    ]
+  },
+  "output_paths": {
+    "companion_csv": "problem_324_square_gap_fermat_fail_closed_digest_lean_boundary/workstreams/P324-W01-fail-closed-digest-lean-boundary/p324_w01_companion_rows.csv",
+    "lean_boundary": "problem_324_square_gap_fermat_fail_closed_digest_lean_boundary/workstreams/P324-W01-fail-closed-digest-lean-boundary/p324_w01_fail_closed_digest_boundary.lean",
+    "report": "problem_324_square_gap_fermat_fail_closed_digest_lean_boundary/workstreams/P324-W01-fail-closed-digest-lean-boundary/p324_w01_fail_closed_digest_boundary_report.json",
+    "result": "problem_324_square_gap_fermat_fail_closed_digest_lean_boundary/workstreams/P324-W01-fail-closed-digest-lean-boundary/RESULT.md",
+    "script": "problem_324_square_gap_fermat_fail_closed_digest_lean_boundary/workstreams/P324-W01-fail-closed-digest-lean-boundary/p324_w01_fail_closed_digest_boundary.py"
+  },
+  "problem_id": "problem_324",
+  "proof_escape_scan": {
+    "matches": [],
+    "status": "passed"
+  },
+  "row_counts": {
+    "digest_mismatch_provenance_blocker_rows": 0,
+    "fail_closed_rows": 11,
+    "forbidden_endpoint_evidence_promotions": 0,
+    "matrix_rows": 126,
+    "nonendpoint_denied_rows": 87,
+    "p269_count_matrix_rows": 40,
+    "p310_compact_rows": 39,
+    "retained_endpoint_rows": 28
+  },
+  "schema_version": "p324_w01_fail_closed_digest_boundary_v1",
+  "self_test": {
+    "csv_parseability": "passed",
+    "deterministic_output": "passed",
+    "exact_counts": "passed",
+    "failures": [],
+    "json_parseability": "passed",
+    "lean_status": "checked",
+    "manifest_consistency": "not_requested",
+    "proof_escape_scan_status": "passed",
+    "source_availability": "passed",
+    "status": "passed"
+  },
+  "source_report_status": {
+    "p294_status": "passed",
+    "p310_status": "passed"
+  },
+  "status": "passed",
+  "work_order_id": "P324-W01-fail-closed-digest-lean-boundary"
+}

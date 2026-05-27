@@ -1,0 +1,282 @@
+{
+  "claim_boundary": "Finite local P300/P241/P254/P224 multiplier payload/source artifacts only; no multiplier search, factor recovery, certificate discovery, relation generation, asymptotic speed-up, GPU or remote compute, paid API use, private credentials, bounty, leaderboard, tuning, or practical RSA break.",
+  "claims_touched": [
+    "P366-C01"
+  ],
+  "closed_gap_vocabulary": [
+    "fully_superseded",
+    "p241_mapping_gap",
+    "p254_verifier_gap",
+    "certificate_coverage_gap",
+    "source_path_gap",
+    "out_of_scope_for_p300"
+  ],
+  "commands": [
+    "lean problem_366_multiplier_payload_supersession_lean_boundary/workstreams/P366-W01-multiplier-supersession-lean-boundary/p366_multiplier_supersession_boundary.lean",
+    "python3 problem_366_multiplier_payload_supersession_lean_boundary/workstreams/P366-W01-multiplier-supersession-lean-boundary/p366_multiplier_supersession_boundary.py --self-test",
+    "python3 problem_366_multiplier_payload_supersession_lean_boundary/workstreams/P366-W01-multiplier-supersession-lean-boundary/p366_multiplier_supersession_boundary.py --self-test --update-manifest",
+    "lean problem_241_multiplier_payload_source_mutation_lean_guard/workstreams/P241-W01-multiplier-payload-source-lean-guard/p241_multiplier_payload_source_guard.lean",
+    "python3 -m json.tool problem_366_multiplier_payload_supersession_lean_boundary/workstreams/P366-W01-multiplier-supersession-lean-boundary/p366_multiplier_supersession_report.json >/dev/null",
+    "python3 -m json.tool problem_366_multiplier_payload_supersession_lean_boundary/artifacts/manifest.json >/dev/null"
+  ],
+  "failures": [],
+  "gap_counts": {
+    "certificate_coverage_gap": 0,
+    "fully_superseded": 15,
+    "out_of_scope_for_p300": 5,
+    "p241_mapping_gap": 0,
+    "p254_verifier_gap": 0,
+    "source_path_gap": 0
+  },
+  "generated_at": "deterministic_no_runtime_timestamp",
+  "inherited_counter_summaries": {
+    "p241_family_mapping_counts": {
+      "erase_source_paths_or_digests": 20,
+      "force_source_policy_only_bookkeeping": 20,
+      "force_transfer_only_bookkeeping": 20,
+      "force_unsupported_multiplier_endpoint": 20,
+      "remove_endpoint_certificate_evidence": 20,
+      "remove_retained_payload_evidence": 20,
+      "set_endpoint_certificate_without_payload_or_exact_square": 20,
+      "set_exact_square_endpoint_without_endpoint_certificate": 20
+    },
+    "p241_guard_counters": {
+      "endpoint_promotions_without_retained_endpoint_support": 0,
+      "inherited_drift": 0,
+      "p219_rows_mapped": 160,
+      "unmapped_label_count": 0,
+      "unsupported_multiplier_claim_promotions": 0
+    },
+    "p254_recomputed_p241_guard_counters": {
+      "endpoint_promotions_without_retained_endpoint_support": 0,
+      "inherited_drift": 0,
+      "p219_rows_mapped": 160,
+      "unmapped_label_count": 0,
+      "unsupported_multiplier_claim_promotions": 0
+    },
+    "p300_inherited_counter_summaries": {
+      "p241_evidence_counts": {
+        "p204_payload_or_square_with_endpoint_certificate": 40,
+        "payload_deleted": 20,
+        "payload_source_present": 40,
+        "source_policy_only": 20,
+        "transfer_source_only": 20,
+        "unsupported_multiplier_claim": 20
+      },
+      "p241_family_counts": {
+        "erase_source_paths_or_digests": 20,
+        "force_source_policy_only_bookkeeping": 20,
+        "force_transfer_only_bookkeeping": 20,
+        "force_unsupported_multiplier_endpoint": 20,
+        "remove_endpoint_certificate_evidence": 20,
+        "remove_retained_payload_evidence": 20,
+        "set_endpoint_certificate_without_payload_or_exact_square": 20,
+        "set_exact_square_endpoint_without_endpoint_certificate": 20
+      },
+      "p241_guard_counters": {
+        "endpoint_promotions_without_retained_endpoint_support": 0,
+        "inherited_drift": 0,
+        "p219_rows_mapped": 160,
+        "unmapped_label_count": 0,
+        "unsupported_multiplier_claim_promotions": 0
+      },
+      "p241_permission_counts": {
+        "deny_payload_or_certificate_missing": 60,
+        "deny_source_policy_only": 30,
+        "deny_transfer_source_only": 40,
+        "deny_unsupported_multiplier_claim": 30
+      },
+      "p254_p219_guard_counters": {
+        "endpoint_promotion_count": 0,
+        "endpoint_promotions_without_exact_square_or_endpoint_certificate": 0,
+        "exact_square_rows_without_payload_complete": 0,
+        "expected_actual_mismatches": 0,
+        "mutation_count": 160,
+        "source_policy_only_acceptances": 0,
+        "transfer_only_acceptances": 0
+      },
+      "p254_recomputed_guard_counters": {
+        "endpoint_promotions_without_retained_endpoint_support": 0,
+        "inherited_drift": 0,
+        "p219_rows_mapped": 160,
+        "unmapped_label_count": 0,
+        "unsupported_multiplier_claim_promotions": 0
+      },
+      "p285_guard_counters": {
+        "denied_class_promotions": 0,
+        "mismatch_rows": 0,
+        "unmapped_mutation_labels": 0
+      },
+      "p285_promotion_counters": {
+        "endpoint_payload_deleted_rows_promoted_to_public_factor_evidence": 0,
+        "private_control_only_rows_promoted_to_public_factor_evidence": 0,
+        "schema_invalid_or_malformed_rows_promoted_to_public_factor_evidence": 0,
+        "unsupported_certificate_claim_rows_promoted_to_public_factor_evidence": 0
+      },
+      "p285_row_counts": {
+        "denied_rows": 39,
+        "mismatch_rows": 0,
+        "p216_rows": 42,
+        "p232_rows": 42,
+        "p262_rows": 42,
+        "payload_deleted_control_rows": 3,
+        "private_control_only_rows": 6,
+        "retained_payload_rows": 3,
+        "schema_invalid_or_malformed_control_rows": 27,
+        "total_rows": 42,
+        "unsupported_certificate_claim_rows": 3
+      },
+      "p290_coverage_counters": {
+        "invented_joins": 0,
+        "invented_source_paths": 0,
+        "p272_rows_without_accepted_or_denied_coverage": 0,
+        "p272_verdict_mismatches": 0,
+        "source_digest_mismatches": 0,
+        "unmapped_p216_labels": 0,
+        "unmapped_p236_buckets": 0,
+        "unmapped_p247_certificate_relevant_labels": 0,
+        "unsupported_public_discovery_promotions": 0
+      }
+    }
+  },
+  "inherited_statuses": {
+    "p241_lean_status": "passed",
+    "p241_manifest_consistency_status": "passed",
+    "p254_digest_status": "passed",
+    "p254_manifest_consistency_status": "passed",
+    "p254_status": "passed",
+    "p300_final_gap_status": "fully_superseded",
+    "p300_status": "passed"
+  },
+  "inputs": [
+    {
+      "path": "problem_300_multiplier_payload_source_supersession_audit/workstreams/P300-W01-multiplier-supersession-audit/p300_multiplier_supersession_audit_report.json",
+      "sha256": "35f0f67bb07215c4fc8b8bcda260cf2a6916bea6cf4cd446cf85240ecebfe63c"
+    },
+    {
+      "path": "problem_300_multiplier_payload_source_supersession_audit/workstreams/P300-W01-multiplier-supersession-audit/p300_multiplier_supersession_table.csv",
+      "sha256": "adb58204ddbe44327915b4c5629942aed831b42ecd48629effdc2d88e45fbe2e"
+    },
+    {
+      "path": "problem_241_multiplier_payload_source_mutation_lean_guard/workstreams/P241-W01-multiplier-payload-source-lean-guard/p241_multiplier_payload_source_guard_report.json",
+      "sha256": "ec9f6243b7e956e8ab509358f5e7da9f284a1c1956981d836f642de30d6a1458"
+    },
+    {
+      "path": "problem_241_multiplier_payload_source_mutation_lean_guard/workstreams/P241-W01-multiplier-payload-source-lean-guard/p241_multiplier_payload_source_mapping.csv",
+      "sha256": "028fbbe4e0f4ea074eea912c6cafa65c6e61e953c60249dea099ce753f4e4e7a"
+    },
+    {
+      "path": "problem_241_multiplier_payload_source_mutation_lean_guard/workstreams/P241-W01-multiplier-payload-source-lean-guard/p241_multiplier_payload_source_guard.lean",
+      "sha256": "9259d826abbf5b1f27af1f2677b67b0bc116b729db520b2deeabd3bf2fafff3b"
+    },
+    {
+      "path": "problem_254_multiplier_payload_source_independent_verifier/workstreams/P254-W01-p219-p241-independent-verifier/p254_p219_p241_independent_verification_report.json",
+      "sha256": "87ddfaf005e79b9292ca88c01a2f7784a0dfd4bea85ff26dedf98ef45c15cf80"
+    },
+    {
+      "path": "problem_224_endpoint_payload_deletion_monotonicity_formal_barrier/workstreams/P224-W01-endpoint-payload-deletion-monotonicity/p224_endpoint_payload_deletion_monotonicity_report.json",
+      "sha256": "157ea283ae75feebc125d7c052347f1955ad90da0d7ede04dddec58867d80774"
+    },
+    {
+      "path": "problem_224_endpoint_payload_deletion_monotonicity_formal_barrier/workstreams/P224-W01-endpoint-payload-deletion-monotonicity/p224_endpoint_payload_deletion_monotonicity.lean",
+      "sha256": "403741b666c4375525d852ea55b536fc8922f0f6f3a902351655c6eadb5d5101"
+    }
+  ],
+  "lean": {
+    "p241": {
+      "command": "lean problem_241_multiplier_payload_source_mutation_lean_guard/workstreams/P241-W01-multiplier-payload-source-lean-guard/p241_multiplier_payload_source_guard.lean",
+      "local_check": "local",
+      "local_or_inherited": "local",
+      "path": "problem_241_multiplier_payload_source_mutation_lean_guard/workstreams/P241-W01-multiplier-payload-source-lean-guard/p241_multiplier_payload_source_guard.lean",
+      "returncode": 0,
+      "status": "passed",
+      "stderr": "",
+      "stdout": ""
+    },
+    "p366": {
+      "command": "lean problem_366_multiplier_payload_supersession_lean_boundary/workstreams/P366-W01-multiplier-supersession-lean-boundary/p366_multiplier_supersession_boundary.lean",
+      "import_policy": "Std only",
+      "local_check": "local",
+      "path": "problem_366_multiplier_payload_supersession_lean_boundary/workstreams/P366-W01-multiplier-supersession-lean-boundary/p366_multiplier_supersession_boundary.lean",
+      "returncode": 0,
+      "status": "passed",
+      "stderr": "",
+      "stdout": "",
+      "theorem_names": [
+        "fully_superseded_without_retained_support_denied",
+        "transfer_only_denial_example",
+        "payload_deleted_denial_example",
+        "source_policy_only_denial_example",
+        "unsupported_multiplier_claim_denial_example",
+        "p219_mutation_family_not_promoted_without_retained_support",
+        "p224_denied_bookkeeping_not_promoted",
+        "retained_positive_control_not_new_factor_evidence",
+        "out_of_scope_summary_not_new_factor_evidence",
+        "transfer_only_not_promoted_as_factor_evidence",
+        "payload_deleted_not_promoted_as_factor_evidence",
+        "source_policy_only_not_promoted_as_factor_evidence",
+        "unsupported_multiplier_claim_not_promoted_as_factor_evidence"
+      ]
+    }
+  },
+  "manifest_consistency_status": "not_checked",
+  "outputs": {
+    "lean": "problem_366_multiplier_payload_supersession_lean_boundary/workstreams/P366-W01-multiplier-supersession-lean-boundary/p366_multiplier_supersession_boundary.lean",
+    "manifest": "problem_366_multiplier_payload_supersession_lean_boundary/artifacts/manifest.json",
+    "report": "problem_366_multiplier_payload_supersession_lean_boundary/workstreams/P366-W01-multiplier-supersession-lean-boundary/p366_multiplier_supersession_report.json",
+    "result": "problem_366_multiplier_payload_supersession_lean_boundary/workstreams/P366-W01-multiplier-supersession-lean-boundary/RESULT.md",
+    "table": "problem_366_multiplier_payload_supersession_lean_boundary/workstreams/P366-W01-multiplier-supersession-lean-boundary/p366_multiplier_supersession_table.csv",
+    "verifier": "problem_366_multiplier_payload_supersession_lean_boundary/workstreams/P366-W01-multiplier-supersession-lean-boundary/p366_multiplier_supersession_boundary.py"
+  },
+  "problem_id": "problem_366",
+  "proof_token_scan": {
+    "hits": [],
+    "status": "passed"
+  },
+  "recommendation": "publish as appendix material",
+  "row_coverage": {
+    "p219_family_rows": 8,
+    "p224_denied_bookkeeping_rows": 7,
+    "p224_retained_control_rows": 4,
+    "p227_summary_rows": 1,
+    "p241_mapping_rows": 20
+  },
+  "row_table_summary": {
+    "p366_row_class_counts": {
+      "p219_mutation_family": 8,
+      "p224_denied_bookkeeping": 7,
+      "p224_retained_positive_control": 4,
+      "p227_summary_row": 1
+    },
+    "promotion_verdict_counts": {
+      "denied_no_retained_endpoint_support": 15,
+      "out_of_scope_summary_not_new_factor_evidence": 1,
+      "retained_positive_control_not_new_factor_evidence": 4
+    },
+    "rows": 20
+  },
+  "schema": "p366_multiplier_supersession_boundary_v1",
+  "self_test_checks": [
+    "P300 row coverage",
+    "P300 gap counts",
+    "P300 inherited counters",
+    "P241/P254 passed status and counter agreement",
+    "P224 vocabulary availability",
+    "deterministic output",
+    "JSON parseability",
+    "Lean proof status",
+    "proof-token scan",
+    "manifest consistency when updated"
+  ],
+  "self_test_status": "passed",
+  "status": "passed",
+  "work_order_id": "P366-W01-multiplier-supersession-lean-boundary",
+  "zero_promotion_counters": {
+    "certificate_coverage_counterexamples": 0,
+    "p254_verifier_disagreements": 0,
+    "p278_revival_requirements": 0,
+    "payload_deleted_promotions": 0,
+    "transfer_only_promotions": 0,
+    "unsupported_multiplier_claim_promotions": 0
+  }
+}

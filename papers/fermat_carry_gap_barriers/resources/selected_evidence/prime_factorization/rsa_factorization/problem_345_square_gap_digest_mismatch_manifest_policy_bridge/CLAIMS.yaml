@@ -1,0 +1,41 @@
+claims:
+  - id: P345-W01-manifest-policy-bridge
+    status: verified_local
+    evidence_kind: empirical_replay
+    statement: |-
+      For the finite P324/P294 126-row square-gap/Fermat policy-guard spine,
+      P345-W01 preserves the P259 report digest mismatch as stale provenance
+      with policy decision `deny_stale_manifest_digest`, not endpoint factor
+      evidence. The bridge covers 28 retained endpoint rows, 11 fail-closed
+      rows, 87 non-endpoint denied rows, and zero forbidden endpoint-evidence
+      promotions. Retained endpoint rows remain bounded to exact-square,
+      direct-divisibility, or endpoint-payload evidence already present in the
+      predecessor artifacts.
+    evidence:
+      - problem_345_square_gap_digest_mismatch_manifest_policy_bridge/workstreams/P345-W01-manifest-policy-bridge/p345_w01_manifest_policy_bridge.py
+      - problem_345_square_gap_digest_mismatch_manifest_policy_bridge/workstreams/P345-W01-manifest-policy-bridge/p345_w01_manifest_policy_bridge_report.json
+      - problem_345_square_gap_digest_mismatch_manifest_policy_bridge/workstreams/P345-W01-manifest-policy-bridge/p345_w01_manifest_policy_bridge_rows.csv
+      - problem_345_square_gap_digest_mismatch_manifest_policy_bridge/workstreams/P345-W01-manifest-policy-bridge/RESULT.md
+      - problem_345_square_gap_digest_mismatch_manifest_policy_bridge/artifacts/manifest.json
+    inputs:
+      - problem_324_square_gap_fermat_fail_closed_digest_lean_boundary/workstreams/P324-W01-fail-closed-digest-lean-boundary/p324_w01_fail_closed_digest_boundary_report.json
+      - problem_324_square_gap_fermat_fail_closed_digest_lean_boundary/workstreams/P324-W01-fail-closed-digest-lean-boundary/p324_w01_companion_rows.csv
+      - problem_310_square_gap_fermat_digest_mismatch_boundary_certificate/workstreams/P310-W01-provenance-boundary-certificate/p310_w01_provenance_boundary_certificate.json
+      - problem_294_square_gap_fermat_policy_guard_mismatch_matrix/workstreams/P294-W01-mismatch-aware-count-matrix/p294_w01_mismatch_aware_report.json
+      - problem_294_square_gap_fermat_policy_guard_mismatch_matrix/workstreams/P294-W01-mismatch-aware-count-matrix/p294_w01_p230_p259_matrix.csv
+      - problem_269_square_gap_fermat_policy_guard_independent_verifier/workstreams/P269-W01-p259-policy-guard-independent-verifier/p269_w01_independent_verification_report.json
+      - problem_259_square_gap_fermat_policy_mutation_lean_guard/workstreams/P259-W01-square-gap-fermat-policy-mutation-lean-guard/p259_w01_policy_guard_report.json
+    verification:
+      self_test: passed
+      json_report_parse: passed
+      csv_parse: passed
+      manifest_parse: passed
+      manifest_consistency: passed
+      proof_escape_scan: not_applicable_no_p345_lean_emitted
+      optional_lean_status: not_emitted
+    boundary: |-
+      Finite retained local square-gap/Fermat policy-guard artifacts only. No
+      factor recovery, new square-gap discovery, public-N factoring,
+      asymptotic speed-up, Coppersmith/lattice/GNFS progress, GPU or remote
+      compute relevance, paid API use, private credentials, bounties,
+      leaderboards, routine tuning, or practical RSA breakage is claimed.

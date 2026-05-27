@@ -1,0 +1,65 @@
+problem:
+  id: problem_85
+  title: "Coppersmith Template Support Readiness Gate"
+  slug: coppersmith_template_support_readiness_gate
+  created_at: 2026-05-22T12:41:18Z
+  source_candidate: "candidate_coppersmith_template_support_readiness_gate_20260522T113946Z"
+  contribution_route: "unpublished_formalization"
+  source_type: "self_originated"
+  summary: |-
+    Gate Coppersmith-style templates by both independent source evidence and monomial-support readiness.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "empirical_demo"
+  success_metric: |-
+    A reproducible table classifies all available P024/P057/P079 rows with zero expected-boundary mismatches and emits explicit reject/pass reason codes for source, support, and baseline checks.
+  baseline: |-
+    P057 Coppersmith sumset monomial-budget audit, P079 support/sumset lower-bound formal gate, P024 Coppersmith template source audit, and P020 source-independence normal form.
+  selection_score: "8"
+  selection_rationale: |-
+    It protects the frontier from speculative lattice work while remaining CPU-local and source-backed.
+  first_artifact: |-
+    Build a local linter that classifies Coppersmith template rows by source independence, monomial support size, sumset lower-bound status, and direct-enumeration baseline.
+  claim_boundary: |-
+    Claims are limited to finite monomial-support and source-accounting gates for proposed Coppersmith-style templates. No LLL/BKZ run, root recovery, routine lattice tuning, hidden leakage, or practical RSA break is claimed.
+  stop_condition: |-
+    Stop if the linter cannot join source and support fields, if every row is already rejected by P024 alone, or if the output would be only prose without machine-checkable verdicts.
+  paper_potential: |-
+    Publishable as a reusable Coppersmith-intake barrier if it gives exact rejection reasons before any lattice experiment.
+  next_thread_to_tug: |-
+    Join P024 source classes with P057/P079 support fields and emit a readiness verdict table for candidate small-root templates.
+  right_problem_rationale: |-
+    Fits the frontier as a precise barrier around Coppersmith-style factoring mechanisms and avoids routine tuning.
+  deprecation_check: |-
+    Deprecate before promotion if an active or closed problem already covers this exact gate, if the first artifact cannot remain CPU-local or Lean-checkable, or if the claim would require bounties, leaderboards, routine GNFS tuning, GPU/remote acceleration, paid APIs, private credentials, or a practical RSA-break assertion beyond the stated boundary.
+  source_motivation: |-
+    P024/P020 filtered source independence, and P057/P079 established finite support/sumset lower-bound barriers. A combined readiness gate would make future Coppersmith candidates solver-ready only when both source and support preconditions are met.
+  data_and_compute_plan: |-
+    CPU-local template-field linter plus optional Lean finite-support predicate; no lattice sweeps, remote compute, GPU work, paid APIs, private credentials, or GNFS tuning.
+  source_paths_or_urls:
+    - problem_57_coppersmith_sumset_monomial_budget_gate/STATUS.md
+    - problem_57_coppersmith_sumset_monomial_budget_gate/workstreams/P057-W01-sumset-monomial-budget-audit/sumset_monomial_budget_audit_report.json
+    - problem_79_coppersmith_sumset_support_lower_bound_formal_gate/workstreams/P079-W01-support-sumset-lower-bound-formal-gate/SupportSumsetLowerBound.lean
+    - problem_24_coppersmith_template_source_audit/STATUS.md
+    - problem_20_coppersmith_source_independence_normal_form/STATUS.md
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: "2026-05-22T13:02:17Z"
+  closed_by: "problem_85_manager"
+  close_reason: "success metric met; finite Coppersmith-template readiness gate complete"
+  close_decision_basis: |-
+    P085-W01 produced the intended CPU-local readiness linter. Manager
+    verification on 2026-05-22T13:02:17Z re-ran the linter self-test, validated
+    the verdict JSON and manifest JSON, and verified all manifest SHA256
+    digests. The artifact covers all 12 P057 rows, joins all 9 P024 rows into
+    P057, joins all 7 P079 rows into P057, records 5 P057 rows as explicitly
+    not P079-covered, and preserves zero inherited mismatch counters. The
+    verdict table classifies 5 rows as reject_public_rewrite, 2 as
+    reject_redundant_source, 2 as reject_direct_baseline_dominated, and 3 as
+    control_declared_source_only, with zero ready_for_narrow_followup rows.
+    No narrow successor remains without restating the same intake gate or
+    widening into unsupported lattice reduction, root recovery, hidden leakage,
+    ordinary-RSA leakage, Coppersmith recovery, GNFS tuning, GPU/remote compute,
+    paid APIs, private credentials, or practical RSA-break scope.

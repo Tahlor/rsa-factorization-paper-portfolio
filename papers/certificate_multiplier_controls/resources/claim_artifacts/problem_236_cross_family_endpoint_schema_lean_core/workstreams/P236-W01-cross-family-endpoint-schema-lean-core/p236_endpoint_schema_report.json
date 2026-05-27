@@ -1,0 +1,417 @@
+{
+  "accepted_endpoint_constructors": [
+    "certificate_retained",
+    "direct_divisibility",
+    "endpoint_payload_present",
+    "exact_square_endpoint",
+    "nontrivial_gcd_endpoint"
+  ],
+  "alias_mappings": {
+    "P229.nonunit_gcd_endpoint": "P236.nontrivial_gcd_endpoint"
+  },
+  "claim_boundary": "Finite replay over named local P224/P227/P229 predecessor reports and the P236 Std-only endpoint-schema theorem names only; no new factor search, inferred joins, public-N factor recovery, or practical RSA break claim.",
+  "closed_constructor_vocabulary": [
+    "direct_divisibility",
+    "exact_square_endpoint",
+    "nontrivial_gcd_endpoint",
+    "endpoint_payload_present",
+    "certificate_retained",
+    "payload_deleted",
+    "source_only",
+    "blocker_reason_present",
+    "unsupported_public_factor_claim",
+    "malformed_or_drifted"
+  ],
+  "closed_verdict_vocabulary": [
+    "schema_supported",
+    "schema_denied",
+    "fail_closed"
+  ],
+  "constructor_table": {
+    "path": "problem_236_cross_family_endpoint_schema_lean_core/workstreams/P236-W01-cross-family-endpoint-schema-lean-core/p236_constructor_table.csv",
+    "row_bucket_count": 208
+  },
+  "input_reports": {
+    "P224": {
+      "path": "problem_224_endpoint_payload_deletion_monotonicity_formal_barrier/workstreams/P224-W01-endpoint-payload-deletion-monotonicity/p224_endpoint_payload_deletion_monotonicity_report.json",
+      "sha256": "157ea283ae75feebc125d7c052347f1955ad90da0d7ede04dddec58867d80774"
+    },
+    "P224_Lean": {
+      "path": "problem_224_endpoint_payload_deletion_monotonicity_formal_barrier/workstreams/P224-W01-endpoint-payload-deletion-monotonicity/p224_endpoint_payload_deletion_monotonicity.lean",
+      "sha256": "403741b666c4375525d852ea55b536fc8922f0f6f3a902351655c6eadb5d5101"
+    },
+    "P227": {
+      "path": "problem_227_cross_family_endpoint_evidence_triage_refresh/workstreams/P227-W01-cross-family-endpoint-evidence-refresh-matrix/p227_cross_family_endpoint_evidence_refresh_report.json",
+      "sha256": "dd83bb2b00b9eace35cdb2f1fd277a72f126899a56bf3420254e5d93c0088ea6"
+    },
+    "P229": {
+      "path": "problem_229_public_residue_join_key_projection_reason_union/workstreams/P229-W01-public-residue-reason-union-replay/p229_reason_union_report.json",
+      "sha256": "23b8cb464d43c30df6e2e4d099ebd9a40cf9098b8b0eda1c0ef0c99587e8be35"
+    }
+  },
+  "lean": {
+    "import_policy": "Std only",
+    "path": "problem_236_cross_family_endpoint_schema_lean_core/workstreams/P236-W01-cross-family-endpoint-schema-lean-core/p236_endpoint_schema_core.lean",
+    "predecessor_theorem_source": {
+      "path": "problem_224_endpoint_payload_deletion_monotonicity_formal_barrier/workstreams/P224-W01-endpoint-payload-deletion-monotonicity/p224_endpoint_payload_deletion_monotonicity.lean",
+      "theorem_names": [
+        "denied_without_retained_endpoint",
+        "payload_deleted_denied",
+        "private_seeded_only_denied",
+        "transfer_only_denied",
+        "source_policy_only_denied",
+        "provenance_only_denied",
+        "branch_only_denied",
+        "unsupported_after_deletion_denied",
+        "malformed_or_drifted_denied",
+        "unjoined_fail_closed_denied",
+        "retained_endpoint_payload_supported",
+        "retained_direct_divisibility_supported",
+        "retained_exact_square_supported",
+        "retained_certificate_supported"
+      ]
+    },
+    "theorem_names": [
+      "endpoint_schema_supported_iff_has_accepted",
+      "schema_supported_with_accepted",
+      "schema_denied_without_accepted",
+      "direct_divisibility_supported",
+      "exact_square_endpoint_supported",
+      "nontrivial_gcd_endpoint_supported",
+      "endpoint_payload_present_supported",
+      "certificate_retained_supported",
+      "payload_deleted_denied",
+      "source_only_denied",
+      "blocker_reason_present_denied",
+      "unsupported_public_factor_claim_denied",
+      "malformed_or_drifted_denied",
+      "accepted_constructor_in_mixed_row_supported"
+    ]
+  },
+  "predecessor_validation": [
+    {
+      "check": "P224.schema_version",
+      "expected": "p224_endpoint_payload_deletion_monotonicity_v1",
+      "observed": "p224_endpoint_payload_deletion_monotonicity_v1",
+      "passed": true
+    },
+    {
+      "check": "P224.self_test.status",
+      "expected": "passed",
+      "observed": "passed",
+      "passed": true
+    },
+    {
+      "check": "P224.rows.length",
+      "expected": 752,
+      "observed": 752,
+      "passed": true
+    },
+    {
+      "check": "P224.summary.row_counts_by_predecessor",
+      "expected": {
+        "P198": 345,
+        "P204": 20,
+        "P205": 23,
+        "P214": 117,
+        "P216": 42,
+        "P217": 45,
+        "P219": 160
+      },
+      "observed": {
+        "P198": 345,
+        "P204": 20,
+        "P205": 23,
+        "P214": 117,
+        "P216": 42,
+        "P217": 45,
+        "P219": 160
+      },
+      "passed": true
+    },
+    {
+      "check": "P224.summary.source_record_counts_by_predecessor",
+      "expected": {
+        "P198": 345,
+        "P204": 20,
+        "P205": 4890,
+        "P214": 117,
+        "P216": 42,
+        "P217": 45,
+        "P219": 160
+      },
+      "observed": {
+        "P198": 345,
+        "P204": 20,
+        "P205": 4890,
+        "P214": 117,
+        "P216": 42,
+        "P217": 45,
+        "P219": 160
+      },
+      "passed": true
+    },
+    {
+      "check": "P224.summary.accepted_retained_constructor_counts",
+      "expected": {
+        "certificate_retained": 1,
+        "direct_divisibility": 614,
+        "endpoint_payload_present": 57,
+        "exact_square_endpoint": 32
+      },
+      "observed": {
+        "certificate_retained": 1,
+        "direct_divisibility": 614,
+        "endpoint_payload_present": 57,
+        "exact_square_endpoint": 32
+      },
+      "passed": true
+    },
+    {
+      "check": "P224.summary.invented_join_markers",
+      "expected": [],
+      "observed": [],
+      "passed": true
+    },
+    {
+      "check": "P224.summary.unsupported_endpoint_promotions",
+      "expected": [],
+      "observed": [],
+      "passed": true
+    },
+    {
+      "check": "P227.schema",
+      "expected": "p227_cross_family_endpoint_evidence_refresh_v1",
+      "observed": "p227_cross_family_endpoint_evidence_refresh_v1",
+      "passed": true
+    },
+    {
+      "check": "P227.matrix_row_count",
+      "expected": 28,
+      "observed": 28,
+      "passed": true
+    },
+    {
+      "check": "P227.source_counts",
+      "expected": {
+        "P208_matrix_rows": 42,
+        "P214_boundary_rows": 117,
+        "P216_mutation_rows": 42,
+        "P217_mutation_rows": 45,
+        "P219_mutation_rows": 160,
+        "P219_retained_P204_rows": 20
+      },
+      "observed": {
+        "P208_matrix_rows": 42,
+        "P214_boundary_rows": 117,
+        "P216_mutation_rows": 42,
+        "P217_mutation_rows": 45,
+        "P219_mutation_rows": 160,
+        "P219_retained_P204_rows": 20
+      },
+      "passed": true
+    },
+    {
+      "check": "P227.denied_row_count_total",
+      "expected": 381,
+      "observed": 381,
+      "passed": true
+    },
+    {
+      "check": "P227.allowed_control_count_total",
+      "expected": 25,
+      "observed": 25,
+      "passed": true
+    },
+    {
+      "check": "P227.unsupported_factor_claim_promoted_count",
+      "expected": 0,
+      "observed": 0,
+      "passed": true
+    },
+    {
+      "check": "P227.denied_rows_have_blocker_reason",
+      "expected": [],
+      "observed": [],
+      "passed": true
+    },
+    {
+      "check": "P227.zero_guard_violations",
+      "expected": [],
+      "observed": [],
+      "passed": true
+    },
+    {
+      "check": "P229.status",
+      "expected": "passed",
+      "observed": "passed",
+      "passed": true
+    },
+    {
+      "check": "P229.schema_version",
+      "expected": "p229_public_residue_reason_union_v1",
+      "observed": "p229_public_residue_reason_union_v1",
+      "passed": true
+    },
+    {
+      "check": "P229.summary.group_count",
+      "expected": 43,
+      "observed": 43,
+      "passed": true
+    },
+    {
+      "check": "P229.summary.reason_counts",
+      "expected": {
+        "direct_divisibility": 0,
+        "endpoint_payload_present": 40,
+        "exact_square_endpoint": 60,
+        "modular_sqrt_branch_only": 1466,
+        "nonunit_gcd_endpoint": 1136,
+        "projection_only": 760,
+        "public_residue_join_key": 3948,
+        "residue_density_only": 2050,
+        "unsupported_public_residue_endpoint": 616
+      },
+      "observed": {
+        "direct_divisibility": 0,
+        "endpoint_payload_present": 40,
+        "exact_square_endpoint": 60,
+        "modular_sqrt_branch_only": 1466,
+        "nonunit_gcd_endpoint": 1136,
+        "projection_only": 760,
+        "public_residue_join_key": 3948,
+        "residue_density_only": 2050,
+        "unsupported_public_residue_endpoint": 616
+      },
+      "passed": true
+    },
+    {
+      "check": "P229.summary.promotion_checks.unclassified_reason_or_permission_rows",
+      "expected": 0,
+      "observed": 0,
+      "passed": true
+    },
+    {
+      "check": "P229.summary.drift_blocker_checks.blocked_unmapped_or_drifted_rows",
+      "expected": 0,
+      "observed": 0,
+      "passed": true
+    },
+    {
+      "check": "P229.summary.promotion_checks.denied_row_endpoint_promotions",
+      "expected": 0,
+      "observed": 0,
+      "passed": true
+    },
+    {
+      "check": "P229.summary.promotion_checks.unsupported_endpoint_promotions",
+      "expected": 0,
+      "observed": 0,
+      "passed": true
+    },
+    {
+      "check": "P229.summary.promotion_checks.public_label_endpoint_promotions_without_positive_evidence",
+      "expected": 0,
+      "observed": 0,
+      "passed": true
+    },
+    {
+      "check": "P224 Lean theorem names present",
+      "expected": [],
+      "observed": [],
+      "passed": true
+    },
+    {
+      "check": "P236 closed constructor vocabulary",
+      "expected": [],
+      "observed": [],
+      "passed": true
+    },
+    {
+      "check": "P236 closed verdict vocabulary",
+      "expected": [],
+      "observed": [],
+      "passed": true
+    },
+    {
+      "check": "P236 denied buckets with accepted constructor",
+      "expected": [],
+      "observed": [],
+      "passed": true
+    },
+    {
+      "check": "P236 unsupported public-factor promotions",
+      "expected": [],
+      "observed": [],
+      "passed": true
+    },
+    {
+      "check": "P236 nonunit alias target present",
+      "expected": true,
+      "observed": true,
+      "passed": true
+    }
+  ],
+  "problem_id": "problem_236",
+  "row_bucket_artifact": {
+    "note": "Per-bucket rows are emitted in the CSV table to keep this JSON report compact.",
+    "path": "problem_236_cross_family_endpoint_schema_lean_core/workstreams/P236-W01-cross-family-endpoint-schema-lean-core/p236_constructor_table.csv"
+  },
+  "row_join_policy": "P224 and P229 grouped/source bucket semantics are retained; P227 allowed and denied count components are split from each compact matrix row; no row-level joins are inferred across predecessor artifacts.",
+  "schema_version": "p236_cross_family_endpoint_schema_v1",
+  "status": "passed",
+  "summary": {
+    "bucket_count": 208,
+    "bucket_counts_by_predecessor_artifact": {
+      "P224": 133,
+      "P227": 32,
+      "P229": 43
+    },
+    "constructor_record_counts": {
+      "blocker_reason_present": 381,
+      "certificate_retained": 21,
+      "direct_divisibility": 613,
+      "endpoint_payload_present": 167,
+      "exact_square_endpoint": 110,
+      "malformed_or_drifted": 30,
+      "nontrivial_gcd_endpoint": 1136,
+      "payload_deleted": 238,
+      "source_only": 12365,
+      "unsupported_public_factor_claim": 1300
+    },
+    "constructor_row_counts": {
+      "blocker_reason_present": 381,
+      "certificate_retained": 21,
+      "direct_divisibility": 12,
+      "endpoint_payload_present": 148,
+      "exact_square_endpoint": 81,
+      "malformed_or_drifted": 30,
+      "nontrivial_gcd_endpoint": 1136,
+      "payload_deleted": 238,
+      "source_only": 9736,
+      "unsupported_public_factor_claim": 989
+    },
+    "denied_buckets_with_accepted_constructor": [],
+    "grouped_row_semantics": "P224 and P229 grouped/source bucket semantics are retained; P227 allowed and denied count components are split from each compact matrix row; no row-level joins are inferred across predecessor artifacts.",
+    "represented_source_record_counts_by_predecessor_artifact": {
+      "P224": 5619,
+      "P227": 406,
+      "P229": 10076
+    },
+    "represented_source_row_counts_by_predecessor_artifact": {
+      "P224": 752,
+      "P227": 406,
+      "P229": 11354
+    },
+    "unsupported_public_factor_promotions": [],
+    "verdict_record_counts": {
+      "schema_denied": 14078,
+      "schema_supported": 2023
+    },
+    "verdict_row_counts": {
+      "schema_denied": 11138,
+      "schema_supported": 1374
+    }
+  },
+  "work_order_id": "P236-W01-cross-family-endpoint-schema-lean-core"
+}

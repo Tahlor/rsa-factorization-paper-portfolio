@@ -1,0 +1,132 @@
+{
+  "all_four_branch_residues_distinct_mod_62208": true,
+  "branch_residues": {
+    "true_true": {
+      "expected_residue_mod_62208": 61753,
+      "public_square_residue_mod_62208": 16128,
+      "residue_mod_243": 31,
+      "residue_mod_256": 57,
+      "residue_mod_62208": 61753,
+      "satisfies_public_predicate": true,
+      "square_root_witness_count_mod_62208": 96,
+      "square_root_witness_mod_62208": 624
+    },
+    "true_witness": {
+      "expected_residue_mod_62208": 13369,
+      "public_square_residue_mod_62208": 2304,
+      "residue_mod_243": 4,
+      "residue_mod_256": 57,
+      "residue_mod_62208": 13369,
+      "satisfies_public_predicate": true,
+      "square_root_witness_count_mod_62208": 96,
+      "square_root_witness_mod_62208": 48
+    },
+    "witness_true": {
+      "expected_residue_mod_62208": 31,
+      "public_square_residue_mod_62208": 58896,
+      "residue_mod_243": 31,
+      "residue_mod_256": 31,
+      "residue_mod_62208": 31,
+      "satisfies_public_predicate": true,
+      "square_root_witness_count_mod_62208": 96,
+      "square_root_witness_mod_62208": 348
+    },
+    "witness_witness": {
+      "expected_residue_mod_62208": 13855,
+      "public_square_residue_mod_62208": 45072,
+      "residue_mod_243": 4,
+      "residue_mod_256": 31,
+      "residue_mod_62208": 13855,
+      "satisfies_public_predicate": true,
+      "square_root_witness_count_mod_62208": 96,
+      "square_root_witness_mod_62208": 924
+    }
+  },
+  "claim_boundary": "finite public modular-square-root compatibility rows only; no factor recovery or asymptotic claim",
+  "mismatch_count": 0,
+  "mismatches": [],
+  "parameters": {
+    "N": 3803090353,
+    "product_modulus": 62208,
+    "row_a_modulus": 256,
+    "row_b_modulus": 243
+  },
+  "satisfying_branch_count": 4,
+  "source_checks": {
+    "row_a": {
+      "expected": {
+        "M": 256,
+        "N": 3803090353,
+        "modulus_family": "pow2_to_2^8",
+        "p016_source_row_index": 7,
+        "p062_coverage_row": 0,
+        "p062_row": "row_00_pow2_to_2_pow_8_bits32_sample0",
+        "theorem": "row_00_pow2_to_2_pow_8_bits32_sample0_public_predicate_nonunique",
+        "true_residue": 57,
+        "true_square_residue": 0,
+        "witness_residue": 31,
+        "witness_square_residue": 16
+      },
+      "p016_actual": {
+        "M": 256,
+        "N": 3803090353,
+        "modulus_family": "pow2_to_2^8",
+        "true_residue": 57,
+        "true_square_residue": 0,
+        "witness_residue": 31,
+        "witness_square_residue": 16
+      },
+      "p062_actual": {
+        "M": 256,
+        "N": 3803090353,
+        "modulus_family": "pow2_to_2^8",
+        "theorem": "row_00_pow2_to_2_pow_8_bits32_sample0_public_predicate_nonunique",
+        "true_residue": 57,
+        "true_square_residue": 0,
+        "witness_residue": 31,
+        "witness_square_residue": 16
+      }
+    },
+    "row_b": {
+      "expected": {
+        "M": 243,
+        "N": 3803090353,
+        "modulus_family": "pow3_to_3^5",
+        "p016_source_row_index": 22,
+        "p062_coverage_row": 2,
+        "p062_row": "row_02_pow3_to_3_pow_5_bits32_sample0",
+        "theorem": "row_02_pow3_to_3_pow_5_bits32_sample0_public_predicate_nonunique",
+        "true_residue": 31,
+        "true_square_residue": 90,
+        "witness_residue": 4,
+        "witness_square_residue": 117
+      },
+      "p016_actual": {
+        "M": 243,
+        "N": 3803090353,
+        "modulus_family": "pow3_to_3^5",
+        "true_residue": 31,
+        "true_square_residue": 90,
+        "witness_residue": 4,
+        "witness_square_residue": 117
+      },
+      "p062_actual": {
+        "M": 243,
+        "N": 3803090353,
+        "modulus_family": "pow3_to_3^5",
+        "theorem": "row_02_pow3_to_3_pow_5_bits32_sample0_public_predicate_nonunique",
+        "true_residue": 31,
+        "true_square_residue": 90,
+        "witness_residue": 4,
+        "witness_square_residue": 117
+      }
+    }
+  },
+  "sources": {
+    "p016_certificate": "problem_16_modular_square_root_lift_gate/workstreams/P016-W02-final-row-ambiguity-certificate/final_row_ambiguity_certificate.json",
+    "p062_coverage": "problem_62_modular_sqrt_lift_ambiguity_lean_gate/workstreams/P062-W01-final-row-ambiguity-lean-gate/coverage_table.md",
+    "p062_lean": "problem_62_modular_sqrt_lift_ambiguity_lean_gate/workstreams/P062-W01-final-row-ambiguity-lean-gate/final_row_public_predicate_witnesses.lean",
+    "p062_replay_summary": "problem_62_modular_sqrt_lift_ambiguity_lean_gate/workstreams/P062-W01-final-row-ambiguity-lean-gate/replay_summary.json"
+  },
+  "work_order_id": "P075-W01-crt-composed-branch-product-gate"
+}

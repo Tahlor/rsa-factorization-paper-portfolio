@@ -1,0 +1,1651 @@
+{
+  "field_definitions": {
+    "allowed_inputs": "Inputs the endpoint expression may use.",
+    "claimed_candidate_count": "Candidate count charged by the policy.",
+    "endpoint_expressions": "Symbolic start/end expressions in k-offset coordinates.",
+    "forbidden_hidden_inputs": "Hidden inputs disallowed for the declared policy.",
+    "inclusive": "Whether the interval endpoints are inclusive.",
+    "inclusive_fermat_candidate_count": "Fermat replay count through the first square.",
+    "policy_id": "Stable policy identifier.",
+    "reason_code": "Bounded reason for the source classification.",
+    "source_class": "Declared endpoint source class.",
+    "strict_reduction_flag": "True only when claimed_candidate_count is smaller."
+  },
+  "generated_at": "deterministic_no_runtime_timestamp",
+  "policies": [
+    {
+      "N": 281475144478217,
+      "allowed_inputs": [
+        "N",
+        "ceil_sqrt_N",
+        "first_square_offset",
+        "inclusive_fermat_replay_accounting"
+      ],
+      "claimed_candidate_count": 1,
+      "endpoint_expressions": {
+        "end_k": "first_square_offset_from_inclusive_fermat_replay(N)",
+        "start_k": "0"
+      },
+      "endpoint_source_mismatch": false,
+      "family": "constant_half_gap",
+      "forbidden_hidden_inputs": [
+        "A",
+        "factor_midpoint",
+        "hidden_factor_interval",
+        "p",
+        "q",
+        "supplied_half_gap",
+        "supplied_offset",
+        "supplied_window"
+      ],
+      "inclusive": true,
+      "inclusive_fermat_candidate_count": 1,
+      "inferred_endpoint_source_class": "inclusive_fermat_equivalent",
+      "origin": "p090_replay",
+      "policy_id": "p090::baseline::constant_half_gap",
+      "reason_code": "inclusive_fermat_equivalent_no_strict_reduction",
+      "rejected_from_supported_claims": false,
+      "source_class": "inclusive_fermat_equivalent",
+      "source_record_id": "baseline::constant_half_gap",
+      "strict_reduction_flag": false,
+      "supported_public_claim": true,
+      "window_end_k": 0,
+      "window_start_k": 0
+    },
+    {
+      "N": 281475245107367,
+      "allowed_inputs": [
+        "N",
+        "ceil_sqrt_N",
+        "first_square_offset",
+        "inclusive_fermat_replay_accounting"
+      ],
+      "claimed_candidate_count": 1,
+      "endpoint_expressions": {
+        "end_k": "first_square_offset_from_inclusive_fermat_replay(N)",
+        "start_k": "0"
+      },
+      "endpoint_source_mismatch": false,
+      "family": "logarithmic_half_gap",
+      "forbidden_hidden_inputs": [
+        "A",
+        "factor_midpoint",
+        "hidden_factor_interval",
+        "p",
+        "q",
+        "supplied_half_gap",
+        "supplied_offset",
+        "supplied_window"
+      ],
+      "inclusive": true,
+      "inclusive_fermat_candidate_count": 1,
+      "inferred_endpoint_source_class": "inclusive_fermat_equivalent",
+      "origin": "p090_replay",
+      "policy_id": "p090::baseline::logarithmic_half_gap",
+      "reason_code": "inclusive_fermat_equivalent_no_strict_reduction",
+      "rejected_from_supported_claims": false,
+      "source_class": "inclusive_fermat_equivalent",
+      "source_record_id": "baseline::logarithmic_half_gap",
+      "strict_reduction_flag": false,
+      "supported_public_claim": true,
+      "window_end_k": 0,
+      "window_start_k": 0
+    },
+    {
+      "N": 281475377756207,
+      "allowed_inputs": [
+        "N",
+        "ceil_sqrt_N",
+        "first_square_offset",
+        "inclusive_fermat_replay_accounting"
+      ],
+      "claimed_candidate_count": 9,
+      "endpoint_expressions": {
+        "end_k": "first_square_offset_from_inclusive_fermat_replay(N)",
+        "start_k": "0"
+      },
+      "endpoint_source_mismatch": false,
+      "family": "power_of_two_half_gap",
+      "forbidden_hidden_inputs": [
+        "A",
+        "factor_midpoint",
+        "hidden_factor_interval",
+        "p",
+        "q",
+        "supplied_half_gap",
+        "supplied_offset",
+        "supplied_window"
+      ],
+      "inclusive": true,
+      "inclusive_fermat_candidate_count": 9,
+      "inferred_endpoint_source_class": "inclusive_fermat_equivalent",
+      "origin": "p090_replay",
+      "policy_id": "p090::baseline::power_of_two_half_gap",
+      "reason_code": "inclusive_fermat_equivalent_no_strict_reduction",
+      "rejected_from_supported_claims": false,
+      "source_class": "inclusive_fermat_equivalent",
+      "source_record_id": "baseline::power_of_two_half_gap",
+      "strict_reduction_flag": false,
+      "supported_public_claim": true,
+      "window_end_k": 8,
+      "window_start_k": 0
+    },
+    {
+      "N": 281473934555753,
+      "allowed_inputs": [
+        "N",
+        "ceil_sqrt_N",
+        "first_square_offset",
+        "inclusive_fermat_replay_accounting"
+      ],
+      "claimed_candidate_count": 19,
+      "endpoint_expressions": {
+        "end_k": "first_square_offset_from_inclusive_fermat_replay(N)",
+        "start_k": "0"
+      },
+      "endpoint_source_mismatch": false,
+      "family": "square_root_scale_toy_half_gap",
+      "forbidden_hidden_inputs": [
+        "A",
+        "factor_midpoint",
+        "hidden_factor_interval",
+        "p",
+        "q",
+        "supplied_half_gap",
+        "supplied_offset",
+        "supplied_window"
+      ],
+      "inclusive": true,
+      "inclusive_fermat_candidate_count": 19,
+      "inferred_endpoint_source_class": "inclusive_fermat_equivalent",
+      "origin": "p090_replay",
+      "policy_id": "p090::baseline::square_root_scale_toy_half_gap",
+      "reason_code": "inclusive_fermat_equivalent_no_strict_reduction",
+      "rejected_from_supported_claims": false,
+      "source_class": "inclusive_fermat_equivalent",
+      "source_record_id": "baseline::square_root_scale_toy_half_gap",
+      "strict_reduction_flag": false,
+      "supported_public_claim": true,
+      "window_end_k": 18,
+      "window_start_k": 0
+    },
+    {
+      "N": 281474027662831,
+      "allowed_inputs": [
+        "N",
+        "ceil_sqrt_N",
+        "first_square_offset",
+        "inclusive_fermat_replay_accounting"
+      ],
+      "claimed_candidate_count": 33,
+      "endpoint_expressions": {
+        "end_k": "first_square_offset_from_inclusive_fermat_replay(N)",
+        "start_k": "0"
+      },
+      "endpoint_source_mismatch": false,
+      "family": "fixed_bit_window_half_gap",
+      "forbidden_hidden_inputs": [
+        "A",
+        "factor_midpoint",
+        "hidden_factor_interval",
+        "p",
+        "q",
+        "supplied_half_gap",
+        "supplied_offset",
+        "supplied_window"
+      ],
+      "inclusive": true,
+      "inclusive_fermat_candidate_count": 33,
+      "inferred_endpoint_source_class": "inclusive_fermat_equivalent",
+      "origin": "p090_replay",
+      "policy_id": "p090::baseline::fixed_bit_window_half_gap",
+      "reason_code": "inclusive_fermat_equivalent_no_strict_reduction",
+      "rejected_from_supported_claims": false,
+      "source_class": "inclusive_fermat_equivalent",
+      "source_record_id": "baseline::fixed_bit_window_half_gap",
+      "strict_reduction_flag": false,
+      "supported_public_claim": true,
+      "window_end_k": 32,
+      "window_start_k": 0
+    },
+    {
+      "N": 281475144478217,
+      "allowed_inputs": [
+        "N",
+        "bits",
+        "family",
+        "predeclared_cap"
+      ],
+      "claimed_candidate_count": 1,
+      "endpoint_expressions": {
+        "end_k": "predeclared_family_cap(N, family, bits)",
+        "start_k": "0"
+      },
+      "endpoint_source_mismatch": false,
+      "family": "constant_half_gap",
+      "forbidden_hidden_inputs": [
+        "A",
+        "factor_midpoint",
+        "hidden_factor_interval",
+        "p",
+        "q",
+        "supplied_half_gap",
+        "supplied_offset",
+        "supplied_window"
+      ],
+      "inclusive": true,
+      "inclusive_fermat_candidate_count": 1,
+      "inferred_endpoint_source_class": "public_predeclared",
+      "origin": "p090_replay",
+      "policy_id": "p090::control::constant_half_gap::public_family_cap",
+      "reason_code": "public_predeclared_cap_no_public_strict_reduction",
+      "rejected_from_supported_claims": false,
+      "source_class": "public_predeclared",
+      "source_record_id": "control::constant_half_gap::public_family_cap",
+      "strict_reduction_flag": false,
+      "supported_public_claim": true,
+      "window_end_k": 4096,
+      "window_start_k": 0
+    },
+    {
+      "N": 281475144478217,
+      "allowed_inputs": [
+        "N",
+        "supplied_half_gap",
+        "supplied_window"
+      ],
+      "claimed_candidate_count": 1,
+      "endpoint_expressions": {
+        "end_k": "supplied_window.end_k",
+        "start_k": "supplied_window.start_k"
+      },
+      "endpoint_source_mismatch": false,
+      "family": "constant_half_gap",
+      "forbidden_hidden_inputs": [
+        "A",
+        "factor_midpoint",
+        "hidden_factor_interval",
+        "p",
+        "q",
+        "supplied_offset"
+      ],
+      "inclusive": true,
+      "inclusive_fermat_candidate_count": 1,
+      "inferred_endpoint_source_class": "supplied_gap_window",
+      "origin": "p090_replay",
+      "policy_id": "p090::control::constant_half_gap::supplied_gap_singleton",
+      "reason_code": "supplied_side_information_not_public_recovery",
+      "rejected_from_supported_claims": false,
+      "source_class": "supplied_gap_window",
+      "source_record_id": "control::constant_half_gap::supplied_gap_singleton",
+      "strict_reduction_flag": false,
+      "supported_public_claim": false,
+      "window_end_k": 0,
+      "window_start_k": 0
+    },
+    {
+      "N": 281475144478217,
+      "allowed_inputs": [
+        "factor_midpoint",
+        "p",
+        "q"
+      ],
+      "claimed_candidate_count": 1,
+      "endpoint_expressions": {
+        "end_k": "factor_seeded_midpoint_offset(p, q, N)",
+        "start_k": "factor_seeded_midpoint_offset(p, q, N)"
+      },
+      "endpoint_source_mismatch": false,
+      "family": "constant_half_gap",
+      "forbidden_hidden_inputs": [],
+      "inclusive": true,
+      "inclusive_fermat_candidate_count": 1,
+      "inferred_endpoint_source_class": "factor_seeded",
+      "origin": "p090_replay",
+      "policy_id": "p090::control::constant_half_gap::factor_seeded_singleton",
+      "reason_code": "factor_seeded_rejected_from_supported_public_claims",
+      "rejected_from_supported_claims": true,
+      "source_class": "factor_seeded",
+      "source_record_id": "control::constant_half_gap::factor_seeded_singleton",
+      "strict_reduction_flag": false,
+      "supported_public_claim": false,
+      "window_end_k": 0,
+      "window_start_k": 0
+    },
+    {
+      "N": 281475144478217,
+      "allowed_inputs": [
+        "N",
+        "ceil_sqrt_N",
+        "first_square_offset",
+        "inclusive_fermat_replay_accounting"
+      ],
+      "claimed_candidate_count": 1,
+      "endpoint_expressions": {
+        "end_k": "first_square_offset_from_inclusive_fermat_replay(N)",
+        "start_k": "0"
+      },
+      "endpoint_source_mismatch": false,
+      "family": "constant_half_gap",
+      "forbidden_hidden_inputs": [
+        "A",
+        "factor_midpoint",
+        "hidden_factor_interval",
+        "p",
+        "q",
+        "supplied_half_gap",
+        "supplied_offset",
+        "supplied_window"
+      ],
+      "inclusive": true,
+      "inclusive_fermat_candidate_count": 1,
+      "inferred_endpoint_source_class": "inclusive_fermat_equivalent",
+      "origin": "p090_replay",
+      "policy_id": "p090::control::constant_half_gap::inclusive_fermat_replay",
+      "reason_code": "inclusive_fermat_equivalent_no_strict_reduction",
+      "rejected_from_supported_claims": false,
+      "source_class": "inclusive_fermat_equivalent",
+      "source_record_id": "control::constant_half_gap::inclusive_fermat_replay",
+      "strict_reduction_flag": false,
+      "supported_public_claim": true,
+      "window_end_k": 0,
+      "window_start_k": 0
+    },
+    {
+      "N": 281475245107367,
+      "allowed_inputs": [
+        "N",
+        "bits",
+        "family",
+        "predeclared_cap"
+      ],
+      "claimed_candidate_count": 1,
+      "endpoint_expressions": {
+        "end_k": "predeclared_family_cap(N, family, bits)",
+        "start_k": "0"
+      },
+      "endpoint_source_mismatch": false,
+      "family": "logarithmic_half_gap",
+      "forbidden_hidden_inputs": [
+        "A",
+        "factor_midpoint",
+        "hidden_factor_interval",
+        "p",
+        "q",
+        "supplied_half_gap",
+        "supplied_offset",
+        "supplied_window"
+      ],
+      "inclusive": true,
+      "inclusive_fermat_candidate_count": 1,
+      "inferred_endpoint_source_class": "public_predeclared",
+      "origin": "p090_replay",
+      "policy_id": "p090::control::logarithmic_half_gap::public_family_cap",
+      "reason_code": "public_predeclared_cap_no_public_strict_reduction",
+      "rejected_from_supported_claims": false,
+      "source_class": "public_predeclared",
+      "source_record_id": "control::logarithmic_half_gap::public_family_cap",
+      "strict_reduction_flag": false,
+      "supported_public_claim": true,
+      "window_end_k": 4096,
+      "window_start_k": 0
+    },
+    {
+      "N": 281475245107367,
+      "allowed_inputs": [
+        "N",
+        "supplied_half_gap",
+        "supplied_window"
+      ],
+      "claimed_candidate_count": 1,
+      "endpoint_expressions": {
+        "end_k": "supplied_window.end_k",
+        "start_k": "supplied_window.start_k"
+      },
+      "endpoint_source_mismatch": false,
+      "family": "logarithmic_half_gap",
+      "forbidden_hidden_inputs": [
+        "A",
+        "factor_midpoint",
+        "hidden_factor_interval",
+        "p",
+        "q",
+        "supplied_offset"
+      ],
+      "inclusive": true,
+      "inclusive_fermat_candidate_count": 1,
+      "inferred_endpoint_source_class": "supplied_gap_window",
+      "origin": "p090_replay",
+      "policy_id": "p090::control::logarithmic_half_gap::supplied_gap_singleton",
+      "reason_code": "supplied_side_information_not_public_recovery",
+      "rejected_from_supported_claims": false,
+      "source_class": "supplied_gap_window",
+      "source_record_id": "control::logarithmic_half_gap::supplied_gap_singleton",
+      "strict_reduction_flag": false,
+      "supported_public_claim": false,
+      "window_end_k": 0,
+      "window_start_k": 0
+    },
+    {
+      "N": 281475245107367,
+      "allowed_inputs": [
+        "factor_midpoint",
+        "p",
+        "q"
+      ],
+      "claimed_candidate_count": 1,
+      "endpoint_expressions": {
+        "end_k": "factor_seeded_midpoint_offset(p, q, N)",
+        "start_k": "factor_seeded_midpoint_offset(p, q, N)"
+      },
+      "endpoint_source_mismatch": false,
+      "family": "logarithmic_half_gap",
+      "forbidden_hidden_inputs": [],
+      "inclusive": true,
+      "inclusive_fermat_candidate_count": 1,
+      "inferred_endpoint_source_class": "factor_seeded",
+      "origin": "p090_replay",
+      "policy_id": "p090::control::logarithmic_half_gap::factor_seeded_singleton",
+      "reason_code": "factor_seeded_rejected_from_supported_public_claims",
+      "rejected_from_supported_claims": true,
+      "source_class": "factor_seeded",
+      "source_record_id": "control::logarithmic_half_gap::factor_seeded_singleton",
+      "strict_reduction_flag": false,
+      "supported_public_claim": false,
+      "window_end_k": 0,
+      "window_start_k": 0
+    },
+    {
+      "N": 281475245107367,
+      "allowed_inputs": [
+        "N",
+        "ceil_sqrt_N",
+        "first_square_offset",
+        "inclusive_fermat_replay_accounting"
+      ],
+      "claimed_candidate_count": 1,
+      "endpoint_expressions": {
+        "end_k": "first_square_offset_from_inclusive_fermat_replay(N)",
+        "start_k": "0"
+      },
+      "endpoint_source_mismatch": false,
+      "family": "logarithmic_half_gap",
+      "forbidden_hidden_inputs": [
+        "A",
+        "factor_midpoint",
+        "hidden_factor_interval",
+        "p",
+        "q",
+        "supplied_half_gap",
+        "supplied_offset",
+        "supplied_window"
+      ],
+      "inclusive": true,
+      "inclusive_fermat_candidate_count": 1,
+      "inferred_endpoint_source_class": "inclusive_fermat_equivalent",
+      "origin": "p090_replay",
+      "policy_id": "p090::control::logarithmic_half_gap::inclusive_fermat_replay",
+      "reason_code": "inclusive_fermat_equivalent_no_strict_reduction",
+      "rejected_from_supported_claims": false,
+      "source_class": "inclusive_fermat_equivalent",
+      "source_record_id": "control::logarithmic_half_gap::inclusive_fermat_replay",
+      "strict_reduction_flag": false,
+      "supported_public_claim": true,
+      "window_end_k": 0,
+      "window_start_k": 0
+    },
+    {
+      "N": 281475377756207,
+      "allowed_inputs": [
+        "N",
+        "bits",
+        "family",
+        "predeclared_cap"
+      ],
+      "claimed_candidate_count": 9,
+      "endpoint_expressions": {
+        "end_k": "predeclared_family_cap(N, family, bits)",
+        "start_k": "0"
+      },
+      "endpoint_source_mismatch": false,
+      "family": "power_of_two_half_gap",
+      "forbidden_hidden_inputs": [
+        "A",
+        "factor_midpoint",
+        "hidden_factor_interval",
+        "p",
+        "q",
+        "supplied_half_gap",
+        "supplied_offset",
+        "supplied_window"
+      ],
+      "inclusive": true,
+      "inclusive_fermat_candidate_count": 9,
+      "inferred_endpoint_source_class": "public_predeclared",
+      "origin": "p090_replay",
+      "policy_id": "p090::control::power_of_two_half_gap::public_family_cap",
+      "reason_code": "public_predeclared_cap_no_public_strict_reduction",
+      "rejected_from_supported_claims": false,
+      "source_class": "public_predeclared",
+      "source_record_id": "control::power_of_two_half_gap::public_family_cap",
+      "strict_reduction_flag": false,
+      "supported_public_claim": true,
+      "window_end_k": 131072,
+      "window_start_k": 0
+    },
+    {
+      "N": 281475377756207,
+      "allowed_inputs": [
+        "N",
+        "supplied_half_gap",
+        "supplied_window"
+      ],
+      "claimed_candidate_count": 1,
+      "endpoint_expressions": {
+        "end_k": "supplied_window.end_k",
+        "start_k": "supplied_window.start_k"
+      },
+      "endpoint_source_mismatch": false,
+      "family": "power_of_two_half_gap",
+      "forbidden_hidden_inputs": [
+        "A",
+        "factor_midpoint",
+        "hidden_factor_interval",
+        "p",
+        "q",
+        "supplied_offset"
+      ],
+      "inclusive": true,
+      "inclusive_fermat_candidate_count": 9,
+      "inferred_endpoint_source_class": "supplied_gap_window",
+      "origin": "p090_replay",
+      "policy_id": "p090::control::power_of_two_half_gap::supplied_gap_singleton",
+      "reason_code": "supplied_side_information_not_public_recovery",
+      "rejected_from_supported_claims": false,
+      "source_class": "supplied_gap_window",
+      "source_record_id": "control::power_of_two_half_gap::supplied_gap_singleton",
+      "strict_reduction_flag": true,
+      "supported_public_claim": false,
+      "window_end_k": 8,
+      "window_start_k": 8
+    },
+    {
+      "N": 281475377756207,
+      "allowed_inputs": [
+        "factor_midpoint",
+        "p",
+        "q"
+      ],
+      "claimed_candidate_count": 1,
+      "endpoint_expressions": {
+        "end_k": "factor_seeded_midpoint_offset(p, q, N)",
+        "start_k": "factor_seeded_midpoint_offset(p, q, N)"
+      },
+      "endpoint_source_mismatch": false,
+      "family": "power_of_two_half_gap",
+      "forbidden_hidden_inputs": [],
+      "inclusive": true,
+      "inclusive_fermat_candidate_count": 9,
+      "inferred_endpoint_source_class": "factor_seeded",
+      "origin": "p090_replay",
+      "policy_id": "p090::control::power_of_two_half_gap::factor_seeded_singleton",
+      "reason_code": "factor_seeded_rejected_from_supported_public_claims",
+      "rejected_from_supported_claims": true,
+      "source_class": "factor_seeded",
+      "source_record_id": "control::power_of_two_half_gap::factor_seeded_singleton",
+      "strict_reduction_flag": true,
+      "supported_public_claim": false,
+      "window_end_k": 8,
+      "window_start_k": 8
+    },
+    {
+      "N": 281475377756207,
+      "allowed_inputs": [
+        "N",
+        "ceil_sqrt_N",
+        "first_square_offset",
+        "inclusive_fermat_replay_accounting"
+      ],
+      "claimed_candidate_count": 9,
+      "endpoint_expressions": {
+        "end_k": "first_square_offset_from_inclusive_fermat_replay(N)",
+        "start_k": "0"
+      },
+      "endpoint_source_mismatch": false,
+      "family": "power_of_two_half_gap",
+      "forbidden_hidden_inputs": [
+        "A",
+        "factor_midpoint",
+        "hidden_factor_interval",
+        "p",
+        "q",
+        "supplied_half_gap",
+        "supplied_offset",
+        "supplied_window"
+      ],
+      "inclusive": true,
+      "inclusive_fermat_candidate_count": 9,
+      "inferred_endpoint_source_class": "inclusive_fermat_equivalent",
+      "origin": "p090_replay",
+      "policy_id": "p090::control::power_of_two_half_gap::inclusive_fermat_replay",
+      "reason_code": "inclusive_fermat_equivalent_no_strict_reduction",
+      "rejected_from_supported_claims": false,
+      "source_class": "inclusive_fermat_equivalent",
+      "source_record_id": "control::power_of_two_half_gap::inclusive_fermat_replay",
+      "strict_reduction_flag": false,
+      "supported_public_claim": true,
+      "window_end_k": 8,
+      "window_start_k": 0
+    },
+    {
+      "N": 281473934555753,
+      "allowed_inputs": [
+        "N",
+        "bits",
+        "family",
+        "predeclared_cap"
+      ],
+      "claimed_candidate_count": 19,
+      "endpoint_expressions": {
+        "end_k": "predeclared_family_cap(N, family, bits)",
+        "start_k": "0"
+      },
+      "endpoint_source_mismatch": false,
+      "family": "square_root_scale_toy_half_gap",
+      "forbidden_hidden_inputs": [
+        "A",
+        "factor_midpoint",
+        "hidden_factor_interval",
+        "p",
+        "q",
+        "supplied_half_gap",
+        "supplied_offset",
+        "supplied_window"
+      ],
+      "inclusive": true,
+      "inclusive_fermat_candidate_count": 19,
+      "inferred_endpoint_source_class": "public_predeclared",
+      "origin": "p090_replay",
+      "policy_id": "p090::control::square_root_scale_toy_half_gap::public_family_cap",
+      "reason_code": "public_predeclared_cap_no_public_strict_reduction",
+      "rejected_from_supported_claims": false,
+      "source_class": "public_predeclared",
+      "source_record_id": "control::square_root_scale_toy_half_gap::public_family_cap",
+      "strict_reduction_flag": false,
+      "supported_public_claim": true,
+      "window_end_k": 131072,
+      "window_start_k": 0
+    },
+    {
+      "N": 281473934555753,
+      "allowed_inputs": [
+        "N",
+        "supplied_half_gap",
+        "supplied_window"
+      ],
+      "claimed_candidate_count": 1,
+      "endpoint_expressions": {
+        "end_k": "supplied_window.end_k",
+        "start_k": "supplied_window.start_k"
+      },
+      "endpoint_source_mismatch": false,
+      "family": "square_root_scale_toy_half_gap",
+      "forbidden_hidden_inputs": [
+        "A",
+        "factor_midpoint",
+        "hidden_factor_interval",
+        "p",
+        "q",
+        "supplied_offset"
+      ],
+      "inclusive": true,
+      "inclusive_fermat_candidate_count": 19,
+      "inferred_endpoint_source_class": "supplied_gap_window",
+      "origin": "p090_replay",
+      "policy_id": "p090::control::square_root_scale_toy_half_gap::supplied_gap_singleton",
+      "reason_code": "supplied_side_information_not_public_recovery",
+      "rejected_from_supported_claims": false,
+      "source_class": "supplied_gap_window",
+      "source_record_id": "control::square_root_scale_toy_half_gap::supplied_gap_singleton",
+      "strict_reduction_flag": true,
+      "supported_public_claim": false,
+      "window_end_k": 18,
+      "window_start_k": 18
+    },
+    {
+      "N": 281473934555753,
+      "allowed_inputs": [
+        "factor_midpoint",
+        "p",
+        "q"
+      ],
+      "claimed_candidate_count": 1,
+      "endpoint_expressions": {
+        "end_k": "factor_seeded_midpoint_offset(p, q, N)",
+        "start_k": "factor_seeded_midpoint_offset(p, q, N)"
+      },
+      "endpoint_source_mismatch": false,
+      "family": "square_root_scale_toy_half_gap",
+      "forbidden_hidden_inputs": [],
+      "inclusive": true,
+      "inclusive_fermat_candidate_count": 19,
+      "inferred_endpoint_source_class": "factor_seeded",
+      "origin": "p090_replay",
+      "policy_id": "p090::control::square_root_scale_toy_half_gap::factor_seeded_singleton",
+      "reason_code": "factor_seeded_rejected_from_supported_public_claims",
+      "rejected_from_supported_claims": true,
+      "source_class": "factor_seeded",
+      "source_record_id": "control::square_root_scale_toy_half_gap::factor_seeded_singleton",
+      "strict_reduction_flag": true,
+      "supported_public_claim": false,
+      "window_end_k": 18,
+      "window_start_k": 18
+    },
+    {
+      "N": 281473934555753,
+      "allowed_inputs": [
+        "N",
+        "ceil_sqrt_N",
+        "first_square_offset",
+        "inclusive_fermat_replay_accounting"
+      ],
+      "claimed_candidate_count": 19,
+      "endpoint_expressions": {
+        "end_k": "first_square_offset_from_inclusive_fermat_replay(N)",
+        "start_k": "0"
+      },
+      "endpoint_source_mismatch": false,
+      "family": "square_root_scale_toy_half_gap",
+      "forbidden_hidden_inputs": [
+        "A",
+        "factor_midpoint",
+        "hidden_factor_interval",
+        "p",
+        "q",
+        "supplied_half_gap",
+        "supplied_offset",
+        "supplied_window"
+      ],
+      "inclusive": true,
+      "inclusive_fermat_candidate_count": 19,
+      "inferred_endpoint_source_class": "inclusive_fermat_equivalent",
+      "origin": "p090_replay",
+      "policy_id": "p090::control::square_root_scale_toy_half_gap::inclusive_fermat_replay",
+      "reason_code": "inclusive_fermat_equivalent_no_strict_reduction",
+      "rejected_from_supported_claims": false,
+      "source_class": "inclusive_fermat_equivalent",
+      "source_record_id": "control::square_root_scale_toy_half_gap::inclusive_fermat_replay",
+      "strict_reduction_flag": false,
+      "supported_public_claim": true,
+      "window_end_k": 18,
+      "window_start_k": 0
+    },
+    {
+      "N": 281474027662831,
+      "allowed_inputs": [
+        "N",
+        "bits",
+        "family",
+        "predeclared_cap"
+      ],
+      "claimed_candidate_count": 33,
+      "endpoint_expressions": {
+        "end_k": "predeclared_family_cap(N, family, bits)",
+        "start_k": "0"
+      },
+      "endpoint_source_mismatch": false,
+      "family": "fixed_bit_window_half_gap",
+      "forbidden_hidden_inputs": [
+        "A",
+        "factor_midpoint",
+        "hidden_factor_interval",
+        "p",
+        "q",
+        "supplied_half_gap",
+        "supplied_offset",
+        "supplied_window"
+      ],
+      "inclusive": true,
+      "inclusive_fermat_candidate_count": 33,
+      "inferred_endpoint_source_class": "public_predeclared",
+      "origin": "p090_replay",
+      "policy_id": "p090::control::fixed_bit_window_half_gap::public_family_cap",
+      "reason_code": "public_predeclared_cap_no_public_strict_reduction",
+      "rejected_from_supported_claims": false,
+      "source_class": "public_predeclared",
+      "source_record_id": "control::fixed_bit_window_half_gap::public_family_cap",
+      "strict_reduction_flag": false,
+      "supported_public_claim": true,
+      "window_end_k": 131072,
+      "window_start_k": 0
+    },
+    {
+      "N": 281474027662831,
+      "allowed_inputs": [
+        "N",
+        "supplied_half_gap",
+        "supplied_window"
+      ],
+      "claimed_candidate_count": 1,
+      "endpoint_expressions": {
+        "end_k": "supplied_window.end_k",
+        "start_k": "supplied_window.start_k"
+      },
+      "endpoint_source_mismatch": false,
+      "family": "fixed_bit_window_half_gap",
+      "forbidden_hidden_inputs": [
+        "A",
+        "factor_midpoint",
+        "hidden_factor_interval",
+        "p",
+        "q",
+        "supplied_offset"
+      ],
+      "inclusive": true,
+      "inclusive_fermat_candidate_count": 33,
+      "inferred_endpoint_source_class": "supplied_gap_window",
+      "origin": "p090_replay",
+      "policy_id": "p090::control::fixed_bit_window_half_gap::supplied_gap_singleton",
+      "reason_code": "supplied_side_information_not_public_recovery",
+      "rejected_from_supported_claims": false,
+      "source_class": "supplied_gap_window",
+      "source_record_id": "control::fixed_bit_window_half_gap::supplied_gap_singleton",
+      "strict_reduction_flag": true,
+      "supported_public_claim": false,
+      "window_end_k": 32,
+      "window_start_k": 32
+    },
+    {
+      "N": 281474027662831,
+      "allowed_inputs": [
+        "factor_midpoint",
+        "p",
+        "q"
+      ],
+      "claimed_candidate_count": 1,
+      "endpoint_expressions": {
+        "end_k": "factor_seeded_midpoint_offset(p, q, N)",
+        "start_k": "factor_seeded_midpoint_offset(p, q, N)"
+      },
+      "endpoint_source_mismatch": false,
+      "family": "fixed_bit_window_half_gap",
+      "forbidden_hidden_inputs": [],
+      "inclusive": true,
+      "inclusive_fermat_candidate_count": 33,
+      "inferred_endpoint_source_class": "factor_seeded",
+      "origin": "p090_replay",
+      "policy_id": "p090::control::fixed_bit_window_half_gap::factor_seeded_singleton",
+      "reason_code": "factor_seeded_rejected_from_supported_public_claims",
+      "rejected_from_supported_claims": true,
+      "source_class": "factor_seeded",
+      "source_record_id": "control::fixed_bit_window_half_gap::factor_seeded_singleton",
+      "strict_reduction_flag": true,
+      "supported_public_claim": false,
+      "window_end_k": 32,
+      "window_start_k": 32
+    },
+    {
+      "N": 281474027662831,
+      "allowed_inputs": [
+        "N",
+        "ceil_sqrt_N",
+        "first_square_offset",
+        "inclusive_fermat_replay_accounting"
+      ],
+      "claimed_candidate_count": 33,
+      "endpoint_expressions": {
+        "end_k": "first_square_offset_from_inclusive_fermat_replay(N)",
+        "start_k": "0"
+      },
+      "endpoint_source_mismatch": false,
+      "family": "fixed_bit_window_half_gap",
+      "forbidden_hidden_inputs": [
+        "A",
+        "factor_midpoint",
+        "hidden_factor_interval",
+        "p",
+        "q",
+        "supplied_half_gap",
+        "supplied_offset",
+        "supplied_window"
+      ],
+      "inclusive": true,
+      "inclusive_fermat_candidate_count": 33,
+      "inferred_endpoint_source_class": "inclusive_fermat_equivalent",
+      "origin": "p090_replay",
+      "policy_id": "p090::control::fixed_bit_window_half_gap::inclusive_fermat_replay",
+      "reason_code": "inclusive_fermat_equivalent_no_strict_reduction",
+      "rejected_from_supported_claims": false,
+      "source_class": "inclusive_fermat_equivalent",
+      "source_record_id": "control::fixed_bit_window_half_gap::inclusive_fermat_replay",
+      "strict_reduction_flag": false,
+      "supported_public_claim": true,
+      "window_end_k": 32,
+      "window_start_k": 0
+    },
+    {
+      "N": 281475144478217,
+      "allowed_inputs": [
+        "N",
+        "bits",
+        "family",
+        "predeclared_cap"
+      ],
+      "claimed_candidate_count": 1,
+      "endpoint_expressions": {
+        "end_k": "predeclared_family_cap_v2(N, family, bits)",
+        "start_k": "0"
+      },
+      "endpoint_source_mismatch": false,
+      "family": "constant_half_gap",
+      "forbidden_hidden_inputs": [
+        "A",
+        "factor_midpoint",
+        "hidden_factor_interval",
+        "p",
+        "q",
+        "supplied_half_gap",
+        "supplied_offset",
+        "supplied_window"
+      ],
+      "inclusive": true,
+      "inclusive_fermat_candidate_count": 1,
+      "inferred_endpoint_source_class": "public_predeclared",
+      "origin": "generated_policy_spec",
+      "policy_id": "generated::constant_half_gap::public_cap_v2",
+      "reason_code": "public_cap_contains_inclusive_success_no_strict_claim",
+      "rejected_from_supported_claims": false,
+      "source_class": "public_predeclared",
+      "source_record_id": "baseline::constant_half_gap",
+      "strict_reduction_flag": false,
+      "supported_public_claim": true,
+      "window_end_k": 4096,
+      "window_start_k": 0
+    },
+    {
+      "N": 281475144478217,
+      "allowed_inputs": [
+        "N",
+        "ceil_sqrt_N",
+        "first_square_offset",
+        "inclusive_fermat_replay_accounting"
+      ],
+      "claimed_candidate_count": 1,
+      "endpoint_expressions": {
+        "end_k": "first_square_offset_from_inclusive_fermat_replay(N)",
+        "start_k": "0"
+      },
+      "endpoint_source_mismatch": false,
+      "family": "constant_half_gap",
+      "forbidden_hidden_inputs": [
+        "A",
+        "factor_midpoint",
+        "hidden_factor_interval",
+        "p",
+        "q",
+        "supplied_half_gap",
+        "supplied_offset",
+        "supplied_window"
+      ],
+      "inclusive": true,
+      "inclusive_fermat_candidate_count": 1,
+      "inferred_endpoint_source_class": "inclusive_fermat_equivalent",
+      "origin": "generated_policy_spec",
+      "policy_id": "generated::constant_half_gap::inclusive_prefix",
+      "reason_code": "generated_inclusive_fermat_equivalent",
+      "rejected_from_supported_claims": false,
+      "source_class": "inclusive_fermat_equivalent",
+      "source_record_id": "baseline::constant_half_gap",
+      "strict_reduction_flag": false,
+      "supported_public_claim": true,
+      "window_end_k": 0,
+      "window_start_k": 0
+    },
+    {
+      "N": 281475144478217,
+      "allowed_inputs": [
+        "N",
+        "supplied_offset",
+        "supplied_window"
+      ],
+      "claimed_candidate_count": 1,
+      "endpoint_expressions": {
+        "end_k": "supplied_offset",
+        "start_k": "supplied_offset"
+      },
+      "endpoint_source_mismatch": false,
+      "family": "constant_half_gap",
+      "forbidden_hidden_inputs": [
+        "A",
+        "factor_midpoint",
+        "hidden_factor_interval",
+        "p",
+        "q",
+        "supplied_half_gap"
+      ],
+      "inclusive": true,
+      "inclusive_fermat_candidate_count": 1,
+      "inferred_endpoint_source_class": "supplied_gap_window",
+      "origin": "generated_policy_spec",
+      "policy_id": "generated::constant_half_gap::supplied_offset_singleton",
+      "reason_code": "supplied_singleton_side_information",
+      "rejected_from_supported_claims": false,
+      "source_class": "supplied_gap_window",
+      "source_record_id": "baseline::constant_half_gap",
+      "strict_reduction_flag": false,
+      "supported_public_claim": false,
+      "window_end_k": 0,
+      "window_start_k": 0
+    },
+    {
+      "N": 281475144478217,
+      "allowed_inputs": [
+        "factor_midpoint",
+        "p",
+        "q"
+      ],
+      "claimed_candidate_count": 1,
+      "endpoint_expressions": {
+        "end_k": "factor_seeded_midpoint_offset(p, q, N)",
+        "start_k": "factor_seeded_midpoint_offset(p, q, N)"
+      },
+      "endpoint_source_mismatch": false,
+      "family": "constant_half_gap",
+      "forbidden_hidden_inputs": [],
+      "inclusive": true,
+      "inclusive_fermat_candidate_count": 1,
+      "inferred_endpoint_source_class": "factor_seeded",
+      "origin": "generated_policy_spec",
+      "policy_id": "generated::constant_half_gap::factor_midpoint_reject",
+      "reason_code": "factor_seeded_reject_control",
+      "rejected_from_supported_claims": true,
+      "source_class": "factor_seeded",
+      "source_record_id": "baseline::constant_half_gap",
+      "strict_reduction_flag": false,
+      "supported_public_claim": false,
+      "window_end_k": 0,
+      "window_start_k": 0
+    },
+    {
+      "N": 281475245107367,
+      "allowed_inputs": [
+        "N",
+        "bits",
+        "family",
+        "predeclared_cap"
+      ],
+      "claimed_candidate_count": 1,
+      "endpoint_expressions": {
+        "end_k": "predeclared_family_cap_v2(N, family, bits)",
+        "start_k": "0"
+      },
+      "endpoint_source_mismatch": false,
+      "family": "logarithmic_half_gap",
+      "forbidden_hidden_inputs": [
+        "A",
+        "factor_midpoint",
+        "hidden_factor_interval",
+        "p",
+        "q",
+        "supplied_half_gap",
+        "supplied_offset",
+        "supplied_window"
+      ],
+      "inclusive": true,
+      "inclusive_fermat_candidate_count": 1,
+      "inferred_endpoint_source_class": "public_predeclared",
+      "origin": "generated_policy_spec",
+      "policy_id": "generated::logarithmic_half_gap::public_cap_v2",
+      "reason_code": "public_cap_contains_inclusive_success_no_strict_claim",
+      "rejected_from_supported_claims": false,
+      "source_class": "public_predeclared",
+      "source_record_id": "baseline::logarithmic_half_gap",
+      "strict_reduction_flag": false,
+      "supported_public_claim": true,
+      "window_end_k": 4096,
+      "window_start_k": 0
+    },
+    {
+      "N": 281475245107367,
+      "allowed_inputs": [
+        "N",
+        "ceil_sqrt_N",
+        "first_square_offset",
+        "inclusive_fermat_replay_accounting"
+      ],
+      "claimed_candidate_count": 1,
+      "endpoint_expressions": {
+        "end_k": "first_square_offset_from_inclusive_fermat_replay(N)",
+        "start_k": "0"
+      },
+      "endpoint_source_mismatch": false,
+      "family": "logarithmic_half_gap",
+      "forbidden_hidden_inputs": [
+        "A",
+        "factor_midpoint",
+        "hidden_factor_interval",
+        "p",
+        "q",
+        "supplied_half_gap",
+        "supplied_offset",
+        "supplied_window"
+      ],
+      "inclusive": true,
+      "inclusive_fermat_candidate_count": 1,
+      "inferred_endpoint_source_class": "inclusive_fermat_equivalent",
+      "origin": "generated_policy_spec",
+      "policy_id": "generated::logarithmic_half_gap::inclusive_prefix",
+      "reason_code": "generated_inclusive_fermat_equivalent",
+      "rejected_from_supported_claims": false,
+      "source_class": "inclusive_fermat_equivalent",
+      "source_record_id": "baseline::logarithmic_half_gap",
+      "strict_reduction_flag": false,
+      "supported_public_claim": true,
+      "window_end_k": 0,
+      "window_start_k": 0
+    },
+    {
+      "N": 281475245107367,
+      "allowed_inputs": [
+        "N",
+        "supplied_offset",
+        "supplied_window"
+      ],
+      "claimed_candidate_count": 1,
+      "endpoint_expressions": {
+        "end_k": "supplied_offset",
+        "start_k": "supplied_offset"
+      },
+      "endpoint_source_mismatch": false,
+      "family": "logarithmic_half_gap",
+      "forbidden_hidden_inputs": [
+        "A",
+        "factor_midpoint",
+        "hidden_factor_interval",
+        "p",
+        "q",
+        "supplied_half_gap"
+      ],
+      "inclusive": true,
+      "inclusive_fermat_candidate_count": 1,
+      "inferred_endpoint_source_class": "supplied_gap_window",
+      "origin": "generated_policy_spec",
+      "policy_id": "generated::logarithmic_half_gap::supplied_offset_singleton",
+      "reason_code": "supplied_singleton_side_information",
+      "rejected_from_supported_claims": false,
+      "source_class": "supplied_gap_window",
+      "source_record_id": "baseline::logarithmic_half_gap",
+      "strict_reduction_flag": false,
+      "supported_public_claim": false,
+      "window_end_k": 0,
+      "window_start_k": 0
+    },
+    {
+      "N": 281475245107367,
+      "allowed_inputs": [
+        "factor_midpoint",
+        "p",
+        "q"
+      ],
+      "claimed_candidate_count": 1,
+      "endpoint_expressions": {
+        "end_k": "factor_seeded_midpoint_offset(p, q, N)",
+        "start_k": "factor_seeded_midpoint_offset(p, q, N)"
+      },
+      "endpoint_source_mismatch": false,
+      "family": "logarithmic_half_gap",
+      "forbidden_hidden_inputs": [],
+      "inclusive": true,
+      "inclusive_fermat_candidate_count": 1,
+      "inferred_endpoint_source_class": "factor_seeded",
+      "origin": "generated_policy_spec",
+      "policy_id": "generated::logarithmic_half_gap::factor_midpoint_reject",
+      "reason_code": "factor_seeded_reject_control",
+      "rejected_from_supported_claims": true,
+      "source_class": "factor_seeded",
+      "source_record_id": "baseline::logarithmic_half_gap",
+      "strict_reduction_flag": false,
+      "supported_public_claim": false,
+      "window_end_k": 0,
+      "window_start_k": 0
+    },
+    {
+      "N": 281475377756207,
+      "allowed_inputs": [
+        "N",
+        "bits",
+        "family",
+        "predeclared_cap"
+      ],
+      "claimed_candidate_count": 9,
+      "endpoint_expressions": {
+        "end_k": "predeclared_family_cap_v2(N, family, bits)",
+        "start_k": "0"
+      },
+      "endpoint_source_mismatch": false,
+      "family": "power_of_two_half_gap",
+      "forbidden_hidden_inputs": [
+        "A",
+        "factor_midpoint",
+        "hidden_factor_interval",
+        "p",
+        "q",
+        "supplied_half_gap",
+        "supplied_offset",
+        "supplied_window"
+      ],
+      "inclusive": true,
+      "inclusive_fermat_candidate_count": 9,
+      "inferred_endpoint_source_class": "public_predeclared",
+      "origin": "generated_policy_spec",
+      "policy_id": "generated::power_of_two_half_gap::public_cap_v2",
+      "reason_code": "public_cap_contains_inclusive_success_no_strict_claim",
+      "rejected_from_supported_claims": false,
+      "source_class": "public_predeclared",
+      "source_record_id": "baseline::power_of_two_half_gap",
+      "strict_reduction_flag": false,
+      "supported_public_claim": true,
+      "window_end_k": 131072,
+      "window_start_k": 0
+    },
+    {
+      "N": 281475377756207,
+      "allowed_inputs": [
+        "N",
+        "ceil_sqrt_N",
+        "first_square_offset",
+        "inclusive_fermat_replay_accounting"
+      ],
+      "claimed_candidate_count": 9,
+      "endpoint_expressions": {
+        "end_k": "first_square_offset_from_inclusive_fermat_replay(N)",
+        "start_k": "0"
+      },
+      "endpoint_source_mismatch": false,
+      "family": "power_of_two_half_gap",
+      "forbidden_hidden_inputs": [
+        "A",
+        "factor_midpoint",
+        "hidden_factor_interval",
+        "p",
+        "q",
+        "supplied_half_gap",
+        "supplied_offset",
+        "supplied_window"
+      ],
+      "inclusive": true,
+      "inclusive_fermat_candidate_count": 9,
+      "inferred_endpoint_source_class": "inclusive_fermat_equivalent",
+      "origin": "generated_policy_spec",
+      "policy_id": "generated::power_of_two_half_gap::inclusive_prefix",
+      "reason_code": "generated_inclusive_fermat_equivalent",
+      "rejected_from_supported_claims": false,
+      "source_class": "inclusive_fermat_equivalent",
+      "source_record_id": "baseline::power_of_two_half_gap",
+      "strict_reduction_flag": false,
+      "supported_public_claim": true,
+      "window_end_k": 8,
+      "window_start_k": 0
+    },
+    {
+      "N": 281475377756207,
+      "allowed_inputs": [
+        "N",
+        "supplied_offset",
+        "supplied_window"
+      ],
+      "claimed_candidate_count": 1,
+      "endpoint_expressions": {
+        "end_k": "supplied_offset",
+        "start_k": "supplied_offset"
+      },
+      "endpoint_source_mismatch": false,
+      "family": "power_of_two_half_gap",
+      "forbidden_hidden_inputs": [
+        "A",
+        "factor_midpoint",
+        "hidden_factor_interval",
+        "p",
+        "q",
+        "supplied_half_gap"
+      ],
+      "inclusive": true,
+      "inclusive_fermat_candidate_count": 9,
+      "inferred_endpoint_source_class": "supplied_gap_window",
+      "origin": "generated_policy_spec",
+      "policy_id": "generated::power_of_two_half_gap::supplied_offset_singleton",
+      "reason_code": "supplied_singleton_side_information",
+      "rejected_from_supported_claims": false,
+      "source_class": "supplied_gap_window",
+      "source_record_id": "baseline::power_of_two_half_gap",
+      "strict_reduction_flag": true,
+      "supported_public_claim": false,
+      "window_end_k": 8,
+      "window_start_k": 8
+    },
+    {
+      "N": 281475377756207,
+      "allowed_inputs": [
+        "factor_midpoint",
+        "p",
+        "q"
+      ],
+      "claimed_candidate_count": 1,
+      "endpoint_expressions": {
+        "end_k": "factor_seeded_midpoint_offset(p, q, N)",
+        "start_k": "factor_seeded_midpoint_offset(p, q, N)"
+      },
+      "endpoint_source_mismatch": false,
+      "family": "power_of_two_half_gap",
+      "forbidden_hidden_inputs": [],
+      "inclusive": true,
+      "inclusive_fermat_candidate_count": 9,
+      "inferred_endpoint_source_class": "factor_seeded",
+      "origin": "generated_policy_spec",
+      "policy_id": "generated::power_of_two_half_gap::factor_midpoint_reject",
+      "reason_code": "factor_seeded_reject_control",
+      "rejected_from_supported_claims": true,
+      "source_class": "factor_seeded",
+      "source_record_id": "baseline::power_of_two_half_gap",
+      "strict_reduction_flag": true,
+      "supported_public_claim": false,
+      "window_end_k": 8,
+      "window_start_k": 8
+    },
+    {
+      "N": 281473934555753,
+      "allowed_inputs": [
+        "N",
+        "bits",
+        "family",
+        "predeclared_cap"
+      ],
+      "claimed_candidate_count": 19,
+      "endpoint_expressions": {
+        "end_k": "predeclared_family_cap_v2(N, family, bits)",
+        "start_k": "0"
+      },
+      "endpoint_source_mismatch": false,
+      "family": "square_root_scale_toy_half_gap",
+      "forbidden_hidden_inputs": [
+        "A",
+        "factor_midpoint",
+        "hidden_factor_interval",
+        "p",
+        "q",
+        "supplied_half_gap",
+        "supplied_offset",
+        "supplied_window"
+      ],
+      "inclusive": true,
+      "inclusive_fermat_candidate_count": 19,
+      "inferred_endpoint_source_class": "public_predeclared",
+      "origin": "generated_policy_spec",
+      "policy_id": "generated::square_root_scale_toy_half_gap::public_cap_v2",
+      "reason_code": "public_cap_contains_inclusive_success_no_strict_claim",
+      "rejected_from_supported_claims": false,
+      "source_class": "public_predeclared",
+      "source_record_id": "baseline::square_root_scale_toy_half_gap",
+      "strict_reduction_flag": false,
+      "supported_public_claim": true,
+      "window_end_k": 131072,
+      "window_start_k": 0
+    },
+    {
+      "N": 281473934555753,
+      "allowed_inputs": [
+        "N",
+        "ceil_sqrt_N",
+        "first_square_offset",
+        "inclusive_fermat_replay_accounting"
+      ],
+      "claimed_candidate_count": 19,
+      "endpoint_expressions": {
+        "end_k": "first_square_offset_from_inclusive_fermat_replay(N)",
+        "start_k": "0"
+      },
+      "endpoint_source_mismatch": false,
+      "family": "square_root_scale_toy_half_gap",
+      "forbidden_hidden_inputs": [
+        "A",
+        "factor_midpoint",
+        "hidden_factor_interval",
+        "p",
+        "q",
+        "supplied_half_gap",
+        "supplied_offset",
+        "supplied_window"
+      ],
+      "inclusive": true,
+      "inclusive_fermat_candidate_count": 19,
+      "inferred_endpoint_source_class": "inclusive_fermat_equivalent",
+      "origin": "generated_policy_spec",
+      "policy_id": "generated::square_root_scale_toy_half_gap::inclusive_prefix",
+      "reason_code": "generated_inclusive_fermat_equivalent",
+      "rejected_from_supported_claims": false,
+      "source_class": "inclusive_fermat_equivalent",
+      "source_record_id": "baseline::square_root_scale_toy_half_gap",
+      "strict_reduction_flag": false,
+      "supported_public_claim": true,
+      "window_end_k": 18,
+      "window_start_k": 0
+    },
+    {
+      "N": 281473934555753,
+      "allowed_inputs": [
+        "N",
+        "supplied_offset",
+        "supplied_window"
+      ],
+      "claimed_candidate_count": 1,
+      "endpoint_expressions": {
+        "end_k": "supplied_offset",
+        "start_k": "supplied_offset"
+      },
+      "endpoint_source_mismatch": false,
+      "family": "square_root_scale_toy_half_gap",
+      "forbidden_hidden_inputs": [
+        "A",
+        "factor_midpoint",
+        "hidden_factor_interval",
+        "p",
+        "q",
+        "supplied_half_gap"
+      ],
+      "inclusive": true,
+      "inclusive_fermat_candidate_count": 19,
+      "inferred_endpoint_source_class": "supplied_gap_window",
+      "origin": "generated_policy_spec",
+      "policy_id": "generated::square_root_scale_toy_half_gap::supplied_offset_singleton",
+      "reason_code": "supplied_singleton_side_information",
+      "rejected_from_supported_claims": false,
+      "source_class": "supplied_gap_window",
+      "source_record_id": "baseline::square_root_scale_toy_half_gap",
+      "strict_reduction_flag": true,
+      "supported_public_claim": false,
+      "window_end_k": 18,
+      "window_start_k": 18
+    },
+    {
+      "N": 281473934555753,
+      "allowed_inputs": [
+        "factor_midpoint",
+        "p",
+        "q"
+      ],
+      "claimed_candidate_count": 1,
+      "endpoint_expressions": {
+        "end_k": "factor_seeded_midpoint_offset(p, q, N)",
+        "start_k": "factor_seeded_midpoint_offset(p, q, N)"
+      },
+      "endpoint_source_mismatch": false,
+      "family": "square_root_scale_toy_half_gap",
+      "forbidden_hidden_inputs": [],
+      "inclusive": true,
+      "inclusive_fermat_candidate_count": 19,
+      "inferred_endpoint_source_class": "factor_seeded",
+      "origin": "generated_policy_spec",
+      "policy_id": "generated::square_root_scale_toy_half_gap::factor_midpoint_reject",
+      "reason_code": "factor_seeded_reject_control",
+      "rejected_from_supported_claims": true,
+      "source_class": "factor_seeded",
+      "source_record_id": "baseline::square_root_scale_toy_half_gap",
+      "strict_reduction_flag": true,
+      "supported_public_claim": false,
+      "window_end_k": 18,
+      "window_start_k": 18
+    },
+    {
+      "N": 281474027662831,
+      "allowed_inputs": [
+        "N",
+        "bits",
+        "family",
+        "predeclared_cap"
+      ],
+      "claimed_candidate_count": 33,
+      "endpoint_expressions": {
+        "end_k": "predeclared_family_cap_v2(N, family, bits)",
+        "start_k": "0"
+      },
+      "endpoint_source_mismatch": false,
+      "family": "fixed_bit_window_half_gap",
+      "forbidden_hidden_inputs": [
+        "A",
+        "factor_midpoint",
+        "hidden_factor_interval",
+        "p",
+        "q",
+        "supplied_half_gap",
+        "supplied_offset",
+        "supplied_window"
+      ],
+      "inclusive": true,
+      "inclusive_fermat_candidate_count": 33,
+      "inferred_endpoint_source_class": "public_predeclared",
+      "origin": "generated_policy_spec",
+      "policy_id": "generated::fixed_bit_window_half_gap::public_cap_v2",
+      "reason_code": "public_cap_contains_inclusive_success_no_strict_claim",
+      "rejected_from_supported_claims": false,
+      "source_class": "public_predeclared",
+      "source_record_id": "baseline::fixed_bit_window_half_gap",
+      "strict_reduction_flag": false,
+      "supported_public_claim": true,
+      "window_end_k": 131072,
+      "window_start_k": 0
+    },
+    {
+      "N": 281474027662831,
+      "allowed_inputs": [
+        "N",
+        "ceil_sqrt_N",
+        "first_square_offset",
+        "inclusive_fermat_replay_accounting"
+      ],
+      "claimed_candidate_count": 33,
+      "endpoint_expressions": {
+        "end_k": "first_square_offset_from_inclusive_fermat_replay(N)",
+        "start_k": "0"
+      },
+      "endpoint_source_mismatch": false,
+      "family": "fixed_bit_window_half_gap",
+      "forbidden_hidden_inputs": [
+        "A",
+        "factor_midpoint",
+        "hidden_factor_interval",
+        "p",
+        "q",
+        "supplied_half_gap",
+        "supplied_offset",
+        "supplied_window"
+      ],
+      "inclusive": true,
+      "inclusive_fermat_candidate_count": 33,
+      "inferred_endpoint_source_class": "inclusive_fermat_equivalent",
+      "origin": "generated_policy_spec",
+      "policy_id": "generated::fixed_bit_window_half_gap::inclusive_prefix",
+      "reason_code": "generated_inclusive_fermat_equivalent",
+      "rejected_from_supported_claims": false,
+      "source_class": "inclusive_fermat_equivalent",
+      "source_record_id": "baseline::fixed_bit_window_half_gap",
+      "strict_reduction_flag": false,
+      "supported_public_claim": true,
+      "window_end_k": 32,
+      "window_start_k": 0
+    },
+    {
+      "N": 281474027662831,
+      "allowed_inputs": [
+        "N",
+        "supplied_offset",
+        "supplied_window"
+      ],
+      "claimed_candidate_count": 1,
+      "endpoint_expressions": {
+        "end_k": "supplied_offset",
+        "start_k": "supplied_offset"
+      },
+      "endpoint_source_mismatch": false,
+      "family": "fixed_bit_window_half_gap",
+      "forbidden_hidden_inputs": [
+        "A",
+        "factor_midpoint",
+        "hidden_factor_interval",
+        "p",
+        "q",
+        "supplied_half_gap"
+      ],
+      "inclusive": true,
+      "inclusive_fermat_candidate_count": 33,
+      "inferred_endpoint_source_class": "supplied_gap_window",
+      "origin": "generated_policy_spec",
+      "policy_id": "generated::fixed_bit_window_half_gap::supplied_offset_singleton",
+      "reason_code": "supplied_singleton_side_information",
+      "rejected_from_supported_claims": false,
+      "source_class": "supplied_gap_window",
+      "source_record_id": "baseline::fixed_bit_window_half_gap",
+      "strict_reduction_flag": true,
+      "supported_public_claim": false,
+      "window_end_k": 32,
+      "window_start_k": 32
+    },
+    {
+      "N": 281474027662831,
+      "allowed_inputs": [
+        "factor_midpoint",
+        "p",
+        "q"
+      ],
+      "claimed_candidate_count": 1,
+      "endpoint_expressions": {
+        "end_k": "factor_seeded_midpoint_offset(p, q, N)",
+        "start_k": "factor_seeded_midpoint_offset(p, q, N)"
+      },
+      "endpoint_source_mismatch": false,
+      "family": "fixed_bit_window_half_gap",
+      "forbidden_hidden_inputs": [],
+      "inclusive": true,
+      "inclusive_fermat_candidate_count": 33,
+      "inferred_endpoint_source_class": "factor_seeded",
+      "origin": "generated_policy_spec",
+      "policy_id": "generated::fixed_bit_window_half_gap::factor_midpoint_reject",
+      "reason_code": "factor_seeded_reject_control",
+      "rejected_from_supported_claims": true,
+      "source_class": "factor_seeded",
+      "source_record_id": "baseline::fixed_bit_window_half_gap",
+      "strict_reduction_flag": true,
+      "supported_public_claim": false,
+      "window_end_k": 32,
+      "window_start_k": 32
+    }
+  ],
+  "problem_id": "problem_92",
+  "schema_name": "p092_endpoint_policy_normal_form_v1",
+  "source_class_definitions": {
+    "factor_seeded": "Endpoints require p, q, midpoint, or equivalent factor data.",
+    "inclusive_fermat_equivalent": "Endpoints are inclusive Fermat replay accounting through the first square.",
+    "public_predeclared": "Endpoints use only N, public row metadata, and a fixed policy rule.",
+    "supplied_gap_window": "Endpoints require an explicitly supplied gap/window/offset input."
+  },
+  "work_order_id": "P092-W01-policy-normal-form-gate"
+}

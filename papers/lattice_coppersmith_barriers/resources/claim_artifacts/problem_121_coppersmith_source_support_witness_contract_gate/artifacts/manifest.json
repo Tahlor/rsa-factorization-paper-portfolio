@@ -1,0 +1,204 @@
+{
+  "artifacts": [
+    {
+      "aggregate_counts": {
+        "direct_baseline_label": {
+          "": 31,
+          "Keep only as a declared-independent-source control; require provenance before algorithmic promotion.": 2,
+          "P020-W03 direct residue-class enumeration": 3,
+          "Reject as P001/P020 public-product rewrite; compare only against Fermat-square or divisibility testing.": 2,
+          "Use direct interval or candidate enumeration induced by the supplied truncation/approximation.": 2,
+          "balanced_product_rewrite": 3,
+          "declared-residue direct enumeration requirement": 3,
+          "direct Fermat/midpoint offset enumeration": 3,
+          "direct_enumeration": 7,
+          "fermat_rewrite": 3,
+          "hybrid_side_information": 3,
+          "known_partial_prime_bits": 6,
+          "public Fermat-square rewrite baseline": 1,
+          "public_N_rewrite_rejection": 5,
+          "same-source direct baseline present; control only": 1,
+          "same-source direct baseline supplied": 1,
+          "same-source direct support enumeration": 1,
+          "same-source interval enumeration dominates": 1,
+          "same-source redundant leak enumeration": 1,
+          "square_gap_residue_filter": 3
+        },
+        "endpoint_certificate_present": {
+          "False": 82
+        },
+        "formal_support_coverage": {
+          "formal_p079_covered": 34,
+          "formal_p079_missing": 48
+        },
+        "reason_codes": {
+          "declared_fixture_control": 4,
+          "direct_baseline_control_only": 12,
+          "direct_baseline_dominated": 5,
+          "direct_baseline_missing": 31,
+          "direct_baseline_present": 34,
+          "endpoint_certificate_missing": 4,
+          "formal_p079_covered": 34,
+          "formal_p079_missing": 48,
+          "historical_row_not_witness_ready": 3,
+          "source_declared_nonpublic": 41,
+          "source_public_product_rewrite": 27,
+          "source_redundant_or_overlapping_declared_leak": 14,
+          "support_duplicate_or_count_mismatch": 1,
+          "support_finite_nonempty": 37,
+          "support_missing_or_empty": 44,
+          "support_replay_no_root_witness_payload": 5,
+          "unjoined_retained_source_row": 20,
+          "witness_payload_missing": 4
+        },
+        "row_family": {
+          "historical_readiness": 12,
+          "positive_control_fixture": 7,
+          "retained_source_row": 56,
+          "support_replay": 7
+        },
+        "source_class": {
+          "explicit_leak_system": 22,
+          "independent_small_root_input": 19,
+          "overlapping_or_redundant_leak": 14,
+          "public_product_rewrite": 27
+        },
+        "verdict": {
+          "declared_source_only": 10,
+          "direct_baseline_dominated": 5,
+          "missing_endpoint_certificate": 4,
+          "reject_public_rewrite": 26,
+          "reject_redundant_source": 9,
+          "support_shape_only": 8,
+          "unjoined_retained_source_row": 20
+        },
+        "witness_payload_present": {
+          "False": 82
+        }
+      },
+      "claim_boundary": "Finite source/support/witness-contract classification over named inherited Coppersmith intake rows and P097 fixtures only; no LLL/BKZ success, Coppersmith root recovery, ordinary public-N leakage, practical RSA break, or factorization is claimed.",
+      "command_lines": [
+        "python3 problem_121_coppersmith_source_support_witness_contract_gate/workstreams/P121-W01-source-support-witness-contract-linter/p121_source_support_witness_contract_linter.py --self-test",
+        "python3 problem_121_coppersmith_source_support_witness_contract_gate/workstreams/P121-W01-source-support-witness-contract-linter/p121_source_support_witness_contract_linter.py --update-manifest",
+        "python3 -m json.tool problem_121_coppersmith_source_support_witness_contract_gate/workstreams/P121-W01-source-support-witness-contract-linter/p121_witness_contract_verdicts.json >/dev/null",
+        "python3 -m json.tool problem_121_coppersmith_source_support_witness_contract_gate/artifacts/manifest.json >/dev/null"
+      ],
+      "coverage": {
+        "p079_replay_rows_emitted": 7,
+        "p079_replay_rows_required": 7,
+        "p085_rows_emitted": 12,
+        "p085_rows_required": 12,
+        "p097_fixture_rows_emitted": 7,
+        "p097_fixture_rows_required": 7,
+        "retained_source_rows_emitted": 56,
+        "retained_source_rows_joined": 36,
+        "retained_source_rows_required": 56,
+        "retained_source_rows_unjoined": 20
+      },
+      "id": "P121-W01-source-support-witness-contract-linter",
+      "inherited_checks": {
+        "p057_p020_w01_mismatch_count": 0,
+        "p057_p027_w01_mismatch_count": 0,
+        "p079_metric_mismatch_count": 0,
+        "p085_fail_closed_pass": true,
+        "p097_fixture_expected_observed_mismatches": 0,
+        "p097_historical_drift": 0,
+        "p097_safety_pass": true
+      },
+      "inputs": [
+        {
+          "path": "problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json",
+          "sha256": "4ab3b8ab630ba798eee5df35eac710a4b599cb6adb548b8cdd4ca08ef209535e"
+        },
+        {
+          "path": "problem_24_coppersmith_template_source_audit/workstreams/P024-W01-template-source-audit-table/template_source_audit_report.json",
+          "sha256": "0561d264160bf36abafa3abf2ef5fbcb1c1fa8c2b13635f75c2e1bb5e828f6ec"
+        },
+        {
+          "path": "problem_43_supplied_prime_bits_coppersmith_boundary/workstreams/P043-W01-supplied-prime-bit-boundary-audit/supplied_prime_bit_boundary_audit_report.json",
+          "sha256": "35176e4f62cb6115c200b6250e05129f19ddcfed7f0efddcc6d831d5fd836383"
+        },
+        {
+          "path": "problem_57_coppersmith_sumset_monomial_budget_gate/workstreams/P057-W01-sumset-monomial-budget-audit/sumset_monomial_budget_audit_report.json",
+          "sha256": "e8ac51d85b8bedd91f608154a82d51bf2999941601cd585889dc1c839ca4f656"
+        },
+        {
+          "path": "problem_79_coppersmith_sumset_support_lower_bound_formal_gate/workstreams/P079-W01-support-sumset-lower-bound-formal-gate/support_sumset_replay_result.json",
+          "sha256": "617e9e3da51c8a37d536681db8ab0156bbbcc7790799426b4f7af548c6da416a"
+        },
+        {
+          "path": "problem_85_coppersmith_template_support_readiness_gate/workstreams/P085-W01-coppersmith-template-readiness-linter/coppersmith_template_readiness_verdicts.json",
+          "sha256": "04407371576b3394c6262cca93f11c2c5acb8e3ae8e948d4aed8de5d5e62bb77"
+        },
+        {
+          "path": "problem_97_coppersmith_readiness_positive_control_fixture_gate/workstreams/P097-W01-positive-control-fixture-gate/p097_positive_control_fixture_report.json",
+          "sha256": "689426ac0711c245fa03e4b3e929ac8008c596b59c0585a925521721df7af8a6"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "problem_121_coppersmith_source_support_witness_contract_gate/workstreams/P121-W01-source-support-witness-contract-linter/p121_source_support_witness_contract_linter.py",
+          "sha256": "6aec74ee63782e437cf9f897fa3222d3e808f6990a913c39d4166691ab302350"
+        },
+        {
+          "path": "problem_121_coppersmith_source_support_witness_contract_gate/workstreams/P121-W01-source-support-witness-contract-linter/p121_witness_contract_verdicts.json",
+          "sha256": "50086b0db35b9dd99d3b44eb1ab8c8ecc4767d41b2bad1473fc6c16ae17f0267"
+        },
+        {
+          "path": "problem_121_coppersmith_source_support_witness_contract_gate/workstreams/P121-W01-source-support-witness-contract-linter/p121_witness_contract_summary.csv",
+          "sha256": "47d45e7f09ebfa977d6a560ecd658e6ed9b85eef2c9242c5465b1e1c2d169dd2"
+        },
+        {
+          "path": "problem_121_coppersmith_source_support_witness_contract_gate/workstreams/P121-W01-source-support-witness-contract-linter/RESULT.md",
+          "sha256": "46a26eba63df15a362adb787d34a98e5a99a71d3b9a2554dbf0d48e62451ade2"
+        }
+      ],
+      "parameters": {
+        "explicit_join_map": {
+          "P020:gap_mod_257_external_source": "P020_gap_mod_257_external_source",
+          "P020:midpoint_interval_leak": "P020_midpoint_interval_leak",
+          "P020:public_sum_gap_identity": "P020_public_sum_gap_identity",
+          "P043:public_control_centered_fermat_gap_uv": "centered_fermat_gap_uv",
+          "P043:public_control_public_sum_gap_identity": "P020_public_sum_gap_identity",
+          "P043:public_control_residue_lifted_fermat_zv": "residue_lifted_fermat_zv",
+          "P043:public_control_sqrt_factor_offsets_rs": "sqrt_factor_offsets_rs",
+          "P043:public_control_synthetic_auto_shift_public_rewrite_control": "synthetic_auto_shift_public_rewrite_control"
+        },
+        "input_paths": {
+          "P020": "problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json",
+          "P024": "problem_24_coppersmith_template_source_audit/workstreams/P024-W01-template-source-audit-table/template_source_audit_report.json",
+          "P043": "problem_43_supplied_prime_bits_coppersmith_boundary/workstreams/P043-W01-supplied-prime-bit-boundary-audit/supplied_prime_bit_boundary_audit_report.json",
+          "P057": "problem_57_coppersmith_sumset_monomial_budget_gate/workstreams/P057-W01-sumset-monomial-budget-audit/sumset_monomial_budget_audit_report.json",
+          "P079": "problem_79_coppersmith_sumset_support_lower_bound_formal_gate/workstreams/P079-W01-support-sumset-lower-bound-formal-gate/support_sumset_replay_result.json",
+          "P085": "problem_85_coppersmith_template_support_readiness_gate/workstreams/P085-W01-coppersmith-template-readiness-linter/coppersmith_template_readiness_verdicts.json",
+          "P097": "problem_97_coppersmith_readiness_positive_control_fixture_gate/workstreams/P097-W01-positive-control-fixture-gate/p097_positive_control_fixture_report.json"
+        },
+        "row_family_vocabulary": [
+          "historical_readiness",
+          "positive_control_fixture",
+          "support_replay",
+          "retained_source_row"
+        ],
+        "verdict_vocabulary": [
+          "declared_source_only",
+          "support_shape_only",
+          "direct_baseline_dominated",
+          "positive_control_with_witness_payload",
+          "missing_endpoint_certificate",
+          "reject_public_rewrite",
+          "reject_redundant_source",
+          "unjoined_retained_source_row"
+        ]
+      },
+      "safety_checks": {
+        "pass": true,
+        "positive_control_with_witness_payload_rows": [],
+        "source_or_support_only_rows_marked_witness_ready": [],
+        "witness_payload_rows_without_endpoint_certificate": []
+      },
+      "type": "source_support_witness_contract_linter"
+    }
+  ],
+  "created_at": "2026-05-22T22:41:50Z",
+  "problem": "problem_121"
+}

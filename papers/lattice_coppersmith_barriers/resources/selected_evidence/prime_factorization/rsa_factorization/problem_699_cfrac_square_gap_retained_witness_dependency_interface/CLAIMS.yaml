@@ -1,0 +1,32 @@
+claims:
+- id: P699-C1
+  status: supported
+  statement: >-
+    The P699-W01 artifact defines a finite CFRAC/square-gap retained-witness
+    dependency interface predicate before row selection and accepts P671 CFRAC
+    retained dependency/certificate positives and P676 square-gap retained
+    exact-witness positives only when row-local retained payload, product or
+    factor-certificate payload, source provenance, row identity, P643
+    retained-field guard evidence, explicit P679/P011 witness linkage, and a
+    no-inference guard are present.
+  evidence:
+  - workstreams/P699-W01-cfrac-square-gap-retained-witness-dependency-interface/report.json
+  - workstreams/P699-W01-cfrac-square-gap-retained-witness-dependency-interface/common_retained_witness_dependency_rows.csv
+  - workstreams/P699-W01-cfrac-square-gap-retained-witness-dependency-interface/CfracSquareGapRetainedWitnessDependencyInterface.lean
+  scope: >-
+    Finite local toy RSA-semiprime predecessor artifacts P671/P676/P643/P679
+    only; no CFRAC relation generation, dependency solving, Fermat scan,
+    square-gap search, factor search, Coppersmith/lattice/GNFS execution, or
+    practical RSA-break claim.
+  counters:
+    retained_certificate_family_count: 2
+    cfrac_retained_positive_controls: 12
+    square_gap_retained_positive_controls: 24
+    summary_negative_controls: 334
+    p011_witness_link_count: 36
+    accepted_rows_missing_common_field_count: 0
+    summary_digest_label_adjacency_proximity_acceptance_count: 0
+    invented_or_inferred_field_count: 0
+    duplicate_predecessor_rows_promoted: 0
+    solver_or_search_execution_count: 0
+    unsupported_factor_claims: 0

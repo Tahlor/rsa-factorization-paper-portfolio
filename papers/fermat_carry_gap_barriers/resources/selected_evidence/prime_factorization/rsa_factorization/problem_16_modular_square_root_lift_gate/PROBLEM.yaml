@@ -1,0 +1,63 @@
+problem:
+  id: problem_16
+  title: "Modular Square-Root Lift Gate"
+  slug: modular_square_root_lift_gate
+  created_at: 2026-05-21T22:35:21Z
+  source_candidate: "candidate_modular_square_root_lift_gate_20260521T183808Z"
+  contribution_route: "barrier_result"
+  source_type: "self_originated"
+  summary: |-
+    Audit whether modular square-root lifting creates a real source of RSA midpoint or gap information beyond fixed residue density.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "empirical_demo"
+  success_metric: |-
+    A reproducible result JSON covers at least five moduli and three bit sizes, showing either a branch-collapse rule with zero false negatives and at least 10x pruning beyond density, or explicit ambiguity/lift counts matching the fixed-predicate baseline.
+  baseline: |-
+    P002 proves fixed a mod M predicates have only density pruning, and P007 proves low-bit conditions alone do not fix odd residues; neither formalizes square-root lifting ambiguity for midpoint residues.
+  selection_score: "8"
+  selection_rationale: |-
+    Novelty/importance/tractability: a distinct mechanism from closed fixed predicates, relevant to Fermat-style shortcuts, and finite enough to verify exhaustively.
+  first_artifact: |-
+    Build a lift-tree enumerator for residues a satisfying a^2-N square modulo M, recording branch counts, true-branch retention, ambiguity witnesses, and comparison to fixed-predicate density.
+  claim_boundary: |-
+    Claims concern only modular square-root lift trees for the Fermat midpoint equation a^2 = N + g^2 under named moduli. They do not claim factor recovery without additional interval or leakage information.
+  stop_condition: |-
+    Stop if every tested lift tree is exactly explained by fixed-predicate period density and retains no usable independent branch information.
+  paper_potential: |-
+    A precise barrier note showing when modular square-root lifting adds no semiprime-specific information beyond fixed residue density.
+  next_thread_to_tug: |-
+    If lift branching collapses unexpectedly, identify the independent residue source; otherwise formalize the lift ambiguity gate as a finite theorem target.
+  right_problem_rationale: |-
+    It directly targets an RSA square-gap mechanism, has a CPU-local first artifact, and can feed a Lean-checkable barrier.
+  deprecation_check: |-
+    This is not another fixed residue filter: it audits whether the lift tree itself supplies independent midpoint/gap information, then stops if it reduces to the P002 density theorem.
+  source_motivation: |-
+    Closed square-gap and source-gate tracks show fixed masks and public low-bit rewrites are insufficient. Modular lift trees are the next precise place to test whether any independent information is actually introduced.
+  data_and_compute_plan: |-
+    CPU-local exact CRT/Hensel-lift enumeration for small odd and power-of-two moduli, plus a Lean skeleton for compatibility and ambiguity lemmas over finite residue rings.
+  source_paths_or_urls:
+    - problem_2_square_gap_residue_filters/STATUS.md
+    - problem_7_independent_odd_gap_source_gate/STATUS.md
+    - problem_2_square_gap_residue_filters/workstreams/P002-W03-period-density-lean-baseline/period_density_square_gap_note.md
+    - https://leanprover-community.github.io/mathlib4_docs/Mathlib/Data/Nat/Factors.html
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: "2026-05-21T22:51:25Z"
+  closed_by: "problem_16_manager"
+  close_reason: "route exhausted after bounded lift-tree density enumeration and final-row ambiguity certification"
+  decision_basis: >-
+    Closed by manager review 2026-05-21T22:51:25Z: P016-W01 generated
+    192 deterministic CPU-local rows over six balanced odd RSA-style
+    semiprimes at 32, 48, and 64 bits and five named modulus families, with
+    zero true-midpoint false negatives, 30 final-level ambiguity witnesses,
+    and zero rows meeting the predeclared zero-false-negative plus 10x
+    beyond-fixed-density branch-collapse gate. P016-W02 independently
+    recomputed the final-level public square-root predicate and verified all
+    30 ambiguity witnesses as distinct allowed residues. No non-speculative
+    RSA-factorization successor remains inside the modular square-root lift
+    gate claim boundary without widening into optional Lean formalization
+    polish, new modulus search, interval leakage, Coppersmith work, GNFS, or
+    practical RSA-break claims.

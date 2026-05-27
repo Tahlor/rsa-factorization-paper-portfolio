@@ -1,0 +1,48 @@
+{
+  "artifact_status": "p005_w01_complete",
+  "artifacts": [
+    {
+      "kind": "interval_leakage_catalogue_script",
+      "path": "rsa_factorization/problem_5_interval_leakage_coppersmith_bridge/workstreams/P005-W01-interval-leakage-catalogue/interval_leakage_catalogue.py",
+      "sha256": "fe75a963e67392cacd33e35994e3b4b33809216a9247f57101ba83218b71a162",
+      "verification": "python3 rsa_factorization/problem_5_interval_leakage_coppersmith_bridge/workstreams/P005-W01-interval-leakage-catalogue/interval_leakage_catalogue.py --self-test"
+    },
+    {
+      "command": "python3 rsa_factorization/problem_5_interval_leakage_coppersmith_bridge/workstreams/P005-W01-interval-leakage-catalogue/interval_leakage_catalogue.py --samples-per-bits 3 --update-manifest",
+      "kind": "interval_leakage_catalogue_results",
+      "path": "rsa_factorization/problem_5_interval_leakage_coppersmith_bridge/workstreams/P005-W01-interval-leakage-catalogue/interval_leakage_catalogue_results.json",
+      "sample_parameters": {
+        "bit_sizes": [
+          32,
+          48,
+          64,
+          80,
+          96
+        ],
+        "half_width_exponents": [
+          4,
+          8,
+          12
+        ],
+        "half_widths": [
+          16,
+          256,
+          4096
+        ],
+        "samples_per_bits": 3,
+        "seed": 20260521,
+        "sympy_version": "1.14.0"
+      },
+      "sha256": "7556a35ac2adfb7e02fe86f459a0dced7ee133499363dbf3d37fca840b9ea672"
+    },
+    {
+      "kind": "worker_result",
+      "path": "rsa_factorization/problem_5_interval_leakage_coppersmith_bridge/workstreams/P005-W01-interval-leakage-catalogue/RESULT.md",
+      "sha256": "9221180db3a2564d61fa8b4fe400eee9a2cc26f30168e1546c8253a53764460d"
+    }
+  ],
+  "created_at": "2026-05-21T17:40:59Z",
+  "problem": "problem_5",
+  "problem_id": "problem_5",
+  "updated_at": "2026-05-21T17:43:48Z"
+}

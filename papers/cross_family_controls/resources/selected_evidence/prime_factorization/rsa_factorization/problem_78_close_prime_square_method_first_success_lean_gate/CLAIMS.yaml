@@ -1,0 +1,48 @@
+claims:
+- id: P078-C01
+  status: checked
+  type: finite_lean_certificate
+  statement: >-
+    The standalone Lean theorem
+    p078_recurrence_first_success_from_fermat_first_success proves that, for
+    D_k = (s + k) * (s + k) - N with an explicit IsCeilSqrtWitness s N, a
+    Fermat square-gap witness A * A = N + B * B, s <= A, and a finite
+    no-earlier-square-gap hypothesis on all a in [s, A), D_(A-s) equals B * B
+    and no earlier D_k is a square.
+  evidence:
+  - path: problem_78_close_prime_square_method_first_success_lean_gate/workstreams/P078-W01-close-prime-first-success-lean-replay/close_prime_recurrence_first_success.lean
+    theorem: p078_recurrence_first_success_from_fermat_first_success
+  - path: problem_78_close_prime_square_method_first_success_lean_gate/workstreams/P078-W01-close-prime-first-success-lean-replay/close_prime_recurrence_first_success.lean
+    theorem: p078_recurrence_first_success_from_p013_shape
+  verification:
+  - command: lean problem_78_close_prime_square_method_first_success_lean_gate/workstreams/P078-W01-close-prime-first-success-lean-replay/close_prime_recurrence_first_success.lean
+    result: pass
+  - command: rg -n "s[o]rry|adm[i]t|ax[i]om|uns[a]fe" problem_78_close_prime_square_method_first_success_lean_gate/workstreams/P078-W01-close-prime-first-success-lean-replay
+    result: no_matches
+  boundaries:
+  - Conditional finite natural-number recurrence bridge under explicit square-gap
+    minimality hypotheses.
+  - The theorem does not prove a new factorization method, an average-case RSA
+    result, a prime-distribution theorem, or a practical speed-up.
+- id: P078-C02
+  status: checked
+  type: finite_cpu_replay
+  statement: >-
+    Exact CPU replay over all five P055 deterministic close-prime toy-family
+    rows recomputed ceil_sqrt_N, Fermat offset, first recurrence-square offset,
+    recurrence candidate count, certificate_ok, recurrence_decision, and
+    strict_reduction_over_fermat with zero mismatches against the P055 report.
+  evidence:
+  - path: problem_78_close_prime_square_method_first_success_lean_gate/workstreams/P078-W01-close-prime-first-success-lean-replay/replay_p055_close_prime_square_gate.py
+  - path: problem_78_close_prime_square_method_first_success_lean_gate/workstreams/P078-W01-close-prime-first-success-lean-replay/p055_replay_report.json
+  - path: problem_78_close_prime_square_method_first_success_lean_gate/workstreams/P078-W01-close-prime-first-success-lean-replay/RESULT.md
+  verification:
+  - command: python3 problem_78_close_prime_square_method_first_success_lean_gate/workstreams/P078-W01-close-prime-first-success-lean-replay/replay_p055_close_prime_square_gate.py --write-json
+    result: pass_zero_mismatches
+  - command: python3 -m json.tool problem_78_close_prime_square_method_first_success_lean_gate/workstreams/P078-W01-close-prime-first-success-lean-replay/p055_replay_report.json >/dev/null
+    result: pass
+  boundaries:
+  - Limited to the five named P055 deterministic close-prime toy-family rows.
+  - Supports finite Fermat-equivalent recurrence replay only; no practical RSA
+    break, public close-prime detector, GNFS relevance, Coppersmith/lattice
+    speed-up, GPU work, or remote-compute result is claimed.

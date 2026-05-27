@@ -1,0 +1,13 @@
+rule,bit_size,factor_bits,sample_id,window_width,baseline_inferred_factor_bits,window_inferred_factor_bits,additional_inferred_bits,additional_inferred_bit_fraction,contradiction_count,unresolved_entropy_proxy,runtime_seconds,all_inferred_singletons_agree,iterations
+WECP-w,16,8,0,1,4,4,0,0.0,0,12.0,0.735149,True,3
+WECP-w,16,8,0,2,4,4,0,0.0,0,12.0,1.09031,True,3
+WECP-w,16,8,0,3,4,4,0,0.0,0,12.0,0.779213,True,2
+WECP-w,16,8,0,4,4,4,0,0.0,0,12.0,0.863079,True,2
+WECP-w,17,9,0,1,4,4,0,0.0,0,14.0,6.447575,True,5
+WECP-w,17,9,0,2,4,4,0,0.0,0,14.0,8.547292,True,4
+WECP-w,17,9,0,3,4,4,0,0.0,0,14.0,9.23933,True,4
+WECP-w,17,9,0,4,4,4,0,0.0,0,14.0,12.68593,True,5
+WECP-w,18,9,0,1,4,4,0,0.0,0,14.0,3.898228,True,3
+WECP-w,18,9,0,2,4,4,0,0.0,0,14.0,7.516413,True,4
+WECP-w,18,9,0,3,4,4,0,0.0,0,14.0,6.525341,True,3
+WECP-w,18,9,0,4,4,4,0,0.0,0,14.0,7.141975,True,3

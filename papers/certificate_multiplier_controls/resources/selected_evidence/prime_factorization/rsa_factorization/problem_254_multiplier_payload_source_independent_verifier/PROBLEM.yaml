@@ -1,0 +1,89 @@
+problem:
+  id: problem_254
+  title: "Multiplier Payload Source Independent Verifier"
+  slug: multiplier_payload_source_independent_verifier
+  created_at: 2026-05-23T08:33:08Z
+  source_candidate: "candidate_multiplier_payload_source_independent_verifier_20260523T080711Z"
+  contribution_route: "barrier_result"
+  source_type: "self_originated"
+  summary: |-
+    Independently verify multiplier payload/source mutation rows against the Lean guard counts.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "empirical_demo"
+  success_metric: |-
+    Verify all 160 P219/P241 rows with zero inherited drift, zero unmapped labels, zero endpoint promotions without exact-square or endpoint-certificate payload support, and exact reproduction of P241 permission counts deny_payload_or_certificate_missing=60, deny_source_policy_only=30, deny_transfer_source_only=40, and deny_unsupported_multiplier_claim=30.
+  baseline: |-
+    P204 multiplier certificate transfer source union, P219 payload/source mutation suite, and P241 multiplier payload/source Lean guard.
+  selection_score: "8"
+  selection_rationale: |-
+    P241 maps all 160 P219 rows with zero unsupported multiplier promotions. A separate verifier would make those counts reproducible and less dependent on the original worker code.
+  first_artifact: |-
+    Emit an independent verification report that recomputes P219's 160 mutation rows, P241's evidence/permission counts, and all zero-promotion guard counters from source files only.
+  claim_boundary: |-
+    Finite retained multiplier-transfer, exact-square, endpoint-certificate, endpoint-payload, payload-source, source-policy, transfer-only, and unsupported-multiplier rows only; no multiplier search, square search, certificate discovery, GNFS tuning, GPU or remote compute, paid API, private credential, bounty, leaderboard, or practical RSA break.
+  stop_condition: |-
+    Stop if P219/P241 row keys cannot be joined deterministically, if an independent verifier already exists, or if progress requires discovering new multiplier certificates.
+  paper_potential: |-
+    Appendix potential: independent verifier for multiplier payload/source controls. A non-specialist abstract can say multiplier-transfer bookkeeping and source policy do not factor an RSA modulus; the verifier checks that only exact-square or retained endpoint-certificate payload evidence can support a claim.
+  next_thread_to_tug: |-
+    Reparse P219's mutation table, recompute P241 labels and permission counts, and check that endpoint promotion requires exact-square or retained endpoint certificate plus payload support.
+  right_problem_rationale: |-
+    Fits exact-certificate transfer barriers with a falsifiable CPU-local first artifact.
+  deprecation_check: |-
+    Deprecate before promotion if P241 already includes an independent verifier that recomputes P219's 160 rows without importing the P241 implementation.
+  source_motivation: |-
+    P219 generated the mutation suite over multiplier payload/source labels, and P241 formalized the permission guard. An independent verifier would provide a compact publication-grade confidence check.
+  data_and_compute_plan: |-
+    CPU-local independent parser over P219/P241 JSON and CSV plus optional Lean output check; no new multiplier generation, GPUs, paid APIs, private credentials, bounties, leaderboards, remote accelerators, or GNFS tuning.
+  source_paths_or_urls:
+    - problem_219_multiplier_certificate_transfer_payload_mutation_suite/workstreams/P219-W01-p204-payload-source-mutation-suite/p219_payload_source_mutation_report.json
+    - problem_219_multiplier_certificate_transfer_payload_mutation_suite/workstreams/P219-W01-p204-payload-source-mutation-suite/p219_payload_source_mutation_table.csv
+    - problem_241_multiplier_payload_source_mutation_lean_guard/workstreams/P241-W01-multiplier-payload-source-lean-guard/p241_multiplier_payload_source_guard_report.json
+    - problem_241_multiplier_payload_source_mutation_lean_guard/workstreams/P241-W01-multiplier-payload-source-lean-guard/p241_multiplier_payload_source_mapping.csv
+    - problem_241_multiplier_payload_source_mutation_lean_guard/workstreams/P241-W01-multiplier-payload-source-lean-guard/p241_multiplier_payload_source_guard.lean
+  publication_triage:
+    schema_version: publication_triage_v1
+    source: manager_closure_20260523T084646Z
+    abstract: |-
+      Problem 254 closed after producing a source-independent verifier for two predecessor artifacts: P219's multiplier payload/source mutation table and P241's multiplier payload/source guard. The CPU-local verifier parses the saved JSON and CSV artifacts directly, without importing P219 or P241 worker scripts, and reproduces the 160-row P219/P241 agreement, exact P241 denial counts, zero inherited drift, zero unmapped labels, zero endpoint promotions without retained endpoint support, zero unsupported multiplier claim promotions, and matching SHA256 digests against the P241 records. No RSA modulus is claimed factored; the result is appendix-grade confidence that multiplier-transfer bookkeeping and source-policy rows do not become endpoint support without exact-square or retained endpoint-certificate payload evidence.
+    what_happened: "P254-W01 completed the independent verifier, JSON report, CSV summary table, manifest update, RESULT note, and checked finite claim over the named local P219/P241 artifacts."
+    why_it_matters: |-
+      This reduces circularity risk in the multiplier payload/source control story by checking P219/P241 count agreement, label coverage, fail-closed endpoint-promotion guards, and manifest digest consistency from saved artifacts only.
+    stopped_because: |-
+      The declared finite success metric is met: all 160 P219/P241 rows were verified, P241 permission counts are exactly deny_payload_or_certificate_missing=60, deny_source_policy_only=30, deny_transfer_source_only=40, and deny_unsupported_multiplier_claim=30, and all required zero-drift and zero-promotion guard counters are zero. No P254-W02 is opened because further useful work is paper packaging rather than a distinct RSA-factorization solver task.
+    stop_category: goal_achieved
+    stop_label: "independent P219/P241 verifier complete"
+    recommendation: appendix_or_footnote
+    recommendation_label: "Use as appendix/footnote multiplier payload-source verifier"
+    meta_review_score_100: 70
+    novelty_usefulness_score_100: 80
+    progress_score_100: 100
+    confidence_score_100: 88
+    evidence_kind: mixed_evidence
+    evidence_label: "CPU-local independent verifier over P219/P241 JSON, CSV, and digest records"
+    started_at: "2026-05-23T08:33:08Z"
+    stopped_at: "2026-05-23T08:46:46Z"
+    evidence_paths:
+      - problem_254_multiplier_payload_source_independent_verifier/workstreams/P254-W01-p219-p241-independent-verifier/p254_p219_p241_independent_verifier.py
+      - problem_254_multiplier_payload_source_independent_verifier/workstreams/P254-W01-p219-p241-independent-verifier/p254_p219_p241_independent_verification_report.json
+      - problem_254_multiplier_payload_source_independent_verifier/workstreams/P254-W01-p219-p241-independent-verifier/p254_p219_p241_summary.csv
+      - problem_254_multiplier_payload_source_independent_verifier/workstreams/P254-W01-p219-p241-independent-verifier/RESULT.md
+      - problem_254_multiplier_payload_source_independent_verifier/artifacts/manifest.json
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: "2026-05-23T08:46:46Z"
+  closed_by: "problem_254_manager"
+  close_reason: "success metric met; independent P219/P241 payload-source verifier archived as appendix evidence"
+  close_decision_basis: |-
+    P254-W01 passes its verifier checks and validates the saved P219/P241
+    source artifacts directly: 160 P219 JSON rows, 160 P219 CSV rows, eight
+    mutation families with 20 rows each, exact P241 permission counts, zero
+    inherited drift, zero unmapped labels, zero endpoint promotions without
+    retained endpoint support, zero unsupported multiplier claim promotions,
+    JSON/CSV report-table agreement, digest comparison status passed, and
+    manifest consistency status passed. The route is complete as finite
+    appendix evidence; no further solver work order is opened because remaining
+    useful work is paper integration rather than new RSA-factorization evidence.

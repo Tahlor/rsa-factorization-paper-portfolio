@@ -1,0 +1,50 @@
+problem:
+  id: problem_25
+  title: "Balanced-Gap Fermat Offset Lower Bound"
+  slug: balanced_gap_fermat_offset_lower_bound
+  created_at: 2026-05-22T03:40:55Z
+  source_candidate: "candidate_balanced_gap_fermat_offset_lower_bound_20260522T033704Z"
+  contribution_route: "unpublished_formalization"
+  source_type: "self_originated"
+  summary: |-
+    Convert exact Fermat first-success semantics into a Lean-checkable lower bound under explicit balanced-factor and gap hypotheses.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "lean_proof"
+  success_metric: |-
+    Lean checks a no-sorry finite inequality lemma and CPU fixtures verify the bound over generated 32-80 bit balanced odd semiprimes.
+  baseline: |-
+    P009/P013 exact Fermat first-success certificates and P005 direct interval-enumeration barrier.
+  selection_score: "8"
+  selection_rationale: |-
+    The result is narrow, falsifiable, and avoids prime-distribution assumptions.
+  first_artifact: |-
+    Draft a Lean-ready theorem converting p,q in a balanced interval and a lower bound on |p-q| into a lower bound on Fermat offsets before first success.
+  claim_boundary: |-
+    Claims are finite lower-bound statements under explicit balanced factor interval and gap hypotheses. No average-case RSA, prime-gap, or practical break claim is allowed.
+  stop_condition: |-
+    Stop if the result is only a restatement of P013 with no useful interval corollary, or if it requires probabilistic assumptions about prime gaps.
+  paper_potential: |-
+    A small formal barrier note against overclaiming from bit-length balance or vague near-square intuition.
+  next_thread_to_tug: |-
+    Restate the P013 minimal-pair theorem in terms of midpoint offset, then add balanced interval hypotheses and CPU fixture checks.
+  right_problem_rationale: |-
+    Fits the frontier as a precise Fermat-style barrier with a Lean-checkable skeleton.
+  deprecation_check: |-
+    Deprecate if the only possible theorem is P013 restated with different names or if the claim needs unproved prime-gap assumptions.
+  source_motivation: |-
+    P009/P013 formalize exact Fermat first-success semantics, and P005 shows interval leakage is dominated by direct enumeration. A balanced-gap corollary would give a reusable barrier against overclaiming from bit-length balance alone.
+  data_and_compute_plan: |-
+    Lean proof skeletons over natural-number inequalities plus compact CPU fixture generation. No prime-distribution modeling or large factoring runs.
+  source_paths_or_urls:
+    - problem_9_fermat_gap_interval_density_barrier/workstreams/P009-W01-fermat-step-gap-lower-bound/fermat_step_gap_certificate.lean
+    - problem_13_fermat_first_success_minimal_pair_certificate/workstreams/P013-W02-odd-positive-side-condition-closure/odd_positive_side_condition_closure.lean
+    - problem_5_interval_leakage_coppersmith_bridge/STATUS.md
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: "2026-05-22T03:52:58Z"
+  closed_by: "problem_25_manager"
+  close_reason: "success metric met; finite balanced-gap Fermat offset lower-bound certificate complete"
+  decision_basis: "Closed by manager review 2026-05-22T03:52:58Z: P025-W01 Lean-checks offset_lower_bound_from_half_gap and offset_lower_bound_from_upper_factor_bound with no sorry/admit/axiom/unsafe matches, and its deterministic CPU fixture generator verifies two generated balanced odd semiprime rows at each total bit size 32, 48, 64, and 80. The result is a distinct gap/balance-to-offset finite lower-bound theorem rather than a renamed P013 first-success statement. No stronger RSA-specific solver work order remains inside the claim boundary without broadening into paper packaging only, prime-gap assumptions, average-case RSA claims, practical factoring claims, remote compute, or GNFS/Coppersmith/lattice work."

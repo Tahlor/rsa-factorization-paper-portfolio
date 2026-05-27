@@ -1,0 +1,109 @@
+problem:
+  id: problem_259
+  title: "Square-Gap Fermat Policy Mutation Lean Guard"
+  slug: square_gap_fermat_policy_mutation_lean_guard
+  created_at: 2026-05-23T08:54:00Z
+  source_candidate: "candidate_square_gap_fermat_policy_mutation_lean_guard_20260523T080711Z"
+  contribution_route: "unpublished_formalization"
+  source_type: "self_originated"
+  summary: |-
+    Formalize square-gap and Fermat policy mutation controls as a Lean endpoint guard.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "lean_proof"
+  success_metric: |-
+    Replay P174/P179/P187/P211/P230 with zero inherited drift and zero unknown labels; Lean must deny balance_ratio_only, fermat_window_rounding_policy_only, aggregate_under_specified, source_only, payload_deleted, and unsupported_square_gap_claim rows unless exact_square_endpoint, direct_divisibility_endpoint, or endpoint_payload_present is retained.
+  baseline: |-
+    P174 Fermat endpoint normal form, P179 square-gap balance regression, P187 row-level Fermat endpoint audit, P211 policy union replay, and P230 policy mutation suite.
+  selection_score: "9"
+  selection_rationale: |-
+    P230 generated 126 deterministic mutations with zero unsupported promotions and zero accepted payload-deleted rows. Formalizing that result in Lean would make the square-gap/Fermat boundary durable without running new searches.
+  first_artifact: |-
+    Build a Lean guard with balance_ratio_only, fermat_window_rounding_policy_only, aggregate_under_specified, source_only, payload_deleted, exact_square_endpoint, direct_divisibility_endpoint, endpoint_payload_present, and unsupported_square_gap_claim constructors.
+  claim_boundary: |-
+    Finite retained square-gap, Fermat-window, balance-ratio, policy-union, endpoint-payload, exact-square, direct-divisibility, and mutation rows only; no Fermat scanning, near-square search, residue enumeration, GNFS tuning, GPU or remote compute, paid API, private credential, bounty, leaderboard, or practical RSA break.
+  stop_condition: |-
+    Stop if P230 labels cannot be mapped into P174/P187/P211 constructors, if an equivalent Lean guard already exists, or if progress requires running Fermat scans or near-square searches.
+  paper_potential: |-
+    Section potential: a square-gap/Fermat policy guard. A non-specialist abstract can say balance ratios and Fermat-window policies are not factor evidence; a claim survives only when exact-square, direct-divisibility, or retained endpoint payload evidence remains.
+  next_thread_to_tug: |-
+    Use P230's 126 mutation rows as the finite control set and map accepted positive controls back to P174/P187/P211 endpoint constructors.
+  right_problem_rationale: |-
+    Fits semiprime-specific square-gap barrier work and starts from a small closed mutation table with a Lean-checkable endpoint rule.
+  deprecation_check: |-
+    Deprecate before promotion if P230 or a successor already records a Lean guard for policy-only and payload-deleted square-gap/Fermat labels.
+  source_motivation: |-
+    P174 normalized Fermat endpoints, P179 and P187 audited square-gap and balance policies, P211 unified the policy replay, and P230 stress-tested policy deletion. Their combined boundary motivates a proof-facing guard.
+  data_and_compute_plan: |-
+    CPU-local parsing of P230 JSON/CSV plus Std-only Lean; no Fermat search, near-square enumeration, GPUs, paid APIs, private credentials, bounties, leaderboards, remote accelerators, or GNFS tuning.
+  source_paths_or_urls:
+    - problem_174_fermat_window_endpoint_normal_form_kernel/workstreams/P174-W01-fermat-endpoint-normal-form-lean-bridge/fermat_endpoint_normal_form_report.json
+    - problem_174_fermat_window_endpoint_normal_form_kernel/workstreams/P174-W01-fermat-endpoint-normal-form-lean-bridge/fermat_endpoint_normal_form_bridge.lean
+    - problem_179_square_gap_balance_source_endpoint_regression/workstreams/P179-W01-cross-source-endpoint-regression/p179_w01_endpoint_regression_report.json
+    - problem_187_fermat_rounding_policy_row_level_endpoint_audit/workstreams/P187-W01-row-level-endpoint-audit/p187_w01_row_level_endpoint_audit_report.json
+    - problem_211_square_gap_fermat_balance_policy_union/workstreams/P211-W01-policy-union-replay/p211_w01_policy_union_report.json
+    - problem_230_square_gap_fermat_balance_policy_mutation_suite/workstreams/P230-W01-policy-mutation-suite/p230_w01_policy_mutation_report.json
+    - problem_230_square_gap_fermat_balance_policy_mutation_suite/workstreams/P230-W01-policy-mutation-suite/p230_w01_mutation_table.csv
+  publication_triage:
+    schema_version: publication_triage_v1
+    source: manager_closure_20260523T090840Z
+    abstract: |-
+      Problem 259 produced a finite square-gap/Fermat endpoint-permission guard
+      over the named P174/P179/P187/P211/P230 predecessor artifacts. W01 mapped
+      11,891 retained rows or mutations into a closed P259 constructor
+      vocabulary with exact predecessor counters, zero inherited drift or
+      silent-drop failures, zero unmapped labels, and zero denied-constructor
+      promotions. The Std-only Lean file checks denial theorems for
+      balance-ratio-only, Fermat-window/rounding-policy-only, aggregate or
+      under-specified, source-only, payload-deleted, and unsupported labels, and
+      proves that any allowed endpoint permission implies retained exact-square,
+      direct-divisibility/first-success, or endpoint-payload evidence. This is a
+      finite artifact guard, not a factorization method or RSA break.
+    what_happened: "P259-W01 completed the CPU-local replay, JSON/CSV outputs, manifest update, and Std-only Lean guard; manager review re-ran Lean, replay self-test, JSON validation, and placeholder-token checks."
+    why_it_matters: |-
+      This is a reviewer-facing guardrail for RSA-style square-gap and Fermat
+      artifacts: balance ratios, source declarations, mutation survival, and
+      window-rounding policies may explain why a proposed shortcut is
+      unsupported, but they cannot be reused as factor evidence unless the
+      retained finite row still contains exact-square, direct-divisibility, or
+      endpoint-payload evidence.
+    stopped_because: "The declared finite route is complete: W01 replayed all named predecessor artifacts, proved the Lean permission boundary, and left no narrower solver task inside P259 without broadening scope or moving into manuscript packaging."
+    stop_category: goal_achieved
+    stop_label: "finite square-gap/Fermat permission guard complete"
+    recommendation: section_in_publication
+    recommendation_label: "Promote as paper section evidence"
+    meta_review_score_100: 72
+    novelty_usefulness_score_100: 80
+    progress_score_100: 100
+    confidence_score_100: 86
+    evidence_kind: mixed_evidence
+    evidence_label: "CPU-local replay over 11,891 mapped units plus checked Std-only Lean permission guard"
+    started_at: "2026-05-23T08:54:00Z"
+    stopped_at: "2026-05-23T09:08:40Z"
+    evidence_paths:
+      - problem_259_square_gap_fermat_policy_mutation_lean_guard/workstreams/P259-W01-square-gap-fermat-policy-mutation-lean-guard/p259_w01_policy_replay.py
+      - problem_259_square_gap_fermat_policy_mutation_lean_guard/workstreams/P259-W01-square-gap-fermat-policy-mutation-lean-guard/p259_w01_policy_guard_report.json
+      - problem_259_square_gap_fermat_policy_mutation_lean_guard/workstreams/P259-W01-square-gap-fermat-policy-mutation-lean-guard/p259_w01_mapped_label_table.csv
+      - problem_259_square_gap_fermat_policy_mutation_lean_guard/workstreams/P259-W01-square-gap-fermat-policy-mutation-lean-guard/p259_w01_endpoint_permission_guard.lean
+      - problem_259_square_gap_fermat_policy_mutation_lean_guard/workstreams/P259-W01-square-gap-fermat-policy-mutation-lean-guard/RESULT.md
+      - problem_259_square_gap_fermat_policy_mutation_lean_guard/artifacts/manifest.json
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: "2026-05-23T09:08:40Z"
+  closed_by: "problem_259_manager"
+  close_reason: "finite square-gap/Fermat policy-mutation Lean guard completed"
+  close_decision_basis: |-
+    Closed by manager review 2026-05-23T09:08:40Z: P259-W01 replayed the named
+    P174/P179/P187/P211/P230 predecessor reports into 11,891 mapped units with
+    exact expected counters, zero inherited drift or silent-drop failures, zero
+    unmapped labels, and zero denied-constructor promotions. The Std-only Lean
+    guard checks denial theorems for balance-ratio-only,
+    Fermat-window/rounding-policy-only, aggregate or under-specified,
+    source-only, payload-deleted, and unsupported labels, and proves
+    `allowed_permission_implies_retained_positive_evidence`. Manager
+    verification re-ran Lean, the replay self-test, JSON validation, and the
+    forbidden-token scan. No P259-W02 is opened because further work would
+    broaden source scope or package the already checked finite result rather
+    than resolve a remaining RSA-factorization blocker.

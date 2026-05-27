@@ -1,0 +1,33 @@
+claims:
+  - id: P105-W01-zero-drift-payload-completeness-linter
+    status: supported
+    statement: >-
+      The P105 W01 linter reports zero expected-outcome drift for the finite
+      retained checks it performs: 12 P033 fixture rows, 5 P033 emitted
+      precondition rows, P087's aggregate count for 240 P034/P069 joined rows,
+      51 selected square-found P034/P069 rows retained in detail, and 10 P091
+      schema-control fixtures.
+    evidence:
+      - workstreams/P105-W01-multiplier-payload-completeness-linter/multiplier_payload_completeness_report.json
+      - workstreams/P105-W01-multiplier-payload-completeness-linter/RESULT.md
+    scope: >-
+      Finite supplied multiplier-certificate payload completeness checks over
+      retained toy RSA-style rows only.
+    limitations:
+      - P091 rows are schema-pattern controls, not multiplier-certificate evidence.
+      - P087 retains only aggregate counts plus examples for the 70 mod-4 obstruction rows and 119 scan-cap-exhausted rows.
+      - No public multiplier discovery, public-N factoring method, asymptotic speed-up, or practical RSA break is claimed.
+  - id: P105-W01-transfer-only-not-exact-guard
+    status: supported
+    statement: >-
+      In the checked P033 retained rows, no transfer-only square-congruence row
+      is labeled exact Fermat-offset evidence without the required offset and
+      square-witness fields; the report's transfer-only exact-label violation
+      count is zero.
+    evidence:
+      - workstreams/P105-W01-multiplier-payload-completeness-linter/multiplier_payload_completeness_report.json
+    scope: >-
+      The 12 P033 fixture rows and 5 emitted P033 precondition rows retained by
+      the cited P087 report.
+    limitations:
+      - This is a finite payload-label guard, not a theorem about arbitrary multiplier certificates.

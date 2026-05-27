@@ -1,0 +1,184 @@
+{
+  "blockers": [],
+  "claim_boundary": "Finite P228 mutation-label replay and Std-only Lean permission guard over named local P124/P142/P170/P193/P228 artifacts only; no relation generation, lattice reduction, dependency discovery, endpoint synthesis, scaling claim, or practical RSA break.",
+  "closed_mutation_label_vocabulary": [
+    "aggregate_only",
+    "endpoint_payload_deleted",
+    "nontrivial_gcd_endpoint",
+    "rank_threshold_only",
+    "relation_scarcity_blocker",
+    "replay_field_missing",
+    "replayable_relation_endpoint",
+    "unsupported_lattice_endpoint"
+  ],
+  "forbidden_labels": [
+    "aggregate_only",
+    "endpoint_payload_deleted",
+    "rank_threshold_only",
+    "relation_scarcity_blocker",
+    "replay_field_missing",
+    "unsupported_lattice_endpoint"
+  ],
+  "forbidden_promotion_counts": {
+    "aggregate_only": {
+      "endpoint_permission_promotions": 0,
+      "factor_certificate_promotions": 0
+    },
+    "endpoint_payload_deleted": {
+      "endpoint_permission_promotions": 0,
+      "factor_certificate_promotions": 0
+    },
+    "rank_threshold_only": {
+      "endpoint_permission_promotions": 0,
+      "factor_certificate_promotions": 0
+    },
+    "relation_scarcity_blocker": {
+      "endpoint_permission_promotions": 0,
+      "factor_certificate_promotions": 0
+    },
+    "replay_field_missing": {
+      "endpoint_permission_promotions": 0,
+      "factor_certificate_promotions": 0
+    },
+    "unsupported_lattice_endpoint": {
+      "endpoint_permission_promotions": 0,
+      "factor_certificate_promotions": 0
+    }
+  },
+  "input_paths": {
+    "p193_style_reference": "problem_193_prime_lattice_scarcity_permission_lean_bridge/workstreams/P193-W01-scarcity-permission-lean-bridge/p193_scarcity_permission_bridge.lean",
+    "p228_report": "problem_228_prime_lattice_endpoint_mutation_permission_suite/workstreams/P228-W01-endpoint-mutation-permission-suite/endpoint_mutation_permission_suite_report.json"
+  },
+  "input_sha256": {
+    "p193_style_reference": "147c91dae8226aa4c73062104336861fba34af715697420727169ddc810aa970",
+    "p228_report": "7f685577a1dc457572fbe606ffede43e5915bc9b4f66352842082ca527ccdcd0"
+  },
+  "lean_guard": {
+    "command": "lean problem_250_prime_lattice_mutation_lean_guard/workstreams/P250-W01-prime-lattice-mutation-lean-guard/p250_prime_lattice_mutation_guard.lean",
+    "exit_code": 0,
+    "path": "problem_250_prime_lattice_mutation_lean_guard/workstreams/P250-W01-prime-lattice-mutation-lean-guard/p250_prime_lattice_mutation_guard.lean",
+    "status": "checked",
+    "theorem_names": [
+      "allowed_permission_requires_retained_positive_endpoint",
+      "factor_certificate_requires_retained_positive_endpoint",
+      "aggregate_only_endpoint_denied",
+      "aggregate_only_factor_certificate_denied",
+      "replay_field_missing_endpoint_denied",
+      "replay_field_missing_factor_certificate_denied",
+      "relation_scarcity_blocker_endpoint_denied",
+      "relation_scarcity_blocker_factor_certificate_denied",
+      "rank_threshold_only_endpoint_denied",
+      "rank_threshold_only_factor_certificate_denied",
+      "endpoint_payload_deleted_endpoint_denied",
+      "endpoint_payload_deleted_factor_certificate_denied",
+      "unsupported_lattice_endpoint_endpoint_denied",
+      "unsupported_lattice_endpoint_factor_certificate_denied",
+      "endpoint_payload_absent_endpoint_denied",
+      "endpoint_payload_absent_factor_certificate_denied",
+      "positive_controls_are_finite_predecessor_evidence",
+      "factor_certificate_positive_controls_are_finite_predecessor_evidence",
+      "retained_nontrivial_gcd_endpoint_allowed",
+      "retained_replayable_relation_endpoint_allowed"
+    ]
+  },
+  "mutation_count": 156,
+  "mutation_counts_by_label": {
+    "aggregate_only": 41,
+    "endpoint_payload_deleted": 10,
+    "nontrivial_gcd_endpoint": 4,
+    "rank_threshold_only": 8,
+    "relation_scarcity_blocker": 76,
+    "replay_field_missing": 8,
+    "replayable_relation_endpoint": 3,
+    "unsupported_lattice_endpoint": 6
+  },
+  "p228_input_sha256": {
+    "p124": "437f8b2e68256a0570b91ce35c4d5bc73aee728840e75b56e29d7b77f208824c",
+    "p142": "3f86b9222513503f46bc09c0a34298e87eaf47b9768ef9eb3384335a1af49469",
+    "p170": "1710185ec5f93c83ee37bc0fcfbfbccac3ab7ef20ee344c2dd645a28cf89c974",
+    "p193": "33fa3589b87e51c00e7c925ac8ee92db43214bfaee7c2b10617c100913ccc65e"
+  },
+  "positive_control_counts": {
+    "nontrivial_gcd_endpoint": {
+      "endpoint_permission_promotions": 4,
+      "factor_certificate_promotions": 4
+    },
+    "replayable_relation_endpoint": {
+      "endpoint_permission_promotions": 3,
+      "factor_certificate_promotions": 3
+    }
+  },
+  "problem_id": "problem_250",
+  "proof_escape_scan": {
+    "command": "rg -n s[o]rry|adm[i]t|ax[i]om|uns[a]fe problem_250_prime_lattice_mutation_lean_guard/workstreams/P250-W01-prime-lattice-mutation-lean-guard",
+    "matches": [],
+    "status": "pass"
+  },
+  "required_row_fields": [
+    "decision",
+    "endpoint_payload_present_after_mutation",
+    "endpoint_permission_promotion",
+    "evidence_paths",
+    "factor_certificate_promotion",
+    "mutation_id",
+    "mutation_index",
+    "mutation_label",
+    "replay_fields_present_after_mutation",
+    "source",
+    "source_row_id",
+    "source_uid",
+    "source_verdict"
+  ],
+  "rows_replayed": 156,
+  "run_id": "20260523T080948Z_problem_250_worker_1",
+  "schema_version": "p250_prime_lattice_mutation_guard_v1",
+  "source_counts": {
+    "p124_rows": 61,
+    "p124_verdict_counts": {
+      "aggregate_only_no_endpoint": 41,
+      "endpoint_payload_without_lattice_replay": 8,
+      "replayable_dependency_endpoint": 3,
+      "retained_rank_threshold_replay": 6,
+      "unsupported_lattice_factor_claim": 3
+    },
+    "p142_permission_counts": {
+      "endpoint_without_replay_denied": 8,
+      "factor_certificate_denied": 41,
+      "replay_only_denied": 6,
+      "replayable_endpoint_allowed": 3,
+      "unsupported_claim_denied": 3
+    },
+    "p142_rows": 61,
+    "p170_row_class_counts": {
+      "endpoint_boundary_present": 58,
+      "rank_threshold_accounting": 3,
+      "relation_yield_row": 12,
+      "residue_guided_multiplier_row": 16,
+      "retention_failure": 48,
+      "two_relation_dependency_boundary": 1,
+      "unsupported_lattice_factor_claim": 3
+    },
+    "p170_rows": 141,
+    "p170_verdict_counts": {
+      "endpoint_payload_without_replay": 9,
+      "rank_threshold_no_endpoint": 8,
+      "relation_yield_only_no_endpoint": 69,
+      "replayable_nontrivial_endpoint": 4,
+      "retention_failure_no_endpoint": 48,
+      "unsupported_lattice_factor_claim": 3
+    },
+    "p193_bridge_counts": {
+      "aggregate_only": 1,
+      "endpoint_without_replay": 1,
+      "rank_threshold_row": 1,
+      "replayable_endpoint_with_payload": 1,
+      "residue_guided_multiplier_row": 1,
+      "retention_failure_row": 1,
+      "scarcity_only": 1,
+      "unsupported_lattice_endpoint": 1
+    },
+    "p193_bridge_rows": 8
+  },
+  "unique_mutation_ids": 156,
+  "work_order_id": "P250-W01-prime-lattice-mutation-lean-guard"
+}

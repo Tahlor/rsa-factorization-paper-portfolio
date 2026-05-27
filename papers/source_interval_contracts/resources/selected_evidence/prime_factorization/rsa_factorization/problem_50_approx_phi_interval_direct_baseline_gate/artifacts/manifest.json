@@ -1,0 +1,62 @@
+{
+  "artifacts": [
+    {
+      "bytes": 20128,
+      "path": "problem_50_approx_phi_interval_direct_baseline_gate/workstreams/P050-W01-approx-phi-interval-catalogue/approx_phi_interval_catalogue.py",
+      "sha256": "ddf12b3b814bad12deee3fb0ae25212e81ea6c630cd2e651bebf1209f8320d56"
+    },
+    {
+      "bytes": 246602,
+      "path": "problem_50_approx_phi_interval_direct_baseline_gate/workstreams/P050-W01-approx-phi-interval-catalogue/approx_phi_interval_catalogue.json",
+      "sha256": "85f5810d5e246f80990e86a072ca7c1bbc08880fdfe8b7e39b7951061ab82258"
+    },
+    {
+      "bytes": 3799,
+      "path": "problem_50_approx_phi_interval_direct_baseline_gate/workstreams/P050-W01-approx-phi-interval-catalogue/RESULT.md",
+      "sha256": "f941f2e2a1db3300a26536942289d9038fe0f3fdaef448c00b9aefed85209d39"
+    },
+    {
+      "bytes": 5899,
+      "path": "problem_50_approx_phi_interval_direct_baseline_gate/workstreams/P050-W02-supplied-phi-interval-certificate-note/SUPPLIED_PHI_INTERVAL_CERTIFICATE_NOTE.md",
+      "sha256": "5bc17c7c4f297d0b7af8cc25e9e758bbe0490d57407b217e9dd7c89bc8471752"
+    },
+    {
+      "bytes": 2401,
+      "path": "problem_50_approx_phi_interval_direct_baseline_gate/workstreams/P050-W02-supplied-phi-interval-certificate-note/RESULT.md",
+      "sha256": "573e1139af997bab274b0456a4fd2c1ed7f406733de7b3cc49a1335b3f19838f"
+    }
+  ],
+  "commands": [
+    "python3 problem_50_approx_phi_interval_direct_baseline_gate/workstreams/P050-W01-approx-phi-interval-catalogue/approx_phi_interval_catalogue.py --samples-per-bits 3",
+    "python3 -m json.tool problem_50_approx_phi_interval_direct_baseline_gate/workstreams/P050-W01-approx-phi-interval-catalogue/approx_phi_interval_catalogue.json >/dev/null",
+    "jq '.summary' problem_50_approx_phi_interval_direct_baseline_gate/workstreams/P050-W01-approx-phi-interval-catalogue/approx_phi_interval_catalogue.json",
+    "jq '.ten_x_gate_rows | length' problem_50_approx_phi_interval_direct_baseline_gate/workstreams/P050-W01-approx-phi-interval-catalogue/approx_phi_interval_catalogue.json"
+  ],
+  "problem": "problem_50",
+  "sample_parameters": {
+    "bit_sizes": [
+      32,
+      48,
+      64,
+      80,
+      96
+    ],
+    "direct_p_counting_semantics": "count integers 2 <= p <= floor(sqrt(N)) such that s_low <= p + N/p <= s_high, evaluated exactly as s_low*p <= p*p + N <= s_high*p",
+    "enumeration_cap": 100000,
+    "error_radii": [
+      0,
+      1,
+      2,
+      4,
+      8,
+      16,
+      64,
+      256
+    ],
+    "prime_generation": "deterministic Miller-Rabin over seeded balanced half-size primes",
+    "samples_per_bits": 3,
+    "seed": 20260522
+  },
+  "updated_by": "problem_50_worker_1",
+  "work_order_id": "P050-W02-supplied-phi-interval-certificate-note"
+}

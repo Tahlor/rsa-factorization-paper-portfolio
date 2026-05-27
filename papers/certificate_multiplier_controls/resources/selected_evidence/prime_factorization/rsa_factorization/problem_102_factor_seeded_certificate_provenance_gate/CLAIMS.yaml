@@ -1,0 +1,32 @@
+claims:
+  - id: P102-C01-finite-provenance-classification
+    status: supported
+    scope: "finite retained-row provenance classification for named P090/P091/P011/P030 fixtures"
+    statement: >-
+      The P102-W01 linter classifies 23 named retained source rows from P090,
+      P091, P011, and P030 with zero upstream expected-outcome drift, zero P102
+      provenance mismatches, and zero factor-bearing rows labelled as public
+      search evidence.
+    evidence:
+      - problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W01-factor-seeded-provenance-linter/provenance_linter_report.json
+      - problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W01-factor-seeded-provenance-linter/RESULT.md
+      - problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W02-paper-provenance-table-packaging/provenance_table.md
+      - problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W02-paper-provenance-table-packaging/provenance_summary.json
+    verification:
+      command: "python3 problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W01-factor-seeded-provenance-linter/factor_seeded_provenance_linter.py --self-test"
+      status: passed
+      row_count: 23
+      expected_outcome_drift_total: 0
+      mismatch_total: 0
+      factor_bearing_public_search_labels: 0
+    paper_packaging:
+      command: "python3 problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W02-paper-provenance-table-packaging/package_provenance_table.py --self-test"
+      status: passed
+      table_rows: 23
+      source: "W02 mechanically packages W01 report rows and guard totals without changing W01 provenance decisions."
+    exclusions:
+      - "No factor discovery is claimed."
+      - "No relation discovery is claimed."
+      - "No hidden leakage detection is claimed."
+      - "No asymptotic or practical factoring speed-up is claimed."
+      - "No practical RSA break is claimed."

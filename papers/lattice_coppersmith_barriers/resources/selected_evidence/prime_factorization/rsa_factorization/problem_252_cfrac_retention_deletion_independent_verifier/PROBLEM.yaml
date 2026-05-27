@@ -1,0 +1,92 @@
+problem:
+  id: problem_252
+  title: "CFRAC Retention Deletion Independent Verifier"
+  slug: cfrac_retention_deletion_independent_verifier
+  created_at: 2026-05-23T08:21:58Z
+  source_candidate: "candidate_cfrac_retention_deletion_independent_verifier_20260523T080711Z"
+  contribution_route: "barrier_result"
+  source_type: "self_originated"
+  summary: |-
+    Independently verify the continued-fraction retention deletion Lean guard and row table.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "empirical_demo"
+  success_metric: |-
+    Verify all 47 P240 deletion rows, reproduce unsupported_cfrac_endpoint verdict count 47, confirm Lean status passed, and report zero count drift, zero deleted-row promotions, zero unknown labels, and zero manifest inconsistencies without importing P240's checker code.
+  baseline: |-
+    P214 continued-fraction endpoint retention boundary and P240 continued-fraction retention deletion Lean guard.
+  selection_score: "8"
+  selection_rationale: |-
+    P240 reports 47 deletion rows, Lean passed, and zero deleted-row promotions, but its confidence would improve if another script recomputed the table and guard counters from source artifacts without reusing the implementation.
+  first_artifact: |-
+    Emit an independent verification report that parses P240's 47-row deletion table, recomputes verdict counts from P214 source rows, and checks Lean theorem names and guard counters without importing P240's Python implementation.
+  claim_boundary: |-
+    Finite retained continued-fraction convergent, recurrence-retention, endpoint-certificate, payload-deletion, direct-divisibility, and unsupported-cfrac rows only; no continued-fraction search for new factors, convergent generation beyond existing rows, GNFS tuning, GPU or remote compute, paid API, private credential, bounty, leaderboard, or practical RSA break.
+  stop_condition: |-
+    Stop if P240 outputs lack enough retained fields for independent recomputation, if an independent verifier already exists, or if progress requires generating new continued-fraction rows.
+  paper_potential: |-
+    Appendix potential: independent verifier for continued-fraction retention deletion. A non-specialist abstract can say the continued-fraction route only supports factor claims through retained endpoint certificates; deleting the retention payload makes every tested row unsupported, and an independent checker confirms the Lean guard's input table.
+  next_thread_to_tug: |-
+    Closed after W01. No new solver work order is open because the independent replay artifact met the finite success metric; remaining work belongs in manuscript packaging.
+  right_problem_rationale: |-
+    Fits exact certificate and continued-fraction verifier-boundary work with a small CPU-local replay artifact.
+  deprecation_check: |-
+    Deprecate before promotion if P240 already includes an independent verifier that does not import its checker implementation.
+  source_motivation: |-
+    P214 established continued-fraction endpoint retention rows, and P240 converted deletion semantics into Lean. Independent replay is the missing confidence layer before those rows become publication support.
+  data_and_compute_plan: |-
+    CPU-local independent parser and count checker over P214/P240 JSON, CSV, and Lean output; no new arithmetic search, GPUs, paid APIs, private credentials, bounties, leaderboards, remote accelerators, or GNFS tuning.
+  source_paths_or_urls:
+    - problem_214_cfrac_certificate_retention_endpoint_boundary/workstreams/P214-W01-cfrac-endpoint-retention-boundary-table/p214_cfrac_endpoint_boundary_report.json
+    - problem_214_cfrac_certificate_retention_endpoint_boundary/workstreams/P214-W01-cfrac-endpoint-retention-boundary-table/p214_cfrac_endpoint_boundary_table.csv
+    - problem_214_cfrac_certificate_retention_endpoint_boundary/workstreams/P214-W01-cfrac-endpoint-retention-boundary-table/p214_cfrac_endpoint_boundary_gate.lean
+    - problem_240_cfrac_retention_deletion_lean_guard/workstreams/P240-W01-cfrac-retention-deletion-lean-guard/p240_cfrac_retention_deletion_guard_report.json
+    - problem_240_cfrac_retention_deletion_lean_guard/workstreams/P240-W01-cfrac-retention-deletion-lean-guard/p240_cfrac_retention_deletion_guard_table.csv
+    - problem_240_cfrac_retention_deletion_lean_guard/workstreams/P240-W01-cfrac-retention-deletion-lean-guard/p240_cfrac_retention_deletion_guard.lean
+  publication_triage:
+    schema_version: publication_triage_v1
+    source: manager_closure_20260523T083401Z
+    abstract: |-
+      Problem 252 independently replayed a continued-fraction retention-deletion guard over named local P214 and P240 artifacts. Its CPU-local verifier parses the predecessor JSON, CSV, and Lean files directly without importing or executing P240's Python checker. The replay reconciles all 47 P240 deletion rows to P214 source identities, recomputes all 47 as unsupported_cfrac_endpoint, confirms 43 recurrence-deleted rows and 4 certificate-deleted rows, reports zero public-claim promotions and zero drift counters, and checks the P240 Lean guard locally with all 18 reported theorem names present and no proof-placeholder hits. This is finite appendix evidence for a CFRAC retention boundary, not a factorization method.
+    what_happened: "W01 completed the independent verifier, report, reconciliation table, Lean status summary, manifest entry, and checked finite claim; manager reran the core checks and closed the route as success-metric complete."
+    why_it_matters: |-
+      This strengthens a bounded CFRAC barrier: the tested continued-fraction rows only support public factor claims when retained recurrence, certificate, and endpoint payload evidence is present. Deleting recurrence or certificate evidence makes every tested row unsupported, and P252 reduces implementation-coupling risk by replaying the P240 guard from independent parser logic.
+    stopped_because: |-
+      The declared finite success metric is met: all 47 deletion rows were verified, the unsupported_cfrac_endpoint count is 47, Lean status is passed, and the report records zero count drift, zero deleted-row promotions, zero unknown labels or verdicts, and zero manifest inconsistencies. No P252-W02 is opened because the remaining useful work is paper packaging rather than a new claim-bounded RSA-factorization solver task.
+    stop_category: goal_achieved
+    stop_label: "independent CFRAC deletion verifier complete"
+    recommendation: appendix_or_footnote
+    recommendation_label: "Use as appendix/footnote CFRAC retention-deletion verifier"
+    meta_review_score_100: 72
+    novelty_usefulness_score_100: 80
+    progress_score_100: 100
+    confidence_score_100: 90
+    evidence_kind: mixed_evidence
+    evidence_label: "CPU-local independent replay plus P240 Lean guard status check"
+    started_at: "2026-05-23T08:21:58Z"
+    stopped_at: "2026-05-23T08:34:01Z"
+    evidence_paths:
+      - problem_252_cfrac_retention_deletion_independent_verifier/workstreams/P252-W01-independent-cfrac-deletion-verifier/p252_independent_cfrac_deletion_verifier.py
+      - problem_252_cfrac_retention_deletion_independent_verifier/workstreams/P252-W01-independent-cfrac-deletion-verifier/p252_independent_cfrac_deletion_report.json
+      - problem_252_cfrac_retention_deletion_independent_verifier/workstreams/P252-W01-independent-cfrac-deletion-verifier/p252_reconciliation_table.csv
+      - problem_252_cfrac_retention_deletion_independent_verifier/workstreams/P252-W01-independent-cfrac-deletion-verifier/p252_p240_lean_status_summary.json
+      - problem_252_cfrac_retention_deletion_independent_verifier/workstreams/P252-W01-independent-cfrac-deletion-verifier/RESULT.md
+      - problem_252_cfrac_retention_deletion_independent_verifier/artifacts/manifest.json
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: "2026-05-23T08:34:01Z"
+  closed_by: "problem_252_manager"
+  close_reason: "success metric met; independent CFRAC retention-deletion verifier recorded"
+  close_decision_basis: |-
+    P252-W01 met the finite independent-verifier metric. The rerunnable verifier
+    reconciles all 47 P240 deletion rows to P214 source identities, recomputes
+    all 47 as unsupported_cfrac_endpoint, records 43 recurrence_deleted and 4
+    certificate_deleted denials, and reports zero public-claim-supported rows,
+    zero count drift, zero JSON/CSV mismatches, zero deleted-row promotions,
+    zero unknown labels or verdicts, and zero manifest inconsistencies. Manager
+    review reran the self-test, JSON validation, Lean guard check, and proof-
+    placeholder scan. No P252-W02 is opened because further work would package
+    the checked finite artifact rather than produce a distinct RSA-factorization
+    solver result.

@@ -1,0 +1,53 @@
+problem:
+  id: problem_29
+  title: "Reciprocal-Quotient Interval Exactness Theorem"
+  slug: reciprocal_quotient_interval_exactness_theorem
+  created_at: 2026-05-22T04:03:04Z
+  source_candidate: "candidate_reciprocal_quotient_interval_exactness_theorem_20260522T033704Z"
+  contribution_route: "unpublished_formalization"
+  source_type: "self_originated"
+  summary: |-
+    Turn reciprocal and quotient side-information catalogues into Lean-ready floor-inequality theorems that show the exact direct-interval baseline.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "lean_proof"
+  success_metric: |-
+    Lean checks at least one reciprocal-to-interval theorem and CPU replay shows zero mismatches against all P019 catalogue endpoint calculations for the covered template.
+  baseline: |-
+    P019 reciprocal/quotient catalogue and P005/P012 direct-enumeration baselines.
+  selection_score: "8"
+  selection_rationale: |-
+    It creates a conservative rejection gate for a recurring explicit-leakage family.
+  first_artifact: |-
+    State Lean-ready floor-inequality lemmas mapping supplied floor(2^T/p), floor(2^T/q), or floor(2^U*q/p) values to exact p or ratio intervals, then replay P019 fixtures.
+  claim_boundary: |-
+    Claims are limited to explicit supplied reciprocal or quotient leakage and exact interval recovery. No ordinary RSA leakage or small-root advantage is claimed.
+  stop_condition: |-
+    Stop if the theorem is too template-specific to reuse, or if every statement is already fully covered by P019 notes without a proof gap.
+  paper_potential: |-
+    A formal exactness note showing when reciprocal/quotient leakage is just direct interval enumeration, not a new factoring mechanism.
+  next_thread_to_tug: |-
+    Choose the simplest floor(2^T/p) template, state endpoint inequalities, and replay the matching P019 JSON rows.
+  right_problem_rationale: |-
+    Fits the frontier as a precise leakage-to-enumeration barrier for RSA semiprimes.
+  deprecation_check: |-
+    Deprecate if the theorem cannot generalize beyond one fixture row or if it becomes another leakage catalogue without a proof skeleton.
+  source_motivation: |-
+    P019 found reciprocal and quotient side-information rows reduce to exact factor intervals with no Coppersmith follow-up gate. A theorem skeleton can make that interval-equivalence boundary reusable.
+  data_and_compute_plan: |-
+    Lean floor-arithmetic skeletons plus CPU fixture validation. No lattice reduction, remote acceleration, or expanded benchmarks.
+  source_paths_or_urls:
+    - problem_19_reciprocal_quotient_leakage_barrier/STATUS.md
+    - problem_19_reciprocal_quotient_leakage_barrier/workstreams/P019-W01-reciprocal-quotient-leakage-catalogue/RESULT.md
+    - problem_19_reciprocal_quotient_leakage_barrier/workstreams/P019-W01-reciprocal-quotient-leakage-catalogue/reciprocal_quotient_catalogue.json
+    - problem_12_independent_mixed_radix_leakage_thresholds/STATUS.md
+    - problem_5_interval_leakage_coppersmith_bridge/STATUS.md
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: 2026-05-22T04:28:40Z
+  closed_by: "problem_29_manager"
+  close_reason: "success metric met; bounded reciprocal and quotient interval-exactness route complete"
+  close_decision_basis: |-
+    W01 Lean-checks the reciprocal floor endpoint theorem and zero-lower side case and replays all 396 P019 reciprocal_floor_2T_over_p rows with zero mismatches. W02 Lean-checks the quotient-square product endpoint theorem and zero-lower side case and replays all 396 P019 quotient_floor_2U_times_q_over_p rows with zero mismatches. The remaining square-root endpoint theorem is a narrow Lean API formalization blocker, not a distinct RSA-factorization solver route; no Coppersmith, lattice, ordinary-RSA leakage, practical-break, GPU, remote, paid-API, or private-credential follow-up is supported.

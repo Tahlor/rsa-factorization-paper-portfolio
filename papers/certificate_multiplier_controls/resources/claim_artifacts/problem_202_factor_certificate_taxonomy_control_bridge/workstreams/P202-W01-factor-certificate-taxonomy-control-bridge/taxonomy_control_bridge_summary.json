@@ -1,0 +1,332 @@
+{
+  "claim_boundary": "Finite retained P091/P132/P145/P186 factor-certificate taxonomy and control labels only; no factor discovery, public-N recovery, relation generation, speed-up, GNFS/Coppersmith/lattice improvement, GPU relevance, or practical RSA breakage is claimed.",
+  "duplicate_check": {
+    "basis": "P132/P145 contain public-discovery permission kernels, and P186 contains the row-level control labels, but no predecessor Lean file contains the P202 finite TaxonomyLabel constructors endpoint_payload_present, taxonomy_label_present, public_discovery_provenance, factor_seeded_control, and unsupported_certificate_endpoint in one checked bridge.",
+    "covers_requested_bridge_without_loss": false,
+    "evidence": {
+      "p132_matching_requested_markers": [],
+      "p132_theorems": [
+        "publicDiscoveryPermission_requires_payload_and_provenance",
+        "factor_seeded_verification_only_rejected",
+        "verification_only_accepted_certificate_rejected",
+        "malformed_or_rejected_certificate_rejected",
+        "explicit_side_information_endpoint_rejected",
+        "transfer_only_rejected",
+        "p011_direct_product_verification_only_rejected",
+        "p011_square_certificate_verification_only_rejected",
+        "p102_factor_seeded_direct_payload_rejected",
+        "p091_malformed_direct_product_rejected",
+        "retained_square_endpoint_public_discovery_permitted"
+      ],
+      "p145_matching_requested_markers": [],
+      "p145_theorems": [
+        "validCertificate_nontrivial_factor",
+        "productCertificate_valid_nontrivial_factor",
+        "divisibilityCertificate_valid_nontrivial_factor",
+        "publicDiscovery_requires_payload_and_allowed_provenance",
+        "publicDiscovery_requires_explicit_allowed_provenance",
+        "retained_public_discovery_endpoint_allowed",
+        "retained_square_endpoint_public_discovery",
+        "verification_only_accepted_rejected",
+        "factor_seeded_verification_only_rejected",
+        "malformed_or_rejected_rejected",
+        "malformed_or_rejected_provenance_rejected",
+        "explicit_side_information_endpoint_rejected",
+        "transfer_only_rejected",
+        "valid_product_verification_only_does_not_publicly_discover",
+        "valid_divisibility_verification_only_does_not_publicly_discover",
+        "p132_direct_product_verification_only_rejected",
+        "p132_square_certificate_verification_only_rejected",
+        "p132_factor_seeded_rejected",
+        "p132_malformed_or_rejected_rejected",
+        "p132_malformed_or_rejected_provenance_rejected",
+        "p132_explicit_side_information_rejected",
+        "p132_transfer_only_rejected",
+        "p132_retained_public_discovery_endpoint_permitted"
+      ],
+      "p186_control_labels": [
+        "endpoint_payload_retained",
+        "payload_present",
+        "provenance_present",
+        "public_discovery_denied",
+        "public_discovery_permitted",
+        "supplied_factor_certificate",
+        "unsupported_certificate_discovery",
+        "verification_only"
+      ],
+      "p186_has_all_control_labels": true
+    },
+    "recommendation": "continue_as_p202_bridge",
+    "status": "not_superseded"
+  },
+  "input_paths": [
+    {
+      "key": "p091_validation_report",
+      "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/validation_report.json",
+      "sha256": "a6e83b3ae6ca36bfe7fbc6ec12025c2e222667648051a931c8c26483b9e59b27"
+    },
+    {
+      "key": "p132_lean",
+      "path": "problem_132_factor_certificate_public_discovery_permission_lean_gate/workstreams/P132-W01-public-discovery-permission-lean-gate/PublicDiscoveryPermissionGate.lean",
+      "sha256": "ca42d9f01c2c383f37ed38130d0cc3a1639f47fffea86f53e1376306353842e7"
+    },
+    {
+      "key": "p132_public_discovery_permission_report",
+      "path": "problem_132_factor_certificate_public_discovery_permission_lean_gate/workstreams/P132-W01-public-discovery-permission-lean-gate/public_discovery_permission_report.json",
+      "sha256": "23d75d8279cb7e658cd493d93cdd22f75f25b2196c6e78eb2723ae5f5a73fbb2"
+    },
+    {
+      "key": "p145_lean",
+      "path": "problem_145_factor_certificate_discovery_generic_kernel/workstreams/P145-W01-generic-certificate-discovery-kernel/GenericCertificateDiscoveryKernel.lean",
+      "sha256": "fabe607efc30ff35cddc9aebd29f2b4012f510a190002a27446062a9966e016f"
+    },
+    {
+      "key": "p145_p132_generic_replay_summary",
+      "path": "problem_145_factor_certificate_discovery_generic_kernel/workstreams/P145-W01-generic-certificate-discovery-kernel/p132_generic_replay_summary.json",
+      "sha256": "9eee6452525a6eaf3040adebd575c134fceb1f59c4224920094ba0f2d8d93994"
+    },
+    {
+      "key": "p186_control_matrix_report",
+      "path": "problem_186_factor_certificate_public_discovery_control_matrix/workstreams/P186-W01-factor-certificate-public-discovery-control-matrix/control_matrix_report.json",
+      "sha256": "8c6b39b2fca9c96e456cb51741a747a0079e2c613d022b561e229e4fbee32a8d"
+    }
+  ],
+  "lean_bridge": {
+    "path": "problem_202_factor_certificate_taxonomy_control_bridge/workstreams/P202-W01-factor-certificate-taxonomy-control-bridge/FactorCertificateTaxonomyControlBridge.lean",
+    "promoted_theorems": [
+      "endpoint_payload_present_distinct_from_public_discovery_provenance",
+      "taxonomy_label_present_distinct_from_public_discovery_provenance",
+      "publicDiscovery_requires_public_discovery_provenance",
+      "publicDiscovery_requires_endpoint_payload_present",
+      "publicDiscovery_requires_taxonomy_label_present",
+      "publicDiscovery_rejects_factor_seeded_control",
+      "publicDiscovery_rejects_verification_only_control",
+      "publicDiscovery_rejects_unsupported_certificate_endpoint",
+      "endpoint_payload_present_without_provenance_rejected",
+      "taxonomy_label_present_without_provenance_rejected",
+      "retained_direct_divisor_verification_only_rejected",
+      "retained_square_congruence_verification_only_rejected",
+      "retained_generic_payload_verification_only_rejected",
+      "retained_factor_seeded_control_rejected",
+      "retained_unsupported_endpoint_rejected",
+      "retained_square_endpoint_with_public_provenance_permitted"
+    ],
+    "proof_escape_scan_required": true,
+    "taxonomy_constructors": [
+      "direct_divisor_certificate",
+      "endpoint_payload_present",
+      "factor_seeded_control",
+      "generic_certificate_payload",
+      "public_discovery_provenance",
+      "square_congruence_certificate",
+      "taxonomy_label_present",
+      "unsupported_certificate_endpoint",
+      "verification_only_control"
+    ],
+    "theorem_names": [
+      "endpoint_payload_present_distinct_from_public_discovery_provenance",
+      "taxonomy_label_present_distinct_from_public_discovery_provenance",
+      "publicDiscovery_requires_public_discovery_provenance",
+      "publicDiscovery_requires_endpoint_payload_present",
+      "publicDiscovery_requires_taxonomy_label_present",
+      "publicDiscovery_rejects_factor_seeded_control",
+      "publicDiscovery_rejects_verification_only_control",
+      "publicDiscovery_rejects_unsupported_certificate_endpoint",
+      "endpoint_payload_present_without_provenance_rejected",
+      "taxonomy_label_present_without_provenance_rejected",
+      "retained_direct_divisor_verification_only_rejected",
+      "retained_square_congruence_verification_only_rejected",
+      "retained_generic_payload_verification_only_rejected",
+      "retained_factor_seeded_control_rejected",
+      "retained_unsupported_endpoint_rejected",
+      "retained_square_endpoint_with_public_provenance_permitted"
+    ]
+  },
+  "output_paths": [
+    {
+      "key": "lean_bridge",
+      "path": "problem_202_factor_certificate_taxonomy_control_bridge/workstreams/P202-W01-factor-certificate-taxonomy-control-bridge/FactorCertificateTaxonomyControlBridge.lean",
+      "sha256": "e2e6c9bc3067bedf8021acdd218394e72c89777bae585fe5f9c520a0c959243e"
+    },
+    {
+      "key": "replay_script",
+      "path": "problem_202_factor_certificate_taxonomy_control_bridge/workstreams/P202-W01-factor-certificate-taxonomy-control-bridge/factor_certificate_taxonomy_control_bridge_replay.py",
+      "sha256": "fc631c78b59b7590d94839ec90965ee18f5d9bee425b99c55a3aa3272ecc67db"
+    },
+    {
+      "key": "summary",
+      "path": "problem_202_factor_certificate_taxonomy_control_bridge/workstreams/P202-W01-factor-certificate-taxonomy-control-bridge/taxonomy_control_bridge_summary.json",
+      "sha256": ""
+    },
+    {
+      "key": "result",
+      "path": "problem_202_factor_certificate_taxonomy_control_bridge/workstreams/P202-W01-factor-certificate-taxonomy-control-bridge/RESULT.md",
+      "sha256": "757bdc01bec21e4c2687d9148ad85477349de7c3675a21bb04da05cb1d973347"
+    }
+  ],
+  "problem_id": "problem_202",
+  "replay_facts": {
+    "p091": {
+      "row_count": 10,
+      "total_mismatches": 0,
+      "zero_mismatches": true
+    },
+    "p132": {
+      "drift_totals": {
+        "expected_outcome_drift_total": 0,
+        "p091_total_mismatches": 0,
+        "p102_expected_outcome_drift_total": 0,
+        "p102_mismatch_total": 0,
+        "p115_inherited_outcome_drift_total": 0,
+        "p115_unsupported_public_discovery_total": 0
+      },
+      "mismatch_total": 0,
+      "payload_shape_counts": {
+        "direct_divisor_product": 106,
+        "other_or_malformed": 40,
+        "square_congruence_endpoint": 67
+      },
+      "permission_label_counts": {
+        "explicit_side_information_endpoint": 92,
+        "factor_seeded_verification_only": 5,
+        "malformed_or_rejected_certificate": 80,
+        "retained_public_discovery_endpoint": 2,
+        "transfer_only": 10,
+        "verification_only_accepted_certificate": 24
+      },
+      "public_discovery_permission_counts": {
+        "false": 211,
+        "true": 2
+      },
+      "public_discovery_permission_total": 2,
+      "row_count": 213,
+      "source_row_counts": {
+        "P011.fixture_rows": 4,
+        "P091.validation_rows": 10,
+        "P102.provenance_rows": 23,
+        "P115.source_family_rows": 176
+      },
+      "table_counts": {
+        "p011_fixture_rows": 4,
+        "p091_payload_normal_form_rows": 10,
+        "p102_provenance_rows": 23,
+        "p115_source_family_rows": 176
+      }
+    },
+    "p145": {
+      "permission_replay": {
+        "drift_row_count": 0,
+        "drift_rows": [],
+        "public_discovery_false_count": 211,
+        "public_discovery_true_count": 2,
+        "rejected_nonpublic_label_counts": {
+          "explicit_side_information_endpoint": 92,
+          "factor_seeded_verification_only": 5,
+          "malformed_or_rejected_certificate": 80,
+          "transfer_only": 10,
+          "verification_only_accepted_certificate": 24
+        },
+        "rule": "upstream_observed_outcome == accept and payload is direct_divisor_product or square_congruence_endpoint and provenance is retained_public_discovery_endpoint"
+      },
+      "public_discovery_permission_counts": {
+        "false": 211,
+        "true": 2
+      },
+      "row_count": 213,
+      "table_counts": {
+        "p011_fixture_rows": 4,
+        "p091_payload_normal_form_rows": 10,
+        "p102_provenance_rows": 23,
+        "p115_source_family_rows": 176
+      },
+      "zero_invented_provenance_check": {
+        "invented_provenance_row_count": 0,
+        "invented_provenance_rows": [],
+        "unmapped_payload_shape_count": 0,
+        "unmapped_payload_shapes": [],
+        "unmapped_provenance_label_count": 0,
+        "unmapped_provenance_labels": []
+      }
+    },
+    "p186": {
+      "control_labels": [
+        "supplied_factor_certificate",
+        "verification_only",
+        "public_discovery_permitted",
+        "public_discovery_denied",
+        "payload_present",
+        "provenance_present",
+        "endpoint_payload_retained",
+        "unsupported_certificate_discovery"
+      ],
+      "derived_matrix_control_label_counts": {
+        "endpoint_payload_retained": 11,
+        "payload_present": 33,
+        "provenance_present": 33,
+        "public_discovery_denied": 33,
+        "public_discovery_permitted": 0,
+        "supplied_factor_certificate": 33,
+        "unsupported_certificate_discovery": 0,
+        "verification_only": 33
+      },
+      "guard_totals": {
+        "p091_source_rows_without_p132_join": 0,
+        "p102_source_rows_without_p132_join": 0,
+        "public_discovery_rows_without_endpoint_payload": 0,
+        "public_discovery_rows_without_public_provenance_label": 0,
+        "rejected_or_malformed_public_discovery_promotions": 0,
+        "unsupported_public_discovery_promotions": 0
+      },
+      "matrix_control_label_counts": {
+        "endpoint_payload_retained": 11,
+        "payload_present": 33,
+        "provenance_present": 33,
+        "public_discovery_denied": 33,
+        "public_discovery_permitted": 0,
+        "supplied_factor_certificate": 33,
+        "unsupported_certificate_discovery": 0,
+        "verification_only": 33
+      },
+      "row_counts": {
+        "matrix_rows": 33,
+        "p091_rows": 10,
+        "p102_rows": 23,
+        "p132_retained_p091_rows": 10,
+        "p132_retained_p102_rows": 23,
+        "p132_rows_total": 213,
+        "p132_table_counts": {
+          "p011_fixture_rows": 4,
+          "p091_payload_normal_form_rows": 10,
+          "p102_provenance_rows": 23,
+          "p115_source_family_rows": 176
+        },
+        "p145_rows": 213
+      }
+    }
+  },
+  "schema": "p202_taxonomy_control_bridge_summary_v1",
+  "self_test": {
+    "checks": [
+      "exact_source_availability",
+      "no_unknown_labels",
+      "p091_expected_counts",
+      "p132_expected_label_counts",
+      "p132_expected_payload_shape_counts",
+      "p132_expected_public_discovery_counts",
+      "p132_expected_table_counts",
+      "p132_zero_drift",
+      "p145_expected_public_discovery_counts",
+      "p145_zero_drift",
+      "p145_zero_invented_provenance",
+      "p186_expected_control_counts",
+      "p186_zero_invented_public_discovery_provenance",
+      "p186_zero_unsupported_public_discovery_promotions",
+      "p202_expected_taxonomy_constructors_present",
+      "p202_expected_theorems_present"
+    ],
+    "failures": [],
+    "status": "passed"
+  },
+  "unknown_label_checks": {},
+  "work_order_id": "P202-W01-factor-certificate-taxonomy-control-bridge"
+}

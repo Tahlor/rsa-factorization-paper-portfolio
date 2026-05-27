@@ -1,0 +1,872 @@
+{
+  "audit": {
+    "duplicate_positive_control_identity_keys": [],
+    "fail_closed_counters": {
+      "p330_ambiguous_attachments": 8,
+      "p330_fail_closed_missing_attachments": 104
+    },
+    "inferred_cross_family_identity_rows": [],
+    "join_counters": {
+      "missing_or_incompatible_joins": 0,
+      "missing_source_family_keys": 0,
+      "p319_exact_family_row_keys": 28,
+      "p330_exact_family_row_keys": 28
+    },
+    "p314_allowed": 3,
+    "p314_denied": 39,
+    "p376_rows": 101,
+    "public_payload_ids": [
+      "mut_006",
+      "mut_017",
+      "mut_028"
+    ],
+    "row_count": 143,
+    "source_union_rows": 42,
+    "unsupported_promotion_rows": []
+  },
+  "claim_boundary": "Finite CPU-local join audit over named local P376/P377/P360/P319/P330 artifacts only; no endpoint discovery, factor recovery, relation generation, public-N factor recovery, Coppersmith/lattice/GNFS progress, asymptotic speed-up, GPU or remote compute relevance, paid API use, private credentials, bounties, leaderboards, routine tuning, or practical RSA breakage is claimed.",
+  "expected_predecessor_counters": {
+    "p319": {
+      "aggregate_unsupported_promotions": 0,
+      "invented_joins": 0,
+      "spine_rows": 28,
+      "status": "passed"
+    },
+    "p330": {
+      "ambiguous_attachments": 8,
+      "boundary_rows": 28,
+      "fail_closed_missing_attachments": 104,
+      "invented_joins": 0,
+      "source_predecessor_drift": 0,
+      "status": "passed",
+      "unsupported_factor_evidence_promotions": 0
+    },
+    "p360": {
+      "forbidden_public_promotions": 0,
+      "p314_allowed": 3,
+      "p314_denied": 39,
+      "public_payload_ids": [
+        "mut_006",
+        "mut_017",
+        "mut_028"
+      ],
+      "row_count": 42,
+      "status": "passed",
+      "unique_mutation_ids": 42
+    },
+    "p376": {
+      "cross_family_identities_inferred": 0,
+      "duplicate_positive_control_identity_keys": 0,
+      "ledger_rows": 101,
+      "status": "passed",
+      "unsupported_promotion_rows": 0
+    },
+    "p377": {
+      "p314_allowed": 3,
+      "p314_denied": 39,
+      "public_payload_ids": [
+        "mut_006",
+        "mut_017",
+        "mut_028"
+      ],
+      "row_count": 42,
+      "status": "passed",
+      "unique_mutation_ids": 42,
+      "unsupported_public_search_promotions": 0
+    }
+  },
+  "input_paths": {
+    "p319_csv": "problem_319_cross_family_endpoint_evidence_publication_spine/workstreams/P319-W01-publication-spine-index/p319_publication_spine_table.csv",
+    "p319_report": "problem_319_cross_family_endpoint_evidence_publication_spine/workstreams/P319-W01-publication-spine-index/p319_publication_spine_report.json",
+    "p330_csv": "problem_330_cross_family_endpoint_publication_boundary_independent_replay/workstreams/P330-W01-cross-family-boundary-replay/p330_cross_family_boundary_table.csv",
+    "p330_report": "problem_330_cross_family_endpoint_publication_boundary_independent_replay/workstreams/P330-W01-cross-family-boundary-replay/p330_cross_family_boundary_replay_report.json",
+    "p360_csv": "problem_360_factor_certificate_public_private_source_union_lean_surface/workstreams/P360-W01-lean-source-union-surface/p360_source_union_surface.csv",
+    "p360_report": "problem_360_factor_certificate_public_private_source_union_lean_surface/workstreams/P360-W01-lean-source-union-surface/p360_source_union_surface_report.json",
+    "p376_csv": "problem_376_cross_family_endpoint_positive_control_ledger/workstreams/P376-W01-cross-family-positive-control-ledger/p376_cross_family_positive_control_ledger.csv",
+    "p376_report": "problem_376_cross_family_endpoint_positive_control_ledger/workstreams/P376-W01-cross-family-positive-control-ledger/p376_cross_family_positive_control_ledger_report.json",
+    "p377_csv": "problem_377_factor_certificate_source_union_held_out_replay/workstreams/P377-W01-held-out-source-union-replay/p377_held_out_source_union_replay.csv",
+    "p377_report": "problem_377_factor_certificate_source_union_held_out_replay/workstreams/P377-W01-held-out-source-union-replay/p377_held_out_source_union_replay_report.json"
+  },
+  "input_sha256": {
+    "p319_csv": "7f30d960fa7d6ac1c8e5b4f8b68e772b8e9eb28180892910bab96425c57bc6b9",
+    "p319_report": "7803beb12010951e174d6b4f57f06d406dc2bf975cd9bbdde0a9c464388462dc",
+    "p330_csv": "beee3bf042515889471f30f2a2c042f15e454c25e46b403ec8970a72596a5ce8",
+    "p330_report": "3d4b14d2f053ad323a32fa49e8f091bad23ef8420c3864f376ec1fd9d8b6d481",
+    "p360_csv": "fa702caeff6d3020487c5dce28f6b0b294dab93e99c5335c3c43b2070222b6fa",
+    "p360_report": "d848a811a4edcf619b745208bb4958e3b7a6efb5f66598f895b96ddd167cbad6",
+    "p376_csv": "3e31ae2aa7089f271fe3c526c2e35cd99c5ab6529f8c559ef4efd0a36336d483",
+    "p376_report": "1052dfc22e20bed3dc92c834f69207b19594e409bba223775727497bb4b33470",
+    "p377_csv": "e43e2987dd60388ef7cd9d26c72ce56fc6ba2170b9f3880e9c4e4d0eef83830e",
+    "p377_report": "989065287b94e43e3ad8f3a2d0415924697a2268a3da37105d1e7a5dae235678"
+  },
+  "observed_predecessor_counters": {
+    "p319": {
+      "aggregate_unsupported_promotions": 0,
+      "invented_joins": 0,
+      "spine_rows": 28,
+      "status": "passed"
+    },
+    "p330": {
+      "ambiguous_attachments": 8,
+      "boundary_rows": 28,
+      "fail_closed_missing_attachments": 104,
+      "invented_joins": 0,
+      "source_predecessor_drift": 0,
+      "status": "passed",
+      "unsupported_factor_evidence_promotions": 0
+    },
+    "p360": {
+      "forbidden_public_promotions": 0,
+      "p314_allowed": 3,
+      "p314_denied": 39,
+      "public_payload_ids": [
+        "mut_006",
+        "mut_017",
+        "mut_028"
+      ],
+      "row_count": 42,
+      "status": "passed",
+      "unique_mutation_ids": 42
+    },
+    "p376": {
+      "cross_family_identities_inferred": 0,
+      "duplicate_positive_control_identity_keys": 0,
+      "ledger_rows": 101,
+      "status": "passed",
+      "unsupported_promotion_rows": 0
+    },
+    "p377": {
+      "p314_allowed": 3,
+      "p314_denied": 39,
+      "public_payload_ids": [
+        "mut_006",
+        "mut_017",
+        "mut_028"
+      ],
+      "row_count": 42,
+      "status": "passed",
+      "unique_mutation_ids": 42,
+      "unsupported_public_search_promotions": 0
+    }
+  },
+  "output_paths": {
+    "audit_csv": "problem_383_cross_family_public_private_positive_control_join_audit/workstreams/P383-W01-public-private-positive-control-join-audit/p383_public_private_positive_control_join_audit.csv",
+    "manifest": "problem_383_cross_family_public_private_positive_control_join_audit/artifacts/manifest.json",
+    "report": "problem_383_cross_family_public_private_positive_control_join_audit/workstreams/P383-W01-public-private-positive-control-join-audit/p383_public_private_positive_control_join_audit_report.json",
+    "result": "problem_383_cross_family_public_private_positive_control_join_audit/workstreams/P383-W01-public-private-positive-control-join-audit/RESULT.md",
+    "summary_md": "problem_383_cross_family_public_private_positive_control_join_audit/workstreams/P383-W01-public-private-positive-control-join-audit/p383_public_private_positive_control_join_audit_summary.md",
+    "verifier": "problem_383_cross_family_public_private_positive_control_join_audit/workstreams/P383-W01-public-private-positive-control-join-audit/p383_public_private_positive_control_join_audit.py"
+  },
+  "problem_id": "problem_383",
+  "schema": "p383_public_private_positive_control_join_audit_v1",
+  "self_test": {
+    "checks": {
+      "compact_output_size": "passed",
+      "deterministic_output": "passed",
+      "expected_predecessor_counters": "passed",
+      "json_csv_parseability": "passed",
+      "manifest_consistency": "not_requested",
+      "p377_p360_agreement": "passed",
+      "public_payload_id_set": "passed",
+      "required_source_paths": "passed",
+      "zero_duplicate_identity_keys": "passed",
+      "zero_inferred_cross_family_identities": "passed",
+      "zero_unsupported_promotions": "passed"
+    },
+    "manifest_updated": false,
+    "status": "passed"
+  },
+  "status": "passed",
+  "validation": {
+    "checks": [
+      {
+        "expected": true,
+        "name": "p376_report_exists",
+        "observed": true,
+        "status": "passed"
+      },
+      {
+        "expected": true,
+        "name": "p376_csv_exists",
+        "observed": true,
+        "status": "passed"
+      },
+      {
+        "expected": true,
+        "name": "p377_report_exists",
+        "observed": true,
+        "status": "passed"
+      },
+      {
+        "expected": true,
+        "name": "p377_csv_exists",
+        "observed": true,
+        "status": "passed"
+      },
+      {
+        "expected": true,
+        "name": "p360_report_exists",
+        "observed": true,
+        "status": "passed"
+      },
+      {
+        "expected": true,
+        "name": "p360_csv_exists",
+        "observed": true,
+        "status": "passed"
+      },
+      {
+        "expected": true,
+        "name": "p319_report_exists",
+        "observed": true,
+        "status": "passed"
+      },
+      {
+        "expected": true,
+        "name": "p319_csv_exists",
+        "observed": true,
+        "status": "passed"
+      },
+      {
+        "expected": true,
+        "name": "p330_report_exists",
+        "observed": true,
+        "status": "passed"
+      },
+      {
+        "expected": true,
+        "name": "p330_csv_exists",
+        "observed": true,
+        "status": "passed"
+      },
+      {
+        "expected": "passed",
+        "name": "p376_status",
+        "observed": "passed",
+        "status": "passed"
+      },
+      {
+        "expected": "passed",
+        "name": "p376_self_test_status",
+        "observed": "passed",
+        "status": "passed"
+      },
+      {
+        "expected": 101,
+        "name": "p376_csv_row_count",
+        "observed": 101,
+        "status": "passed"
+      },
+      {
+        "expected": 101,
+        "name": "p376_report_row_count",
+        "observed": 101,
+        "status": "passed"
+      },
+      {
+        "expected": 0,
+        "name": "p376_duplicate_positive_control_identity_keys",
+        "observed": 0,
+        "status": "passed"
+      },
+      {
+        "expected": 0,
+        "name": "p376_unsupported_promotion_rows",
+        "observed": 0,
+        "status": "passed"
+      },
+      {
+        "expected": 0,
+        "name": "p376_cross_family_identities_inferred",
+        "observed": 0,
+        "status": "passed"
+      },
+      {
+        "expected": "passed",
+        "name": "p377_status",
+        "observed": "passed",
+        "status": "passed"
+      },
+      {
+        "expected": "passed",
+        "name": "p377_self_test_status",
+        "observed": "passed",
+        "status": "passed"
+      },
+      {
+        "expected": 42,
+        "name": "p377_reconstruction_row_count",
+        "observed": 42,
+        "status": "passed"
+      },
+      {
+        "expected": 42,
+        "name": "p377_unique_mutation_ids",
+        "observed": 42,
+        "status": "passed"
+      },
+      {
+        "expected": 42,
+        "name": "p377_csv_row_count",
+        "observed": 42,
+        "status": "passed"
+      },
+      {
+        "expected": [
+          "mut_006",
+          "mut_017",
+          "mut_028"
+        ],
+        "name": "p377_public_payload_ids",
+        "observed": [
+          "mut_006",
+          "mut_017",
+          "mut_028"
+        ],
+        "status": "passed"
+      },
+      {
+        "expected": 3,
+        "name": "p377_p314_allowed",
+        "observed": 3,
+        "status": "passed"
+      },
+      {
+        "expected": 39,
+        "name": "p377_p314_denied",
+        "observed": 39,
+        "status": "passed"
+      },
+      {
+        "expected": 0,
+        "name": "p377_unsupported_public_search_promotions",
+        "observed": 0,
+        "status": "passed"
+      },
+      {
+        "expected": true,
+        "name": "p377_p360_comparison_row_count",
+        "observed": true,
+        "status": "passed"
+      },
+      {
+        "expected": true,
+        "name": "p377_p360_comparison_public_payload_ids",
+        "observed": true,
+        "status": "passed"
+      },
+      {
+        "expected": true,
+        "name": "p377_p360_comparison_p314_counts",
+        "observed": true,
+        "status": "passed"
+      },
+      {
+        "expected": "passed",
+        "name": "p360_status",
+        "observed": "passed",
+        "status": "passed"
+      },
+      {
+        "expected": "passed",
+        "name": "p360_self_test_status",
+        "observed": "passed",
+        "status": "passed"
+      },
+      {
+        "expected": 42,
+        "name": "p360_replay_rows",
+        "observed": 42,
+        "status": "passed"
+      },
+      {
+        "expected": 42,
+        "name": "p360_unique_mutation_ids",
+        "observed": 42,
+        "status": "passed"
+      },
+      {
+        "expected": 42,
+        "name": "p360_csv_row_count",
+        "observed": 42,
+        "status": "passed"
+      },
+      {
+        "expected": [
+          "mut_006",
+          "mut_017",
+          "mut_028"
+        ],
+        "name": "p360_public_payload_ids",
+        "observed": [
+          "mut_006",
+          "mut_017",
+          "mut_028"
+        ],
+        "status": "passed"
+      },
+      {
+        "expected": 3,
+        "name": "p360_p314_allowed",
+        "observed": 3,
+        "status": "passed"
+      },
+      {
+        "expected": 39,
+        "name": "p360_p314_denied",
+        "observed": 39,
+        "status": "passed"
+      },
+      {
+        "expected": 0,
+        "name": "p360_forbidden_public_promotions",
+        "observed": 0,
+        "status": "passed"
+      },
+      {
+        "expected": "passed",
+        "name": "p319_status",
+        "observed": "passed",
+        "status": "passed"
+      },
+      {
+        "expected": "passed",
+        "name": "p319_self_test_status",
+        "observed": "passed",
+        "status": "passed"
+      },
+      {
+        "expected": 28,
+        "name": "p319_csv_row_count",
+        "observed": 28,
+        "status": "passed"
+      },
+      {
+        "expected": 0,
+        "name": "p319_invented_join_count",
+        "observed": 0,
+        "status": "passed"
+      },
+      {
+        "expected": 0,
+        "name": "p319_aggregate_unsupported_promotions",
+        "observed": 0,
+        "status": "passed"
+      },
+      {
+        "expected": "passed",
+        "name": "p330_status",
+        "observed": "passed",
+        "status": "passed"
+      },
+      {
+        "expected": "passed",
+        "name": "p330_self_test_status",
+        "observed": "passed",
+        "status": "passed"
+      },
+      {
+        "expected": 28,
+        "name": "p330_csv_row_count",
+        "observed": 28,
+        "status": "passed"
+      },
+      {
+        "expected": 0,
+        "name": "p330_invented_joins",
+        "observed": 0,
+        "status": "passed"
+      },
+      {
+        "expected": 0,
+        "name": "p330_unsupported_factor_evidence_promotions",
+        "observed": 0,
+        "status": "passed"
+      },
+      {
+        "expected": 0,
+        "name": "p330_source_predecessor_drift",
+        "observed": 0,
+        "status": "passed"
+      },
+      {
+        "expected": 8,
+        "name": "p330_ambiguous_attachments",
+        "observed": 8,
+        "status": "passed"
+      },
+      {
+        "expected": 104,
+        "name": "p330_fail_closed_missing_attachments",
+        "observed": 104,
+        "status": "passed"
+      },
+      {
+        "expected": [
+          "mut_001",
+          "mut_002",
+          "mut_003",
+          "mut_004",
+          "mut_005",
+          "mut_006",
+          "mut_007",
+          "mut_008",
+          "mut_009",
+          "mut_010",
+          "mut_011",
+          "mut_012",
+          "mut_013",
+          "mut_014",
+          "mut_015",
+          "mut_016",
+          "mut_017",
+          "mut_018",
+          "mut_019",
+          "mut_020",
+          "mut_021",
+          "mut_022",
+          "mut_023",
+          "mut_024",
+          "mut_025",
+          "mut_026",
+          "mut_027",
+          "mut_028",
+          "mut_029",
+          "mut_030",
+          "mut_031",
+          "mut_032",
+          "mut_033",
+          "mut_034",
+          "mut_035",
+          "mut_036",
+          "mut_037",
+          "mut_038",
+          "mut_039",
+          "mut_040",
+          "mut_041",
+          "mut_042"
+        ],
+        "name": "p377_mutation_id_set",
+        "observed": [
+          "mut_001",
+          "mut_002",
+          "mut_003",
+          "mut_004",
+          "mut_005",
+          "mut_006",
+          "mut_007",
+          "mut_008",
+          "mut_009",
+          "mut_010",
+          "mut_011",
+          "mut_012",
+          "mut_013",
+          "mut_014",
+          "mut_015",
+          "mut_016",
+          "mut_017",
+          "mut_018",
+          "mut_019",
+          "mut_020",
+          "mut_021",
+          "mut_022",
+          "mut_023",
+          "mut_024",
+          "mut_025",
+          "mut_026",
+          "mut_027",
+          "mut_028",
+          "mut_029",
+          "mut_030",
+          "mut_031",
+          "mut_032",
+          "mut_033",
+          "mut_034",
+          "mut_035",
+          "mut_036",
+          "mut_037",
+          "mut_038",
+          "mut_039",
+          "mut_040",
+          "mut_041",
+          "mut_042"
+        ],
+        "status": "passed"
+      },
+      {
+        "expected": [
+          "mut_001",
+          "mut_002",
+          "mut_003",
+          "mut_004",
+          "mut_005",
+          "mut_006",
+          "mut_007",
+          "mut_008",
+          "mut_009",
+          "mut_010",
+          "mut_011",
+          "mut_012",
+          "mut_013",
+          "mut_014",
+          "mut_015",
+          "mut_016",
+          "mut_017",
+          "mut_018",
+          "mut_019",
+          "mut_020",
+          "mut_021",
+          "mut_022",
+          "mut_023",
+          "mut_024",
+          "mut_025",
+          "mut_026",
+          "mut_027",
+          "mut_028",
+          "mut_029",
+          "mut_030",
+          "mut_031",
+          "mut_032",
+          "mut_033",
+          "mut_034",
+          "mut_035",
+          "mut_036",
+          "mut_037",
+          "mut_038",
+          "mut_039",
+          "mut_040",
+          "mut_041",
+          "mut_042"
+        ],
+        "name": "p360_mutation_id_set",
+        "observed": [
+          "mut_001",
+          "mut_002",
+          "mut_003",
+          "mut_004",
+          "mut_005",
+          "mut_006",
+          "mut_007",
+          "mut_008",
+          "mut_009",
+          "mut_010",
+          "mut_011",
+          "mut_012",
+          "mut_013",
+          "mut_014",
+          "mut_015",
+          "mut_016",
+          "mut_017",
+          "mut_018",
+          "mut_019",
+          "mut_020",
+          "mut_021",
+          "mut_022",
+          "mut_023",
+          "mut_024",
+          "mut_025",
+          "mut_026",
+          "mut_027",
+          "mut_028",
+          "mut_029",
+          "mut_030",
+          "mut_031",
+          "mut_032",
+          "mut_033",
+          "mut_034",
+          "mut_035",
+          "mut_036",
+          "mut_037",
+          "mut_038",
+          "mut_039",
+          "mut_040",
+          "mut_041",
+          "mut_042"
+        ],
+        "status": "passed"
+      },
+      {
+        "expected": [
+          "mut_001",
+          "mut_002",
+          "mut_003",
+          "mut_004",
+          "mut_005",
+          "mut_006",
+          "mut_007",
+          "mut_008",
+          "mut_009",
+          "mut_010",
+          "mut_011",
+          "mut_012",
+          "mut_013",
+          "mut_014",
+          "mut_015",
+          "mut_016",
+          "mut_017",
+          "mut_018",
+          "mut_019",
+          "mut_020",
+          "mut_021",
+          "mut_022",
+          "mut_023",
+          "mut_024",
+          "mut_025",
+          "mut_026",
+          "mut_027",
+          "mut_028",
+          "mut_029",
+          "mut_030",
+          "mut_031",
+          "mut_032",
+          "mut_033",
+          "mut_034",
+          "mut_035",
+          "mut_036",
+          "mut_037",
+          "mut_038",
+          "mut_039",
+          "mut_040",
+          "mut_041",
+          "mut_042"
+        ],
+        "name": "p377_p360_mutation_id_agreement",
+        "observed": [
+          "mut_001",
+          "mut_002",
+          "mut_003",
+          "mut_004",
+          "mut_005",
+          "mut_006",
+          "mut_007",
+          "mut_008",
+          "mut_009",
+          "mut_010",
+          "mut_011",
+          "mut_012",
+          "mut_013",
+          "mut_014",
+          "mut_015",
+          "mut_016",
+          "mut_017",
+          "mut_018",
+          "mut_019",
+          "mut_020",
+          "mut_021",
+          "mut_022",
+          "mut_023",
+          "mut_024",
+          "mut_025",
+          "mut_026",
+          "mut_027",
+          "mut_028",
+          "mut_029",
+          "mut_030",
+          "mut_031",
+          "mut_032",
+          "mut_033",
+          "mut_034",
+          "mut_035",
+          "mut_036",
+          "mut_037",
+          "mut_038",
+          "mut_039",
+          "mut_040",
+          "mut_041",
+          "mut_042"
+        ],
+        "status": "passed"
+      },
+      {
+        "expected": [
+          "mut_006",
+          "mut_017",
+          "mut_028"
+        ],
+        "name": "p377_csv_public_payload_ids",
+        "observed": [
+          "mut_006",
+          "mut_017",
+          "mut_028"
+        ],
+        "status": "passed"
+      },
+      {
+        "expected": [
+          "mut_006",
+          "mut_017",
+          "mut_028"
+        ],
+        "name": "p360_csv_public_payload_ids",
+        "observed": [
+          "mut_006",
+          "mut_017",
+          "mut_028"
+        ],
+        "status": "passed"
+      },
+      {
+        "expected": [],
+        "name": "p376_csv_duplicate_positive_control_identity_keys",
+        "observed": [],
+        "status": "passed"
+      },
+      {
+        "expected": [],
+        "name": "p376_csv_unsupported_promotion_rows",
+        "observed": [],
+        "status": "passed"
+      },
+      {
+        "expected": [],
+        "name": "p376_missing_source_family_keys",
+        "observed": [],
+        "status": "passed"
+      },
+      {
+        "expected": 143,
+        "name": "audit_row_count",
+        "observed": 143,
+        "status": "passed"
+      },
+      {
+        "expected": 101,
+        "name": "audit_p376_rows",
+        "observed": 101,
+        "status": "passed"
+      },
+      {
+        "expected": 42,
+        "name": "audit_source_union_rows",
+        "observed": 42,
+        "status": "passed"
+      },
+      {
+        "expected": 0,
+        "name": "audit_missing_source_family_keys",
+        "observed": 0,
+        "status": "passed"
+      },
+      {
+        "expected": [],
+        "name": "audit_missing_or_incompatible_joins",
+        "observed": [],
+        "status": "passed"
+      },
+      {
+        "expected": [],
+        "name": "audit_inferred_cross_family_identity_rows",
+        "observed": [],
+        "status": "passed"
+      },
+      {
+        "expected": [],
+        "name": "audit_unsupported_public_search_promotion_rows",
+        "observed": [],
+        "status": "passed"
+      }
+    ],
+    "failed_checks": []
+  },
+  "work_order_id": "P383-W01-public-private-positive-control-join-audit"
+}

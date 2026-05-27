@@ -1,0 +1,65 @@
+claims:
+  - id: P368-W01-deletion-control-replay
+    status: supported
+    evidence_kind: empirical_replay
+    supported_at: "2026-05-24T02:26:40Z"
+    statement: >-
+      The P368 W01 CPU-local replay independently reconciles the named
+      P243/P257/P266 deletion-control chain over 4,098 common mutation rows and
+      the named P298/P308 family/no-root-recovery chain over 14 family rows
+      representing 4,098 joined rows. It preserves 1,531
+      endpoint-payload-deleted denied rows, 1,531 explicit-witness-deleted
+      denied rows, 177 no-leak-rewrite denied rows, 610
+      unsupported-public-claim denied rows, and 249 source-only denied rows,
+      with zero endpoint-ready rows, zero root-recovery-ready rows, zero
+      retained witness-payload-positive unsupported rows, zero Coppersmith
+      executions, zero unsupported P368 promotions, and a held-out P349
+      aggregate comparison status of agree.
+    supported_facts:
+      p243_source_rows: 1531
+      common_mutation_rows: 4098
+      p298_p308_family_rows: 14
+      represented_joined_rows: 4098
+      endpoint_payload_deleted_denied: 1531
+      explicit_witness_deleted_denied: 1531
+      no_leak_rewrite_denied: 177
+      unsupported_public_claim_denied: 610
+      source_only_denied: 249
+      retained_witness_payload_positive: 0
+      aggregate_no_root_recovery_family_rows: 14
+      malformed_or_drifted_row: 0
+      unsupported_p368_promotion: 0
+      endpoint_ready_rows: 0
+      root_recovery_ready_rows: 0
+      retained_witness_payload_positive_unsupported_rows: 0
+      coppersmith_executions: 0
+      held_out_p349_comparison_status: agree
+      p349_row_level_dependence: false
+    evidence_paths:
+      - problem_368_coppersmith_witness_payload_deletion_control_replay/workstreams/P368-W01-deletion-control-replay/p368_deletion_control_replay.py
+      - problem_368_coppersmith_witness_payload_deletion_control_replay/workstreams/P368-W01-deletion-control-replay/p368_deletion_control_replay_report.json
+      - problem_368_coppersmith_witness_payload_deletion_control_replay/workstreams/P368-W01-deletion-control-replay/p368_deletion_control_summary.csv
+      - problem_368_coppersmith_witness_payload_deletion_control_replay/workstreams/P368-W01-deletion-control-replay/RESULT.md
+      - problem_368_coppersmith_witness_payload_deletion_control_replay/artifacts/manifest.json
+      - problem_243_coppersmith_witness_payload_deletion_controls/workstreams/P243-W01-witness-payload-deletion-controls/p243_witness_payload_deletion_report.json
+      - problem_257_coppersmith_witness_payload_minimality_lean_guard/workstreams/P257-W01-coppersmith-witness-payload-minimality-lean-guard/p257_coppersmith_witness_payload_minimality_report.json
+      - problem_266_coppersmith_witness_minimality_independent_verifier/workstreams/P266-W01-coppersmith-witness-minimality-independent-verifier/p266_coppersmith_witness_minimality_independent_report.json
+      - problem_298_coppersmith_witness_payload_deletion_family_index/workstreams/P298-W01-coppersmith-witness-payload-family-index/p298_coppersmith_witness_payload_family_index_report.json
+      - problem_308_coppersmith_witness_payload_no_root_recovery_matrix/workstreams/P308-W01-p298-spined-no-root-recovery-matrix/p308_no_root_recovery_matrix_report.json
+      - problem_349_coppersmith_aggregate_join_gap_lean_surface/workstreams/P349-W01-aggregate-join-gap-lean-surface/p349_aggregate_join_gap_lean_surface_report.json
+    verification:
+      commands:
+        - python3 problem_368_coppersmith_witness_payload_deletion_control_replay/workstreams/P368-W01-deletion-control-replay/p368_deletion_control_replay.py --self-test
+        - python3 problem_368_coppersmith_witness_payload_deletion_control_replay/workstreams/P368-W01-deletion-control-replay/p368_deletion_control_replay.py --self-test --update-manifest
+        - python3 -m json.tool problem_368_coppersmith_witness_payload_deletion_control_replay/workstreams/P368-W01-deletion-control-replay/p368_deletion_control_replay_report.json >/dev/null
+        - python3 -m json.tool problem_368_coppersmith_witness_payload_deletion_control_replay/artifacts/manifest.json >/dev/null
+      self_test_status: pass
+      manifest_consistency: pass
+      p349_used_only_as_held_out_aggregate_comparison: true
+    claim_boundary: >-
+      Finite local Coppersmith witness-payload deletion-control replay over
+      named predecessor artifacts only. This claim does not assert factor
+      recovery, root recovery, lattice or Coppersmith execution success,
+      asymptotic speedup, GNFS progress, GPU or remote compute relevance, paid
+      API use, private credentials, bounties, leaderboard results, or practical
+      RSA breakage.

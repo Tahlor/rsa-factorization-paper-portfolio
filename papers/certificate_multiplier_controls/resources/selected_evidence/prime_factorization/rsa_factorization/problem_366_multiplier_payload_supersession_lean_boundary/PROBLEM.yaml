@@ -1,0 +1,82 @@
+problem:
+  id: problem_366
+  title: "Multiplier Payload Supersession Lean Boundary"
+  slug: multiplier_payload_supersession_lean_boundary
+  created_at: 2026-05-24T02:07:22Z
+  source_candidate: "candidate_multiplier_payload_supersession_lean_boundary_20260524T013111Z"
+  contribution_route: "unpublished_formalization"
+  source_type: "self_originated"
+  summary: |-
+    Formalize the multiplier payload/source supersession audit as a Lean denial boundary.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "lean_proof"
+  success_metric: |-
+    Represent P300 row coverage p219=8, p224 denied=7, p224 retained=4, p227 summary=1, p241 mapping=20; preserve fully_superseded=15, out_of_scope_for_p300=5, and prove zero certificate-coverage gaps, verifier disagreements, payload-deleted promotions, transfer-only promotions, or unsupported multiplier-claim promotions.
+  baseline: |-
+    P300 multiplier payload/source supersession audit, P241 mapping rows, P254 verifier counters, P278 revival requirements, P224 deletion monotonicity, and P227 summary rows.
+  selection_score: "8"
+  selection_rationale: |-
+    Good lower-risk formalization because P300 already closed all local gaps. Non-specialist triage: the route records why multiplier payload/source evidence is superseded rather than treating old rows as a dormant factoring method.
+  first_artifact: |-
+    A Lean skeleton and row table proving that fully superseded multiplier payload/source rows, transfer-only rows, and deleted-payload rows cannot revive endpoint support without certificate coverage.
+  claim_boundary: |-
+    Finite multiplier payload/source family rows, supersession statuses, certificate-coverage gaps, verifier counters, transfer-only rows, deleted payload rows, and unsupported multiplier claims only. No multiplier search, relation generation, factor recovery, Coppersmith/lattice/GNFS work, remote/GPU compute, paid/private resources, bounties, leaderboards, or practical RSA-break claim is in scope.
+  stop_condition: |-
+    Stop if P300/P241/P254/P278 row counts drift, if source paths are absent, or if progress requires generating new multiplier relations or certificates.
+  paper_potential: |-
+    Appendix potential: multiplier payload/source supersession Lean boundary. It would tell readers that multiplier-shaped rows were checked for certificate coverage and verifier agreement, and that superseded or transfer-only rows do not support factorization claims.
+  next_thread_to_tug: |-
+    Use P300's closed gap vocabulary and row coverage as constructors, attach P241/P254/P278 counters, and deny transfer-only or payload-deleted promotions.
+  right_problem_rationale: |-
+    Fits semiprime multiplier-relation barrier work and starts from CPU-local row coverage plus verifier counters.
+  deprecation_check: |-
+    Deprecate if P300 is reopened with equivalent Lean theorem packaging or if P309/P278 already provides the same transfer-only denial surface.
+  source_motivation: |-
+    P300 covered eight P219 family rows, seven P224 denied bookkeeping rows, four P224 retained controls, one P227 summary row, and 20 P241 mapping rows, with zero certificate coverage gaps, P254 disagreements, payload-deleted promotions, transfer-only promotions, or unsupported multiplier-claim promotions.
+  data_and_compute_plan: |-
+    CPU-local replay of P300 row coverage and verifier counters plus a Std-only Lean skeleton for fully-superseded versus out-of-scope multiplier rows.
+  source_paths_or_urls:
+    - problem_300_multiplier_payload_source_supersession_audit/workstreams/P300-W01-multiplier-supersession-audit/p300_multiplier_supersession_audit_report.json
+    - problem_300_multiplier_payload_source_supersession_audit/workstreams/P300-W01-multiplier-supersession-audit/p300_multiplier_supersession_table.csv
+    - problem_241_multiplier_payload_source_mutation_lean_guard/workstreams/P241-W01-multiplier-payload-source-lean-guard/p241_multiplier_payload_source_guard_report.json
+    - problem_241_multiplier_payload_source_mutation_lean_guard/workstreams/P241-W01-multiplier-payload-source-lean-guard/p241_multiplier_payload_source_mapping.csv
+    - problem_254_multiplier_payload_source_independent_verifier/workstreams/P254-W01-p219-p241-independent-verifier/p254_p219_p241_independent_verification_report.json
+    - problem_224_endpoint_payload_deletion_monotonicity_formal_barrier/workstreams/P224-W01-endpoint-payload-deletion-monotonicity/p224_endpoint_payload_deletion_monotonicity.lean
+  publication_triage:
+    schema_version: publication_triage_v1
+    source: manager_closeout
+    abstract: |-
+      Problem 366 packaged the P300 multiplier payload/source supersession
+      audit as a compact, checked Lean denial boundary. The completed W01
+      artifact replays exactly 20 P300/P241 mapping rows, preserves the P300
+      gap counts of 15 fully superseded rows and 5 out-of-scope rows, and
+      records zero verifier disagreements, certificate-coverage gaps, revival
+      requirements, transfer-only promotions, payload-deleted promotions, and
+      unsupported multiplier-claim promotions. No RSA break or new
+      factorization method is claimed; the result is appendix-level evidence
+      that stale multiplier payload/source bookkeeping does not support factor
+      evidence without retained certificate or endpoint support.
+    what_happened: "W01 completed the CPU-local row-table replay and Std-only Lean boundary; manager review closed the route because the scoped success metric is met and no narrower remaining gap is present."
+    why_it_matters: |-
+      Appendix potential: multiplier payload/source supersession Lean boundary. It would tell readers that multiplier-shaped rows were checked for certificate coverage and verifier agreement, and that superseded or transfer-only rows do not support factorization claims.
+    stopped_because: "The declared finite route is complete: W01 preserved the inherited P300/P241/P254/P224 counters, checked the P366 and P241 Lean files locally, and supports only the bounded negative claim P366-C01. A follow-up would broaden the route rather than resolve a named gap."
+    stop_category: goal_achieved
+    stop_label: "finite multiplier supersession Lean boundary complete"
+    recommendation: appendix_or_footnote
+    recommendation_label: "Appendix or footnote; bounded formal denial boundary"
+    meta_review_score_100: 64
+    novelty_usefulness_score_100: 72
+    progress_score_100: 90
+    confidence_score_100: 82
+    evidence_kind: mixed_evidence
+    evidence_label: "CPU-local 20-row replay plus Std-only Lean denial boundary and local predecessor Lean check"
+    started_at: "2026-05-24T02:07:22Z"
+    stopped_at: "2026-05-24T02:22:48Z"
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: "2026-05-24T02:22:48Z"
+  closed_by: "problem_366_manager"
+  close_reason: "success metric met; finite multiplier payload/source supersession Lean boundary complete"

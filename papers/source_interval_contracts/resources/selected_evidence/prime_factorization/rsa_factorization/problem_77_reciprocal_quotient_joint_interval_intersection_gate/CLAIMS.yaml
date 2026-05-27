@@ -1,0 +1,39 @@
+claims:
+  - id: P077-C01-joint-interval-intersection-replay
+    status: verified
+    scope: "All 396 paired P019 reciprocal_floor_2T_over_p and quotient_floor_2U_times_q_over_p toy fixture rows matching the W01 key."
+    statement: >-
+      Exact CPU replay recomputes both P063 single-source p-intervals from the
+      P019 leak bands, matches the P019 recorded endpoints, total widths, and
+      expected-factor containment with zero mismatches, and reports the exact
+      integer intersection for every paired row.
+    evidence:
+      replay_json: "workstreams/P077-W01-joint-interval-intersection-gate/joint_interval_gate_report.json"
+      replay_script: "workstreams/P077-W01-joint-interval-intersection-gate/replay_joint_interval_gate.py"
+      paired_rows: 396
+      source_consistent_pairs: 396
+      source_mismatch_count: 0
+      joint_true_factor_containment_failures: 0
+      command: "python3 problem_77_reciprocal_quotient_joint_interval_intersection_gate/workstreams/P077-W01-joint-interval-intersection-gate/replay_joint_interval_gate.py --write-json"
+    boundaries:
+      - "Finite generated fixture replay only."
+      - "Explicitly supplied reciprocal and quotient leak bands only."
+      - "No public-N-only leakage, practical RSA breakage, or asymptotic speed-up claim."
+  - id: P077-C02-interval-intersection-containment
+    status: verified
+    scope: "Nat closed intervals used by the P077 joint replay."
+    statement: >-
+      Membership in the closed interval with lower endpoint max(lo1, lo2) and
+      upper endpoint min(hi1, hi2) is equivalent to membership in both source
+      closed intervals.
+    evidence:
+      lean_file: "workstreams/P077-W01-joint-interval-intersection-gate/joint_interval_intersection.lean"
+      theorem_names:
+        - "P077.joint_interval_membership_implies_sources"
+        - "P077.source_memberships_imply_joint_interval_membership"
+        - "P077.joint_interval_membership_iff_sources"
+      check_command: "lean problem_77_reciprocal_quotient_joint_interval_intersection_gate/workstreams/P077-W01-joint-interval-intersection-gate/joint_interval_intersection.lean"
+      placeholder_scan_command: "rg -n \"s[o]rry|adm[i]t|ax[i]om|uns[a]fe\" problem_77_reciprocal_quotient_joint_interval_intersection_gate/workstreams/P077-W01-joint-interval-intersection-gate"
+    boundaries:
+      - "Only interval-containment arithmetic is proved."
+      - "No theorem about deriving leaks from public RSA moduli."

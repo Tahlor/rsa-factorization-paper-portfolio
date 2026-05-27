@@ -1,0 +1,46 @@
+claims:
+  - id: P295-W01-finite-row-replay
+    status: verified
+    evidence:
+      - problem_295_supplied_bit_payload_source_deletion_minimality_bridge/workstreams/P295-W01-deletion-minimality-lean-bridge/p295_deletion_minimality_replay.py
+      - problem_295_supplied_bit_payload_source_deletion_minimality_bridge/workstreams/P295-W01-deletion-minimality-lean-bridge/p295_deletion_minimality_bridge_report.json
+      - problem_295_supplied_bit_payload_source_deletion_minimality_bridge/workstreams/P295-W01-deletion-minimality-lean-bridge/p295_deletion_minimality_bridge_table.csv
+    statement: >-
+      The W01 replay represents exactly the 51 P270 reconciliation rows over the
+      named P235/P249/P270 supplied-bit payload-source artifacts, with zero row
+      drift, zero duplicate or missing ids, zero unmapped labels, zero
+      negative-control endpoint support, and one retained singleton
+      direct-divisibility positive control.
+    scope: >-
+      Finite local P235/P249/P270 supplied-bit payload-source rows only; no
+      factor recovery, leaked-bit discovery, hidden-source discovery,
+      Coppersmith/lattice/GNFS progress, asymptotic speed-up, GPU or remote
+      compute relevance, paid API use, private credentials, bounty,
+      leaderboard, or practical RSA-break claim.
+  - id: P295-W01-lean-deletion-minimality-bridge
+    status: verified
+    evidence:
+      - problem_295_supplied_bit_payload_source_deletion_minimality_bridge/workstreams/P295-W01-deletion-minimality-lean-bridge/p295_deletion_minimality_bridge.lean
+      - problem_295_supplied_bit_payload_source_deletion_minimality_bridge/workstreams/P295-W01-deletion-minimality-lean-bridge/p295_deletion_minimality_bridge_report.json
+    statement: >-
+      The Std-only W01 Lean bridge defines the closed P295 constructor
+      vocabulary and checks theorem coverage denying supplied-bits-only,
+      mixed-radix-source-only, endpoint-payload-deleted, and unsupported
+      supplied-bit endpoint rows without retained endpoint payload or singleton
+      direct-divisibility evidence, plus positive-control coverage for retained
+      endpoint or singleton direct-divisibility evidence without a closed
+      negative constructor.
+    theorem_names:
+      - endpoint_bridge_support_requires_retained_evidence
+      - endpoint_bridge_support_requires_no_closed_negative
+      - supplied_bits_only_without_retained_evidence_denied
+      - mixed_radix_source_only_without_retained_evidence_denied
+      - endpoint_payload_deleted_without_retained_evidence_denied
+      - unsupported_supplied_bit_endpoint_without_retained_evidence_denied
+      - closed_negative_constructor_forces_denial
+      - retained_singleton_direct_divisibility_control_supported
+      - retained_endpoint_payload_without_closed_negative_supported
+      - singleton_direct_divisibility_without_closed_negative_supported
+    scope: >-
+      Lean theorem surface and finite row bridge only; no practical RSA-break
+      claim or claim about discovering endpoint payloads.

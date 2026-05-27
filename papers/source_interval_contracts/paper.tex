@@ -1,0 +1,135 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+
+\newtheorem{definition}{Definition}
+\newtheorem{proposition}{Proposition}
+
+\title{Source, Interval, and Endpoint Contract Barriers}
+\author{Prime Factorization Research Portfolio}
+\date{May 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+This paper assembles local artifacts about interval endpoints, residue
+information, modular square roots, discriminants, and $\phi/\lambda$ side
+information for RSA-semiprime experiments.  The central claim is a contract
+claim: public summaries become usable factor evidence only when their source,
+compatibility assumptions, and endpoint theorem are explicit.  Mutation or
+compatibility failures stay quarantined.  The paper does not propose hidden
+leakage discovery or claim that a public endpoint table alone factors an RSA
+modulus.
+\end{abstract}
+
+\section{The Problem With Summaries}
+
+Many summaries of an RSA semiprime sound powerful.  One might know that a
+prime lies in an interval, that a discriminant has a residue modulo $M$, that
+a square root has several branches, or that $\phi(N)$ or $\lambda(N)$ is
+partly constrained.  Each summary can narrow the search space.  None is
+automatically a factorization.
+
+The reason is elementary but easy to miss.  A factorization of $N=pq$ is an
+exact endpoint.  An interval is a set of possible endpoints.  A residue class
+is also a set of possible endpoints.  A modular square-root branch table is a
+set of compatible branches.  To promote any of these to factor evidence, a
+verifier needs a theorem saying that the set has collapsed to the correct
+factor pair, or a checked gcd endpoint.
+
+\section{Definitions}
+
+\begin{definition}[Euler and Carmichael functions]
+For $N=pq$ with distinct primes, Euler's function is
+$\phi(N)=(p-1)(q-1)$.  The Carmichael value $\lambda(N)$ is
+$\operatorname{lcm}(p-1,q-1)$.  Both are private-strength summaries when known
+exactly, but partial or ambiguous information about them may leave many
+compatible factor pairs \cite{hac1996,shoup2008}.
+\end{definition}
+
+\begin{definition}[Endpoint contract]
+An endpoint contract states the source of a summary, the compatibility
+conditions under which it is valid, and the theorem that turns it into a finite
+candidate set or a factor.
+\end{definition}
+
+\begin{definition}[Quarantine]
+A row is quarantined when it is retained as useful negative or diagnostic
+evidence but is not promoted as factor evidence.
+\end{definition}
+
+\section{Residues and Modular Square Roots}
+
+P062, P075, P086, P070, and P076 study residue and modular-square-root
+ambiguity.  The Chinese remainder theorem says that information modulo
+coprime moduli combines in a structured way.  Intuitively, if a square root has
+two choices modulo one prime and two choices modulo another, the product
+modulus can have four compatible branches.  That multiplicity is not a bug; it
+is exactly the ambiguity that the endpoint contract must record.
+
+\begin{proposition}[Branch multiplicity barrier]
+A public modular-square-root or product-residue table does not become a factor
+certificate unless the row also supplies the branch choice, a nonunit gcd
+precondition, or another endpoint theorem that collapses the ambiguity.
+\end{proposition}
+
+\begin{proof}
+The underlying number theory is the Chinese remainder theorem and elementary
+gcd arithmetic.  The local artifacts formalize the bookkeeping: branch-product
+claims require coprime or nonunit preconditions as appropriate, and mutation
+rows lacking those fields fail closed.
+\end{proof}
+
+\section{Intervals, Quotients, and Reciprocals}
+
+P029, P031, and P063 package reciprocal and quotient side-information into
+floor-inequality and interval endpoint theorems.  The intuition is this: if a
+summary gives a narrow interval for $p$, then checking divisibility of the
+few candidates may factor $N$.  But the source of the interval matters.  A
+public interval computed from $N$ is very different from an interval supplied
+by hidden leakage.  The paper therefore treats interval evidence as
+contractual: the interval, its source, and its exact endpoint theorem must be
+present together.
+
+\section{$\phi/\lambda$ and Discriminant Summaries}
+
+P074 formalizes finite cofactor candidates for $\lambda(N)$ information.
+P088 separates supplied $\phi/\lambda$ consistency from bare-$\lambda$
+ambiguity.  P026 records discriminant-residue lower-bound families showing
+that congruence information can leave multiple compatible factor-pair classes.
+These rows are valuable because they prevent overpromotion.  They say not
+only what succeeds, but also why a tempting summary is still ambiguous.
+
+\section{Novelty and Relation to Standard Material}
+
+The arithmetic functions, congruences, Chinese remaindering, and RSA setup are
+standard \cite{rsa1978,hac1996,shoup2008}.  The local novelty is the unified
+source-contract treatment across interval, residue, modular-square-root,
+discriminant, and $\phi/\lambda$ summaries.  A row is publishable only when it
+states what information is public, what is supplied, and why that information
+is enough for the claimed endpoint.  Otherwise it remains a quarantined
+barrier row.
+
+\section{Reproducibility}
+
+The folder contains 304 selected evidence files and 164 resolved claim
+artifacts.  The demo \path{demos/residue_branch_demo.py} enumerates square
+roots of $1$ modulo $15$ to show why branch multiplicity is real.  The full
+proof and replay material lives in the copied P062, P074, P075, P086, P088,
+P026, P029, P031, P063, P070, and P076 artifact directories.
+
+\section{Conclusion}
+
+Public summaries are useful only when the endpoint contract is explicit.  The
+local artifacts make that rule concrete for intervals, residues,
+discriminants, and $\phi/\lambda$ data.  The result is a conservative barrier
+paper: compatibility failures and mutation failures stay quarantined, and only
+theorem-compatible endpoint rows can be promoted.
+
+\bibliographystyle{plain}
+\bibliography{references}
+
+\end{document}

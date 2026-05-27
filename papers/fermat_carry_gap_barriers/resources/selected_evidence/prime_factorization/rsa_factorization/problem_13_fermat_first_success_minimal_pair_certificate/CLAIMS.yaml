@@ -1,0 +1,59 @@
+claims:
+  - id: P013-W01-lean-minimal-pair-reduction
+    type: checked_lean_certificate
+    statement: >-
+      A minimal midpoint among eligible odd factor pairs implies the P009
+      Fermat first-success target when every square-gap witness satisfies the
+      explicit finite side conditions needed to induce the odd pair
+      (a - b, a + b).
+    evidence:
+      file: workstreams/P013-W01-minimal-pair-fermat-certificate/minimal_pair_fermat_certificate.lean
+      checked_theorems:
+        - square_gap_identity
+        - factor_pair_gives_fermat_square_gap
+        - square_gap_witness_factorization
+        - square_gap_witness_gives_odd_factor_pair
+        - minimal_midpoint_implies_all_gaps
+        - no_earlier_square_from_gap_minimality
+        - first_success_from_minimal_odd_factor_pair
+      verification: >-
+        lean problem_13_fermat_first_success_minimal_pair_certificate/workstreams/P013-W01-minimal-pair-fermat-certificate/minimal_pair_fermat_certificate.lean
+    boundaries:
+      - Does not prove the square-gap side conditions from only odd semiprime hypotheses.
+      - Does not claim a practical RSA break, prime-distribution law, asymptotic speed-up, or factor-generation method.
+  - id: P013-W01-cpu-fixture-known-semiprimes
+    type: reproducible_cpu_fixture
+    statement: >-
+      Deterministic generated odd semiprimes at 32, 48, 64, and 80 bits satisfy
+      the finite divisor-pair midpoint identity for all enumerated known
+      divisor pairs.
+    evidence:
+      generator: workstreams/P013-W01-minimal-pair-fermat-certificate/minimal_pair_fixture.py
+      output: artifacts/P013-W01-minimal-pair-fixture.json
+      verification: >-
+        python3 problem_13_fermat_first_success_minimal_pair_certificate/workstreams/P013-W01-minimal-pair-fermat-certificate/minimal_pair_fixture.py &&
+        python3 -m json.tool problem_13_fermat_first_success_minimal_pair_certificate/artifacts/P013-W01-minimal-pair-fixture.json >/dev/null
+    boundaries:
+      - Uses known generated toy semiprimes only.
+      - Does not factor unknown RSA moduli.
+  - id: P013-W02-lean-positive-odd-side-condition-closure
+    type: checked_lean_certificate
+    statement: >-
+      For finite positive odd N, every Fermat square-gap witness
+      a * a = N + b * b satisfies the P013-W01 side conditions needed to
+      induce the odd factor pair (a - b, a + b), yielding a strengthened
+      first-success theorem without an explicit side-condition hypothesis.
+    evidence:
+      file: workstreams/P013-W02-odd-positive-side-condition-closure/odd_positive_side_condition_closure.lean
+      checked_theorems:
+        - positive_square_gap_forces_b_lt_a
+        - odd_product_factor_left
+        - odd_product_factor_right
+        - square_gap_side_conditions_of_odd_positive_N
+        - first_success_from_minimal_odd_factor_pair_of_odd_positive_N
+      verification: >-
+        lean problem_13_fermat_first_success_minimal_pair_certificate/workstreams/P013-W02-odd-positive-side-condition-closure/odd_positive_side_condition_closure.lean
+    boundaries:
+      - Finite Fermat barrier certificate only.
+      - Assumes positive odd N and an existing minimal midpoint odd factor pair.
+      - Does not claim practical RSA breakage, factor generation, prime-distribution behavior, asymptotic speed-up, remote compute evidence, or GNFS tuning.

@@ -1,0 +1,51 @@
+problem:
+  id: problem_23
+  title: "Multi-Relation Dependency Certificate Kernel"
+  slug: multi_relation_dependency_certificate_kernel
+  created_at: 2026-05-22T03:40:55Z
+  source_candidate: "candidate_multi_relation_dependency_certificate_kernel_20260522T033704Z"
+  contribution_route: "unpublished_formalization"
+  source_type: "self_originated"
+  summary: |-
+    Formalize the endpoint that turns a finite dependency among square-congruence relations into a checked nontrivial-gcd certificate for an RSA-style semiprime.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "lean_proof"
+  success_metric: |-
+    Lean checks a placeholder-free theorem for at least one finite dependency certificate shape, and CPU fixtures emit valid, trivial-gcd, and invalid toy relation sets with deterministic precheck outcomes.
+  baseline: |-
+    P011 verifies single square-congruence gcd and direct divisor-product certificates; P014/P018 verify relation rows and finite gates but not a general multi-relation dependency theorem.
+  selection_score: "10"
+  selection_rationale: |-
+    High leverage and narrow: it turns existing closed artifacts into a reusable proof boundary without larger computation.
+  first_artifact: |-
+    Draft a Lean theorem skeleton for a finite list of relations x_i^2 = y_i mod N and a selected subset whose y-product is a square z^2 mod N, then prove that the produced gcd value is either trivial or a certified nontrivial factor.
+  claim_boundary: |-
+    Claims are limited to proof-carrying verification of finite relation dependencies and gcd extraction. This candidate does not generate relations, improve relation yield, or claim a factoring speed-up.
+  stop_condition: |-
+    Stop if P011 already supplies the exact multi-relation theorem after import, or if the modular product theorem broadens beyond a compact finite certificate kernel.
+  paper_potential: |-
+    A short formal methods appendix for relation-based RSA-factorization claims: finite dependencies become checkable certificates, while relation generation remains outside scope.
+  next_thread_to_tug: |-
+    Inventory the P011 Lean kernel imports, then state the finite product congruence theorem and one JSON fixture shape before filling proof details.
+  right_problem_rationale: |-
+    Fits the four-slot frontier as a certificate kernel for RSA semiprime square-congruence mechanisms, not as a broader solver benchmark.
+  deprecation_check: |-
+    Deprecate if the needed theorem is already present in P011 or if the work stops being an RSA semiprime certificate endpoint.
+  source_motivation: |-
+    P011 checks supplied single square-congruence and divisor-product certificates; P014 and P018 expose finite relation/dependency artifacts that need a reusable dependency-to-factor endpoint before any relation generator can make a sound RSA claim.
+  data_and_compute_plan: |-
+    Lean-first work in the shared Lean resource plus CPU-only fixture emission for toy semiprimes. No large factoring runs, GPU work, remote accelerators, paid APIs, or lattice tuning.
+  source_paths_or_urls:
+    - problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W01-factor-certificate-kernel/factor_certificate_kernel.lean
+    - problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/CERTIFICATE_FORMAT.md
+    - problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W04-cfrac-y-construction-correction/RESULT.md
+    - problem_18_public_relation_yield_null_model/workstreams/P018-W02-finite-gate-spec-and-verifier/FINITE_GATE_SPEC.json
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: "2026-05-22T03:52:50Z"
+  closed_by: "problem_23_manager"
+  close_reason: "success metric met; two-relation dependency certificate kernel route complete"
+  decision_basis: "Closed by manager review 2026-05-22T03:52:50Z: P023-W01 is complete; Lean checks a placeholder-free two-relation dependency kernel that derives the aggregate square congruence from two supplied relation rows and a dependency-square witness before invoking P011-style plus/minus gcd endpoints; the CPU validator accepts nontrivial and trivial toy dependencies and rejects an invalid dependency with reason dependency_square_mismatch. A broader finite-list theorem is not opened because W01 justifies only the compact two-row certificate endpoint, and expanding further would widen beyond this problem's bounded certificate-kernel scope."

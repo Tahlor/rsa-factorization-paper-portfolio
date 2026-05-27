@@ -1,0 +1,74 @@
+{
+  "artifacts": [],
+  "command_lines": [
+    "python3 problem_152_square_gap_source_policy_lean_bridge/workstreams/P152-W01-source-policy-lean-bridge/source_policy_lean_bridge_fixture.py --self-test",
+    "python3 problem_152_square_gap_source_policy_lean_bridge/workstreams/P152-W01-source-policy-lean-bridge/source_policy_lean_bridge_fixture.py --self-test --update-manifest",
+    "lean problem_152_square_gap_source_policy_lean_bridge/workstreams/P152-W01-source-policy-lean-bridge/source_policy_permission_theorem.lean"
+  ],
+  "constructor_counts": {
+    "adaptive_transcript_no_public_gain": 504,
+    "close_prime_first_success": 15,
+    "endpoint_certificate_present": 268,
+    "endpoint_policy_aggregate": 1,
+    "fermat_gap_lower_bound_witness": 5,
+    "phi_interval_source_only": 100,
+    "public_fixed_predicate_barrier": 108,
+    "supplied_balance_or_ratio_endpoint": 98,
+    "supplied_balance_window": 90
+  },
+  "created_at": "2026-05-23T01:16:00Z",
+  "guard_totals": {
+    "p126_close_prime_public_n_shortcut_promotion_count": 0,
+    "p126_finite_claim_inherited_drift_count": 0,
+    "p126_supplied_source_public_speedup_promotion_count": 0,
+    "p126_unsupported_public_speedup_count": 0,
+    "p129_guard_totals": {
+      "P055_certificate_failures": 0,
+      "P067_arithmetic_mismatch_total": 0,
+      "P078_rows_with_mismatches": 0,
+      "P095_row_mismatch_count": 0,
+      "P111_endpoint_source_mismatch_count": 0,
+      "P111_public_strict_reduction_count": 0,
+      "P117_inherited_drift_total": 0,
+      "P117_unsupported_public_discovery_promotions": 0
+    },
+    "p129_promoted_finite_label_inherited_drift_count": 0,
+    "p129_supplied_or_endpoint_public_speedup_promotion_count": 0,
+    "p129_total_inherited_drift_rows": 0,
+    "p129_unsupported_public_fermat_claim_count": 0
+  },
+  "inputs": [
+    "problem_126_square_gap_fermat_source_policy_join_gate/workstreams/P126-W01-square-gap-fermat-source-policy-linter/source_policy_verdicts.json",
+    "problem_129_balance_ratio_phi_fermat_endpoint_boundary/workstreams/P129-W01-balance-phi-endpoint-boundary-linter/balance_phi_endpoint_boundary_report.json"
+  ],
+  "lean_check": {
+    "command": "lean problem_152_square_gap_source_policy_lean_bridge/workstreams/P152-W01-source-policy-lean-bridge/source_policy_permission_theorem.lean",
+    "returncode": 0,
+    "status": "passed",
+    "stderr": "",
+    "stdout": ""
+  },
+  "outputs": [
+    "problem_152_square_gap_source_policy_lean_bridge/workstreams/P152-W01-source-policy-lean-bridge/source_policy_lean_bridge_fixture.py",
+    "problem_152_square_gap_source_policy_lean_bridge/workstreams/P152-W01-source-policy-lean-bridge/source_policy_lean_bridge_report.json",
+    "problem_152_square_gap_source_policy_lean_bridge/workstreams/P152-W01-source-policy-lean-bridge/source_policy_lean_bridge_table.csv",
+    "problem_152_square_gap_source_policy_lean_bridge/workstreams/P152-W01-source-policy-lean-bridge/source_policy_permission_theorem.lean",
+    "problem_152_square_gap_source_policy_lean_bridge/workstreams/P152-W01-source-policy-lean-bridge/RESULT.md"
+  ],
+  "permission_counts": {
+    "not_permitted": 1174,
+    "permitted": 15
+  },
+  "problem": "problem_152",
+  "sha256": {
+    "problem_126_square_gap_fermat_source_policy_join_gate/workstreams/P126-W01-square-gap-fermat-source-policy-linter/source_policy_verdicts.json": "4ec6d3a1531728f8a28add80f195ae50ceac8ad50c203af8d2580837a80e0f4d",
+    "problem_129_balance_ratio_phi_fermat_endpoint_boundary/workstreams/P129-W01-balance-phi-endpoint-boundary-linter/balance_phi_endpoint_boundary_report.json": "1207fa32a9610b680ac1c61d640abddbf56b76ad5c4336df612d54b6829494f1",
+    "problem_152_square_gap_source_policy_lean_bridge/workstreams/P152-W01-source-policy-lean-bridge/RESULT.md": "86ecb4646013a95def37398a8c78a61aafd170a78eec09b805ce267fd4087263",
+    "problem_152_square_gap_source_policy_lean_bridge/workstreams/P152-W01-source-policy-lean-bridge/source_policy_lean_bridge_fixture.py": "55eaef6c9388a3dd6f8ce5b7a6d3d8c5e6bdba30a74de450ec8beb7bb48c2916",
+    "problem_152_square_gap_source_policy_lean_bridge/workstreams/P152-W01-source-policy-lean-bridge/source_policy_lean_bridge_report.json": "c00d41361eef038ef9b47fab722160a7978d23bea32287bc0a79a78d07e2796b",
+    "problem_152_square_gap_source_policy_lean_bridge/workstreams/P152-W01-source-policy-lean-bridge/source_policy_lean_bridge_table.csv": "fc7710ac68c83aca78d6f1fed9702b1c9abb39e4666d892aba8743f4d154517e",
+    "problem_152_square_gap_source_policy_lean_bridge/workstreams/P152-W01-source-policy-lean-bridge/source_policy_permission_theorem.lean": "bb50ad487d4435751bb846a945c1e85faf88264323dc7624d4c0f254d9725588"
+  },
+  "updated_at": "deterministic_from_retained_p126_p129_inputs",
+  "updated_by_work_order": "P152-W01-source-policy-lean-bridge"
+}

@@ -1,0 +1,36 @@
+claims:
+  - id: P360-C01-lean-source-union-public-payload-boundary
+    status: supported
+    evidence_kind: formal_verification_plus_csv_replay
+    statement: >-
+      Over the fixed local P343 42-row public/private source-union crosswalk,
+      the P360 Lean surface permits public payload status only for mut_006,
+      mut_017, and mut_028; the other represented mutation ids are denied or
+      fail-closed.
+    evidence:
+      - problem_360_factor_certificate_public_private_source_union_lean_surface/workstreams/P360-W01-lean-source-union-surface/P360SourceUnionSurface.lean
+      - problem_360_factor_certificate_public_private_source_union_lean_surface/workstreams/P360-W01-lean-source-union-surface/p360_source_union_surface_replay.py
+      - problem_360_factor_certificate_public_private_source_union_lean_surface/workstreams/P360-W01-lean-source-union-surface/p360_source_union_surface.csv
+      - problem_360_factor_certificate_public_private_source_union_lean_surface/workstreams/P360-W01-lean-source-union-surface/p360_source_union_surface_report.json
+      - problem_343_factor_certificate_public_private_source_union_crosswalk/workstreams/P343-W01-public-private-source-union-crosswalk/p343_public_private_source_union_crosswalk_report.json
+      - problem_343_factor_certificate_public_private_source_union_crosswalk/workstreams/P343-W01-public-private-source-union-crosswalk/p343_public_private_source_union_crosswalk.csv
+    verification:
+      lean_status: passed
+      replay_self_test: passed
+      p343_rows: 42
+      unique_mutation_ids: 42
+      p314_allowed: 3
+      p314_denied: 39
+      final_public_payload_ids:
+        - mut_006
+        - mut_017
+        - mut_028
+      forbidden_public_promotions: 0
+    limitations: >-
+      The claim is finite and limited to named local P343/P314/P328/P232/P262
+      factor-certificate mutation artifacts. It does not claim certificate
+      generation, factor discovery, hidden-source discovery, relation
+      generation, public-N factor recovery, asymptotic speed-up,
+      Coppersmith/lattice/GNFS progress, GPU or remote compute relevance, paid
+      API use, private credentials, bounties, leaderboards, or practical RSA
+      breakage.

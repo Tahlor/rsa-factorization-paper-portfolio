@@ -1,0 +1,42 @@
+{
+  "artifacts": [
+    {
+      "bytes": 3608,
+      "path": "problem_34_multiplier_fermat_offset_transfer_barrier/workstreams/P034-W01-factor-pair-offset-transfer/factor_pair_offset_transfer.lean",
+      "sha256": "aaa509a46c89eb21a109527ef694ebfcfa7330cca3bc7affad2c8f0a60e0a115"
+    },
+    {
+      "bytes": 10571,
+      "path": "problem_34_multiplier_fermat_offset_transfer_barrier/workstreams/P034-W01-factor-pair-offset-transfer/replay_p017_multiplier_offsets.py",
+      "sha256": "5711f0334394a5f859fc4773be4f5b334a470ef96be839799049db40b8c99967"
+    },
+    {
+      "bytes": 133533,
+      "path": "problem_34_multiplier_fermat_offset_transfer_barrier/workstreams/P034-W01-factor-pair-offset-transfer/p017_multiplier_offset_replay.json",
+      "sha256": "8fc928c6c502683b18f5a0610b93b25c8f2039d20edaf35c1f55cdbe31d0920f"
+    },
+    {
+      "bytes": 4087,
+      "path": "problem_34_multiplier_fermat_offset_transfer_barrier/workstreams/P034-W01-factor-pair-offset-transfer/RESULT.md",
+      "sha256": "dfb3030cb21869684030129ab9308e5553abeef5307cf59cb0f8ddf8ddcb1b7f"
+    }
+  ],
+  "command_lines": [
+    "lean problem_34_multiplier_fermat_offset_transfer_barrier/workstreams/P034-W01-factor-pair-offset-transfer/factor_pair_offset_transfer.lean",
+    "rg -n \"s[o]rry|adm[i]t|ax[i]om|uns[a]fe\" problem_34_multiplier_fermat_offset_transfer_barrier/workstreams/P034-W01-factor-pair-offset-transfer",
+    "python3 problem_34_multiplier_fermat_offset_transfer_barrier/workstreams/P034-W01-factor-pair-offset-transfer/replay_p017_multiplier_offsets.py --write-json",
+    "python3 -m json.tool problem_34_multiplier_fermat_offset_transfer_barrier/workstreams/P034-W01-factor-pair-offset-transfer/p017_multiplier_offset_replay.json >/dev/null",
+    "python3 -m json.tool problem_34_multiplier_fermat_offset_transfer_barrier/artifacts/manifest.json >/dev/null"
+  ],
+  "created_at": "2026-05-22T05:53:30Z",
+  "parameters": {
+    "p017_source_json": "problem_17_public_multiplier_near_square_bias_barrier/artifacts/public_near_square_multiplier_results.json",
+    "replayed_existing_rows_only": true,
+    "retained_rows": 240,
+    "scan_cap_source": "per-row P017 scan_cap"
+  },
+  "problem": "problem_34",
+  "updated_at": "2026-05-22T06:18:00Z",
+  "updated_by": "problem_34_worker_1",
+  "work_order_id": "P034-W01-factor-pair-offset-transfer"
+}

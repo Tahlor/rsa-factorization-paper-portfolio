@@ -1,0 +1,33 @@
+claims:
+  - id: P033-C01
+    status: cpu_checked
+    statement: >-
+      The P033-W01 deterministic validator classifies the 12 supplied fixture
+      rows in fixtures.json with zero expectation mismatches, recomputing source
+      admissibility, k*N congruence status, modulo-N congruence status,
+      plus/minus gcd branch values, gate disposition, factor-branch readiness,
+      and rejection reason.
+    evidence:
+      artifact: problem_33_multiplier_certificate_source_gate/workstreams/P033-W01-source-precondition-gate/validate_source_gate.py
+      fixtures: problem_33_multiplier_certificate_source_gate/workstreams/P033-W01-source-precondition-gate/fixtures.json
+      command: python3 problem_33_multiplier_certificate_source_gate/workstreams/P033-W01-source-precondition-gate/validate_source_gate.py --self-test
+    boundary: >-
+      Finite CPU-local fixture validation only. This does not assert useful
+      multiplier existence, multiplier search success, relation generation,
+      practical RSA breakage, asymptotic speed-up, GNFS/lattice results, or
+      broad generality beyond the supplied rows.
+  - id: P033-C02
+    status: cpu_checked
+    statement: >-
+      The P033-W01 emitter writes lean_preconditions.json containing only rows
+      accepted by the gate; each emitted row has an admissible supplied public k
+      source, a valid k*N transfer premise, the P028 transfer theorem target,
+      concrete k, N, x, y values, and selected branch-premise metadata when a
+      branch is selected.
+    evidence:
+      artifact: problem_33_multiplier_certificate_source_gate/workstreams/P033-W01-source-precondition-gate/lean_preconditions.json
+      command: python3 problem_33_multiplier_certificate_source_gate/workstreams/P033-W01-source-precondition-gate/validate_source_gate.py --emit-preconditions
+      json_check: python3 -m json.tool problem_33_multiplier_certificate_source_gate/workstreams/P033-W01-source-precondition-gate/lean_preconditions.json >/dev/null
+    boundary: >-
+      Lean-ready metadata only. P033-W01 did not run Lean and inherits theorem
+      names from P028 without adding proof evidence.

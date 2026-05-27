@@ -1,0 +1,117 @@
+problem:
+  id: problem_427
+  title: "Public/Private Positive-Control Risk Mutation Suite"
+  slug: public_private_positive_control_risk_mutation_suite
+  created_at: 2026-05-24T06:13:44Z
+  source_candidate: "candidate_public_private_positive_control_risk_mutation_suite_20260524T060927Z"
+  contribution_route: "barrier_result"
+  source_type: "self_originated"
+  summary: |-
+    Adversarially mutate P409 reviewer-risk and public/private positive-control fields to test fail-closed evidence handling.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "empirical_demo"
+  success_metric: |-
+    Generate exactly five mutation families over 143 P409 projection rows for mutated_cases=715 and fail_closed_mutations=715, with endpoint_promotion_acceptances=0, factor_promotion_acceptances=0, unsupported_public_payload_promotions=0, inferred_cross_family_identity_promotions=0, missing_source_family_key_acceptances=0, incompatible_source_union_join_acceptances=0, ambiguous_attachment_promotions=0, invented_row_identity_count=0, silent_row_drops=0, and original P409/P383/P314 counters preserved.
+  baseline: |-
+    P409 public/private positive-control risk Lean surface, P383 W01/W02 public/private positive-control join audit and reviewer-risk table, P376 cross-family endpoint positive-control ledger, P377 source-union held-out replay, P360 source-union Lean surface, P319/P330 publication-boundary replays, and P411/P425 P403 theorem-mutation comparison evidence.
+  selection_score: "8"
+  selection_rationale: |-
+    Lower-ranked candidate for when the frontier needs a CPU-local empirical barrier rather than another Lean surface. It targets a concrete gap left by P409: adversarial corruption of reviewer-risk and public/private fields, while explicitly avoiding P411/P425 theorem-citation duplication.
+  first_artifact: |-
+    A CPU-local mutation matrix over P409's 143-row projection and six reviewer-risk classes, corrupting public/private labels, source-family keys, positive-control identity, attachment status, and risk class while checking zero endpoint/factor promotions.
+  claim_boundary: |-
+    Finite public/private positive-control row-class, risk-class, source-family, public payload id, attachment-status, and unsupported-promotion mutation semantics only. No endpoint discovery, factor witness creation, public factor search, relation generation, Coppersmith/lattice/GNFS work, remote/GPU compute, paid/private resources, bounties, leaderboards, routine tuning, or practical RSA-break claim is in scope.
+  stop_condition: |-
+    Stop if P409/P383/P376/P377/P360 counters drift, if P409 lacks enough retained row fields to mutate without inventing identities, if any corrupted risk/public-private row is accepted as endpoint or factor evidence, or if the work only restates P409's Lean theorems or P383's risk table.
+  paper_potential: |-
+    Appendix potential: public/private positive-control risk mutation suite. Non-specialist triage: positive controls are checks on evidence handling, not a factorization method; this experiment would show that corrupted public/private labels, source-family keys, and reviewer-risk tags fail closed instead of manufacturing RSA factor evidence.
+  next_thread_to_tug: |-
+    Load P409's row-class projection and P383 W02 risk table, generate five deterministic mutation families across all 143 rows, and emit a fail-closed CSV with per-risk-class rejection counters.
+  right_problem_rationale: |-
+    Fits the frontier as a precise factor-certificate/public-private evidence barrier with a CPU-local first artifact. It is lower priority because the graph marks the positive-control cluster as duplicate-sensitive.
+  deprecation_check: |-
+    Deprecate if P409 is extended with this exact mutation matrix before promotion, if P411/P425 is incorrectly broadened to cover P409 reviewer-risk fields, or if the route can only repackage the P383 risk table.
+  source_motivation: |-
+    P409 W01 validated P383 W01/W02 and represented 143 audit rows, public payload ids mut_006/mut_017/mut_028, P314 allowed=3 denied=39, duplicate_positive_control_identity_keys=0, unsupported_promotion_rows=0, inferred_cross_family_identities=0, missing_source_family_keys=0, incompatible_source_union_joins=0, P330 ambiguous_attachments=8, and P330 fail_closed_missing_attachments=104. Those fixed rows and six risk classes can be mutated without inventing new evidence.
+  data_and_compute_plan: |-
+    Standard-library Python checker over local P409/P383 JSON/CSV/Lean-source artifacts; CPU-local only, no external data, no solver, and no accelerator.
+  graph_family: |-
+    multiplier_factor_certificate
+  predecessor_spine: |-
+    P409 public/private positive-control risk Lean surface, P383 public/private positive-control join audit and reviewer-risk table, P376 cross-family endpoint positive-control ledger, P377 factor-certificate source-union held-out replay, P360 factor-certificate public/private source-union Lean surface, P319/P330 cross-family publication-boundary replays, P411/P425 P403 theorem-mutation comparison evidence
+  graph_duplicate_check: |-
+    The 2026-05-24T05:59:42 graph flags the P383/P376/P360 predecessor cluster as duplicate-sensitive and lists P420 as active in the crowded multiplier_factor_certificate family. P409 already supplies a Lean no-overpromotion surface; P411/P425 target P403 theorem/citation mutations. This candidate is nonduplicate only if it creates a P409-owned adversarial mutation matrix over reviewer-risk and public/private fields, not another P376 ledger, P383 join audit, P403 theorem index, P409 Lean package, or P411/P425 citation mutation.
+  graph_new_artifact_delta: |-
+    New artifact is a P409-specific reviewer-risk/public-private mutation matrix over 143 rows and six risk classes, distinct from the P409 Lean surface, P383 join audit, P376 ledger, P403/P411 theorem-citation mutation work, and P420 factor-certificate bridge mutations.
+  source_paths_or_urls:
+    - problem_409_public_private_positive_control_risk_lean_surface/workstreams/P409-W01-p383-public-private-risk-lean-surface/p409_p383_public_private_risk_surface_report.json
+    - problem_409_public_private_positive_control_risk_lean_surface/workstreams/P409-W01-p383-public-private-risk-lean-surface/p409_p383_row_class_projection.csv
+    - problem_409_public_private_positive_control_risk_lean_surface/workstreams/P409-W01-p383-public-private-risk-lean-surface/p409_p383_reviewer_risk_table.csv
+    - problem_409_public_private_positive_control_risk_lean_surface/workstreams/P409-W01-p383-public-private-risk-lean-surface/P409PublicPrivateRiskSurface.lean
+    - problem_383_cross_family_public_private_positive_control_join_audit/workstreams/P383-W01-public-private-positive-control-join-audit/p383_public_private_positive_control_join_audit_report.json
+    - problem_383_cross_family_public_private_positive_control_join_audit/workstreams/P383-W02-independent-join-replay-review/p383_w02_independent_join_replay_review_summary.json
+    - problem_360_factor_certificate_public_private_source_union_lean_surface/workstreams/P360-W01-lean-source-union-surface/P360SourceUnionSurface.lean
+  publication_triage:
+    schema_version: publication_triage_v1
+    source: worker_w01_completion_20260524T062747Z
+    abstract: |-
+      P427 completed its bounded public/private positive-control reviewer-risk
+      mutation artifact. The CPU-local checker validates the fixed P409 report,
+      143-row projection CSV, six-row reviewer-risk table, RESULT.md, and
+      manifest first, preserving row_count=143, p376_rows=101,
+      source_union_rows=42, public payload ids mut_006/mut_017/mut_028, P314
+      allowed=3, P314 denied=39, duplicate_positive_control_identity_keys=0,
+      unsupported_promotion_rows=0, unsupported_public_search_promotions=0,
+      inferred_cross_family_identity_rows=0, missing_source_family_keys=0,
+      missing_or_incompatible_joins=0, P330 ambiguous_attachments=8, and P330
+      fail_closed_missing_attachments=104. It then emits 715 deterministic
+      public/private label flip, source-family key deletion, positive-control
+      identity collision, attachment-status ambiguation, and reviewer-risk
+      class swap mutations. All 715 fail closed, with no endpoint/factor
+      promotion, unsupported public payload promotion, inferred cross-family
+      identity promotion, missing-source-family-key acceptance, incompatible
+      source-union join acceptance, ambiguous attachment promotion, invented
+      row identity, or silent row drop. No RSA break or factor recovery is
+      claimed.
+    what_happened: "Worker W01 produced the deterministic standard-library checker, compact JSON report, 715-row CSV mutation matrix, six-row risk-class summary, RESULT.md, manifest update, and supported claim P427-C01."
+    why_it_matters: |-
+      Appendix potential: public/private positive-control risk mutation suite. Non-specialist triage: positive controls are checks on evidence handling, not a factorization method; this experiment would show that corrupted public/private labels, source-family keys, and reviewer-risk tags fail closed instead of manufacturing RSA factor evidence.
+    stopped_because: "The finite W01 success metric was met with no P409/P383 counter drift, no accepted mutation, no endpoint/factor promotion, no unsupported public payload promotion, no inferred cross-family identity promotion, no missing-source-family-key or incompatible source-union join acceptance, no ambiguous attachment promotion, no invented row identity, and no silent row drop; further visible work would repackage P409, P383, P411/P425, or P420/P424 unless a new artifact delta is named."
+    stop_category: goal_achieved
+    stop_label: "public/private reviewer-risk mutation matrix complete"
+    recommendation: appendix_or_footnote
+    recommendation_label: "Use W01 as appendix/footnote fail-closed evidence"
+    meta_review_score_100: 66
+    novelty_usefulness_score_100: 80
+    progress_score_100: 100
+    confidence_score_100: 84
+    evidence_kind: empirical_evaluation
+    evidence_label: "CPU-local 715-case P409 public/private reviewer-risk mutation fail-closed matrix"
+    started_at: "2026-05-24T06:13:44Z"
+    stopped_at: "2026-05-24T06:27:47Z"
+    last_reviewed_at: "2026-05-24T06:15:03Z"
+    active_work_order: ""
+    graph_checked_at: "2026-05-24T06:13:47Z"
+    latest_artifact: problem_427_public_private_positive_control_risk_mutation_suite/workstreams/P427-W01-p409-risk-public-private-mutation-suite/p427_p409_risk_public_private_mutation_report.json
+    latest_claim: P427-C01
+    evidence_paths:
+      - problem_427_public_private_positive_control_risk_mutation_suite/manager_reviews/20260524T061503Z_initial_manager_review.md
+      - problem_427_public_private_positive_control_risk_mutation_suite/work_orders/P427-W01-p409-risk-public-private-mutation-suite.yaml
+      - problem_427_public_private_positive_control_risk_mutation_suite/workstreams/P427-W01-p409-risk-public-private-mutation-suite/p427_p409_risk_public_private_mutation_suite.py
+      - problem_427_public_private_positive_control_risk_mutation_suite/workstreams/P427-W01-p409-risk-public-private-mutation-suite/p427_p409_risk_public_private_mutation_report.json
+      - problem_427_public_private_positive_control_risk_mutation_suite/workstreams/P427-W01-p409-risk-public-private-mutation-suite/p427_p409_risk_public_private_mutation_matrix.csv
+      - problem_427_public_private_positive_control_risk_mutation_suite/workstreams/P427-W01-p409-risk-public-private-mutation-suite/p427_p409_risk_class_summary.csv
+      - problem_427_public_private_positive_control_risk_mutation_suite/workstreams/P427-W01-p409-risk-public-private-mutation-suite/RESULT.md
+      - problem_427_public_private_positive_control_risk_mutation_suite/artifacts/manifest.json
+      - problem_409_public_private_positive_control_risk_lean_surface/workstreams/P409-W01-p383-public-private-risk-lean-surface/p409_p383_public_private_risk_surface_report.json
+      - problem_409_public_private_positive_control_risk_lean_surface/workstreams/P409-W01-p383-public-private-risk-lean-surface/p409_p383_row_class_projection.csv
+      - problem_409_public_private_positive_control_risk_lean_surface/workstreams/P409-W01-p383-public-private-risk-lean-surface/p409_p383_reviewer_risk_table.csv
+
+status:
+  lifecycle: complete
+  manager_review_required: true
+  active_work_order: ""
+  last_manager_reviewed_at: "2026-05-24T06:15:03Z"
+  completed_at: "2026-05-24T06:27:47Z"
+  completion_reason: "success metric met; worker recommends closure as appendix/footnote evidence"

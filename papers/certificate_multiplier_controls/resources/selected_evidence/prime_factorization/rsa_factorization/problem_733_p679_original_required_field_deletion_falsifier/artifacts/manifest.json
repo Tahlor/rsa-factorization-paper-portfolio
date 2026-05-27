@@ -1,0 +1,34 @@
+{
+  "artifacts": [
+    {
+      "kind": "builder",
+      "path": "problem_733_p679_original_required_field_deletion_falsifier/workstreams/P733-W01-p679-original-required-field-deletion-falsifier/build_p679_original_deletion_falsifier.py",
+      "sha256": "c4ddb23692f15a8cf883aa02d91e049835961b157dec4e17dd3b643aae9990f1"
+    },
+    {
+      "kind": "report_json",
+      "path": "problem_733_p679_original_required_field_deletion_falsifier/workstreams/P733-W01-p679-original-required-field-deletion-falsifier/report.json",
+      "sha256": "8cfe66b11fe56182955f92b9f9835e92d465219cc3a21d4adcf2d7a205d2c0cd"
+    },
+    {
+      "kind": "original_required_field_mutation_rows_csv",
+      "path": "problem_733_p679_original_required_field_deletion_falsifier/workstreams/P733-W01-p679-original-required-field-deletion-falsifier/original_required_field_mutation_rows.csv",
+      "rows": 1904,
+      "sha256": "49b786ad7b0f2c2603352036c419d584cb5d67c46611f4d9f7f028cd16a7c96a"
+    },
+    {
+      "kind": "lean_skeleton",
+      "path": "problem_733_p679_original_required_field_deletion_falsifier/workstreams/P733-W01-p679-original-required-field-deletion-falsifier/P679OriginalDeletionFalsifier.lean",
+      "sha256": "a2451ebef1817fdf327d883143b00c6a8d353d91ec827ab16061e3cef08a3b5f"
+    },
+    {
+      "kind": "result_note",
+      "path": "problem_733_p679_original_required_field_deletion_falsifier/workstreams/P733-W01-p679-original-required-field-deletion-falsifier/RESULT.md",
+      "sha256": "0416a8d2f3e347072fd19af99e5c6bd9368133b5c51910d872fa84833d0b36e8"
+    }
+  ],
+  "created_at": "2026-05-25T12:39:21Z",
+  "problem": "problem_733",
+  "updated_at": "2026-05-25T12:56:00Z",
+  "work_order_id": "P733-W01-p679-original-required-field-deletion-falsifier"
+}

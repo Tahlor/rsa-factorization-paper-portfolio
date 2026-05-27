@@ -1,0 +1,23 @@
+claims:
+  - id: P738-C1
+    status: checked
+    statement: >-
+      Over the fixed 80 P723 minimal denied representatives and the 240 accepted
+      P732 witness/payload packages selected from 136 P722 original accepted rows
+      and 104 P730 extension accepted rows, all 19,200 denied-row payload splices
+      are non-admissible certificate evidence: zero payload-splice admissions,
+      zero P011 validator acceptances after payload splice, zero denied-class
+      misclassifications, zero invented payload fields, zero inferred row
+      identities, zero predecessor-row promotions, zero solver/search
+      executions, and zero unsupported factor claims.
+    evidence:
+      - problem_738_p679_denied_payload_splice_nonpromotion_falsifier/workstreams/P738-W01-p679-denied-payload-splice-nonpromotion-falsifier/report.json
+      - problem_738_p679_denied_payload_splice_nonpromotion_falsifier/workstreams/P738-W01-p679-denied-payload-splice-nonpromotion-falsifier/denied_payload_splice_rows.csv
+      - problem_738_p679_denied_payload_splice_nonpromotion_falsifier/workstreams/P738-W01-p679-denied-payload-splice-nonpromotion-falsifier/P679DeniedPayloadSplice.lean
+      - problem_738_p679_denied_payload_splice_nonpromotion_falsifier/workstreams/P738-W01-p679-denied-payload-splice-nonpromotion-falsifier/RESULT.md
+    claim_boundary: >-
+      Finite adversarial denied-row witness/payload splice test over completed
+      toy RSA-semiprime P722, P723, P730, P732, P735, and P737 artifacts only;
+      no new certificate construction, factor search, relation generation,
+      Coppersmith/lattice/GNFS execution, GPU/remote compute, or practical
+      RSA-break claim.

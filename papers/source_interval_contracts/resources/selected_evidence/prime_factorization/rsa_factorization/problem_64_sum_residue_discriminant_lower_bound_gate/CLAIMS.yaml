@@ -1,0 +1,36 @@
+claims:
+  - id: P064-W01-C01
+    status: supported_by_finite_replay
+    statement: >-
+      The P064-W01 replay covers all 165 stored P058 rows over all 11 stored
+      moduli and recomputes induced D mod M, actual D mod M, discriminant
+      candidate counts, direct CRT unit roots, direct CRT residue-class counts,
+      and direct p-candidate counts with zero recomputation mismatch rows and
+      zero recomputation mismatch fields.
+    evidence:
+      - problem_64_sum_residue_discriminant_lower_bound_gate/workstreams/P064-W01-sum-residue-discriminant-lower-bound-table/sum_residue_discriminant_lower_bound_report.json
+      - problem_64_sum_residue_discriminant_lower_bound_gate/workstreams/P064-W01-sum-residue-discriminant-lower-bound-table/RESULT.md
+      - problem_64_sum_residue_discriminant_lower_bound_gate/workstreams/P064-W01-sum-residue-discriminant-lower-bound-table/sum_residue_discriminant_lower_bound_table.py
+    limits: >-
+      Fixed P058/P015 fixture rows only; explicitly supplied p+q mod M side
+      information only; no new row generation, public-N-only leakage,
+      Coppersmith handoff, GNFS relevance, or practical factorization claim.
+  - id: P064-W01-C02
+    status: supported_by_finite_replay
+    statement: >-
+      Grouped by modulus, the replay records zero P058-positive rows for each
+      tested modulus. For highlighted moduli M=105, M=256, and M=1155, the
+      direct CRT p-candidate count ranges are respectively 1249 to
+      10722856255644, 512 to 8796093022208, and 115 to 1949610228299, while
+      the discriminant candidate count ranges are respectively 10225488 to
+      188638482176817170699135971, 4194048 to
+      77371252455335167669567488, and 929590 to
+      17148952925165197336285089.
+    evidence:
+      - problem_64_sum_residue_discriminant_lower_bound_gate/workstreams/P064-W01-sum-residue-discriminant-lower-bound-table/sum_residue_discriminant_lower_bound_report.json
+      - problem_64_sum_residue_discriminant_lower_bound_gate/workstreams/P064-W01-sum-residue-discriminant-lower-bound-table/sum_residue_discriminant_lower_bound_table.md
+      - problem_64_sum_residue_discriminant_lower_bound_gate/workstreams/P064-W01-sum-residue-discriminant-lower-bound-table/RESULT.md
+    limits: >-
+      This is a finite grouped lower-bound/candidate-count summary of the
+      stored catalogue. It does not prove a large-modulus theorem or a
+      factoring shortcut.

@@ -1,0 +1,66 @@
+claims:
+  - id: P066-W01-finite-crt-source-composition
+    status: checked
+    evidence:
+      - problem_66_multi_modulus_residue_source_composition_gate/workstreams/P066-W01-multi-modulus-residue-source-composition-gate/multi_modulus_source_composition_report.json
+      - problem_66_multi_modulus_residue_source_composition_gate/workstreams/P066-W01-multi-modulus-residue-source-composition-gate/RESULT.md
+    statement: >-
+      On the checked finite grid of 180 rows, CRT composition of
+      component-level ordered unit-pair candidate sets under explicitly
+      supplied residue-source predicates matched direct enumeration modulo the
+      product modulus with zero recomposition mismatches.
+    scope: >-
+      Deterministic CPU-local samples at total bit sizes 32, 48, and 64; the
+      component configurations (7, 9), (5, 11), (7, 11, 13), and (5, 9, 13);
+      product-only, one-source, two-source, and three-source families where
+      applicable.
+    boundaries:
+      - Public product compatibility is only the P022 phi(M) inverse-graph baseline.
+      - Singleton and high-shrinkage rows are attributed to supplied sum_mod_m, signed gap_mod_m, or p_mod_m predicates.
+      - No RSA break, ordinary-RSA leakage, Coppersmith/lattice success, root-recovery, GNFS, remote-compute, or benchmark-leaderboard claim is supported.
+    metrics:
+      rows: 180
+      samples: 6
+      configurations: 4
+      three_component_configurations: 2
+      crt_recomposition_mismatch_rows: 0
+      product_only_phi_mismatches: 0
+      singleton_rows: 5
+      high_shrinkage_rows: 130
+      shrinkage_without_explicit_source_rows: 0
+  - id: P066-W02-finite-crt-source-composition-proof-note
+    status: checked
+    evidence:
+      - problem_66_multi_modulus_residue_source_composition_gate/workstreams/P066-W02-finite-crt-source-composition-proof-note/PROOF_NOTE.md
+      - problem_66_multi_modulus_residue_source_composition_gate/workstreams/P066-W02-finite-crt-source-composition-proof-note/verify_w01_finite_crt_source_composition.py
+      - problem_66_multi_modulus_residue_source_composition_gate/workstreams/P066-W02-finite-crt-source-composition-proof-note/w01_finite_crt_source_composition_verification.json
+      - problem_66_multi_modulus_residue_source_composition_gate/workstreams/P066-W02-finite-crt-source-composition-proof-note/RESULT.md
+    statement: >-
+      For finite ordered unit-pair sets over pairwise-coprime component moduli,
+      CRT composition commutes with filtering by explicit component predicates;
+      on the W01 JSON rows, the verifier found that the checked source-filtered
+      CRT-composed counts equal direct product-modulus enumeration counts under
+      the same lifted predicates.
+    scope: >-
+      Hand-checkable finite-set proof note plus deterministic CPU-local audit
+      of the W01 report: 180 rows over the W01 deterministic RSA-style
+      semiprime samples and component configurations (7, 9), (5, 11),
+      (7, 11, 13), and (5, 9, 13).
+    boundaries:
+      - Predicate families are product-only compatibility, supplied sum_mod_m, supplied signed gap_mod_m, and supplied p_mod_m.
+      - Public product compatibility is only the phi(M) inverse-graph baseline when gcd(N, M) = 1.
+      - Singleton and high-shrinkage rows require explicit supplied source labels.
+      - No factorization algorithm, ordinary public-semiprime leakage, small-root/lattice handoff, GNFS improvement, remote-compute, or benchmark-leaderboard claim is supported.
+    metrics:
+      rows: 180
+      configurations: 4
+      three_component_configurations: 2
+      family_coverage:
+        product_only: true
+        one_source: true
+        two_source: true
+        three_source: true
+      crt_direct_mismatch_count: 0
+      product_only_phi_mismatches: 0
+      true_pair_exclusion_rows: 0
+      singleton_high_shrinkage_source_label_violations: 0

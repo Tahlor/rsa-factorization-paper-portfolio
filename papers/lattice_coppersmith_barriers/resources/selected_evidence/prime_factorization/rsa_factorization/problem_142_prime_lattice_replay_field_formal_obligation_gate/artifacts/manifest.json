@@ -1,0 +1,107 @@
+{
+  "artifacts": [
+    {
+      "claim_boundary": "P142-W01 classifies exactly the 61 finite P124 endpoint-boundary rows under a finite permission vocabulary. The positive label is a finite permission predicate only; it is not a new arithmetic factorization claim, relation-generation claim, lattice/CVP/GNFS speedup, or practical RSA break.",
+      "command_lines": [
+        "python3 problem_142_prime_lattice_replay_field_formal_obligation_gate/workstreams/P142-W01-replay-field-obligation-lean-gate/replay_field_obligation_fixture.py --self-test",
+        "lean problem_142_prime_lattice_replay_field_formal_obligation_gate/workstreams/P142-W01-replay-field-obligation-lean-gate/replay_field_obligation_gate.lean",
+        "if rg -n \"s[o]rry|adm[i]t|ax[i]om|uns[a]fe\" problem_142_prime_lattice_replay_field_formal_obligation_gate/workstreams/P142-W01-replay-field-obligation-lean-gate; then exit 1; else exit 0; fi",
+        "python3 problem_142_prime_lattice_replay_field_formal_obligation_gate/workstreams/P142-W01-replay-field-obligation-lean-gate/replay_field_obligation_fixture.py --update-manifest",
+        "python3 -m json.tool problem_142_prime_lattice_replay_field_formal_obligation_gate/workstreams/P142-W01-replay-field-obligation-lean-gate/replay_field_obligation_report.json >/dev/null",
+        "python3 -m json.tool problem_142_prime_lattice_replay_field_formal_obligation_gate/artifacts/manifest.json >/dev/null"
+      ],
+      "coverage_counts": {
+        "boundary_guard_failures": 0,
+        "inherited_drift_total": 0,
+        "p124_rows": 61,
+        "stable_identity_fields": [
+          "source_problem_workstream",
+          "source_row_id",
+          "normalized_join_key"
+        ],
+        "unsupported_lattice_factor_claim_promotions": 0
+      },
+      "gate_checks": [
+        {
+          "name": "no denied label marked as factor certificate",
+          "pass": true
+        },
+        {
+          "name": "allowed label requires same-row replay plus accepted nontrivial endpoint payload",
+          "pass": true
+        },
+        {
+          "name": "unsupported lattice-factor claims remain denied",
+          "pass": true
+        },
+        {
+          "name": "no invented provenance",
+          "pass": true
+        }
+      ],
+      "input_paths": [
+        "problem_124_prime_lattice_aggregate_endpoint_boundary_gate/workstreams/P124-W01-prime-lattice-endpoint-boundary-linter/prime_lattice_endpoint_boundary_verdicts.json"
+      ],
+      "input_sha256": {
+        "problem_124_prime_lattice_aggregate_endpoint_boundary_gate/workstreams/P124-W01-prime-lattice-endpoint-boundary-linter/prime_lattice_endpoint_boundary_verdicts.json": "437f8b2e68256a0570b91ce35c4d5bc73aee728840e75b56e29d7b77f208824c"
+      },
+      "kind": "fixture_and_lean_permission_gate",
+      "output_paths": [
+        "problem_142_prime_lattice_replay_field_formal_obligation_gate/workstreams/P142-W01-replay-field-obligation-lean-gate/replay_field_obligation_fixture.py",
+        "problem_142_prime_lattice_replay_field_formal_obligation_gate/workstreams/P142-W01-replay-field-obligation-lean-gate/replay_field_obligation_report.json",
+        "problem_142_prime_lattice_replay_field_formal_obligation_gate/workstreams/P142-W01-replay-field-obligation-lean-gate/replay_field_obligation_summary.csv",
+        "problem_142_prime_lattice_replay_field_formal_obligation_gate/workstreams/P142-W01-replay-field-obligation-lean-gate/replay_field_obligation_gate.lean",
+        "problem_142_prime_lattice_replay_field_formal_obligation_gate/workstreams/P142-W01-replay-field-obligation-lean-gate/RESULT.md"
+      ],
+      "output_sha256": {
+        "problem_142_prime_lattice_replay_field_formal_obligation_gate/workstreams/P142-W01-replay-field-obligation-lean-gate/RESULT.md": "ca1a5f605021745a8ff7fbf4b577561d77aadcd72b256aaf8b9f4ec6c0e7ed16",
+        "problem_142_prime_lattice_replay_field_formal_obligation_gate/workstreams/P142-W01-replay-field-obligation-lean-gate/replay_field_obligation_fixture.py": "469bd8826f2947420949843b02160f1057a4059fa039adcc4c127285fb9ec43a",
+        "problem_142_prime_lattice_replay_field_formal_obligation_gate/workstreams/P142-W01-replay-field-obligation-lean-gate/replay_field_obligation_gate.lean": "e1c15ba881c25f99c0a5b93f9915c59bc02fc69de80f05c6d21345659be267fd",
+        "problem_142_prime_lattice_replay_field_formal_obligation_gate/workstreams/P142-W01-replay-field-obligation-lean-gate/replay_field_obligation_report.json": "3f86b9222513503f46bc09c0a34298e87eaf47b9768ef9eb3384335a1af49469",
+        "problem_142_prime_lattice_replay_field_formal_obligation_gate/workstreams/P142-W01-replay-field-obligation-lean-gate/replay_field_obligation_summary.csv": "a7e7dad3519c17ca5542d871fe0855b9f6df6a2e76d23765bc8f718c4ce96d70"
+      },
+      "parameters": {
+        "expected_p124_verdict_counts": {
+          "aggregate_only_no_endpoint": 41,
+          "endpoint_payload_without_lattice_replay": 8,
+          "replayable_dependency_endpoint": 3,
+          "retained_rank_threshold_replay": 6,
+          "unsupported_lattice_factor_claim": 3
+        },
+        "expected_row_count": 61,
+        "permission_by_p124_verdict": {
+          "aggregate_only_no_endpoint": "factor_certificate_denied",
+          "endpoint_payload_without_lattice_replay": "endpoint_without_replay_denied",
+          "replayable_dependency_endpoint": "replayable_endpoint_allowed",
+          "retained_rank_threshold_replay": "replay_only_denied",
+          "unsupported_lattice_factor_claim": "unsupported_claim_denied"
+        },
+        "permission_vocabulary": [
+          "endpoint_without_replay_denied",
+          "factor_certificate_denied",
+          "replay_only_denied",
+          "replayable_endpoint_allowed",
+          "unsupported_claim_denied"
+        ]
+      },
+      "permission_counts": {
+        "endpoint_without_replay_denied": 8,
+        "factor_certificate_denied": 41,
+        "replay_only_denied": 6,
+        "replayable_endpoint_allowed": 3,
+        "unsupported_claim_denied": 3
+      },
+      "problem_id": "problem_142",
+      "verdict_counts": {
+        "aggregate_only_no_endpoint": 41,
+        "endpoint_payload_without_lattice_replay": 8,
+        "replayable_dependency_endpoint": 3,
+        "retained_rank_threshold_replay": 6,
+        "unsupported_lattice_factor_claim": 3
+      },
+      "work_order_id": "P142-W01-replay-field-obligation-lean-gate"
+    }
+  ],
+  "created_at": "2026-05-23T00:09:26Z",
+  "problem": "problem_142"
+}

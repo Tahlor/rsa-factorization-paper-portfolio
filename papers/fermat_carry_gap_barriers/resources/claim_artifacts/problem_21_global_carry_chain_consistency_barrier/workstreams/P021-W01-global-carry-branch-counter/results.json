@@ -1,0 +1,2673 @@
+{
+  "method": "labeled schoolbook carry-prefix branch counter using public N and balanced bit-length bounds",
+  "parameters": {
+    "bits": [
+      24,
+      32,
+      40,
+      48
+    ],
+    "max_accepted_transitions": 5000000,
+    "max_live_states": 250000,
+    "samples_per_size": 2
+  },
+  "rows": [
+    {
+      "N": 9271567,
+      "all_inferred_singletons_agree_with_true_factor": true,
+      "branch_count": 2989,
+      "branch_count_kind": "exact_accepted_transition_count",
+      "candidate_transition_count": 6057,
+      "checked_singletons": 12,
+      "columns_processed": 24,
+      "completed_all_columns": true,
+      "contradiction_count": 3068,
+      "cutoff_reason": null,
+      "exact_solution_pairs_match_generated_factors_when_complete": true,
+      "factor_bit_length_bounds": {
+        "p_bits": 12,
+        "q_bits": 12
+      },
+      "forced_bit_count_all": 12,
+      "forced_bit_count_nonpublic": 8,
+      "forced_bit_domains": {
+        "p": [
+          [
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            1
+          ],
+          [
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1
+          ]
+        ],
+        "q": [
+          [
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            1
+          ],
+          [
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1
+          ]
+        ]
+      },
+      "forced_bit_fraction_all": 0.5,
+      "forced_bit_fraction_nonpublic": 0.4,
+      "forced_positions": [
+        "p0=1",
+        "p4=0",
+        "p5=1",
+        "p6=1",
+        "p7=1",
+        "p11=1",
+        "q0=1",
+        "q4=0",
+        "q5=1",
+        "q6=1",
+        "q7=1",
+        "q11=1"
+      ],
+      "leaf_or_live_state_count": 2,
+      "live_states_by_column": [
+        {
+          "accepted_transitions_cumulative": 1,
+          "column": 0,
+          "contradictions_cumulative": 0,
+          "live_states_after_column": 1
+        },
+        {
+          "accepted_transitions_cumulative": 3,
+          "column": 1,
+          "contradictions_cumulative": 2,
+          "live_states_after_column": 2
+        },
+        {
+          "accepted_transitions_cumulative": 7,
+          "column": 2,
+          "contradictions_cumulative": 6,
+          "live_states_after_column": 4
+        },
+        {
+          "accepted_transitions_cumulative": 15,
+          "column": 3,
+          "contradictions_cumulative": 14,
+          "live_states_after_column": 8
+        },
+        {
+          "accepted_transitions_cumulative": 31,
+          "column": 4,
+          "contradictions_cumulative": 30,
+          "live_states_after_column": 16
+        },
+        {
+          "accepted_transitions_cumulative": 63,
+          "column": 5,
+          "contradictions_cumulative": 62,
+          "live_states_after_column": 32
+        },
+        {
+          "accepted_transitions_cumulative": 127,
+          "column": 6,
+          "contradictions_cumulative": 126,
+          "live_states_after_column": 64
+        },
+        {
+          "accepted_transitions_cumulative": 255,
+          "column": 7,
+          "contradictions_cumulative": 254,
+          "live_states_after_column": 128
+        },
+        {
+          "accepted_transitions_cumulative": 511,
+          "column": 8,
+          "contradictions_cumulative": 510,
+          "live_states_after_column": 256
+        },
+        {
+          "accepted_transitions_cumulative": 1023,
+          "column": 9,
+          "contradictions_cumulative": 1022,
+          "live_states_after_column": 512
+        },
+        {
+          "accepted_transitions_cumulative": 2047,
+          "column": 10,
+          "contradictions_cumulative": 2046,
+          "live_states_after_column": 1024
+        },
+        {
+          "accepted_transitions_cumulative": 2549,
+          "column": 11,
+          "contradictions_cumulative": 2568,
+          "live_states_after_column": 502
+        },
+        {
+          "accepted_transitions_cumulative": 2781,
+          "column": 12,
+          "contradictions_cumulative": 2838,
+          "live_states_after_column": 232
+        },
+        {
+          "accepted_transitions_cumulative": 2889,
+          "column": 13,
+          "contradictions_cumulative": 2962,
+          "live_states_after_column": 108
+        },
+        {
+          "accepted_transitions_cumulative": 2941,
+          "column": 14,
+          "contradictions_cumulative": 3018,
+          "live_states_after_column": 52
+        },
+        {
+          "accepted_transitions_cumulative": 2961,
+          "column": 15,
+          "contradictions_cumulative": 3050,
+          "live_states_after_column": 20
+        },
+        {
+          "accepted_transitions_cumulative": 2969,
+          "column": 16,
+          "contradictions_cumulative": 3062,
+          "live_states_after_column": 8
+        },
+        {
+          "accepted_transitions_cumulative": 2973,
+          "column": 17,
+          "contradictions_cumulative": 3066,
+          "live_states_after_column": 4
+        },
+        {
+          "accepted_transitions_cumulative": 2977,
+          "column": 18,
+          "contradictions_cumulative": 3066,
+          "live_states_after_column": 4
+        },
+        {
+          "accepted_transitions_cumulative": 2981,
+          "column": 19,
+          "contradictions_cumulative": 3066,
+          "live_states_after_column": 4
+        },
+        {
+          "accepted_transitions_cumulative": 2983,
+          "column": 20,
+          "contradictions_cumulative": 3068,
+          "live_states_after_column": 2
+        },
+        {
+          "accepted_transitions_cumulative": 2985,
+          "column": 21,
+          "contradictions_cumulative": 3068,
+          "live_states_after_column": 2
+        },
+        {
+          "accepted_transitions_cumulative": 2987,
+          "column": 22,
+          "contradictions_cumulative": 3068,
+          "live_states_after_column": 2
+        },
+        {
+          "accepted_transitions_cumulative": 2989,
+          "column": 23,
+          "contradictions_cumulative": 3068,
+          "live_states_after_column": 2
+        }
+      ],
+      "naive_balanced_split_labeled_assignments": 1048576,
+      "public_constraints": {
+        "balanced_equal_bit_lengths": true,
+        "odd_factors": true,
+        "top_bits_set": true
+      },
+      "runtime_seconds": 0.016393502010032535,
+      "sample_id": "bits24_sample0",
+      "seed": 21002400,
+      "singleton_mismatches": [],
+      "total_bits": 24,
+      "width1_baseline": {
+        "width1_bound_only_labeled_assignments": 1048576,
+        "width1_column1_options": 2
+      }
+    },
+    {
+      "N": 10932347,
+      "all_inferred_singletons_agree_with_true_factor": true,
+      "branch_count": 3171,
+      "branch_count_kind": "exact_accepted_transition_count",
+      "candidate_transition_count": 6239,
+      "checked_singletons": 12,
+      "columns_processed": 24,
+      "completed_all_columns": true,
+      "contradiction_count": 3068,
+      "cutoff_reason": null,
+      "exact_solution_pairs_match_generated_factors_when_complete": true,
+      "factor_bit_length_bounds": {
+        "p_bits": 12,
+        "q_bits": 12
+      },
+      "forced_bit_count_all": 12,
+      "forced_bit_count_nonpublic": 8,
+      "forced_bit_domains": {
+        "p": [
+          [
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1
+          ]
+        ],
+        "q": [
+          [
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1
+          ]
+        ]
+      },
+      "forced_bit_fraction_all": 0.5,
+      "forced_bit_fraction_nonpublic": 0.4,
+      "forced_positions": [
+        "p0=1",
+        "p2=1",
+        "p4=0",
+        "p6=1",
+        "p9=1",
+        "p11=1",
+        "q0=1",
+        "q2=1",
+        "q4=0",
+        "q6=1",
+        "q9=1",
+        "q11=1"
+      ],
+      "leaf_or_live_state_count": 2,
+      "live_states_by_column": [
+        {
+          "accepted_transitions_cumulative": 1,
+          "column": 0,
+          "contradictions_cumulative": 0,
+          "live_states_after_column": 1
+        },
+        {
+          "accepted_transitions_cumulative": 3,
+          "column": 1,
+          "contradictions_cumulative": 2,
+          "live_states_after_column": 2
+        },
+        {
+          "accepted_transitions_cumulative": 7,
+          "column": 2,
+          "contradictions_cumulative": 6,
+          "live_states_after_column": 4
+        },
+        {
+          "accepted_transitions_cumulative": 15,
+          "column": 3,
+          "contradictions_cumulative": 14,
+          "live_states_after_column": 8
+        },
+        {
+          "accepted_transitions_cumulative": 31,
+          "column": 4,
+          "contradictions_cumulative": 30,
+          "live_states_after_column": 16
+        },
+        {
+          "accepted_transitions_cumulative": 63,
+          "column": 5,
+          "contradictions_cumulative": 62,
+          "live_states_after_column": 32
+        },
+        {
+          "accepted_transitions_cumulative": 127,
+          "column": 6,
+          "contradictions_cumulative": 126,
+          "live_states_after_column": 64
+        },
+        {
+          "accepted_transitions_cumulative": 255,
+          "column": 7,
+          "contradictions_cumulative": 254,
+          "live_states_after_column": 128
+        },
+        {
+          "accepted_transitions_cumulative": 511,
+          "column": 8,
+          "contradictions_cumulative": 510,
+          "live_states_after_column": 256
+        },
+        {
+          "accepted_transitions_cumulative": 1023,
+          "column": 9,
+          "contradictions_cumulative": 1022,
+          "live_states_after_column": 512
+        },
+        {
+          "accepted_transitions_cumulative": 2047,
+          "column": 10,
+          "contradictions_cumulative": 2046,
+          "live_states_after_column": 1024
+        },
+        {
+          "accepted_transitions_cumulative": 2595,
+          "column": 11,
+          "contradictions_cumulative": 2522,
+          "live_states_after_column": 548
+        },
+        {
+          "accepted_transitions_cumulative": 2871,
+          "column": 12,
+          "contradictions_cumulative": 2794,
+          "live_states_after_column": 276
+        },
+        {
+          "accepted_transitions_cumulative": 3009,
+          "column": 13,
+          "contradictions_cumulative": 2932,
+          "live_states_after_column": 138
+        },
+        {
+          "accepted_transitions_cumulative": 3077,
+          "column": 14,
+          "contradictions_cumulative": 3002,
+          "live_states_after_column": 68
+        },
+        {
+          "accepted_transitions_cumulative": 3113,
+          "column": 15,
+          "contradictions_cumulative": 3034,
+          "live_states_after_column": 36
+        },
+        {
+          "accepted_transitions_cumulative": 3133,
+          "column": 16,
+          "contradictions_cumulative": 3050,
+          "live_states_after_column": 20
+        },
+        {
+          "accepted_transitions_cumulative": 3147,
+          "column": 17,
+          "contradictions_cumulative": 3056,
+          "live_states_after_column": 14
+        },
+        {
+          "accepted_transitions_cumulative": 3153,
+          "column": 18,
+          "contradictions_cumulative": 3064,
+          "live_states_after_column": 6
+        },
+        {
+          "accepted_transitions_cumulative": 3159,
+          "column": 19,
+          "contradictions_cumulative": 3064,
+          "live_states_after_column": 6
+        },
+        {
+          "accepted_transitions_cumulative": 3165,
+          "column": 20,
+          "contradictions_cumulative": 3064,
+          "live_states_after_column": 6
+        },
+        {
+          "accepted_transitions_cumulative": 3167,
+          "column": 21,
+          "contradictions_cumulative": 3068,
+          "live_states_after_column": 2
+        },
+        {
+          "accepted_transitions_cumulative": 3169,
+          "column": 22,
+          "contradictions_cumulative": 3068,
+          "live_states_after_column": 2
+        },
+        {
+          "accepted_transitions_cumulative": 3171,
+          "column": 23,
+          "contradictions_cumulative": 3068,
+          "live_states_after_column": 2
+        }
+      ],
+      "naive_balanced_split_labeled_assignments": 1048576,
+      "public_constraints": {
+        "balanced_equal_bit_lengths": true,
+        "odd_factors": true,
+        "top_bits_set": true
+      },
+      "runtime_seconds": 0.015283497050404549,
+      "sample_id": "bits24_sample1",
+      "seed": 21002401,
+      "singleton_mismatches": [],
+      "total_bits": 24,
+      "width1_baseline": {
+        "width1_bound_only_labeled_assignments": 1048576,
+        "width1_column1_options": 2
+      }
+    },
+    {
+      "N": 2674692557,
+      "all_inferred_singletons_agree_with_true_factor": true,
+      "branch_count": 49455,
+      "branch_count_kind": "exact_accepted_transition_count",
+      "candidate_transition_count": 98603,
+      "checked_singletons": 18,
+      "columns_processed": 32,
+      "completed_all_columns": true,
+      "contradiction_count": 49148,
+      "cutoff_reason": null,
+      "exact_solution_pairs_match_generated_factors_when_complete": true,
+      "factor_bit_length_bounds": {
+        "p_bits": 16,
+        "q_bits": 16
+      },
+      "forced_bit_count_all": 18,
+      "forced_bit_count_nonpublic": 14,
+      "forced_bit_domains": {
+        "p": [
+          [
+            1
+          ],
+          [
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1
+          ],
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1
+          ]
+        ],
+        "q": [
+          [
+            1
+          ],
+          [
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1
+          ],
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1
+          ]
+        ]
+      },
+      "forced_bit_fraction_all": 0.5625,
+      "forced_bit_fraction_nonpublic": 0.5,
+      "forced_positions": [
+        "p0=1",
+        "p1=0",
+        "p4=0",
+        "p6=0",
+        "p8=1",
+        "p11=1",
+        "p12=0",
+        "p13=1",
+        "p15=1",
+        "q0=1",
+        "q1=0",
+        "q4=0",
+        "q6=0",
+        "q8=1",
+        "q11=1",
+        "q12=0",
+        "q13=1",
+        "q15=1"
+      ],
+      "leaf_or_live_state_count": 2,
+      "live_states_by_column": [
+        {
+          "accepted_transitions_cumulative": 1,
+          "column": 0,
+          "contradictions_cumulative": 0,
+          "live_states_after_column": 1
+        },
+        {
+          "accepted_transitions_cumulative": 3,
+          "column": 1,
+          "contradictions_cumulative": 2,
+          "live_states_after_column": 2
+        },
+        {
+          "accepted_transitions_cumulative": 7,
+          "column": 2,
+          "contradictions_cumulative": 6,
+          "live_states_after_column": 4
+        },
+        {
+          "accepted_transitions_cumulative": 15,
+          "column": 3,
+          "contradictions_cumulative": 14,
+          "live_states_after_column": 8
+        },
+        {
+          "accepted_transitions_cumulative": 31,
+          "column": 4,
+          "contradictions_cumulative": 30,
+          "live_states_after_column": 16
+        },
+        {
+          "accepted_transitions_cumulative": 63,
+          "column": 5,
+          "contradictions_cumulative": 62,
+          "live_states_after_column": 32
+        },
+        {
+          "accepted_transitions_cumulative": 127,
+          "column": 6,
+          "contradictions_cumulative": 126,
+          "live_states_after_column": 64
+        },
+        {
+          "accepted_transitions_cumulative": 255,
+          "column": 7,
+          "contradictions_cumulative": 254,
+          "live_states_after_column": 128
+        },
+        {
+          "accepted_transitions_cumulative": 511,
+          "column": 8,
+          "contradictions_cumulative": 510,
+          "live_states_after_column": 256
+        },
+        {
+          "accepted_transitions_cumulative": 1023,
+          "column": 9,
+          "contradictions_cumulative": 1022,
+          "live_states_after_column": 512
+        },
+        {
+          "accepted_transitions_cumulative": 2047,
+          "column": 10,
+          "contradictions_cumulative": 2046,
+          "live_states_after_column": 1024
+        },
+        {
+          "accepted_transitions_cumulative": 4095,
+          "column": 11,
+          "contradictions_cumulative": 4094,
+          "live_states_after_column": 2048
+        },
+        {
+          "accepted_transitions_cumulative": 8191,
+          "column": 12,
+          "contradictions_cumulative": 8190,
+          "live_states_after_column": 4096
+        },
+        {
+          "accepted_transitions_cumulative": 16383,
+          "column": 13,
+          "contradictions_cumulative": 16382,
+          "live_states_after_column": 8192
+        },
+        {
+          "accepted_transitions_cumulative": 32767,
+          "column": 14,
+          "contradictions_cumulative": 32766,
+          "live_states_after_column": 16384
+        },
+        {
+          "accepted_transitions_cumulative": 41047,
+          "column": 15,
+          "contradictions_cumulative": 40870,
+          "live_states_after_column": 8280
+        },
+        {
+          "accepted_transitions_cumulative": 45187,
+          "column": 16,
+          "contradictions_cumulative": 45010,
+          "live_states_after_column": 4140
+        },
+        {
+          "accepted_transitions_cumulative": 47293,
+          "column": 17,
+          "contradictions_cumulative": 47044,
+          "live_states_after_column": 2106
+        },
+        {
+          "accepted_transitions_cumulative": 48371,
+          "column": 18,
+          "contradictions_cumulative": 48072,
+          "live_states_after_column": 1078
+        },
+        {
+          "accepted_transitions_cumulative": 48917,
+          "column": 19,
+          "contradictions_cumulative": 48604,
+          "live_states_after_column": 546
+        },
+        {
+          "accepted_transitions_cumulative": 49173,
+          "column": 20,
+          "contradictions_cumulative": 48894,
+          "live_states_after_column": 256
+        },
+        {
+          "accepted_transitions_cumulative": 49301,
+          "column": 21,
+          "contradictions_cumulative": 49022,
+          "live_states_after_column": 128
+        },
+        {
+          "accepted_transitions_cumulative": 49373,
+          "column": 22,
+          "contradictions_cumulative": 49078,
+          "live_states_after_column": 72
+        },
+        {
+          "accepted_transitions_cumulative": 49413,
+          "column": 23,
+          "contradictions_cumulative": 49110,
+          "live_states_after_column": 40
+        },
+        {
+          "accepted_transitions_cumulative": 49431,
+          "column": 24,
+          "contradictions_cumulative": 49132,
+          "live_states_after_column": 18
+        },
+        {
+          "accepted_transitions_cumulative": 49437,
+          "column": 25,
+          "contradictions_cumulative": 49144,
+          "live_states_after_column": 6
+        },
+        {
+          "accepted_transitions_cumulative": 49441,
+          "column": 26,
+          "contradictions_cumulative": 49146,
+          "live_states_after_column": 4
+        },
+        {
+          "accepted_transitions_cumulative": 49445,
+          "column": 27,
+          "contradictions_cumulative": 49146,
+          "live_states_after_column": 4
+        },
+        {
+          "accepted_transitions_cumulative": 49449,
+          "column": 28,
+          "contradictions_cumulative": 49146,
+          "live_states_after_column": 4
+        },
+        {
+          "accepted_transitions_cumulative": 49451,
+          "column": 29,
+          "contradictions_cumulative": 49148,
+          "live_states_after_column": 2
+        },
+        {
+          "accepted_transitions_cumulative": 49453,
+          "column": 30,
+          "contradictions_cumulative": 49148,
+          "live_states_after_column": 2
+        },
+        {
+          "accepted_transitions_cumulative": 49455,
+          "column": 31,
+          "contradictions_cumulative": 49148,
+          "live_states_after_column": 2
+        }
+      ],
+      "naive_balanced_split_labeled_assignments": 268435456,
+      "public_constraints": {
+        "balanced_equal_bit_lengths": true,
+        "odd_factors": true,
+        "top_bits_set": true
+      },
+      "runtime_seconds": 0.31597553798928857,
+      "sample_id": "bits32_sample0",
+      "seed": 21003200,
+      "singleton_mismatches": [],
+      "total_bits": 32,
+      "width1_baseline": {
+        "width1_bound_only_labeled_assignments": 268435456,
+        "width1_column1_options": 2
+      }
+    },
+    {
+      "N": 2856312821,
+      "all_inferred_singletons_agree_with_true_factor": true,
+      "branch_count": 49193,
+      "branch_count_kind": "exact_accepted_transition_count",
+      "candidate_transition_count": 98341,
+      "checked_singletons": 22,
+      "columns_processed": 32,
+      "completed_all_columns": true,
+      "contradiction_count": 49148,
+      "cutoff_reason": null,
+      "exact_solution_pairs_match_generated_factors_when_complete": true,
+      "factor_bit_length_bounds": {
+        "p_bits": 16,
+        "q_bits": 16
+      },
+      "forced_bit_count_all": 22,
+      "forced_bit_count_nonpublic": 18,
+      "forced_bit_domains": {
+        "p": [
+          [
+            1
+          ],
+          [
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1
+          ],
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1
+          ]
+        ],
+        "q": [
+          [
+            1
+          ],
+          [
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1
+          ],
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1
+          ]
+        ]
+      },
+      "forced_bit_fraction_all": 0.6875,
+      "forced_bit_fraction_nonpublic": 0.6428571428571429,
+      "forced_positions": [
+        "p0=1",
+        "p1=0",
+        "p3=1",
+        "p4=0",
+        "p5=1",
+        "p8=0",
+        "p9=0",
+        "p10=1",
+        "p11=1",
+        "p13=1",
+        "p15=1",
+        "q0=1",
+        "q1=0",
+        "q3=1",
+        "q4=0",
+        "q5=1",
+        "q8=0",
+        "q9=0",
+        "q10=1",
+        "q11=1",
+        "q13=1",
+        "q15=1"
+      ],
+      "leaf_or_live_state_count": 2,
+      "live_states_by_column": [
+        {
+          "accepted_transitions_cumulative": 1,
+          "column": 0,
+          "contradictions_cumulative": 0,
+          "live_states_after_column": 1
+        },
+        {
+          "accepted_transitions_cumulative": 3,
+          "column": 1,
+          "contradictions_cumulative": 2,
+          "live_states_after_column": 2
+        },
+        {
+          "accepted_transitions_cumulative": 7,
+          "column": 2,
+          "contradictions_cumulative": 6,
+          "live_states_after_column": 4
+        },
+        {
+          "accepted_transitions_cumulative": 15,
+          "column": 3,
+          "contradictions_cumulative": 14,
+          "live_states_after_column": 8
+        },
+        {
+          "accepted_transitions_cumulative": 31,
+          "column": 4,
+          "contradictions_cumulative": 30,
+          "live_states_after_column": 16
+        },
+        {
+          "accepted_transitions_cumulative": 63,
+          "column": 5,
+          "contradictions_cumulative": 62,
+          "live_states_after_column": 32
+        },
+        {
+          "accepted_transitions_cumulative": 127,
+          "column": 6,
+          "contradictions_cumulative": 126,
+          "live_states_after_column": 64
+        },
+        {
+          "accepted_transitions_cumulative": 255,
+          "column": 7,
+          "contradictions_cumulative": 254,
+          "live_states_after_column": 128
+        },
+        {
+          "accepted_transitions_cumulative": 511,
+          "column": 8,
+          "contradictions_cumulative": 510,
+          "live_states_after_column": 256
+        },
+        {
+          "accepted_transitions_cumulative": 1023,
+          "column": 9,
+          "contradictions_cumulative": 1022,
+          "live_states_after_column": 512
+        },
+        {
+          "accepted_transitions_cumulative": 2047,
+          "column": 10,
+          "contradictions_cumulative": 2046,
+          "live_states_after_column": 1024
+        },
+        {
+          "accepted_transitions_cumulative": 4095,
+          "column": 11,
+          "contradictions_cumulative": 4094,
+          "live_states_after_column": 2048
+        },
+        {
+          "accepted_transitions_cumulative": 8191,
+          "column": 12,
+          "contradictions_cumulative": 8190,
+          "live_states_after_column": 4096
+        },
+        {
+          "accepted_transitions_cumulative": 16383,
+          "column": 13,
+          "contradictions_cumulative": 16382,
+          "live_states_after_column": 8192
+        },
+        {
+          "accepted_transitions_cumulative": 32767,
+          "column": 14,
+          "contradictions_cumulative": 32766,
+          "live_states_after_column": 16384
+        },
+        {
+          "accepted_transitions_cumulative": 40963,
+          "column": 15,
+          "contradictions_cumulative": 40954,
+          "live_states_after_column": 8196
+        },
+        {
+          "accepted_transitions_cumulative": 45061,
+          "column": 16,
+          "contradictions_cumulative": 45052,
+          "live_states_after_column": 4098
+        },
+        {
+          "accepted_transitions_cumulative": 47161,
+          "column": 17,
+          "contradictions_cumulative": 47050,
+          "live_states_after_column": 2100
+        },
+        {
+          "accepted_transitions_cumulative": 48175,
+          "column": 18,
+          "contradictions_cumulative": 48136,
+          "live_states_after_column": 1014
+        },
+        {
+          "accepted_transitions_cumulative": 48661,
+          "column": 19,
+          "contradictions_cumulative": 48664,
+          "live_states_after_column": 486
+        },
+        {
+          "accepted_transitions_cumulative": 48917,
+          "column": 20,
+          "contradictions_cumulative": 48894,
+          "live_states_after_column": 256
+        },
+        {
+          "accepted_transitions_cumulative": 49037,
+          "column": 21,
+          "contradictions_cumulative": 49030,
+          "live_states_after_column": 120
+        },
+        {
+          "accepted_transitions_cumulative": 49103,
+          "column": 22,
+          "contradictions_cumulative": 49084,
+          "live_states_after_column": 66
+        },
+        {
+          "accepted_transitions_cumulative": 49131,
+          "column": 23,
+          "contradictions_cumulative": 49122,
+          "live_states_after_column": 28
+        },
+        {
+          "accepted_transitions_cumulative": 49149,
+          "column": 24,
+          "contradictions_cumulative": 49132,
+          "live_states_after_column": 18
+        },
+        {
+          "accepted_transitions_cumulative": 49163,
+          "column": 25,
+          "contradictions_cumulative": 49136,
+          "live_states_after_column": 14
+        },
+        {
+          "accepted_transitions_cumulative": 49175,
+          "column": 26,
+          "contradictions_cumulative": 49138,
+          "live_states_after_column": 12
+        },
+        {
+          "accepted_transitions_cumulative": 49181,
+          "column": 27,
+          "contradictions_cumulative": 49144,
+          "live_states_after_column": 6
+        },
+        {
+          "accepted_transitions_cumulative": 49185,
+          "column": 28,
+          "contradictions_cumulative": 49146,
+          "live_states_after_column": 4
+        },
+        {
+          "accepted_transitions_cumulative": 49189,
+          "column": 29,
+          "contradictions_cumulative": 49146,
+          "live_states_after_column": 4
+        },
+        {
+          "accepted_transitions_cumulative": 49191,
+          "column": 30,
+          "contradictions_cumulative": 49148,
+          "live_states_after_column": 2
+        },
+        {
+          "accepted_transitions_cumulative": 49193,
+          "column": 31,
+          "contradictions_cumulative": 49148,
+          "live_states_after_column": 2
+        }
+      ],
+      "naive_balanced_split_labeled_assignments": 268435456,
+      "public_constraints": {
+        "balanced_equal_bit_lengths": true,
+        "odd_factors": true,
+        "top_bits_set": true
+      },
+      "runtime_seconds": 0.3157245769398287,
+      "sample_id": "bits32_sample1",
+      "seed": 21003201,
+      "singleton_mismatches": [],
+      "total_bits": 32,
+      "width1_baseline": {
+        "width1_bound_only_labeled_assignments": 268435456,
+        "width1_column1_options": 2
+      }
+    },
+    {
+      "N": 1048686537781,
+      "all_inferred_singletons_agree_with_true_factor": true,
+      "branch_count": 524287,
+      "branch_count_kind": "accepted_transition_lower_bound_at_cutoff",
+      "candidate_transition_count": 1048573,
+      "checked_singletons": 4,
+      "columns_processed": 19,
+      "completed_all_columns": false,
+      "contradiction_count": 524286,
+      "cutoff_reason": "live_state_cutoff>250000",
+      "exact_solution_pairs_match_generated_factors_when_complete": null,
+      "factor_bit_length_bounds": {
+        "p_bits": 20,
+        "q_bits": 20
+      },
+      "forced_bit_count_all": 4,
+      "forced_bit_count_nonpublic": 0,
+      "forced_bit_domains": {
+        "p": [
+          [
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1
+          ]
+        ],
+        "q": [
+          [
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1
+          ]
+        ]
+      },
+      "forced_bit_fraction_all": 0.1,
+      "forced_bit_fraction_nonpublic": 0.0,
+      "forced_positions": [
+        "p0=1",
+        "p19=1",
+        "q0=1",
+        "q19=1"
+      ],
+      "leaf_or_live_state_count": 262144,
+      "live_states_by_column": [
+        {
+          "accepted_transitions_cumulative": 1,
+          "column": 0,
+          "contradictions_cumulative": 0,
+          "live_states_after_column": 1
+        },
+        {
+          "accepted_transitions_cumulative": 3,
+          "column": 1,
+          "contradictions_cumulative": 2,
+          "live_states_after_column": 2
+        },
+        {
+          "accepted_transitions_cumulative": 7,
+          "column": 2,
+          "contradictions_cumulative": 6,
+          "live_states_after_column": 4
+        },
+        {
+          "accepted_transitions_cumulative": 15,
+          "column": 3,
+          "contradictions_cumulative": 14,
+          "live_states_after_column": 8
+        },
+        {
+          "accepted_transitions_cumulative": 31,
+          "column": 4,
+          "contradictions_cumulative": 30,
+          "live_states_after_column": 16
+        },
+        {
+          "accepted_transitions_cumulative": 63,
+          "column": 5,
+          "contradictions_cumulative": 62,
+          "live_states_after_column": 32
+        },
+        {
+          "accepted_transitions_cumulative": 127,
+          "column": 6,
+          "contradictions_cumulative": 126,
+          "live_states_after_column": 64
+        },
+        {
+          "accepted_transitions_cumulative": 255,
+          "column": 7,
+          "contradictions_cumulative": 254,
+          "live_states_after_column": 128
+        },
+        {
+          "accepted_transitions_cumulative": 511,
+          "column": 8,
+          "contradictions_cumulative": 510,
+          "live_states_after_column": 256
+        },
+        {
+          "accepted_transitions_cumulative": 1023,
+          "column": 9,
+          "contradictions_cumulative": 1022,
+          "live_states_after_column": 512
+        },
+        {
+          "accepted_transitions_cumulative": 2047,
+          "column": 10,
+          "contradictions_cumulative": 2046,
+          "live_states_after_column": 1024
+        },
+        {
+          "accepted_transitions_cumulative": 4095,
+          "column": 11,
+          "contradictions_cumulative": 4094,
+          "live_states_after_column": 2048
+        },
+        {
+          "accepted_transitions_cumulative": 8191,
+          "column": 12,
+          "contradictions_cumulative": 8190,
+          "live_states_after_column": 4096
+        },
+        {
+          "accepted_transitions_cumulative": 16383,
+          "column": 13,
+          "contradictions_cumulative": 16382,
+          "live_states_after_column": 8192
+        },
+        {
+          "accepted_transitions_cumulative": 32767,
+          "column": 14,
+          "contradictions_cumulative": 32766,
+          "live_states_after_column": 16384
+        },
+        {
+          "accepted_transitions_cumulative": 65535,
+          "column": 15,
+          "contradictions_cumulative": 65534,
+          "live_states_after_column": 32768
+        },
+        {
+          "accepted_transitions_cumulative": 131071,
+          "column": 16,
+          "contradictions_cumulative": 131070,
+          "live_states_after_column": 65536
+        },
+        {
+          "accepted_transitions_cumulative": 262143,
+          "column": 17,
+          "contradictions_cumulative": 262142,
+          "live_states_after_column": 131072
+        },
+        {
+          "accepted_transitions_cumulative": 524287,
+          "column": 18,
+          "contradictions_cumulative": 524286,
+          "live_states_after_column": 262144
+        }
+      ],
+      "naive_balanced_split_labeled_assignments": 68719476736,
+      "public_constraints": {
+        "balanced_equal_bit_lengths": true,
+        "odd_factors": true,
+        "top_bits_set": true
+      },
+      "runtime_seconds": 4.019634950091131,
+      "sample_id": "bits40_sample0",
+      "seed": 21004000,
+      "singleton_mismatches": [],
+      "total_bits": 40,
+      "width1_baseline": {
+        "width1_bound_only_labeled_assignments": 68719476736,
+        "width1_column1_options": 2
+      }
+    },
+    {
+      "N": 809581613213,
+      "all_inferred_singletons_agree_with_true_factor": true,
+      "branch_count": 524287,
+      "branch_count_kind": "accepted_transition_lower_bound_at_cutoff",
+      "candidate_transition_count": 1048573,
+      "checked_singletons": 4,
+      "columns_processed": 19,
+      "completed_all_columns": false,
+      "contradiction_count": 524286,
+      "cutoff_reason": "live_state_cutoff>250000",
+      "exact_solution_pairs_match_generated_factors_when_complete": null,
+      "factor_bit_length_bounds": {
+        "p_bits": 20,
+        "q_bits": 20
+      },
+      "forced_bit_count_all": 4,
+      "forced_bit_count_nonpublic": 0,
+      "forced_bit_domains": {
+        "p": [
+          [
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1
+          ]
+        ],
+        "q": [
+          [
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1
+          ]
+        ]
+      },
+      "forced_bit_fraction_all": 0.1,
+      "forced_bit_fraction_nonpublic": 0.0,
+      "forced_positions": [
+        "p0=1",
+        "p19=1",
+        "q0=1",
+        "q19=1"
+      ],
+      "leaf_or_live_state_count": 262144,
+      "live_states_by_column": [
+        {
+          "accepted_transitions_cumulative": 1,
+          "column": 0,
+          "contradictions_cumulative": 0,
+          "live_states_after_column": 1
+        },
+        {
+          "accepted_transitions_cumulative": 3,
+          "column": 1,
+          "contradictions_cumulative": 2,
+          "live_states_after_column": 2
+        },
+        {
+          "accepted_transitions_cumulative": 7,
+          "column": 2,
+          "contradictions_cumulative": 6,
+          "live_states_after_column": 4
+        },
+        {
+          "accepted_transitions_cumulative": 15,
+          "column": 3,
+          "contradictions_cumulative": 14,
+          "live_states_after_column": 8
+        },
+        {
+          "accepted_transitions_cumulative": 31,
+          "column": 4,
+          "contradictions_cumulative": 30,
+          "live_states_after_column": 16
+        },
+        {
+          "accepted_transitions_cumulative": 63,
+          "column": 5,
+          "contradictions_cumulative": 62,
+          "live_states_after_column": 32
+        },
+        {
+          "accepted_transitions_cumulative": 127,
+          "column": 6,
+          "contradictions_cumulative": 126,
+          "live_states_after_column": 64
+        },
+        {
+          "accepted_transitions_cumulative": 255,
+          "column": 7,
+          "contradictions_cumulative": 254,
+          "live_states_after_column": 128
+        },
+        {
+          "accepted_transitions_cumulative": 511,
+          "column": 8,
+          "contradictions_cumulative": 510,
+          "live_states_after_column": 256
+        },
+        {
+          "accepted_transitions_cumulative": 1023,
+          "column": 9,
+          "contradictions_cumulative": 1022,
+          "live_states_after_column": 512
+        },
+        {
+          "accepted_transitions_cumulative": 2047,
+          "column": 10,
+          "contradictions_cumulative": 2046,
+          "live_states_after_column": 1024
+        },
+        {
+          "accepted_transitions_cumulative": 4095,
+          "column": 11,
+          "contradictions_cumulative": 4094,
+          "live_states_after_column": 2048
+        },
+        {
+          "accepted_transitions_cumulative": 8191,
+          "column": 12,
+          "contradictions_cumulative": 8190,
+          "live_states_after_column": 4096
+        },
+        {
+          "accepted_transitions_cumulative": 16383,
+          "column": 13,
+          "contradictions_cumulative": 16382,
+          "live_states_after_column": 8192
+        },
+        {
+          "accepted_transitions_cumulative": 32767,
+          "column": 14,
+          "contradictions_cumulative": 32766,
+          "live_states_after_column": 16384
+        },
+        {
+          "accepted_transitions_cumulative": 65535,
+          "column": 15,
+          "contradictions_cumulative": 65534,
+          "live_states_after_column": 32768
+        },
+        {
+          "accepted_transitions_cumulative": 131071,
+          "column": 16,
+          "contradictions_cumulative": 131070,
+          "live_states_after_column": 65536
+        },
+        {
+          "accepted_transitions_cumulative": 262143,
+          "column": 17,
+          "contradictions_cumulative": 262142,
+          "live_states_after_column": 131072
+        },
+        {
+          "accepted_transitions_cumulative": 524287,
+          "column": 18,
+          "contradictions_cumulative": 524286,
+          "live_states_after_column": 262144
+        }
+      ],
+      "naive_balanced_split_labeled_assignments": 68719476736,
+      "public_constraints": {
+        "balanced_equal_bit_lengths": true,
+        "odd_factors": true,
+        "top_bits_set": true
+      },
+      "runtime_seconds": 3.9757193479454145,
+      "sample_id": "bits40_sample1",
+      "seed": 21004001,
+      "singleton_mismatches": [],
+      "total_bits": 40,
+      "width1_baseline": {
+        "width1_bound_only_labeled_assignments": 68719476736,
+        "width1_column1_options": 2
+      }
+    },
+    {
+      "N": 201414980158433,
+      "all_inferred_singletons_agree_with_true_factor": true,
+      "branch_count": 524287,
+      "branch_count_kind": "accepted_transition_lower_bound_at_cutoff",
+      "candidate_transition_count": 1048573,
+      "checked_singletons": 4,
+      "columns_processed": 19,
+      "completed_all_columns": false,
+      "contradiction_count": 524286,
+      "cutoff_reason": "live_state_cutoff>250000",
+      "exact_solution_pairs_match_generated_factors_when_complete": null,
+      "factor_bit_length_bounds": {
+        "p_bits": 24,
+        "q_bits": 24
+      },
+      "forced_bit_count_all": 4,
+      "forced_bit_count_nonpublic": 0,
+      "forced_bit_domains": {
+        "p": [
+          [
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1
+          ]
+        ],
+        "q": [
+          [
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1
+          ]
+        ]
+      },
+      "forced_bit_fraction_all": 0.08333333333333333,
+      "forced_bit_fraction_nonpublic": 0.0,
+      "forced_positions": [
+        "p0=1",
+        "p23=1",
+        "q0=1",
+        "q23=1"
+      ],
+      "leaf_or_live_state_count": 262144,
+      "live_states_by_column": [
+        {
+          "accepted_transitions_cumulative": 1,
+          "column": 0,
+          "contradictions_cumulative": 0,
+          "live_states_after_column": 1
+        },
+        {
+          "accepted_transitions_cumulative": 3,
+          "column": 1,
+          "contradictions_cumulative": 2,
+          "live_states_after_column": 2
+        },
+        {
+          "accepted_transitions_cumulative": 7,
+          "column": 2,
+          "contradictions_cumulative": 6,
+          "live_states_after_column": 4
+        },
+        {
+          "accepted_transitions_cumulative": 15,
+          "column": 3,
+          "contradictions_cumulative": 14,
+          "live_states_after_column": 8
+        },
+        {
+          "accepted_transitions_cumulative": 31,
+          "column": 4,
+          "contradictions_cumulative": 30,
+          "live_states_after_column": 16
+        },
+        {
+          "accepted_transitions_cumulative": 63,
+          "column": 5,
+          "contradictions_cumulative": 62,
+          "live_states_after_column": 32
+        },
+        {
+          "accepted_transitions_cumulative": 127,
+          "column": 6,
+          "contradictions_cumulative": 126,
+          "live_states_after_column": 64
+        },
+        {
+          "accepted_transitions_cumulative": 255,
+          "column": 7,
+          "contradictions_cumulative": 254,
+          "live_states_after_column": 128
+        },
+        {
+          "accepted_transitions_cumulative": 511,
+          "column": 8,
+          "contradictions_cumulative": 510,
+          "live_states_after_column": 256
+        },
+        {
+          "accepted_transitions_cumulative": 1023,
+          "column": 9,
+          "contradictions_cumulative": 1022,
+          "live_states_after_column": 512
+        },
+        {
+          "accepted_transitions_cumulative": 2047,
+          "column": 10,
+          "contradictions_cumulative": 2046,
+          "live_states_after_column": 1024
+        },
+        {
+          "accepted_transitions_cumulative": 4095,
+          "column": 11,
+          "contradictions_cumulative": 4094,
+          "live_states_after_column": 2048
+        },
+        {
+          "accepted_transitions_cumulative": 8191,
+          "column": 12,
+          "contradictions_cumulative": 8190,
+          "live_states_after_column": 4096
+        },
+        {
+          "accepted_transitions_cumulative": 16383,
+          "column": 13,
+          "contradictions_cumulative": 16382,
+          "live_states_after_column": 8192
+        },
+        {
+          "accepted_transitions_cumulative": 32767,
+          "column": 14,
+          "contradictions_cumulative": 32766,
+          "live_states_after_column": 16384
+        },
+        {
+          "accepted_transitions_cumulative": 65535,
+          "column": 15,
+          "contradictions_cumulative": 65534,
+          "live_states_after_column": 32768
+        },
+        {
+          "accepted_transitions_cumulative": 131071,
+          "column": 16,
+          "contradictions_cumulative": 131070,
+          "live_states_after_column": 65536
+        },
+        {
+          "accepted_transitions_cumulative": 262143,
+          "column": 17,
+          "contradictions_cumulative": 262142,
+          "live_states_after_column": 131072
+        },
+        {
+          "accepted_transitions_cumulative": 524287,
+          "column": 18,
+          "contradictions_cumulative": 524286,
+          "live_states_after_column": 262144
+        }
+      ],
+      "naive_balanced_split_labeled_assignments": 17592186044416,
+      "public_constraints": {
+        "balanced_equal_bit_lengths": true,
+        "odd_factors": true,
+        "top_bits_set": true
+      },
+      "runtime_seconds": 4.0082219110336155,
+      "sample_id": "bits48_sample0",
+      "seed": 21004800,
+      "singleton_mismatches": [],
+      "total_bits": 48,
+      "width1_baseline": {
+        "width1_bound_only_labeled_assignments": 17592186044416,
+        "width1_column1_options": 2
+      }
+    },
+    {
+      "N": 201195919944247,
+      "all_inferred_singletons_agree_with_true_factor": true,
+      "branch_count": 524287,
+      "branch_count_kind": "accepted_transition_lower_bound_at_cutoff",
+      "candidate_transition_count": 1048573,
+      "checked_singletons": 4,
+      "columns_processed": 19,
+      "completed_all_columns": false,
+      "contradiction_count": 524286,
+      "cutoff_reason": "live_state_cutoff>250000",
+      "exact_solution_pairs_match_generated_factors_when_complete": null,
+      "factor_bit_length_bounds": {
+        "p_bits": 24,
+        "q_bits": 24
+      },
+      "forced_bit_count_all": 4,
+      "forced_bit_count_nonpublic": 0,
+      "forced_bit_domains": {
+        "p": [
+          [
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1
+          ]
+        ],
+        "q": [
+          [
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1
+          ]
+        ]
+      },
+      "forced_bit_fraction_all": 0.08333333333333333,
+      "forced_bit_fraction_nonpublic": 0.0,
+      "forced_positions": [
+        "p0=1",
+        "p23=1",
+        "q0=1",
+        "q23=1"
+      ],
+      "leaf_or_live_state_count": 262144,
+      "live_states_by_column": [
+        {
+          "accepted_transitions_cumulative": 1,
+          "column": 0,
+          "contradictions_cumulative": 0,
+          "live_states_after_column": 1
+        },
+        {
+          "accepted_transitions_cumulative": 3,
+          "column": 1,
+          "contradictions_cumulative": 2,
+          "live_states_after_column": 2
+        },
+        {
+          "accepted_transitions_cumulative": 7,
+          "column": 2,
+          "contradictions_cumulative": 6,
+          "live_states_after_column": 4
+        },
+        {
+          "accepted_transitions_cumulative": 15,
+          "column": 3,
+          "contradictions_cumulative": 14,
+          "live_states_after_column": 8
+        },
+        {
+          "accepted_transitions_cumulative": 31,
+          "column": 4,
+          "contradictions_cumulative": 30,
+          "live_states_after_column": 16
+        },
+        {
+          "accepted_transitions_cumulative": 63,
+          "column": 5,
+          "contradictions_cumulative": 62,
+          "live_states_after_column": 32
+        },
+        {
+          "accepted_transitions_cumulative": 127,
+          "column": 6,
+          "contradictions_cumulative": 126,
+          "live_states_after_column": 64
+        },
+        {
+          "accepted_transitions_cumulative": 255,
+          "column": 7,
+          "contradictions_cumulative": 254,
+          "live_states_after_column": 128
+        },
+        {
+          "accepted_transitions_cumulative": 511,
+          "column": 8,
+          "contradictions_cumulative": 510,
+          "live_states_after_column": 256
+        },
+        {
+          "accepted_transitions_cumulative": 1023,
+          "column": 9,
+          "contradictions_cumulative": 1022,
+          "live_states_after_column": 512
+        },
+        {
+          "accepted_transitions_cumulative": 2047,
+          "column": 10,
+          "contradictions_cumulative": 2046,
+          "live_states_after_column": 1024
+        },
+        {
+          "accepted_transitions_cumulative": 4095,
+          "column": 11,
+          "contradictions_cumulative": 4094,
+          "live_states_after_column": 2048
+        },
+        {
+          "accepted_transitions_cumulative": 8191,
+          "column": 12,
+          "contradictions_cumulative": 8190,
+          "live_states_after_column": 4096
+        },
+        {
+          "accepted_transitions_cumulative": 16383,
+          "column": 13,
+          "contradictions_cumulative": 16382,
+          "live_states_after_column": 8192
+        },
+        {
+          "accepted_transitions_cumulative": 32767,
+          "column": 14,
+          "contradictions_cumulative": 32766,
+          "live_states_after_column": 16384
+        },
+        {
+          "accepted_transitions_cumulative": 65535,
+          "column": 15,
+          "contradictions_cumulative": 65534,
+          "live_states_after_column": 32768
+        },
+        {
+          "accepted_transitions_cumulative": 131071,
+          "column": 16,
+          "contradictions_cumulative": 131070,
+          "live_states_after_column": 65536
+        },
+        {
+          "accepted_transitions_cumulative": 262143,
+          "column": 17,
+          "contradictions_cumulative": 262142,
+          "live_states_after_column": 131072
+        },
+        {
+          "accepted_transitions_cumulative": 524287,
+          "column": 18,
+          "contradictions_cumulative": 524286,
+          "live_states_after_column": 262144
+        }
+      ],
+      "naive_balanced_split_labeled_assignments": 17592186044416,
+      "public_constraints": {
+        "balanced_equal_bit_lengths": true,
+        "odd_factors": true,
+        "top_bits_set": true
+      },
+      "runtime_seconds": 4.004704499966465,
+      "sample_id": "bits48_sample1",
+      "seed": 21004801,
+      "singleton_mismatches": [],
+      "total_bits": 48,
+      "width1_baseline": {
+        "width1_bound_only_labeled_assignments": 17592186044416,
+        "width1_column1_options": 2
+      }
+    }
+  ],
+  "schema_version": 1
+}

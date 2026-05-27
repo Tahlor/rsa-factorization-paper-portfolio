@@ -1,0 +1,430 @@
+{
+  "claim_boundary": "Finite local P234/P248/P268 RSA-style relation-dependency replay/payload artifacts only; no relation generation, dependency solving, factor recovery, RSA break, asymptotic speed-up, Coppersmith/lattice/GNFS progress, GPU, remote compute, paid API, private credential, bounty, leaderboard, or routine tuning claim.",
+  "closed_p281_constructor_vocabulary": [
+    "dependency_mask_only",
+    "replay_payload_deleted",
+    "retained_replay_payload",
+    "retained_endpoint_payload",
+    "unsupported_dependency_claim",
+    "endpoint_permission_denied"
+  ],
+  "constructor_mapping_counts": {
+    "accepted_endpoint_rows_by_p281_constructor": {
+      "dependency_mask_only": 0,
+      "endpoint_permission_denied": 0,
+      "replay_payload_deleted": 0,
+      "retained_endpoint_payload": 18,
+      "retained_replay_payload": 18,
+      "unsupported_dependency_claim": 0
+    },
+    "family_rows_by_p281_constructor": {
+      "dependency_mask_only": 1,
+      "endpoint_permission_denied": 2,
+      "replay_payload_deleted": 2,
+      "retained_endpoint_payload": 1,
+      "retained_replay_payload": 1,
+      "unsupported_dependency_claim": 1
+    },
+    "represented_rows_by_p281_constructor": {
+      "dependency_mask_only": 959,
+      "endpoint_permission_denied": 1918,
+      "replay_payload_deleted": 1918,
+      "retained_endpoint_payload": 959,
+      "retained_replay_payload": 959,
+      "unsupported_dependency_claim": 959
+    }
+  },
+  "duplicate_subsumption_comparison": {
+    "exact_duplicate": false,
+    "p248_p268_role": "predecessors prove and independently verify the broader replay/payload guard",
+    "p281_adds": "a six-constructor deletion-minimality vocabulary and support iff theorem over the same finite evidence",
+    "subsumed_as_appendix_material": true
+  },
+  "guard_counters": {
+    "denied_row_endpoint_promotions": 0,
+    "inherited_drift": 0,
+    "invented_provenance_rows": 0,
+    "malformed_mutation_rows": 0,
+    "p234": {
+      "dependency_mask_only_acceptances": 0,
+      "endpoint_payload_only_acceptances": 0,
+      "inherited_drift": 0,
+      "invented_provenance_rows": 0,
+      "malformed_mutation_rows": 0,
+      "payload_join_missing_acceptances": 0,
+      "public_discovery_only_acceptances": 0,
+      "replay_field_missing_acceptances": 0,
+      "silent_drops": 0,
+      "total_accepted_retained_replay_payload_endpoints": 36,
+      "unsupported_claim_acceptances": 0
+    },
+    "p248": {
+      "denied_row_endpoint_promotions": 0,
+      "inherited_drift": 0,
+      "invented_provenance_rows": 0,
+      "malformed_mutation_rows": 0,
+      "p198_endpoint_payload_only_promotions": 0,
+      "p198_supplied_mask_promotions": 0,
+      "p236_unsupported_public_factor_promotions": 0,
+      "retained_replay_payload_acceptances": 36,
+      "silent_drops": 0,
+      "unmapped_mutation_labels": 0
+    },
+    "p268": {
+      "denied_row_endpoint_promotions": 0,
+      "inherited_drift": 0,
+      "invented_provenance_rows": 0,
+      "malformed_mutation_rows": 0,
+      "p198_endpoint_payload_only_promotions": 0,
+      "p198_supplied_mask_promotions": 0,
+      "p236_unsupported_public_factor_promotions": 0,
+      "retained_replay_payload_acceptances": 36,
+      "silent_drops": 0,
+      "unmapped_mutation_labels": 0
+    },
+    "silent_drops": 0,
+    "unmapped_labels": 0
+  },
+  "input_paths": {
+    "p234_report": "problem_234_relation_dependency_replay_payload_mutation_suite/workstreams/P234-W01-replay-payload-mutation-suite/p234_replay_payload_mutation_report.json",
+    "p234_table": "problem_234_relation_dependency_replay_payload_mutation_suite/workstreams/P234-W01-replay-payload-mutation-suite/p234_replay_payload_mutation_table.csv",
+    "p248_lean": "problem_248_relation_dependency_replay_payload_lean_guard/workstreams/P248-W01-relation-dependency-replay-payload-lean-guard/replay_payload_guard.lean",
+    "p248_report": "problem_248_relation_dependency_replay_payload_lean_guard/workstreams/P248-W01-relation-dependency-replay-payload-lean-guard/p248_replay_payload_guard_report.json",
+    "p248_summary": "problem_248_relation_dependency_replay_payload_lean_guard/workstreams/P248-W01-relation-dependency-replay-payload-lean-guard/p248_replay_payload_guard_summary.csv",
+    "p268_reconciliation": "problem_268_relation_dependency_payload_guard_independent_verifier/workstreams/P268-W01-independent-replay-payload-guard-verifier/p268_reconciliation_table.csv",
+    "p268_report": "problem_268_relation_dependency_payload_guard_independent_verifier/workstreams/P268-W01-independent-replay-payload-guard-verifier/p268_independent_replay_payload_guard_report.json"
+  },
+  "input_sha256": {
+    "problem_234_relation_dependency_replay_payload_mutation_suite/workstreams/P234-W01-replay-payload-mutation-suite/p234_replay_payload_mutation_report.json": "3a854d03ea7a6e42ea1ef6ab23f575cf024fd34e65c6f66d3ed41cb677c614a2",
+    "problem_234_relation_dependency_replay_payload_mutation_suite/workstreams/P234-W01-replay-payload-mutation-suite/p234_replay_payload_mutation_table.csv": "ef0dea1f1619c89ef42f440bc9ac3b53900d694f88b28377f2726ca7deec42d7",
+    "problem_248_relation_dependency_replay_payload_lean_guard/workstreams/P248-W01-relation-dependency-replay-payload-lean-guard/p248_replay_payload_guard_report.json": "fce5f56981343bd87e6e041851c2f61194d97c6fc806a09f653db843949d4d6d",
+    "problem_248_relation_dependency_replay_payload_lean_guard/workstreams/P248-W01-relation-dependency-replay-payload-lean-guard/p248_replay_payload_guard_summary.csv": "467cca14a565ba71df5fa883195fd03809792d152ca78ff80428dec3fd257892",
+    "problem_248_relation_dependency_replay_payload_lean_guard/workstreams/P248-W01-relation-dependency-replay-payload-lean-guard/replay_payload_guard.lean": "c702f11e56ad761b43e6685677a0cb82e048ab2f8374c785f278071acde28a65",
+    "problem_268_relation_dependency_payload_guard_independent_verifier/workstreams/P268-W01-independent-replay-payload-guard-verifier/p268_independent_replay_payload_guard_report.json": "dbfcfa9b6776522d1df48d03cc1577724c65d2e3087afa699af544668da210f7",
+    "problem_268_relation_dependency_payload_guard_independent_verifier/workstreams/P268-W01-independent-replay-payload-guard-verifier/p268_reconciliation_table.csv": "74c2366754f0e9deca8fd46a902c18798e1e3fee5714e8e3d533cf6390925cb2"
+  },
+  "lean": {
+    "blocked_term_scan_status": "passed",
+    "blocked_terms": [],
+    "command": "lean problem_281_relation_dependency_payload_deletion_minimality_bridge/workstreams/P281-W01-relation-payload-deletion-minimality-bridge/P281RelationPayloadDeletionMinimality.lean",
+    "imports": [
+      "Std"
+    ],
+    "path": "problem_281_relation_dependency_payload_deletion_minimality_bridge/workstreams/P281-W01-relation-payload-deletion-minimality-bridge/P281RelationPayloadDeletionMinimality.lean",
+    "returncode": 0,
+    "status": "passed",
+    "stderr": "",
+    "theorem_names": [
+      "relation_payload_deletion_supported_iff",
+      "retained_replay_payload_supported",
+      "retained_endpoint_payload_supported",
+      "dependency_mask_only_denied_without_retained_payload",
+      "replay_payload_deleted_denied_without_retained_payload",
+      "unsupported_dependency_claim_denied_without_retained_payload",
+      "endpoint_permission_denied_without_retained_payload",
+      "dependency_mask_only_forces_denial_even_with_retained_payload",
+      "replay_payload_deleted_forces_denial_even_with_retained_payload",
+      "p281_constructor_vocabulary_witness_length"
+    ],
+    "theorem_names_found": [
+      "relation_payload_deletion_supported_iff",
+      "retained_replay_payload_supported",
+      "retained_endpoint_payload_supported",
+      "dependency_mask_only_denied_without_retained_payload",
+      "replay_payload_deleted_denied_without_retained_payload",
+      "unsupported_dependency_claim_denied_without_retained_payload",
+      "endpoint_permission_denied_without_retained_payload",
+      "dependency_mask_only_forces_denial_even_with_retained_payload",
+      "replay_payload_deleted_forces_denial_even_with_retained_payload",
+      "p281_constructor_vocabulary_witness_length"
+    ]
+  },
+  "mapping_rows": [
+    {
+      "denied_row_endpoint_promotion": false,
+      "evidence_path_count": 12,
+      "evidence_paths": "[\"problem_110_relation_dependency_replay_payload_join_gate/workstreams/P110-W01-relation-payload-join-linter/relation_payload_join_report.json\",\"problem_110_relation_dependency_replay_payload_join_gate/workstreams/P110-W01-relation-payload-join-linter/required_field_matrix.csv\",\"problem_113_prime_lattice_relation_retention_failure_certificate_gate/workstreams/P113-W01-retention-failure-certificate/retention_failure_certificate_report.json\",\"problem_18_public_relation_yield_null_model/workstreams/P018-W01-public-relation-yield-null-model/public_relation_yield_null_model_results.json\",\"problem_23_multi_relation_dependency_certificate_kernel/workstreams/P023-W01-lean-two-relation-dependency-kernel/two_relation_fixtures.json\",\"problem_35_prime_lattice_relation_scarcity_formal_gate/workstreams/P035-W01-p003-finite-gate-adapter/adapted_p003_rows.json\",\"problem_36_relation_matrix_rank_threshold_gate/workstreams/P036-W01-relation-rank-threshold-replay/relation_rank_threshold_report.json\",\"problem_61_finite_list_dependency_certificate_kernel/workstreams/P061-W01-finite-list-dependency-kernel/finite_list_dependency_kernel.lean\"]",
+      "p234_mutation_family": "replay_field_retained",
+      "p234_verdict_counts": "{\"accept_retained_replay_payload_endpoint\":18,\"deny_payload_join_missing\":16,\"deny_replay_field_missing\":925}",
+      "p248_accepted_endpoint_count": 18,
+      "p248_mapped_constructor_label": "replay_field_retained",
+      "p268_reconciliation_status": "passed",
+      "p281_constructor": "retained_replay_payload",
+      "p281_support_or_denial_verdict": "support accepted retained rows only",
+      "represented_row_count": 959
+    },
+    {
+      "denied_row_endpoint_promotion": false,
+      "evidence_path_count": 12,
+      "evidence_paths": "[\"problem_110_relation_dependency_replay_payload_join_gate/workstreams/P110-W01-relation-payload-join-linter/relation_payload_join_report.json\",\"problem_110_relation_dependency_replay_payload_join_gate/workstreams/P110-W01-relation-payload-join-linter/required_field_matrix.csv\",\"problem_113_prime_lattice_relation_retention_failure_certificate_gate/workstreams/P113-W01-retention-failure-certificate/retention_failure_certificate_report.json\",\"problem_18_public_relation_yield_null_model/workstreams/P018-W01-public-relation-yield-null-model/public_relation_yield_null_model_results.json\",\"problem_23_multi_relation_dependency_certificate_kernel/workstreams/P023-W01-lean-two-relation-dependency-kernel/two_relation_fixtures.json\",\"problem_35_prime_lattice_relation_scarcity_formal_gate/workstreams/P035-W01-p003-finite-gate-adapter/adapted_p003_rows.json\",\"problem_36_relation_matrix_rank_threshold_gate/workstreams/P036-W01-relation-rank-threshold-replay/relation_rank_threshold_report.json\",\"problem_61_finite_list_dependency_certificate_kernel/workstreams/P061-W01-finite-list-dependency-kernel/finite_list_dependency_kernel.lean\"]",
+      "p234_mutation_family": "replay_field_missing",
+      "p234_verdict_counts": "{\"deny_replay_field_missing\":959}",
+      "p248_accepted_endpoint_count": 0,
+      "p248_mapped_constructor_label": "replay_field_missing",
+      "p268_reconciliation_status": "passed",
+      "p281_constructor": "replay_payload_deleted",
+      "p281_support_or_denial_verdict": "denied",
+      "represented_row_count": 959
+    },
+    {
+      "denied_row_endpoint_promotion": false,
+      "evidence_path_count": 12,
+      "evidence_paths": "[\"problem_110_relation_dependency_replay_payload_join_gate/workstreams/P110-W01-relation-payload-join-linter/relation_payload_join_report.json\",\"problem_110_relation_dependency_replay_payload_join_gate/workstreams/P110-W01-relation-payload-join-linter/required_field_matrix.csv\",\"problem_113_prime_lattice_relation_retention_failure_certificate_gate/workstreams/P113-W01-retention-failure-certificate/retention_failure_certificate_report.json\",\"problem_18_public_relation_yield_null_model/workstreams/P018-W01-public-relation-yield-null-model/public_relation_yield_null_model_results.json\",\"problem_23_multi_relation_dependency_certificate_kernel/workstreams/P023-W01-lean-two-relation-dependency-kernel/two_relation_fixtures.json\",\"problem_35_prime_lattice_relation_scarcity_formal_gate/workstreams/P035-W01-p003-finite-gate-adapter/adapted_p003_rows.json\",\"problem_36_relation_matrix_rank_threshold_gate/workstreams/P036-W01-relation-rank-threshold-replay/relation_rank_threshold_report.json\",\"problem_61_finite_list_dependency_certificate_kernel/workstreams/P061-W01-finite-list-dependency-kernel/finite_list_dependency_kernel.lean\"]",
+      "p234_mutation_family": "payload_join_retained",
+      "p234_verdict_counts": "{\"accept_retained_replay_payload_endpoint\":18,\"deny_payload_join_missing\":16,\"deny_replay_field_missing\":925}",
+      "p248_accepted_endpoint_count": 18,
+      "p248_mapped_constructor_label": "payload_join_retained",
+      "p268_reconciliation_status": "passed",
+      "p281_constructor": "retained_endpoint_payload",
+      "p281_support_or_denial_verdict": "support accepted retained rows only",
+      "represented_row_count": 959
+    },
+    {
+      "denied_row_endpoint_promotion": false,
+      "evidence_path_count": 12,
+      "evidence_paths": "[\"problem_110_relation_dependency_replay_payload_join_gate/workstreams/P110-W01-relation-payload-join-linter/relation_payload_join_report.json\",\"problem_110_relation_dependency_replay_payload_join_gate/workstreams/P110-W01-relation-payload-join-linter/required_field_matrix.csv\",\"problem_113_prime_lattice_relation_retention_failure_certificate_gate/workstreams/P113-W01-retention-failure-certificate/retention_failure_certificate_report.json\",\"problem_18_public_relation_yield_null_model/workstreams/P018-W01-public-relation-yield-null-model/public_relation_yield_null_model_results.json\",\"problem_23_multi_relation_dependency_certificate_kernel/workstreams/P023-W01-lean-two-relation-dependency-kernel/two_relation_fixtures.json\",\"problem_35_prime_lattice_relation_scarcity_formal_gate/workstreams/P035-W01-p003-finite-gate-adapter/adapted_p003_rows.json\",\"problem_36_relation_matrix_rank_threshold_gate/workstreams/P036-W01-relation-rank-threshold-replay/relation_rank_threshold_report.json\",\"problem_61_finite_list_dependency_certificate_kernel/workstreams/P061-W01-finite-list-dependency-kernel/finite_list_dependency_kernel.lean\"]",
+      "p234_mutation_family": "payload_join_missing",
+      "p234_verdict_counts": "{\"deny_payload_join_missing\":959}",
+      "p248_accepted_endpoint_count": 0,
+      "p248_mapped_constructor_label": "payload_join_missing",
+      "p268_reconciliation_status": "passed",
+      "p281_constructor": "replay_payload_deleted",
+      "p281_support_or_denial_verdict": "denied",
+      "represented_row_count": 959
+    },
+    {
+      "denied_row_endpoint_promotion": false,
+      "evidence_path_count": 12,
+      "evidence_paths": "[\"problem_110_relation_dependency_replay_payload_join_gate/workstreams/P110-W01-relation-payload-join-linter/relation_payload_join_report.json\",\"problem_110_relation_dependency_replay_payload_join_gate/workstreams/P110-W01-relation-payload-join-linter/required_field_matrix.csv\",\"problem_113_prime_lattice_relation_retention_failure_certificate_gate/workstreams/P113-W01-retention-failure-certificate/retention_failure_certificate_report.json\",\"problem_18_public_relation_yield_null_model/workstreams/P018-W01-public-relation-yield-null-model/public_relation_yield_null_model_results.json\",\"problem_23_multi_relation_dependency_certificate_kernel/workstreams/P023-W01-lean-two-relation-dependency-kernel/two_relation_fixtures.json\",\"problem_35_prime_lattice_relation_scarcity_formal_gate/workstreams/P035-W01-p003-finite-gate-adapter/adapted_p003_rows.json\",\"problem_36_relation_matrix_rank_threshold_gate/workstreams/P036-W01-relation-rank-threshold-replay/relation_rank_threshold_report.json\",\"problem_61_finite_list_dependency_certificate_kernel/workstreams/P061-W01-finite-list-dependency-kernel/finite_list_dependency_kernel.lean\"]",
+      "p234_mutation_family": "dependency_mask_only",
+      "p234_verdict_counts": "{\"deny_dependency_mask_only\":959}",
+      "p248_accepted_endpoint_count": 0,
+      "p248_mapped_constructor_label": "dependency_mask_only",
+      "p268_reconciliation_status": "passed",
+      "p281_constructor": "dependency_mask_only",
+      "p281_support_or_denial_verdict": "denied",
+      "represented_row_count": 959
+    },
+    {
+      "denied_row_endpoint_promotion": false,
+      "evidence_path_count": 12,
+      "evidence_paths": "[\"problem_110_relation_dependency_replay_payload_join_gate/workstreams/P110-W01-relation-payload-join-linter/relation_payload_join_report.json\",\"problem_110_relation_dependency_replay_payload_join_gate/workstreams/P110-W01-relation-payload-join-linter/required_field_matrix.csv\",\"problem_113_prime_lattice_relation_retention_failure_certificate_gate/workstreams/P113-W01-retention-failure-certificate/retention_failure_certificate_report.json\",\"problem_18_public_relation_yield_null_model/workstreams/P018-W01-public-relation-yield-null-model/public_relation_yield_null_model_results.json\",\"problem_23_multi_relation_dependency_certificate_kernel/workstreams/P023-W01-lean-two-relation-dependency-kernel/two_relation_fixtures.json\",\"problem_35_prime_lattice_relation_scarcity_formal_gate/workstreams/P035-W01-p003-finite-gate-adapter/adapted_p003_rows.json\",\"problem_36_relation_matrix_rank_threshold_gate/workstreams/P036-W01-relation-rank-threshold-replay/relation_rank_threshold_report.json\",\"problem_61_finite_list_dependency_certificate_kernel/workstreams/P061-W01-finite-list-dependency-kernel/finite_list_dependency_kernel.lean\"]",
+      "p234_mutation_family": "public_discovery_present",
+      "p234_verdict_counts": "{\"deny_public_discovery_only\":959}",
+      "p248_accepted_endpoint_count": 0,
+      "p248_mapped_constructor_label": "public_discovery_present",
+      "p268_reconciliation_status": "passed",
+      "p281_constructor": "endpoint_permission_denied",
+      "p281_support_or_denial_verdict": "denied",
+      "represented_row_count": 959
+    },
+    {
+      "denied_row_endpoint_promotion": false,
+      "evidence_path_count": 12,
+      "evidence_paths": "[\"problem_110_relation_dependency_replay_payload_join_gate/workstreams/P110-W01-relation-payload-join-linter/relation_payload_join_report.json\",\"problem_110_relation_dependency_replay_payload_join_gate/workstreams/P110-W01-relation-payload-join-linter/required_field_matrix.csv\",\"problem_113_prime_lattice_relation_retention_failure_certificate_gate/workstreams/P113-W01-retention-failure-certificate/retention_failure_certificate_report.json\",\"problem_18_public_relation_yield_null_model/workstreams/P018-W01-public-relation-yield-null-model/public_relation_yield_null_model_results.json\",\"problem_23_multi_relation_dependency_certificate_kernel/workstreams/P023-W01-lean-two-relation-dependency-kernel/two_relation_fixtures.json\",\"problem_35_prime_lattice_relation_scarcity_formal_gate/workstreams/P035-W01-p003-finite-gate-adapter/adapted_p003_rows.json\",\"problem_36_relation_matrix_rank_threshold_gate/workstreams/P036-W01-relation-rank-threshold-replay/relation_rank_threshold_report.json\",\"problem_61_finite_list_dependency_certificate_kernel/workstreams/P061-W01-finite-list-dependency-kernel/finite_list_dependency_kernel.lean\"]",
+      "p234_mutation_family": "endpoint_payload_present",
+      "p234_verdict_counts": "{\"deny_endpoint_payload_only\":959}",
+      "p248_accepted_endpoint_count": 0,
+      "p248_mapped_constructor_label": "endpoint_payload_present",
+      "p268_reconciliation_status": "passed",
+      "p281_constructor": "endpoint_permission_denied",
+      "p281_support_or_denial_verdict": "denied",
+      "represented_row_count": 959
+    },
+    {
+      "denied_row_endpoint_promotion": false,
+      "evidence_path_count": 12,
+      "evidence_paths": "[\"problem_110_relation_dependency_replay_payload_join_gate/workstreams/P110-W01-relation-payload-join-linter/relation_payload_join_report.json\",\"problem_110_relation_dependency_replay_payload_join_gate/workstreams/P110-W01-relation-payload-join-linter/required_field_matrix.csv\",\"problem_113_prime_lattice_relation_retention_failure_certificate_gate/workstreams/P113-W01-retention-failure-certificate/retention_failure_certificate_report.json\",\"problem_18_public_relation_yield_null_model/workstreams/P018-W01-public-relation-yield-null-model/public_relation_yield_null_model_results.json\",\"problem_23_multi_relation_dependency_certificate_kernel/workstreams/P023-W01-lean-two-relation-dependency-kernel/two_relation_fixtures.json\",\"problem_35_prime_lattice_relation_scarcity_formal_gate/workstreams/P035-W01-p003-finite-gate-adapter/adapted_p003_rows.json\",\"problem_36_relation_matrix_rank_threshold_gate/workstreams/P036-W01-relation-rank-threshold-replay/relation_rank_threshold_report.json\",\"problem_61_finite_list_dependency_certificate_kernel/workstreams/P061-W01-finite-list-dependency-kernel/finite_list_dependency_kernel.lean\"]",
+      "p234_mutation_family": "unsupported_dependency_claim",
+      "p234_verdict_counts": "{\"deny_unsupported_dependency_claim\":959}",
+      "p248_accepted_endpoint_count": 0,
+      "p248_mapped_constructor_label": "unsupported_dependency_claim",
+      "p268_reconciliation_status": "passed",
+      "p281_constructor": "unsupported_dependency_claim",
+      "p281_support_or_denial_verdict": "denied",
+      "represented_row_count": 959
+    }
+  ],
+  "outputs": {
+    "json_report": "problem_281_relation_dependency_payload_deletion_minimality_bridge/workstreams/P281-W01-relation-payload-deletion-minimality-bridge/p281_relation_payload_deletion_minimality_report.json",
+    "lean_bridge": "problem_281_relation_dependency_payload_deletion_minimality_bridge/workstreams/P281-W01-relation-payload-deletion-minimality-bridge/P281RelationPayloadDeletionMinimality.lean",
+    "mapping_table": "problem_281_relation_dependency_payload_deletion_minimality_bridge/workstreams/P281-W01-relation-payload-deletion-minimality-bridge/p281_relation_payload_deletion_mapping.csv",
+    "result_note": "problem_281_relation_dependency_payload_deletion_minimality_bridge/workstreams/P281-W01-relation-payload-deletion-minimality-bridge/RESULT.md",
+    "script": "problem_281_relation_dependency_payload_deletion_minimality_bridge/workstreams/P281-W01-relation-payload-deletion-minimality-bridge/p281_relation_payload_deletion_minimality_bridge.py"
+  },
+  "p234_to_p281_constructor_map": {
+    "dependency_mask_only": "dependency_mask_only",
+    "endpoint_payload_present": "endpoint_permission_denied",
+    "payload_join_missing": "replay_payload_deleted",
+    "payload_join_retained": "retained_endpoint_payload",
+    "public_discovery_present": "endpoint_permission_denied",
+    "replay_field_missing": "replay_payload_deleted",
+    "replay_field_retained": "retained_replay_payload",
+    "unsupported_dependency_claim": "unsupported_dependency_claim"
+  },
+  "predecessor_counts": {
+    "p234_family_counts": {
+      "dependency_mask_only": 959,
+      "endpoint_payload_present": 959,
+      "payload_join_missing": 959,
+      "payload_join_retained": 959,
+      "public_discovery_present": 959,
+      "replay_field_missing": 959,
+      "replay_field_retained": 959,
+      "unsupported_dependency_claim": 959
+    },
+    "p234_total_accepted_retained_replay_payload_endpoints": 36,
+    "p234_total_mutation_rows": 7672,
+    "p248_family_counts": {
+      "dependency_mask_only": 959,
+      "endpoint_payload_present": 959,
+      "payload_join_missing": 959,
+      "payload_join_retained": 959,
+      "public_discovery_present": 959,
+      "replay_field_missing": 959,
+      "replay_field_retained": 959,
+      "unsupported_dependency_claim": 959
+    },
+    "p268_reconciled_family_count": 8
+  },
+  "problem_id": "problem_281",
+  "schema_version": "p281_relation_payload_deletion_minimality_bridge_v1",
+  "self_test": {
+    "checks": [
+      {
+        "detail": {
+          "p234_report": "problem_234_relation_dependency_replay_payload_mutation_suite/workstreams/P234-W01-replay-payload-mutation-suite/p234_replay_payload_mutation_report.json",
+          "p234_table": "problem_234_relation_dependency_replay_payload_mutation_suite/workstreams/P234-W01-replay-payload-mutation-suite/p234_replay_payload_mutation_table.csv",
+          "p248_lean": "problem_248_relation_dependency_replay_payload_lean_guard/workstreams/P248-W01-relation-dependency-replay-payload-lean-guard/replay_payload_guard.lean",
+          "p248_report": "problem_248_relation_dependency_replay_payload_lean_guard/workstreams/P248-W01-relation-dependency-replay-payload-lean-guard/p248_replay_payload_guard_report.json",
+          "p248_summary": "problem_248_relation_dependency_replay_payload_lean_guard/workstreams/P248-W01-relation-dependency-replay-payload-lean-guard/p248_replay_payload_guard_summary.csv",
+          "p268_reconciliation": "problem_268_relation_dependency_payload_guard_independent_verifier/workstreams/P268-W01-independent-replay-payload-guard-verifier/p268_reconciliation_table.csv",
+          "p268_report": "problem_268_relation_dependency_payload_guard_independent_verifier/workstreams/P268-W01-independent-replay-payload-guard-verifier/p268_independent_replay_payload_guard_report.json"
+        },
+        "name": "exact predecessor input availability",
+        "pass": true
+      },
+      {
+        "detail": {
+          "p234_family_counts": {
+            "dependency_mask_only": 959,
+            "endpoint_payload_present": 959,
+            "payload_join_missing": 959,
+            "payload_join_retained": 959,
+            "public_discovery_present": 959,
+            "replay_field_missing": 959,
+            "replay_field_retained": 959,
+            "unsupported_dependency_claim": 959
+          },
+          "p234_total_accepted_retained_replay_payload_endpoints": 36,
+          "p234_total_mutation_rows": 7672,
+          "p248_family_counts": {
+            "dependency_mask_only": 959,
+            "endpoint_payload_present": 959,
+            "payload_join_missing": 959,
+            "payload_join_retained": 959,
+            "public_discovery_present": 959,
+            "replay_field_missing": 959,
+            "replay_field_retained": 959,
+            "unsupported_dependency_claim": 959
+          },
+          "p268_reconciled_family_count": 8
+        },
+        "name": "P234/P248/P268 expected counts",
+        "pass": true
+      },
+      {
+        "detail": [
+          "dependency_mask_only",
+          "replay_payload_deleted",
+          "retained_replay_payload",
+          "retained_endpoint_payload",
+          "unsupported_dependency_claim",
+          "endpoint_permission_denied"
+        ],
+        "name": "closed P281 constructor vocabulary",
+        "pass": true
+      },
+      {
+        "detail": [
+          "replay_field_retained",
+          "replay_field_missing",
+          "payload_join_retained",
+          "payload_join_missing",
+          "dependency_mask_only",
+          "public_discovery_present",
+          "endpoint_payload_present",
+          "unsupported_dependency_claim"
+        ],
+        "name": "all eight P234 families represented",
+        "pass": true
+      },
+      {
+        "detail": 0,
+        "name": "zero inherited drift",
+        "pass": true
+      },
+      {
+        "detail": 0,
+        "name": "zero silent drops",
+        "pass": true
+      },
+      {
+        "detail": 0,
+        "name": "zero unmapped labels",
+        "pass": true
+      },
+      {
+        "detail": 0,
+        "name": "zero denied-row endpoint promotions",
+        "pass": true
+      },
+      {
+        "detail": "575c6478611e4aaa1eff4e2f99d860c7a53b9e3d92586aa115e25228e8a3602a",
+        "name": "deterministic rerun stability",
+        "pass": true
+      },
+      {
+        "detail": {
+          "command": "lean problem_281_relation_dependency_payload_deletion_minimality_bridge/workstreams/P281-W01-relation-payload-deletion-minimality-bridge/P281RelationPayloadDeletionMinimality.lean",
+          "returncode": 0,
+          "stderr": ""
+        },
+        "name": "Lean command availability and proof status",
+        "pass": true
+      },
+      {
+        "detail": [],
+        "name": "Lean blocked-term scan",
+        "pass": true
+      },
+      {
+        "detail": {
+          "json_report": "problem_281_relation_dependency_payload_deletion_minimality_bridge/workstreams/P281-W01-relation-payload-deletion-minimality-bridge/p281_relation_payload_deletion_minimality_report.json",
+          "mapping_table": "problem_281_relation_dependency_payload_deletion_minimality_bridge/workstreams/P281-W01-relation-payload-deletion-minimality-bridge/p281_relation_payload_deletion_mapping.csv"
+        },
+        "name": "parseable JSON/table outputs",
+        "pass": true
+      },
+      {
+        "detail": {
+          "digest_mismatches": [],
+          "missing": [],
+          "status": "not_requested"
+        },
+        "name": "manifest consistency when updated",
+        "pass": true
+      }
+    ],
+    "failures": [],
+    "manifest_consistency": {
+      "digest_mismatches": [],
+      "missing": [],
+      "status": "not_requested"
+    },
+    "requested": true,
+    "status": "passed"
+  },
+  "status": "passed",
+  "work_order_id": "P281-W01-relation-payload-deletion-minimality-bridge"
+}

@@ -1,0 +1,31 @@
+claims:
+  - id: P752-W01-C1
+    status: checked
+    statement: >-
+      The P752-W01 artifact defines explicit public residue-summary and
+      square-gap-summary token predicates, generates 16 fresh bounded toy
+      RSA-style semiprime witness rows under 100000 excluding exact P717/P724
+      row identities, and checks a Std-only Lean guard showing that
+      summary-token equality alone is not retained CRT payload equality, exact
+      square-gap witness equality, or P011 factor-certificate evidence.
+    evidence:
+      - problem_752_square_gap_residue_symbolic_collision_guard/workstreams/P752-W01-square-gap-residue-symbolic-collision-guard/report.json
+      - problem_752_square_gap_residue_symbolic_collision_guard/workstreams/P752-W01-square-gap-residue-symbolic-collision-guard/symbolic_collision_guard_rows.csv
+      - problem_752_square_gap_residue_symbolic_collision_guard/workstreams/P752-W01-square-gap-residue-symbolic-collision-guard/SquareGapResidueSymbolicCollisionGuard.lean
+      - problem_752_square_gap_residue_symbolic_collision_guard/workstreams/P752-W01-square-gap-residue-symbolic-collision-guard/RESULT.md
+    counters:
+      summary_token_predicate_count: 2
+      symbolic_guard_theorem_count: 3
+      fresh_witness_rows: 16
+      p717_or_p724_row_identity_replay_count: 0
+      retained_crt_inference_count: 0
+      exact_square_gap_witness_inference_count: 0
+      p011_promotion_count: 0
+      unsupported_factor_claims: 0
+      missing_input_count: 0
+      unparsable_input_count: 0
+    claim_boundary: >-
+      Finite symbolic guard over generated toy RSA-style semiprime rows only;
+      no factor recovery, Fermat acceleration, practical RSA breakage, broad
+      residue search, modular-square-root search, Coppersmith/lattice/GNFS
+      execution, GPU/remote execution, or random RSA distribution claim.

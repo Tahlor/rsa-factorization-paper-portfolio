@@ -1,0 +1,34 @@
+claims:
+  - id: P086-C01
+    status: supported
+    statement: |-
+      In the generated W01 toy RSA-style semiprime rows for the finite public
+      modular-square-root predicate, coprime CRT rows are classified as
+      `coprime_crt_sqrt_branch_ambiguity` and nonunit rows with
+      `gcd(N, M) > 1` are classified as `nonunit_direct_gcd_baseline`, with
+      zero classification mismatches across 44 rows.
+    evidence:
+      - path: problem_86_modular_sqrt_nonunit_crt_precondition_gate/workstreams/P086-W01-sqrt-nonunit-crt-precondition-replay/sqrt_nonunit_crt_precondition_replay.json
+        command: python3 problem_86_modular_sqrt_nonunit_crt_precondition_gate/workstreams/P086-W01-sqrt-nonunit-crt-precondition-replay/replay_sqrt_nonunit_crt_precondition.py --self-test --write-json
+    boundary: |-
+      Generated finite rows only. Coprime rows show checked public
+      modular-square-root CRT branch ambiguity under `gcd(N, M1*M2) = 1`;
+      nonunit rows are direct gcd/divisibility baselines and are not evidence
+      of public square-root leakage, root recovery, hidden leakage, practical
+      RSA breakage, or asymptotic speed-up.
+  - id: P086-C02
+    status: supported
+    statement: |-
+      Lean checks that if `1 < Nat.gcd N M`, then there exists a common divisor
+      of `N` and `M` greater than 1, and with `Nat.gcd N M < N` the gcd is a
+      nontrivial divisor of `N`.
+    evidence:
+      - path: problem_86_modular_sqrt_nonunit_crt_precondition_gate/workstreams/P086-W01-sqrt-nonunit-crt-precondition-replay/SqrtNonunitCrtPreconditionGate.lean
+        command: lean problem_86_modular_sqrt_nonunit_crt_precondition_gate/workstreams/P086-W01-sqrt-nonunit-crt-precondition-replay/SqrtNonunitCrtPreconditionGate.lean
+        theorem_names:
+          - P086W01.sqrt_nonunit_precondition_common_divisor_of_one_lt
+          - P086W01.sqrt_nonunit_precondition_nontrivial_divisor_of_one_lt_of_lt
+    boundary: |-
+      Elementary gcd/divisibility theorem only. It does not prove square-root
+      leakage, factor recovery beyond direct public gcd computation, hidden
+      leakage, or practical RSA breakage.

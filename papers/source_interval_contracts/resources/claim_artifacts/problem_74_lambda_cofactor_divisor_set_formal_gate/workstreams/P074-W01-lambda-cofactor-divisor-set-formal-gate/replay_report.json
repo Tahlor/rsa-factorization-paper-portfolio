@@ -1,0 +1,94 @@
+{
+  "claim_boundary": "Replay covers only named toy rows with explicitly supplied lambda and candidate cofactor fields; it is not public-N or bare-lambda recovery.",
+  "rows": [
+    {
+      "catalogue": {
+        "candidate_phi": 48,
+        "candidate_sum": null,
+        "discriminant_value": 64,
+        "p030_outcome": "accepted",
+        "parity_check": true,
+        "product_check": true,
+        "reason_code": "accepted",
+        "recovered": {
+          "p": 5,
+          "q": 13
+        },
+        "square_check": true
+      },
+      "mismatches": [],
+      "missing_field_blockers": [],
+      "observed": {
+        "candidate_phi": 48,
+        "candidate_sum": 18,
+        "discriminant_value": 64,
+        "p030_outcome": "accepted",
+        "parity_check": true,
+        "product_check": true,
+        "reason_code": "accepted",
+        "recovered": {
+          "p": 5,
+          "q": 13
+        },
+        "square_check": true
+      },
+      "row_id": "p030_replay_valid_lambda_cofactor_65",
+      "row_type": "p030_replay",
+      "selected_fields": {
+        "N": 65,
+        "candidate_cofactor_value": 4,
+        "lambda": 12,
+        "true_cofactor": 4
+      },
+      "status": "ok"
+    },
+    {
+      "catalogue": {
+        "candidate_phi": 4,
+        "candidate_sum": 12,
+        "discriminant_value": 84,
+        "p030_outcome": "rejected",
+        "parity_check": false,
+        "product_check": false,
+        "reason_code": "discriminant_not_square",
+        "recovered": null,
+        "square_check": false
+      },
+      "mismatches": [],
+      "missing_field_blockers": [],
+      "observed": {
+        "candidate_phi": 4,
+        "candidate_sum": 12,
+        "discriminant_value": 84,
+        "p030_outcome": "rejected",
+        "parity_check": false,
+        "product_check": false,
+        "reason_code": "discriminant_not_square",
+        "recovered": null,
+        "square_check": false
+      },
+      "row_id": "generated_001_small_divisor_candidate",
+      "row_type": "generated_candidate",
+      "selected_fields": {
+        "N": 15,
+        "candidate_cofactor_value": 1,
+        "lambda": 4,
+        "true_cofactor": 2
+      },
+      "status": "ok"
+    }
+  ],
+  "schema": "p074_lambda_cofactor_gate_replay_v1",
+  "selected_row_ids": [
+    "p030_replay_valid_lambda_cofactor_65",
+    "generated_001_small_divisor_candidate"
+  ],
+  "source_catalogue": "/home/ubuntu/Projects/prime_factorization/rsa_factorization/problem_45_bare_lambda_cofactor_ambiguity_gate/workstreams/P045-W01-bare-lambda-cofactor-catalogue/catalogue.json",
+  "source_catalogue_sha256": "d98c8e38430357612902452e8fd6e599de2b49a9e1e7949cb8149ab6cfad869f",
+  "summary": {
+    "mismatches": 0,
+    "missing_field_blockers": [],
+    "rows": 2,
+    "status": "passed"
+  }
+}

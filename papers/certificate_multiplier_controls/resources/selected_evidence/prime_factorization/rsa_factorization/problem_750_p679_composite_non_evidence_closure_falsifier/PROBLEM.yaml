@@ -1,0 +1,128 @@
+problem:
+  id: problem_750
+  title: "P679 Composite Non-Evidence Closure Falsifier"
+  slug: p679_composite_non_evidence_closure_falsifier
+  created_at: 2026-05-26T00:06:18Z
+  source_candidate: "candidate_p679_composite_non_evidence_closure_falsifier_20260525T235729Z"
+  contribution_route: "barrier_result"
+  source_type: "self_originated"
+  paper_lane: certificate_multiplier_controls
+  manager_decision: continue_current_paper_lane
+  manager_action: retain_independent
+  main_search_effort: priority
+  research_direction_priority: 93
+  manager_decision_at: "2026-05-26T00:08:45Z"
+  manager_decision_basis: |-
+    Retain one bounded W01 after comparing P750's predecessor spine and artifact delta against the generated 2026-05-26T00:01:09+00:00 portfolio graph, duplicate-risk report, watch status, research-direction files, archive index, research_directions.json, and the certificate_multiplier_controls context pack. The graph and paper lane are crowded around P011/P643/P679/P722 and P732/P733/P735-P749 one-step deletion, graft, swap, guard, summary, metadata, and metadata-augmented nonpromotion artifacts, but they do not index a composed transition-closure/reachability artifact over their union. P750's retained delta is the narrower composite closure test: normalize the named predecessor non-evidence artifacts as a finite transition system, evaluate reachable states against P742/P732 admission/package-integrity guards, and record zero admissions, zero summary/metadata-only admissions, zero row-identity inference, zero invented fields, zero predecessor-row promotion, zero solver execution, and zero unsupported factor claims. Close after W01 or earlier if the work collapses into predecessor table replay, inferred identities, invented fields, packaging prose, or any admitted factor-certificate evidence.
+  summary: |-
+    Build a CPU-local transition closure over the P733/P735-P749 P679 deletion, graft, swap, summary, and metadata non-evidence artifacts, and verify that no finite composition creates admissible P679 factor-certificate evidence without row-local package integrity.
+  domain: "cryptanalysis"
+  field: "cryptanalysis"
+  progress_mode: "empirical_demo"
+  success_metric: |-
+    Report records parsed_input_report_count=16 for P733 and P735-P749, zero missing/unparsable inputs, transition_family_count>=8, closure_state_count>0, composite_path_count>0, admissible_without_package_integrity_count=0, admissible_from_summary_or_metadata_only_count=0, row_identity_inference_count=0, invented_field_count=0, predecessor_rows_promoted_as_new_factor_evidence=0, solver_execution_count=0, remote_or_gpu_execution_count=0, unsupported_factor_claims=0, and Lean checks composite_non_evidence_not_certificate, summary_metadata_closure_not_row_identity, and no_composite_factor_claim.
+  baseline: |-
+    The individual one-step P679 non-evidence artifacts: P733 required-field deletion, P735 denied-source splice, P736 accepted-source swap, P737 accepted-payload swap, P738 denied-payload splice, P739 denied full-package graft, P740 accepted full-package graft identity, P741 two-donor mixed-package graft, P742 package-integrity iff theorem, P743 guard irredundancy, P744 guard subset lattice, P745 digest alias nonpromotion, P746 aggregate-count signature nonpromotion, P747 pairwise summary reconstruction, P748 metadata projection, and P749 metadata-augmented summary reconstruction.
+  selection_score: "8"
+  selection_rationale: |-
+    The 2026-05-25T23:55 graph shows one dashboard-active slot, no scheduler-eligible candidate rows, and the certificate_multiplier_controls lane remains the highest-scoring active paper lane at 83/100. P733 and P735-P749 close many one-step shortcuts, but the generated graph contains no composed-transition closure artifact checking whether chained deletion, graft, swap, summary, and metadata shortcuts can create admissible P679 package evidence. This candidate is a bounded falsifiable negative result, not another import-denial matrix: the first artifact is a reachability/closure certificate over named local transition artifacts with explicit zero-admission guards.
+  first_artifact: |-
+    CPU-local composite_non_evidence_closure_rows.csv/report plus a Std-only Lean skeleton over the completed P733 and P735-P749 P679 non-evidence reports, with explicit transition-family labels and no inferred row identities.
+  claim_boundary: |-
+    Finite composed-transition nonpromotion test over completed toy RSA-semiprime P679/P011/P643/P722/P732/P733/P735-P749 local artifacts only; no certificate discovery, factor search, leakage discovery, relation generation, Coppersmith/lattice/GNFS execution, GPU/remote compute, paid APIs, private credentials, bounties, leaderboards, routine tuning, statistical cryptanalysis claim, or practical RSA-break claim.
+  stop_condition: |-
+    Stop after one composite closure report.json, composite_non_evidence_closure_rows.csv, and P679CompositeNonEvidenceClosure.lean. Stop earlier if a refreshed graph already contains this composed-transition closure artifact. Also stop if any transition requires inferred row identity or invented fields, if any composed non-evidence path becomes admissible factor-certificate evidence, or if the work only reprints the one-step P733/P735-P749 tables.
+  paper_potential: |-
+    Appendix or short section for certificate_multiplier_controls: a non-specialist reader can see that certificate evidence is closed under the documented fail-closed controls. The result rules out a plausible reviewer shortcut where individually denied transformations are chained until a row appears admissible; it is a composed-transition barrier, not an RSA break.
+  next_thread_to_tug: |-
+    Open W01 for P679 Composite Non-Evidence Closure Falsifier: load the P733 and P735-P749 report/CSV/Lean artifact summaries, normalize each deletion, source-swap, payload-swap, package-graft, guard-lattice, digest/count summary, metadata, and metadata-augmented summary result into a finite transition relation, compute the reachable closure from non-evidence states, evaluate P742/P732 admission guards on every reachable state, and emit report.json, composite_non_evidence_closure_rows.csv, and P679CompositeNonEvidenceClosure.lean.
+  right_problem_rationale: |-
+    This is a precise RSA-semiprime factor-certificate barrier around whether individually fail-closed P679 non-evidence transformations remain fail-closed when composed, which is a natural frontier question after the one-step certificate-control lane has been completed.
+  deprecation_check: |-
+    Not already solved: the 2026-05-25T23:55 portfolio graph contains P733 and P735-P749 one-step deletion, graft, swap, summary, metadata, and guard artifacts, but no composed transition-closure or reachability certificate over their union. Deprecate if a refreshed graph already contains a composite P679 non-evidence closure artifact, if W01 only reprints predecessor counters, if transition composition requires inferred row identities or invented fields, or if the route becomes governance/audit prose packaging rather than new checkable evidence.
+  source_motivation: |-
+    P742 formalizes row-local package integrity for P679 admission, P743/P744 analyze guard irredundancy and subsets, P733/P735-P741 show several deletion/graft/swap shortcuts fail, and P745-P749 show digest, count, summary, metadata, and metadata-augmented summaries fail. The graph now supports the next falsifiable shortcut: chaining these individually denied transformations. A closure artifact would make the certificate-control boundary robust against composed non-evidence laundering.
+  data_and_compute_plan: |-
+    Create workstreams/W01-p679-composite-non-evidence-closure-falsifier/build_p679_composite_non_evidence_closure.py, then run python3 workstreams/W01-p679-composite-non-evidence-closure-falsifier/build_p679_composite_non_evidence_closure.py --p733-report problem_733_p679_original_required_field_deletion_falsifier/workstreams/P733-W01-p679-original-required-field-deletion-falsifier/report.json --p733-rows problem_733_p679_original_required_field_deletion_falsifier/workstreams/P733-W01-p679-original-required-field-deletion-falsifier/original_required_field_mutation_rows.csv --p735-report problem_735_p679_denied_source_splice_nonpromotion_falsifier/workstreams/P735-W01-p679-denied-source-splice-nonpromotion-falsifier/report.json --p735-rows problem_735_p679_denied_source_splice_nonpromotion_falsifier/workstreams/P735-W01-p679-denied-source-splice-nonpromotion-falsifier/denied_source_splice_rows.csv --p736-report problem_736_p679_accepted_source_swap_nonpromotion_falsifier/workstreams/P736-W01-p679-accepted-source-swap-nonpromotion-falsifier/report.json --p736-rows problem_736_p679_accepted_source_swap_nonpromotion_falsifier/workstreams/P736-W01-p679-accepted-source-swap-nonpromotion-falsifier/accepted_source_swap_rows.csv --p737-report problem_737_p679_accepted_payload_swap_nonpromotion_falsifier/workstreams/P737-W01-p679-accepted-payload-swap-nonpromotion-falsifier/report.json --p737-rows problem_737_p679_accepted_payload_swap_nonpromotion_falsifier/workstreams/P737-W01-p679-accepted-payload-swap-nonpromotion-falsifier/accepted_payload_swap_rows.csv --p738-report problem_738_p679_denied_payload_splice_nonpromotion_falsifier/workstreams/P738-W01-p679-denied-payload-splice-nonpromotion-falsifier/report.json --p738-rows problem_738_p679_denied_payload_splice_nonpromotion_falsifier/workstreams/P738-W01-p679-denied-payload-splice-nonpromotion-falsifier/denied_payload_splice_rows.csv --p739-report problem_739_p679_denied_full_package_graft_nonpromotion_falsifier/workstreams/P739-W01-p679-denied-full-package-graft-nonpromotion-falsifier/report.json --p739-rows problem_739_p679_denied_full_package_graft_nonpromotion_falsifier/workstreams/P739-W01-p679-denied-full-package-graft-nonpromotion-falsifier/denied_full_package_graft_rows.csv --p740-report problem_740_p679_accepted_full_package_graft_identity_falsifier/workstreams/P740-W01-p679-accepted-full-package-graft-identity-falsifier/report.json --p740-rows problem_740_p679_accepted_full_package_graft_identity_falsifier/workstreams/P740-W01-p679-accepted-full-package-graft-identity-falsifier/accepted_full_package_graft_rows.csv --p741-report problem_741_p679_two_donor_mixed_package_graft_falsifier/workstreams/P741-W01-p679-two-donor-mixed-package-graft-falsifier/report.json --p742-report problem_742_p679_package_integrity_iff_lean_theorem/workstreams/P742-W01-p679-package-integrity-iff-lean-theorem/report.json --p742-index problem_742_p679_package_integrity_iff_lean_theorem/workstreams/P742-W01-p679-package-integrity-iff-lean-theorem/p679_package_integrity_index.csv --p743-report problem_743_p679_package_integrity_guard_irredundancy_theorem/workstreams/P743-W01-p679-package-integrity-guard-irredundancy-theorem/report.json --p744-report problem_744_p679_guard_subset_lattice_theorem/workstreams/P744-W01-p679-guard-subset-lattice-theorem/report.json --p745-report problem_745_p679_digest_alias_nonpromotion_falsifier/workstreams/P745-W01-p679-digest-alias-nonpromotion-falsifier/report.json --p745-rows problem_745_p679_digest_alias_nonpromotion_falsifier/workstreams/P745-W01-p679-digest-alias-nonpromotion-falsifier/digest_alias_rows.csv --p746-report problem_746_p679_aggregate_count_signature_nonpromotion_falsifier/workstreams/P746-W01-p679-aggregate-count-signature-nonpromotion-falsifier/report.json --p746-rows problem_746_p679_aggregate_count_signature_nonpromotion_falsifier/workstreams/P746-W01-p679-aggregate-count-signature-nonpromotion-falsifier/aggregate_count_signature_rows.csv --p747-report problem_747_p679_pairwise_summary_reconstruction_nonpromotion_falsifier/workstreams/P747-W01-p679-pairwise-summary-reconstruction-nonpromotion-falsifier/report.json --p747-rows problem_747_p679_pairwise_summary_reconstruction_nonpromotion_falsifier/workstreams/P747-W01-p679-pairwise-summary-reconstruction-nonpromotion-falsifier/pairwise_summary_reconstruction_rows.csv --p748-report problem_748_p679_metadata_projection_nonpromotion_falsifier/workstreams/P748-W01-p679-metadata-projection-nonpromotion-falsifier/report.json --p748-rows problem_748_p679_metadata_projection_nonpromotion_falsifier/workstreams/P748-W01-p679-metadata-projection-nonpromotion-falsifier/metadata_projection_rows.csv --p749-report problem_749_p679_metadata_augmented_summary_reconstruction_falsifier/workstreams/P749-W01-p679-metadata-augmented-summary-reconstruction-falsifier/report.json --p749-rows problem_749_p679_metadata_augmented_summary_reconstruction_falsifier/workstreams/P749-W01-p679-metadata-augmented-summary-reconstruction-falsifier/metadata_augmented_summary_rows.csv --out-json workstreams/W01-p679-composite-non-evidence-closure-falsifier/report.json --out-csv workstreams/W01-p679-composite-non-evidence-closure-falsifier/composite_non_evidence_closure_rows.csv --out-lean workstreams/W01-p679-composite-non-evidence-closure-falsifier/P679CompositeNonEvidenceClosure.lean; python3 -m json.tool workstreams/W01-p679-composite-non-evidence-closure-falsifier/report.json >/tmp/p679_composite_non_evidence_closure.json; lean workstreams/W01-p679-composite-non-evidence-closure-falsifier/P679CompositeNonEvidenceClosure.lean.
+  graph_family: |-
+    multiplier_factor_certificate
+  predecessor_spine: |-
+    P011, P643, P679, P722, P732, P733, P735, P736, P737, P738, P739, P740, P741, P742, P743, P744, P745, P746, P747, P748, P749
+  graph_duplicate_check: |-
+    new artifact delta: non-duplicate; the 2026-05-25T23:55 graph contains the individual P733 and P735-P749 one-step nonpromotion artifacts but no composite transition-closure/reachability report or Lean no-promotion skeleton over their union.
+  graph_new_artifact_delta: |-
+    New composite_non_evidence_closure_rows.csv/report and Lean skeleton representing deletion, graft, swap, guard-subset, digest/count summary, metadata, and metadata-augmented summary rows as a finite transition system and proving that reachable composed non-evidence states still do not satisfy P742/P732 package admission without row-local source, payload, identity, validator/source, and no-inference guards.
+  source_paths_or_urls:
+    - agent_system.yaml
+    - agent_scheduler/RESEARCH_AGENT_SYSTEM.md
+    - agent_scheduler/PROBLEM_SELECTION_STANDARDS.md
+    - agent_scheduler/prompts/researcher_turn.md
+    - ../reports/portfolio_graph/portfolio_graph.md
+    - ../reports/portfolio_graph/duplicate_risk_report.md
+    - ../reports/portfolio_graph/watch_status.json
+    - ../reports/research_directions/research_directions.md
+    - ../reports/research_directions/archive_index.md
+    - ../reports/research_directions/research_directions.json
+    - ../reports/research_directions/papers/certificate_multiplier_controls.md
+    - problem_733_p679_original_required_field_deletion_falsifier/workstreams/P733-W01-p679-original-required-field-deletion-falsifier/report.json
+    - problem_733_p679_original_required_field_deletion_falsifier/workstreams/P733-W01-p679-original-required-field-deletion-falsifier/original_required_field_mutation_rows.csv
+    - problem_735_p679_denied_source_splice_nonpromotion_falsifier/workstreams/P735-W01-p679-denied-source-splice-nonpromotion-falsifier/report.json
+    - problem_735_p679_denied_source_splice_nonpromotion_falsifier/workstreams/P735-W01-p679-denied-source-splice-nonpromotion-falsifier/denied_source_splice_rows.csv
+    - problem_736_p679_accepted_source_swap_nonpromotion_falsifier/workstreams/P736-W01-p679-accepted-source-swap-nonpromotion-falsifier/report.json
+    - problem_736_p679_accepted_source_swap_nonpromotion_falsifier/workstreams/P736-W01-p679-accepted-source-swap-nonpromotion-falsifier/accepted_source_swap_rows.csv
+    - problem_737_p679_accepted_payload_swap_nonpromotion_falsifier/workstreams/P737-W01-p679-accepted-payload-swap-nonpromotion-falsifier/report.json
+    - problem_737_p679_accepted_payload_swap_nonpromotion_falsifier/workstreams/P737-W01-p679-accepted-payload-swap-nonpromotion-falsifier/accepted_payload_swap_rows.csv
+    - problem_738_p679_denied_payload_splice_nonpromotion_falsifier/workstreams/P738-W01-p679-denied-payload-splice-nonpromotion-falsifier/report.json
+    - problem_738_p679_denied_payload_splice_nonpromotion_falsifier/workstreams/P738-W01-p679-denied-payload-splice-nonpromotion-falsifier/denied_payload_splice_rows.csv
+    - problem_739_p679_denied_full_package_graft_nonpromotion_falsifier/workstreams/P739-W01-p679-denied-full-package-graft-nonpromotion-falsifier/report.json
+    - problem_739_p679_denied_full_package_graft_nonpromotion_falsifier/workstreams/P739-W01-p679-denied-full-package-graft-nonpromotion-falsifier/denied_full_package_graft_rows.csv
+    - problem_740_p679_accepted_full_package_graft_identity_falsifier/workstreams/P740-W01-p679-accepted-full-package-graft-identity-falsifier/report.json
+    - problem_740_p679_accepted_full_package_graft_identity_falsifier/workstreams/P740-W01-p679-accepted-full-package-graft-identity-falsifier/accepted_full_package_graft_rows.csv
+    - problem_741_p679_two_donor_mixed_package_graft_falsifier/workstreams/P741-W01-p679-two-donor-mixed-package-graft-falsifier/report.json
+    - problem_742_p679_package_integrity_iff_lean_theorem/workstreams/P742-W01-p679-package-integrity-iff-lean-theorem/report.json
+    - problem_742_p679_package_integrity_iff_lean_theorem/workstreams/P742-W01-p679-package-integrity-iff-lean-theorem/p679_package_integrity_index.csv
+    - problem_743_p679_package_integrity_guard_irredundancy_theorem/workstreams/P743-W01-p679-package-integrity-guard-irredundancy-theorem/report.json
+    - problem_744_p679_guard_subset_lattice_theorem/workstreams/P744-W01-p679-guard-subset-lattice-theorem/report.json
+    - problem_745_p679_digest_alias_nonpromotion_falsifier/workstreams/P745-W01-p679-digest-alias-nonpromotion-falsifier/report.json
+    - problem_745_p679_digest_alias_nonpromotion_falsifier/workstreams/P745-W01-p679-digest-alias-nonpromotion-falsifier/digest_alias_rows.csv
+    - problem_746_p679_aggregate_count_signature_nonpromotion_falsifier/workstreams/P746-W01-p679-aggregate-count-signature-nonpromotion-falsifier/report.json
+    - problem_746_p679_aggregate_count_signature_nonpromotion_falsifier/workstreams/P746-W01-p679-aggregate-count-signature-nonpromotion-falsifier/aggregate_count_signature_rows.csv
+    - problem_747_p679_pairwise_summary_reconstruction_nonpromotion_falsifier/workstreams/P747-W01-p679-pairwise-summary-reconstruction-nonpromotion-falsifier/report.json
+    - problem_747_p679_pairwise_summary_reconstruction_nonpromotion_falsifier/workstreams/P747-W01-p679-pairwise-summary-reconstruction-nonpromotion-falsifier/pairwise_summary_reconstruction_rows.csv
+    - problem_748_p679_metadata_projection_nonpromotion_falsifier/workstreams/P748-W01-p679-metadata-projection-nonpromotion-falsifier/report.json
+    - problem_748_p679_metadata_projection_nonpromotion_falsifier/workstreams/P748-W01-p679-metadata-projection-nonpromotion-falsifier/metadata_projection_rows.csv
+    - problem_749_p679_metadata_augmented_summary_reconstruction_falsifier/workstreams/P749-W01-p679-metadata-augmented-summary-reconstruction-falsifier/report.json
+    - problem_749_p679_metadata_augmented_summary_reconstruction_falsifier/workstreams/P749-W01-p679-metadata-augmented-summary-reconstruction-falsifier/metadata_augmented_summary_rows.csv
+  publication_triage:
+    schema_version: publication_triage_v1
+    source: worker_result
+    abstract: |-
+      P750 completed one bounded certificate_multiplier_controls worker artifact. W01 composed the completed P733/P735-P749 P679 deletion, graft, swap, guard, digest/count summary, metadata, and metadata-augmented non-evidence artifacts into a finite transition-closure test, then checked reachable states against P742/P732 row-local package-integrity and admission guards. The checked report records 16 parsed predecessor reports, 15 transition families, 30 closure rows, 15 composite paths, zero admissions without package integrity, zero summary/metadata-only admissions, zero row-identity inference, zero invented fields, zero predecessor-row promotion, zero solver/search/remote/GPU execution, and zero unsupported factor claims. No RSA break or factor recovery is claimed.
+    what_happened: "Worker W01 built and validated the assigned composite transition-closure report, CSV, and Std-only Lean skeleton over the P733/P735-P749 non-evidence union."
+    why_it_matters: |-
+      Appendix or short section for certificate_multiplier_controls: a non-specialist reader can see that certificate evidence is closed under the documented fail-closed controls. The result rules out a plausible reviewer shortcut where individually denied transformations are chained until a row appears admissible; it is a composed-transition barrier, not an RSA break.
+    stopped_because: "W01 completed the only authorized bounded artifact for this route; further work would need a future graph-backed row-local artifact delta beyond composite non-evidence closure."
+    stop_category: goal_achieved
+    stop_label: "composite non-evidence closure complete"
+    recommendation: section_in_publication
+    recommendation_label: "Use as certificate-controls appendix evidence"
+    meta_review_score_100: 61
+    novelty_usefulness_score_100: 80
+    progress_score_100: 100
+    confidence_score_100: 74
+    evidence_kind: mixed_evidence
+    evidence_label: "CPU-local transition-closure report/CSV plus Std-only Lean skeleton"
+    started_at: "2026-05-26T00:06:18Z"
+    stopped_at: "2026-05-26T00:20:11Z"
+    paper_lane: certificate_multiplier_controls
+    manager_decision: continue_current_paper_lane
+    manager_action: retain_independent
+    main_search_effort: priority
+    manager_decision_at: "2026-05-26T00:08:45Z"
+
+status:
+  lifecycle: complete
+  manager_review_required: true
+  last_manager_review_at: "2026-05-26T00:08:45Z"
+  active_work_order: ""
+  last_completed_work_order: P750-W01-p679-composite-non-evidence-closure-falsifier

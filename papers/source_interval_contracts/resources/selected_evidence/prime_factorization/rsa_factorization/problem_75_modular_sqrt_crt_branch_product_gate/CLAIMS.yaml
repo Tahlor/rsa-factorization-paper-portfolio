@@ -1,0 +1,73 @@
+claims:
+  - id: P075-W01-source-replay-zero-mismatches
+    status: checked
+    scope: finite_named_rows
+    statement: >-
+      For P016 source rows 7 and 22 / P062 rows
+      row_00_pow2_to_2_pow_8_bits32_sample0 and
+      row_02_pow3_to_3_pow_5_bits32_sample0, the P075-W01 CPU replay reports
+      zero mismatches for N, M, true residues, witness residues, square
+      residues, and P062 row references.
+    evidence:
+      - problem_75_modular_sqrt_crt_branch_product_gate/workstreams/P075-W01-crt-composed-branch-product-gate/crt_composed_branch_product_replay.json
+      - problem_75_modular_sqrt_crt_branch_product_gate/workstreams/P075-W01-crt-composed-branch-product-gate/RESULT.md
+    command: >-
+      python3 problem_75_modular_sqrt_crt_branch_product_gate/workstreams/P075-W01-crt-composed-branch-product-gate/replay_crt_composed_branch_product_gate.py --self-test
+    limitations: >-
+      Finite replay only; no factor recovery, hidden leakage, asymptotic
+      speed-up, or practical RSA-break claim.
+  - id: P075-W01-product-modulus-public-predicate-nonunique
+    status: checked
+    scope: finite_product_modulus_62208
+    statement: >-
+      For N = 3803090353 and M = 62208, Lean checks a finite nonunique
+      public-predicate theorem for distinct residues 61753 and 13369, and the
+      CPU replay checks that all four CRT branch residues 61753, 13369, 31,
+      and 13855 are distinct modulo 62208 and satisfy the composed public
+      predicate.
+    evidence:
+      - problem_75_modular_sqrt_crt_branch_product_gate/workstreams/P075-W01-crt-composed-branch-product-gate/crt_composed_branch_product_gate.lean
+      - problem_75_modular_sqrt_crt_branch_product_gate/workstreams/P075-W01-crt-composed-branch-product-gate/crt_composed_branch_product_replay.json
+      - problem_75_modular_sqrt_crt_branch_product_gate/workstreams/P075-W01-crt-composed-branch-product-gate/RESULT.md
+    checked_theorems:
+      - P075W01.true_true_public_predicate
+      - P075W01.true_witness_public_predicate
+      - P075W01.witness_true_public_predicate
+      - P075W01.witness_witness_public_predicate
+      - P075W01.branch_product_public_predicate_nonunique
+      - P075W01.all_four_branch_residues_distinct_mod
+    commands:
+      - lean problem_75_modular_sqrt_crt_branch_product_gate/workstreams/P075-W01-crt-composed-branch-product-gate/crt_composed_branch_product_gate.lean
+      - rg -n "s[o]rry|adm[i]t|ax[i]om|uns[a]fe" problem_75_modular_sqrt_crt_branch_product_gate/workstreams/P075-W01-crt-composed-branch-product-gate
+    limitations: >-
+      Finite constants only; the Lean artifact is not a general CRT theorem
+      and does not claim factor recovery, hidden leakage, asymptotic speed-up,
+      or practical RSA breakage.
+  - id: P075-W02-crt-public-predicate-product-lemma
+    status: checked
+    scope: coprime_public_moduli_congruence_witnesses
+    statement: >-
+      Lean checks an integer-congruence form of the CRT product predicate
+      lemma: for coprime public moduli m1 and m2, component public-predicate
+      witnesses compose to a product-modulus witness when the product residue
+      reduces to the component residues and the product square witness has
+      square residue matching each component square witness. Lean also checks
+      that noncongruence modulo either component implies noncongruence modulo
+      the product under the same coprime positive-modulus theorem context.
+    evidence:
+      - problem_75_modular_sqrt_crt_branch_product_gate/workstreams/P075-W02-crt-public-predicate-product-lemma/crt_public_predicate_product_lemma.lean
+      - problem_75_modular_sqrt_crt_branch_product_gate/workstreams/P075-W02-crt-public-predicate-product-lemma/RESULT.md
+    checked_theorems:
+      - P075W02.public_predicate_product_of_crt_components
+      - P075W02.crt_product_residues_distinct_of_component_distinct
+      - P075W02.w01_four_product_witnesses_from_product_lemma
+    commands:
+      - lean problem_75_modular_sqrt_crt_branch_product_gate/workstreams/P075-W02-crt-public-predicate-product-lemma/crt_public_predicate_product_lemma.lean
+      - rg -n "s[o]rry|adm[i]t|ax[i]om|uns[a]fe" problem_75_modular_sqrt_crt_branch_product_gate/workstreams/P075-W02-crt-public-predicate-product-lemma
+    limitations: >-
+      The reusable theorem is an integer divisibility congruence statement,
+      not a standalone proof of CRT representative existence from arbitrary
+      component residues. It supports only public-predicate CRT composition
+      and the named W01 finite instantiation; it does not claim factor
+      recovery, hidden leakage, asymptotic speed-up, lattice/Coppersmith/GNFS
+      relevance, or practical RSA breakage.

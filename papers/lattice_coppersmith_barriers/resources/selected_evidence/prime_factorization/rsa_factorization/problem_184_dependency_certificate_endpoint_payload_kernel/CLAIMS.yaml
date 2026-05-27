@@ -1,0 +1,38 @@
+claims:
+  - id: P184-W01-endpoint-payload-kernel
+    status: verified
+    updated_at: "2026-05-23T03:28:08Z"
+    claim: >-
+      For the finite retained P073/P098/P110/P122/P144/P165/P166 predecessor
+      artifacts replayed by P184-W01, the fail-closed endpoint-payload kernel
+      labels only three endpoint-permission rows as
+      allow_endpoint_payload_kernel and labels 342 rows as denied; no
+      supplied-mask-only, public-discovery-only, unsupported,
+      endpoint-payload-missing, relation-join-without-strict-replay,
+      drifted, under-specified, or invented-provenance row is promoted as
+      allowed.
+    evidence:
+      report: problem_184_dependency_certificate_endpoint_payload_kernel/workstreams/P184-W01-endpoint-payload-kernel/p184_endpoint_payload_kernel_report.json
+      summary: problem_184_dependency_certificate_endpoint_payload_kernel/workstreams/P184-W01-endpoint-payload-kernel/p184_endpoint_payload_kernel_summary.csv
+      script: problem_184_dependency_certificate_endpoint_payload_kernel/workstreams/P184-W01-endpoint-payload-kernel/p184_endpoint_payload_kernel.py
+      lean: problem_184_dependency_certificate_endpoint_payload_kernel/workstreams/P184-W01-endpoint-payload-kernel/endpoint_payload_kernel_bridge.lean
+      manifest: problem_184_dependency_certificate_endpoint_payload_kernel/artifacts/manifest.json
+    verification:
+      commands:
+        - python3 problem_184_dependency_certificate_endpoint_payload_kernel/workstreams/P184-W01-endpoint-payload-kernel/p184_endpoint_payload_kernel.py --self-test --update-manifest
+        - python3 -m json.tool problem_184_dependency_certificate_endpoint_payload_kernel/workstreams/P184-W01-endpoint-payload-kernel/p184_endpoint_payload_kernel_report.json >/dev/null
+        - python3 -m json.tool problem_184_dependency_certificate_endpoint_payload_kernel/artifacts/manifest.json >/dev/null
+        - lean problem_184_dependency_certificate_endpoint_payload_kernel/workstreams/P184-W01-endpoint-payload-kernel/endpoint_payload_kernel_bridge.lean
+        - rg -n "s[o]rry|adm[i]t|ax[i]om|uns[a]fe" problem_184_dependency_certificate_endpoint_payload_kernel/workstreams/P184-W01-endpoint-payload-kernel
+      theorem_names:
+        - suppliedMaskOnlyDenied
+        - publicDiscoveryOnlyDenied
+        - unsupportedEndpointDenied
+        - endpointPayloadMissingDenied
+        - relationJoinWithoutStrictReplayDenied
+        - driftOrUnknownDenied
+        - allowedEndpointPayloadKernelHasEvidence
+    boundaries:
+      - Finite retained local artifact rows only.
+      - No new relation generation, dependency discovery, factor recovery, RSA break, or asymptotic claim.
+      - The three allowed rows are duplicate views of the same retained P036:32-0 | P098:32-0 endpoint evidence through P144, P165, and P166, not independent discoveries.

@@ -1,0 +1,63 @@
+problem:
+  id: problem_79
+  title: "Coppersmith Sumset Support Lower-Bound Formal Gate"
+  slug: coppersmith_sumset_support_lower_bound_formal_gate
+  created_at: 2026-05-22T11:00:04Z
+  source_candidate: "candidate_coppersmith_sumset_support_lower_bound_formal_gate_20260522T093912Z"
+  contribution_route: "unpublished_formalization"
+  source_type: "self_originated"
+  summary: |-
+    Formalize the monomial-support lower-bound gate behind finite Coppersmith source audits.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "lean_proof"
+  success_metric: |-
+    Lean checks one finite support/sumset lower-bound lemma or records a precise proof blocker, and CPU replay reports zero mismatch for at least six selected P057 rows.
+  baseline: |-
+    P057 finite sumset/monomial-budget audit, P024 template source audit, and P020 source-independence normal form.
+  selection_score: "8"
+  selection_rationale: |-
+    Novelty: turns finite row-decision accounting into a checked set-cardinality intake condition. Importance: Coppersmith proposals can overclaim when monomial support is just direct enumeration in disguise. Tractability: first theorem is finite set/list cardinality over small rows; replay uses stored JSON.
+  first_artifact: |-
+    Define a finite set-support predicate for one P057 public-product rewrite control and prove or block a small Lean cardinality lower-bound, with CPU replay of selected support-size rows.
+  claim_boundary: |-
+    Claims are limited to Coppersmith-template source/accounting intake for finite rows. No LLL/BKZ run, root recovery, lattice speed-up, GNFS relevance, or practical RSA break is claimed.
+  stop_condition: |-
+    Stop if the theorem target only restates P057 row fields without a reusable finite-set predicate, or if row support data are insufficient for replay.
+  paper_potential: |-
+    Publishable as a narrow RSA semiprime factorization-barrier note if the first artifact turns the sourced ambiguity or certificate boundary into reproducible CPU evidence or a Lean-checkable statement.
+  next_thread_to_tug: |-
+    Define a finite set-support predicate for one P057 public-product rewrite control and prove or block a small Lean cardinality lower-bound, with CPU replay of selected support-size rows.
+  right_problem_rationale: |-
+    Fits the frontier as a Coppersmith-adjacent barrier with a Lean-checkable start.
+  deprecation_check: |-
+    Stop if the theorem target only restates P057 row fields without a reusable finite-set predicate, or if row support data are insufficient for replay.
+  source_motivation: |-
+    P057 closed as a finite source/accounting barrier with exact support and sumset metrics. A narrow formal gate could make the support-size lower-bound condition reusable for future Coppersmith intake without running lattice tuning.
+  data_and_compute_plan: |-
+    Lean/list skeleton plus CPU replay over existing P057 JSON; no routine GNFS tuning, no lattice parameter tuning, no remote compute, no GPU work, and no paid APIs.
+  source_paths_or_urls:
+    - problem_57_coppersmith_sumset_monomial_budget_gate/STATUS.md
+    - problem_57_coppersmith_sumset_monomial_budget_gate/workstreams/P057-W01-sumset-monomial-budget-audit/sumset_monomial_budget_audit_report.json
+    - problem_24_coppersmith_template_source_audit/workstreams/P024-W01-template-source-audit-table/template_source_audit_report.json
+    - problem_20_coppersmith_source_independence_normal_form/STATUS.md
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: 2026-05-22T11:23:41Z
+  closed_by: "problem_79_manager"
+  close_reason: "success metric met; finite support/sumset lower-bound formal gate complete"
+  close_decision_basis: |-
+    P079-W01 completed the promised first artifact. The CPU-local replay
+    selected all seven named P057 rows, recomputed support, pair-sumset, and
+    triple-sumset metrics from stored support vectors, and reported zero
+    expected-vs-observed metric mismatches with no missing rows. The Lean file
+    `SupportSumsetLowerBound.lean` checks reusable finite support/sumset
+    lower-bound theorems `P079.support_card_le_pair_sumset_card` and
+    `P079.support_card_le_triple_sumset_card`, plus public-product rewrite and
+    declared-source control row instantiations, with no sorry/admit/axiom/unsafe
+    placeholder matches. No further narrow solver order is justified without
+    broadening into paper polish, lattice/root-recovery work, Coppersmith
+    recovery claims, ordinary-RSA leakage, GNFS tuning, remote compute, GPU
+    work, paid APIs, private credentials, or practical RSA-break claims.

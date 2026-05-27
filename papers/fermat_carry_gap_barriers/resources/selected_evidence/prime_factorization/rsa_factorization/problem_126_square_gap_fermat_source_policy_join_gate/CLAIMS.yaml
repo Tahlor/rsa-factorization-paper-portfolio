@@ -1,0 +1,41 @@
+claims:
+  - id: P126-W01-source-policy-coverage
+    status: checked
+    evidence:
+      - problem_126_square_gap_fermat_source_policy_join_gate/workstreams/P126-W01-square-gap-fermat-source-policy-linter/source_policy_verdicts.json
+      - problem_126_square_gap_fermat_source_policy_join_gate/workstreams/P126-W01-square-gap-fermat-source-policy-linter/source_policy_summary.md
+    statement: |-
+      The P126 W01 linter classified exactly 720 retained square-gap/Fermat
+      predecessor rows: 108 P002, 504 P006, five P009, eight P025, 90 P067,
+      and five P078 rows.
+    boundary: |-
+      Finite retained local artifacts only; no new Fermat search, close-prime
+      detector, public-N shortcut theorem, asymptotic speedup, GNFS/lattice
+      progress, or practical RSA breakage is claimed.
+  - id: P126-W01-source-policy-guards
+    status: checked
+    evidence:
+      - problem_126_square_gap_fermat_source_policy_join_gate/workstreams/P126-W01-square-gap-fermat-source-policy-linter/source_policy_verdicts.json
+      - problem_126_square_gap_fermat_source_policy_join_gate/workstreams/P126-W01-square-gap-fermat-source-policy-linter/RESULT.md
+    statement: |-
+      The W01 report records zero finite-claim inherited drift, zero supplied
+      balance/ratio rows promoted as public speedups, zero close-prime family
+      replay rows promoted as public-N shortcuts, and zero unsupported
+      public-speedup verdict rows.
+    boundary: |-
+      P006 veto false-negative rows are retained as audit-only adaptive
+      transcript no-gain rows, not as sound public filters.
+  - id: P126-W01-verdict-counts
+    status: checked
+    evidence:
+      - problem_126_square_gap_fermat_source_policy_join_gate/workstreams/P126-W01-square-gap-fermat-source-policy-linter/source_policy_verdicts.json
+    statement: |-
+      The W01 final verdict counts are:
+      public_fixed_predicate_barrier=108,
+      adaptive_transcript_no_public_gain=504,
+      fermat_gap_lower_bound_witness=5,
+      supplied_balance_ratio_endpoint=98, and
+      close_prime_first_success=5.
+    boundary: |-
+      Verdicts are source-policy labels over named retained rows and do not
+      assert new factoring efficiency from public N alone.

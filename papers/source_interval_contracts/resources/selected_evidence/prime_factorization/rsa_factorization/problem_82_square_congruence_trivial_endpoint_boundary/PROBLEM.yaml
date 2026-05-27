@@ -1,0 +1,68 @@
+problem:
+  id: problem_82
+  title: "Square-Congruence Trivial Endpoint Boundary"
+  slug: square_congruence_trivial_endpoint_boundary
+  created_at: 2026-05-22T11:16:18Z
+  source_candidate: "candidate_square_congruence_trivial_endpoint_boundary_20260522T093912Z"
+  contribution_route: "unpublished_formalization"
+  source_type: "self_originated"
+  summary: |-
+    Separate valid square congruences from nontrivial factor certificates at the gcd endpoint.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "lean_proof"
+  success_metric: |-
+    Lean checks one nontrivial/trivial endpoint classifier or records the exact blocker, and CPU replay accepts at least one nontrivial fixture while marking at least one gcd-trivial fixture with zero reason-code mismatches.
+  baseline: |-
+    P011 proof-carrying factor certificate kernel, P059 supplied certificate predicate, P061 finite-list dependency kernel, and P073 supplied-mask minimality gate.
+  selection_score: "8"
+  selection_rationale: |-
+    Novelty: isolates endpoint triviality after dependency validity and mask minimality. Importance: relation-yield papers can conflate square congruences with nontrivial factors. Tractability: gcd endpoint checks and plus/minus congruence cases are small arithmetic fixtures.
+  first_artifact: |-
+    Lean-check a theorem-shaped endpoint classifier for supplied x^2 == y^2 mod N fixtures and replay one nontrivial and one gcd-trivial relation certificate row.
+  claim_boundary: |-
+    Claims are limited to supplied square-congruence certificates and gcd endpoint classification. No relation generation, dependency discovery, smoothness yield, GNFS speed-up, lattice claim, or practical RSA break is made.
+  stop_condition: |-
+    Stop if P011 already fully covers the endpoint classification needed for P073/P061, or if no stored gcd-trivial and nontrivial fixtures can be paired.
+  paper_potential: |-
+    Publishable as a narrow RSA semiprime factorization-barrier note if the first artifact turns the sourced ambiguity or certificate boundary into reproducible CPU evidence or a Lean-checkable statement.
+  next_thread_to_tug: |-
+    Lean-check a theorem-shaped endpoint classifier for supplied x^2 == y^2 mod N fixtures and replay one nontrivial and one gcd-trivial relation certificate row.
+  right_problem_rationale: |-
+    Fits the frontier as exact certificate infrastructure for RSA square-congruence mechanisms.
+  deprecation_check: |-
+    Stop if P011 already fully covers the endpoint classification needed for P073/P061, or if no stored gcd-trivial and nontrivial fixtures can be paired.
+  source_motivation: |-
+    Several certificate tracks accept supplied square congruences but must distinguish nontrivial gcd endpoints from x congruent to plus/minus y modulo N. A compact endpoint boundary would stop relation claims from counting gcd-trivial dependencies as factor certificates.
+  data_and_compute_plan: |-
+    Lean theorem skeleton plus CPU fixture replay; no new relation scans, remote compute, GPU work, paid APIs, private credentials, or GNFS tuning.
+  source_paths_or_urls:
+    - problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W01-factor-certificate-kernel/factor_certificate_kernel.lean
+    - problem_59_cfrac_certificate_linter_formal_gate/workstreams/P059-W02-lean-supplied-certificate-predicate/supplied_certificate_predicate.lean
+    - problem_61_finite_list_dependency_certificate_kernel/workstreams/P061-W01-finite-list-dependency-kernel/finite_list_dependency_kernel.lean
+    - problem_73_dependency_mask_minimality_gate/STATUS.md
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: "2026-05-22T11:35:58Z"
+  closed_by: "problem_82_manager"
+  close_reason: "success metric met; endpoint-boundary classifier and appendix package complete"
+  close_decision_basis: |-
+    P082-W01 produced the requested supplied square-congruence endpoint
+    classifier and paired CPU replay. The Lean file checks the promoted
+    endpoint classifier and named P073/P036/P014 and P073/P036/P018 fixture
+    theorem fragments with no forbidden proof-placeholder or unsafe-token
+    matches. The replay recomputes square-congruence validity, plus/minus gcd
+    endpoints, endpoint classes, selected branch, and reason code for the
+    required nontrivial and gcd-trivial fixture rows with zero expected-vs-
+    observed mismatches.
+
+    P082-W02 produced the bounded appendix package and verified its
+    machine-readable table against the W01 replay report. A new W02 Lean bridge
+    was not opened because W01 already checks the theorem-shaped classifier and
+    named fixture fragments; a W02 Lean file would duplicate W01 or promote no
+    distinct theorem. The retained P073 source evidence supports exactly the
+    two endpoint-relevant certificate rows already replayed, plus one toy mask
+    row without square-congruence endpoint fields, so no broader retained-row
+    replay or claim-bounded W03 remains without a new source artifact.

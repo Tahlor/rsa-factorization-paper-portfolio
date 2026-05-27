@@ -1,0 +1,60 @@
+problem:
+  id: problem_34
+  title: "Multiplier Fermat Offset Transfer Barrier"
+  slug: multiplier_fermat_offset_transfer_barrier
+  created_at: 2026-05-22T05:53:30Z
+  source_candidate: "candidate_multiplier_fermat_offset_transfer_barrier_20260522T053806Z"
+  contribution_route: "unpublished_formalization"
+  source_type: "self_originated"
+  summary: |-
+    Formalize the exact Fermat-offset boundary for public multiplier near-square claims.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "lean_proof"
+  success_metric: |-
+    Lean checks at least one exact offset-transfer lemma for kN factor pairs, and CPU fixtures show zero mismatches against P017-style Fermat offset calculations.
+  baseline: |-
+    P017 public multiplier no-improvement benchmark, P025 balanced-gap Fermat lower-bound route, and P028 supplied certificate transfer boundary.
+  selection_score: "8"
+  selection_rationale: |-
+    It addresses a recurring mechanism with a named baseline and conservative claim boundary.
+  first_artifact: |-
+    State a Lean-ready theorem relating Fermat's first offset for kN to the distance between factors of a chosen factorization of kN, then replay P017 small multiplier examples as fixtures.
+  claim_boundary: |-
+    Claims are finite lower-bound or transfer statements about Fermat offsets for supplied public multipliers k. No claim says useful k values are easy to find or improve RSA factoring.
+  stop_condition: |-
+    Stop if all theorem content is already present in P013/P025/P028, or if meaningful transfer requires hidden knowledge of p or q beyond supplied certificates.
+  paper_potential: |-
+    A concise theorem-backed barrier explaining why public near-square multipliers require an exact factor-pair improvement, not just a visually smaller square gap.
+  next_thread_to_tug: |-
+    Extract P017 example rows where kN is closer to a square, then express the exact factor-pair gap that Fermat actually sees.
+  right_problem_rationale: |-
+    Fits the frontier as a semiprime-specific square-gap barrier with CPU fixtures and a Lean-checkable proof skeleton.
+  deprecation_check: |-
+    Deprecate if the result is just P017's empirical no-improvement table or P025/P028 with variable names changed.
+  source_motivation: |-
+    P017 found no public near-square multiplier family clearing its improvement gate, P025 formalizes balanced-gap lower bounds, and P028 separates supplied multiplier certificates from multiplier search. A multiplier-specific offset theorem can make the barrier reusable.
+  data_and_compute_plan: |-
+    Lean-ready natural-number inequalities plus CPU fixtures for small k,N,p,q examples. No multiplier searches except deterministic sanity fixtures; no remote compute or GNFS tuning.
+  source_paths_or_urls:
+    - problem_17_public_multiplier_near_square_bias_barrier/STATUS.md
+    - problem_17_public_multiplier_near_square_bias_barrier/workstreams/P017-W01-public-near-square-multiplier-benchmark/RESULT.md
+    - problem_25_balanced_gap_fermat_offset_lower_bound/STATUS.md
+    - problem_28_multiplier_congruence_certificate_transfer/STATUS.md
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: 2026-05-22T06:09:52Z
+  closed_by: "problem_34_manager"
+  close_reason: "success metric met; reusable supplied-multiplier Fermat offset barrier complete"
+  close_decision_basis: |-
+    P034-W01 produced a checked Lean certificate for the supplied factor-pair
+    midpoint, scan-offset, and explicit no-earlier-square first-success
+    statements, then replayed all 240 retained P017 public multiplier rows
+    with zero mismatches. The result is not merely P025 or P028 renamed: P025
+    covers balanced-gap lower bounds and P028 covers supplied square-congruence
+    transfer, while P034 packages the multiplier-specific factor-pair offset
+    boundary that explains what Fermat on supplied kN actually sees. No further
+    solver order is justified inside this problem; paper integration can cite
+    the W01 result and durable claims directly.

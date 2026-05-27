@@ -1,0 +1,114 @@
+problem:
+  id: problem_257
+  title: "Coppersmith Witness Payload Minimality Lean Guard"
+  slug: coppersmith_witness_payload_minimality_lean_guard
+  created_at: 2026-05-23T08:48:19Z
+  source_candidate: "candidate_coppersmith_witness_payload_minimality_lean_guard_20260523T080711Z"
+  contribution_route: "unpublished_formalization"
+  source_type: "self_originated"
+  summary: |-
+    Turn Coppersmith witness and payload deletion controls into a Lean minimality guard.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "lean_proof"
+  success_metric: |-
+    Replay P168/P176/P192/P243 with zero inherited drift and zero unmapped labels; Lean must deny no_leak_rewrite_only, template_source_declared, monomial_budget_only, witness_source_declared, explicit_witness_deleted, endpoint_payload_deleted, and unsupported_coppersmith_public_claim rows unless endpoint_certificate_present, root_recovery_ready, or equivalent explicit witness payload is retained.
+  baseline: |-
+    P168 no-leak normal form, P176 witness support minimality matrix, P192 no-leak witness denial Lean ladder, and P243 witness payload deletion controls.
+  selection_score: "9"
+  selection_rationale: |-
+    P243 showed 4,098 deterministic witness/payload deletion mutations with zero endpoint-ready or root-recovery-ready promotions. Lean can preserve that boundary so future Coppersmith candidates cannot treat no-leak rewrites or source declarations as public factor evidence.
+  first_artifact: |-
+    Build a Lean guard with no_leak_rewrite_only, template_source_declared, monomial_budget_only, witness_source_declared, explicit_witness_deleted, endpoint_payload_deleted, endpoint_certificate_present, root_recovery_ready, and unsupported_coppersmith_public_claim constructors.
+  claim_boundary: |-
+    Finite retained Coppersmith template, no-leak rewrite, monomial-budget, supplied-leak-source, witness-payload, endpoint-certificate, and root-recovery-control rows only; no new Coppersmith attack, lattice reduction, polynomial construction search, GNFS tuning, GPU or remote compute, paid API, private credential, bounty, leaderboard, or practical RSA break.
+  stop_condition: |-
+    Stop if P243 labels cannot be represented without changing P192 meanings, if an equivalent Lean guard already exists, or if progress requires lattice reduction or constructing new Coppersmith polynomials.
+  paper_potential: |-
+    Section potential: Coppersmith witness minimality guard. A non-specialist abstract can say a Coppersmith-style public rewrite or template source is not a factorization result; the route needs an explicit retained root witness or endpoint payload, and deleting that evidence makes every tested row fail closed.
+  next_thread_to_tug: |-
+    Use P243's 4,098 mutation rows as the row spine and map positive and negative controls into the existing P192 constructor ladder.
+  right_problem_rationale: |-
+    Fits the preferred Coppersmith verifier-boundary track and starts from a local mutation table rather than GPU or lattice-heavy work.
+  deprecation_check: |-
+    Deprecate before promotion if P243 or a successor already records a Lean guard for deleted witness payloads and no-leak rewrite-only rows.
+  source_motivation: |-
+    P168 normalized no-leak rewrites, P176 measured witness support minimality, P192 formalized denial constructors, and P243 stress-tested explicit witness and endpoint payload deletion.
+  data_and_compute_plan: |-
+    CPU-local replay of P243 mutation outputs plus Std-only Lean; no lattice reduction, root search, GPUs, paid APIs, private credentials, bounties, leaderboards, remote accelerators, or GNFS tuning.
+  source_paths_or_urls:
+    - problem_168_coppersmith_no_leak_rewrite_normal_form/workstreams/P168-W01-coppersmith-no-leak-normal-form-replay/no_leak_normal_form_report.json
+    - problem_168_coppersmith_no_leak_rewrite_normal_form/workstreams/P168-W01-coppersmith-no-leak-normal-form-replay/no_leak_normal_form_table.csv
+    - problem_176_coppersmith_witness_support_minimality_matrix/workstreams/P176-W01-coppersmith-witness-support-minimality-matrix/coppersmith_witness_support_minimality_report.json
+    - problem_192_coppersmith_no_leak_witness_denial_lean_ladder/workstreams/P192-W01-no-leak-witness-denial-lean-ladder/P192NoLeakWitnessDenialLadder.lean
+    - problem_192_coppersmith_no_leak_witness_denial_lean_ladder/workstreams/P192-W01-no-leak-witness-denial-lean-ladder/p192_no_leak_witness_denial_report.json
+    - problem_243_coppersmith_witness_payload_deletion_controls/workstreams/P243-W01-witness-payload-deletion-controls/p243_witness_payload_deletion_report.json
+    - problem_243_coppersmith_witness_payload_deletion_controls/workstreams/P243-W01-witness-payload-deletion-controls/p243_witness_payload_deletion_mutations.csv
+  publication_triage:
+    schema_version: publication_triage_v1
+    source: manager_closure_20260523T091104Z
+    abstract: |-
+      Problem 257 closed after converting the P243 Coppersmith witness/payload
+      deletion-control rows into a deterministic CPU-local replay and Std-only
+      Lean minimality guard. W01 validates the named P168/P176/P192/P243
+      predecessor artifacts, maps all 4,098 P243 mutation/control rows into
+      the closed P257 vocabulary with zero inherited drift, zero silent drops,
+      and zero unmapped labels, and records zero endpoint-ready or
+      root-recovery-ready rows after mapping. The Lean guard proves that
+      no-leak rewrites, template/source declarations, monomial-budget-only
+      rows, witness-source declarations, explicit witness deletions, endpoint
+      payload deletions, and unsupported public Coppersmith claims are not
+      endpoint/root-recovery evidence. Allowed endpoint/root-recovery evidence
+      requires both explicit endpoint-certificate and root-recovery-ready
+      witness evidence. This is finite proof-facing Coppersmith intake hygiene,
+      not a Coppersmith attack, lattice result, GNFS result, public-N factor
+      recovery, or practical RSA break.
+    what_happened: "P257-W01 completed the deterministic replay checker, compact JSON report, mapped-label CSV, manifest entry, RESULT note, and Std-only Lean guard over the named local predecessor artifacts."
+    why_it_matters: |-
+      A public rewrite, template declaration, monomial budget, or source label
+      is easy to overread as Coppersmith readiness. The useful publication
+      contribution is a compact formal guard saying those rows fail closed
+      unless explicit endpoint-certificate and root-recovery-ready witness
+      evidence is retained, with P243's finite deletion suite as reproducible
+      row evidence.
+    stopped_because: "The scoped W01 success metric is met; further solver work would repackage the same finite guard or broaden into new Coppersmith polynomial construction, lattice reduction, root recovery, public-N factor recovery, GNFS experiments, remote compute, or practical RSA-break claims outside P257's boundary."
+    stop_category: goal_achieved
+    stop_label: "finite Coppersmith witness/payload minimality Lean guard complete"
+    recommendation: section_in_publication
+    recommendation_label: "Use as Coppersmith witness minimality guard section material"
+    meta_review_score_100: 76
+    novelty_usefulness_score_100: 86
+    progress_score_100: 100
+    confidence_score_100: 86
+    evidence_kind: mixed_evidence
+    evidence_label: "CPU-local replay checker plus Std-only Lean Coppersmith minimality guard"
+    started_at: "2026-05-23T08:48:19Z"
+    stopped_at: "2026-05-23T09:11:04Z"
+    reviewed_at: "2026-05-23T09:11:04Z"
+    evidence_paths:
+      - problem_257_coppersmith_witness_payload_minimality_lean_guard/manager_reviews/20260523T084959Z_initial_manager_review.md
+      - problem_257_coppersmith_witness_payload_minimality_lean_guard/manager_reviews/20260523T091104Z_closure_review.md
+      - problem_257_coppersmith_witness_payload_minimality_lean_guard/work_orders/P257-W01-coppersmith-witness-payload-minimality-lean-guard.yaml
+      - problem_257_coppersmith_witness_payload_minimality_lean_guard/workstreams/P257-W01-coppersmith-witness-payload-minimality-lean-guard/RESULT.md
+      - problem_257_coppersmith_witness_payload_minimality_lean_guard/workstreams/P257-W01-coppersmith-witness-payload-minimality-lean-guard/p257_coppersmith_witness_payload_minimality_report.json
+      - problem_257_coppersmith_witness_payload_minimality_lean_guard/workstreams/P257-W01-coppersmith-witness-payload-minimality-lean-guard/p257_mapped_label_table.csv
+      - problem_257_coppersmith_witness_payload_minimality_lean_guard/workstreams/P257-W01-coppersmith-witness-payload-minimality-lean-guard/P257CoppersmithWitnessPayloadMinimalityGuard.lean
+      - problem_257_coppersmith_witness_payload_minimality_lean_guard/artifacts/manifest.json
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: "2026-05-23T09:11:04Z"
+  closed_by: "problem_257_manager"
+  close_reason: "success metric met; finite Coppersmith witness/payload minimality Lean guard complete"
+  close_decision_basis: |-
+    P257-W01 passes the replay checker self-test, JSON and manifest parse
+    gates, proof-token scan, and local Lean check. The artifact validates exact
+    P168/P176/P192/P243 predecessor expectations, maps all 4,098 P243
+    mutation/control rows into the closed P257 constructor vocabulary, records
+    zero inherited drift, zero silent drops, zero unmapped labels, zero
+    endpoint-ready rows, zero root-recovery-ready rows, and zero unsupported
+    label promotions, and proves the finite denial/allowed-evidence theorems in
+    Std-only Lean. No second solver work order is opened because the finite
+    formal route is complete and remaining useful work is publication packaging
+    or a broader cross-problem endpoint schema integration.

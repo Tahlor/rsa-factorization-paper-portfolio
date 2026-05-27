@@ -1,0 +1,261 @@
+{
+  "claim_boundary": "Retained-field classification only. The packaged tables do not assert relation generation, smoothness-yield improvement, dependency-discovery speed-up, GNFS/lattice performance, asymptotic factoring, or practical RSA breakage.",
+  "claim_classes": [
+    {
+      "claim_type": "aggregate_only_relation_yield",
+      "not_sufficient_for": "Named-row rank replay, strict recorded-row rank replay, dependency minimality, or certificate replay from relation rows.",
+      "required_fields": [
+        "N",
+        "bit_size",
+        "sample_id or equivalent row label",
+        "candidate_budget",
+        "candidates_tested",
+        "factor_base_bound",
+        "factor_base_size or factor-base metadata",
+        "relation_count",
+        "dependency_count",
+        "nontrivial_gcd_count",
+        "relation_yield_per_100k or equivalent aggregate yield"
+      ],
+      "sufficient_for": "Aggregate relation-yield/count statements for retained rows."
+    },
+    {
+      "claim_type": "named_row_rank_threshold_replay",
+      "not_sufficient_for": "All-recorded row-stream replay unless every relation row and parity vector is also retained.",
+      "required_fields": [
+        "source_id and sample_or_row_id",
+        "source_budget and source_budget_type",
+        "relations_scanned",
+        "final_rank",
+        "parity_dimension",
+        "factor_base_bound or equivalent factor-base metadata",
+        "first_dependency_index when a threshold crossing is claimed",
+        "first_dependency_source_index when a threshold crossing is claimed",
+        "first_dependency_relation_indices when a dependency is claimed",
+        "dependency_size when a dependency is claimed",
+        "square_congruence_valid and threshold/certificate status fields"
+      ],
+      "sufficient_for": "Finite named-row rank-threshold replay summaries whose source rows are named and whose dependency endpoints are recorded."
+    },
+    {
+      "claim_type": "strict_recorded_row_rank_replay",
+      "not_sufficient_for": "A factor certificate unless aggregate square-root and gcd endpoint fields are also retained.",
+      "required_fields": [
+        "ordered relation stream with stable row order",
+        "per-relation source label or source index",
+        "per-relation x endpoint",
+        "per-relation residual or equivalent y/residual endpoint",
+        "per-relation exponent vector or GF(2) parity vector",
+        "explicit sign convention for negative residuals",
+        "ordered factor-base metadata including sign bit if used",
+        "dependency masks or relation-index lists",
+        "first_dependency_index when claimed",
+        "first_dependency_source_index when claimed",
+        "rank or row-reduction convention sufficient to replay thresholds"
+      ],
+      "sufficient_for": "Strict replay of recorded relation rows and first-dependency rank thresholds without rerunning relation generation."
+    },
+    {
+      "claim_type": "supplied_finite_list_dependency_endpoint",
+      "not_sufficient_for": "Relation generation, dependency discovery, mask minimality, or source-stream completeness.",
+      "required_fields": [
+        "finite supplied relation list",
+        "per-row x endpoint",
+        "per-row y/residual endpoint",
+        "per-row relation predicate proof or check",
+        "aggregate x product or supplied aggregate x",
+        "aggregate y product and supplied square root data",
+        "dependency-square witness",
+        "gcd branch endpoint hypotheses when a factor endpoint is claimed",
+        "N for every endpoint"
+      ],
+      "sufficient_for": "Finite supplied-list square-congruence and gcd-endpoint handoff."
+    },
+    {
+      "claim_type": "supplied_dependency_mask_minimality",
+      "not_sufficient_for": "Dependency discovery, relation generation, or gcd factor endpoints without separate square-congruence and gcd certificate fields.",
+      "required_fields": [
+        "named row or fixture label",
+        "source label",
+        "dependency mask or relation-index list",
+        "parity vectors or GF(2) parity encoding for selected rows",
+        "validity predicate result",
+        "minimality predicate result",
+        "proper-submask witness when rejected",
+        "earlier-prefix/source-index witness when rejected or claimed absent",
+        "first_dependency_index/source indices when imported from replay rows"
+      ],
+      "sufficient_for": "Supplied finite-mask validity/minimality side conditions over named rows."
+    },
+    {
+      "claim_type": "strict_square_congruence_gcd_certificate",
+      "not_sufficient_for": "Claims about relation yield, smoothness improvement, dependency discovery speed, GNFS/lattice performance, or practical RSA breaks.",
+      "required_fields": [
+        "N",
+        "factor and cofactor when a nontrivial factor certificate is claimed",
+        "factor*cofactor == N check or equivalent certificate field",
+        "aggregate x and aggregate y/square-root endpoints",
+        "x^2 mod N and y^2 mod N or square-congruence check",
+        "gcd-minus and gcd-plus endpoints",
+        "selected gcd branch",
+        "dependency mask or relation indices producing the aggregate",
+        "retained relation rows with x/residual endpoints",
+        "retained exponent/parity vectors with sign convention",
+        "factor-base metadata needed to replay the selected aggregate"
+      ],
+      "sufficient_for": "Strict recorded-row square-congruence/gcd certificate replay."
+    }
+  ],
+  "classification_summary": [
+    {
+      "expected_boundary": "Aggregate-only for strict replay: retained rows record counts and capped certificate summaries, not the all-recorded relation stream.",
+      "expected_label": "aggregate_only_relation_yield",
+      "expected_vs_observed_mismatch": false,
+      "id": "P018_W01_results",
+      "observed_label": "aggregate_only_relation_yield",
+      "source_path": "problem_18_public_relation_yield_null_model/workstreams/P018-W01-public-relation-yield-null-model/public_relation_yield_null_model_results.json",
+      "source_sha256": "cf8672fd66f031e5498e9c4fde20f4af37a416f004e6dd6fd479c426fe687630",
+      "strict_recorded_row_rank_replay_missing_fields": [
+        "dependency masks or full relation-index lists for recorded stream",
+        "ordered relation stream",
+        "per-relation exponent vector or GF(2) parity vector",
+        "per-relation residual/y endpoint",
+        "per-relation source index/label",
+        "per-relation x endpoint",
+        "sign convention tied to retained parity vectors"
+      ],
+      "strict_square_congruence_gcd_certificate_missing_fields": [
+        "dependency mask or relation indices producing aggregate",
+        "factor-base metadata sufficient for selected aggregate",
+        "retained exponent/parity vectors with sign convention",
+        "retained relation rows with x/residual endpoints"
+      ]
+    },
+    {
+      "expected_boundary": "Bounded named-row rank-threshold replay report, not an all-recorded P018 row-stream replay.",
+      "expected_label": "named_row_rank_threshold_replay",
+      "expected_vs_observed_mismatch": false,
+      "id": "P036_W01_report",
+      "observed_label": "named_row_rank_threshold_replay",
+      "source_path": "problem_36_relation_matrix_rank_threshold_gate/workstreams/P036-W01-relation-rank-threshold-replay/relation_rank_threshold_report.json",
+      "source_sha256": "6f460cf89ed218bc9293328bcce60af67c35d2c31bf52fb93dfa83d2d18af670",
+      "strict_recorded_row_rank_replay_missing_fields": [
+        "ordered relation stream",
+        "per-relation exponent vector or GF(2) parity vector",
+        "per-relation residual/y endpoint",
+        "per-relation source index/label",
+        "per-relation x endpoint",
+        "sign convention tied to retained parity vectors"
+      ],
+      "strict_square_congruence_gcd_certificate_missing_fields": [
+        "factor-base metadata sufficient for selected aggregate",
+        "retained exponent/parity vectors with sign convention",
+        "retained relation rows with x/residual endpoints"
+      ]
+    },
+    {
+      "expected_boundary": "Supplied finite-list endpoint over explicit rows and supplied aggregate square-root/gcd obligations.",
+      "expected_label": "supplied_finite_list_dependency_endpoint",
+      "expected_vs_observed_mismatch": false,
+      "id": "P061_W01_lean",
+      "observed_label": "supplied_finite_list_dependency_endpoint",
+      "source_path": "problem_61_finite_list_dependency_certificate_kernel/workstreams/P061-W01-finite-list-dependency-kernel/finite_list_dependency_kernel.lean",
+      "source_sha256": "fb0c170143ef60106c73371b9f21d3643676d2e7a9c17422402b36503fdb8f9f",
+      "strict_recorded_row_rank_replay_missing_fields": [
+        "dependency masks or full relation-index lists for recorded stream",
+        "ordered relation stream",
+        "per-relation exponent vector or GF(2) parity vector",
+        "per-relation residual/y endpoint",
+        "per-relation source index/label",
+        "per-relation x endpoint",
+        "sign convention tied to retained parity vectors"
+      ],
+      "strict_square_congruence_gcd_certificate_missing_fields": [
+        "dependency mask or relation indices producing aggregate",
+        "factor-base metadata sufficient for selected aggregate",
+        "factor/cofactor certificate fields",
+        "retained exponent/parity vectors with sign convention"
+      ]
+    },
+    {
+      "expected_boundary": "Supplied-mask/minimality fixture over named rows and supplied parity vectors.",
+      "expected_label": "supplied_dependency_mask_minimality",
+      "expected_vs_observed_mismatch": false,
+      "id": "P073_W01_report",
+      "observed_label": "supplied_dependency_mask_minimality",
+      "source_path": "problem_73_dependency_mask_minimality_gate/workstreams/P073-W01-supplied-mask-minimality-gate/supplied_mask_minimality_report.json",
+      "source_sha256": "5e5cbbeb0d1a74e27b84a17250d6c56104be797a04f1edc603ff8af4d285cd61",
+      "strict_recorded_row_rank_replay_missing_fields": [
+        "ordered relation stream",
+        "per-relation exponent vector or GF(2) parity vector",
+        "per-relation residual/y endpoint",
+        "per-relation source index/label",
+        "per-relation x endpoint",
+        "sign convention tied to retained parity vectors"
+      ],
+      "strict_square_congruence_gcd_certificate_missing_fields": [
+        "factor-base metadata sufficient for selected aggregate",
+        "factor/cofactor certificate fields",
+        "retained exponent/parity vectors with sign convention",
+        "retained relation rows with x/residual endpoints"
+      ]
+    },
+    {
+      "expected_boundary": "Paper-facing supplied-mask/minimality bridge note over named fixtures, not a relation-generation or strict certificate replay.",
+      "expected_label": "supplied_dependency_mask_minimality",
+      "expected_vs_observed_mismatch": false,
+      "id": "P073_W02_bridge_note",
+      "observed_label": "supplied_dependency_mask_minimality",
+      "source_path": "problem_73_dependency_mask_minimality_gate/workstreams/P073-W02-appendix-boundary-bridge/appendix_boundary_bridge.md",
+      "source_sha256": "57cbe23933fa72d922fdc65eae64b708722a2353404828858a2f9437d0d6723d",
+      "strict_recorded_row_rank_replay_missing_fields": [
+        "dependency masks or full relation-index lists for recorded stream",
+        "ordered relation stream",
+        "per-relation exponent vector or GF(2) parity vector",
+        "per-relation residual/y endpoint",
+        "per-relation source index/label",
+        "per-relation x endpoint",
+        "sign convention tied to retained parity vectors"
+      ],
+      "strict_square_congruence_gcd_certificate_missing_fields": [
+        "aggregate x/y square-root endpoints",
+        "dependency mask or relation indices producing aggregate",
+        "factor-base metadata sufficient for selected aggregate",
+        "factor/cofactor certificate fields",
+        "gcd plus/minus endpoints",
+        "retained exponent/parity vectors with sign convention",
+        "retained relation rows with x/residual endpoints"
+      ]
+    }
+  ],
+  "derived_from": [
+    "problem_94_relation_source_field_completeness_gate/workstreams/P094-W01-source-field-completeness-linter/source_field_completeness_report.json",
+    "problem_94_relation_source_field_completeness_gate/workstreams/P094-W01-source-field-completeness-linter/required_field_table.json",
+    "problem_94_relation_source_field_completeness_gate/workstreams/P094-W01-source-field-completeness-linter/required_field_table.md",
+    "problem_94_relation_source_field_completeness_gate/workstreams/P094-W01-source-field-completeness-linter/RESULT.md"
+  ],
+  "derived_from_work_order_id": "P094-W01-source-field-completeness-linter",
+  "expected_vs_observed_mismatch_count": 0,
+  "p018_p046_boundary": {
+    "note": "P018 W01 retained aggregate rows and capped certificate summaries, not the relation stream and parity/dependency data needed for P046 strict all-recorded replay.",
+    "source_id": "P018_W01_results",
+    "strict_recorded_row_rank_replay_missing_fields": [
+      "dependency masks or full relation-index lists for recorded stream",
+      "ordered relation stream",
+      "per-relation exponent vector or GF(2) parity vector",
+      "per-relation residual/y endpoint",
+      "per-relation source index/label",
+      "per-relation x endpoint",
+      "sign convention tied to retained parity vectors"
+    ],
+    "strict_square_congruence_gcd_certificate_missing_fields": [
+      "dependency mask or relation indices producing aggregate",
+      "factor-base metadata sufficient for selected aggregate",
+      "retained exponent/parity vectors with sign convention",
+      "retained relation rows with x/residual endpoints"
+    ]
+  },
+  "problem_id": "problem_94",
+  "schema_version": 1,
+  "work_order_id": "P094-W02-paper-table-packaging"
+}

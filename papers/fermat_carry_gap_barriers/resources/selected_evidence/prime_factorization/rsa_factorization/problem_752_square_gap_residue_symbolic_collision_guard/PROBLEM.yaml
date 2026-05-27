@@ -1,0 +1,99 @@
+problem:
+  id: problem_752
+  title: "Square-Gap Residue Symbolic Collision Guard"
+  slug: square_gap_residue_symbolic_collision_guard
+  created_at: 2026-05-26T01:56:22Z
+  source_candidate: "candidate_square_gap_residue_symbolic_collision_guard_20260526T015024Z"
+  contribution_route: "barrier_result"
+  source_type: "self_originated"
+  summary: |-
+    Lift the P724 bounded residue/square-gap collision artifact into a symbolic Std-only Lean guard theorem over the public summary-token predicates, with fresh bounded witness rows showing that summary-token equality does not supply retained CRT, exact square-gap witness, or P011 factor-certificate evidence.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "lean_proof"
+  success_metric: |-
+    Report parses P724 report/CSV/Lean and the P717/P676/P677/P681 controls with zero missing or unparsable inputs; emits summary_token_predicate_count>=2, symbolic_guard_theorem_count>=3, fresh_witness_rows>=16 under bound 100000, p717_or_p724_row_identity_replay_count=0, retained_crt_inference_count=0, exact_square_gap_witness_inference_count=0, p011_promotion_count=0, predecessor_rows_promoted_as_new_factor_evidence=0, solver_execution_count=0, remote_or_gpu_execution_count=0, unsupported_factor_claims=0; Lean checks summary_token_collision_not_retained_witness, retained_fields_required_for_p011, and no_symbolic_collision_factor_claim.
+  baseline: |-
+    P724 bounded generated-row theorem surface with constant-count Lean checks; P717 bounded construction rows; P676 retained square-gap exact-witness boundary; P677 residue-square-gap public-summary collision corpus; P681 P011 collision nonpromotion theorem.
+  selection_score: "8"
+  selection_rationale: |-
+    The 2026-05-26T01:46 graph shows only one dashboard-active slot and the backlog has no scheduler-eligible candidate rows because existing rows are promoted. The certificate_multiplier_controls lane is high scoring but the latest P750/P751 chain is exhausted without a graph-backed successor. The fermat_carry_gap_barriers lane remains publishable at 80/100 and contains a concrete nonduplicate gap: P724 reifies a bounded generated collision construction with counter-style Lean checks, but the graph has no symbolic token-predicate theorem that states why public residue and square-gap summary equality is still insufficient for retained witness or P011 factor-certificate evidence. The first artifact is a frontier-diverse semiprime residue/square-gap construction barrier, not another near-neighbor import-denial matrix.
+  first_artifact: |-
+    CPU-local symbolic_collision_guard_rows.csv/report plus a Std-only Lean skeleton defining public residue-summary and square-gap-summary token predicates, proving that token equality alone does not imply retained CRT or exact square-gap witness equality, and recording fresh bounded witnesses that exclude P717/P724 row identities.
+  claim_boundary: |-
+    Predicate-level barrier over toy RSA-style semiprime residue and square-gap summary functions only. The route may prove sufficient conditions for public-summary collisions and retained-witness disagreement, but it must not claim random RSA prime distribution results, public-N factor recovery, Fermat acceleration, broad residue search, Coppersmith/lattice/GNFS execution, remote/GPU compute, paid APIs, private credentials, bounties, leaderboards, routine tuning, or practical RSA breakage.
+  stop_condition: |-
+    Stop after one report.json, symbolic_collision_guard_rows.csv, and SquareGapResidueSymbolicCollisionGuard.lean. Stop earlier if no theorem can be stated beyond P724 counter replay, if fresh witness generation under bound 100000 cannot exclude P717/P724 row identities, if retained CRT or exact-witness fields must be inferred from public summaries, or if any row is promoted as factor evidence.
+  paper_potential: |-
+    Section potential for Fermat, Square-Gap, Carry, and Mixed-Radix Barriers: a non-specialist reader can see that public residue and near-square summaries can collide for structural reasons, while the retained witness fields needed for a factor certificate remain separate, explicit evidence. This is a precise barrier theorem, not a factoring method.
+  next_thread_to_tug: |-
+    Open W01 for Square-Gap Residue Symbolic Collision Guard: parse P724 report/CSV/Lean, extract the residue-summary and square-gap-summary token formulas, define their equality predicates in a Std-only Lean file, generate fresh bounded witness rows under 100000 excluding exact P717/P724 row identities, and prove summary_token_collision_not_retained_witness, retained_fields_required_for_p011, and no_symbolic_collision_factor_claim.
+  right_problem_rationale: |-
+    The active frontier has room and the graph-supported Fermat/carry paper lane has a concrete construction-to-theorem gap that is RSA-semiprime specific and starts from a Lean-checkable proof skeleton, unlike another P679 import-denial matrix.
+  deprecation_check: |-
+    Not already solved: the 2026-05-26T01:46 graph contains P724 as a bounded generated-row theorem surface whose Lean file checks counters and one witness record, but no theorem over the residue-summary and square-gap-summary token predicates themselves. Deprecate if a refreshed graph already contains a symbolic token-predicate collision guard, if W01 only restates P724 counters or rows, if the proof needs unproved prime-distribution assumptions, or if the route becomes prose packaging rather than a checked predicate theorem plus fresh witness-exclusion report.
+  source_motivation: |-
+    P717 and P724 show generated toy semiprime pairs can share public residue and square-gap summary tokens while retained CRT and exact square-gap witness fields disagree. P677 and P681 provide finite collision and P011 nonpromotion controls, and P676 states the retained exact-witness boundary. The graph-supported next step is to make the public-summary token predicates themselves explicit in Lean so the barrier is not only a bounded row table.
+  data_and_compute_plan: |-
+    Create workstreams/W01-square-gap-residue-symbolic-collision-guard/build_symbolic_collision_guard.py, then run python3 workstreams/W01-square-gap-residue-symbolic-collision-guard/build_symbolic_collision_guard.py --p724-report problem_724_square_gap_residue_parametric_collision_lean_theorem/workstreams/P724-W01-square-gap-residue-parametric-collision-lean-theorem/report.json --p724-rows problem_724_square_gap_residue_parametric_collision_lean_theorem/workstreams/P724-W01-square-gap-residue-parametric-collision-lean-theorem/parametric_theorem_check_rows.csv --p724-lean problem_724_square_gap_residue_parametric_collision_lean_theorem/workstreams/P724-W01-square-gap-residue-parametric-collision-lean-theorem/SquareGapResidueParametricCollisionTheorem.lean --p717-report problem_717_square_gap_residue_parametric_collision_construction/workstreams/P717-W01-square-gap-residue-parametric-collision-construction/report.json --p717-rows problem_717_square_gap_residue_parametric_collision_construction/workstreams/P717-W01-square-gap-residue-parametric-collision-construction/parametric_collision_rows.csv --p677-report problem_677_residue_square_gap_summary_collision_corpus/workstreams/P677-W01-residue-square-gap-summary-collision-corpus/report.json --p681-report problem_681_residue_square_gap_p011_collision_nonpromotion_theorem/workstreams/P681-W01-residue-square-gap-p011-collision-nonpromotion-theorem/report.json --p676-rows problem_676_square_gap_retained_exact_witness_boundary_theorem/workstreams/P676-W01-square-gap-retained-exact-witness-boundary-theorem/square_gap_exact_witness_boundary_rows.csv --bound 100000 --out-json workstreams/W01-square-gap-residue-symbolic-collision-guard/report.json --out-csv workstreams/W01-square-gap-residue-symbolic-collision-guard/symbolic_collision_guard_rows.csv --out-lean workstreams/W01-square-gap-residue-symbolic-collision-guard/SquareGapResidueSymbolicCollisionGuard.lean; python3 -m json.tool workstreams/W01-square-gap-residue-symbolic-collision-guard/report.json >/tmp/square_gap_residue_symbolic_collision_guard.json; lean workstreams/W01-square-gap-residue-symbolic-collision-guard/SquareGapResidueSymbolicCollisionGuard.lean.
+  graph_family: |-
+    square_gap_fermat
+  predecessor_spine: |-
+    P025, P676, P677, P681, P717, P724
+  graph_duplicate_check: |-
+    refreshed manager check 2026-05-26T05:52:29Z against the generated 2026-05-26T05:48:41+00:00 portfolio graph and duplicate-risk report, watch_status.json finished at 2026-05-26T05:41:08+00:00, research-direction files generated at 2026-05-26T05:48:42+00:00, archive index, research_directions.json, and fermat_carry_gap_barriers context pack: P752 remains dashboard-active square_gap_fermat work under paper_lane=fermat_carry_gap_barriers, and the research-direction priority requires manager_decision=continue_current_paper_lane, main_search_effort=priority, priority=81, and duplicate policy retain_independent/allow_bounded_work. Manager action chosen: retain_independent. W01 remains the named nonduplicate artifact delta and retained bounded active work-order id because it has symbolic public-summary token predicates, 16 fresh bounded witness rows, zero P717/P724 row-identity replay, zero predecessor-row promotion, zero retained-field inference, and zero P011 promotion. Do not open a successor worker/search order unless a future graph-backed artifact gap appears. Repeating P717/P724 packaging or inferring retained fields from summaries would be duplicate/out of scope.
+  graph_new_artifact_delta: |-
+    A new SquareGapResidueSymbolicCollisionGuard.lean plus report/CSV that abstracts P724 from bounded row counters into explicit public-summary token predicates, proves retained witness fields remain separate hypotheses, and emits fresh bounded witness rows not promoted from P717/P724.
+  source_paths_or_urls:
+    - agent_system.yaml
+    - agent_scheduler/RESEARCH_AGENT_SYSTEM.md
+    - agent_scheduler/PROBLEM_SELECTION_STANDARDS.md
+    - agent_scheduler/prompts/manager_turn_v2.md
+    - agent_scheduler/prompts/researcher_turn.md
+    - ../reports/portfolio_graph/portfolio_graph.md
+    - ../reports/portfolio_graph/duplicate_risk_report.md
+    - ../reports/portfolio_graph/watch_status.json
+    - ../reports/research_directions/research_directions.md
+    - ../reports/research_directions/archive_index.md
+    - ../reports/research_directions/research_directions.json
+    - ../reports/research_directions/papers/fermat_carry_gap_barriers.md
+    - problem_724_square_gap_residue_parametric_collision_lean_theorem/workstreams/P724-W01-square-gap-residue-parametric-collision-lean-theorem/report.json
+    - problem_724_square_gap_residue_parametric_collision_lean_theorem/workstreams/P724-W01-square-gap-residue-parametric-collision-lean-theorem/parametric_theorem_check_rows.csv
+    - problem_724_square_gap_residue_parametric_collision_lean_theorem/workstreams/P724-W01-square-gap-residue-parametric-collision-lean-theorem/SquareGapResidueParametricCollisionTheorem.lean
+    - problem_717_square_gap_residue_parametric_collision_construction/workstreams/P717-W01-square-gap-residue-parametric-collision-construction/report.json
+    - problem_717_square_gap_residue_parametric_collision_construction/workstreams/P717-W01-square-gap-residue-parametric-collision-construction/parametric_collision_rows.csv
+    - problem_677_residue_square_gap_summary_collision_corpus/workstreams/P677-W01-residue-square-gap-summary-collision-corpus/report.json
+    - problem_681_residue_square_gap_p011_collision_nonpromotion_theorem/workstreams/P681-W01-residue-square-gap-p011-collision-nonpromotion-theorem/report.json
+    - problem_676_square_gap_retained_exact_witness_boundary_theorem/workstreams/P676-W01-square-gap-retained-exact-witness-boundary-theorem/square_gap_exact_witness_boundary_rows.csv
+  publication_triage:
+    schema_version: publication_triage_v1
+    source: manager_review
+    abstract: |-
+      W01 completed the bounded Fermat, Square-Gap, Carry, and Mixed-Radix Barriers artifact and is retained for the current paper lane after the 2026-05-26T05:52:29Z manager refresh against the generated 2026-05-26T05:48:41+00:00 graph/context pack and 2026-05-26T05:48:42+00:00 research-direction portfolio. It turns P724's generated collision construction into a symbolic Std-only Lean guard over public residue-summary and square-gap-summary token predicates, plus 16 fresh bounded witness rows under 100000 excluding exact P717/P724 row identities. The artifact is useful only as a barrier: matching public summaries are not treated as retained CRT evidence, exact square-gap witness evidence, or P011 factor-certificate evidence.
+    what_happened: "The worker parsed the named P724 report/CSV/Lean and P717/P676/P677/P681 controls, generated the P752 report/CSV/Lean guard, validated JSON/CSV/Lean locally, and recorded zero missing/unparsable inputs, zero P717/P724 row identity replay, zero retained-field inference, zero P011 promotion, and zero unsupported factor claims."
+    why_it_matters: |-
+      Section potential for Fermat, Square-Gap, Carry, and Mixed-Radix Barriers: a non-specialist reader can see that public residue and near-square summaries can collide for structural reasons, while the retained witness fields needed for a factor certificate remain separate, explicit evidence. This is a precise barrier theorem, not a factoring method.
+    stopped_because: "completed symbolic collision guard retained as paper evidence; no successor work authorized"
+    stop_category: "goal_achieved"
+    stop_label: "consolidated for publication"
+    recommendation: "section_in_publication"
+    recommendation_label: "Use as symbolic public-summary token guard section"
+    meta_review_score_100: 81
+    novelty_usefulness_score_100: 79
+    progress_score_100: 100
+    confidence_score_100: 75
+    evidence_kind: mixed_evidence
+    evidence_label: "Checked Std-only Lean guard plus CPU-local witness report/CSV"
+    started_at: "2026-05-26T01:56:22Z"
+    stopped_at: "2026-05-26T06:40:39Z"
+  manager_decision: "consolidate_for_publication"
+  manager_action: "section_in_publication"
+  main_search_effort: "manager_review_only"
+  manager_decision_at: "2026-05-26T06:40:39Z"
+
+status:
+  lifecycle: "closed"
+  manager_review_required: false
+  active_work_order: ""
+  finalized_for_publication_at: "2026-05-26T06:40:39Z"
+  last_completed_work_order: "P752-W01-square-gap-residue-symbolic-collision-guard"

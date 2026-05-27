@@ -1,0 +1,63 @@
+problem:
+  id: problem_27
+  title: "Leakage Source Taxonomy Gate"
+  slug: leakage_source_taxonomy_gate
+  created_at: 2026-05-22T03:53:44Z
+  source_candidate: "candidate_leakage_source_taxonomy_gate_20260522T033704Z"
+  contribution_route: "unpublished_formalization"
+  source_type: "self_originated"
+  summary: |-
+    Consolidate repeated leakage and Coppersmith barrier outcomes into a source taxonomy that recommends the correct baseline before promotion.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "empirical_demo"
+  success_metric: |-
+    A reproducible JSON taxonomy classifies at least 30 templates from prior artifacts with zero mismatches against documented boundaries and emits a recommended baseline for every rejected proposal type.
+  baseline: |-
+    P001/P020 public-rewrite barriers, P012/P019 direct-enumeration barriers, and P010 exact-leak semantics.
+  selection_score: "8"
+  selection_rationale: |-
+    Lower priority than mechanism-specific candidates, but it is falsifiable infrastructure that prevents duplicate frontier work.
+  first_artifact: |-
+    Create a leakage-source taxonomy JSON that classifies p-bit, sum/gap, discriminant, reciprocal, residue, and totient-style inputs as public rewrites, direct intervals, exact certificates, or independent sources.
+  claim_boundary: |-
+    Claims are limited to taxonomy and baseline selection for explicit source models. No new factoring algorithm or generic math intake is claimed.
+  stop_condition: |-
+    Stop if the taxonomy cannot classify existing artifacts without manual judgment, or if it becomes source collection without a concrete factorization claim boundary.
+  paper_potential: |-
+    A methods appendix for RSA factorization research triage: every proposed source model is mapped to a baseline and a conservative claim boundary.
+  next_thread_to_tug: |-
+    Seed the taxonomy with P001, P010, P012, P019, and P020 rows, then require each class to name a baseline and stop rule.
+  right_problem_rationale: |-
+    Fits the frontier as precise barrier infrastructure for RSA leakage and Coppersmith proposal triage.
+  deprecation_check: |-
+    Deprecate if it becomes generic intake or if classification requires subjective human judgment instead of artifact-backed rules.
+  source_motivation: |-
+    Closed tracks repeatedly found that proposed leakage systems were public rewrites, exact certificate inputs, or direct-enumeration equivalents. A cross-track taxonomy would help keep the four-slot frontier from refilling with duplicates.
+  data_and_compute_plan: |-
+    CPU-local symbolic classification and deterministic examples. Optional Lean skeletons only for the simplest equivalence templates. No external APIs or broad literature intake.
+  source_paths_or_urls:
+    - problem_1_coppersmith_shift_synthesis/STATUS.md
+    - problem_10_symmetric_leakage_thresholds/STATUS.md
+    - problem_12_independent_mixed_radix_leakage_thresholds/STATUS.md
+    - problem_19_reciprocal_quotient_leakage_barrier/STATUS.md
+    - problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: "2026-05-22T04:07:03Z"
+  closed_by: "problem_27_manager"
+  close_reason: "success metric met; taxonomy gate complete with no non-speculative solver follow-up"
+  decision_basis: >-
+    Closed by manager review 2026-05-22T04:07:03Z: P027-W01 produced a
+    deterministic CPU-local taxonomy checker and JSON report classifying 40
+    named templates from P001, P010, P012, P019, and P020 with zero
+    expected/observed mismatches. The audit reran the self-test, confirmed JSON
+    validity, confirmed all rows have evidence paths, baselines, stop rules,
+    and claim boundaries, confirmed all seven required taxonomy classes are
+    represented, and confirmed all 23 inherited P020 rows preserve rewrite
+    witnesses. No further solver work remains inside the taxonomy and
+    baseline-selection claim boundary without broadening into paper packaging,
+    generic source collection, new Coppersmith/lattice claims, or practical RSA
+    breakage.

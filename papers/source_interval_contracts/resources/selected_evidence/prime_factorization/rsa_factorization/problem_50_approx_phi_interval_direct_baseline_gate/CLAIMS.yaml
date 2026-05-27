@@ -1,0 +1,38 @@
+claims:
+  - id: P050-C01-approx-phi-catalogue-direct-baseline
+    status: verified_cpu_catalogue
+    statement: >-
+      For the deterministic P050-W01 generated catalogue of explicitly supplied
+      approximate phi(N) intervals, all 120 generated rows have true phi in the
+      supplied interval, true s=p+q in the induced interval, the expected factor
+      in the exact direct-p baseline interval, and zero interval-arithmetic
+      mismatches; 22 generated rows clear the predeclared metric
+      direct_p_candidate_count >= 10 * s_candidate_count.
+    evidence:
+      - problem_50_approx_phi_interval_direct_baseline_gate/workstreams/P050-W01-approx-phi-interval-catalogue/approx_phi_interval_catalogue.json
+      - problem_50_approx_phi_interval_direct_baseline_gate/workstreams/P050-W01-approx-phi-interval-catalogue/RESULT.md
+    limitations:
+      - Explicitly supplied phi_hat +/- E side information only.
+      - Generated CPU-local balanced semiprime samples and P030 toy sanity rows only.
+      - No ordinary public-N leakage, practical RSA break, Coppersmith speed-up, GNFS relevance, side-channel collection, GPU result, or remote-compute result.
+    checked_at: '2026-05-22T07:02:45Z'
+  - id: P050-C02-supplied-phi-interval-certificate-boundary
+    status: paper_ready_certificate_note
+    statement: >-
+      For explicitly supplied approximate phi(N) intervals, the implication
+      phi(N) in [L, U] maps compatible s=p+q values into
+      [N-U+1, N-L+1], and each candidate s certifies factors exactly when
+      D=s^2-4N is nonnegative, square, parity-compatible, and recovers factors
+      multiplying back to N. In the finite P050-W01 generated catalogue, exactly
+      22 rows clear direct_p_candidate_count >= 10 * s_candidate_count under
+      the recorded direct p-enumeration baseline.
+    evidence:
+      - problem_50_approx_phi_interval_direct_baseline_gate/workstreams/P050-W02-supplied-phi-interval-certificate-note/SUPPLIED_PHI_INTERVAL_CERTIFICATE_NOTE.md
+      - problem_50_approx_phi_interval_direct_baseline_gate/workstreams/P050-W02-supplied-phi-interval-certificate-note/RESULT.md
+      - problem_50_approx_phi_interval_direct_baseline_gate/workstreams/P050-W01-approx-phi-interval-catalogue/approx_phi_interval_catalogue.json
+    limitations:
+      - Explicitly supplied phi_hat +/- E side information only.
+      - The 10x statement is finite and limited to the 22 named generated W01 rows.
+      - No source for approximate phi intervals from ordinary public RSA moduli is proved.
+      - No practical RSA break, Coppersmith/lattice speed-up, side-channel collection, GNFS relevance, GPU result, remote-compute result, or general factorization theorem.
+    checked_at: '2026-05-22T07:20:59Z'

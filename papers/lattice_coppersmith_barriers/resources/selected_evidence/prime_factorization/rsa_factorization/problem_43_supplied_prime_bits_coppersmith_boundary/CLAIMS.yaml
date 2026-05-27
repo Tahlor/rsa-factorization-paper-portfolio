@@ -1,0 +1,15 @@
+claims:
+  - id: P043-C01
+    status: supported_by_artifact
+    statement: >-
+      The P043-W01 deterministic audit separates explicitly supplied prime-bit
+      templates from public-N rewrite controls across 12 finite rows, with zero
+      expected-boundary mismatches and direct enumeration baselines for every
+      supplied-bit/nonpublic row.
+    evidence:
+      - problem_43_supplied_prime_bits_coppersmith_boundary/workstreams/P043-W01-supplied-prime-bit-boundary-audit/supplied_prime_bit_boundary_audit_report.json
+      - problem_43_supplied_prime_bits_coppersmith_boundary/workstreams/P043-W01-supplied-prime-bit-boundary-audit/RESULT.md
+    limitations:
+      - Finite source/accounting audit only.
+      - No LLL/BKZ success, Coppersmith recovery theorem, root recovery, RSA factorization, public-N-only leakage, or practical RSA-break claim.
+      - Observed classes are expressible in the P027 taxonomy; manager review closed the route with no successor solver work order.

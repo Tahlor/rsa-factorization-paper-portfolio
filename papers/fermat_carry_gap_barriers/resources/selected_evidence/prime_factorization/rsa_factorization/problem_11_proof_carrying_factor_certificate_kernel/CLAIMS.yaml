@@ -1,0 +1,64 @@
+claims:
+  - id: P011-W01-C01
+    status: lean_checked
+    statement: >-
+      The P011-W01 standalone Lean kernel checks a `NontrivialFactor N d`
+      predicate and validators for supplied square-congruence gcd certificates
+      and direct divisor-product certificates, with toy examples for `N = 15`
+      and `N = 21`.
+    evidence:
+      - problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W01-factor-certificate-kernel/factor_certificate_kernel.lean
+      - problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W01-factor-certificate-kernel/RESULT.md
+    verification:
+      - lean problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W01-factor-certificate-kernel/factor_certificate_kernel.lean
+    scope: >-
+      Certificate verification only: the artifact checks supplied relations and
+      product witnesses, but does not generate factors or support practical RSA
+      breakage claims.
+  - id: P011-W02-C01
+    status: cpu_precheck
+    statement: >-
+      P011-W02 specifies a compact JSON certificate format with exactly three
+      variants (`square_congruence_gcd_minus`,
+      `square_congruence_gcd_plus`, and `direct_product`) and provides a
+      CPU-local validator that accepts the included valid toy fixtures and
+      rejects the included invalid direct-product fixture for a precise
+      product-equality mismatch.
+    evidence:
+      - problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/CERTIFICATE_FORMAT.md
+      - problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/valid_certificates.json
+      - problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/invalid_certificates.json
+      - problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/validate_certificates.py
+      - problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/RESULT.md
+    verification:
+      - python3 problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/validate_certificates.py problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/*.json
+      - python3 -m json.tool problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/valid_certificates.json >/dev/null
+      - python3 -m json.tool problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/invalid_certificates.json >/dev/null
+      - rg -n "s[o]rry|adm[i]t|ax[i]om|uns[a]fe" problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec || true
+    scope: >-
+      Format and CPU arithmetic/schema precheck only. This claim is not
+      Lean-checked, does not replace the W01 proof-carrying kernel, and does
+      not support factor generation, asymptotic speed-up, or practical RSA
+      breakage claims.
+  - id: P011-W03-C01
+    status: lean_checked
+    statement: >-
+      P011-W03 deterministically emits the three W02 valid toy fixtures into a
+      Lean fixture file that checks against the P011-W01 certificate kernel:
+      minus-gcd on N = 15, plus-gcd on N = 15, and direct product on N = 21.
+      The emitter refuses the W02 invalid fixture before writing output.
+    evidence:
+      - problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W03-json-to-lean-fixture-emitter/emit_lean_fixtures.py
+      - problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W03-json-to-lean-fixture-emitter/generated_w02_fixtures.lean
+      - problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W03-json-to-lean-fixture-emitter/RESULT.md
+    verification:
+      - python3 problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W03-json-to-lean-fixture-emitter/emit_lean_fixtures.py --valid problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/valid_certificates.json --output problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W03-json-to-lean-fixture-emitter/generated_w02_fixtures.lean
+      - lean problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W03-json-to-lean-fixture-emitter/generated_w02_fixtures.lean
+      - rm -f /tmp/p011_invalid_should_not_emit.lean && python3 problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W03-json-to-lean-fixture-emitter/emit_lean_fixtures.py --valid problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/invalid_certificates.json --output /tmp/p011_invalid_should_not_emit.lean; status=$?; test ! -e /tmp/p011_invalid_should_not_emit.lean; missing=$?; printf 'emitter_status=%s\nno_output_file_status=%s\n' "$status" "$missing"; exit 0
+      - python3 problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W03-json-to-lean-fixture-emitter/emit_lean_fixtures.py --valid problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/valid_certificates.json --output /tmp/p011_w03_regenerated.lean && sha256sum /tmp/p011_w03_regenerated.lean problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W03-json-to-lean-fixture-emitter/generated_w02_fixtures.lean && cmp -s /tmp/p011_w03_regenerated.lean problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W03-json-to-lean-fixture-emitter/generated_w02_fixtures.lean
+      - rg -n "s[o]rry|adm[i]t|ax[i]om|uns[a]fe" problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W03-json-to-lean-fixture-emitter || true
+    scope: >-
+      Proof-carrying evidence is limited to the generated Lean fixture and the
+      W01 theorem boundary. The JSON validator and emitter are CPU-local
+      precheck/code-generation tools only, and this claim does not support
+      relation generation, asymptotic speed-up, or practical RSA breakage.

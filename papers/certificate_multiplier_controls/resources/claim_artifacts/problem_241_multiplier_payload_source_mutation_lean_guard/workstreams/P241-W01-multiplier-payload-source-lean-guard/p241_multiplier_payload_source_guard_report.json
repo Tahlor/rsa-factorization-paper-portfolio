@@ -1,0 +1,585 @@
+{
+  "claim_boundary": "Finite retained P204/P219/P224/P227 RSA-style multiplier payload/source evidence rows only; no multiplier search, certificate discovery, relation generation, factor recovery, public leakage, asymptotic speed-up, lattice/Coppersmith/GNFS progress, GPU or remote compute, paid API use, private credentials, bounty, leaderboard, or practical RSA break claim.",
+  "closed_evidence_vocabulary": [
+    "multiplier_source_present",
+    "transfer_source_present",
+    "payload_source_present",
+    "payload_deleted",
+    "endpoint_payload_present",
+    "direct_divisibility",
+    "p204_payload_or_square_with_endpoint_certificate",
+    "private_source_only",
+    "transfer_source_only",
+    "source_policy_only",
+    "unsupported_multiplier_claim",
+    "unmapped_or_drifted"
+  ],
+  "closed_permission_vocabulary": [
+    "allow_endpoint_payload",
+    "allow_direct_divisibility",
+    "allow_p204_endpoint_certificate",
+    "deny_payload_deleted",
+    "deny_private_source_only",
+    "deny_transfer_source_only",
+    "deny_source_policy_only",
+    "deny_payload_or_certificate_missing",
+    "deny_unsupported_multiplier_claim",
+    "blocked_unmapped_or_drifted"
+  ],
+  "generated_at": "deterministic_no_runtime_timestamp",
+  "guard_counters": {
+    "endpoint_promotions_without_retained_endpoint_support": 0,
+    "inherited_drift": 0,
+    "p219_rows_mapped": 160,
+    "unmapped_label_count": 0,
+    "unsupported_multiplier_claim_promotions": 0
+  },
+  "inputs": [
+    {
+      "path": "problem_204_multiplier_certificate_transfer_source_union/workstreams/P204-W01-multiplier-certificate-source-union-lean-bridge/p204_endpoint_source_report.json",
+      "sha256": "9744f4dfbacef59ea3560222485799fb002d9aa01713f5817b69ad7b7e7f92d9"
+    },
+    {
+      "path": "problem_204_multiplier_certificate_transfer_source_union/workstreams/P204-W01-multiplier-certificate-source-union-lean-bridge/p204_endpoint_source_bridge.lean",
+      "sha256": "73cb42befbf307afae5215cf8e5c6d0ec13f4aed2c4dd75313a13bce253ce4f2"
+    },
+    {
+      "path": "problem_219_multiplier_certificate_transfer_payload_mutation_suite/workstreams/P219-W01-p204-payload-source-mutation-suite/p219_payload_source_mutation_report.json",
+      "sha256": "6d0f1ec889da11c2ade295d1d7b4b558c3c8e2298fa60676a3a4c5dfe9c2b491"
+    },
+    {
+      "path": "problem_219_multiplier_certificate_transfer_payload_mutation_suite/workstreams/P219-W01-p204-payload-source-mutation-suite/p219_payload_source_mutation_table.csv",
+      "sha256": "a73c3e440435259e9bd2a424b02728d5462af3a3c00fd48aed2f8a5f64bcfc4b"
+    },
+    {
+      "path": "problem_224_endpoint_payload_deletion_monotonicity_formal_barrier/workstreams/P224-W01-endpoint-payload-deletion-monotonicity/p224_endpoint_payload_deletion_monotonicity_report.json",
+      "sha256": "157ea283ae75feebc125d7c052347f1955ad90da0d7ede04dddec58867d80774"
+    },
+    {
+      "path": "problem_224_endpoint_payload_deletion_monotonicity_formal_barrier/workstreams/P224-W01-endpoint-payload-deletion-monotonicity/p224_endpoint_payload_deletion_monotonicity.lean",
+      "sha256": "403741b666c4375525d852ea55b536fc8922f0f6f3a902351655c6eadb5d5101"
+    },
+    {
+      "path": "problem_227_cross_family_endpoint_evidence_triage_refresh/workstreams/P227-W01-cross-family-endpoint-evidence-refresh-matrix/p227_cross_family_endpoint_evidence_refresh_report.json",
+      "sha256": "dd83bb2b00b9eace35cdb2f1fd277a72f126899a56bf3420254e5d93c0088ea6"
+    }
+  ],
+  "lean": {
+    "command": "lean problem_241_multiplier_payload_source_mutation_lean_guard/workstreams/P241-W01-multiplier-payload-source-lean-guard/p241_multiplier_payload_source_guard.lean",
+    "import_policy": "Std only",
+    "path": "problem_241_multiplier_payload_source_mutation_lean_guard/workstreams/P241-W01-multiplier-payload-source-lean-guard/p241_multiplier_payload_source_guard.lean",
+    "returncode": 0,
+    "status": "passed",
+    "stderr": "",
+    "stdout": "",
+    "theorem_names": [
+      "payload_deleted_denied",
+      "private_source_only_denied",
+      "transfer_source_only_denied",
+      "source_policy_only_denied",
+      "unsupported_multiplier_claim_denied",
+      "allow_requires_retained_endpoint_support",
+      "p219_remove_retained_payload_denied",
+      "p219_remove_endpoint_certificate_denied",
+      "p219_erased_source_paths_denied",
+      "p219_transfer_only_bookkeeping_denied",
+      "p219_source_policy_bookkeeping_denied",
+      "p219_unsupported_multiplier_endpoint_denied",
+      "p219_exact_square_without_certificate_denied",
+      "p219_endpoint_certificate_without_payload_or_square_denied",
+      "p219_family_permission_denied_without_retained_endpoint_support"
+    ]
+  },
+  "manifest_consistency_status": "passed",
+  "outputs": {
+    "lean": "problem_241_multiplier_payload_source_mutation_lean_guard/workstreams/P241-W01-multiplier-payload-source-lean-guard/p241_multiplier_payload_source_guard.lean",
+    "mapping_table": "problem_241_multiplier_payload_source_mutation_lean_guard/workstreams/P241-W01-multiplier-payload-source-lean-guard/p241_multiplier_payload_source_mapping.csv",
+    "report": "problem_241_multiplier_payload_source_mutation_lean_guard/workstreams/P241-W01-multiplier-payload-source-lean-guard/p241_multiplier_payload_source_guard_report.json",
+    "result": "problem_241_multiplier_payload_source_mutation_lean_guard/workstreams/P241-W01-multiplier-payload-source-lean-guard/RESULT.md"
+  },
+  "p219_family_mapping_counts": {
+    "erase_source_paths_or_digests": 20,
+    "force_source_policy_only_bookkeeping": 20,
+    "force_transfer_only_bookkeeping": 20,
+    "force_unsupported_multiplier_endpoint": 20,
+    "remove_endpoint_certificate_evidence": 20,
+    "remove_retained_payload_evidence": 20,
+    "set_endpoint_certificate_without_payload_or_exact_square": 20,
+    "set_exact_square_endpoint_without_endpoint_certificate": 20
+  },
+  "p241_evidence_counts": {
+    "p204_payload_or_square_with_endpoint_certificate": 40,
+    "payload_deleted": 20,
+    "payload_source_present": 40,
+    "source_policy_only": 20,
+    "transfer_source_only": 20,
+    "unsupported_multiplier_claim": 20
+  },
+  "p241_permission_counts": {
+    "deny_payload_or_certificate_missing": 60,
+    "deny_source_policy_only": 30,
+    "deny_transfer_source_only": 40,
+    "deny_unsupported_multiplier_claim": 30
+  },
+  "predecessor_coverage": {
+    "P204": {
+      "denied_constructor_promotions": 0,
+      "endpoint_certificate_rows": 0,
+      "endpoint_source_allowed_rows": 0,
+      "fail_closed_guard_violations": 0,
+      "retained_rows": 20,
+      "silent_drops": 0,
+      "theorem_names": [
+        "transfer_only_denied",
+        "source_policy_only_denied",
+        "offset_only_denied",
+        "parity_only_denied",
+        "source_unknown_denied",
+        "missing_payload_denied",
+        "row_level_unjoinable_constructor_denied",
+        "row_level_unjoinable_payload_denied",
+        "unsupported_multiplier_endpoint_denied",
+        "allowed_requires_payload_or_square_and_endpoint_certificate",
+        "endpoint_source_allowed_requires_payload_or_square_and_certificate"
+      ]
+    },
+    "P219": {
+      "csv_rows": 160,
+      "guard_counters": {
+        "endpoint_promotion_count": 0,
+        "endpoint_promotions_without_exact_square_or_endpoint_certificate": 0,
+        "exact_square_rows_without_payload_complete": 0,
+        "expected_actual_mismatches": 0,
+        "mutation_count": 160,
+        "source_policy_only_acceptances": 0,
+        "transfer_only_acceptances": 0
+      },
+      "inherited_p204_coverage_facts": {
+        "constructor_vocabulary": [
+          "endpoint_certificate_present",
+          "exact_square_endpoint",
+          "fermat_offset_payload",
+          "multiplier_certificate_payload",
+          "payload_complete",
+          "row_level_unjoinable",
+          "source_policy_only",
+          "transfer_permission",
+          "unsupported_multiplier_endpoint"
+        ],
+        "denied_constructor_promotions": 0,
+        "endpoint_certificate_rows": 0,
+        "endpoint_source_allowed_rows": 0,
+        "fail_closed_guard_violations": 0,
+        "permission_vocabulary": [
+          "allow_endpoint_source_certificate",
+          "deny_missing_payload",
+          "deny_offset_only",
+          "deny_parity_only",
+          "deny_row_level_unjoinable",
+          "deny_source_policy_only",
+          "deny_source_unknown",
+          "deny_transfer_only",
+          "deny_unsupported_multiplier_endpoint"
+        ],
+        "retained_rows": 20,
+        "silent_drops": 0
+      },
+      "mutation_family_counts": {
+        "erase_source_paths_or_digests": 20,
+        "force_source_policy_only_bookkeeping": 20,
+        "force_transfer_only_bookkeeping": 20,
+        "force_unsupported_multiplier_endpoint": 20,
+        "remove_endpoint_certificate_evidence": 20,
+        "remove_retained_payload_evidence": 20,
+        "set_endpoint_certificate_without_payload_or_exact_square": 20,
+        "set_exact_square_endpoint_without_endpoint_certificate": 20
+      },
+      "mutation_rows": 160,
+      "verdict_counts": {
+        "deny_endpoint_certificate_missing": 20,
+        "deny_endpoint_payload_or_square_missing": 8,
+        "deny_missing_payload": 32,
+        "deny_source_policy_only": 30,
+        "deny_transfer_only": 40,
+        "deny_unsupported_multiplier_endpoint": 30
+      }
+    },
+    "P224": {
+      "denied_terms": [
+        "malformed_or_drifted",
+        "payload_deleted",
+        "private_seeded_only",
+        "source_policy_only",
+        "transfer_only",
+        "unjoined_fail_closed",
+        "unsupported_after_deletion"
+      ],
+      "retained_support_terms": [
+        "certificate_retained",
+        "direct_divisibility",
+        "endpoint_payload_present",
+        "exact_square_endpoint"
+      ],
+      "row_counts_by_predecessor": {
+        "P198": 345,
+        "P204": 20,
+        "P205": 23,
+        "P214": 117,
+        "P216": 42,
+        "P217": 45,
+        "P219": 160
+      },
+      "theorem_names": [
+        "denied_without_retained_endpoint",
+        "payload_deleted_denied",
+        "private_seeded_only_denied",
+        "transfer_only_denied",
+        "source_policy_only_denied",
+        "provenance_only_denied",
+        "branch_only_denied",
+        "unsupported_after_deletion_denied",
+        "malformed_or_drifted_denied",
+        "unjoined_fail_closed_denied",
+        "retained_endpoint_payload_supported",
+        "retained_direct_divisibility_supported",
+        "retained_exact_square_supported",
+        "retained_certificate_supported"
+      ]
+    },
+    "P227": {
+      "matrix_family_counts": {
+        "P186_certificate_public_discovery_control": 1,
+        "P193_lattice_scarcity_permission": 1,
+        "P194_carry_embedding_projection_permission": 1,
+        "P198_dependency_public_discovery_payload": 1,
+        "P200_sum_residue_discriminant_bridge": 1,
+        "P214_cfrac_endpoint_retention": 2,
+        "P216_factor_certificate_mutation_controls": 5,
+        "P217_approx_phi_mutation_controls": 10,
+        "P219_multiplier_payload_source_mutation_controls": 6
+      },
+      "p219_endpoint_promotion_count": 0,
+      "source_counts": {
+        "P208_matrix_rows": 42,
+        "P214_boundary_rows": 117,
+        "P216_mutation_rows": 42,
+        "P217_mutation_rows": 45,
+        "P219_mutation_rows": 160,
+        "P219_retained_P204_rows": 20
+      },
+      "unsupported_factor_claim_promoted_count": 0
+    }
+  },
+  "problem_id": "problem_241",
+  "schema": "p241_multiplier_payload_source_guard_report_v1",
+  "self_test": {
+    "checks": [
+      {
+        "check": "P204 status passed",
+        "detail": "passed",
+        "passed": true
+      },
+      {
+        "check": "P204 retained rows",
+        "detail": 20,
+        "passed": true
+      },
+      {
+        "check": "P204 zero silent drops",
+        "detail": 0,
+        "passed": true
+      },
+      {
+        "check": "P204 zero endpoint-certificate rows",
+        "detail": 0,
+        "passed": true
+      },
+      {
+        "check": "P204 zero endpoint/source allowed rows",
+        "detail": 0,
+        "passed": true
+      },
+      {
+        "check": "P204 zero denied-constructor promotions",
+        "detail": 0,
+        "passed": true
+      },
+      {
+        "check": "P204 zero fail-closed guard violations",
+        "detail": [],
+        "passed": true
+      },
+      {
+        "check": "P204 predecessor validation retained rows",
+        "detail": 20,
+        "passed": true
+      },
+      {
+        "check": "P204 permission counts have zero allow",
+        "detail": 0,
+        "passed": true
+      },
+      {
+        "check": "P204 theorem names present in Lean input",
+        "detail": [],
+        "passed": true
+      },
+      {
+        "check": "P204 stable row identity and evidence fields",
+        "detail": [],
+        "passed": true
+      },
+      {
+        "check": "P219 mutation rows",
+        "detail": 160,
+        "passed": true
+      },
+      {
+        "check": "P219 CSV rows",
+        "detail": 160,
+        "passed": true
+      },
+      {
+        "check": "P219 all eight families represented",
+        "detail": [
+          "erase_source_paths_or_digests",
+          "force_source_policy_only_bookkeeping",
+          "force_transfer_only_bookkeeping",
+          "force_unsupported_multiplier_endpoint",
+          "remove_endpoint_certificate_evidence",
+          "remove_retained_payload_evidence",
+          "set_endpoint_certificate_without_payload_or_exact_square",
+          "set_exact_square_endpoint_without_endpoint_certificate"
+        ],
+        "passed": true
+      },
+      {
+        "check": "P219 each family has 20 rows",
+        "detail": {
+          "erase_source_paths_or_digests": 20,
+          "force_source_policy_only_bookkeeping": 20,
+          "force_transfer_only_bookkeeping": 20,
+          "force_unsupported_multiplier_endpoint": 20,
+          "remove_endpoint_certificate_evidence": 20,
+          "remove_retained_payload_evidence": 20,
+          "set_endpoint_certificate_without_payload_or_exact_square": 20,
+          "set_exact_square_endpoint_without_endpoint_certificate": 20
+        },
+        "passed": true
+      },
+      {
+        "check": "P219 zero endpoint promotions",
+        "detail": 0,
+        "passed": true
+      },
+      {
+        "check": "P219 zero expected/actual mismatches",
+        "detail": 0,
+        "passed": true
+      },
+      {
+        "check": "P219 zero transfer-only acceptances",
+        "detail": 0,
+        "passed": true
+      },
+      {
+        "check": "P219 zero source-policy-only acceptances",
+        "detail": 0,
+        "passed": true
+      },
+      {
+        "check": "P219 zero inherited P204 drift",
+        "detail": {
+          "constructor_vocabulary": [
+            "endpoint_certificate_present",
+            "exact_square_endpoint",
+            "fermat_offset_payload",
+            "multiplier_certificate_payload",
+            "payload_complete",
+            "row_level_unjoinable",
+            "source_policy_only",
+            "transfer_permission",
+            "unsupported_multiplier_endpoint"
+          ],
+          "denied_constructor_promotions": 0,
+          "endpoint_certificate_rows": 0,
+          "endpoint_source_allowed_rows": 0,
+          "fail_closed_guard_violations": 0,
+          "permission_vocabulary": [
+            "allow_endpoint_source_certificate",
+            "deny_missing_payload",
+            "deny_offset_only",
+            "deny_parity_only",
+            "deny_row_level_unjoinable",
+            "deny_source_policy_only",
+            "deny_source_unknown",
+            "deny_transfer_only",
+            "deny_unsupported_multiplier_endpoint"
+          ],
+          "retained_rows": 20,
+          "silent_drops": 0
+        },
+        "passed": true
+      },
+      {
+        "check": "P219 six closed replay verdicts recorded",
+        "detail": {
+          "deny_endpoint_certificate_missing": 20,
+          "deny_endpoint_payload_or_square_missing": 8,
+          "deny_missing_payload": 32,
+          "deny_source_policy_only": 30,
+          "deny_transfer_only": 40,
+          "deny_unsupported_multiplier_endpoint": 30
+        },
+        "passed": true
+      },
+      {
+        "check": "P219 CSV/report mutation ids match",
+        "detail": {
+          "csv": 160,
+          "report": 160
+        },
+        "passed": true
+      },
+      {
+        "check": "P219 stable identity/source/evidence fields",
+        "detail": [],
+        "passed": true
+      },
+      {
+        "check": "P219 zero unmapped labels",
+        "detail": [],
+        "passed": true
+      },
+      {
+        "check": "P219 no endpoint promotions without retained endpoint support",
+        "detail": 0,
+        "passed": true
+      },
+      {
+        "check": "P219 no unsupported multiplier promotions",
+        "detail": 0,
+        "passed": true
+      },
+      {
+        "check": "P224 Lean theorem list present",
+        "detail": [
+          "denied_without_retained_endpoint",
+          "payload_deleted_denied",
+          "private_seeded_only_denied",
+          "transfer_only_denied",
+          "source_policy_only_denied",
+          "provenance_only_denied",
+          "branch_only_denied",
+          "unsupported_after_deletion_denied",
+          "malformed_or_drifted_denied",
+          "unjoined_fail_closed_denied",
+          "retained_endpoint_payload_supported",
+          "retained_direct_divisibility_supported",
+          "retained_exact_square_supported",
+          "retained_certificate_supported"
+        ],
+        "passed": true
+      },
+      {
+        "check": "P224 theorem names present in Lean input",
+        "detail": [],
+        "passed": true
+      },
+      {
+        "check": "P224 retained support constructors present",
+        "detail": [],
+        "passed": true
+      },
+      {
+        "check": "P224 denied constructors present",
+        "detail": [],
+        "passed": true
+      },
+      {
+        "check": "P224 self-test passed",
+        "detail": "passed",
+        "passed": true
+      },
+      {
+        "check": "P224 zero unsupported endpoint promotions",
+        "detail": [],
+        "passed": true
+      },
+      {
+        "check": "P227 P219 source rows represented",
+        "detail": 160,
+        "passed": true
+      },
+      {
+        "check": "P227 zero unsupported factor-claim promotions",
+        "detail": 0,
+        "passed": true
+      },
+      {
+        "check": "P227 zero P219 endpoint promotions inherited",
+        "detail": {
+          "endpoint_promotion_count": 0,
+          "endpoint_promotions_without_exact_square_or_endpoint_certificate": 0,
+          "exact_square_rows_without_payload_complete": 0,
+          "expected_actual_mismatches": 0,
+          "mutation_count": 160,
+          "source_policy_only_acceptances": 0,
+          "transfer_only_acceptances": 0
+        },
+        "passed": true
+      },
+      {
+        "check": "P241 closed evidence vocabulary use",
+        "detail": [],
+        "passed": true
+      },
+      {
+        "check": "P241 closed permission vocabulary use",
+        "detail": [],
+        "passed": true
+      },
+      {
+        "check": "P241 zero inherited drift",
+        "detail": {
+          "endpoint_promotions_without_retained_endpoint_support": 0,
+          "inherited_drift": 0,
+          "p219_rows_mapped": 160,
+          "unmapped_label_count": 0,
+          "unsupported_multiplier_claim_promotions": 0
+        },
+        "passed": true
+      },
+      {
+        "check": "P241 deterministic table written",
+        "detail": "problem_241_multiplier_payload_source_mutation_lean_guard/workstreams/P241-W01-multiplier-payload-source-lean-guard/p241_multiplier_payload_source_mapping.csv",
+        "passed": true
+      },
+      {
+        "check": "P241 Lean proof check",
+        "detail": {
+          "command": "lean problem_241_multiplier_payload_source_mutation_lean_guard/workstreams/P241-W01-multiplier-payload-source-lean-guard/p241_multiplier_payload_source_guard.lean",
+          "returncode": 0,
+          "status": "passed",
+          "stderr": "",
+          "stdout": ""
+        },
+        "passed": true
+      },
+      {
+        "check": "P241 proof-token scan clean",
+        "detail": [],
+        "passed": true
+      },
+      {
+        "check": "manifest consistency after update",
+        "detail": "problem_241_multiplier_payload_source_mutation_lean_guard/artifacts/manifest.json",
+        "passed": true
+      }
+    ],
+    "proof_token_hits": [],
+    "status": "passed"
+  },
+  "status": "passed",
+  "work_order_id": "P241-W01-multiplier-payload-source-lean-guard"
+}

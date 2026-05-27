@@ -1,0 +1,149 @@
+{
+  "artifacts": [
+    {
+      "blockers": [],
+      "claim_boundary": "Finite aggregate/count-signature nonpromotion test over completed toy RSA-semiprime P679/P011/P732/P742-P745 local artifacts only. No statistical cryptanalysis claim, certificate discovery, factor search, leakage discovery, relation generation, Coppersmith/lattice/GNFS execution, GPU/remote compute, paid APIs, private credentials, bounties, leaderboards, or practical RSA-break claim.",
+      "counters": {
+        "aggregate_only_identity_inference_count": 0,
+        "aggregate_signature_family_count": 7,
+        "coppersmith_execution_count": 0,
+        "count_signature_admission_count": 0,
+        "count_signature_collision_classes": 61,
+        "factor_search_count": 0,
+        "generated_count_signature_rows": 74,
+        "gnfs_execution_count": 0,
+        "guard_count": 6,
+        "invented_field_count": 0,
+        "lattice_reduction_execution_count": 0,
+        "missing_input_count": 0,
+        "p742_positive_package_count": 240,
+        "p744_subset_counter_drift_count": 0,
+        "p745_digest_alias_rows": 12280,
+        "predecessor_rows_promoted_as_new_factor_evidence": 0,
+        "remote_or_gpu_execution_count": 0,
+        "row_order_inference_count": 0,
+        "solver_execution_count": 0,
+        "unparsable_input_count": 0,
+        "unsupported_factor_claims": 0
+      },
+      "duplicate_boundary": {
+        "new_artifact_delta": "row-order-free aggregate/count signature corpus and Lean nonpromotion skeleton",
+        "p732_admission_rows_reprinted_as_result": false,
+        "p742_package_rows_reprinted_as_result": false,
+        "p744_subset_rows_reprinted_as_result": false,
+        "p745_digest_alias_rows_reprinted_as_result": false,
+        "predecessor_rows_promoted_as_new_factor_evidence": 0
+      },
+      "id": "P746-W01-p679-aggregate-count-signature-nonpromotion-falsifier",
+      "input_paths": [
+        "agent_scheduler/RESEARCH_AGENT_SYSTEM.md",
+        "agent_scheduler/PAPER_DEVELOPMENT_PROTOCOL.md",
+        "agent_scheduler/prompts/worker_turn_v2.md",
+        "../reports/portfolio_graph/portfolio_graph.md",
+        "../reports/portfolio_graph/duplicate_risk_report.md",
+        "../reports/portfolio_graph/watch_status.json",
+        "../reports/research_directions/research_directions.md",
+        "../reports/research_directions/archive_index.md",
+        "../reports/research_directions/research_directions.json",
+        "../reports/research_directions/papers/certificate_multiplier_controls.md",
+        "problem_746_p679_aggregate_count_signature_nonpromotion_falsifier/work_orders/P746-W01-p679-aggregate-count-signature-nonpromotion-falsifier.yaml",
+        "problem_742_p679_package_integrity_iff_lean_theorem/workstreams/P742-W01-p679-package-integrity-iff-lean-theorem/report.json",
+        "problem_742_p679_package_integrity_iff_lean_theorem/workstreams/P742-W01-p679-package-integrity-iff-lean-theorem/p679_package_integrity_index.csv",
+        "problem_744_p679_guard_subset_lattice_theorem/workstreams/P744-W01-p679-guard-subset-lattice-theorem/report.json",
+        "problem_744_p679_guard_subset_lattice_theorem/workstreams/P744-W01-p679-guard-subset-lattice-theorem/p679_guard_subset_lattice.csv",
+        "problem_745_p679_digest_alias_nonpromotion_falsifier/workstreams/P745-W01-p679-digest-alias-nonpromotion-falsifier/report.json",
+        "problem_745_p679_digest_alias_nonpromotion_falsifier/workstreams/P745-W01-p679-digest-alias-nonpromotion-falsifier/digest_alias_rows.csv",
+        "problem_732_p679_original_extension_certificate_admission_surface/workstreams/P732-W01-p679-original-extension-certificate-admission-surface/p679_admission_surface_rows.csv"
+      ],
+      "output_paths": [
+        {
+          "kind": "builder",
+          "path": "problem_746_p679_aggregate_count_signature_nonpromotion_falsifier/workstreams/P746-W01-p679-aggregate-count-signature-nonpromotion-falsifier/build_p679_aggregate_count_nonpromotion.py",
+          "sha256": "5ce9761949640edba3d3e8f3ca8d68e547d7e4c42a45fa048b7f811216a8fd1e"
+        },
+        {
+          "kind": "report_json",
+          "path": "problem_746_p679_aggregate_count_signature_nonpromotion_falsifier/workstreams/P746-W01-p679-aggregate-count-signature-nonpromotion-falsifier/report.json",
+          "sha256": "6f78e89294b480dab41cedb4acb3339130869d250dcb560de806d88dc383b236"
+        },
+        {
+          "kind": "aggregate_count_signature_rows_csv",
+          "path": "problem_746_p679_aggregate_count_signature_nonpromotion_falsifier/workstreams/P746-W01-p679-aggregate-count-signature-nonpromotion-falsifier/aggregate_count_signature_rows.csv",
+          "rows": 74,
+          "sha256": "e6064b79506a48fc3530ad011825100bce1d48ae4f4feb85b0c30a5ce0811004"
+        },
+        {
+          "kind": "lean_skeleton",
+          "path": "problem_746_p679_aggregate_count_signature_nonpromotion_falsifier/workstreams/P746-W01-p679-aggregate-count-signature-nonpromotion-falsifier/P679AggregateCountSignatureNonpromotion.lean",
+          "sha256": "387613735c29b76979b5ccdbe646c6ccf3f448ff91dfe322c8e1f369e9fd2fb3"
+        },
+        {
+          "kind": "result_note",
+          "path": "problem_746_p679_aggregate_count_signature_nonpromotion_falsifier/workstreams/P746-W01-p679-aggregate-count-signature-nonpromotion-falsifier/RESULT.md",
+          "sha256": "44b457c25cc679e7600de88f27a3ed14e4f8e1a43fe0303c5e1ffae3e2645c33"
+        },
+        {
+          "kind": "status",
+          "path": "problem_746_p679_aggregate_count_signature_nonpromotion_falsifier/STATUS.md",
+          "sha256": "5b690d72a15996fe3b9402379f82d5ee3278c4ff4b4871ec62137fabfe8c4a82"
+        },
+        {
+          "kind": "claims",
+          "path": "problem_746_p679_aggregate_count_signature_nonpromotion_falsifier/CLAIMS.yaml",
+          "sha256": "00533c65c8e74cdabbb1133c824b89a8ee401942846c2888a7a63b2ee545c17f"
+        },
+        {
+          "kind": "backlog",
+          "path": "problem_746_p679_aggregate_count_signature_nonpromotion_falsifier/BACKLOG.md",
+          "sha256": "da11082b1812c8c8c954cc8bd521d91f9aff49e312ec8fb108a6bf36dd1ceb63"
+        },
+        {
+          "kind": "handoff",
+          "path": "problem_746_p679_aggregate_count_signature_nonpromotion_falsifier/HANDOFF.md",
+          "sha256": "8f3c47c569a5ca0e5f67b4130c07457ea644f956f23ea053e30d6fb9a003ab55"
+        },
+        {
+          "kind": "paper_plan",
+          "path": "problem_746_p679_aggregate_count_signature_nonpromotion_falsifier/PAPER_PLAN.md",
+          "sha256": "14d0f601ee523452c48c942882bccfa764f9132e07d5350c65f556ea0cb1aa1a"
+        },
+        {
+          "kind": "working_paper",
+          "path": "problem_746_p679_aggregate_count_signature_nonpromotion_falsifier/WORKING_PAPER.md",
+          "sha256": "35c75ff5260eda3de671756526949629db0c4a7218525ebfd8e4edb795b6fd7c"
+        },
+        {
+          "kind": "dead_end_ledger",
+          "path": "problem_746_p679_aggregate_count_signature_nonpromotion_falsifier/DEAD_END_LEDGER.md",
+          "sha256": "acc3cb0ad682dcc41393de6b269e07dcec1693ba864e1d1e6afe163f1ea38542"
+        },
+        {
+          "kind": "problem_state",
+          "path": "problem_746_p679_aggregate_count_signature_nonpromotion_falsifier/PROBLEM.yaml",
+          "sha256": "3577a44e732ac52f73690b70d7abd0b05adc4639b38835ac856ef5cfc6b5cf0b"
+        },
+        {
+          "kind": "work_order",
+          "path": "problem_746_p679_aggregate_count_signature_nonpromotion_falsifier/work_orders/P746-W01-p679-aggregate-count-signature-nonpromotion-falsifier.yaml",
+          "sha256": "efa97577619a0a6d62dac5020f94c8ddcb9cc69da0a7375771afb6bf271148b4"
+        }
+      ],
+      "publication_effect": "adds mixed JSON/CSV/Lean aggregate-count nonpromotion evidence for the certificate_multiplier_controls lane",
+      "schema_version": "p746_aggregate_count_signature_nonpromotion_manifest_v1",
+      "status": "complete",
+      "type": "worker_artifact",
+      "validation": [
+        "python3 build_p679_aggregate_count_nonpromotion.py with the work-order arguments",
+        "python3 -m json.tool report.json",
+        "python3 CSV header and >0 row parse check",
+        "lean P679AggregateCountSignatureNonpromotion.lean",
+        "python3 -m json.tool artifacts/manifest.json",
+        "rg forbidden-token scan over W01 workstream"
+      ]
+    }
+  ],
+  "created_at": "2026-05-25T20:51:32Z",
+  "problem": "problem_746",
+  "updated_at": "2026-05-25T21:02:54Z",
+  "work_order_id": "P746-W01-p679-aggregate-count-signature-nonpromotion-falsifier"
+}

@@ -1,0 +1,120 @@
+problem:
+  id: problem_113
+  title: "Prime-Lattice Relation Retention-Failure Certificate Gate"
+  slug: prime_lattice_relation_retention_failure_certificate_gate
+  created_at: 2026-05-22T21:58:29Z
+  source_candidate: "candidate_prime_lattice_relation_retention_failure_certificate_gate_20260522T214312Z"
+  contribution_route: "barrier_result"
+  source_type: "self_originated"
+  summary: |-
+    Certify which prime-lattice relation artifacts fail replay/comparison because required fields were not retained.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "empirical_demo"
+  success_metric: |-
+    Classify all 40 P003 sweep rows adapted by P035 plus the P036 rank-threshold rows with zero inherited mismatch drift; emit absent-field lists for relation-yield comparison, rank replay, and endpoint replay, and ensure no aggregate-only row is labelled mechanism-comparable.
+  baseline: |-
+    P003 prime-lattice relation scarcity sweep, P035 P003 finite-gate adapter, P036 rank-threshold replay, and P094 source-field completeness gate.
+  selection_score: "8"
+  selection_rationale: |-
+    This candidate gives managers a concrete way to reject under-specified relation-generator comparisons: the artifact either carries relation streams, masks, and endpoints, or the claim is limited to aggregate scarcity.
+  first_artifact: |-
+    Build a CPU-local retention-failure certificate linter that takes P003/P035/P036/P094 rows and emits whether each row can support relation-yield comparison, rank-threshold replay, endpoint certificate replay, or only aggregate scarcity prose.
+  claim_boundary: |-
+    Claims are limited to stored P003/P014/P018-style toy relation rows and their retained metadata. No new relation generator, smoothness-yield improvement, lattice/CVP factoring claim, GNFS tuning, remote/GPU compute, paid/private resource, or practical RSA break is claimed.
+  stop_condition: |-
+    Stop if every output row is already exactly represented in P094's table, if retained metadata cannot support row-level absent-field lists, or if a worker would need to perform new relation-generation sweeps.
+  paper_potential: |-
+    Short note potential: a retention-failure certificate for prime-lattice/CFRAC-style relation artifacts. The non-specialist abstract can explain that negative relation-yield results are useful only when the stored fields support the intended comparison; otherwise the safe contribution is a precisely recorded barrier.
+  next_thread_to_tug: |-
+    Convert the P003/P035/P036/P094 missing-field prose into a row-level certificate table with exact absent-field lists and comparison-claim verdicts.
+  right_problem_rationale: |-
+    Fits preferred lattice/CVP barrier tracks while requiring only CPU-local metadata replay and no routine tuning.
+  deprecation_check: |-
+    Deprecate before promotion if P094 already provides an identical retention-failure certificate, if source rows cannot be referenced without missing files, or if the route would require rerunning P003 relation-generation experiments.
+  source_motivation: |-
+    P003 closed because relation scarcity was the first bottleneck for the current proxy, P035 found P003 rows non-comparable under P018-style gates, P036 packaged bounded rank-threshold evidence, and P094 recorded strict-replay missing fields. A retention-failure certificate would make that barrier reusable for future relation-generator proposals.
+  data_and_compute_plan: |-
+    CPU-local metadata linter over existing JSON artifacts and optional Lean predicate for finite required-field implications; no new sweeps, no LLL/BKZ, no GPU/remote compute, no paid APIs, and no benchmark leaderboard work.
+  source_paths_or_urls:
+    - problem_3_prime_lattice_cvp_barriers/artifacts/prime_lattice_parameter_sweep_results.json
+    - problem_3_prime_lattice_cvp_barriers/workstreams/P003-W04-smoothness-bottleneck-barrier-note/BARRIER_NOTE.md
+    - problem_35_prime_lattice_relation_scarcity_formal_gate/workstreams/P035-W01-p003-finite-gate-adapter/adapted_p003_rows.json
+    - problem_36_relation_matrix_rank_threshold_gate/workstreams/P036-W01-relation-rank-threshold-replay/relation_rank_threshold_report.json
+    - problem_94_relation_source_field_completeness_gate/workstreams/P094-W01-source-field-completeness-linter/source_field_completeness_report.json
+  publication_triage:
+    schema_version: publication_triage_v1
+    source: manager_closure_review
+    abstract: |-
+      P113 is complete as a row-level retention-failure certificate for existing
+      prime-lattice/CFRAC-style relation artifacts. The CPU-local W01 linter
+      classifies all 40 P035 adapted P003 rows as aggregate-only relation-yield
+      evidence, with 0 P018-comparable rows and 0 P018 finite-gate rows; all 3
+      P036 rows preserve named rank-threshold replay support but 0 support
+      strict recorded-row rank replay or strict square-congruence/gcd endpoint
+      certificate replay from retained fields. The linter also reuses all 5
+      P094 source-field classifications with zero expected-vs-observed label
+      drift. No new relation generator, smoothness-yield improvement,
+      dependency-discovery method, asymptotic factoring theorem, or practical
+      RSA break is claimed.
+    what_happened: |-
+      W01 produced a deterministic pure-Python retained-field linter, JSON
+      report, Markdown certificate table, result note, and manifest entry.
+      Manager verification on 2026-05-22T22:09:34Z re-ran the W01 self-test,
+      parsed the report and manifest as JSON, and checked the aggregate counts:
+      40/40 P035 adapted P003 rows covered, 3/3 P036 rows covered, 5/5 P094
+      classifications covered, 0 mismatches, 40 aggregate-only P035 rows, 0
+      relation-yield comparable rows, 3 named rank-threshold replay rows, 0
+      strict recorded-row rank replay rows, and 0 endpoint-certificate rows.
+    why_it_matters: |-
+      The result makes a reusable barrier around RSA-relation-generator claims:
+      aggregate relation scarcity rows are useful evidence, but they are not
+      replayable mechanism evidence unless the relation stream, parity vectors,
+      dependency masks, row-reduction convention, and endpoint certificate
+      fields were retained. The certificate gives future managers a compact
+      fail-closed gate for accepting only the claim strength supported by stored
+      metadata.
+    stopped_because: |-
+      The stated finite success metric is met and no narrower solver work
+      remains inside P113. A successor would only reformat the W01 certificate
+      for a paper section or would have to widen into new relation-generation
+      sweeps, dependency discovery, Lean formalization not requested by the
+      artifact, or unsupported factoring claims.
+    stop_category: goal_achieved
+    stop_label: "retention-failure certificate complete"
+    recommendation: section_in_publication
+    recommendation_label: "Use as a short barrier section on retained relation metadata"
+    meta_review_score_100: 72
+    novelty_usefulness_score_100: 78
+    progress_score_100: 100
+    confidence_score_100: 86
+    evidence_kind: empirical_evaluation
+    evidence_label: "CPU-local row-level retained-field linter over P003/P035/P036/P094 with zero mismatches"
+    started_at: "2026-05-22T21:58:29Z"
+    stopped_at: "2026-05-22T22:09:34Z"
+    manager_reviewed_at: "2026-05-22T22:09:34Z"
+    dashboard_note: "Closed after W01 met the finite row-classification success metric. The result is a retained-field barrier, not a factoring attack."
+    evidence_paths:
+      - problem_113_prime_lattice_relation_retention_failure_certificate_gate/workstreams/P113-W01-retention-failure-certificate/retention_failure_certificate.py
+      - problem_113_prime_lattice_relation_retention_failure_certificate_gate/workstreams/P113-W01-retention-failure-certificate/retention_failure_certificate_report.json
+      - problem_113_prime_lattice_relation_retention_failure_certificate_gate/workstreams/P113-W01-retention-failure-certificate/retention_failure_certificate_table.md
+      - problem_113_prime_lattice_relation_retention_failure_certificate_gate/workstreams/P113-W01-retention-failure-certificate/RESULT.md
+      - problem_113_prime_lattice_relation_retention_failure_certificate_gate/artifacts/manifest.json
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: "2026-05-22T22:09:34Z"
+  closed_by: "problem_113_manager"
+  close_reason: "success metric met; row-level retention-failure certificate recorded"
+  close_decision_basis: |-
+    P113-W01 met the predeclared finite success metric: all 40 P035 adapted P003
+    rows, all 3 P036 rank-threshold rows, and all 5 P094 source-field
+    classifications are covered with zero mismatches; no aggregate-only row is
+    labelled mechanism-comparable; P036 named rank-threshold replay support is
+    preserved; and strict recorded-row rank replay and endpoint-certificate
+    replay remain unsupported by retained fields. Manager verification on
+    2026-05-22T22:09:34Z re-ran the W01 self-test, parsed the report and
+    manifest as JSON, and checked the aggregate counts. No narrower successor
+    remains without restating the certificate table, doing paper-format
+    polishing, or widening beyond the finite retained-field barrier boundary.

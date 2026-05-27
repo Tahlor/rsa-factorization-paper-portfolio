@@ -1,0 +1,167 @@
+{
+  "aggregate_counters": {
+    "forbidden_public_promotions": 0,
+    "invented_row_id_count": 0,
+    "missing_theorem_labels": 0,
+    "p314_allowed": 3,
+    "p314_denied": 39,
+    "p360_digest_agreement": true,
+    "predecessor_digest_drift": 0,
+    "public_payload_ids": [
+      "mut_006",
+      "mut_017",
+      "mut_028"
+    ],
+    "row_class_drift": 0,
+    "row_count": 42,
+    "row_id_drift": 0,
+    "silent_row_drops": 0,
+    "theorem_label_coverage": 42,
+    "unique_mutation_ids": 42,
+    "unsupported_public_search_promotions": 0
+  },
+  "blockers": [],
+  "claim_boundary": "Finite CPU-local digest bridge over P377 held-out reconstruction and P360 source-union theorem labels only; no certificate discovery, factor recovery, hidden leakage, relation generation, asymptotic speed-up, Coppersmith/lattice/GNFS progress, GPU/remote compute, paid API, private credential, bounty, leaderboard, or practical RSA break claim is made.",
+  "digest_checks": {
+    "current_p360_report_sha256": "d848a811a4edcf619b745208bb4958e3b7a6efb5f66598f895b96ddd167cbad6",
+    "current_p360_table_sha256": "fa702caeff6d3020487c5dce28f6b0b294dab93e99c5335c3c43b2070222b6fa",
+    "p360_report_digest_matches_p377_stored_digest": true,
+    "p360_table_digest_matches_p377_stored_digest": true,
+    "p377_stored_p360_report_sha256": "d848a811a4edcf619b745208bb4958e3b7a6efb5f66598f895b96ddd167cbad6",
+    "p377_stored_p360_table_sha256": "fa702caeff6d3020487c5dce28f6b0b294dab93e99c5335c3c43b2070222b6fa"
+  },
+  "generated_at": "deterministic_no_runtime_timestamp",
+  "input_paths": {
+    "p360_lean": {
+      "path": "problem_360_factor_certificate_public_private_source_union_lean_surface/workstreams/P360-W01-lean-source-union-surface/P360SourceUnionSurface.lean",
+      "sha256": "df13fbafb06a78b66b22b3cea76d8bb8f311e1d222b5f9498656cb3252e96ce9"
+    },
+    "p360_report": {
+      "path": "problem_360_factor_certificate_public_private_source_union_lean_surface/workstreams/P360-W01-lean-source-union-surface/p360_source_union_surface_report.json",
+      "sha256": "d848a811a4edcf619b745208bb4958e3b7a6efb5f66598f895b96ddd167cbad6"
+    },
+    "p360_table": {
+      "path": "problem_360_factor_certificate_public_private_source_union_lean_surface/workstreams/P360-W01-lean-source-union-surface/p360_source_union_surface.csv",
+      "sha256": "fa702caeff6d3020487c5dce28f6b0b294dab93e99c5335c3c43b2070222b6fa"
+    },
+    "p377_csv": {
+      "path": "problem_377_factor_certificate_source_union_held_out_replay/workstreams/P377-W01-held-out-source-union-replay/p377_held_out_source_union_replay.csv",
+      "sha256": "e43e2987dd60388ef7cd9d26c72ce56fc6ba2170b9f3880e9c4e4d0eef83830e"
+    },
+    "p377_pre_p360_snapshot": {
+      "path": "problem_377_factor_certificate_source_union_held_out_replay/workstreams/P377-W01-held-out-source-union-replay/p377_pre_p360_reconstruction_snapshot.json",
+      "sha256": "c29985606b4ab5c80947a17eed194e132368d5ead6bcd05bc3d2cb33a7024a92"
+    },
+    "p377_report": {
+      "path": "problem_377_factor_certificate_source_union_held_out_replay/workstreams/P377-W01-held-out-source-union-replay/p377_held_out_source_union_replay_report.json",
+      "sha256": "989065287b94e43e3ad8f3a2d0415924697a2268a3da37105d1e7a5dae235678"
+    }
+  },
+  "lean_surface": {
+    "forbidden_token_scan": {
+      "hit_count": 0,
+      "hits": []
+    },
+    "lean_check": {
+      "command": "lean problem_410_factor_certificate_held_out_agreement_digest_bridge/workstreams/P410-W01-held-out-agreement-digest-bridge/P410HeldOutAgreementBridge.lean",
+      "returncode": 0,
+      "status": "passed",
+      "stderr": "",
+      "stdout": ""
+    },
+    "path": "problem_410_factor_certificate_held_out_agreement_digest_bridge/workstreams/P410-W01-held-out-agreement-digest-bridge/P410HeldOutAgreementBridge.lean",
+    "source_p360_theorem_names": [
+      "public_payload_permission_only",
+      "named_public_payloads_permitted",
+      "denied_or_fail_closed_not_public"
+    ],
+    "theorem_names": [
+      "bridge_public_payload_permission_only",
+      "bridge_named_public_payloads_permitted",
+      "bridge_denied_or_fail_closed_not_public",
+      "bridge_encoded_surface_has_42_represented_ids"
+    ]
+  },
+  "output_paths": {
+    "lean_surface": "problem_410_factor_certificate_held_out_agreement_digest_bridge/workstreams/P410-W01-held-out-agreement-digest-bridge/P410HeldOutAgreementBridge.lean",
+    "manifest": "problem_410_factor_certificate_held_out_agreement_digest_bridge/artifacts/manifest.json",
+    "report": "problem_410_factor_certificate_held_out_agreement_digest_bridge/workstreams/P410-W01-held-out-agreement-digest-bridge/p410_held_out_agreement_digest_bridge_report.json",
+    "result": "problem_410_factor_certificate_held_out_agreement_digest_bridge/workstreams/P410-W01-held-out-agreement-digest-bridge/RESULT.md",
+    "row_to_theorem_csv": "problem_410_factor_certificate_held_out_agreement_digest_bridge/workstreams/P410-W01-held-out-agreement-digest-bridge/p410_row_to_theorem_bridge.csv",
+    "verifier": "problem_410_factor_certificate_held_out_agreement_digest_bridge/workstreams/P410-W01-held-out-agreement-digest-bridge/p410_held_out_agreement_digest_bridge.py"
+  },
+  "p360_validation": {
+    "failures_empty": true,
+    "row_class_counts": {
+      "deniedInvalidCertificateMutation": 27,
+      "deniedPrivateControlOnly": 6,
+      "deniedUnsupportedCertificateClaim": 3,
+      "failClosedPayloadDeleted": 3,
+      "publicPayload": 3
+    },
+    "status": "passed",
+    "theorem_names_from_report": [
+      "public_payload_permission_only",
+      "named_public_payloads_permitted",
+      "denied_or_fail_closed_not_public"
+    ],
+    "theorem_names_required_for_bridge": [
+      "public_payload_permission_only",
+      "named_public_payloads_permitted",
+      "denied_or_fail_closed_not_public"
+    ]
+  },
+  "p377_first_validation": {
+    "failures_empty": true,
+    "p360_not_used_to_build_row_spine_evidence": [
+      "P377 snapshot phase_boundary states it was written after P343/P328/P314 reconstruction and before P360 report/table parsing.",
+      "P410 uses the P377 CSV order and mutation ids as the row spine before parsing P360 JSON/CSV/Lean."
+    ],
+    "pre_p360_phase_boundary": "Written after P343/P328/P314 reconstruction and before P360 report/table parsing.",
+    "pre_p360_snapshot_schema": "p377_pre_p360_reconstruction_snapshot_v1",
+    "report_status": "passed",
+    "snapshot_csv_digest_matches_current_csv": true,
+    "snapshot_matches_report_reconstruction": true,
+    "status": "passed"
+  },
+  "problem_id": "problem_410",
+  "schema": "p410_held_out_agreement_digest_bridge_report_v1",
+  "self_test": {
+    "checks": {
+      "absence_of_lean_placeholders": true,
+      "complete_theorem_label_coverage": true,
+      "deterministic_output": true,
+      "exact_42_row_coverage": true,
+      "exact_digest_agreement": true,
+      "exact_p314_counters": true,
+      "exact_p377_first_validation": true,
+      "exact_public_payload_ids": true,
+      "json_csv_parseability": true,
+      "lean_file_path_and_theorem_inventory": true,
+      "manifest_consistency": "checked_when_update_manifest_is_used",
+      "zero_drift_and_promotion_counters": true
+    },
+    "status": "passed"
+  },
+  "status": "passed",
+  "theorem_label_inventory": {
+    "coverage_rows": 42,
+    "labels_used": [
+      "denied_or_fail_closed_not_public",
+      "named_public_payloads_permitted",
+      "public_payload_permission_only"
+    ],
+    "missing_count": 0
+  },
+  "work_order_id": "P410-W01-held-out-agreement-digest-bridge",
+  "zero_counter_status": {
+    "forbidden_public_promotions": true,
+    "invented_row_id_count": true,
+    "missing_theorem_labels": true,
+    "predecessor_digest_drift": true,
+    "row_class_drift": true,
+    "row_id_drift": true,
+    "silent_row_drops": true,
+    "unsupported_public_search_promotions": true
+  }
+}

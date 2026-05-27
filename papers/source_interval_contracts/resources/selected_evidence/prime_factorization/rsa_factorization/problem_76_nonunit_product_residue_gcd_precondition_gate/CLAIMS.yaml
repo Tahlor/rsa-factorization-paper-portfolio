@@ -1,0 +1,30 @@
+claims:
+  - id: P076-C01
+    status: supported
+    statement: |-
+      In the generated W01 toy semiprime rows, `gcd(N, M) = 1` rows are
+      classified as unit product-residue ambiguity rows and `gcd(N, M) > 1`
+      rows are classified as direct gcd/divisibility baseline rows, with zero
+      classification mismatches across 26 rows.
+    evidence:
+      - path: problem_76_nonunit_product_residue_gcd_precondition_gate/workstreams/P076-W01-nonunit-product-residue-gcd-precondition-gate/nonunit_product_residue_gcd_gate_report.json
+        command: python3 problem_76_nonunit_product_residue_gcd_precondition_gate/workstreams/P076-W01-nonunit-product-residue-gcd-precondition-gate/nonunit_product_residue_gcd_gate.py --self-test --write-json
+    boundary: |-
+      Generated toy rows only. Unit rows are checked against the P022/P070
+      `phi(M)` ambiguity baseline; nonunit rows are direct gcd/divisibility
+      rows and are not evidence of public-product-only factor-residue leakage.
+  - id: P076-C02
+    status: supported
+    statement: |-
+      Lean checks that if `1 < Nat.gcd N M`, then there exists a common divisor
+      of `N` and `M` greater than 1, and with `Nat.gcd N M < N` the gcd is a
+      nontrivial divisor of `N`.
+    evidence:
+      - path: problem_76_nonunit_product_residue_gcd_precondition_gate/workstreams/P076-W01-nonunit-product-residue-gcd-precondition-gate/NonunitProductResidueGcdGate.lean
+        command: lean problem_76_nonunit_product_residue_gcd_precondition_gate/workstreams/P076-W01-nonunit-product-residue-gcd-precondition-gate/NonunitProductResidueGcdGate.lean
+        theorem_names:
+          - gcd_common_divisor_of_one_lt
+          - gcd_nontrivial_divisor_of_one_lt_of_lt
+    boundary: |-
+      Elementary gcd/divisibility theorem only. It does not prove product
+      residue leakage, factor recovery, or practical RSA breakage.

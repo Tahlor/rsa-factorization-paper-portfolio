@@ -1,0 +1,36 @@
+claims:
+  - id: P079-C01-lean-finite-support-sumset-lower-bound-gate
+    status: supported
+    artifact: problem_79_coppersmith_sumset_support_lower_bound_formal_gate/workstreams/P079-W01-support-sumset-lower-bound-formal-gate/SupportSumsetLowerBound.lean
+    verification:
+      command: lean problem_79_coppersmith_sumset_support_lower_bound_formal_gate/workstreams/P079-W01-support-sumset-lower-bound-formal-gate/SupportSumsetLowerBound.lean
+      result: passed
+    statement: |-
+      The checked Lean file proves reusable finite support/sumset lower-bound
+      theorems `P079.support_card_le_pair_sumset_card` and
+      `P079.support_card_le_triple_sumset_card`: if duplicate-free pair or
+      triple sumset support lists are soundly generated from a supplied addition
+      operation and a duplicate-free support list embeds as a support-copy
+      sublist inside them, then the support cardinality is bounded by the
+      corresponding sumset cardinality. The file instantiates the gate for the
+      public-product rewrite row `P020_public_sum_gap_identity` and the
+      declared-source control row `P020_gap_mod_257_external_source`.
+    boundaries:
+      - Finite list/set-cardinality gate only.
+      - Does not prove Coppersmith recovery, root recovery, lattice success,
+        ordinary-RSA leakage, asymptotic improvement, or an RSA break.
+  - id: P079-C02-seven-row-p057-support-sumset-replay-zero-mismatch
+    status: supported
+    artifact: problem_79_coppersmith_sumset_support_lower_bound_formal_gate/workstreams/P079-W01-support-sumset-lower-bound-formal-gate/support_sumset_replay_result.json
+    verification:
+      command: python3 problem_79_coppersmith_sumset_support_lower_bound_formal_gate/workstreams/P079-W01-support-sumset-lower-bound-formal-gate/replay_support_sumsets.py --self-test
+      result: passed_zero_mismatches
+    statement: |-
+      CPU-local replay selected exactly the seven P057 rows named in
+      P079-W01 and recomputed each row's exponent support set, pair sumset
+      `S+S`, and triple sumset `S+S+S` from stored support vectors with zero
+      expected-vs-observed metric mismatches.
+    boundaries:
+      - Limited to the named P057-W01 source/accounting rows.
+      - Treats P057 rows as finite controls only; no lattice follow-up,
+        root-recovery, or RSA-break claim is supported.

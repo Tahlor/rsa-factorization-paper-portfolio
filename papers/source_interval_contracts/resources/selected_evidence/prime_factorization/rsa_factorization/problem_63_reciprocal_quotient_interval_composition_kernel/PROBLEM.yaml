@@ -1,0 +1,61 @@
+problem:
+  id: problem_63
+  title: "Reciprocal-Quotient Interval Composition Kernel"
+  slug: reciprocal_quotient_interval_composition_kernel
+  created_at: 2026-05-22T08:12:11Z
+  source_candidate: "candidate_reciprocal_quotient_interval_composition_kernel_20260522T063837Z"
+  contribution_route: "unpublished_formalization"
+  source_type: "self_originated"
+  summary: |-
+    Compose reciprocal and quotient endpoint theorems into a single Lean-checkable interval-to-factor candidate boundary for explicit leakage rows.
+  domain: "formal_methods"
+  field: "formal_methods"
+  progress_mode: "lean_proof"
+  success_metric: |-
+    Lean checks at least one reciprocal-to-factor-interval or quotient-to-factor-interval composition lemma, and CPU replay produces a reproducible result with zero endpoint mismatches on the selected P019 fixture class.
+  baseline: |-
+    P019 direct interval catalogue, P029 reciprocal/quotient endpoint theorems, and P031 sqrt-free endpoint kernel.
+  selection_score: "8"
+  selection_rationale: |-
+    It consolidates closed exactness proofs into a reusable proof boundary without new computation.
+  first_artifact: |-
+    State a Lean theorem skeleton that composes reciprocal or quotient floor endpoints with sqrt-free product endpoints, then replay P019 rows as CPU fixtures.
+  claim_boundary: |-
+    Claims are limited to explicitly supplied reciprocal/quotient leakage rows and exact interval endpoints. No ordinary public-N leakage, Coppersmith speed-up, practical break, or broader side-channel claim is made.
+  stop_condition: |-
+    Stop if composition adds no reusable theorem beyond P029/P031 or if any statement needs unmodeled leakage acquisition.
+  paper_potential: |-
+    A theorem table showing explicit reciprocal/quotient leaks reduce to direct interval enumeration, with checked endpoint composition.
+  next_thread_to_tug: |-
+    Pick one P019 reciprocal row family and prove the theorem composition for that shape before handling quotient rows.
+  right_problem_rationale: |-
+    Fits the frontier as a precise factorization-barrier formalization around explicit RSA semiprime leakage.
+  deprecation_check: |-
+    Deprecate if the work is merely appendix packaging and does not produce a reusable Lean theorem or replayable endpoint result.
+  source_motivation: |-
+    P019 established direct interval baselines for reciprocal/quotient leakage, while P029 and P031 proved endpoint kernels separately. A composition kernel would state the full explicit-leak-to-candidate-interval boundary.
+  data_and_compute_plan: |-
+    Lean theorem composition plus CPU fixture replay over existing P019 JSON. No new leakage collection, remote compute, accelerators, paid APIs, private credentials, GNFS tuning, or lattice sweeps.
+  source_paths_or_urls:
+    - problem_19_reciprocal_quotient_leakage_barrier/STATUS.md
+    - problem_29_reciprocal_quotient_interval_exactness_theorem/STATUS.md
+    - problem_29_reciprocal_quotient_interval_exactness_theorem/workstreams/P029-W01-reciprocal-floor-interval-exactness/reciprocal_floor_interval_exactness.lean
+    - problem_31_quotient_square_root_endpoint_kernel/workstreams/P031-W01-sqrt-free-endpoint-kernel/sqrt_free_endpoint_kernel.lean
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: 2026-05-22T08:48:16Z
+  closed_by: "problem_63_manager"
+  close_reason: "success metric met; reciprocal and quotient composition kernels checked"
+  close_decision_basis: |-
+    P063-W01 and P063-W02 are complete. W01 Lean-checks reciprocal positive
+    and zero-lower leak-band plus declared factor-range intersection theorems
+    and replays all 396 matching P019 reciprocal rows with zero endpoint,
+    width, or expected-factor-containment mismatches. W02 Lean-checks quotient
+    positive and zero-lower witness/range intersection theorems and replays all
+    396 matching P019 quotient rows with zero endpoint, width, containment, or
+    root-witness validation mismatches. The reusable contribution is the
+    P063-local declared factor-range composition surface over the already
+    established P029/P031 endpoint facts. A W03 would be paper packaging or
+    scope widening, not a distinct CPU-local RSA-factorization work order.

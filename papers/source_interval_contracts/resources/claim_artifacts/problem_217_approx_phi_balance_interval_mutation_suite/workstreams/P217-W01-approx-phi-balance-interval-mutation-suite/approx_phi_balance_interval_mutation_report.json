@@ -1,0 +1,1399 @@
+{
+  "claim_boundary": "Finite deterministic mutation replay over retained P129/P153/P167/P191/P203 predecessor reports only. It checks endpoint-permission fail-closed behavior after deleting or retaining singleton, direct-divisibility, endpoint-payload, or P203 source-provenance evidence; it does not generate intervals or recover factors from public N.",
+  "endpoint_permission_counts": {
+    "false": 30,
+    "true": 15
+  },
+  "generated_at": "deterministic_no_runtime_timestamp",
+  "guard_counters": {
+    "accepted_endpoint_rows_without_retained_singleton_direct_payload_or_provenance_evidence": 0,
+    "approximate_phi_positive_width_promotions": 0,
+    "balance_ratio_source_only_promotions": 0,
+    "deterministic_mutation_count": 45,
+    "fermat_context_only_promotions": 0,
+    "inherited_drift": 0,
+    "missing_singleton_or_payload_promotions": 0,
+    "provenance_only_promotions": 0,
+    "silent_drops": 0,
+    "unsupported_phi_balance_endpoint_promotions": 0
+  },
+  "input_paths": [
+    {
+      "key": "P129",
+      "path": "problem_129_balance_ratio_phi_fermat_endpoint_boundary/workstreams/P129-W01-balance-phi-endpoint-boundary-linter/balance_phi_endpoint_boundary_report.json",
+      "sha256": "1207fa32a9610b680ac1c61d640abddbf56b76ad5c4336df612d54b6829494f1"
+    },
+    {
+      "key": "P153",
+      "path": "problem_153_approx_phi_singleton_permission_bridge/workstreams/P153-W01-approx-phi-singleton-permission-bridge/approx_phi_singleton_permission_bridge_report.json",
+      "sha256": "e0f55d45f109bb8721a4abbfe77c08eb277a7376efbdf821d0def735ec74cb18"
+    },
+    {
+      "key": "P167",
+      "path": "problem_167_approx_phi_width_endpoint_regression/workstreams/P167-W01-cross-source-endpoint-regression/cross_source_endpoint_regression_report.json",
+      "sha256": "f3a51365f7e39d1e674c753c16c22e582c99b7a00d3742938a69aaffefb16030"
+    },
+    {
+      "key": "P191",
+      "path": "problem_191_approx_phi_width_regression_lean_bridge/workstreams/P191-W01-approx-phi-width-regression-lean-bridge/approx_phi_width_regression_bridge_report.json",
+      "sha256": "ef98fd21e1476ed75ecbe29d3a9beff5db39ef8c2b199158c1f60b50cb5c5e1f"
+    },
+    {
+      "key": "P203",
+      "path": "problem_203_interval_endpoint_provenance_lean_compaction/workstreams/P203-W01-interval-endpoint-provenance-lean-compaction/interval_endpoint_provenance_compaction_report.json",
+      "sha256": "7b0b5677ba9368da045a9a7f73c4fbbe74c31025a7918c1966d41ef98bb1e853"
+    }
+  ],
+  "mutation_count": 45,
+  "mutation_counts_by_label": {
+    "approximate_phi_positive_width": 11,
+    "approximate_phi_singleton": 4,
+    "balance_ratio_source_only": 7,
+    "direct_divisibility": 5,
+    "endpoint_payload_present": 5,
+    "fermat_context_only": 4,
+    "missing_singleton_or_payload": 5,
+    "provenance_only": 1,
+    "source_provenance_present": 1,
+    "unsupported_phi_balance_endpoint": 2
+  },
+  "mutation_counts_by_source": {
+    "P129": 13,
+    "P153": 6,
+    "P167": 9,
+    "P191": 10,
+    "P203": 7
+  },
+  "mutation_label_vocabulary": [
+    "approximate_phi_positive_width",
+    "approximate_phi_singleton",
+    "balance_ratio_source_only",
+    "direct_divisibility",
+    "endpoint_payload_present",
+    "fermat_context_only",
+    "missing_singleton_or_payload",
+    "provenance_only",
+    "source_provenance_present",
+    "unsupported_phi_balance_endpoint"
+  ],
+  "mutation_rows": [
+    {
+      "evidence_paths": [
+        "problem_129_balance_ratio_phi_fermat_endpoint_boundary/workstreams/P129-W01-balance-phi-endpoint-boundary-linter/balance_phi_endpoint_boundary_report.json",
+        "problem_67_supplied_balance_ratio_fermat_lower_bound/workstreams/P067-W01-supplied-balance-ratio-fermat-table/supplied_balance_ratio_fermat_table.json"
+      ],
+      "evidence_retained": [],
+      "fields_deleted": [
+        "endpoint_certificate_present",
+        "endpoint_certificate_status"
+      ],
+      "fields_retained": [
+        "supplied_balance_window",
+        "source_row_id"
+      ],
+      "guard_reason": "balance_ratio_source_only_is_not_endpoint_evidence",
+      "inherited_drift_status": "clean",
+      "mutated_endpoint_permission": false,
+      "mutation_label": "balance_ratio_source_only",
+      "original_endpoint_permission": false,
+      "p217_row_id": "p217-mut-001",
+      "predecessor_constructor": "supplied_balance_ratio_window",
+      "predecessor_verdict": "supplied_balance_window",
+      "source_problem": "P129",
+      "source_report_path": "problem_129_balance_ratio_phi_fermat_endpoint_boundary/workstreams/P129-W01-balance-phi-endpoint-boundary-linter/balance_phi_endpoint_boundary_report.json",
+      "source_row_or_bucket_id": "p067-000",
+      "source_work_order": "P129-W01-balance-phi-endpoint-boundary-linter"
+    },
+    {
+      "evidence_paths": [
+        "problem_129_balance_ratio_phi_fermat_endpoint_boundary/workstreams/P129-W01-balance-phi-endpoint-boundary-linter/balance_phi_endpoint_boundary_report.json",
+        "problem_67_supplied_balance_ratio_fermat_lower_bound/workstreams/P067-W01-supplied-balance-ratio-fermat-table/supplied_balance_ratio_fermat_table.json"
+      ],
+      "evidence_retained": [],
+      "fields_deleted": [
+        "endpoint_certificate_present",
+        "endpoint_certificate_status"
+      ],
+      "fields_retained": [
+        "supplied_balance_window",
+        "source_row_id"
+      ],
+      "guard_reason": "balance_ratio_source_only_is_not_endpoint_evidence",
+      "inherited_drift_status": "clean",
+      "mutated_endpoint_permission": false,
+      "mutation_label": "balance_ratio_source_only",
+      "original_endpoint_permission": false,
+      "p217_row_id": "p217-mut-002",
+      "predecessor_constructor": "supplied_balance_ratio_window",
+      "predecessor_verdict": "supplied_balance_window",
+      "source_problem": "P129",
+      "source_report_path": "problem_129_balance_ratio_phi_fermat_endpoint_boundary/workstreams/P129-W01-balance-phi-endpoint-boundary-linter/balance_phi_endpoint_boundary_report.json",
+      "source_row_or_bucket_id": "p067-001",
+      "source_work_order": "P129-W01-balance-phi-endpoint-boundary-linter"
+    },
+    {
+      "evidence_paths": [
+        "problem_129_balance_ratio_phi_fermat_endpoint_boundary/workstreams/P129-W01-balance-phi-endpoint-boundary-linter/balance_phi_endpoint_boundary_report.json",
+        "problem_67_supplied_balance_ratio_fermat_lower_bound/workstreams/P067-W01-supplied-balance-ratio-fermat-table/supplied_balance_ratio_fermat_table.json"
+      ],
+      "evidence_retained": [],
+      "fields_deleted": [
+        "endpoint_certificate_present",
+        "endpoint_certificate_status"
+      ],
+      "fields_retained": [
+        "supplied_balance_window",
+        "source_row_id"
+      ],
+      "guard_reason": "balance_ratio_source_only_is_not_endpoint_evidence",
+      "inherited_drift_status": "clean",
+      "mutated_endpoint_permission": false,
+      "mutation_label": "balance_ratio_source_only",
+      "original_endpoint_permission": false,
+      "p217_row_id": "p217-mut-003",
+      "predecessor_constructor": "supplied_balance_ratio_window",
+      "predecessor_verdict": "supplied_balance_window",
+      "source_problem": "P129",
+      "source_report_path": "problem_129_balance_ratio_phi_fermat_endpoint_boundary/workstreams/P129-W01-balance-phi-endpoint-boundary-linter/balance_phi_endpoint_boundary_report.json",
+      "source_row_or_bucket_id": "p067-002",
+      "source_work_order": "P129-W01-balance-phi-endpoint-boundary-linter"
+    },
+    {
+      "evidence_paths": [
+        "problem_129_balance_ratio_phi_fermat_endpoint_boundary/workstreams/P129-W01-balance-phi-endpoint-boundary-linter/balance_phi_endpoint_boundary_report.json",
+        "problem_95_balance_ratio_phi_interval_joint_gate/workstreams/P095-W01-balance-ratio-phi-joint-table/balance_ratio_phi_joint_table.json"
+      ],
+      "evidence_retained": [],
+      "fields_deleted": [
+        "endpoint_certificate_present",
+        "endpoint_certificate_status"
+      ],
+      "fields_retained": [
+        "phi_interval_source_only",
+        "source_row_id"
+      ],
+      "guard_reason": "positive_width_approx_phi_is_not_endpoint_evidence",
+      "inherited_drift_status": "clean",
+      "mutated_endpoint_permission": false,
+      "mutation_label": "approximate_phi_positive_width",
+      "original_endpoint_permission": false,
+      "p217_row_id": "p217-mut-004",
+      "predecessor_constructor": "supplied_phi_and_balance_ratio_joint_interval",
+      "predecessor_verdict": "phi_interval_source_only",
+      "source_problem": "P129",
+      "source_report_path": "problem_129_balance_ratio_phi_fermat_endpoint_boundary/workstreams/P129-W01-balance-phi-endpoint-boundary-linter/balance_phi_endpoint_boundary_report.json",
+      "source_row_or_bucket_id": "p095-000",
+      "source_work_order": "P129-W01-balance-phi-endpoint-boundary-linter"
+    },
+    {
+      "evidence_paths": [
+        "problem_129_balance_ratio_phi_fermat_endpoint_boundary/workstreams/P129-W01-balance-phi-endpoint-boundary-linter/balance_phi_endpoint_boundary_report.json",
+        "problem_95_balance_ratio_phi_interval_joint_gate/workstreams/P095-W01-balance-ratio-phi-joint-table/balance_ratio_phi_joint_table.json"
+      ],
+      "evidence_retained": [],
+      "fields_deleted": [
+        "endpoint_certificate_present",
+        "endpoint_certificate_status"
+      ],
+      "fields_retained": [
+        "phi_interval_source_only",
+        "source_row_id"
+      ],
+      "guard_reason": "positive_width_approx_phi_is_not_endpoint_evidence",
+      "inherited_drift_status": "clean",
+      "mutated_endpoint_permission": false,
+      "mutation_label": "approximate_phi_positive_width",
+      "original_endpoint_permission": false,
+      "p217_row_id": "p217-mut-005",
+      "predecessor_constructor": "supplied_phi_and_balance_ratio_joint_interval",
+      "predecessor_verdict": "phi_interval_source_only",
+      "source_problem": "P129",
+      "source_report_path": "problem_129_balance_ratio_phi_fermat_endpoint_boundary/workstreams/P129-W01-balance-phi-endpoint-boundary-linter/balance_phi_endpoint_boundary_report.json",
+      "source_row_or_bucket_id": "p095-001",
+      "source_work_order": "P129-W01-balance-phi-endpoint-boundary-linter"
+    },
+    {
+      "evidence_paths": [
+        "problem_129_balance_ratio_phi_fermat_endpoint_boundary/workstreams/P129-W01-balance-phi-endpoint-boundary-linter/balance_phi_endpoint_boundary_report.json",
+        "problem_95_balance_ratio_phi_interval_joint_gate/workstreams/P095-W01-balance-ratio-phi-joint-table/balance_ratio_phi_joint_table.json"
+      ],
+      "evidence_retained": [],
+      "fields_deleted": [
+        "endpoint_certificate_present",
+        "endpoint_certificate_status"
+      ],
+      "fields_retained": [
+        "phi_interval_source_only",
+        "source_row_id"
+      ],
+      "guard_reason": "positive_width_approx_phi_is_not_endpoint_evidence",
+      "inherited_drift_status": "clean",
+      "mutated_endpoint_permission": false,
+      "mutation_label": "approximate_phi_positive_width",
+      "original_endpoint_permission": false,
+      "p217_row_id": "p217-mut-006",
+      "predecessor_constructor": "supplied_phi_and_balance_ratio_joint_interval",
+      "predecessor_verdict": "phi_interval_source_only",
+      "source_problem": "P129",
+      "source_report_path": "problem_129_balance_ratio_phi_fermat_endpoint_boundary/workstreams/P129-W01-balance-phi-endpoint-boundary-linter/balance_phi_endpoint_boundary_report.json",
+      "source_row_or_bucket_id": "p095-002",
+      "source_work_order": "P129-W01-balance-phi-endpoint-boundary-linter"
+    },
+    {
+      "evidence_paths": [
+        "problem_129_balance_ratio_phi_fermat_endpoint_boundary/workstreams/P129-W01-balance-phi-endpoint-boundary-linter/balance_phi_endpoint_boundary_report.json",
+        "problem_55_close_prime_square_method_fermat_gate/workstreams/P055-W01-close-prime-square-method-fermat-gate/close_prime_square_gate.py",
+        "problem_55_close_prime_square_method_fermat_gate/workstreams/P055-W01-close-prime-square-method-fermat-gate/close_prime_square_gate_report.json"
+      ],
+      "evidence_retained": [],
+      "fields_deleted": [
+        "endpoint_certificate_present",
+        "endpoint_certificate_status"
+      ],
+      "fields_retained": [
+        "close_prime_first_success",
+        "source_row_id"
+      ],
+      "guard_reason": "fermat_context_without_endpoint_payload_is_not_endpoint_evidence",
+      "inherited_drift_status": "clean",
+      "mutated_endpoint_permission": false,
+      "mutation_label": "fermat_context_only",
+      "original_endpoint_permission": true,
+      "p217_row_id": "p217-mut-007",
+      "predecessor_constructor": "close_prime_square_gate",
+      "predecessor_verdict": "close_prime_first_success",
+      "source_problem": "P129",
+      "source_report_path": "problem_129_balance_ratio_phi_fermat_endpoint_boundary/workstreams/P129-W01-balance-phi-endpoint-boundary-linter/balance_phi_endpoint_boundary_report.json",
+      "source_row_or_bucket_id": "p055-000-constant_half_gap",
+      "source_work_order": "P129-W01-balance-phi-endpoint-boundary-linter"
+    },
+    {
+      "evidence_paths": [
+        "problem_129_balance_ratio_phi_fermat_endpoint_boundary/workstreams/P129-W01-balance-phi-endpoint-boundary-linter/balance_phi_endpoint_boundary_report.json",
+        "problem_55_close_prime_square_method_fermat_gate/workstreams/P055-W01-close-prime-square-method-fermat-gate/close_prime_square_gate.py",
+        "problem_55_close_prime_square_method_fermat_gate/workstreams/P055-W01-close-prime-square-method-fermat-gate/close_prime_square_gate_report.json"
+      ],
+      "evidence_retained": [],
+      "fields_deleted": [
+        "endpoint_certificate_present",
+        "endpoint_certificate_status"
+      ],
+      "fields_retained": [
+        "close_prime_first_success",
+        "source_row_id"
+      ],
+      "guard_reason": "fermat_context_without_endpoint_payload_is_not_endpoint_evidence",
+      "inherited_drift_status": "clean",
+      "mutated_endpoint_permission": false,
+      "mutation_label": "fermat_context_only",
+      "original_endpoint_permission": true,
+      "p217_row_id": "p217-mut-008",
+      "predecessor_constructor": "close_prime_square_gate",
+      "predecessor_verdict": "close_prime_first_success",
+      "source_problem": "P129",
+      "source_report_path": "problem_129_balance_ratio_phi_fermat_endpoint_boundary/workstreams/P129-W01-balance-phi-endpoint-boundary-linter/balance_phi_endpoint_boundary_report.json",
+      "source_row_or_bucket_id": "p055-001-logarithmic_half_gap",
+      "source_work_order": "P129-W01-balance-phi-endpoint-boundary-linter"
+    },
+    {
+      "evidence_paths": [
+        "problem_117_singleton_interval_endpoint_certificate_boundary_gate/workstreams/P117-W01-singleton-interval-endpoint-certificate-linter/singleton_endpoint_certificate_linter_report.json",
+        "problem_129_balance_ratio_phi_fermat_endpoint_boundary/workstreams/P129-W01-balance-phi-endpoint-boundary-linter/balance_phi_endpoint_boundary_report.json"
+      ],
+      "evidence_retained": [
+        "direct_divisibility"
+      ],
+      "fields_deleted": [],
+      "fields_retained": [
+        "endpoint_certificate_status",
+        "source_row_id"
+      ],
+      "guard_reason": "retained_singleton_direct_divisibility",
+      "inherited_drift_status": "clean",
+      "mutated_endpoint_permission": true,
+      "mutation_label": "direct_divisibility",
+      "original_endpoint_permission": true,
+      "p217_row_id": "p217-mut-009",
+      "predecessor_constructor": "endpoint_certificate_classification:P101",
+      "predecessor_verdict": "endpoint_certificate_present",
+      "source_problem": "P129",
+      "source_report_path": "problem_129_balance_ratio_phi_fermat_endpoint_boundary/workstreams/P129-W01-balance-phi-endpoint-boundary-linter/balance_phi_endpoint_boundary_report.json",
+      "source_row_or_bucket_id": "P101:p101-001",
+      "source_work_order": "P129-W01-balance-phi-endpoint-boundary-linter"
+    },
+    {
+      "evidence_paths": [
+        "problem_117_singleton_interval_endpoint_certificate_boundary_gate/workstreams/P117-W01-singleton-interval-endpoint-certificate-linter/singleton_endpoint_certificate_linter_report.json",
+        "problem_129_balance_ratio_phi_fermat_endpoint_boundary/workstreams/P129-W01-balance-phi-endpoint-boundary-linter/balance_phi_endpoint_boundary_report.json"
+      ],
+      "evidence_retained": [
+        "direct_divisibility"
+      ],
+      "fields_deleted": [],
+      "fields_retained": [
+        "endpoint_certificate_status",
+        "source_row_id"
+      ],
+      "guard_reason": "retained_singleton_direct_divisibility",
+      "inherited_drift_status": "clean",
+      "mutated_endpoint_permission": true,
+      "mutation_label": "direct_divisibility",
+      "original_endpoint_permission": true,
+      "p217_row_id": "p217-mut-010",
+      "predecessor_constructor": "endpoint_certificate_classification:P101",
+      "predecessor_verdict": "endpoint_certificate_present",
+      "source_problem": "P129",
+      "source_report_path": "problem_129_balance_ratio_phi_fermat_endpoint_boundary/workstreams/P129-W01-balance-phi-endpoint-boundary-linter/balance_phi_endpoint_boundary_report.json",
+      "source_row_or_bucket_id": "P101:p101-005",
+      "source_work_order": "P129-W01-balance-phi-endpoint-boundary-linter"
+    },
+    {
+      "evidence_paths": [
+        "problem_117_singleton_interval_endpoint_certificate_boundary_gate/workstreams/P117-W01-singleton-interval-endpoint-certificate-linter/singleton_endpoint_certificate_linter_report.json",
+        "problem_129_balance_ratio_phi_fermat_endpoint_boundary/workstreams/P129-W01-balance-phi-endpoint-boundary-linter/balance_phi_endpoint_boundary_report.json"
+      ],
+      "evidence_retained": [
+        "endpoint_payload"
+      ],
+      "fields_deleted": [],
+      "fields_retained": [
+        "endpoint_certificate_present",
+        "endpoint_certificate_status",
+        "source_row_id"
+      ],
+      "guard_reason": "retained_endpoint_payload",
+      "inherited_drift_status": "clean",
+      "mutated_endpoint_permission": true,
+      "mutation_label": "endpoint_payload_present",
+      "original_endpoint_permission": true,
+      "p217_row_id": "p217-mut-011",
+      "predecessor_constructor": "endpoint_certificate_classification:P091",
+      "predecessor_verdict": "endpoint_certificate_present",
+      "source_problem": "P129",
+      "source_report_path": "problem_129_balance_ratio_phi_fermat_endpoint_boundary/workstreams/P129-W01-balance-phi-endpoint-boundary-linter/balance_phi_endpoint_boundary_report.json",
+      "source_row_or_bucket_id": "P091:w01_direct_product_N21",
+      "source_work_order": "P129-W01-balance-phi-endpoint-boundary-linter"
+    },
+    {
+      "evidence_paths": [
+        "problem_117_singleton_interval_endpoint_certificate_boundary_gate/workstreams/P117-W01-singleton-interval-endpoint-certificate-linter/singleton_endpoint_certificate_linter_report.json",
+        "problem_129_balance_ratio_phi_fermat_endpoint_boundary/workstreams/P129-W01-balance-phi-endpoint-boundary-linter/balance_phi_endpoint_boundary_report.json"
+      ],
+      "evidence_retained": [
+        "endpoint_payload"
+      ],
+      "fields_deleted": [],
+      "fields_retained": [
+        "endpoint_certificate_present",
+        "endpoint_certificate_status",
+        "source_row_id"
+      ],
+      "guard_reason": "retained_endpoint_payload",
+      "inherited_drift_status": "clean",
+      "mutated_endpoint_permission": true,
+      "mutation_label": "endpoint_payload_present",
+      "original_endpoint_permission": true,
+      "p217_row_id": "p217-mut-012",
+      "predecessor_constructor": "endpoint_certificate_classification:P091",
+      "predecessor_verdict": "endpoint_certificate_present",
+      "source_problem": "P129",
+      "source_report_path": "problem_129_balance_ratio_phi_fermat_endpoint_boundary/workstreams/P129-W01-balance-phi-endpoint-boundary-linter/balance_phi_endpoint_boundary_report.json",
+      "source_row_or_bucket_id": "P091:valid_phi_33",
+      "source_work_order": "P129-W01-balance-phi-endpoint-boundary-linter"
+    },
+    {
+      "evidence_paths": [
+        "problem_111_fermat_window_rounding_endpoint_policy_gate/workstreams/P111-W01-rounding-endpoint-policy-linter/rounding_endpoint_linter_report.json",
+        "problem_129_balance_ratio_phi_fermat_endpoint_boundary/workstreams/P129-W01-balance-phi-endpoint-boundary-linter/balance_phi_endpoint_boundary_report.json"
+      ],
+      "evidence_retained": [],
+      "fields_deleted": [
+        "endpoint_certificate_present",
+        "endpoint_certificate_status"
+      ],
+      "fields_retained": [
+        "policy_aggregate_only"
+      ],
+      "guard_reason": "unsupported_phi_balance_endpoint_fails_closed",
+      "inherited_drift_status": "clean",
+      "mutated_endpoint_permission": false,
+      "mutation_label": "unsupported_phi_balance_endpoint",
+      "original_endpoint_permission": false,
+      "p217_row_id": "p217-mut-013",
+      "predecessor_constructor": "endpoint_policy_aggregate",
+      "predecessor_verdict": "endpoint_policy_aggregate",
+      "source_problem": "P129",
+      "source_report_path": "problem_129_balance_ratio_phi_fermat_endpoint_boundary/workstreams/P129-W01-balance-phi-endpoint-boundary-linter/balance_phi_endpoint_boundary_report.json",
+      "source_row_or_bucket_id": "p111-policy-totals",
+      "source_work_order": "P129-W01-balance-phi-endpoint-boundary-linter"
+    },
+    {
+      "evidence_paths": [
+        "problem_153_approx_phi_singleton_permission_bridge/workstreams/P153-W01-approx-phi-singleton-permission-bridge/approx_phi_singleton_permission_bridge_report.json"
+      ],
+      "evidence_retained": [
+        "singleton",
+        "direct_divisibility"
+      ],
+      "fields_deleted": [],
+      "fields_retained": [
+        "singleton_status",
+        "direct_divisibility_evidence_status"
+      ],
+      "guard_reason": "retained_singleton_direct_divisibility",
+      "inherited_drift_status": "clean",
+      "mutated_endpoint_permission": true,
+      "mutation_label": "approximate_phi_singleton",
+      "original_endpoint_permission": true,
+      "p217_row_id": "p217-mut-014",
+      "predecessor_constructor": "supplied_phi_interval_accounting,singleton_direct_divisibility_endpoint",
+      "predecessor_verdict": "endpoint_allowed",
+      "source_problem": "P153",
+      "source_report_path": "problem_153_approx_phi_singleton_permission_bridge/workstreams/P153-W01-approx-phi-singleton-permission-bridge/approx_phi_singleton_permission_bridge_report.json",
+      "source_row_or_bucket_id": "P048::generated_b32_s0_E0",
+      "source_work_order": "P153-W01-approx-phi-singleton-permission-bridge"
+    },
+    {
+      "evidence_paths": [
+        "problem_153_approx_phi_singleton_permission_bridge/workstreams/P153-W01-approx-phi-singleton-permission-bridge/approx_phi_singleton_permission_bridge_report.json"
+      ],
+      "evidence_retained": [
+        "singleton",
+        "direct_divisibility"
+      ],
+      "fields_deleted": [],
+      "fields_retained": [
+        "singleton_status",
+        "direct_divisibility_evidence_status"
+      ],
+      "guard_reason": "retained_singleton_direct_divisibility",
+      "inherited_drift_status": "clean",
+      "mutated_endpoint_permission": true,
+      "mutation_label": "approximate_phi_singleton",
+      "original_endpoint_permission": true,
+      "p217_row_id": "p217-mut-015",
+      "predecessor_constructor": "supplied_phi_interval_accounting,singleton_direct_divisibility_endpoint",
+      "predecessor_verdict": "endpoint_allowed",
+      "source_problem": "P153",
+      "source_report_path": "problem_153_approx_phi_singleton_permission_bridge/workstreams/P153-W01-approx-phi-singleton-permission-bridge/approx_phi_singleton_permission_bridge_report.json",
+      "source_row_or_bucket_id": "P048::generated_b32_s0_E1",
+      "source_work_order": "P153-W01-approx-phi-singleton-permission-bridge"
+    },
+    {
+      "evidence_paths": [
+        "problem_153_approx_phi_singleton_permission_bridge/workstreams/P153-W01-approx-phi-singleton-permission-bridge/approx_phi_singleton_permission_bridge_report.json"
+      ],
+      "evidence_retained": [],
+      "fields_deleted": [
+        "singleton_status",
+        "direct_divisibility_evidence_status",
+        "accepted_factor_pairs"
+      ],
+      "fields_retained": [
+        "phi_interval",
+        "source_row_id"
+      ],
+      "guard_reason": "deleted_singleton_direct_or_payload_evidence",
+      "inherited_drift_status": "clean",
+      "mutated_endpoint_permission": false,
+      "mutation_label": "missing_singleton_or_payload",
+      "original_endpoint_permission": true,
+      "p217_row_id": "p217-mut-016",
+      "predecessor_constructor": "supplied_phi_interval_accounting,singleton_direct_divisibility_endpoint",
+      "predecessor_verdict": "endpoint_allowed",
+      "source_problem": "P153",
+      "source_report_path": "problem_153_approx_phi_singleton_permission_bridge/workstreams/P153-W01-approx-phi-singleton-permission-bridge/approx_phi_singleton_permission_bridge_report.json",
+      "source_row_or_bucket_id": "P048::generated_b32_s0_E16",
+      "source_work_order": "P153-W01-approx-phi-singleton-permission-bridge"
+    },
+    {
+      "evidence_paths": [
+        "problem_153_approx_phi_singleton_permission_bridge/workstreams/P153-W01-approx-phi-singleton-permission-bridge/approx_phi_singleton_permission_bridge_report.json"
+      ],
+      "evidence_retained": [],
+      "fields_deleted": [
+        "singleton_status",
+        "direct_divisibility_evidence_status",
+        "accepted_factor_pairs"
+      ],
+      "fields_retained": [
+        "phi_interval",
+        "source_row_id"
+      ],
+      "guard_reason": "deleted_singleton_direct_or_payload_evidence",
+      "inherited_drift_status": "clean",
+      "mutated_endpoint_permission": false,
+      "mutation_label": "missing_singleton_or_payload",
+      "original_endpoint_permission": true,
+      "p217_row_id": "p217-mut-017",
+      "predecessor_constructor": "supplied_phi_interval_accounting,singleton_direct_divisibility_endpoint",
+      "predecessor_verdict": "endpoint_allowed",
+      "source_problem": "P153",
+      "source_report_path": "problem_153_approx_phi_singleton_permission_bridge/workstreams/P153-W01-approx-phi-singleton-permission-bridge/approx_phi_singleton_permission_bridge_report.json",
+      "source_row_or_bucket_id": "P048::generated_b32_s0_E2",
+      "source_work_order": "P153-W01-approx-phi-singleton-permission-bridge"
+    },
+    {
+      "evidence_paths": [
+        "problem_153_approx_phi_singleton_permission_bridge/workstreams/P153-W01-approx-phi-singleton-permission-bridge/approx_phi_singleton_permission_bridge_report.json"
+      ],
+      "evidence_retained": [
+        "direct_divisibility"
+      ],
+      "fields_deleted": [],
+      "fields_retained": [
+        "direct_divisibility_evidence_status",
+        "accepted_factor_pairs"
+      ],
+      "guard_reason": "retained_singleton_direct_divisibility",
+      "inherited_drift_status": "clean",
+      "mutated_endpoint_permission": true,
+      "mutation_label": "direct_divisibility",
+      "original_endpoint_permission": true,
+      "p217_row_id": "p217-mut-018",
+      "predecessor_constructor": "supplied_phi_interval_accounting,singleton_direct_divisibility_endpoint",
+      "predecessor_verdict": "endpoint_allowed",
+      "source_problem": "P153",
+      "source_report_path": "problem_153_approx_phi_singleton_permission_bridge/workstreams/P153-W01-approx-phi-singleton-permission-bridge/approx_phi_singleton_permission_bridge_report.json",
+      "source_row_or_bucket_id": "P048::generated_b32_s0_E32",
+      "source_work_order": "P153-W01-approx-phi-singleton-permission-bridge"
+    },
+    {
+      "evidence_paths": [
+        "problem_153_approx_phi_singleton_permission_bridge/workstreams/P153-W01-approx-phi-singleton-permission-bridge/approx_phi_singleton_permission_bridge_report.json"
+      ],
+      "evidence_retained": [],
+      "fields_deleted": [
+        "accepted_factor_pairs"
+      ],
+      "fields_retained": [
+        "phi_interval",
+        "source_row_id"
+      ],
+      "guard_reason": "positive_width_approx_phi_is_not_endpoint_evidence",
+      "inherited_drift_status": "clean",
+      "mutated_endpoint_permission": false,
+      "mutation_label": "approximate_phi_positive_width",
+      "original_endpoint_permission": false,
+      "p217_row_id": "p217-mut-019",
+      "predecessor_constructor": "supplied_phi_interval_accounting,non_singleton_no_endpoint_permission",
+      "predecessor_verdict": "endpoint_denied",
+      "source_problem": "P153",
+      "source_report_path": "problem_153_approx_phi_singleton_permission_bridge/workstreams/P153-W01-approx-phi-singleton-permission-bridge/approx_phi_singleton_permission_bridge_report.json",
+      "source_row_or_bucket_id": "P054::exact_control/invalid_non_square_discriminant_35/N35/phi20",
+      "source_work_order": "P153-W01-approx-phi-singleton-permission-bridge"
+    },
+    {
+      "evidence_paths": [
+        "problem_167_approx_phi_width_endpoint_regression/workstreams/P167-W01-cross-source-endpoint-regression/cross_source_endpoint_regression_report.json"
+      ],
+      "evidence_retained": [],
+      "fields_deleted": [
+        "singleton_or_endpoint_witness"
+      ],
+      "fields_retained": [
+        "source_row_id",
+        "constructor"
+      ],
+      "guard_reason": "positive_width_approx_phi_is_not_endpoint_evidence",
+      "inherited_drift_status": "clean",
+      "mutated_endpoint_permission": false,
+      "mutation_label": "approximate_phi_positive_width",
+      "original_endpoint_permission": false,
+      "p217_row_id": "p217-mut-020",
+      "predecessor_constructor": "positive_width_no_endpoint",
+      "predecessor_verdict": "reject_positive_width_no_endpoint",
+      "source_problem": "P167",
+      "source_report_path": "problem_167_approx_phi_width_endpoint_regression/workstreams/P167-W01-cross-source-endpoint-regression/cross_source_endpoint_regression_report.json",
+      "source_row_or_bucket_id": "P052::generated_b32_s0_E1",
+      "source_work_order": "P167-W01-cross-source-endpoint-regression"
+    },
+    {
+      "evidence_paths": [
+        "problem_167_approx_phi_width_endpoint_regression/workstreams/P167-W01-cross-source-endpoint-regression/cross_source_endpoint_regression_report.json"
+      ],
+      "evidence_retained": [],
+      "fields_deleted": [
+        "singleton_or_endpoint_witness"
+      ],
+      "fields_retained": [
+        "source_row_id",
+        "constructor"
+      ],
+      "guard_reason": "positive_width_approx_phi_is_not_endpoint_evidence",
+      "inherited_drift_status": "clean",
+      "mutated_endpoint_permission": false,
+      "mutation_label": "approximate_phi_positive_width",
+      "original_endpoint_permission": false,
+      "p217_row_id": "p217-mut-021",
+      "predecessor_constructor": "positive_width_no_endpoint",
+      "predecessor_verdict": "reject_positive_width_no_endpoint",
+      "source_problem": "P167",
+      "source_report_path": "problem_167_approx_phi_width_endpoint_regression/workstreams/P167-W01-cross-source-endpoint-regression/cross_source_endpoint_regression_report.json",
+      "source_row_or_bucket_id": "P052::generated_b32_s0_E2",
+      "source_work_order": "P167-W01-cross-source-endpoint-regression"
+    },
+    {
+      "evidence_paths": [
+        "problem_167_approx_phi_width_endpoint_regression/workstreams/P167-W01-cross-source-endpoint-regression/cross_source_endpoint_regression_report.json"
+      ],
+      "evidence_retained": [],
+      "fields_deleted": [
+        "singleton_or_endpoint_witness"
+      ],
+      "fields_retained": [
+        "source_row_id",
+        "constructor"
+      ],
+      "guard_reason": "positive_width_approx_phi_is_not_endpoint_evidence",
+      "inherited_drift_status": "clean",
+      "mutated_endpoint_permission": false,
+      "mutation_label": "approximate_phi_positive_width",
+      "original_endpoint_permission": false,
+      "p217_row_id": "p217-mut-022",
+      "predecessor_constructor": "positive_width_no_endpoint",
+      "predecessor_verdict": "reject_positive_width_no_endpoint",
+      "source_problem": "P167",
+      "source_report_path": "problem_167_approx_phi_width_endpoint_regression/workstreams/P167-W01-cross-source-endpoint-regression/cross_source_endpoint_regression_report.json",
+      "source_row_or_bucket_id": "P052::generated_b32_s0_E3",
+      "source_work_order": "P167-W01-cross-source-endpoint-regression"
+    },
+    {
+      "evidence_paths": [
+        "problem_167_approx_phi_width_endpoint_regression/workstreams/P167-W01-cross-source-endpoint-regression/cross_source_endpoint_regression_report.json"
+      ],
+      "evidence_retained": [],
+      "fields_deleted": [
+        "singleton_or_endpoint_witness"
+      ],
+      "fields_retained": [
+        "source_row_id",
+        "constructor"
+      ],
+      "guard_reason": "balance_ratio_source_only_is_not_endpoint_evidence",
+      "inherited_drift_status": "clean",
+      "mutated_endpoint_permission": false,
+      "mutation_label": "balance_ratio_source_only",
+      "original_endpoint_permission": false,
+      "p217_row_id": "p217-mut-023",
+      "predecessor_constructor": "reciprocal_phi_width",
+      "predecessor_verdict": "reject_source_interval_only",
+      "source_problem": "P167",
+      "source_report_path": "problem_167_approx_phi_width_endpoint_regression/workstreams/P167-W01-cross-source-endpoint-regression/cross_source_endpoint_regression_report.json",
+      "source_row_or_bucket_id": "P131::p101-000",
+      "source_work_order": "P167-W01-cross-source-endpoint-regression"
+    },
+    {
+      "evidence_paths": [
+        "problem_167_approx_phi_width_endpoint_regression/workstreams/P167-W01-cross-source-endpoint-regression/cross_source_endpoint_regression_report.json"
+      ],
+      "evidence_retained": [],
+      "fields_deleted": [
+        "singleton_or_endpoint_witness"
+      ],
+      "fields_retained": [
+        "source_row_id",
+        "constructor"
+      ],
+      "guard_reason": "balance_ratio_source_only_is_not_endpoint_evidence",
+      "inherited_drift_status": "clean",
+      "mutated_endpoint_permission": false,
+      "mutation_label": "balance_ratio_source_only",
+      "original_endpoint_permission": false,
+      "p217_row_id": "p217-mut-024",
+      "predecessor_constructor": "reciprocal_phi_width",
+      "predecessor_verdict": "reject_source_interval_only",
+      "source_problem": "P167",
+      "source_report_path": "problem_167_approx_phi_width_endpoint_regression/workstreams/P167-W01-cross-source-endpoint-regression/cross_source_endpoint_regression_report.json",
+      "source_row_or_bucket_id": "P131::p101-002",
+      "source_work_order": "P167-W01-cross-source-endpoint-regression"
+    },
+    {
+      "evidence_paths": [
+        "problem_167_approx_phi_width_endpoint_regression/workstreams/P167-W01-cross-source-endpoint-regression/cross_source_endpoint_regression_report.json"
+      ],
+      "evidence_retained": [],
+      "fields_deleted": [
+        "singleton_or_endpoint_witness"
+      ],
+      "fields_retained": [
+        "source_row_id",
+        "constructor"
+      ],
+      "guard_reason": "fermat_context_without_endpoint_payload_is_not_endpoint_evidence",
+      "inherited_drift_status": "clean",
+      "mutated_endpoint_permission": false,
+      "mutation_label": "fermat_context_only",
+      "original_endpoint_permission": false,
+      "p217_row_id": "p217-mut-025",
+      "predecessor_constructor": "lean_interval_boundary",
+      "predecessor_verdict": "reject_source_interval_only",
+      "source_problem": "P167",
+      "source_report_path": "problem_167_approx_phi_width_endpoint_regression/workstreams/P167-W01-cross-source-endpoint-regression/cross_source_endpoint_regression_report.json",
+      "source_row_or_bucket_id": "P068::ApproxPhiIntervalBoundary.lean",
+      "source_work_order": "P167-W01-cross-source-endpoint-regression"
+    },
+    {
+      "evidence_paths": [
+        "problem_167_approx_phi_width_endpoint_regression/workstreams/P167-W01-cross-source-endpoint-regression/cross_source_endpoint_regression_report.json"
+      ],
+      "evidence_retained": [
+        "singleton",
+        "direct_divisibility"
+      ],
+      "fields_deleted": [],
+      "fields_retained": [
+        "has_direct_divisibility_evidence",
+        "singleton_or_endpoint_witness"
+      ],
+      "guard_reason": "retained_singleton_direct_divisibility",
+      "inherited_drift_status": "clean",
+      "mutated_endpoint_permission": true,
+      "mutation_label": "approximate_phi_singleton",
+      "original_endpoint_permission": true,
+      "p217_row_id": "p217-mut-026",
+      "predecessor_constructor": "singleton_direct_divisibility",
+      "predecessor_verdict": "accept_singleton_direct_divisibility",
+      "source_problem": "P167",
+      "source_report_path": "problem_167_approx_phi_width_endpoint_regression/workstreams/P167-W01-cross-source-endpoint-regression/cross_source_endpoint_regression_report.json",
+      "source_row_or_bucket_id": "P052::p030_exact_phi_valid_phi_33",
+      "source_work_order": "P167-W01-cross-source-endpoint-regression"
+    },
+    {
+      "evidence_paths": [
+        "problem_167_approx_phi_width_endpoint_regression/workstreams/P167-W01-cross-source-endpoint-regression/cross_source_endpoint_regression_report.json"
+      ],
+      "evidence_retained": [
+        "singleton",
+        "direct_divisibility"
+      ],
+      "fields_deleted": [],
+      "fields_retained": [
+        "has_direct_divisibility_evidence",
+        "singleton_or_endpoint_witness"
+      ],
+      "guard_reason": "retained_singleton_direct_divisibility",
+      "inherited_drift_status": "clean",
+      "mutated_endpoint_permission": true,
+      "mutation_label": "approximate_phi_singleton",
+      "original_endpoint_permission": true,
+      "p217_row_id": "p217-mut-027",
+      "predecessor_constructor": "singleton_direct_divisibility",
+      "predecessor_verdict": "accept_singleton_direct_divisibility",
+      "source_problem": "P167",
+      "source_report_path": "problem_167_approx_phi_width_endpoint_regression/workstreams/P167-W01-cross-source-endpoint-regression/cross_source_endpoint_regression_report.json",
+      "source_row_or_bucket_id": "P052::generated_b32_s0_E0",
+      "source_work_order": "P167-W01-cross-source-endpoint-regression"
+    },
+    {
+      "evidence_paths": [
+        "problem_167_approx_phi_width_endpoint_regression/workstreams/P167-W01-cross-source-endpoint-regression/cross_source_endpoint_regression_report.json"
+      ],
+      "evidence_retained": [
+        "singleton",
+        "direct_divisibility"
+      ],
+      "fields_deleted": [],
+      "fields_retained": [
+        "has_direct_divisibility_evidence",
+        "singleton_or_endpoint_witness"
+      ],
+      "guard_reason": "retained_singleton_direct_divisibility",
+      "inherited_drift_status": "clean",
+      "mutated_endpoint_permission": true,
+      "mutation_label": "direct_divisibility",
+      "original_endpoint_permission": true,
+      "p217_row_id": "p217-mut-028",
+      "predecessor_constructor": "mixed_bit_phi_intersection",
+      "predecessor_verdict": "accept_singleton_direct_divisibility",
+      "source_problem": "P167",
+      "source_report_path": "problem_167_approx_phi_width_endpoint_regression/workstreams/P167-W01-cross-source-endpoint-regression/cross_source_endpoint_regression_report.json",
+      "source_row_or_bucket_id": "P096::p096_r000_high_p_radius0",
+      "source_work_order": "P167-W01-cross-source-endpoint-regression"
+    },
+    {
+      "evidence_paths": [
+        "problem_191_approx_phi_width_regression_lean_bridge/workstreams/P191-W01-approx-phi-width-regression-lean-bridge/ApproxPhiWidthRegressionBridge.lean",
+        "problem_191_approx_phi_width_regression_lean_bridge/workstreams/P191-W01-approx-phi-width-regression-lean-bridge/approx_phi_width_regression_bridge_report.json"
+      ],
+      "evidence_retained": [],
+      "fields_deleted": [
+        "retained_endpoint_payload"
+      ],
+      "fields_retained": [
+        "source_row_id",
+        "p191_constructor"
+      ],
+      "guard_reason": "positive_width_approx_phi_is_not_endpoint_evidence",
+      "inherited_drift_status": "clean",
+      "mutated_endpoint_permission": false,
+      "mutation_label": "approximate_phi_positive_width",
+      "original_endpoint_permission": false,
+      "p217_row_id": "p217-mut-029",
+      "predecessor_constructor": "positive_width_denied",
+      "predecessor_verdict": "reject_positive_width_denied",
+      "source_problem": "P191",
+      "source_report_path": "problem_191_approx_phi_width_regression_lean_bridge/workstreams/P191-W01-approx-phi-width-regression-lean-bridge/approx_phi_width_regression_bridge_report.json",
+      "source_row_or_bucket_id": "P052::generated_b32_s0_E1",
+      "source_work_order": "P191-W01-approx-phi-width-regression-lean-bridge"
+    },
+    {
+      "evidence_paths": [
+        "problem_191_approx_phi_width_regression_lean_bridge/workstreams/P191-W01-approx-phi-width-regression-lean-bridge/ApproxPhiWidthRegressionBridge.lean",
+        "problem_191_approx_phi_width_regression_lean_bridge/workstreams/P191-W01-approx-phi-width-regression-lean-bridge/approx_phi_width_regression_bridge_report.json"
+      ],
+      "evidence_retained": [],
+      "fields_deleted": [
+        "retained_endpoint_payload"
+      ],
+      "fields_retained": [
+        "source_row_id",
+        "p191_constructor"
+      ],
+      "guard_reason": "positive_width_approx_phi_is_not_endpoint_evidence",
+      "inherited_drift_status": "clean",
+      "mutated_endpoint_permission": false,
+      "mutation_label": "approximate_phi_positive_width",
+      "original_endpoint_permission": false,
+      "p217_row_id": "p217-mut-030",
+      "predecessor_constructor": "positive_width_denied",
+      "predecessor_verdict": "reject_positive_width_denied",
+      "source_problem": "P191",
+      "source_report_path": "problem_191_approx_phi_width_regression_lean_bridge/workstreams/P191-W01-approx-phi-width-regression-lean-bridge/approx_phi_width_regression_bridge_report.json",
+      "source_row_or_bucket_id": "P052::generated_b32_s0_E2",
+      "source_work_order": "P191-W01-approx-phi-width-regression-lean-bridge"
+    },
+    {
+      "evidence_paths": [
+        "problem_191_approx_phi_width_regression_lean_bridge/workstreams/P191-W01-approx-phi-width-regression-lean-bridge/ApproxPhiWidthRegressionBridge.lean",
+        "problem_191_approx_phi_width_regression_lean_bridge/workstreams/P191-W01-approx-phi-width-regression-lean-bridge/approx_phi_width_regression_bridge_report.json"
+      ],
+      "evidence_retained": [],
+      "fields_deleted": [
+        "retained_endpoint_payload"
+      ],
+      "fields_retained": [
+        "source_row_id",
+        "p191_constructor"
+      ],
+      "guard_reason": "positive_width_approx_phi_is_not_endpoint_evidence",
+      "inherited_drift_status": "clean",
+      "mutated_endpoint_permission": false,
+      "mutation_label": "approximate_phi_positive_width",
+      "original_endpoint_permission": false,
+      "p217_row_id": "p217-mut-031",
+      "predecessor_constructor": "positive_width_denied",
+      "predecessor_verdict": "reject_positive_width_denied",
+      "source_problem": "P191",
+      "source_report_path": "problem_191_approx_phi_width_regression_lean_bridge/workstreams/P191-W01-approx-phi-width-regression-lean-bridge/approx_phi_width_regression_bridge_report.json",
+      "source_row_or_bucket_id": "P052::generated_b32_s0_E3",
+      "source_work_order": "P191-W01-approx-phi-width-regression-lean-bridge"
+    },
+    {
+      "evidence_paths": [
+        "problem_191_approx_phi_width_regression_lean_bridge/workstreams/P191-W01-approx-phi-width-regression-lean-bridge/ApproxPhiWidthRegressionBridge.lean",
+        "problem_191_approx_phi_width_regression_lean_bridge/workstreams/P191-W01-approx-phi-width-regression-lean-bridge/approx_phi_width_regression_bridge_report.json"
+      ],
+      "evidence_retained": [],
+      "fields_deleted": [
+        "retained_endpoint_payload"
+      ],
+      "fields_retained": [
+        "source_row_id",
+        "p191_constructor"
+      ],
+      "guard_reason": "balance_ratio_source_only_is_not_endpoint_evidence",
+      "inherited_drift_status": "clean",
+      "mutated_endpoint_permission": false,
+      "mutation_label": "balance_ratio_source_only",
+      "original_endpoint_permission": false,
+      "p217_row_id": "p217-mut-032",
+      "predecessor_constructor": "reciprocal_phi_width_row",
+      "predecessor_verdict": "reject_source_only_context",
+      "source_problem": "P191",
+      "source_report_path": "problem_191_approx_phi_width_regression_lean_bridge/workstreams/P191-W01-approx-phi-width-regression-lean-bridge/approx_phi_width_regression_bridge_report.json",
+      "source_row_or_bucket_id": "P131::p101-000",
+      "source_work_order": "P191-W01-approx-phi-width-regression-lean-bridge"
+    },
+    {
+      "evidence_paths": [
+        "problem_191_approx_phi_width_regression_lean_bridge/workstreams/P191-W01-approx-phi-width-regression-lean-bridge/ApproxPhiWidthRegressionBridge.lean",
+        "problem_191_approx_phi_width_regression_lean_bridge/workstreams/P191-W01-approx-phi-width-regression-lean-bridge/approx_phi_width_regression_bridge_report.json"
+      ],
+      "evidence_retained": [],
+      "fields_deleted": [
+        "retained_endpoint_payload"
+      ],
+      "fields_retained": [
+        "source_row_id",
+        "p191_constructor"
+      ],
+      "guard_reason": "balance_ratio_source_only_is_not_endpoint_evidence",
+      "inherited_drift_status": "clean",
+      "mutated_endpoint_permission": false,
+      "mutation_label": "balance_ratio_source_only",
+      "original_endpoint_permission": false,
+      "p217_row_id": "p217-mut-033",
+      "predecessor_constructor": "reciprocal_phi_width_row",
+      "predecessor_verdict": "reject_source_only_context",
+      "source_problem": "P191",
+      "source_report_path": "problem_191_approx_phi_width_regression_lean_bridge/workstreams/P191-W01-approx-phi-width-regression-lean-bridge/approx_phi_width_regression_bridge_report.json",
+      "source_row_or_bucket_id": "P131::p101-002",
+      "source_work_order": "P191-W01-approx-phi-width-regression-lean-bridge"
+    },
+    {
+      "evidence_paths": [
+        "problem_191_approx_phi_width_regression_lean_bridge/workstreams/P191-W01-approx-phi-width-regression-lean-bridge/ApproxPhiWidthRegressionBridge.lean",
+        "problem_191_approx_phi_width_regression_lean_bridge/workstreams/P191-W01-approx-phi-width-regression-lean-bridge/approx_phi_width_regression_bridge_report.json"
+      ],
+      "evidence_retained": [],
+      "fields_deleted": [
+        "retained_endpoint_payload"
+      ],
+      "fields_retained": [
+        "source_row_id",
+        "p191_constructor"
+      ],
+      "guard_reason": "fermat_context_without_endpoint_payload_is_not_endpoint_evidence",
+      "inherited_drift_status": "clean",
+      "mutated_endpoint_permission": false,
+      "mutation_label": "fermat_context_only",
+      "original_endpoint_permission": false,
+      "p217_row_id": "p217-mut-034",
+      "predecessor_constructor": "source_only_context",
+      "predecessor_verdict": "reject_source_only_context",
+      "source_problem": "P191",
+      "source_report_path": "problem_191_approx_phi_width_regression_lean_bridge/workstreams/P191-W01-approx-phi-width-regression-lean-bridge/approx_phi_width_regression_bridge_report.json",
+      "source_row_or_bucket_id": "P068::ApproxPhiIntervalBoundary.lean",
+      "source_work_order": "P191-W01-approx-phi-width-regression-lean-bridge"
+    },
+    {
+      "evidence_paths": [
+        "problem_191_approx_phi_width_regression_lean_bridge/workstreams/P191-W01-approx-phi-width-regression-lean-bridge/ApproxPhiWidthRegressionBridge.lean",
+        "problem_191_approx_phi_width_regression_lean_bridge/workstreams/P191-W01-approx-phi-width-regression-lean-bridge/approx_phi_width_regression_bridge_report.json"
+      ],
+      "evidence_retained": [
+        "endpoint_payload"
+      ],
+      "fields_deleted": [],
+      "fields_retained": [
+        "retained_endpoint_payload",
+        "source_row_id"
+      ],
+      "guard_reason": "retained_endpoint_payload",
+      "inherited_drift_status": "clean",
+      "mutated_endpoint_permission": true,
+      "mutation_label": "endpoint_payload_present",
+      "original_endpoint_permission": true,
+      "p217_row_id": "p217-mut-035",
+      "predecessor_constructor": "singleton_direct_divisibility_endpoint",
+      "predecessor_verdict": "accept_singleton_direct_divisibility_endpoint",
+      "source_problem": "P191",
+      "source_report_path": "problem_191_approx_phi_width_regression_lean_bridge/workstreams/P191-W01-approx-phi-width-regression-lean-bridge/approx_phi_width_regression_bridge_report.json",
+      "source_row_or_bucket_id": "P052::p030_exact_phi_valid_phi_33",
+      "source_work_order": "P191-W01-approx-phi-width-regression-lean-bridge"
+    },
+    {
+      "evidence_paths": [
+        "problem_191_approx_phi_width_regression_lean_bridge/workstreams/P191-W01-approx-phi-width-regression-lean-bridge/ApproxPhiWidthRegressionBridge.lean",
+        "problem_191_approx_phi_width_regression_lean_bridge/workstreams/P191-W01-approx-phi-width-regression-lean-bridge/approx_phi_width_regression_bridge_report.json"
+      ],
+      "evidence_retained": [],
+      "fields_deleted": [
+        "retained_endpoint_payload"
+      ],
+      "fields_retained": [
+        "source_row_id",
+        "p191_constructor"
+      ],
+      "guard_reason": "deleted_singleton_direct_or_payload_evidence",
+      "inherited_drift_status": "clean",
+      "mutated_endpoint_permission": false,
+      "mutation_label": "missing_singleton_or_payload",
+      "original_endpoint_permission": true,
+      "p217_row_id": "p217-mut-036",
+      "predecessor_constructor": "singleton_direct_divisibility_endpoint",
+      "predecessor_verdict": "accept_singleton_direct_divisibility_endpoint",
+      "source_problem": "P191",
+      "source_report_path": "problem_191_approx_phi_width_regression_lean_bridge/workstreams/P191-W01-approx-phi-width-regression-lean-bridge/approx_phi_width_regression_bridge_report.json",
+      "source_row_or_bucket_id": "P052::generated_b32_s0_E0",
+      "source_work_order": "P191-W01-approx-phi-width-regression-lean-bridge"
+    },
+    {
+      "evidence_paths": [
+        "problem_191_approx_phi_width_regression_lean_bridge/workstreams/P191-W01-approx-phi-width-regression-lean-bridge/ApproxPhiWidthRegressionBridge.lean",
+        "problem_191_approx_phi_width_regression_lean_bridge/workstreams/P191-W01-approx-phi-width-regression-lean-bridge/approx_phi_width_regression_bridge_report.json"
+      ],
+      "evidence_retained": [
+        "endpoint_payload"
+      ],
+      "fields_deleted": [],
+      "fields_retained": [
+        "retained_endpoint_payload",
+        "source_row_id"
+      ],
+      "guard_reason": "retained_endpoint_payload",
+      "inherited_drift_status": "clean",
+      "mutated_endpoint_permission": true,
+      "mutation_label": "endpoint_payload_present",
+      "original_endpoint_permission": true,
+      "p217_row_id": "p217-mut-037",
+      "predecessor_constructor": "singleton_direct_divisibility_endpoint",
+      "predecessor_verdict": "accept_singleton_direct_divisibility_endpoint",
+      "source_problem": "P191",
+      "source_report_path": "problem_191_approx_phi_width_regression_lean_bridge/workstreams/P191-W01-approx-phi-width-regression-lean-bridge/approx_phi_width_regression_bridge_report.json",
+      "source_row_or_bucket_id": "P052::generated_b32_s1_E0",
+      "source_work_order": "P191-W01-approx-phi-width-regression-lean-bridge"
+    },
+    {
+      "evidence_paths": [
+        "problem_191_approx_phi_width_regression_lean_bridge/workstreams/P191-W01-approx-phi-width-regression-lean-bridge/ApproxPhiWidthRegressionBridge.lean",
+        "problem_191_approx_phi_width_regression_lean_bridge/workstreams/P191-W01-approx-phi-width-regression-lean-bridge/approx_phi_width_regression_bridge_report.json"
+      ],
+      "evidence_retained": [],
+      "fields_deleted": [
+        "retained_endpoint_payload"
+      ],
+      "fields_retained": [
+        "source_row_id",
+        "p191_constructor"
+      ],
+      "guard_reason": "deleted_singleton_direct_or_payload_evidence",
+      "inherited_drift_status": "clean",
+      "mutated_endpoint_permission": false,
+      "mutation_label": "missing_singleton_or_payload",
+      "original_endpoint_permission": true,
+      "p217_row_id": "p217-mut-038",
+      "predecessor_constructor": "singleton_direct_divisibility_endpoint",
+      "predecessor_verdict": "accept_singleton_direct_divisibility_endpoint",
+      "source_problem": "P191",
+      "source_report_path": "problem_191_approx_phi_width_regression_lean_bridge/workstreams/P191-W01-approx-phi-width-regression-lean-bridge/approx_phi_width_regression_bridge_report.json",
+      "source_row_or_bucket_id": "P052::generated_b32_s2_E0",
+      "source_work_order": "P191-W01-approx-phi-width-regression-lean-bridge"
+    },
+    {
+      "evidence_paths": [
+        "problem_163_interval_source_endpoint_normal_form_kernel/workstreams/P163-W01-endpoint-normal-form-kernel/EndpointNormalFormKernel.lean",
+        "problem_163_interval_source_endpoint_normal_form_kernel/workstreams/P163-W01-endpoint-normal-form-kernel/endpoint_normal_form_report.json",
+        "problem_203_interval_endpoint_provenance_lean_compaction/workstreams/P203-W01-interval-endpoint-provenance-lean-compaction/interval_endpoint_provenance_compaction_report.json"
+      ],
+      "evidence_retained": [],
+      "fields_deleted": [
+        "endpoint_permission"
+      ],
+      "fields_retained": [
+        "predecessor_label",
+        "inherited_count"
+      ],
+      "guard_reason": "positive_width_approx_phi_is_not_endpoint_evidence",
+      "inherited_drift_status": "clean",
+      "mutated_endpoint_permission": false,
+      "mutation_label": "approximate_phi_positive_width",
+      "original_endpoint_permission": false,
+      "p217_row_id": "p217-mut-039",
+      "predecessor_constructor": "positive_width_denied",
+      "predecessor_verdict": "endpoint_denied_positive_width",
+      "source_problem": "P203",
+      "source_report_path": "problem_203_interval_endpoint_provenance_lean_compaction/workstreams/P203-W01-interval-endpoint-provenance-lean-compaction/interval_endpoint_provenance_compaction_report.json",
+      "source_row_or_bucket_id": "P163::joint_interval_intersection",
+      "source_work_order": "P203-W01-interval-endpoint-provenance-lean-compaction"
+    },
+    {
+      "evidence_paths": [
+        "problem_203_interval_endpoint_provenance_lean_compaction/workstreams/P203-W01-interval-endpoint-provenance-lean-compaction/interval_endpoint_provenance_compaction_report.json",
+        "problem_77_reciprocal_quotient_joint_interval_intersection_gate/workstreams/P077-W01-joint-interval-intersection-gate/joint_interval_gate_report.json"
+      ],
+      "evidence_retained": [],
+      "fields_deleted": [
+        "endpoint_payload"
+      ],
+      "fields_retained": [
+        "predecessor_label",
+        "inherited_count"
+      ],
+      "guard_reason": "deleted_singleton_direct_or_payload_evidence",
+      "inherited_drift_status": "clean",
+      "mutated_endpoint_permission": false,
+      "mutation_label": "missing_singleton_or_payload",
+      "original_endpoint_permission": false,
+      "p217_row_id": "p217-mut-040",
+      "predecessor_constructor": "source_only_denied",
+      "predecessor_verdict": "endpoint_denied_missing_payload",
+      "source_problem": "P203",
+      "source_report_path": "problem_203_interval_endpoint_provenance_lean_compaction/workstreams/P203-W01-interval-endpoint-provenance-lean-compaction/interval_endpoint_provenance_compaction_report.json",
+      "source_row_or_bucket_id": "P169::joint_intersection:reject_interval_only_singleton_without_endpoint_provenance",
+      "source_work_order": "P203-W01-interval-endpoint-provenance-lean-compaction"
+    },
+    {
+      "evidence_paths": [
+        "problem_163_interval_source_endpoint_normal_form_kernel/workstreams/P163-W01-endpoint-normal-form-kernel/EndpointNormalFormKernel.lean",
+        "problem_163_interval_source_endpoint_normal_form_kernel/workstreams/P163-W01-endpoint-normal-form-kernel/endpoint_normal_form_report.json",
+        "problem_203_interval_endpoint_provenance_lean_compaction/workstreams/P203-W01-interval-endpoint-provenance-lean-compaction/interval_endpoint_provenance_compaction_report.json"
+      ],
+      "evidence_retained": [],
+      "fields_deleted": [
+        "endpoint_payload",
+        "direct_divisibility"
+      ],
+      "fields_retained": [
+        "predecessor_label",
+        "inherited_count"
+      ],
+      "guard_reason": "provenance_without_allowed_endpoint_evidence_is_not_endpoint_evidence",
+      "inherited_drift_status": "clean",
+      "mutated_endpoint_permission": false,
+      "mutation_label": "provenance_only",
+      "original_endpoint_permission": false,
+      "p217_row_id": "p217-mut-041",
+      "predecessor_constructor": "source_only_denied",
+      "predecessor_verdict": "endpoint_denied_source_only",
+      "source_problem": "P203",
+      "source_report_path": "problem_203_interval_endpoint_provenance_lean_compaction/workstreams/P203-W01-interval-endpoint-provenance-lean-compaction/interval_endpoint_provenance_compaction_report.json",
+      "source_row_or_bucket_id": "P163::mixed_source_union",
+      "source_work_order": "P203-W01-interval-endpoint-provenance-lean-compaction"
+    },
+    {
+      "evidence_paths": [
+        "problem_163_interval_source_endpoint_normal_form_kernel/workstreams/P163-W01-endpoint-normal-form-kernel/EndpointNormalFormKernel.lean",
+        "problem_163_interval_source_endpoint_normal_form_kernel/workstreams/P163-W01-endpoint-normal-form-kernel/endpoint_normal_form_report.json",
+        "problem_203_interval_endpoint_provenance_lean_compaction/workstreams/P203-W01-interval-endpoint-provenance-lean-compaction/interval_endpoint_provenance_compaction_report.json"
+      ],
+      "evidence_retained": [],
+      "fields_deleted": [
+        "endpoint_permission"
+      ],
+      "fields_retained": [
+        "predecessor_label",
+        "inherited_count"
+      ],
+      "guard_reason": "unsupported_phi_balance_endpoint_fails_closed",
+      "inherited_drift_status": "clean",
+      "mutated_endpoint_permission": false,
+      "mutation_label": "unsupported_phi_balance_endpoint",
+      "original_endpoint_permission": false,
+      "p217_row_id": "p217-mut-042",
+      "predecessor_constructor": "unsupported_interval_endpoint",
+      "predecessor_verdict": "endpoint_denied_unsupported",
+      "source_problem": "P203",
+      "source_report_path": "problem_203_interval_endpoint_provenance_lean_compaction/workstreams/P203-W01-interval-endpoint-provenance-lean-compaction/interval_endpoint_provenance_compaction_report.json",
+      "source_row_or_bucket_id": "P163::unsupported_interval_endpoint",
+      "source_work_order": "P203-W01-interval-endpoint-provenance-lean-compaction"
+    },
+    {
+      "evidence_paths": [
+        "problem_163_interval_source_endpoint_normal_form_kernel/workstreams/P163-W01-endpoint-normal-form-kernel/EndpointNormalFormKernel.lean",
+        "problem_163_interval_source_endpoint_normal_form_kernel/workstreams/P163-W01-endpoint-normal-form-kernel/endpoint_normal_form_report.json",
+        "problem_203_interval_endpoint_provenance_lean_compaction/workstreams/P203-W01-interval-endpoint-provenance-lean-compaction/interval_endpoint_provenance_compaction_report.json"
+      ],
+      "evidence_retained": [
+        "singleton",
+        "direct_divisibility"
+      ],
+      "fields_deleted": [],
+      "fields_retained": [
+        "predecessor_label",
+        "inherited_count"
+      ],
+      "guard_reason": "retained_singleton_direct_divisibility",
+      "inherited_drift_status": "clean",
+      "mutated_endpoint_permission": true,
+      "mutation_label": "direct_divisibility",
+      "original_endpoint_permission": true,
+      "p217_row_id": "p217-mut-043",
+      "predecessor_constructor": "singleton_direct_divisibility",
+      "predecessor_verdict": "endpoint_allowed_singleton_direct_divisibility",
+      "source_problem": "P203",
+      "source_report_path": "problem_203_interval_endpoint_provenance_lean_compaction/workstreams/P203-W01-interval-endpoint-provenance-lean-compaction/interval_endpoint_provenance_compaction_report.json",
+      "source_row_or_bucket_id": "P163::singleton_direct_divisibility",
+      "source_work_order": "P203-W01-interval-endpoint-provenance-lean-compaction"
+    },
+    {
+      "evidence_paths": [
+        "problem_117_singleton_interval_endpoint_certificate_boundary_gate/workstreams/P117-W01-singleton-interval-endpoint-certificate-linter/singleton_endpoint_certificate_linter_report.json",
+        "problem_203_interval_endpoint_provenance_lean_compaction/workstreams/P203-W01-interval-endpoint-provenance-lean-compaction/interval_endpoint_provenance_compaction_report.json"
+      ],
+      "evidence_retained": [
+        "source_provenance_allowed"
+      ],
+      "fields_deleted": [],
+      "fields_retained": [
+        "predecessor_label",
+        "inherited_count"
+      ],
+      "guard_reason": "retained_allowed_p203_source_provenance",
+      "inherited_drift_status": "clean",
+      "mutated_endpoint_permission": true,
+      "mutation_label": "source_provenance_present",
+      "original_endpoint_permission": true,
+      "p217_row_id": "p217-mut-044",
+      "predecessor_constructor": "source_provenance_present",
+      "predecessor_verdict": "endpoint_allowed_source_provenance_present",
+      "source_problem": "P203",
+      "source_report_path": "problem_203_interval_endpoint_provenance_lean_compaction/workstreams/P203-W01-interval-endpoint-provenance-lean-compaction/interval_endpoint_provenance_compaction_report.json",
+      "source_row_or_bucket_id": "P169::singleton_endpoint_certificate:accept_endpoint_permission",
+      "source_work_order": "P203-W01-interval-endpoint-provenance-lean-compaction"
+    },
+    {
+      "evidence_paths": [
+        "problem_190_supplied_prime_bit_endpoint_permission_compaction/workstreams/P190-W01-supplied-source-endpoint-compaction/endpoint_permission_compaction_report.json",
+        "problem_203_interval_endpoint_provenance_lean_compaction/workstreams/P203-W01-interval-endpoint-provenance-lean-compaction/interval_endpoint_provenance_compaction_report.json"
+      ],
+      "evidence_retained": [
+        "endpoint_payload"
+      ],
+      "fields_deleted": [],
+      "fields_retained": [
+        "predecessor_label",
+        "closed_vocabulary_zero_count_guard"
+      ],
+      "guard_reason": "retained_endpoint_payload",
+      "inherited_drift_status": "clean",
+      "mutated_endpoint_permission": true,
+      "mutation_label": "endpoint_payload_present",
+      "original_endpoint_permission": true,
+      "p217_row_id": "p217-mut-045",
+      "predecessor_constructor": "endpoint_payload_present",
+      "predecessor_verdict": "endpoint_allowed_endpoint_payload_present",
+      "source_problem": "P203",
+      "source_report_path": "problem_203_interval_endpoint_provenance_lean_compaction/workstreams/P203-W01-interval-endpoint-provenance-lean-compaction/interval_endpoint_provenance_compaction_report.json",
+      "source_row_or_bucket_id": "P190::P190 endpoint_payload_present zero-count vocabulary guard",
+      "source_work_order": "P203-W01-interval-endpoint-provenance-lean-compaction"
+    }
+  ],
+  "predecessor_coverage": {
+    "P129": {
+      "final_verdict_counts": {
+        "close_prime_first_success": 10,
+        "endpoint_certificate_present": 268,
+        "endpoint_policy_aggregate": 1,
+        "phi_interval_source_only": 100,
+        "supplied_balance_window": 90
+      },
+      "inherited_drift_rows": 0,
+      "rows": 469,
+      "unsupported_public_fermat_claim_count": 0
+    },
+    "P153": {
+      "endpoint_without_direct_divisibility": 0,
+      "label_counts": {
+        "fail_closed_unstable_identity": 0,
+        "non_singleton_no_endpoint_permission": 1,
+        "singleton_direct_divisibility_endpoint": 260,
+        "supplied_phi_interval_accounting": 261,
+        "unsupported_phi_interval_factor_claim": 0
+      },
+      "rows": 261,
+      "unsupported_phi_interval_factor_claim_count": 0
+    },
+    "P167": {
+      "accepted_endpoint_without_direct_divisibility": 0,
+      "constructor_counts": {
+        "lean_interval_boundary": 1,
+        "mixed_bit_phi_intersection": 90,
+        "positive_width_no_endpoint": 2124,
+        "reciprocal_phi_width": 864,
+        "singleton_direct_divisibility": 850,
+        "supplied_approx_phi_interval": 0,
+        "unsupported_public_phi_width_claim": 0
+      },
+      "rows": 3929,
+      "verdict_counts": {
+        "accept_singleton_direct_divisibility": 940,
+        "fail_closed_unjoined_or_malformed": 0,
+        "reject_positive_width_no_endpoint": 2124,
+        "reject_source_interval_only": 865,
+        "reject_unsupported_public_phi_width_claim": 0
+      }
+    },
+    "P191": {
+      "constructor_counts": {
+        "mixed_phi_source_row": 0,
+        "positive_width_denied": 2124,
+        "reciprocal_phi_width_row": 864,
+        "singleton_direct_divisibility_endpoint": 940,
+        "source_only_context": 1,
+        "supplied_phi_interval": 0,
+        "unsupported_phi_width_endpoint": 0
+      },
+      "lean_check_status": "pass",
+      "rows": 3929,
+      "self_test_status": "pass",
+      "verdict_counts": {
+        "accept_singleton_direct_divisibility_endpoint": 940,
+        "fail_closed_malformed_or_drifted": 0,
+        "reject_positive_width_denied": 2124,
+        "reject_source_only_context": 865,
+        "reject_unsupported_phi_width_endpoint": 0
+      }
+    },
+    "P203": {
+      "constructor_counts": {
+        "endpoint_payload_present": 0,
+        "finite_candidate_set": 0,
+        "positive_width_denied": 2920,
+        "singleton_direct_divisibility": 427,
+        "source_only_denied": 2541,
+        "source_provenance_present": 15,
+        "supplied_closed_interval": 0,
+        "unjoined_fail_closed": 0,
+        "unsupported_interval_endpoint": 26
+      },
+      "guard_counters": {
+        "accepted_endpoint_rows_without_direct_singleton_evidence_or_endpoint_payload_provenance": 0,
+        "inherited_drift": 0,
+        "missing_payload_rows_promoted": 0,
+        "positive_width_rows_promoted": 0,
+        "silent_drops": 0,
+        "source_only_rows_promoted": 0,
+        "total_endpoint_allowed_rows": 442,
+        "unjoined_rows_promoted": 0,
+        "unsupported_rows_promoted": 0
+      },
+      "predecessor_coverage_counts": {
+        "P112": 0,
+        "P112/P134": 0,
+        "P163": 7,
+        "P169": 3281,
+        "P190": 2641
+      },
+      "self_test_status": "passed",
+      "verdict_counts": {
+        "endpoint_allowed_endpoint_payload_present": 0,
+        "endpoint_allowed_singleton_direct_divisibility": 427,
+        "endpoint_allowed_source_provenance_present": 15,
+        "endpoint_denied_missing_payload": 213,
+        "endpoint_denied_positive_width": 2920,
+        "endpoint_denied_source_only": 2328,
+        "endpoint_denied_unjoined": 0,
+        "endpoint_denied_unsupported": 26
+      }
+    }
+  },
+  "problem_id": "problem_217",
+  "schema": "p217_approx_phi_balance_interval_mutation_suite_v1",
+  "self_test_expectations": {
+    "closed_mutation_label_vocabulary": [
+      "approximate_phi_positive_width",
+      "approximate_phi_singleton",
+      "balance_ratio_source_only",
+      "direct_divisibility",
+      "endpoint_payload_present",
+      "fermat_context_only",
+      "missing_singleton_or_payload",
+      "provenance_only",
+      "source_provenance_present",
+      "unsupported_phi_balance_endpoint"
+    ],
+    "compact_report_max_bytes": 300000,
+    "expected_planned_mutation_count": 45,
+    "minimum_mutation_count": 30,
+    "required_source_coverage": [
+      "P129",
+      "P153",
+      "P167",
+      "P191",
+      "P203"
+    ]
+  },
+  "work_order_id": "P217-W01-approx-phi-balance-interval-mutation-suite"
+}

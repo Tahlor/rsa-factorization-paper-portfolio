@@ -1,0 +1,64 @@
+problem:
+  id: problem_17
+  title: "Public Multiplier Near-Square Bias Barrier"
+  slug: public_multiplier_near_square_bias_barrier
+  created_at: 2026-05-21T22:54:35Z
+  source_candidate: "candidate_public_multiplier_near_square_bias_barrier_20260521T183808Z"
+  contribution_route: "barrier_result"
+  source_type: "self_originated"
+  summary: |-
+    Test whether factor-independent public multipliers can make RSA semiprimes meaningfully closer to squares.
+  domain: "cryptanalysis"
+  field: "cryptanalysis"
+  progress_mode: "empirical_demo"
+  success_metric: |-
+    A deterministic benchmark over 32-64 bit semiprimes shows either at least 10x Fermat-step reduction plus gcd-verified factor recovery for a public k family, or a no-improvement table under matched CPU budgets.
+  baseline: |-
+    P004 tested two residue-guided multiplier families and failed the relation-yield gate; P005 showed direct interval enumeration dominates named midpoint/gap interval leakage.
+  selection_score: "8"
+  selection_rationale: |-
+    Novelty/importance/tractability: uses a distinct multiplier mechanism from closed P004, tests a common square-search idea, and can be falsified quickly.
+  first_artifact: |-
+    Implement a benchmark for factor-independent multipliers selected by minimizing ceil(sqrt(kN))^2-kN over bounded k families, then compare relation yield and Fermat-step reduction against P004/P005 baselines.
+  claim_boundary: |-
+    Claims are limited to factor-independent public multipliers k that make kN near a square under a named score. No hidden factor information, GNFS tuning, or practical RSA break may be claimed.
+  stop_condition: |-
+    Stop if the best bounded public multipliers fail to beat direct Fermat or P004 relation yield under equal CPU budgets, or if improvements require factor-derived k.
+  paper_potential: |-
+    A negative or positive note on whether public near-square multipliers materially improve RSA semiprime square searches.
+  next_thread_to_tug: |-
+    If a public multiplier family consistently shrinks the search beyond baselines, derive the invariant; otherwise record the near-square multiplier barrier.
+  right_problem_rationale: |-
+    It is a precise semiprime barrier candidate with a named baseline, a CPU-local benchmark, and no dependence on accelerators.
+  deprecation_check: |-
+    This is not a larger rerun of P004's residue-guided families: it tests a different public near-square objective and stops immediately if it collapses to the closed no-improvement barrier.
+  source_motivation: |-
+    P004 closed only the tested residue-guided multiplier families; P005 closed direct interval leakage. A public near-square multiplier objective remains a separate mechanism to bound before future square-congruence claims rely on it.
+  data_and_compute_plan: |-
+    CPU-only search over small public multiplier families with deterministic seeds, recording near-square score, Fermat steps for kN, factor recovery by gcd when kN square congruences appear, and comparison to direct Fermat on N.
+  source_paths_or_urls:
+    - problem_4_residue_guided_multiplier_relations/STATUS.md
+    - problem_5_interval_leakage_coppersmith_bridge/STATUS.md
+    - problem_3_prime_lattice_cvp_barriers/STATUS.md
+    - RESEARCH_FRONTIER_2026-05-21.md
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: "2026-05-21T23:18:00Z"
+  closed_by: "problem_17_manager"
+  close_reason: "route exhausted after bounded public near-square multiplier no-improvement benchmark"
+  decision_basis: >-
+    Closed by manager review 2026-05-21T23:18:00Z: P017-W01 tested the
+    factor-independent public multiplier families dense_range, b_smooth, and
+    square_neighborhood on deterministic 32, 40, 48, 56, and 64 bit
+    RSA-style semiprime samples with two samples per bit size, public
+    k <= 4096, eight retained near-square-scored k values per
+    family/sample, and a 50000-offset Fermat scan cap for kN. The artifact
+    produced 240 rows, zero rows clearing the predeclared 10x fewer checked
+    offsets plus gcd-recovered-factor gate, and no named family clearing the
+    required 40, 48, 56, and 64 bit gate. No non-speculative RSA-factorization
+    successor remains inside this public near-square multiplier claim boundary
+    without widening into factor-derived multipliers, hidden leakage, new
+    public family discovery, GNFS tuning, remote compute, or practical
+    RSA-break claims.

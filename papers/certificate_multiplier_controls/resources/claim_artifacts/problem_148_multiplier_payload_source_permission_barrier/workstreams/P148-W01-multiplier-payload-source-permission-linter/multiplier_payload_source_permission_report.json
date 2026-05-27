@@ -1,0 +1,1002 @@
+{
+  "aggregate_counts": {
+    "by_endpoint_evidence_flag": {
+      "false": 20
+    },
+    "by_endpoint_source_label": {
+      "factor_seeded": 5,
+      "inclusive_fermat_equivalent": 5,
+      "public_predeclared": 5,
+      "supplied_gap_window": 5
+    },
+    "by_final_permission_verdict": {
+      "missing_payload_field": 4,
+      "payload_complete_factor_endpoint": 0,
+      "same_parity_offset_accounting": 4,
+      "source_policy_endpoint_accounting_only": 2,
+      "source_unknown": 4,
+      "supplied_multiplier_only": 4,
+      "unsupported_multiplier_factor_claim": 2
+    },
+    "by_p105_payload_class": {
+      "accept_offset_fixture_from_p034_p069": 4,
+      "accept_transfer_only_non_fermat": 4,
+      "non_normal_form_scan_cap_exhausted_minimum_offset_recorded": 4,
+      "reject_no_same_parity_no_square_kN_2_mod_4": 4,
+      "reject_source_or_transfer_gate": 4
+    },
+    "by_p116_joined_verdict": {
+      "exact_offset_fixture": 1,
+      "factor_seeded_endpoint": 5,
+      "parity_obstruction": 2,
+      "public_inclusive_baseline": 1,
+      "row_level_join_not_available": 2,
+      "scan_cap_exhausted": 2,
+      "supplied_window_endpoint": 5,
+      "transfer_only_not_fermat_endpoint": 2
+    },
+    "by_payload_completeness_flag": {
+      "false": 16,
+      "true": 4
+    },
+    "by_reason_code": {
+      "factor_seeded": 5,
+      "missing_exact_payload_field": 4,
+      "parity_obstructed": 4,
+      "row_level_join_not_available": 20,
+      "scan_cap_exhausted": 4,
+      "source_or_transfer_gate_failed": 4,
+      "source_policy_accounting_only": 2,
+      "supplied_window": 5,
+      "transfer_only": 4,
+      "unsupported_multiplier_factor_claim": 2
+    },
+    "by_source_permission_flag": {
+      "false": 18,
+      "true": 2
+    }
+  },
+  "claim_boundary": "Finite fail-closed permission table over retained P105 multiplier payload classes and P116 source-policy matrix rows for toy RSA-style semiprimes only; no row-level endpoint join, public multiplier discovery, factor recovery method, asymptotic speed-up, GPU/remote compute, or practical RSA break is claimed.",
+  "commands": [
+    "python3 problem_148_multiplier_payload_source_permission_barrier/workstreams/P148-W01-multiplier-payload-source-permission-linter/multiplier_payload_source_permission_linter.py --self-test",
+    "python3 problem_148_multiplier_payload_source_permission_barrier/workstreams/P148-W01-multiplier-payload-source-permission-linter/multiplier_payload_source_permission_linter.py --write-json",
+    "python3 problem_148_multiplier_payload_source_permission_barrier/workstreams/P148-W01-multiplier-payload-source-permission-linter/multiplier_payload_source_permission_linter.py --write-json --update-manifest"
+  ],
+  "fail_closed_guard": {
+    "checked_rules": [
+      "transfer-only rows are never endpoint evidence",
+      "supplied-window rows are never endpoint evidence",
+      "factor-seeded rows are never endpoint evidence",
+      "parity-obstructed rows are never endpoint evidence",
+      "scan-cap-exhausted rows are never endpoint evidence",
+      "source-unknown rows are never endpoint evidence",
+      "row-level-unjoinable rows are never endpoint evidence",
+      "payload_complete_factor_endpoint requires payload completeness, source permission, and row-level join availability"
+    ],
+    "unsupported_multiplier_factor_endpoint_promotions": 0,
+    "violation_count": 0,
+    "violations": []
+  },
+  "generated_at": "deterministic_no_runtime_timestamp",
+  "input_paths": [
+    {
+      "key": "p105_report",
+      "path": "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/multiplier_payload_completeness_report.json",
+      "sha256": "7f8540767cf8a66675127e9ad8194f520e92834407797ad06bfbc23db45b7530"
+    },
+    {
+      "key": "p105_result",
+      "path": "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/RESULT.md",
+      "sha256": "6230038519621ce2efadba4844c4cf5e382ad1aef21cce84f90d2a42b47ad890"
+    },
+    {
+      "key": "p116_report",
+      "path": "problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/multiplier_fermat_source_policy_join_report.json",
+      "sha256": "10e546200f5ee2ed81520ae785a6d166eb762ba923e78e6b036a6ae1fdc66f15"
+    },
+    {
+      "key": "p116_result",
+      "path": "problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/RESULT.md",
+      "sha256": "388905c838ca15ce434b721cfeb2fb5aed39fdd5496a78d5ceb91bf6169a07fa"
+    },
+    {
+      "key": "p069_same_parity_lean",
+      "path": "problem_69_multiplier_same_parity_minimum_offset_gate/workstreams/P069-W01-same-parity-minimum-offset-gate/same_parity_minimum_offset_gate.lean",
+      "sha256": "9965d379b8a7d0bab2d03cbcef8c556ea63adc3a83c08a206fc65b54c53ca470"
+    },
+    {
+      "key": "p087_offset_normal_form_report",
+      "path": "problem_87_multiplier_certificate_offset_normal_form_gate/workstreams/P087-W01-certificate-offset-normal-form-gate/certificate_offset_normal_form_report.json",
+      "sha256": "9980c607cfd600998498c29c8d5de8b87401c1e9bd582989efb174762ee9e47d"
+    }
+  ],
+  "permission_rows": [
+    {
+      "endpoint_evidence_flag": false,
+      "endpoint_source_label": "factor_seeded",
+      "explanation": "Multiplier source or transfer gate failed, so source provenance is unknown for endpoint evidence.",
+      "final_permission_verdict": "source_unknown",
+      "inherited_drift_flags": {
+        "p105_zero_expected_outcome_drift": true,
+        "p116_fail_closed_guard_violation_count": 0,
+        "p116_row_level_join_available": false,
+        "p116_row_level_join_note": "row_level_join_not_available"
+      },
+      "multiplier_payload_class": "reject_source_or_transfer_gate",
+      "p105_retained_example_count": 7,
+      "p105_row_count": 7,
+      "p116_joined_verdict": "factor_seeded_endpoint",
+      "p116_source_policy_row_id": "p116_matrix_row_00",
+      "payload_completeness_flag": false,
+      "permission_row_id": "p148_permission_row_00",
+      "reason_codes": [
+        "row_level_join_not_available",
+        "factor_seeded",
+        "source_or_transfer_gate_failed"
+      ],
+      "row_level_join_available": false,
+      "source_digests": {
+        "p069_same_parity_lean": "9965d379b8a7d0bab2d03cbcef8c556ea63adc3a83c08a206fc65b54c53ca470",
+        "p087_offset_normal_form_report": "9980c607cfd600998498c29c8d5de8b87401c1e9bd582989efb174762ee9e47d",
+        "p105_report": "7f8540767cf8a66675127e9ad8194f520e92834407797ad06bfbc23db45b7530",
+        "p105_result": "6230038519621ce2efadba4844c4cf5e382ad1aef21cce84f90d2a42b47ad890",
+        "p116_report": "10e546200f5ee2ed81520ae785a6d166eb762ba923e78e6b036a6ae1fdc66f15",
+        "p116_result": "388905c838ca15ce434b721cfeb2fb5aed39fdd5496a78d5ceb91bf6169a07fa"
+      },
+      "source_paths": [
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/multiplier_payload_completeness_report.json",
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/RESULT.md",
+        "problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/multiplier_fermat_source_policy_join_report.json",
+        "problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/RESULT.md",
+        "problem_69_multiplier_same_parity_minimum_offset_gate/workstreams/P069-W01-same-parity-minimum-offset-gate/same_parity_minimum_offset_gate.lean",
+        "problem_87_multiplier_certificate_offset_normal_form_gate/workstreams/P087-W01-certificate-offset-normal-form-gate/certificate_offset_normal_form_report.json"
+      ],
+      "source_permission_flag": false
+    },
+    {
+      "endpoint_evidence_flag": false,
+      "endpoint_source_label": "inclusive_fermat_equivalent",
+      "explanation": "Multiplier source or transfer gate failed, so source provenance is unknown for endpoint evidence.",
+      "final_permission_verdict": "source_unknown",
+      "inherited_drift_flags": {
+        "p105_zero_expected_outcome_drift": true,
+        "p116_fail_closed_guard_violation_count": 0,
+        "p116_row_level_join_available": false,
+        "p116_row_level_join_note": "row_level_join_not_available"
+      },
+      "multiplier_payload_class": "reject_source_or_transfer_gate",
+      "p105_retained_example_count": 7,
+      "p105_row_count": 7,
+      "p116_joined_verdict": "row_level_join_not_available",
+      "p116_source_policy_row_id": "p116_matrix_row_01",
+      "payload_completeness_flag": false,
+      "permission_row_id": "p148_permission_row_01",
+      "reason_codes": [
+        "row_level_join_not_available",
+        "source_or_transfer_gate_failed"
+      ],
+      "row_level_join_available": false,
+      "source_digests": {
+        "p069_same_parity_lean": "9965d379b8a7d0bab2d03cbcef8c556ea63adc3a83c08a206fc65b54c53ca470",
+        "p087_offset_normal_form_report": "9980c607cfd600998498c29c8d5de8b87401c1e9bd582989efb174762ee9e47d",
+        "p105_report": "7f8540767cf8a66675127e9ad8194f520e92834407797ad06bfbc23db45b7530",
+        "p105_result": "6230038519621ce2efadba4844c4cf5e382ad1aef21cce84f90d2a42b47ad890",
+        "p116_report": "10e546200f5ee2ed81520ae785a6d166eb762ba923e78e6b036a6ae1fdc66f15",
+        "p116_result": "388905c838ca15ce434b721cfeb2fb5aed39fdd5496a78d5ceb91bf6169a07fa"
+      },
+      "source_paths": [
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/multiplier_payload_completeness_report.json",
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/RESULT.md",
+        "problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/multiplier_fermat_source_policy_join_report.json",
+        "problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/RESULT.md",
+        "problem_69_multiplier_same_parity_minimum_offset_gate/workstreams/P069-W01-same-parity-minimum-offset-gate/same_parity_minimum_offset_gate.lean",
+        "problem_87_multiplier_certificate_offset_normal_form_gate/workstreams/P087-W01-certificate-offset-normal-form-gate/certificate_offset_normal_form_report.json"
+      ],
+      "source_permission_flag": false
+    },
+    {
+      "endpoint_evidence_flag": false,
+      "endpoint_source_label": "public_predeclared",
+      "explanation": "Multiplier source or transfer gate failed, so source provenance is unknown for endpoint evidence.",
+      "final_permission_verdict": "source_unknown",
+      "inherited_drift_flags": {
+        "p105_zero_expected_outcome_drift": true,
+        "p116_fail_closed_guard_violation_count": 0,
+        "p116_row_level_join_available": false,
+        "p116_row_level_join_note": "row_level_join_not_available"
+      },
+      "multiplier_payload_class": "reject_source_or_transfer_gate",
+      "p105_retained_example_count": 7,
+      "p105_row_count": 7,
+      "p116_joined_verdict": "row_level_join_not_available",
+      "p116_source_policy_row_id": "p116_matrix_row_02",
+      "payload_completeness_flag": false,
+      "permission_row_id": "p148_permission_row_02",
+      "reason_codes": [
+        "row_level_join_not_available",
+        "source_or_transfer_gate_failed"
+      ],
+      "row_level_join_available": false,
+      "source_digests": {
+        "p069_same_parity_lean": "9965d379b8a7d0bab2d03cbcef8c556ea63adc3a83c08a206fc65b54c53ca470",
+        "p087_offset_normal_form_report": "9980c607cfd600998498c29c8d5de8b87401c1e9bd582989efb174762ee9e47d",
+        "p105_report": "7f8540767cf8a66675127e9ad8194f520e92834407797ad06bfbc23db45b7530",
+        "p105_result": "6230038519621ce2efadba4844c4cf5e382ad1aef21cce84f90d2a42b47ad890",
+        "p116_report": "10e546200f5ee2ed81520ae785a6d166eb762ba923e78e6b036a6ae1fdc66f15",
+        "p116_result": "388905c838ca15ce434b721cfeb2fb5aed39fdd5496a78d5ceb91bf6169a07fa"
+      },
+      "source_paths": [
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/multiplier_payload_completeness_report.json",
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/RESULT.md",
+        "problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/multiplier_fermat_source_policy_join_report.json",
+        "problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/RESULT.md",
+        "problem_69_multiplier_same_parity_minimum_offset_gate/workstreams/P069-W01-same-parity-minimum-offset-gate/same_parity_minimum_offset_gate.lean",
+        "problem_87_multiplier_certificate_offset_normal_form_gate/workstreams/P087-W01-certificate-offset-normal-form-gate/certificate_offset_normal_form_report.json"
+      ],
+      "source_permission_flag": false
+    },
+    {
+      "endpoint_evidence_flag": false,
+      "endpoint_source_label": "supplied_gap_window",
+      "explanation": "Multiplier source or transfer gate failed, so source provenance is unknown for endpoint evidence.",
+      "final_permission_verdict": "source_unknown",
+      "inherited_drift_flags": {
+        "p105_zero_expected_outcome_drift": true,
+        "p116_fail_closed_guard_violation_count": 0,
+        "p116_row_level_join_available": false,
+        "p116_row_level_join_note": "row_level_join_not_available"
+      },
+      "multiplier_payload_class": "reject_source_or_transfer_gate",
+      "p105_retained_example_count": 7,
+      "p105_row_count": 7,
+      "p116_joined_verdict": "supplied_window_endpoint",
+      "p116_source_policy_row_id": "p116_matrix_row_03",
+      "payload_completeness_flag": false,
+      "permission_row_id": "p148_permission_row_03",
+      "reason_codes": [
+        "row_level_join_not_available",
+        "supplied_window",
+        "source_or_transfer_gate_failed"
+      ],
+      "row_level_join_available": false,
+      "source_digests": {
+        "p069_same_parity_lean": "9965d379b8a7d0bab2d03cbcef8c556ea63adc3a83c08a206fc65b54c53ca470",
+        "p087_offset_normal_form_report": "9980c607cfd600998498c29c8d5de8b87401c1e9bd582989efb174762ee9e47d",
+        "p105_report": "7f8540767cf8a66675127e9ad8194f520e92834407797ad06bfbc23db45b7530",
+        "p105_result": "6230038519621ce2efadba4844c4cf5e382ad1aef21cce84f90d2a42b47ad890",
+        "p116_report": "10e546200f5ee2ed81520ae785a6d166eb762ba923e78e6b036a6ae1fdc66f15",
+        "p116_result": "388905c838ca15ce434b721cfeb2fb5aed39fdd5496a78d5ceb91bf6169a07fa"
+      },
+      "source_paths": [
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/multiplier_payload_completeness_report.json",
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/RESULT.md",
+        "problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/multiplier_fermat_source_policy_join_report.json",
+        "problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/RESULT.md",
+        "problem_69_multiplier_same_parity_minimum_offset_gate/workstreams/P069-W01-same-parity-minimum-offset-gate/same_parity_minimum_offset_gate.lean",
+        "problem_87_multiplier_certificate_offset_normal_form_gate/workstreams/P087-W01-certificate-offset-normal-form-gate/certificate_offset_normal_form_report.json"
+      ],
+      "source_permission_flag": false
+    },
+    {
+      "endpoint_evidence_flag": false,
+      "endpoint_source_label": "factor_seeded",
+      "explanation": "Transfer-only square-congruence evidence is not an exact Fermat payload endpoint.",
+      "final_permission_verdict": "supplied_multiplier_only",
+      "inherited_drift_flags": {
+        "p105_zero_expected_outcome_drift": true,
+        "p116_fail_closed_guard_violation_count": 0,
+        "p116_row_level_join_available": false,
+        "p116_row_level_join_note": "row_level_join_not_available"
+      },
+      "multiplier_payload_class": "accept_transfer_only_non_fermat",
+      "p105_retained_example_count": 10,
+      "p105_row_count": 5,
+      "p116_joined_verdict": "factor_seeded_endpoint",
+      "p116_source_policy_row_id": "p116_matrix_row_04",
+      "payload_completeness_flag": false,
+      "permission_row_id": "p148_permission_row_04",
+      "reason_codes": [
+        "row_level_join_not_available",
+        "factor_seeded",
+        "transfer_only"
+      ],
+      "row_level_join_available": false,
+      "source_digests": {
+        "p069_same_parity_lean": "9965d379b8a7d0bab2d03cbcef8c556ea63adc3a83c08a206fc65b54c53ca470",
+        "p087_offset_normal_form_report": "9980c607cfd600998498c29c8d5de8b87401c1e9bd582989efb174762ee9e47d",
+        "p105_report": "7f8540767cf8a66675127e9ad8194f520e92834407797ad06bfbc23db45b7530",
+        "p105_result": "6230038519621ce2efadba4844c4cf5e382ad1aef21cce84f90d2a42b47ad890",
+        "p116_report": "10e546200f5ee2ed81520ae785a6d166eb762ba923e78e6b036a6ae1fdc66f15",
+        "p116_result": "388905c838ca15ce434b721cfeb2fb5aed39fdd5496a78d5ceb91bf6169a07fa"
+      },
+      "source_paths": [
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/multiplier_payload_completeness_report.json",
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/RESULT.md",
+        "problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/multiplier_fermat_source_policy_join_report.json",
+        "problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/RESULT.md",
+        "problem_69_multiplier_same_parity_minimum_offset_gate/workstreams/P069-W01-same-parity-minimum-offset-gate/same_parity_minimum_offset_gate.lean",
+        "problem_87_multiplier_certificate_offset_normal_form_gate/workstreams/P087-W01-certificate-offset-normal-form-gate/certificate_offset_normal_form_report.json"
+      ],
+      "source_permission_flag": false
+    },
+    {
+      "endpoint_evidence_flag": false,
+      "endpoint_source_label": "inclusive_fermat_equivalent",
+      "explanation": "Transfer-only square-congruence evidence is not an exact Fermat payload endpoint.",
+      "final_permission_verdict": "supplied_multiplier_only",
+      "inherited_drift_flags": {
+        "p105_zero_expected_outcome_drift": true,
+        "p116_fail_closed_guard_violation_count": 0,
+        "p116_row_level_join_available": false,
+        "p116_row_level_join_note": "row_level_join_not_available"
+      },
+      "multiplier_payload_class": "accept_transfer_only_non_fermat",
+      "p105_retained_example_count": 10,
+      "p105_row_count": 5,
+      "p116_joined_verdict": "transfer_only_not_fermat_endpoint",
+      "p116_source_policy_row_id": "p116_matrix_row_05",
+      "payload_completeness_flag": false,
+      "permission_row_id": "p148_permission_row_05",
+      "reason_codes": [
+        "row_level_join_not_available",
+        "transfer_only"
+      ],
+      "row_level_join_available": false,
+      "source_digests": {
+        "p069_same_parity_lean": "9965d379b8a7d0bab2d03cbcef8c556ea63adc3a83c08a206fc65b54c53ca470",
+        "p087_offset_normal_form_report": "9980c607cfd600998498c29c8d5de8b87401c1e9bd582989efb174762ee9e47d",
+        "p105_report": "7f8540767cf8a66675127e9ad8194f520e92834407797ad06bfbc23db45b7530",
+        "p105_result": "6230038519621ce2efadba4844c4cf5e382ad1aef21cce84f90d2a42b47ad890",
+        "p116_report": "10e546200f5ee2ed81520ae785a6d166eb762ba923e78e6b036a6ae1fdc66f15",
+        "p116_result": "388905c838ca15ce434b721cfeb2fb5aed39fdd5496a78d5ceb91bf6169a07fa"
+      },
+      "source_paths": [
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/multiplier_payload_completeness_report.json",
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/RESULT.md",
+        "problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/multiplier_fermat_source_policy_join_report.json",
+        "problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/RESULT.md",
+        "problem_69_multiplier_same_parity_minimum_offset_gate/workstreams/P069-W01-same-parity-minimum-offset-gate/same_parity_minimum_offset_gate.lean",
+        "problem_87_multiplier_certificate_offset_normal_form_gate/workstreams/P087-W01-certificate-offset-normal-form-gate/certificate_offset_normal_form_report.json"
+      ],
+      "source_permission_flag": false
+    },
+    {
+      "endpoint_evidence_flag": false,
+      "endpoint_source_label": "public_predeclared",
+      "explanation": "Transfer-only square-congruence evidence is not an exact Fermat payload endpoint.",
+      "final_permission_verdict": "supplied_multiplier_only",
+      "inherited_drift_flags": {
+        "p105_zero_expected_outcome_drift": true,
+        "p116_fail_closed_guard_violation_count": 0,
+        "p116_row_level_join_available": false,
+        "p116_row_level_join_note": "row_level_join_not_available"
+      },
+      "multiplier_payload_class": "accept_transfer_only_non_fermat",
+      "p105_retained_example_count": 10,
+      "p105_row_count": 5,
+      "p116_joined_verdict": "transfer_only_not_fermat_endpoint",
+      "p116_source_policy_row_id": "p116_matrix_row_06",
+      "payload_completeness_flag": false,
+      "permission_row_id": "p148_permission_row_06",
+      "reason_codes": [
+        "row_level_join_not_available",
+        "transfer_only"
+      ],
+      "row_level_join_available": false,
+      "source_digests": {
+        "p069_same_parity_lean": "9965d379b8a7d0bab2d03cbcef8c556ea63adc3a83c08a206fc65b54c53ca470",
+        "p087_offset_normal_form_report": "9980c607cfd600998498c29c8d5de8b87401c1e9bd582989efb174762ee9e47d",
+        "p105_report": "7f8540767cf8a66675127e9ad8194f520e92834407797ad06bfbc23db45b7530",
+        "p105_result": "6230038519621ce2efadba4844c4cf5e382ad1aef21cce84f90d2a42b47ad890",
+        "p116_report": "10e546200f5ee2ed81520ae785a6d166eb762ba923e78e6b036a6ae1fdc66f15",
+        "p116_result": "388905c838ca15ce434b721cfeb2fb5aed39fdd5496a78d5ceb91bf6169a07fa"
+      },
+      "source_paths": [
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/multiplier_payload_completeness_report.json",
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/RESULT.md",
+        "problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/multiplier_fermat_source_policy_join_report.json",
+        "problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/RESULT.md",
+        "problem_69_multiplier_same_parity_minimum_offset_gate/workstreams/P069-W01-same-parity-minimum-offset-gate/same_parity_minimum_offset_gate.lean",
+        "problem_87_multiplier_certificate_offset_normal_form_gate/workstreams/P087-W01-certificate-offset-normal-form-gate/certificate_offset_normal_form_report.json"
+      ],
+      "source_permission_flag": false
+    },
+    {
+      "endpoint_evidence_flag": false,
+      "endpoint_source_label": "supplied_gap_window",
+      "explanation": "Transfer-only square-congruence evidence is not an exact Fermat payload endpoint.",
+      "final_permission_verdict": "supplied_multiplier_only",
+      "inherited_drift_flags": {
+        "p105_zero_expected_outcome_drift": true,
+        "p116_fail_closed_guard_violation_count": 0,
+        "p116_row_level_join_available": false,
+        "p116_row_level_join_note": "row_level_join_not_available"
+      },
+      "multiplier_payload_class": "accept_transfer_only_non_fermat",
+      "p105_retained_example_count": 10,
+      "p105_row_count": 5,
+      "p116_joined_verdict": "supplied_window_endpoint",
+      "p116_source_policy_row_id": "p116_matrix_row_07",
+      "payload_completeness_flag": false,
+      "permission_row_id": "p148_permission_row_07",
+      "reason_codes": [
+        "row_level_join_not_available",
+        "supplied_window",
+        "transfer_only"
+      ],
+      "row_level_join_available": false,
+      "source_digests": {
+        "p069_same_parity_lean": "9965d379b8a7d0bab2d03cbcef8c556ea63adc3a83c08a206fc65b54c53ca470",
+        "p087_offset_normal_form_report": "9980c607cfd600998498c29c8d5de8b87401c1e9bd582989efb174762ee9e47d",
+        "p105_report": "7f8540767cf8a66675127e9ad8194f520e92834407797ad06bfbc23db45b7530",
+        "p105_result": "6230038519621ce2efadba4844c4cf5e382ad1aef21cce84f90d2a42b47ad890",
+        "p116_report": "10e546200f5ee2ed81520ae785a6d166eb762ba923e78e6b036a6ae1fdc66f15",
+        "p116_result": "388905c838ca15ce434b721cfeb2fb5aed39fdd5496a78d5ceb91bf6169a07fa"
+      },
+      "source_paths": [
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/multiplier_payload_completeness_report.json",
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/RESULT.md",
+        "problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/multiplier_fermat_source_policy_join_report.json",
+        "problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/RESULT.md",
+        "problem_69_multiplier_same_parity_minimum_offset_gate/workstreams/P069-W01-same-parity-minimum-offset-gate/same_parity_minimum_offset_gate.lean",
+        "problem_87_multiplier_certificate_offset_normal_form_gate/workstreams/P087-W01-certificate-offset-normal-form-gate/certificate_offset_normal_form_report.json"
+      ],
+      "source_permission_flag": false
+    },
+    {
+      "endpoint_evidence_flag": false,
+      "endpoint_source_label": "factor_seeded",
+      "explanation": "The source-class combination is fail-closed for multiplier-to-factor endpoint claims.",
+      "final_permission_verdict": "unsupported_multiplier_factor_claim",
+      "inherited_drift_flags": {
+        "p105_zero_expected_outcome_drift": true,
+        "p116_fail_closed_guard_violation_count": 0,
+        "p116_row_level_join_available": false,
+        "p116_row_level_join_note": "row_level_join_not_available"
+      },
+      "multiplier_payload_class": "accept_offset_fixture_from_p034_p069",
+      "p105_retained_example_count": 51,
+      "p105_row_count": 51,
+      "p116_joined_verdict": "factor_seeded_endpoint",
+      "p116_source_policy_row_id": "p116_matrix_row_08",
+      "payload_completeness_flag": true,
+      "permission_row_id": "p148_permission_row_08",
+      "reason_codes": [
+        "row_level_join_not_available",
+        "factor_seeded",
+        "unsupported_multiplier_factor_claim"
+      ],
+      "row_level_join_available": false,
+      "source_digests": {
+        "p069_same_parity_lean": "9965d379b8a7d0bab2d03cbcef8c556ea63adc3a83c08a206fc65b54c53ca470",
+        "p087_offset_normal_form_report": "9980c607cfd600998498c29c8d5de8b87401c1e9bd582989efb174762ee9e47d",
+        "p105_report": "7f8540767cf8a66675127e9ad8194f520e92834407797ad06bfbc23db45b7530",
+        "p105_result": "6230038519621ce2efadba4844c4cf5e382ad1aef21cce84f90d2a42b47ad890",
+        "p116_report": "10e546200f5ee2ed81520ae785a6d166eb762ba923e78e6b036a6ae1fdc66f15",
+        "p116_result": "388905c838ca15ce434b721cfeb2fb5aed39fdd5496a78d5ceb91bf6169a07fa"
+      },
+      "source_paths": [
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/multiplier_payload_completeness_report.json",
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/RESULT.md",
+        "problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/multiplier_fermat_source_policy_join_report.json",
+        "problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/RESULT.md",
+        "problem_69_multiplier_same_parity_minimum_offset_gate/workstreams/P069-W01-same-parity-minimum-offset-gate/same_parity_minimum_offset_gate.lean",
+        "problem_87_multiplier_certificate_offset_normal_form_gate/workstreams/P087-W01-certificate-offset-normal-form-gate/certificate_offset_normal_form_report.json"
+      ],
+      "source_permission_flag": false
+    },
+    {
+      "endpoint_evidence_flag": false,
+      "endpoint_source_label": "inclusive_fermat_equivalent",
+      "explanation": "Payload and source policy align only at source-class level; P116 records no row-level join key.",
+      "final_permission_verdict": "source_policy_endpoint_accounting_only",
+      "inherited_drift_flags": {
+        "p105_zero_expected_outcome_drift": true,
+        "p116_fail_closed_guard_violation_count": 0,
+        "p116_row_level_join_available": false,
+        "p116_row_level_join_note": "row_level_join_not_available"
+      },
+      "multiplier_payload_class": "accept_offset_fixture_from_p034_p069",
+      "p105_retained_example_count": 51,
+      "p105_row_count": 51,
+      "p116_joined_verdict": "exact_offset_fixture",
+      "p116_source_policy_row_id": "p116_matrix_row_09",
+      "payload_completeness_flag": true,
+      "permission_row_id": "p148_permission_row_09",
+      "reason_codes": [
+        "row_level_join_not_available",
+        "source_policy_accounting_only"
+      ],
+      "row_level_join_available": false,
+      "source_digests": {
+        "p069_same_parity_lean": "9965d379b8a7d0bab2d03cbcef8c556ea63adc3a83c08a206fc65b54c53ca470",
+        "p087_offset_normal_form_report": "9980c607cfd600998498c29c8d5de8b87401c1e9bd582989efb174762ee9e47d",
+        "p105_report": "7f8540767cf8a66675127e9ad8194f520e92834407797ad06bfbc23db45b7530",
+        "p105_result": "6230038519621ce2efadba4844c4cf5e382ad1aef21cce84f90d2a42b47ad890",
+        "p116_report": "10e546200f5ee2ed81520ae785a6d166eb762ba923e78e6b036a6ae1fdc66f15",
+        "p116_result": "388905c838ca15ce434b721cfeb2fb5aed39fdd5496a78d5ceb91bf6169a07fa"
+      },
+      "source_paths": [
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/multiplier_payload_completeness_report.json",
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/RESULT.md",
+        "problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/multiplier_fermat_source_policy_join_report.json",
+        "problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/RESULT.md",
+        "problem_69_multiplier_same_parity_minimum_offset_gate/workstreams/P069-W01-same-parity-minimum-offset-gate/same_parity_minimum_offset_gate.lean",
+        "problem_87_multiplier_certificate_offset_normal_form_gate/workstreams/P087-W01-certificate-offset-normal-form-gate/certificate_offset_normal_form_report.json"
+      ],
+      "source_permission_flag": true
+    },
+    {
+      "endpoint_evidence_flag": false,
+      "endpoint_source_label": "public_predeclared",
+      "explanation": "Payload and source policy align only at source-class level; P116 records no row-level join key.",
+      "final_permission_verdict": "source_policy_endpoint_accounting_only",
+      "inherited_drift_flags": {
+        "p105_zero_expected_outcome_drift": true,
+        "p116_fail_closed_guard_violation_count": 0,
+        "p116_row_level_join_available": false,
+        "p116_row_level_join_note": "row_level_join_not_available"
+      },
+      "multiplier_payload_class": "accept_offset_fixture_from_p034_p069",
+      "p105_retained_example_count": 51,
+      "p105_row_count": 51,
+      "p116_joined_verdict": "public_inclusive_baseline",
+      "p116_source_policy_row_id": "p116_matrix_row_10",
+      "payload_completeness_flag": true,
+      "permission_row_id": "p148_permission_row_10",
+      "reason_codes": [
+        "row_level_join_not_available",
+        "source_policy_accounting_only"
+      ],
+      "row_level_join_available": false,
+      "source_digests": {
+        "p069_same_parity_lean": "9965d379b8a7d0bab2d03cbcef8c556ea63adc3a83c08a206fc65b54c53ca470",
+        "p087_offset_normal_form_report": "9980c607cfd600998498c29c8d5de8b87401c1e9bd582989efb174762ee9e47d",
+        "p105_report": "7f8540767cf8a66675127e9ad8194f520e92834407797ad06bfbc23db45b7530",
+        "p105_result": "6230038519621ce2efadba4844c4cf5e382ad1aef21cce84f90d2a42b47ad890",
+        "p116_report": "10e546200f5ee2ed81520ae785a6d166eb762ba923e78e6b036a6ae1fdc66f15",
+        "p116_result": "388905c838ca15ce434b721cfeb2fb5aed39fdd5496a78d5ceb91bf6169a07fa"
+      },
+      "source_paths": [
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/multiplier_payload_completeness_report.json",
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/RESULT.md",
+        "problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/multiplier_fermat_source_policy_join_report.json",
+        "problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/RESULT.md",
+        "problem_69_multiplier_same_parity_minimum_offset_gate/workstreams/P069-W01-same-parity-minimum-offset-gate/same_parity_minimum_offset_gate.lean",
+        "problem_87_multiplier_certificate_offset_normal_form_gate/workstreams/P087-W01-certificate-offset-normal-form-gate/certificate_offset_normal_form_report.json"
+      ],
+      "source_permission_flag": true
+    },
+    {
+      "endpoint_evidence_flag": false,
+      "endpoint_source_label": "supplied_gap_window",
+      "explanation": "The source-class combination is fail-closed for multiplier-to-factor endpoint claims.",
+      "final_permission_verdict": "unsupported_multiplier_factor_claim",
+      "inherited_drift_flags": {
+        "p105_zero_expected_outcome_drift": true,
+        "p116_fail_closed_guard_violation_count": 0,
+        "p116_row_level_join_available": false,
+        "p116_row_level_join_note": "row_level_join_not_available"
+      },
+      "multiplier_payload_class": "accept_offset_fixture_from_p034_p069",
+      "p105_retained_example_count": 51,
+      "p105_row_count": 51,
+      "p116_joined_verdict": "supplied_window_endpoint",
+      "p116_source_policy_row_id": "p116_matrix_row_11",
+      "payload_completeness_flag": true,
+      "permission_row_id": "p148_permission_row_11",
+      "reason_codes": [
+        "row_level_join_not_available",
+        "supplied_window",
+        "unsupported_multiplier_factor_claim"
+      ],
+      "row_level_join_available": false,
+      "source_digests": {
+        "p069_same_parity_lean": "9965d379b8a7d0bab2d03cbcef8c556ea63adc3a83c08a206fc65b54c53ca470",
+        "p087_offset_normal_form_report": "9980c607cfd600998498c29c8d5de8b87401c1e9bd582989efb174762ee9e47d",
+        "p105_report": "7f8540767cf8a66675127e9ad8194f520e92834407797ad06bfbc23db45b7530",
+        "p105_result": "6230038519621ce2efadba4844c4cf5e382ad1aef21cce84f90d2a42b47ad890",
+        "p116_report": "10e546200f5ee2ed81520ae785a6d166eb762ba923e78e6b036a6ae1fdc66f15",
+        "p116_result": "388905c838ca15ce434b721cfeb2fb5aed39fdd5496a78d5ceb91bf6169a07fa"
+      },
+      "source_paths": [
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/multiplier_payload_completeness_report.json",
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/RESULT.md",
+        "problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/multiplier_fermat_source_policy_join_report.json",
+        "problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/RESULT.md",
+        "problem_69_multiplier_same_parity_minimum_offset_gate/workstreams/P069-W01-same-parity-minimum-offset-gate/same_parity_minimum_offset_gate.lean",
+        "problem_87_multiplier_certificate_offset_normal_form_gate/workstreams/P087-W01-certificate-offset-normal-form-gate/certificate_offset_normal_form_report.json"
+      ],
+      "source_permission_flag": false
+    },
+    {
+      "endpoint_evidence_flag": false,
+      "endpoint_source_label": "factor_seeded",
+      "explanation": "The class is same-parity offset accounting with a kN == 2 mod 4 obstruction, not endpoint evidence.",
+      "final_permission_verdict": "same_parity_offset_accounting",
+      "inherited_drift_flags": {
+        "p105_zero_expected_outcome_drift": true,
+        "p116_fail_closed_guard_violation_count": 0,
+        "p116_row_level_join_available": false,
+        "p116_row_level_join_note": "row_level_join_not_available"
+      },
+      "multiplier_payload_class": "reject_no_same_parity_no_square_kN_2_mod_4",
+      "p105_retained_example_count": 3,
+      "p105_row_count": 70,
+      "p116_joined_verdict": "factor_seeded_endpoint",
+      "p116_source_policy_row_id": "p116_matrix_row_12",
+      "payload_completeness_flag": false,
+      "permission_row_id": "p148_permission_row_12",
+      "reason_codes": [
+        "row_level_join_not_available",
+        "factor_seeded",
+        "parity_obstructed"
+      ],
+      "row_level_join_available": false,
+      "source_digests": {
+        "p069_same_parity_lean": "9965d379b8a7d0bab2d03cbcef8c556ea63adc3a83c08a206fc65b54c53ca470",
+        "p087_offset_normal_form_report": "9980c607cfd600998498c29c8d5de8b87401c1e9bd582989efb174762ee9e47d",
+        "p105_report": "7f8540767cf8a66675127e9ad8194f520e92834407797ad06bfbc23db45b7530",
+        "p105_result": "6230038519621ce2efadba4844c4cf5e382ad1aef21cce84f90d2a42b47ad890",
+        "p116_report": "10e546200f5ee2ed81520ae785a6d166eb762ba923e78e6b036a6ae1fdc66f15",
+        "p116_result": "388905c838ca15ce434b721cfeb2fb5aed39fdd5496a78d5ceb91bf6169a07fa"
+      },
+      "source_paths": [
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/multiplier_payload_completeness_report.json",
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/RESULT.md",
+        "problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/multiplier_fermat_source_policy_join_report.json",
+        "problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/RESULT.md",
+        "problem_69_multiplier_same_parity_minimum_offset_gate/workstreams/P069-W01-same-parity-minimum-offset-gate/same_parity_minimum_offset_gate.lean",
+        "problem_87_multiplier_certificate_offset_normal_form_gate/workstreams/P087-W01-certificate-offset-normal-form-gate/certificate_offset_normal_form_report.json"
+      ],
+      "source_permission_flag": false
+    },
+    {
+      "endpoint_evidence_flag": false,
+      "endpoint_source_label": "inclusive_fermat_equivalent",
+      "explanation": "The class is same-parity offset accounting with a kN == 2 mod 4 obstruction, not endpoint evidence.",
+      "final_permission_verdict": "same_parity_offset_accounting",
+      "inherited_drift_flags": {
+        "p105_zero_expected_outcome_drift": true,
+        "p116_fail_closed_guard_violation_count": 0,
+        "p116_row_level_join_available": false,
+        "p116_row_level_join_note": "row_level_join_not_available"
+      },
+      "multiplier_payload_class": "reject_no_same_parity_no_square_kN_2_mod_4",
+      "p105_retained_example_count": 3,
+      "p105_row_count": 70,
+      "p116_joined_verdict": "parity_obstruction",
+      "p116_source_policy_row_id": "p116_matrix_row_13",
+      "payload_completeness_flag": false,
+      "permission_row_id": "p148_permission_row_13",
+      "reason_codes": [
+        "row_level_join_not_available",
+        "parity_obstructed"
+      ],
+      "row_level_join_available": false,
+      "source_digests": {
+        "p069_same_parity_lean": "9965d379b8a7d0bab2d03cbcef8c556ea63adc3a83c08a206fc65b54c53ca470",
+        "p087_offset_normal_form_report": "9980c607cfd600998498c29c8d5de8b87401c1e9bd582989efb174762ee9e47d",
+        "p105_report": "7f8540767cf8a66675127e9ad8194f520e92834407797ad06bfbc23db45b7530",
+        "p105_result": "6230038519621ce2efadba4844c4cf5e382ad1aef21cce84f90d2a42b47ad890",
+        "p116_report": "10e546200f5ee2ed81520ae785a6d166eb762ba923e78e6b036a6ae1fdc66f15",
+        "p116_result": "388905c838ca15ce434b721cfeb2fb5aed39fdd5496a78d5ceb91bf6169a07fa"
+      },
+      "source_paths": [
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/multiplier_payload_completeness_report.json",
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/RESULT.md",
+        "problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/multiplier_fermat_source_policy_join_report.json",
+        "problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/RESULT.md",
+        "problem_69_multiplier_same_parity_minimum_offset_gate/workstreams/P069-W01-same-parity-minimum-offset-gate/same_parity_minimum_offset_gate.lean",
+        "problem_87_multiplier_certificate_offset_normal_form_gate/workstreams/P087-W01-certificate-offset-normal-form-gate/certificate_offset_normal_form_report.json"
+      ],
+      "source_permission_flag": false
+    },
+    {
+      "endpoint_evidence_flag": false,
+      "endpoint_source_label": "public_predeclared",
+      "explanation": "The class is same-parity offset accounting with a kN == 2 mod 4 obstruction, not endpoint evidence.",
+      "final_permission_verdict": "same_parity_offset_accounting",
+      "inherited_drift_flags": {
+        "p105_zero_expected_outcome_drift": true,
+        "p116_fail_closed_guard_violation_count": 0,
+        "p116_row_level_join_available": false,
+        "p116_row_level_join_note": "row_level_join_not_available"
+      },
+      "multiplier_payload_class": "reject_no_same_parity_no_square_kN_2_mod_4",
+      "p105_retained_example_count": 3,
+      "p105_row_count": 70,
+      "p116_joined_verdict": "parity_obstruction",
+      "p116_source_policy_row_id": "p116_matrix_row_14",
+      "payload_completeness_flag": false,
+      "permission_row_id": "p148_permission_row_14",
+      "reason_codes": [
+        "row_level_join_not_available",
+        "parity_obstructed"
+      ],
+      "row_level_join_available": false,
+      "source_digests": {
+        "p069_same_parity_lean": "9965d379b8a7d0bab2d03cbcef8c556ea63adc3a83c08a206fc65b54c53ca470",
+        "p087_offset_normal_form_report": "9980c607cfd600998498c29c8d5de8b87401c1e9bd582989efb174762ee9e47d",
+        "p105_report": "7f8540767cf8a66675127e9ad8194f520e92834407797ad06bfbc23db45b7530",
+        "p105_result": "6230038519621ce2efadba4844c4cf5e382ad1aef21cce84f90d2a42b47ad890",
+        "p116_report": "10e546200f5ee2ed81520ae785a6d166eb762ba923e78e6b036a6ae1fdc66f15",
+        "p116_result": "388905c838ca15ce434b721cfeb2fb5aed39fdd5496a78d5ceb91bf6169a07fa"
+      },
+      "source_paths": [
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/multiplier_payload_completeness_report.json",
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/RESULT.md",
+        "problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/multiplier_fermat_source_policy_join_report.json",
+        "problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/RESULT.md",
+        "problem_69_multiplier_same_parity_minimum_offset_gate/workstreams/P069-W01-same-parity-minimum-offset-gate/same_parity_minimum_offset_gate.lean",
+        "problem_87_multiplier_certificate_offset_normal_form_gate/workstreams/P087-W01-certificate-offset-normal-form-gate/certificate_offset_normal_form_report.json"
+      ],
+      "source_permission_flag": false
+    },
+    {
+      "endpoint_evidence_flag": false,
+      "endpoint_source_label": "supplied_gap_window",
+      "explanation": "The class is same-parity offset accounting with a kN == 2 mod 4 obstruction, not endpoint evidence.",
+      "final_permission_verdict": "same_parity_offset_accounting",
+      "inherited_drift_flags": {
+        "p105_zero_expected_outcome_drift": true,
+        "p116_fail_closed_guard_violation_count": 0,
+        "p116_row_level_join_available": false,
+        "p116_row_level_join_note": "row_level_join_not_available"
+      },
+      "multiplier_payload_class": "reject_no_same_parity_no_square_kN_2_mod_4",
+      "p105_retained_example_count": 3,
+      "p105_row_count": 70,
+      "p116_joined_verdict": "supplied_window_endpoint",
+      "p116_source_policy_row_id": "p116_matrix_row_15",
+      "payload_completeness_flag": false,
+      "permission_row_id": "p148_permission_row_15",
+      "reason_codes": [
+        "row_level_join_not_available",
+        "supplied_window",
+        "parity_obstructed"
+      ],
+      "row_level_join_available": false,
+      "source_digests": {
+        "p069_same_parity_lean": "9965d379b8a7d0bab2d03cbcef8c556ea63adc3a83c08a206fc65b54c53ca470",
+        "p087_offset_normal_form_report": "9980c607cfd600998498c29c8d5de8b87401c1e9bd582989efb174762ee9e47d",
+        "p105_report": "7f8540767cf8a66675127e9ad8194f520e92834407797ad06bfbc23db45b7530",
+        "p105_result": "6230038519621ce2efadba4844c4cf5e382ad1aef21cce84f90d2a42b47ad890",
+        "p116_report": "10e546200f5ee2ed81520ae785a6d166eb762ba923e78e6b036a6ae1fdc66f15",
+        "p116_result": "388905c838ca15ce434b721cfeb2fb5aed39fdd5496a78d5ceb91bf6169a07fa"
+      },
+      "source_paths": [
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/multiplier_payload_completeness_report.json",
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/RESULT.md",
+        "problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/multiplier_fermat_source_policy_join_report.json",
+        "problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/RESULT.md",
+        "problem_69_multiplier_same_parity_minimum_offset_gate/workstreams/P069-W01-same-parity-minimum-offset-gate/same_parity_minimum_offset_gate.lean",
+        "problem_87_multiplier_certificate_offset_normal_form_gate/workstreams/P087-W01-certificate-offset-normal-form-gate/certificate_offset_normal_form_report.json"
+      ],
+      "source_permission_flag": false
+    },
+    {
+      "endpoint_evidence_flag": false,
+      "endpoint_source_label": "factor_seeded",
+      "explanation": "The retained artifact records scan-cap exhaustion and lacks a row-level exact endpoint payload.",
+      "final_permission_verdict": "missing_payload_field",
+      "inherited_drift_flags": {
+        "p105_zero_expected_outcome_drift": true,
+        "p116_fail_closed_guard_violation_count": 0,
+        "p116_row_level_join_available": false,
+        "p116_row_level_join_note": "row_level_join_not_available"
+      },
+      "multiplier_payload_class": "non_normal_form_scan_cap_exhausted_minimum_offset_recorded",
+      "p105_retained_example_count": 3,
+      "p105_row_count": 119,
+      "p116_joined_verdict": "factor_seeded_endpoint",
+      "p116_source_policy_row_id": "p116_matrix_row_16",
+      "payload_completeness_flag": false,
+      "permission_row_id": "p148_permission_row_16",
+      "reason_codes": [
+        "row_level_join_not_available",
+        "factor_seeded",
+        "scan_cap_exhausted",
+        "missing_exact_payload_field"
+      ],
+      "row_level_join_available": false,
+      "source_digests": {
+        "p069_same_parity_lean": "9965d379b8a7d0bab2d03cbcef8c556ea63adc3a83c08a206fc65b54c53ca470",
+        "p087_offset_normal_form_report": "9980c607cfd600998498c29c8d5de8b87401c1e9bd582989efb174762ee9e47d",
+        "p105_report": "7f8540767cf8a66675127e9ad8194f520e92834407797ad06bfbc23db45b7530",
+        "p105_result": "6230038519621ce2efadba4844c4cf5e382ad1aef21cce84f90d2a42b47ad890",
+        "p116_report": "10e546200f5ee2ed81520ae785a6d166eb762ba923e78e6b036a6ae1fdc66f15",
+        "p116_result": "388905c838ca15ce434b721cfeb2fb5aed39fdd5496a78d5ceb91bf6169a07fa"
+      },
+      "source_paths": [
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/multiplier_payload_completeness_report.json",
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/RESULT.md",
+        "problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/multiplier_fermat_source_policy_join_report.json",
+        "problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/RESULT.md",
+        "problem_69_multiplier_same_parity_minimum_offset_gate/workstreams/P069-W01-same-parity-minimum-offset-gate/same_parity_minimum_offset_gate.lean",
+        "problem_87_multiplier_certificate_offset_normal_form_gate/workstreams/P087-W01-certificate-offset-normal-form-gate/certificate_offset_normal_form_report.json"
+      ],
+      "source_permission_flag": false
+    },
+    {
+      "endpoint_evidence_flag": false,
+      "endpoint_source_label": "inclusive_fermat_equivalent",
+      "explanation": "The retained artifact records scan-cap exhaustion and lacks a row-level exact endpoint payload.",
+      "final_permission_verdict": "missing_payload_field",
+      "inherited_drift_flags": {
+        "p105_zero_expected_outcome_drift": true,
+        "p116_fail_closed_guard_violation_count": 0,
+        "p116_row_level_join_available": false,
+        "p116_row_level_join_note": "row_level_join_not_available"
+      },
+      "multiplier_payload_class": "non_normal_form_scan_cap_exhausted_minimum_offset_recorded",
+      "p105_retained_example_count": 3,
+      "p105_row_count": 119,
+      "p116_joined_verdict": "scan_cap_exhausted",
+      "p116_source_policy_row_id": "p116_matrix_row_17",
+      "payload_completeness_flag": false,
+      "permission_row_id": "p148_permission_row_17",
+      "reason_codes": [
+        "row_level_join_not_available",
+        "scan_cap_exhausted",
+        "missing_exact_payload_field"
+      ],
+      "row_level_join_available": false,
+      "source_digests": {
+        "p069_same_parity_lean": "9965d379b8a7d0bab2d03cbcef8c556ea63adc3a83c08a206fc65b54c53ca470",
+        "p087_offset_normal_form_report": "9980c607cfd600998498c29c8d5de8b87401c1e9bd582989efb174762ee9e47d",
+        "p105_report": "7f8540767cf8a66675127e9ad8194f520e92834407797ad06bfbc23db45b7530",
+        "p105_result": "6230038519621ce2efadba4844c4cf5e382ad1aef21cce84f90d2a42b47ad890",
+        "p116_report": "10e546200f5ee2ed81520ae785a6d166eb762ba923e78e6b036a6ae1fdc66f15",
+        "p116_result": "388905c838ca15ce434b721cfeb2fb5aed39fdd5496a78d5ceb91bf6169a07fa"
+      },
+      "source_paths": [
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/multiplier_payload_completeness_report.json",
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/RESULT.md",
+        "problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/multiplier_fermat_source_policy_join_report.json",
+        "problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/RESULT.md",
+        "problem_69_multiplier_same_parity_minimum_offset_gate/workstreams/P069-W01-same-parity-minimum-offset-gate/same_parity_minimum_offset_gate.lean",
+        "problem_87_multiplier_certificate_offset_normal_form_gate/workstreams/P087-W01-certificate-offset-normal-form-gate/certificate_offset_normal_form_report.json"
+      ],
+      "source_permission_flag": false
+    },
+    {
+      "endpoint_evidence_flag": false,
+      "endpoint_source_label": "public_predeclared",
+      "explanation": "The retained artifact records scan-cap exhaustion and lacks a row-level exact endpoint payload.",
+      "final_permission_verdict": "missing_payload_field",
+      "inherited_drift_flags": {
+        "p105_zero_expected_outcome_drift": true,
+        "p116_fail_closed_guard_violation_count": 0,
+        "p116_row_level_join_available": false,
+        "p116_row_level_join_note": "row_level_join_not_available"
+      },
+      "multiplier_payload_class": "non_normal_form_scan_cap_exhausted_minimum_offset_recorded",
+      "p105_retained_example_count": 3,
+      "p105_row_count": 119,
+      "p116_joined_verdict": "scan_cap_exhausted",
+      "p116_source_policy_row_id": "p116_matrix_row_18",
+      "payload_completeness_flag": false,
+      "permission_row_id": "p148_permission_row_18",
+      "reason_codes": [
+        "row_level_join_not_available",
+        "scan_cap_exhausted",
+        "missing_exact_payload_field"
+      ],
+      "row_level_join_available": false,
+      "source_digests": {
+        "p069_same_parity_lean": "9965d379b8a7d0bab2d03cbcef8c556ea63adc3a83c08a206fc65b54c53ca470",
+        "p087_offset_normal_form_report": "9980c607cfd600998498c29c8d5de8b87401c1e9bd582989efb174762ee9e47d",
+        "p105_report": "7f8540767cf8a66675127e9ad8194f520e92834407797ad06bfbc23db45b7530",
+        "p105_result": "6230038519621ce2efadba4844c4cf5e382ad1aef21cce84f90d2a42b47ad890",
+        "p116_report": "10e546200f5ee2ed81520ae785a6d166eb762ba923e78e6b036a6ae1fdc66f15",
+        "p116_result": "388905c838ca15ce434b721cfeb2fb5aed39fdd5496a78d5ceb91bf6169a07fa"
+      },
+      "source_paths": [
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/multiplier_payload_completeness_report.json",
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/RESULT.md",
+        "problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/multiplier_fermat_source_policy_join_report.json",
+        "problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/RESULT.md",
+        "problem_69_multiplier_same_parity_minimum_offset_gate/workstreams/P069-W01-same-parity-minimum-offset-gate/same_parity_minimum_offset_gate.lean",
+        "problem_87_multiplier_certificate_offset_normal_form_gate/workstreams/P087-W01-certificate-offset-normal-form-gate/certificate_offset_normal_form_report.json"
+      ],
+      "source_permission_flag": false
+    },
+    {
+      "endpoint_evidence_flag": false,
+      "endpoint_source_label": "supplied_gap_window",
+      "explanation": "The retained artifact records scan-cap exhaustion and lacks a row-level exact endpoint payload.",
+      "final_permission_verdict": "missing_payload_field",
+      "inherited_drift_flags": {
+        "p105_zero_expected_outcome_drift": true,
+        "p116_fail_closed_guard_violation_count": 0,
+        "p116_row_level_join_available": false,
+        "p116_row_level_join_note": "row_level_join_not_available"
+      },
+      "multiplier_payload_class": "non_normal_form_scan_cap_exhausted_minimum_offset_recorded",
+      "p105_retained_example_count": 3,
+      "p105_row_count": 119,
+      "p116_joined_verdict": "supplied_window_endpoint",
+      "p116_source_policy_row_id": "p116_matrix_row_19",
+      "payload_completeness_flag": false,
+      "permission_row_id": "p148_permission_row_19",
+      "reason_codes": [
+        "row_level_join_not_available",
+        "supplied_window",
+        "scan_cap_exhausted",
+        "missing_exact_payload_field"
+      ],
+      "row_level_join_available": false,
+      "source_digests": {
+        "p069_same_parity_lean": "9965d379b8a7d0bab2d03cbcef8c556ea63adc3a83c08a206fc65b54c53ca470",
+        "p087_offset_normal_form_report": "9980c607cfd600998498c29c8d5de8b87401c1e9bd582989efb174762ee9e47d",
+        "p105_report": "7f8540767cf8a66675127e9ad8194f520e92834407797ad06bfbc23db45b7530",
+        "p105_result": "6230038519621ce2efadba4844c4cf5e382ad1aef21cce84f90d2a42b47ad890",
+        "p116_report": "10e546200f5ee2ed81520ae785a6d166eb762ba923e78e6b036a6ae1fdc66f15",
+        "p116_result": "388905c838ca15ce434b721cfeb2fb5aed39fdd5496a78d5ceb91bf6169a07fa"
+      },
+      "source_paths": [
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/multiplier_payload_completeness_report.json",
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/RESULT.md",
+        "problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/multiplier_fermat_source_policy_join_report.json",
+        "problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/RESULT.md",
+        "problem_69_multiplier_same_parity_minimum_offset_gate/workstreams/P069-W01-same-parity-minimum-offset-gate/same_parity_minimum_offset_gate.lean",
+        "problem_87_multiplier_certificate_offset_normal_form_gate/workstreams/P087-W01-certificate-offset-normal-form-gate/certificate_offset_normal_form_report.json"
+      ],
+      "source_permission_flag": false
+    }
+  ],
+  "predecessor_validation": {
+    "p105": {
+      "expected_outcome_drift_counts": {
+        "p087_aggregate_count_checks": 0,
+        "p087_replay_mismatch_fields": 0,
+        "p091_control_expected_outcome_checks": 0,
+        "p105_per_row_payload_checks": 0,
+        "transfer_only_labeled_exact_violations": 0
+      },
+      "retained_example_counts": {
+        "accept_offset_fixture_from_p034_p069": 51,
+        "accept_transfer_only_non_fermat": 10,
+        "non_normal_form_scan_cap_exhausted_minimum_offset_recorded": 3,
+        "reject_no_same_parity_no_square_kN_2_mod_4": 3,
+        "reject_source_or_transfer_gate": 7
+      },
+      "row_counts": {
+        "p033_emitted_rows_checked": 5,
+        "p033_fixture_rows_checked": 12,
+        "p034_p069_joined_rows_aggregate_checked": 240,
+        "p091_control_rows_checked": 10,
+        "selected_square_found_rows_checked": 51
+      },
+      "transfer_only_exact_label_guard": {
+        "violation_count": 0,
+        "violations": []
+      },
+      "verdict_row_counts": {
+        "accept_offset_fixture_from_p034_p069": 51,
+        "accept_transfer_only_non_fermat": 5,
+        "non_normal_form_scan_cap_exhausted_minimum_offset_recorded": 119,
+        "reject_no_same_parity_no_square_kN_2_mod_4": 70,
+        "reject_source_or_transfer_gate": 7
+      }
+    },
+    "p116": {
+      "fail_closed_guard": {
+        "checked_rules": [
+          "transfer-only multiplier classes are not public strict reductions",
+          "supplied-window endpoint classes are not public strict reductions",
+          "factor-seeded endpoint classes are not public strict reductions"
+        ],
+        "violation_count": 0,
+        "violations": []
+      },
+      "row_level_join_available": false,
+      "source_class_join_rows": 20
+    }
+  },
+  "problem_id": "problem_148",
+  "schema": "p148_multiplier_payload_source_permission_report_v1",
+  "status": "passed",
+  "work_order_id": "P148-W01-multiplier-payload-source-permission-linter"
+}

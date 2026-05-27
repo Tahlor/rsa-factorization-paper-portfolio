@@ -1,0 +1,67 @@
+claims:
+  - id: P252-W01-independent-cfrac-deletion-verifier
+    status: verified
+    evidence_kind: mixed_evidence
+    statement: >-
+      Over the named local P214 endpoint-boundary and P240 retention-deletion
+      CFRAC artifacts, an independent pure-Python P252 verifier that does not
+      import or execute P240's Python checker reproduces the 47-row deletion
+      replay: all 47 P240 deletion rows map to P214 source rows, recompute to
+      `unsupported_cfrac_endpoint`, and produce zero public CFRAC claim-support
+      promotions, zero count drift, zero JSON/CSV mismatches, zero unknown
+      labels or verdicts, and zero manifest inconsistencies. The verifier also
+      confirms the named P240 Lean guard file checks locally and that all 18
+      theorem names reported by P240 are present without proof-placeholder hits.
+    supported_by:
+      - problem_252_cfrac_retention_deletion_independent_verifier/workstreams/P252-W01-independent-cfrac-deletion-verifier/p252_independent_cfrac_deletion_report.json
+      - problem_252_cfrac_retention_deletion_independent_verifier/workstreams/P252-W01-independent-cfrac-deletion-verifier/p252_reconciliation_table.csv
+      - problem_252_cfrac_retention_deletion_independent_verifier/workstreams/P252-W01-independent-cfrac-deletion-verifier/p252_p240_lean_status_summary.json
+      - problem_252_cfrac_retention_deletion_independent_verifier/workstreams/P252-W01-independent-cfrac-deletion-verifier/RESULT.md
+      - problem_252_cfrac_retention_deletion_independent_verifier/artifacts/manifest.json
+      - problem_214_cfrac_certificate_retention_endpoint_boundary/workstreams/P214-W01-cfrac-endpoint-retention-boundary-table/p214_cfrac_endpoint_boundary_report.json
+      - problem_214_cfrac_certificate_retention_endpoint_boundary/workstreams/P214-W01-cfrac-endpoint-retention-boundary-table/p214_cfrac_endpoint_boundary_table.csv
+      - problem_240_cfrac_retention_deletion_lean_guard/workstreams/P240-W01-cfrac-retention-deletion-lean-guard/p240_cfrac_retention_deletion_guard_report.json
+      - problem_240_cfrac_retention_deletion_lean_guard/workstreams/P240-W01-cfrac-retention-deletion-lean-guard/p240_cfrac_retention_deletion_guard_table.csv
+      - problem_240_cfrac_retention_deletion_lean_guard/workstreams/P240-W01-cfrac-retention-deletion-lean-guard/p240_cfrac_retention_deletion_guard.lean
+    verification:
+      commands:
+        - python3 problem_252_cfrac_retention_deletion_independent_verifier/workstreams/P252-W01-independent-cfrac-deletion-verifier/p252_independent_cfrac_deletion_verifier.py --self-test
+        - python3 problem_252_cfrac_retention_deletion_independent_verifier/workstreams/P252-W01-independent-cfrac-deletion-verifier/p252_independent_cfrac_deletion_verifier.py --self-test --update-manifest
+        - python3 -m json.tool problem_252_cfrac_retention_deletion_independent_verifier/workstreams/P252-W01-independent-cfrac-deletion-verifier/p252_independent_cfrac_deletion_report.json >/dev/null
+        - python3 -m json.tool problem_252_cfrac_retention_deletion_independent_verifier/artifacts/manifest.json >/dev/null
+        - lean problem_240_cfrac_retention_deletion_lean_guard/workstreams/P240-W01-cfrac-retention-deletion-lean-guard/p240_cfrac_retention_deletion_guard.lean
+        - rg -n "s[o]rry|adm[i]t|ax[i]om|const[a]nt|uns[a]fe" problem_240_cfrac_retention_deletion_lean_guard/workstreams/P240-W01-cfrac-retention-deletion-lean-guard/p240_cfrac_retention_deletion_guard.lean
+      lean_theorems_checked_from_p240_report:
+        - complete_retained_endpoint_supported
+        - publicClaim_requires_retained_source_evidence
+        - publicClaim_requires_retained_certificate
+        - publicClaim_requires_endpoint_payload
+        - recurrenceDeleted_denied
+        - certificateDeleted_denied
+        - unsupportedPublicCfracClaim_denied
+        - missingEndpointPayload_denied
+        - missingRetainedCertificate_denied
+        - malformedOrDriftOrUnknown_denied
+        - positiveConstructorAbsenceWithoutEndpointPayload_denied
+        - recurrenceDeletedExample_denied
+        - certificateDeletedExample_denied
+        - unsupportedPublicClaimExample_denied
+        - missingEndpointPayloadExample_denied
+        - missingRetainedCertificateExample_denied
+        - malformedOrDriftExample_denied
+        - positiveConstructorAbsenceWithoutEndpointPayloadExample_denied
+    replay_evidence: >-
+      The P252 report records 117 P214 boundary rows with 43 P108 rows, 74 P185
+      rows, final verdict counts of 114 `unsupported_cfrac_endpoint` and 3
+      `unjoined_fail_closed`, and zero accepted endpoint rows. It records 47
+      P240 deletion rows with 43 `recurrence_deleted` rows and 4
+      `certificate_deleted` rows. The recomputed P252 counts are 47
+      `unsupported_cfrac_endpoint`, 43 recurrence-deleted denials, 4
+      certificate-deleted denials, and zero public-claim-supported rows.
+    limitations: >-
+      Finite local artifact replay only. This claim does not assert continued-
+      fraction search, relation generation, dependency solving, factor
+      recovery, practical RSA breakage, asymptotic speed-up,
+      Coppersmith/lattice/GNFS progress, GPU or remote compute relevance, paid
+      API use, private credentials, bounties, leaderboards, or routine
+      parameter tuning.

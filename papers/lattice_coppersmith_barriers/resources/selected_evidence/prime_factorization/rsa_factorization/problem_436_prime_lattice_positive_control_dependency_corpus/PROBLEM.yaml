@@ -1,0 +1,95 @@
+problem:
+  id: problem_436
+  title: "Prime-Lattice Positive-Control Dependency Corpus"
+  slug: prime_lattice_positive_control_dependency_corpus
+  created_at: 2026-05-24T07:01:57Z
+  source_candidate: "candidate_prime_lattice_positive_control_dependency_corpus_20260524T065403Z"
+  contribution_route: "novel_factorization_route"
+  source_type: "self_originated"
+  summary: |-
+    Build a tiny CPU-local positive-control corpus for prime-lattice relation-dependency claims: explicit smooth relation streams, dependency vectors, and gcd certificates on toy semiprimes, paired with fail-closed rows that omit each required payload field.
+  domain: "formal_methods"
+  field: "formal_methods"
+  progress_mode: "empirical_demo"
+  success_metric: |-
+    Emit at least 24 toy semiprime positive-control rows, at least 6 payload-deletion families, nontrivial_gcd_certificates=positive_control_rows, deleted_payload_factor_promotions=0, relation_stream_missing_acceptances=0, dependency_vector_missing_acceptances=0, parity_payload_missing_acceptances=0, invented_row_identity_count=0, and unsupported_factor_claims=0.
+  baseline: |-
+    P036 rank-threshold replay, P098 endpoint payload gate, P198/P248/P281/P375 Lean guards, P268 independent verifier, P387 held-out replay, P402 forbidden-label mutation suite, P417 mutation fail-closed Lean surface, and completed P434 replay Lean surface.
+  selection_score: "9"
+  selection_rationale: |-
+    Rank 2 because it follows completed P434 without duplicating its held-out replay surface. The new artifact delta is a positive-control corpus with actual toy gcd certificates, not another denial theorem index.
+  first_artifact: |-
+    A JSON/CSV corpus containing valid toy relation streams, dependency vectors, derived square congruences, gcd factors, and one-field deletion controls for each required payload component.
+  claim_boundary: |-
+    Small positive-control relation-dependency corpus only. No claim about generating relations for real RSA, smoothness yield, asymptotic speed-up, lattice/CVP breakthrough, public-N factor recovery beyond the named toy rows, GNFS tuning, GPU/remote work, paid API, private credential, bounty, or leaderboard work.
+  stop_condition: |-
+    Stop if relation generation grows beyond tiny fixed fixtures, if P434 or another node already emits the same positive-control corpus, if any deletion control is accepted as factor evidence, or after the corpus and deletion metrics are recorded once.
+  paper_potential: |-
+    Section potential: a positive-control companion for prime-lattice dependency barriers. It would show, in a small concrete setting, what complete relation evidence looks like and why rows missing the replay payload cannot be interpreted as RSA factor evidence.
+  next_thread_to_tug: |-
+    Generate the smallest relation-stream fixtures and deletion controls, then verify every valid row factors only through the explicit dependency payload.
+  right_problem_rationale: |-
+    Fits the frontier as a constructive companion to relation-dependency barriers: it remains RSA-semiprime focused, CPU-local, and produces checkable toy gcd certificates plus deletion controls without attempting practical relation generation.
+  deprecation_check: |-
+    Deprecate if an existing node already stores complete toy relation streams plus dependency vectors and deletion controls, or if the work requires practical relation generation.
+  source_motivation: |-
+    The graph shows prime_lattice_relation_dependency has no dashboard-active node, while P434 has completed the P387 public-discovery held-out replay Lean surface. Prior artifacts strongly specify what must fail closed, but they do not provide a fresh minimal positive-control corpus where all dependency payload fields are present and a nontrivial gcd certificate is produced on toy RSA semiprimes.
+  data_and_compute_plan: |-
+    CPU-local fixture generator using trial division on toy N, exact integer dependency checks, and direct gcd verification; optional Lean skeleton for the certificate shape.
+  graph_family: |-
+    prime_lattice_relation_dependency
+  predecessor_spine: |-
+    P036, P098, P198, P248, P268, P281, P375, P387, P402, P417, P434
+  graph_duplicate_check: |-
+    Manager check at 2026-05-24T07:03:28Z against the generated 2026-05-24T07:02:37Z graph: P436 is the only dashboard-active prime_lattice_relation_dependency node, and the duplicate-risk report does not flag P436. The predecessor spine is crowded with denial/replay/Lean-boundary surfaces, especially P110/P113/P375/P387/P434, so this route remains active only for a new positive-control corpus with complete toy relation streams, dependency vectors, parity/factorization payloads, square-congruence checks, gcd certificates, and matched one-field deletion controls. It must not restate P434/P375/P387 public-discovery replay, P402/P417 mutation denial, or P110's missing-stream join table.
+  graph_new_artifact_delta: |-
+    New artifact is a positive-control toy relation-dependency corpus with nontrivial gcd certificates and deletion controls; the predecessor spine records boundary/replay surfaces but not this corpus.
+  source_paths_or_urls:
+    - problem_36_relation_matrix_rank_threshold_gate/workstreams/P036-W01-relation-rank-threshold-replay/relation_rank_threshold_report.json
+    - problem_98_dependency_endpoint_nontriviality_payload_gate/workstreams/P098-W01-endpoint-payload-gate/endpoint_payload_gate_report.json
+    - problem_198_dependency_public_discovery_payload_lean_bridge/workstreams/P198-W01-public-discovery-payload-lean-bridge/public_discovery_payload_bridge.lean
+    - problem_248_relation_dependency_replay_payload_lean_guard/workstreams/P248-W01-relation-dependency-replay-payload-lean-guard/replay_payload_guard.lean
+    - problem_268_relation_dependency_payload_guard_independent_verifier/workstreams/P268-W01-independent-replay-payload-guard-verifier/p268_independent_replay_payload_guard_report.json
+    - problem_281_relation_dependency_payload_deletion_minimality_bridge/workstreams/P281-W01-relation-payload-deletion-minimality-bridge/P281RelationPayloadDeletionMinimality.lean
+    - problem_375_relation_dependency_public_discovery_payload_boundary_lean_surface/workstreams/P375-W01-public-discovery-retained-payload-boundary/P375PublicDiscoveryRetainedPayloadBoundary.lean
+    - problem_387_relation_dependency_public_discovery_held_out_replay/workstreams/P387-W01-held-out-public-discovery-replay/p387_held_out_public_discovery_replay_report.json
+    - problem_402_prime_lattice_forbidden_label_mutation_fail_closed_suite/workstreams/P402-W01-forbidden-label-mutation-fail-closed-suite/p402_forbidden_label_mutation_report.json
+    - problem_417_prime_lattice_mutation_fail_closed_lean_surface/workstreams/P417-W01-mutation-fail-closed-lean-surface/P417PrimeLatticeMutationFailClosed.lean
+    - problem_434_relation_dependency_public_discovery_replay_lean_surface/workstreams/P434-W01-p387-held-out-replay-lean-surface/p434_p387_held_out_replay_lean_surface_report.json
+    - problem_434_relation_dependency_public_discovery_replay_lean_surface/workstreams/P434-W01-p387-held-out-replay-lean-surface/P434P387HeldOutReplayLeanSurface.lean
+  publication_triage:
+    schema_version: publication_triage_v1
+    source: manager_review_20260524T071426Z
+    abstract: |-
+      P436 is closed as goal achieved after producing a narrow CPU-local positive-control companion to the prime-lattice relation-dependency barrier line. W01 generated 24 toy RSA-style semiprime relation-dependency rows with complete relation streams, dependency vectors, parity/factorization payloads, square-congruence checks, and nontrivial gcd certificates, plus 144 matched one-field deletion controls across six required payload families. The verifier accepted all complete toy rows and rejected every deletion control, so missing-payload rows do not promote to factor evidence. No factorization method for real RSA is claimed.
+    what_happened: "W01 completed the nonduplicate toy positive-control dependency corpus and met the declared counters: 24 verified positive-control rows, 24 nontrivial gcd certificates, six deletion families, 144 fail-closed deletion controls, and all unsupported-promotion counters equal to zero."
+    why_it_matters: |-
+      Section potential: a positive-control companion for prime-lattice dependency barriers. It would show, in a small concrete setting, what complete relation evidence looks like and why rows missing the replay payload cannot be interpreted as RSA factor evidence.
+    stopped_because: "The stated route delta was one checked positive-control corpus plus deletion metrics; W01 recorded that artifact once, and the refreshed graph/duplicate-risk check found no nonduplicate solver successor beyond paper assembly."
+    stop_category: goal_achieved
+    stop_label: "Closed after checked positive-control corpus"
+    recommendation: section_in_publication
+    recommendation_label: "Use as a section-level positive-control companion"
+    meta_review_score_100: 74
+    novelty_usefulness_score_100: 88
+    progress_score_100: 100
+    confidence_score_100: 84
+    evidence_kind: empirical_evaluation
+    evidence_label: "Checked CPU-local corpus and fail-closed deletion controls"
+    started_at: "2026-05-24T07:01:57Z"
+    stopped_at: "2026-05-24T07:14:26Z"
+    active_work_order: ""
+    graph_checked_at: "2026-05-24T07:13:50Z"
+    evidence_paths:
+      - problem_436_prime_lattice_positive_control_dependency_corpus/manager_reviews/20260524T071426Z_closure_review.md
+      - problem_436_prime_lattice_positive_control_dependency_corpus/work_orders/P436-W01-positive-control-dependency-corpus.yaml
+      - problem_436_prime_lattice_positive_control_dependency_corpus/workstreams/P436-W01-positive-control-dependency-corpus/p436_positive_control_dependency_report.json
+      - problem_436_prime_lattice_positive_control_dependency_corpus/workstreams/P436-W01-positive-control-dependency-corpus/p436_positive_control_corpus.csv
+      - problem_436_prime_lattice_positive_control_dependency_corpus/workstreams/P436-W01-positive-control-dependency-corpus/p436_deletion_controls.csv
+      - problem_436_prime_lattice_positive_control_dependency_corpus/artifacts/manifest.json
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  active_work_order: ""
+  last_manager_reviewed_at: "2026-05-24T07:14:26Z"

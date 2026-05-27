@@ -1,0 +1,53 @@
+problem:
+  id: problem_75
+  title: "Modular Sqrt CRT Branch-Product Gate"
+  slug: modular_sqrt_crt_branch_product_gate
+  created_at: 2026-05-22T10:47:42Z
+  source_candidate: "candidate_modular_sqrt_crt_branch_product_gate_20260522T093912Z"
+  contribution_route: "unpublished_formalization"
+  source_type: "self_originated"
+  summary: |-
+    Formalize how public modular-square-root ambiguity behaves when coprime moduli are composed.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "lean_proof"
+  success_metric: |-
+    Lean checks one CRT-composed nonunique witness theorem or records the exact missing CRT lemma, and CPU replay reports zero mismatch on selected coprime-modulus fixture rows.
+  baseline: |-
+    P016 lift-tree ambiguity certificate and P062 finite public-predicate Lean gate.
+  selection_score: "10"
+  selection_rationale: |-
+    Novelty: checks ambiguity under CRT composition instead of another single-modulus lift row. Importance: modular-square-root lift claims often stack moduli without preserving branch multiplicity. Tractability: the first artifact needs only small coprime moduli and existing witness residues.
+  first_artifact: |-
+    Select two coprime final-modulus fixture rows, define a CRT-composed public predicate, and prove or block a Lean nonunique-branch witness theorem with CPU replay of the selected rows.
+  claim_boundary: |-
+    Claims are limited to public modular square-root compatibility predicates over named finite moduli. No factor recovery, hidden leakage, Coppersmith applicability, GNFS relevance, asymptotic speedup, or practical RSA break is claimed.
+  stop_condition: |-
+    Stop if existing rows lack coprime modulus pairs, if CRT composition requires assumptions outside the public predicate, or if the theorem reduces to P062's already checked single-modulus rows.
+  paper_potential: |-
+    Publishable as a narrow RSA semiprime factorization-barrier note if the first artifact turns the sourced ambiguity or certificate boundary into reproducible CPU evidence or a Lean-checkable statement.
+  next_thread_to_tug: |-
+    Select two coprime final-modulus fixture rows, define a CRT-composed public predicate, and prove or block a Lean nonunique-branch witness theorem with CPU replay of the selected rows.
+  right_problem_rationale: |-
+    Fits the frontier as a precise factorization-barrier candidate adjacent to modular-square-root lift mechanisms.
+  deprecation_check: |-
+    Stop if existing rows lack coprime modulus pairs, if CRT composition requires assumptions outside the public predicate, or if the theorem reduces to P062's already checked single-modulus rows.
+  source_motivation: |-
+    P016 and P062 show finite public-predicate nonuniqueness for individual final moduli. Future lift proposals may combine coprime moduli, so the CRT composition boundary should be explicit before any factorization handoff.
+  data_and_compute_plan: |-
+    Lean CRT skeleton plus CPU row replay; no new modulus search, remote compute, GPU work, paid APIs, private credentials, or GNFS/lattice tuning.
+  source_paths_or_urls:
+    - problem_16_modular_square_root_lift_gate/workstreams/P016-W02-final-row-ambiguity-certificate/final_row_ambiguity_certificate.json
+    - problem_16_modular_square_root_lift_gate/workstreams/P016-W02-final-row-ambiguity-certificate/FINITE_AMBIGUITY_THEOREM_TARGET.md
+    - problem_62_modular_sqrt_lift_ambiguity_lean_gate/STATUS.md
+    - problem_62_modular_sqrt_lift_ambiguity_lean_gate/workstreams/P062-W01-final-row-ambiguity-lean-gate/final_row_public_predicate_witnesses.lean
+    - problem_62_modular_sqrt_lift_ambiguity_lean_gate/workstreams/P062-W01-final-row-ambiguity-lean-gate/replay_summary.json
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: "2026-05-22T11:17:39Z"
+  closed_by: "problem_75_manager"
+  close_reason: "success metric met; CRT finite gate plus product-predicate lemma complete"
+  close_decision_basis: |-
+    P075-W01 met the original success metric by replaying the selected P016/P062 same-N coprime rows with zero mismatches and Lean-checking a finite nonunique public-predicate theorem for product modulus 62208. P075-W02 then Lean-checked the reusable integer-congruence CRT product-predicate lemma, the component-to-product distinctness lemma, and the named W01 instantiation. Manager verification on 2026-05-22T11:17:39Z re-ran the W01 replay, both Lean checks, placeholder-token scans, JSON validation, and manifest SHA256 verification successfully. No narrow successor remains inside the P075 claim boundary without restating the same public-predicate composition gate or widening into unsupported factor recovery, hidden leakage, asymptotic speedup, Coppersmith/lattice/GNFS relevance, GPU, remote-compute, paid-API, private-credential, or practical RSA-break scope.

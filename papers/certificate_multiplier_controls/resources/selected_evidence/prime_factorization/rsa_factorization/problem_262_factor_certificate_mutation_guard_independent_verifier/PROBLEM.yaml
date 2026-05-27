@@ -1,0 +1,91 @@
+problem:
+  id: problem_262
+  title: "Factor Certificate Mutation Guard Independent Verifier"
+  slug: factor_certificate_mutation_guard_independent_verifier
+  created_at: 2026-05-23T09:12:45Z
+  source_candidate: "candidate_factor_certificate_mutation_guard_independent_verifier_20260523T085626Z"
+  contribution_route: "barrier_result"
+  source_type: "self_originated"
+  summary: |-
+    Independently verify the factor-certificate mutation Lean guard and source-union labels.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "empirical_demo"
+  success_metric: |-
+    Reconcile all 42 P216 mutation rows to P232 and P246 with zero missing rows, zero theorem-name mismatches for reported Lean guard names, zero schema-invalid promotions, zero private-seeded-only promotions, zero endpoint-payload-missing public promotions, and zero unsupported-public-claim promotions.
+  baseline: |-
+    P216 factor-certificate mutation suite, P232 factor-certificate Lean guard, and P246 source-union audit.
+  selection_score: "8"
+  selection_rationale: |-
+    P232 and P246 together define the factor-certificate boundary, but an import-independent verifier would make the finite claim more robust for publication triage.
+  first_artifact: |-
+    Emit an independent verifier that re-parses P216 mutation rows, checks P232 Lean theorem names and report counters, and reconciles P246 source-union labels.
+  claim_boundary: |-
+    Finite retained factor-certificate mutation, public/private control, endpoint-payload, schema-invalid, unsupported public claim, source-union, and verifier rows only; no factor discovery, certificate generation, relation generation, Coppersmith/lattice/GNFS work, GPU or remote compute, paid API, private credential, bounty, leaderboard, or practical RSA break.
+  stop_condition: |-
+    Stop if P216/P232/P246 lack stable row identifiers, if an independent verifier already exists, or if progress requires new factor certificates or private seeds.
+  paper_potential: |-
+    Appendix potential: independent verifier for factor-certificate mutation guards. A non-specialist abstract can say private-seeded controls and deleted endpoint payloads are not public factor evidence, and a second checker confirms that every tested certificate mutation obeys that rule.
+  next_thread_to_tug: |-
+    Closed after W01. No new solver work order is open because the independent verifier met the finite success metric; remaining useful work is manuscript packaging.
+  right_problem_rationale: |-
+    Fits exact-certificate barrier work with a small CPU-local verification artifact.
+  deprecation_check: |-
+    Deprecate before promotion if P246 already independently verifies P232 guard outputs against P216 mutation rows without importing P232 code.
+  source_motivation: |-
+    P216 generated public/private certificate controls, P232 formalized them in Lean, and P246 joined the source-union evidence. Independent verification tests the complete certificate-control path.
+  data_and_compute_plan: |-
+    CPU-local independent verifier over saved JSON/CSV/Lean artifacts; no certificate generation, factor search, GPUs, paid APIs, private credentials, bounties, leaderboards, remote accelerators, or GNFS tuning.
+  source_paths_or_urls:
+    - problem_216_factor_certificate_public_private_control_mutation_suite/workstreams/P216-W01-factor-certificate-control-mutation-suite/mutation_suite_report.json
+    - problem_216_factor_certificate_public_private_control_mutation_suite/workstreams/P216-W01-factor-certificate-control-mutation-suite/mutation_table.csv
+    - problem_232_factor_certificate_mutation_lean_guard/workstreams/P232-W01-factor-certificate-mutation-lean-guard/FactorCertificateMutationGuard.lean
+    - problem_232_factor_certificate_mutation_lean_guard/workstreams/P232-W01-factor-certificate-mutation-lean-guard/mutation_guard_report.json
+    - problem_232_factor_certificate_mutation_lean_guard/workstreams/P232-W01-factor-certificate-mutation-lean-guard/mutation_verdict_table.csv
+    - problem_246_factor_certificate_mutation_source_union_audit/workstreams/P246-W01-factor-certificate-source-union-audit/p246_factor_certificate_source_union_audit_report.json
+    - problem_246_factor_certificate_mutation_source_union_audit/workstreams/P246-W01-factor-certificate-source-union-audit/p246_factor_certificate_source_union_audit_table.csv
+  publication_triage:
+    schema_version: publication_triage_v1
+    source: manager_closure_20260523T194401Z
+    abstract: |-
+      Problem 262 closed after producing a CPU-local, import-independent verifier for the finite factor-certificate mutation guard chain. The verifier parses the named P216 mutation rows, P232 guard report/table/Lean file, and P246 source-union report/table directly, without importing predecessor worker code. It reconciles all 42 mutation rows with zero mismatch rows, confirms the expected verdict, row-label, row-permission, and guard-zero counts, matches the P232 JSON theorem names to the Lean declarations, finds zero forbidden Lean proof-placeholder tokens, and records local Lean return code 0. This is appendix-grade verifier evidence for the factor-certificate permission boundary, not factor discovery or a practical RSA break.
+    what_happened: "P262-W01 completed the deterministic independent verifier, JSON report, 42-row reconciliation CSV, manifest entry, RESULT note, and checked finite claim P262-C01; manager reran the core checks and closed the route as success-metric complete."
+    why_it_matters: |-
+      This can become appendix evidence for the certificate-boundary story: every retained public factor-certificate claim must carry public endpoint payload evidence, while private-seeded controls and malformed or unsupported mutations remain denied.
+    stopped_because: |-
+      The declared finite success metric is met: all 42 P216 mutation rows reconcile to P232 and P246 with zero missing or mismatch rows, all reported guard counters remain zero, schema-invalid/private-seeded-only/endpoint-payload-missing/unsupported-public-claim rows do not promote, P232 theorem names match the Lean declarations, and Lean checks locally. No P262-W02 is opened because the remaining useful work is paper integration rather than a distinct RSA-factorization solver task.
+    stop_category: goal_achieved
+    stop_label: "independent factor-certificate mutation verifier complete"
+    recommendation: appendix_or_footnote
+    recommendation_label: "Use as appendix/footnote factor-certificate mutation verifier"
+    meta_review_score_100: 72
+    novelty_usefulness_score_100: 76
+    progress_score_100: 100
+    confidence_score_100: 88
+    evidence_kind: mixed_evidence
+    evidence_label: "CPU-local independent replay plus P232 Lean-surface check"
+    started_at: "2026-05-23T09:12:45Z"
+    stopped_at: "2026-05-23T19:44:01Z"
+    evidence_paths:
+      - problem_262_factor_certificate_mutation_guard_independent_verifier/workstreams/P262-W01-factor-certificate-mutation-guard-independent-verifier/p262_factor_certificate_mutation_guard_independent_verifier.py
+      - problem_262_factor_certificate_mutation_guard_independent_verifier/workstreams/P262-W01-factor-certificate-mutation-guard-independent-verifier/p262_factor_certificate_mutation_guard_independent_verifier_report.json
+      - problem_262_factor_certificate_mutation_guard_independent_verifier/workstreams/P262-W01-factor-certificate-mutation-guard-independent-verifier/p262_factor_certificate_mutation_guard_independent_verifier_table.csv
+      - problem_262_factor_certificate_mutation_guard_independent_verifier/workstreams/P262-W01-factor-certificate-mutation-guard-independent-verifier/RESULT.md
+      - problem_262_factor_certificate_mutation_guard_independent_verifier/artifacts/manifest.json
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: "2026-05-23T19:44:01Z"
+  closed_by: "problem_262_manager"
+  close_reason: "success metric met; independent factor-certificate mutation guard verifier recorded"
+  close_decision_basis: |-
+    P262-W01 met the finite independent-verifier metric. The rerunnable verifier
+    reconciles all 42 P216 mutation rows exactly once to P232 verdicts and P246
+    row labels/permissions, with zero mismatch rows, expected verdict counts,
+    expected P246 label and permission counts, zero public-promotion guard
+    failures, P232 theorem names matching the Lean file, zero forbidden Lean
+    proof-placeholder token hits, and local Lean return code 0. The route is
+    complete as finite appendix evidence; no further solver work order is
+    opened because remaining useful work is manuscript integration rather than
+    new RSA-factorization evidence.

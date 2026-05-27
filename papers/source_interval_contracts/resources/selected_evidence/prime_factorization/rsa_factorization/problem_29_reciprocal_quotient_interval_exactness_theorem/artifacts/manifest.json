@@ -1,0 +1,120 @@
+{
+  "artifacts": [
+    {
+      "path": "problem_29_reciprocal_quotient_interval_exactness_theorem/workstreams/P029-W01-reciprocal-floor-interval-exactness/reciprocal_floor_interval_exactness.lean",
+      "kind": "lean_certificate",
+      "sha256": "311d6fd375a03d19cb874caf8b4f37f70f99104114d117773593c7a5c3820a34",
+      "command": "lean problem_29_reciprocal_quotient_interval_exactness_theorem/workstreams/P029-W01-reciprocal-floor-interval-exactness/reciprocal_floor_interval_exactness.lean",
+      "parameters": {
+        "imports": "Std",
+        "lean_version": "4.29.1",
+        "theorems": [
+          "P029.reciprocal_floor_interval_exact",
+          "P029.reciprocal_floor_zero_lower_range_exact"
+        ]
+      },
+      "description": "Standalone Lean certificate for reciprocal floor endpoint exactness and the y_min = 0 range-bounded side case."
+    },
+    {
+      "path": "problem_29_reciprocal_quotient_interval_exactness_theorem/workstreams/P029-W01-reciprocal-floor-interval-exactness/replay_reciprocal_floor_p019.py",
+      "kind": "cpu_replay_script",
+      "sha256": "00f5a4098a60ea5ac8b6c52ef0253e53b780e4badaa1f3b0a9daf83072acc03f",
+      "command": "python3 problem_29_reciprocal_quotient_interval_exactness_theorem/workstreams/P029-W01-reciprocal-floor-interval-exactness/replay_reciprocal_floor_p019.py --write-json",
+      "parameters": {
+        "source_catalogue": "problem_19_reciprocal_quotient_leakage_barrier/workstreams/P019-W01-reciprocal-quotient-leakage-catalogue/reciprocal_quotient_catalogue.json",
+        "source_catalogue_sha256": "68e0cc063d1cc5c01b73735b941f74e3416d55c72caf28f9a47b7551795043f1",
+        "leak_model": "reciprocal_floor_2T_over_p"
+      },
+      "description": "Pure-Python exact arithmetic replay of the P019 reciprocal floor over p endpoint rows."
+    },
+    {
+      "path": "problem_29_reciprocal_quotient_interval_exactness_theorem/workstreams/P029-W01-reciprocal-floor-interval-exactness/reciprocal_floor_p019_replay.json",
+      "kind": "cpu_replay_output",
+      "sha256": "285b128b5b8a5c05e6b9ddcc00e630625a9c0b6d4c3fc9d1b50098a1b4c70855",
+      "command": "python3 -m json.tool problem_29_reciprocal_quotient_interval_exactness_theorem/workstreams/P029-W01-reciprocal-floor-interval-exactness/reciprocal_floor_p019_replay.json >/dev/null",
+      "parameters": {
+        "row_count": 396,
+        "exact_leak_rows": 66,
+        "high_bits_truncated_rows": 330,
+        "zero_lower_rows": 66,
+        "mismatch_count": 0,
+        "checked_fields": [
+          "intervals",
+          "total_interval_width",
+          "contains_expected_factor"
+        ]
+      },
+      "description": "Compact replay summary for all P019 reciprocal_floor_2T_over_p rows."
+    },
+    {
+      "path": "problem_29_reciprocal_quotient_interval_exactness_theorem/workstreams/P029-W01-reciprocal-floor-interval-exactness/RESULT.md",
+      "kind": "structured_worker_result",
+      "sha256": "46d161e3a7c947523db7bdc77effbbcb71ac3bbcd9d539dc9c67929f4d0fcd98",
+      "command": "sed -n '1,220p' problem_29_reciprocal_quotient_interval_exactness_theorem/workstreams/P029-W01-reciprocal-floor-interval-exactness/RESULT.md",
+      "parameters": {
+        "work_order": "P029-W01-reciprocal-floor-interval-exactness"
+      },
+      "description": "Structured result with commands, pass/fail status, claim boundaries, and paper effect."
+    },
+    {
+      "path": "problem_29_reciprocal_quotient_interval_exactness_theorem/workstreams/P029-W02-quotient-square-interval-exactness/quotient_square_interval_exactness.lean",
+      "kind": "lean_certificate",
+      "sha256": "b1183f79bd8778140da42e9d860d4fdf760a1ade94b60d13b9e302b2eb0e71ae",
+      "command": "lean problem_29_reciprocal_quotient_interval_exactness_theorem/workstreams/P029-W02-quotient-square-interval-exactness/quotient_square_interval_exactness.lean",
+      "parameters": {
+        "imports": "Std",
+        "lean_version": "4.29.1",
+        "theorems": [
+          "P029.quotient_square_floor_product_interval_exact",
+          "P029.quotient_square_floor_zero_lower_range_product_exact"
+        ],
+        "blocker": "Local Std environment has no Nat.sqrt constant, so the checked theorem stops at p * p endpoint bounds."
+      },
+      "description": "Standalone Lean certificate for quotient-square floor product endpoint exactness and the z_min = 0 range-bounded side case."
+    },
+    {
+      "path": "problem_29_reciprocal_quotient_interval_exactness_theorem/workstreams/P029-W02-quotient-square-interval-exactness/replay_quotient_square_p019.py",
+      "kind": "cpu_replay_script",
+      "sha256": "2696ab801ac72e5dd7806487f94c9df87e6662d1eb4d8c9b10dbbdf816f2ecdd",
+      "command": "python3 problem_29_reciprocal_quotient_interval_exactness_theorem/workstreams/P029-W02-quotient-square-interval-exactness/replay_quotient_square_p019.py --write-json",
+      "parameters": {
+        "source_catalogue": "problem_19_reciprocal_quotient_leakage_barrier/workstreams/P019-W01-reciprocal-quotient-leakage-catalogue/reciprocal_quotient_catalogue.json",
+        "source_catalogue_sha256": "68e0cc063d1cc5c01b73735b941f74e3416d55c72caf28f9a47b7551795043f1",
+        "leak_model": "quotient_floor_2U_times_q_over_p"
+      },
+      "description": "Pure-Python exact arithmetic replay of the P019 quotient square endpoint rows."
+    },
+    {
+      "path": "problem_29_reciprocal_quotient_interval_exactness_theorem/workstreams/P029-W02-quotient-square-interval-exactness/quotient_square_p019_replay.json",
+      "kind": "cpu_replay_output",
+      "sha256": "df327d4f0a68479090af1054e9b8adc0c73d19463de762dbbe7b42a7c32448b9",
+      "command": "python3 -m json.tool problem_29_reciprocal_quotient_interval_exactness_theorem/workstreams/P029-W02-quotient-square-interval-exactness/quotient_square_p019_replay.json >/dev/null",
+      "parameters": {
+        "row_count": 396,
+        "exact_leak_rows": 66,
+        "high_bits_truncated_rows": 330,
+        "zero_lower_rows": 66,
+        "mismatch_count": 0,
+        "checked_fields": [
+          "intervals",
+          "total_interval_width",
+          "contains_expected_factor"
+        ]
+      },
+      "description": "Compact replay summary for all P019 quotient_floor_2U_times_q_over_p rows."
+    },
+    {
+      "path": "problem_29_reciprocal_quotient_interval_exactness_theorem/workstreams/P029-W02-quotient-square-interval-exactness/RESULT.md",
+      "kind": "structured_worker_result",
+      "sha256": "d5976dfd3ebf1155aa6288b582e5b3906b1fd89f1f54680486af21b440b3d7e2",
+      "command": "sed -n '1,220p' problem_29_reciprocal_quotient_interval_exactness_theorem/workstreams/P029-W02-quotient-square-interval-exactness/RESULT.md",
+      "parameters": {
+        "work_order": "P029-W02-quotient-square-interval-exactness"
+      },
+      "description": "Structured result with commands, pass/fail status, claim boundaries, paper effect, and the square-root formalization blocker."
+    }
+  ],
+  "created_at": "2026-05-22T04:03:04Z",
+  "updated_at": "2026-05-22T04:16:09Z",
+  "problem": "problem_29"
+}

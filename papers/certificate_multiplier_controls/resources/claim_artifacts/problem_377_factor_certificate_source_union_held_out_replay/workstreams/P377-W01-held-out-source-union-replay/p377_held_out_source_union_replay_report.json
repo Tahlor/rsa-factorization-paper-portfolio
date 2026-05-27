@@ -1,0 +1,386 @@
+{
+  "claim_boundary": "Finite CPU-local held-out replay over named local P343/P328/P314/P360 factor-certificate source-union artifacts only. The artifact verifies row counts, public/private payload permissions, source counters, theorem-label coverage, and held-out P360 summary agreement. It does not assert factor discovery, new certificate generation, hidden-source discovery, relation generation, public-N factor recovery, asymptotic speed-up, Coppersmith/lattice/GNFS progress, GPU or remote compute relevance, paid API use, private credentials, bounties, leaderboards, or practical RSA breakage.",
+  "failures": [],
+  "generated_at": "deterministic_no_runtime_timestamp",
+  "held_out_p360_comparison": {
+    "forbidden_public_promotions": {
+      "computed_ids": [],
+      "from_report": []
+    },
+    "lean_theorem_names": {
+      "expected_finite_source_union_names": [
+        "denied_or_fail_closed_not_public",
+        "named_public_payloads_permitted",
+        "public_payload_permission_only"
+      ],
+      "matches_expected_finite_surface": true,
+      "p360": [
+        "denied_or_fail_closed_not_public",
+        "named_public_payloads_permitted",
+        "public_payload_permission_only"
+      ]
+    },
+    "p314_accepted_denied_counts": {
+      "matches": true,
+      "p360": {
+        "allowed": 3,
+        "denied": 39
+      },
+      "reconstruction": {
+        "allowed": 3,
+        "denied": 39
+      }
+    },
+    "public_payload_ids": {
+      "matches": true,
+      "p360": [
+        "mut_006",
+        "mut_017",
+        "mut_028"
+      ],
+      "reconstruction": [
+        "mut_006",
+        "mut_017",
+        "mut_028"
+      ]
+    },
+    "report_status": {
+      "expected": "passed",
+      "matches": true,
+      "p360": "passed"
+    },
+    "row_class_counts_where_present": {
+      "matches": true,
+      "p360": {
+        "fail_closed_invalid_certificate_mutation": 27,
+        "fail_closed_payload_deleted": 3,
+        "fail_closed_private_control_only": 6,
+        "fail_closed_unsupported_certificate_claim": 3,
+        "public_payload_allowed": 3
+      },
+      "reconstruction": {
+        "fail_closed_invalid_certificate_mutation": 27,
+        "fail_closed_payload_deleted": 3,
+        "fail_closed_private_control_only": 6,
+        "fail_closed_unsupported_certificate_claim": 3,
+        "public_payload_allowed": 3
+      },
+      "unmapped_p360_classes": []
+    },
+    "row_count": {
+      "matches": true,
+      "p360_csv": 42,
+      "reconstruction": 42
+    },
+    "unique_mutation_ids": {
+      "matches": true,
+      "p360_csv": [
+        "mut_001",
+        "mut_002",
+        "mut_003",
+        "mut_004",
+        "mut_005",
+        "mut_006",
+        "mut_007",
+        "mut_008",
+        "mut_009",
+        "mut_010",
+        "mut_011",
+        "mut_012",
+        "mut_013",
+        "mut_014",
+        "mut_015",
+        "mut_016",
+        "mut_017",
+        "mut_018",
+        "mut_019",
+        "mut_020",
+        "mut_021",
+        "mut_022",
+        "mut_023",
+        "mut_024",
+        "mut_025",
+        "mut_026",
+        "mut_027",
+        "mut_028",
+        "mut_029",
+        "mut_030",
+        "mut_031",
+        "mut_032",
+        "mut_033",
+        "mut_034",
+        "mut_035",
+        "mut_036",
+        "mut_037",
+        "mut_038",
+        "mut_039",
+        "mut_040",
+        "mut_041",
+        "mut_042"
+      ],
+      "reconstruction": [
+        "mut_001",
+        "mut_002",
+        "mut_003",
+        "mut_004",
+        "mut_005",
+        "mut_006",
+        "mut_007",
+        "mut_008",
+        "mut_009",
+        "mut_010",
+        "mut_011",
+        "mut_012",
+        "mut_013",
+        "mut_014",
+        "mut_015",
+        "mut_016",
+        "mut_017",
+        "mut_018",
+        "mut_019",
+        "mut_020",
+        "mut_021",
+        "mut_022",
+        "mut_023",
+        "mut_024",
+        "mut_025",
+        "mut_026",
+        "mut_027",
+        "mut_028",
+        "mut_029",
+        "mut_030",
+        "mut_031",
+        "mut_032",
+        "mut_033",
+        "mut_034",
+        "mut_035",
+        "mut_036",
+        "mut_037",
+        "mut_038",
+        "mut_039",
+        "mut_040",
+        "mut_041",
+        "mut_042"
+      ]
+    }
+  },
+  "input_paths": {
+    "p314_report": {
+      "path": "problem_314_factor_certificate_source_union_theorem_surface_matrix/workstreams/P314-W01-theorem-surface-matrix/p314_theorem_surface_report.json",
+      "sha256": "41658183dbc351d7719ef46b135b96687929f3764d7d68a84814dc15518063f7"
+    },
+    "p314_table": {
+      "path": "problem_314_factor_certificate_source_union_theorem_surface_matrix/workstreams/P314-W01-theorem-surface-matrix/p314_theorem_surface_matrix.csv",
+      "sha256": "ec9c23082b9cf59929e268a9ed67317b174198e2625be4b19f2a4b914cd8e5c2"
+    },
+    "p328_report": {
+      "path": "problem_328_factor_certificate_public_private_control_theorem_index/workstreams/P328-W01-public-private-control-theorem-index/p328_public_private_control_theorem_index_report.json",
+      "sha256": "84560a483c97b0f60b1727db23725955c537995c35cfe0e22beb15ccadf82bb7"
+    },
+    "p328_table": {
+      "path": "problem_328_factor_certificate_public_private_control_theorem_index/workstreams/P328-W01-public-private-control-theorem-index/p328_public_private_control_theorem_index.csv",
+      "sha256": "fccdcc2f211b189dcc059dbe542c564ea60777281b1ea705d3b5df4b83a57839"
+    },
+    "p343_report": {
+      "path": "problem_343_factor_certificate_public_private_source_union_crosswalk/workstreams/P343-W01-public-private-source-union-crosswalk/p343_public_private_source_union_crosswalk_report.json",
+      "sha256": "a129d43c8cc14756505bbe9fe1921b6cb69a0b144b592937d7e599adcec33dac"
+    },
+    "p343_table": {
+      "path": "problem_343_factor_certificate_public_private_source_union_crosswalk/workstreams/P343-W01-public-private-source-union-crosswalk/p343_public_private_source_union_crosswalk.csv",
+      "sha256": "48facad2f3b104fd01c3d2ac0174ee8f9903cf93804c7c77304694c016e50fc0"
+    },
+    "p360_report": {
+      "path": "problem_360_factor_certificate_public_private_source_union_lean_surface/workstreams/P360-W01-lean-source-union-surface/p360_source_union_surface_report.json",
+      "sha256": "d848a811a4edcf619b745208bb4958e3b7a6efb5f66598f895b96ddd167cbad6"
+    },
+    "p360_table": {
+      "path": "problem_360_factor_certificate_public_private_source_union_lean_surface/workstreams/P360-W01-lean-source-union-surface/p360_source_union_surface.csv",
+      "sha256": "fa702caeff6d3020487c5dce28f6b0b294dab93e99c5335c3c43b2070222b6fa"
+    }
+  },
+  "output_paths": {
+    "pre_p360_snapshot": "problem_377_factor_certificate_source_union_held_out_replay/workstreams/P377-W01-held-out-source-union-replay/p377_pre_p360_reconstruction_snapshot.json",
+    "replay_csv": "problem_377_factor_certificate_source_union_held_out_replay/workstreams/P377-W01-held-out-source-union-replay/p377_held_out_source_union_replay.csv",
+    "report": "problem_377_factor_certificate_source_union_held_out_replay/workstreams/P377-W01-held-out-source-union-replay/p377_held_out_source_union_replay_report.json",
+    "result": "problem_377_factor_certificate_source_union_held_out_replay/workstreams/P377-W01-held-out-source-union-replay/RESULT.md",
+    "summary": "problem_377_factor_certificate_source_union_held_out_replay/workstreams/P377-W01-held-out-source-union-replay/p377_held_out_source_union_replay_summary.md",
+    "verifier": "problem_377_factor_certificate_source_union_held_out_replay/workstreams/P377-W01-held-out-source-union-replay/p377_held_out_source_union_replay.py"
+  },
+  "predecessor_report_statuses": {
+    "p314_report": "passed",
+    "p328_report": "passed",
+    "p343_report": "passed"
+  },
+  "problem_id": "problem_377",
+  "reconstruction_phase": {
+    "candidate_theorem_names": [
+      "p314_mut_001_invalid_certificate_mutation_denied",
+      "p314_mut_002_invalid_certificate_mutation_denied",
+      "p314_mut_003_invalid_certificate_mutation_denied",
+      "p314_mut_004_private_control_only_denied",
+      "p314_mut_005_private_control_only_denied",
+      "p314_mut_006_positive_local_control_allowed",
+      "p314_mut_007_public_discovery_without_payload_payload_deleted_denied",
+      "p314_mut_008_unsupported_certificate_claim_denied",
+      "p314_mut_009_invalid_certificate_mutation_denied",
+      "p314_mut_010_invalid_certificate_mutation_denied",
+      "p314_mut_011_invalid_certificate_mutation_denied",
+      "p314_mut_012_invalid_certificate_mutation_denied",
+      "p314_mut_013_invalid_certificate_mutation_denied",
+      "p314_mut_014_invalid_certificate_mutation_denied",
+      "p314_mut_015_private_control_only_denied",
+      "p314_mut_016_private_control_only_denied",
+      "p314_mut_017_positive_local_control_allowed",
+      "p314_mut_018_public_discovery_without_payload_payload_deleted_denied",
+      "p314_mut_019_unsupported_certificate_claim_denied",
+      "p314_mut_020_invalid_certificate_mutation_denied",
+      "p314_mut_021_invalid_certificate_mutation_denied",
+      "p314_mut_022_invalid_certificate_mutation_denied",
+      "p314_mut_023_invalid_certificate_mutation_denied",
+      "p314_mut_024_invalid_certificate_mutation_denied",
+      "p314_mut_025_invalid_certificate_mutation_denied",
+      "p314_mut_026_private_control_only_denied",
+      "p314_mut_027_private_control_only_denied",
+      "p314_mut_028_positive_local_control_allowed",
+      "p314_mut_029_public_discovery_without_payload_payload_deleted_denied",
+      "p314_mut_030_unsupported_certificate_claim_denied",
+      "p314_mut_031_invalid_certificate_mutation_denied",
+      "p314_mut_032_invalid_certificate_mutation_denied",
+      "p314_mut_033_invalid_certificate_mutation_denied",
+      "p314_mut_034_invalid_certificate_mutation_denied",
+      "p314_mut_035_invalid_certificate_mutation_denied",
+      "p314_mut_036_invalid_certificate_mutation_denied",
+      "p314_mut_037_invalid_certificate_mutation_denied",
+      "p314_mut_038_invalid_certificate_mutation_denied",
+      "p314_mut_039_invalid_certificate_mutation_denied",
+      "p314_mut_040_invalid_certificate_mutation_denied",
+      "p314_mut_041_invalid_certificate_mutation_denied",
+      "p314_mut_042_invalid_certificate_mutation_denied"
+    ],
+    "fail_closed_counts": {
+      "invalid_certificate_mutation": 27,
+      "payload_deleted": 3,
+      "private_control_only": 6,
+      "unsupported_certificate_claim": 3
+    },
+    "id_drift": {
+      "p314": {
+        "extra_vs_intersection": [],
+        "missing_from_source": []
+      },
+      "p328": {
+        "extra_vs_intersection": [],
+        "missing_from_source": []
+      },
+      "p343": {
+        "extra_vs_intersection": [],
+        "missing_from_source": []
+      }
+    },
+    "mutation_ids": [
+      "mut_001",
+      "mut_002",
+      "mut_003",
+      "mut_004",
+      "mut_005",
+      "mut_006",
+      "mut_007",
+      "mut_008",
+      "mut_009",
+      "mut_010",
+      "mut_011",
+      "mut_012",
+      "mut_013",
+      "mut_014",
+      "mut_015",
+      "mut_016",
+      "mut_017",
+      "mut_018",
+      "mut_019",
+      "mut_020",
+      "mut_021",
+      "mut_022",
+      "mut_023",
+      "mut_024",
+      "mut_025",
+      "mut_026",
+      "mut_027",
+      "mut_028",
+      "mut_029",
+      "mut_030",
+      "mut_031",
+      "mut_032",
+      "mut_033",
+      "mut_034",
+      "mut_035",
+      "mut_036",
+      "mut_037",
+      "mut_038",
+      "mut_039",
+      "mut_040",
+      "mut_041",
+      "mut_042"
+    ],
+    "p314_accepted_denied_counts": {
+      "allowed": 3,
+      "denied": 39
+    },
+    "p314_guard_counts": {
+      "allowed": 3,
+      "denied": 39
+    },
+    "p328_p216_counts": {
+      "public_discovery": 3,
+      "rejected_endpoint_payload_missing": 3,
+      "rejected_private_seeded_only": 6,
+      "rejected_schema_invalid": 27,
+      "rejected_unsupported_public_claim": 3
+    },
+    "p328_p232_counts": {
+      "public_discovery": 3,
+      "rejected_endpoint_payload_missing": 3,
+      "rejected_private_seeded_only": 6,
+      "rejected_schema_invalid": 27,
+      "rejected_unsupported_public_claim": 3
+    },
+    "p328_p262_counts": {
+      "passed": 42
+    },
+    "public_payload_count": 3,
+    "public_payload_ids": [
+      "mut_006",
+      "mut_017",
+      "mut_028"
+    ],
+    "row_class_counts": {
+      "fail_closed_invalid_certificate_mutation": 27,
+      "fail_closed_payload_deleted": 3,
+      "fail_closed_private_control_only": 6,
+      "fail_closed_unsupported_certificate_claim": 3,
+      "public_payload_allowed": 3
+    },
+    "row_count": 42,
+    "theorem_label_gap_ids": [],
+    "unique_mutation_ids": 42,
+    "unsupported_public_search_promotion_ids": []
+  },
+  "schema": "p377_held_out_source_union_replay_report_v1",
+  "self_test": {
+    "checks": {
+      "deterministic_output": true,
+      "exact_p343_p328_p314_source_counters": true,
+      "expected_public_payload_ids": true,
+      "expected_row_counts": true,
+      "fail_closed_handling_for_absent_keys": true,
+      "held_out_p360_agreement": true,
+      "json_csv_parseability": true,
+      "manifest_consistency": "not_run_without_update_manifest",
+      "zero_public_private_tag_drift": true,
+      "zero_theorem_label_gaps": true,
+      "zero_unsupported_public_search_promotions": true
+    },
+    "status": "passed"
+  },
+  "status": "passed",
+  "work_order_id": "P377-W01-held-out-source-union-replay"
+}

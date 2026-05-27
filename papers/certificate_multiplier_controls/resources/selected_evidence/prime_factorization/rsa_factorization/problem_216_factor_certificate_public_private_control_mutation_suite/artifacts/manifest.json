@@ -1,0 +1,90 @@
+{
+  "artifacts": [
+    {
+      "claim_boundary": "Finite deterministic mutations over retained P011 valid/invalid factor-certificate fixtures, classified against named P102/P186/P202 provenance and taxonomy controls only.",
+      "command_lines": [
+        "python3 problem_216_factor_certificate_public_private_control_mutation_suite/workstreams/P216-W01-factor-certificate-control-mutation-suite/factor_certificate_control_mutation_suite.py --self-test",
+        "python3 problem_216_factor_certificate_public_private_control_mutation_suite/workstreams/P216-W01-factor-certificate-control-mutation-suite/factor_certificate_control_mutation_suite.py --self-test --update-manifest",
+        "python3 -m json.tool problem_216_factor_certificate_public_private_control_mutation_suite/workstreams/P216-W01-factor-certificate-control-mutation-suite/mutation_suite_report.json >/dev/null",
+        "python3 -m json.tool problem_216_factor_certificate_public_private_control_mutation_suite/artifacts/manifest.json >/dev/null"
+      ],
+      "fixture_counts": {
+        "invalid_certificates": 1,
+        "p102_rows": 23,
+        "p186_matrix_rows": 33,
+        "valid_certificates": 3
+      },
+      "guard_totals": {
+        "invented_factor_evidence": 0,
+        "private_seeded_only_public_discovery": 0,
+        "public_claims_without_endpoint_payload": 0,
+        "schema_invalid_acceptances": 0,
+        "silent_drops": 0,
+        "unknown_taxonomy_labels": 0,
+        "unsupported_public_claims_accepted": 0
+      },
+      "id": "P216-W01-factor-certificate-control-mutation-suite",
+      "input_paths": [
+        {
+          "key": "p011_invalid_certificates",
+          "path": "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/invalid_certificates.json",
+          "sha256": "c1337ebb88fcec969414968557c081860c6acf77b591932a9703bb23dba35e0a"
+        },
+        {
+          "key": "p011_valid_certificates",
+          "path": "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/valid_certificates.json",
+          "sha256": "02a66682f2f2d8d9c89726f070557a6bdcdb4b6673252dc857c68bd8181c317d"
+        },
+        {
+          "key": "p102_provenance_linter_report",
+          "path": "problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W01-factor-seeded-provenance-linter/provenance_linter_report.json",
+          "sha256": "e5b842a9f9976853561bd1d2ef17b1b530299fd22e9eb8691ef3cd9449c6e650"
+        },
+        {
+          "key": "p186_control_matrix_report",
+          "path": "problem_186_factor_certificate_public_discovery_control_matrix/workstreams/P186-W01-factor-certificate-public-discovery-control-matrix/control_matrix_report.json",
+          "sha256": "8c6b39b2fca9c96e456cb51741a747a0079e2c613d022b561e229e4fbee32a8d"
+        },
+        {
+          "key": "p202_taxonomy_control_bridge_summary",
+          "path": "problem_202_factor_certificate_taxonomy_control_bridge/workstreams/P202-W01-factor-certificate-taxonomy-control-bridge/taxonomy_control_bridge_summary.json",
+          "sha256": "ae11a50d8fe6ed7806748e35caaa79473d3656db0089353159aca269f06d4555"
+        }
+      ],
+      "kind": "deterministic_fixture_mutation_suite",
+      "mutation_count": 42,
+      "output_paths": [
+        {
+          "key": "replay_script",
+          "path": "problem_216_factor_certificate_public_private_control_mutation_suite/workstreams/P216-W01-factor-certificate-control-mutation-suite/factor_certificate_control_mutation_suite.py",
+          "sha256": "d8bb6c22c77f3740a764b0ad06de9e56958f847517ffb33606fe2dcbae1778a4"
+        },
+        {
+          "key": "json_report",
+          "path": "problem_216_factor_certificate_public_private_control_mutation_suite/workstreams/P216-W01-factor-certificate-control-mutation-suite/mutation_suite_report.json",
+          "sha256": "4dcde64a4face1d48efc92fd64e5f71edaec8a3c8e0526954305664616e255cf"
+        },
+        {
+          "key": "mutation_table",
+          "path": "problem_216_factor_certificate_public_private_control_mutation_suite/workstreams/P216-W01-factor-certificate-control-mutation-suite/mutation_table.csv",
+          "sha256": "dbd73ab72b51668a5a63d125de49b5e947b88e25029c530c4dc4d1338ea26467"
+        },
+        {
+          "key": "result",
+          "path": "problem_216_factor_certificate_public_private_control_mutation_suite/workstreams/P216-W01-factor-certificate-control-mutation-suite/RESULT.md",
+          "sha256": "49daec3a377de1142f2a24cecd4889209eb42e6150e621406eb289d865cf45c7"
+        }
+      ],
+      "problem_id": "problem_216",
+      "verdict_counts": {
+        "public_discovery": 3,
+        "rejected_endpoint_payload_missing": 3,
+        "rejected_private_seeded_only": 6,
+        "rejected_schema_invalid": 27,
+        "rejected_unsupported_public_claim": 3
+      }
+    }
+  ],
+  "created_at": "2026-05-23T05:36:19Z",
+  "problem": "problem_216"
+}

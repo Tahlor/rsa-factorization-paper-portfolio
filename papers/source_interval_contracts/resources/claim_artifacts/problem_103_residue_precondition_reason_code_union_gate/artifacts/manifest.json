@@ -1,0 +1,158 @@
+{
+  "artifacts": [
+    {
+      "artifact_id": "P103-W01-residue-precondition-reason-code-union-linter",
+      "created_at": "2026-05-22T21:20:33Z",
+      "description": "Deterministic CPU-local retained-field linter joining P076, P083, and P086 residue/precondition reports into one normalized reason-code table.",
+      "commands": [
+        "python3 problem_103_residue_precondition_reason_code_union_gate/workstreams/P103-W01-residue-precondition-reason-code-union-linter/residue_reason_code_union_linter.py --self-test",
+        "python3 problem_103_residue_precondition_reason_code_union_gate/workstreams/P103-W01-residue-precondition-reason-code-union-linter/residue_reason_code_union_linter.py --write-json",
+        "python3 -m json.tool problem_103_residue_precondition_reason_code_union_gate/workstreams/P103-W01-residue-precondition-reason-code-union-linter/residue_precondition_reason_code_union_report.json >/dev/null",
+        "python3 -m json.tool problem_103_residue_precondition_reason_code_union_gate/artifacts/manifest.json >/dev/null"
+      ],
+      "parameters": {
+        "p076_rows": 26,
+        "p083_counted_rows": 216,
+        "p083_w02_manuscript_rows": 36,
+        "p086_rows": 44,
+        "normalized_row_count": 286,
+        "normalized_reason_counts": {
+          "coprime_crt_sqrt_branch_ambiguity": 24,
+          "lcm_overlap_no_double_counting": 216,
+          "nonunit_direct_gcd": 36,
+          "unit_public_product_ambiguity": 10
+        },
+        "inherited_mismatch_drift_count": 0,
+        "source_field_blocker_count": 0,
+        "classification_exclusivity_failure_count": 0
+      },
+      "source_paths": [
+        "agent_scheduler/RESEARCH_AGENT_SYSTEM.md",
+        "agent_scheduler/PAPER_DEVELOPMENT_PROTOCOL.md",
+        "agent_scheduler/prompts/worker_turn_v2.md",
+        "problem_103_residue_precondition_reason_code_union_gate/work_orders/P103-W01-residue-precondition-reason-code-union-linter.yaml",
+        "problem_103_residue_precondition_reason_code_union_gate/PROBLEM.yaml",
+        "problem_103_residue_precondition_reason_code_union_gate/STATUS.md",
+        "problem_103_residue_precondition_reason_code_union_gate/HANDOFF.md",
+        "problem_103_residue_precondition_reason_code_union_gate/CLAIMS.yaml",
+        "problem_103_residue_precondition_reason_code_union_gate/PAPER_PLAN.md",
+        "problem_103_residue_precondition_reason_code_union_gate/WORKING_PAPER.md",
+        "problem_103_residue_precondition_reason_code_union_gate/DEAD_END_LEDGER.md",
+        "problem_103_residue_precondition_reason_code_union_gate/manager_reviews/20260522T211829Z_manager_review.md",
+        "problem_76_nonunit_product_residue_gcd_precondition_gate/workstreams/P076-W01-nonunit-product-residue-gcd-precondition-gate/nonunit_product_residue_gcd_gate_report.json",
+        "problem_83_noncoprime_residue_modulus_overlap_gate/workstreams/P083-W01-lcm-overlap-residue-gate/lcm_overlap_residue_report.json",
+        "problem_83_noncoprime_residue_modulus_overlap_gate/workstreams/P083-W02-manuscript-table-boundary-note/p083_w02_summary.json",
+        "problem_86_modular_sqrt_nonunit_crt_precondition_gate/workstreams/P086-W01-sqrt-nonunit-crt-precondition-replay/sqrt_nonunit_crt_precondition_replay.json"
+      ],
+      "source_input_digests": [
+        {
+          "path": "problem_76_nonunit_product_residue_gcd_precondition_gate/workstreams/P076-W01-nonunit-product-residue-gcd-precondition-gate/nonunit_product_residue_gcd_gate_report.json",
+          "sha256": "d2d8e471f83a454bb99e5fc6637aeb09bbb19d39a5e31e6d45861a60556b868a"
+        },
+        {
+          "path": "problem_83_noncoprime_residue_modulus_overlap_gate/workstreams/P083-W01-lcm-overlap-residue-gate/lcm_overlap_residue_report.json",
+          "sha256": "e44f7137ac8d79f82e84fdfb36fd85ee46ab9bcc3eb165f7fbe61adcf242ec21"
+        },
+        {
+          "path": "problem_83_noncoprime_residue_modulus_overlap_gate/workstreams/P083-W02-manuscript-table-boundary-note/p083_w02_summary.json",
+          "sha256": "755209a35a2ea947162bf56e1613c9114337f090b9790fc3e05c7be5e078be6d"
+        },
+        {
+          "path": "problem_86_modular_sqrt_nonunit_crt_precondition_gate/workstreams/P086-W01-sqrt-nonunit-crt-precondition-replay/sqrt_nonunit_crt_precondition_replay.json",
+          "sha256": "3c1f045faabe2fd1545801049015485d2c5be71cd35bf84a5233f5253a9a944a"
+        },
+        {
+            "artifact_id": "P103-W02-paper-table-boundary-note",
+            "created_at": "2026-05-22T21:33:43Z",
+            "description": "Compact paper-table package and boundary note mechanically derived from the W01 normalized reason-code report.",
+            "commands": [
+                "python3 problem_103_residue_precondition_reason_code_union_gate/workstreams/P103-W02-paper-table-boundary-note/build_paper_table_boundary_note.py --write",
+                "python3 -m json.tool problem_103_residue_precondition_reason_code_union_gate/workstreams/P103-W02-paper-table-boundary-note/p103_w02_paper_table_boundary_package.json >/dev/null",
+                "python3 -m json.tool problem_103_residue_precondition_reason_code_union_gate/artifacts/manifest.json >/dev/null"
+            ],
+            "parameters": {
+                "source_report": "problem_103_residue_precondition_reason_code_union_gate/workstreams/P103-W01-residue-precondition-reason-code-union-linter/residue_precondition_reason_code_union_report.json",
+                "source_contract": "W02 loads only the W01 normalized report and does not regenerate predecessor reports.",
+                "normalized_row_count": 286,
+                "compact_table_rows": 5,
+                "normalized_reason_counts": {
+                    "coprime_crt_sqrt_branch_ambiguity": 24,
+                    "lcm_overlap_no_double_counting": 216,
+                    "nonunit_direct_gcd": 36,
+                    "unit_public_product_ambiguity": 10
+                },
+                "inherited_mismatch_drift_count": 0,
+                "source_field_blocker_count": 0,
+                "classification_exclusivity_failure_count": 0,
+                "reviewer_risks": [
+                    "finite_artifact_scope",
+                    "source_field_dependence",
+                    "no_practical_rsa_break_claim",
+                    "no_theorem_over_all_residue_proposals"
+                ]
+            },
+            "source_paths": [
+                "agent_scheduler/RESEARCH_AGENT_SYSTEM.md",
+                "agent_scheduler/PAPER_DEVELOPMENT_PROTOCOL.md",
+                "agent_scheduler/prompts/worker_turn_v2.md",
+                "agent_scheduler/PROBLEM_SELECTION_STANDARDS.md",
+                "problem_103_residue_precondition_reason_code_union_gate/work_orders/P103-W02-paper-table-boundary-note.yaml",
+                "problem_103_residue_precondition_reason_code_union_gate/PROBLEM.yaml",
+                "problem_103_residue_precondition_reason_code_union_gate/STATUS.md",
+                "problem_103_residue_precondition_reason_code_union_gate/HANDOFF.md",
+                "problem_103_residue_precondition_reason_code_union_gate/CLAIMS.yaml",
+                "problem_103_residue_precondition_reason_code_union_gate/PAPER_PLAN.md",
+                "problem_103_residue_precondition_reason_code_union_gate/WORKING_PAPER.md",
+                "problem_103_residue_precondition_reason_code_union_gate/DEAD_END_LEDGER.md",
+                "problem_103_residue_precondition_reason_code_union_gate/manager_reviews/20260522T212924Z_manager_review.md",
+                "problem_103_residue_precondition_reason_code_union_gate/workstreams/P103-W01-residue-precondition-reason-code-union-linter/residue_precondition_reason_code_union_report.json"
+            ],
+            "source_input_digests": [
+                {
+                    "path": "problem_103_residue_precondition_reason_code_union_gate/workstreams/P103-W01-residue-precondition-reason-code-union-linter/residue_precondition_reason_code_union_report.json",
+                    "sha256": "acdc069b67aa16d293e9c93871daa9a2a0c222647042b5b28c49508048b06034"
+                }
+            ],
+            "files": [
+                {
+                    "path": "problem_103_residue_precondition_reason_code_union_gate/workstreams/P103-W02-paper-table-boundary-note/build_paper_table_boundary_note.py",
+                    "sha256": "3a1bc705a96f5aac95250c2123f55f5e4fd81011d1496ee26cb9d8f5294e0460"
+                },
+                {
+                    "path": "problem_103_residue_precondition_reason_code_union_gate/workstreams/P103-W02-paper-table-boundary-note/p103_w02_paper_table_boundary_package.json",
+                    "sha256": "997599ff5e3e656a5c41bf6b0c9170fcec4eb1910e8ab0174713e6a9e0124c70"
+                },
+                {
+                    "path": "problem_103_residue_precondition_reason_code_union_gate/workstreams/P103-W02-paper-table-boundary-note/PAPER_TABLE_BOUNDARY_NOTE.md",
+                    "sha256": "099fd7153c4a64ec3cfea2574be21ba5bd40c14f0bf7c55b96ef2de614bfd160"
+                },
+                {
+                    "path": "problem_103_residue_precondition_reason_code_union_gate/workstreams/P103-W02-paper-table-boundary-note/RESULT.md",
+                    "sha256": "cc37a60839d684e3d319226cfa09dfd898d538b804a7e70c9014e692e08b443d"
+                }
+            ]
+        }
+    ],
+      "files": [
+        {
+          "path": "problem_103_residue_precondition_reason_code_union_gate/workstreams/P103-W01-residue-precondition-reason-code-union-linter/residue_reason_code_union_linter.py",
+          "sha256": "c473cc2a25fc35abfbc9f2895e439806530126d0859ddc505f49604f95db857b"
+        },
+        {
+          "path": "problem_103_residue_precondition_reason_code_union_gate/workstreams/P103-W01-residue-precondition-reason-code-union-linter/residue_precondition_reason_code_union_report.json",
+          "sha256": "acdc069b67aa16d293e9c93871daa9a2a0c222647042b5b28c49508048b06034"
+        },
+        {
+          "path": "problem_103_residue_precondition_reason_code_union_gate/workstreams/P103-W01-residue-precondition-reason-code-union-linter/NORMALIZED_REASON_CODE_SCHEMA.md",
+          "sha256": "86711bdaf2c84f7570a11b9ea460e9bc709a92c180ea8c54d5dd99f21048955c"
+        },
+        {
+          "path": "problem_103_residue_precondition_reason_code_union_gate/workstreams/P103-W01-residue-precondition-reason-code-union-linter/RESULT.md",
+          "sha256": "2056e47054eaa84baee6215f01e9724cee22cc7adaaa1c0fbf2c8862b8a94940"
+        }
+      ]
+    }
+  ],
+  "created_at": "2026-05-22T21:17:35Z",
+  "problem": "problem_103"
+}

@@ -1,0 +1,124 @@
+{
+  "artifacts": [
+    {
+      "blockers": [],
+      "command_lines": [
+        "python3 problem_618_multiplier_retained_direct_gcd_proof_carrying_bridge/workstreams/P618-W01-multiplier-retained-direct-gcd-proof-carrying-bridge/build_multiplier_p011_bridge.py --p011-kernel problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W01-factor-certificate-kernel/factor_certificate_kernel.lean --p011-validator problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/validate_certificates.py --p011-emitter problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W03-json-to-lean-fixture-emitter/emit_lean_fixtures.py --p465-rows problem_465_multiplier_offset_gcd_branch_collision_grid/workstreams/P465-W01-branch-collision-grid/p465_branch_collision_grid_rows.csv --p465-report problem_465_multiplier_offset_gcd_branch_collision_grid/workstreams/P465-W01-branch-collision-grid/p465_branch_collision_grid_report.json --p523-report problem_523_multiplier_branch_collision_class_lean_surface/workstreams/P523-W01-multiplier-branch-collision-class-lean-surface/p523_multiplier_branch_collision_class_report.json --p523-witness problem_523_multiplier_branch_collision_class_lean_surface/workstreams/P523-W01-multiplier-branch-collision-class-lean-surface/p523_multiplier_branch_collision_class_witnesses.json --p535-report problem_535_factor_certificate_cross_component_swap_negative_control/workstreams/P535-W01-factor-certificate-cross-component-swap-negative-control/p535_cross_component_swap_report.json --p579-report problem_579_multiplier_branch_certificate_source_union_separation_lean_surface/workstreams/P579-W01-multiplier-branch-certificate-source-union-separation-lean-surface/p579_branch_certificate_source_union_separation_report.json --p611-report problem_611_multiplier_branch_collision_source_union_import_denial_lean_surface/workstreams/P611-W01-multiplier-branch-collision-source-union-import-denial-lean-surface/p611_branch_collision_source_union_import_denial_report.json --out-fixtures problem_618_multiplier_retained_direct_gcd_proof_carrying_bridge/workstreams/P618-W01-multiplier-retained-direct-gcd-proof-carrying-bridge/multiplier_p011_direct_product_fixtures.json --out-lean problem_618_multiplier_retained_direct_gcd_proof_carrying_bridge/workstreams/P618-W01-multiplier-retained-direct-gcd-proof-carrying-bridge/generated_multiplier_p011_fixtures.lean --json problem_618_multiplier_retained_direct_gcd_proof_carrying_bridge/workstreams/P618-W01-multiplier-retained-direct-gcd-proof-carrying-bridge/report.json",
+        "lean problem_618_multiplier_retained_direct_gcd_proof_carrying_bridge/workstreams/P618-W01-multiplier-retained-direct-gcd-proof-carrying-bridge/generated_multiplier_p011_fixtures.lean",
+        "python3 -m json.tool problem_618_multiplier_retained_direct_gcd_proof_carrying_bridge/workstreams/P618-W01-multiplier-retained-direct-gcd-proof-carrying-bridge/report.json >/tmp/p618_bridge_report_check.json",
+        "python3 -m json.tool problem_618_multiplier_retained_direct_gcd_proof_carrying_bridge/artifacts/manifest.json >/tmp/p618_manifest_check.json",
+        "rg -n \"s[o]rry|adm[i]t|ax[i]om|uns[a]fe\" problem_618_multiplier_retained_direct_gcd_proof_carrying_bridge/workstreams/P618-W01-multiplier-retained-direct-gcd-proof-carrying-bridge || true"
+      ],
+      "counters": {
+        "branch_summary_controls_rejected": 36,
+        "cross_component_controls_rejected": 918,
+        "factor_search_count": 0,
+        "field_inferred_count": 0,
+        "imported_payload_source_union_controls_rejected": 288,
+        "invalid_fixture_output_count": 0,
+        "invented_payload_count": 0,
+        "multiplier_search_count": 0,
+        "p011_control_rows_emitted": 0,
+        "p011_generated_multiplier_fixtures": 288,
+        "p465_complete_payload_rows": 216,
+        "p465_nontrivial_gcd_branch_count": 288,
+        "p523_classes_with_distinct_direct_gcd_outcomes": 36,
+        "p523_collision_class_count": 36,
+        "p523_witness_rows": 36,
+        "p535_complete_certificate_controls": 18,
+        "p535_cross_component_swap_rows": 918,
+        "p579_source_union_import_rows": 19440,
+        "p611_matrix_rows": 288,
+        "remote_or_gpu_execution_count": 0,
+        "source_union_controls_rejected": 19440,
+        "unsupported_factor_claims": 0
+      },
+      "duplicate_boundary": {
+        "graph_snapshot": "../reports/portfolio_graph generated at 2026-05-24T21:31:54+00:00",
+        "nonduplicate_delta": "P465/P523 retained direct-GCD/product adapter into P011 direct-product fixtures with branch-summary, source-union, cross-component, and imported-payload controls rejected before Lean emission",
+        "p523_branch_summary_rows_promoted": 0,
+        "p535_cross_component_rows_promoted": 0,
+        "p579_source_union_rows_promoted": 0,
+        "p611_import_matrix_rows_promoted": 0,
+        "p618_dashboard_active_without_duplicate_alert": true,
+        "theorem_label_packaging_rows_promoted": 0
+      },
+      "id": "P618-W01-multiplier-retained-direct-gcd-proof-carrying-bridge",
+      "input_digests": {
+        "../reports/portfolio_graph/duplicate_risk_report.md": "ef114a99a9d9dc759d1347ba0690c25867445cf20952c6a8f8950a1dbf7ff6b9",
+        "../reports/portfolio_graph/portfolio_graph.md": "36febf4c9f12ea296ab42a9c0884c6c9c2d8cfd16ce18f35218a7b7cba334864",
+        "../reports/portfolio_graph/watch_status.json": "0cb0cd677257498c231158f84440184056139044e12db28ac1be09ebec8ef54e",
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W01-factor-certificate-kernel/factor_certificate_kernel.lean": "0f963e56e2f796c56315dc8de3c9e48a9d109583af4dfaa6e336367d7dc3e902",
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/validate_certificates.py": "8b0591c0474137554fd53c546641c0f422726bad698ca39540cab3806c08704f",
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W03-json-to-lean-fixture-emitter/emit_lean_fixtures.py": "6ca71754776c8727da8ffe0e8f3840b9d986c3ecbebb8f477994e9fbf2a19fc9",
+        "problem_465_multiplier_offset_gcd_branch_collision_grid/workstreams/P465-W01-branch-collision-grid/p465_branch_collision_grid_report.json": "e894abc7211db562ea367774051c64a56aa4d5fe335d231a7d87331d9cf65848",
+        "problem_465_multiplier_offset_gcd_branch_collision_grid/workstreams/P465-W01-branch-collision-grid/p465_branch_collision_grid_rows.csv": "b8cfa35c51b06c24760781f37346b7c38e5284a32cd14cd01d2cbe3d641080b3",
+        "problem_523_multiplier_branch_collision_class_lean_surface/workstreams/P523-W01-multiplier-branch-collision-class-lean-surface/p523_multiplier_branch_collision_class_report.json": "c929f4eb121c4121b028c7cb64b5c25a4d77b75f8a5b9c9d10384ffc3fb34ada",
+        "problem_523_multiplier_branch_collision_class_lean_surface/workstreams/P523-W01-multiplier-branch-collision-class-lean-surface/p523_multiplier_branch_collision_class_witnesses.json": "2fe454831df2e6a62d2042972994271ad0a34b055b84765028f0a994cb5d76f3",
+        "problem_535_factor_certificate_cross_component_swap_negative_control/workstreams/P535-W01-factor-certificate-cross-component-swap-negative-control/p535_cross_component_swap_report.json": "d3adc6babc999fdf02dcbe8059ab6722d91aeebdaaad6d836abb521ab0ab8c13",
+        "problem_579_multiplier_branch_certificate_source_union_separation_lean_surface/workstreams/P579-W01-multiplier-branch-certificate-source-union-separation-lean-surface/p579_branch_certificate_source_union_separation_report.json": "b80ab644d98183ecf920c1ea9af8156397072fce22fe24b070895912cb1a306d",
+        "problem_611_multiplier_branch_collision_source_union_import_denial_lean_surface/workstreams/P611-W01-multiplier-branch-collision-source-union-import-denial-lean-surface/p611_branch_collision_source_union_import_denial_report.json": "323f0b4ac4c42efbc6ad692c934c32a2fd92badf021fb7589f6ed9c3c87baae8"
+      },
+      "input_paths": [
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W01-factor-certificate-kernel/factor_certificate_kernel.lean",
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/validate_certificates.py",
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W03-json-to-lean-fixture-emitter/emit_lean_fixtures.py",
+        "problem_465_multiplier_offset_gcd_branch_collision_grid/workstreams/P465-W01-branch-collision-grid/p465_branch_collision_grid_rows.csv",
+        "problem_465_multiplier_offset_gcd_branch_collision_grid/workstreams/P465-W01-branch-collision-grid/p465_branch_collision_grid_report.json",
+        "problem_523_multiplier_branch_collision_class_lean_surface/workstreams/P523-W01-multiplier-branch-collision-class-lean-surface/p523_multiplier_branch_collision_class_report.json",
+        "problem_523_multiplier_branch_collision_class_lean_surface/workstreams/P523-W01-multiplier-branch-collision-class-lean-surface/p523_multiplier_branch_collision_class_witnesses.json",
+        "problem_535_factor_certificate_cross_component_swap_negative_control/workstreams/P535-W01-factor-certificate-cross-component-swap-negative-control/p535_cross_component_swap_report.json",
+        "problem_579_multiplier_branch_certificate_source_union_separation_lean_surface/workstreams/P579-W01-multiplier-branch-certificate-source-union-separation-lean-surface/p579_branch_certificate_source_union_separation_report.json",
+        "problem_611_multiplier_branch_collision_source_union_import_denial_lean_surface/workstreams/P611-W01-multiplier-branch-collision-source-union-import-denial-lean-surface/p611_branch_collision_source_union_import_denial_report.json",
+        "../reports/portfolio_graph/portfolio_graph.md",
+        "../reports/portfolio_graph/duplicate_risk_report.md",
+        "../reports/portfolio_graph/watch_status.json"
+      ],
+      "lean": {
+        "blocker": "",
+        "command": "lean problem_618_multiplier_retained_direct_gcd_proof_carrying_bridge/workstreams/P618-W01-multiplier-retained-direct-gcd-proof-carrying-bridge/generated_multiplier_p011_fixtures.lean",
+        "lean_checked": true,
+        "returncode": 0,
+        "stderr": "",
+        "stdout": ""
+      },
+      "manifest_consistency_status": "passed",
+      "output_digests": {
+        "problem_618_multiplier_retained_direct_gcd_proof_carrying_bridge/workstreams/P618-W01-multiplier-retained-direct-gcd-proof-carrying-bridge/RESULT.md": "c5165f9bc7a41ab71118eff4e045c7142a50c348fad7c82643610e96a3ef39fd",
+        "problem_618_multiplier_retained_direct_gcd_proof_carrying_bridge/workstreams/P618-W01-multiplier-retained-direct-gcd-proof-carrying-bridge/build_multiplier_p011_bridge.py": "3cc6163aaa382668eef59d28ec7d0f72ccaa54a2349cb1b388f55a06a6ebb449",
+        "problem_618_multiplier_retained_direct_gcd_proof_carrying_bridge/workstreams/P618-W01-multiplier-retained-direct-gcd-proof-carrying-bridge/generated_multiplier_p011_fixtures.lean": "3e04a522e9f20f8593043ab60897bfb10cb550f83822d846f40c24a9f93ff2f4",
+        "problem_618_multiplier_retained_direct_gcd_proof_carrying_bridge/workstreams/P618-W01-multiplier-retained-direct-gcd-proof-carrying-bridge/multiplier_p011_direct_product_fixtures.json": "f6a61b958e354e303d33fea86253549e4f17c2c51790b7f28d54ca42022d2612",
+        "problem_618_multiplier_retained_direct_gcd_proof_carrying_bridge/workstreams/P618-W01-multiplier-retained-direct-gcd-proof-carrying-bridge/report.json": "e7e7da122b52d641037b5db50f41e6f2ca376a2449e62cde40cdb03a2574296b"
+      },
+      "output_paths": [
+        "problem_618_multiplier_retained_direct_gcd_proof_carrying_bridge/workstreams/P618-W01-multiplier-retained-direct-gcd-proof-carrying-bridge/build_multiplier_p011_bridge.py",
+        "problem_618_multiplier_retained_direct_gcd_proof_carrying_bridge/workstreams/P618-W01-multiplier-retained-direct-gcd-proof-carrying-bridge/multiplier_p011_direct_product_fixtures.json",
+        "problem_618_multiplier_retained_direct_gcd_proof_carrying_bridge/workstreams/P618-W01-multiplier-retained-direct-gcd-proof-carrying-bridge/generated_multiplier_p011_fixtures.lean",
+        "problem_618_multiplier_retained_direct_gcd_proof_carrying_bridge/workstreams/P618-W01-multiplier-retained-direct-gcd-proof-carrying-bridge/report.json",
+        "problem_618_multiplier_retained_direct_gcd_proof_carrying_bridge/workstreams/P618-W01-multiplier-retained-direct-gcd-proof-carrying-bridge/RESULT.md"
+      ],
+      "proof_token_scan": {
+        "hits": [],
+        "patterns": [
+          "s[o]rry",
+          "adm[i]t",
+          "ax[i]om",
+          "uns[a]fe"
+        ],
+        "proof_escape_count": 0,
+        "status": "passed"
+      },
+      "publication_effect": "proof_carrying_bridge",
+      "rejection_counts": {
+        "invalid_branch_payload_rejections": 456,
+        "non_positive_control_branch_rejections": 120
+      },
+      "schema_version": "p618_multiplier_retained_direct_gcd_proof_carrying_bridge_v1",
+      "status": "pass",
+      "type": "multiplier_retained_direct_gcd_proof_carrying_bridge"
+    }
+  ],
+  "created_at": "2026-05-24T21:28:48Z",
+  "problem": "problem_618",
+  "updated_at": "2026-05-24T21:35:02Z"
+}

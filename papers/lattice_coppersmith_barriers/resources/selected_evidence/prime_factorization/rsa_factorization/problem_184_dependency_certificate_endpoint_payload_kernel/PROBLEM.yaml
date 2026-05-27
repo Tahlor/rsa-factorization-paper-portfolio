@@ -1,0 +1,96 @@
+problem:
+  id: problem_184
+  title: "Dependency Certificate Endpoint Payload Kernel"
+  slug: dependency_certificate_endpoint_payload_kernel
+  created_at: 2026-05-23T03:15:55Z
+  source_candidate: "candidate_dependency_certificate_endpoint_payload_kernel_20260523T024412Z"
+  contribution_route: "unpublished_formalization"
+  source_type: "self_originated"
+  summary: |-
+    Connect finite dependency masks and relation joins to the nontrivial endpoint payload required for factoring evidence.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "lean_proof"
+  success_metric: |-
+    Replay P061/P073/P098/P110/P122/P144/P165/P166 rows with zero drift; Lean must deny minimal-mask or public-discovery-only constructors unless a retained nontrivial endpoint payload and relation join are present.
+  baseline: |-
+    P061 finite-list dependency kernel, P073 dependency mask minimality, P098 endpoint nontriviality payload gate, P110 relation payload join, P122 endpoint minimality contract, P144 dependency endpoint permission bridge, P165 public-discovery bridge, and P166 replay endpoint kernel.
+  selection_score: "8"
+  selection_rationale: |-
+    Relation dependencies can factor only through a nontrivial endpoint certificate. This candidate preserves the exact certificate boundary without reopening relation search.
+  first_artifact: |-
+    Build a Lean bridge and replay table for finite_dependency, supplied_mask_minimal, endpoint_payload_present, relation_payload_join, dependency_contract_satisfied, endpoint_permission, public_discovery_denied, and unsupported_dependency_endpoint constructors.
+  claim_boundary: |-
+    Finite dependency-list, mask-minimality, endpoint-payload, relation-join, public-discovery, and permission rows only; no new relation generation, rank search, lattice/GNFS handoff, GPU or remote compute, paid API, private credential, bounty, leaderboard, or practical RSA break.
+  stop_condition: |-
+    Stop if P166 already proves the combined dependency-mask endpoint theorem, if P110/P144/P165 labels cannot be joined deterministically, or if new relation generation would be needed.
+  paper_potential: |-
+    Appendix potential: a dependency endpoint payload theorem. A non-specialist abstract can say a dependency mask or relation summary is only bookkeeping until it joins to a retained nontrivial gcd or factor payload.
+  next_thread_to_tug: |-
+    Check whether P166 subsumes P098 and P165; if not, add their payload/public-discovery cases to the Lean bridge.
+  right_problem_rationale: |-
+    Fits exact-certificate and relation-barrier work with finite local artifacts.
+  deprecation_check: |-
+    Deprecate before promotion if P166 already contains the public-discovery and endpoint-payload bridge, or if only row copying remains.
+  source_motivation: |-
+    Dependency tracks closed mask minimality, endpoint payload, and public discovery separately. A payload kernel would make the reusable factoring boundary explicit.
+  data_and_compute_plan: |-
+    CPU-local JSON/CSV replay plus Std-only Lean; no relation generation, GPUs, paid APIs, private credentials, bounties, leaderboards, remote accelerators, or GNFS tuning.
+  source_paths_or_urls:
+    - problem_61_finite_list_dependency_certificate_kernel/workstreams/P061-W01-finite-list-dependency-kernel/finite_list_dependency_kernel.lean
+    - problem_73_dependency_mask_minimality_gate/workstreams/P073-W01-supplied-mask-minimality-gate/supplied_mask_minimality.lean
+    - problem_98_dependency_endpoint_nontriviality_payload_gate/workstreams/P098-W02-finite-payload-predicate/finite_payload_predicate.lean
+    - problem_110_relation_dependency_replay_payload_join_gate/workstreams/P110-W01-relation-payload-join-linter/relation_payload_join_report.json
+    - problem_122_dependency_mask_endpoint_minimality_contract_gate/workstreams/P122-W01-dependency-mask-endpoint-contract-linter/dependency_mask_endpoint_contract_report.json
+    - problem_144_dependency_endpoint_permission_lean_bridge/workstreams/P144-W01-dependency-endpoint-permission-lean-bridge/dependency_endpoint_permission_bridge.lean
+    - problem_165_relation_dependency_public_discovery_bridge/workstreams/P165-W01-public-discovery-relation-dependency-bridge/public_discovery_permission_bridge.lean
+    - problem_166_dependency_mask_replay_endpoint_minimality_kernel/workstreams/P166-W01-dependency-mask-replay-endpoint-kernel/dependency_mask_replay_endpoint_kernel.lean
+  publication_triage:
+    schema_version: publication_triage_v1
+    source: manager_closure_20260523T033139Z
+    abstract: |-
+      Problem 184 produced a finite endpoint-payload kernel for retained
+      RSA-style dependency and relation certificate rows. P184-W01 composed the
+      local P073/P098/P110/P122/P144/P165/P166 reports, with P061 and the
+      predecessor Lean files as theorem-source inputs, into a 345-row replay.
+      The kernel allows only three endpoint-payload rows, all duplicate views
+      of the same retained nontrivial endpoint evidence through P144/P165/P166,
+      and denies 342 bookkeeping or under-supported rows. The denied categories
+      include supplied-mask-only, public-discovery-only, unsupported endpoint,
+      missing endpoint payload, relation join without strict replay, drifted,
+      under-specified, and invented-provenance cases. A Std-only Lean bridge
+      checks the corresponding denial lemmas and the evidence obligation for
+      allowed rows. No new relations, dependencies, factors, practical RSA
+      break, or asymptotic speed-up are claimed.
+    what_happened: "P184-W01 built and self-tested the deterministic CPU-local replay, compact JSON/CSV outputs, manifest entry, supported finite claim, and checked Std-only Lean bridge requested by the initial manager order."
+    why_it_matters: |-
+      This is appendix-style certificate hygiene for RSA factorization work: it
+      prevents a dependency mask, relation summary, endpoint permission, or
+      public-discovery label from being mistaken for factoring evidence unless
+      it is joined to retained nontrivial endpoint payload fields and exact
+      join/provenance evidence.
+    stopped_because: "The finite composite replay and Lean bridge success metric is met. Remaining work would be paper packaging or future reuse, not a stronger RSA-factorization result."
+    stop_category: goal_achieved
+    stop_label: "finite dependency endpoint payload kernel complete"
+    recommendation: appendix_or_footnote
+    recommendation_label: "Use as appendix/footnote dependency endpoint payload kernel"
+    meta_review_score_100: 74
+    novelty_usefulness_score_100: 78
+    progress_score_100: 100
+    confidence_score_100: 90
+    evidence_kind: mixed_evidence
+    evidence_label: "CPU-local replay plus checked Std-only Lean bridge"
+    started_at: "2026-05-23T03:15:55Z"
+    stopped_at: "2026-05-23T03:31:39Z"
+    evidence_paths:
+      - problem_184_dependency_certificate_endpoint_payload_kernel/manager_reviews/20260523T033139Z_manager_closure.md
+      - problem_184_dependency_certificate_endpoint_payload_kernel/workstreams/P184-W01-endpoint-payload-kernel/p184_endpoint_payload_kernel_report.json
+      - problem_184_dependency_certificate_endpoint_payload_kernel/workstreams/P184-W01-endpoint-payload-kernel/p184_endpoint_payload_kernel_summary.csv
+      - problem_184_dependency_certificate_endpoint_payload_kernel/workstreams/P184-W01-endpoint-payload-kernel/endpoint_payload_kernel_bridge.lean
+      - problem_184_dependency_certificate_endpoint_payload_kernel/workstreams/P184-W01-endpoint-payload-kernel/RESULT.md
+      - problem_184_dependency_certificate_endpoint_payload_kernel/artifacts/manifest.json
+      - problem_184_dependency_certificate_endpoint_payload_kernel/work_orders/P184-W01-endpoint-payload-kernel.yaml
+
+status:
+  lifecycle: closed
+  manager_review_required: false

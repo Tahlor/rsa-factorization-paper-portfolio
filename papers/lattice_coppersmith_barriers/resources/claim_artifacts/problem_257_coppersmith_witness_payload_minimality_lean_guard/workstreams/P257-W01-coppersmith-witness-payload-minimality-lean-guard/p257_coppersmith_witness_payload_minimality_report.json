@@ -1,0 +1,275 @@
+{
+  "artifact": "P257-W01-coppersmith-witness-payload-minimality-lean-guard",
+  "claim_boundary": "Finite Coppersmith witness/payload minimality guard over named local P168/P176/P192/P243 artifacts only. No public-N factor recovery, hidden leakage, Coppersmith execution, lattice reduction, GNFS relevance, asymptotic speed-up, GPU/remote compute, paid API, private credential, bounty, leaderboard result, or practical RSA break is asserted.",
+  "deterministic_replay": true,
+  "forbidden_token_scan": {
+    "hits": [],
+    "pass": true
+  },
+  "input_paths": {
+    "P168_report": "problem_168_coppersmith_no_leak_rewrite_normal_form/workstreams/P168-W01-coppersmith-no-leak-normal-form-replay/no_leak_normal_form_report.json",
+    "P176_report": "problem_176_coppersmith_witness_support_minimality_matrix/workstreams/P176-W01-coppersmith-witness-support-minimality-matrix/coppersmith_witness_support_minimality_report.json",
+    "P192_lean": "problem_192_coppersmith_no_leak_witness_denial_lean_ladder/workstreams/P192-W01-no-leak-witness-denial-lean-ladder/P192NoLeakWitnessDenialLadder.lean",
+    "P192_report": "problem_192_coppersmith_no_leak_witness_denial_lean_ladder/workstreams/P192-W01-no-leak-witness-denial-lean-ladder/p192_no_leak_witness_denial_report.json",
+    "P243_mutation_csv": "problem_243_coppersmith_witness_payload_deletion_controls/workstreams/P243-W01-witness-payload-deletion-controls/p243_witness_payload_deletion_mutations.csv",
+    "P243_report": "problem_243_coppersmith_witness_payload_deletion_controls/workstreams/P243-W01-witness-payload-deletion-controls/p243_witness_payload_deletion_report.json"
+  },
+  "lean": {
+    "available": true,
+    "command": "lean problem_257_coppersmith_witness_payload_minimality_lean_guard/workstreams/P257-W01-coppersmith-witness-payload-minimality-lean-guard/P257CoppersmithWitnessPayloadMinimalityGuard.lean",
+    "imports": [
+      "Std"
+    ],
+    "path": "problem_257_coppersmith_witness_payload_minimality_lean_guard/workstreams/P257-W01-coppersmith-witness-payload-minimality-lean-guard/P257CoppersmithWitnessPayloadMinimalityGuard.lean",
+    "placeholder_hits": [],
+    "proof_status": "pass",
+    "stderr": "",
+    "stdout": "",
+    "theorem_names": [
+      "P257.no_leak_rewrite_only_denied_endpoint",
+      "P257.no_leak_rewrite_only_denied_root",
+      "P257.template_source_declared_denied_endpoint",
+      "P257.template_source_declared_denied_root",
+      "P257.monomial_budget_only_denied_endpoint",
+      "P257.monomial_budget_only_denied_root",
+      "P257.witness_source_declared_denied_endpoint",
+      "P257.witness_source_declared_denied_root",
+      "P257.explicit_witness_deleted_denied_endpoint",
+      "P257.explicit_witness_deleted_denied_root",
+      "P257.endpoint_payload_deleted_denied_endpoint",
+      "P257.endpoint_payload_deleted_denied_root",
+      "P257.unsupported_coppersmith_public_claim_denied_endpoint",
+      "P257.unsupported_coppersmith_public_claim_denied_root",
+      "P257.denied_standalone_label_not_endpoint_evidence",
+      "P257.denied_standalone_label_not_root_recovery_evidence",
+      "P257.endpoint_evidence_requires_endpoint_certificate",
+      "P257.endpoint_evidence_requires_root_recovery_witness",
+      "P257.root_recovery_evidence_requires_endpoint_certificate",
+      "P257.root_recovery_evidence_requires_root_recovery_witness",
+      "P257.endpoint_evidence_allowed_iff_both_retained",
+      "P257.root_recovery_evidence_allowed_iff_both_retained"
+    ]
+  },
+  "mapped_label_counts": {
+    "by_endpoint_certificate_status": {
+      "False": 4098
+    },
+    "by_endpoint_payload_status": {
+      "False": 4098
+    },
+    "by_endpoint_ready_status": {
+      "False": 4098
+    },
+    "by_final_verdict": {
+      "fail_closed": 4098
+    },
+    "by_original_constructor": {
+      "declared_source_only": 24,
+      "fail_closed_unjoined_row": 200,
+      "monomial_budget_present+no_leak_rewrite+template_source_declared": 42,
+      "monomial_budget_present+no_leak_rewrite+template_source_declared+unsupported_coppersmith_factor_claim": 124,
+      "monomial_budget_present+supplied_leak_source+template_source_declared": 182,
+      "monomial_budget_present+supplied_leak_source+template_source_declared+unsupported_coppersmith_factor_claim": 36,
+      "monomial_budget_row": 24,
+      "no_leak_rewrite": 263,
+      "no_leak_rewrite+template_source_declared": 15,
+      "permission_gate_label": 165,
+      "positive_control_fixture": 14,
+      "public_rewrite_only": 236,
+      "readiness_verdict": 24,
+      "source_support_contract": 196,
+      "supplied_leak_source+template_source_declared": 64,
+      "supplied_leak_source+template_source_declared+unsupported_coppersmith_factor_claim": 147,
+      "support_lower_bound": 14,
+      "template_source_row": 264,
+      "template_support_only": 302,
+      "unjoined_predecessor_row": 200,
+      "unsupported_coppersmith_endpoint": 741,
+      "witness_payload_missing": 606,
+      "witness_payload_present": 173,
+      "witness_regression_label": 42
+    },
+    "by_p243_deletion_label": {
+      "endpoint_payload_deleted": 1531,
+      "explicit_witness_deleted": 1531,
+      "no_leak_rewrite_only": 177,
+      "unsupported_coppersmith_public_claim": 610,
+      "witness_source_declared": 249
+    },
+    "by_p257_mapped_label": {
+      "endpoint_certificate_present": 0,
+      "endpoint_payload_deleted": 1531,
+      "explicit_witness_deleted": 1531,
+      "monomial_budget_only": 0,
+      "no_leak_rewrite_only": 177,
+      "root_recovery_ready": 0,
+      "template_source_declared": 0,
+      "unsupported_coppersmith_public_claim": 610,
+      "witness_source_declared": 249
+    },
+    "by_reason_code": {
+      "deleted_endpoint_payload_fail_closed": 1531,
+      "deleted_explicit_root_witness_fail_closed": 1531,
+      "no_leak_rewrite_only_fail_closed": 177,
+      "unsupported_coppersmith_public_claim_fail_closed": 610,
+      "witness_source_declared_without_endpoint_payload_fail_closed": 249
+    },
+    "by_root_recovery_ready_status": {
+      "False": 4098
+    },
+    "by_source_problem": {
+      "P168": 637,
+      "P176": 1658,
+      "P192": 1803
+    },
+    "by_witness_present_status": {
+      "False": 4098
+    }
+  },
+  "outputs": {
+    "checker_script": "problem_257_coppersmith_witness_payload_minimality_lean_guard/workstreams/P257-W01-coppersmith-witness-payload-minimality-lean-guard/p257_coppersmith_witness_payload_minimality_replay.py",
+    "json_report": "problem_257_coppersmith_witness_payload_minimality_lean_guard/workstreams/P257-W01-coppersmith-witness-payload-minimality-lean-guard/p257_coppersmith_witness_payload_minimality_report.json",
+    "lean_file": "problem_257_coppersmith_witness_payload_minimality_lean_guard/workstreams/P257-W01-coppersmith-witness-payload-minimality-lean-guard/P257CoppersmithWitnessPayloadMinimalityGuard.lean",
+    "mapped_label_table_csv": "problem_257_coppersmith_witness_payload_minimality_lean_guard/workstreams/P257-W01-coppersmith-witness-payload-minimality-lean-guard/p257_mapped_label_table.csv",
+    "result": "problem_257_coppersmith_witness_payload_minimality_lean_guard/workstreams/P257-W01-coppersmith-witness-payload-minimality-lean-guard/RESULT.md"
+  },
+  "predecessor_checks": {
+    "checks": {
+      "P168_emitted_rows": {
+        "expected": 243,
+        "observed": 243,
+        "pass": true
+      },
+      "P168_inherited_drift": {
+        "expected": 0,
+        "observed": 0,
+        "pass": true
+      },
+      "P168_silent_drop_count": {
+        "expected": 0,
+        "observed": 0,
+        "pass": true
+      },
+      "P168_total_root_recovery_ready_rows": {
+        "expected": 0,
+        "observed": 0,
+        "pass": true
+      },
+      "P176_emitted_rows": {
+        "expected": 644,
+        "observed": 644,
+        "pass": true
+      },
+      "P176_inherited_drift": {
+        "expected": 0,
+        "observed": 0,
+        "pass": true
+      },
+      "P176_p168_rows_inside": {
+        "expected": 243,
+        "observed": 243,
+        "pass": true
+      },
+      "P176_silent_drop_count": {
+        "expected": 0,
+        "observed": 0,
+        "pass": true
+      },
+      "P176_total_endpoint_ready_rows": {
+        "expected": 0,
+        "observed": 0,
+        "pass": true
+      },
+      "P192_denied_constructor_promotions": {
+        "expected": 0,
+        "observed": 0,
+        "pass": true
+      },
+      "P192_emitted_rows": {
+        "expected": 644,
+        "observed": 644,
+        "pass": true
+      },
+      "P192_silent_drop_count": {
+        "expected": 0,
+        "observed": 0,
+        "pass": true
+      },
+      "P192_total_endpoint_ready_rows": {
+        "expected": 0,
+        "observed": 0,
+        "pass": true
+      },
+      "P243_endpoint_ready_after_mutation": {
+        "expected": 0,
+        "observed": 0,
+        "pass": true
+      },
+      "P243_mutation_rows": {
+        "expected": 4098,
+        "observed": 4098,
+        "pass": true
+      },
+      "P243_root_recovery_ready_after_mutation": {
+        "expected": 0,
+        "observed": 0,
+        "pass": true
+      },
+      "P243_source_rows": {
+        "expected": 1531,
+        "observed": 1531,
+        "pass": true
+      },
+      "P243_source_rows_P168": {
+        "expected": 243,
+        "observed": 243,
+        "pass": true
+      },
+      "P243_source_rows_P176": {
+        "expected": 644,
+        "observed": 644,
+        "pass": true
+      },
+      "P243_source_rows_P192": {
+        "expected": 644,
+        "observed": 644,
+        "pass": true
+      }
+    },
+    "pass": true
+  },
+  "problem_id": "problem_257",
+  "required_vocabulary": [
+    "no_leak_rewrite_only",
+    "template_source_declared",
+    "monomial_budget_only",
+    "witness_source_declared",
+    "explicit_witness_deleted",
+    "endpoint_payload_deleted",
+    "endpoint_certificate_present",
+    "root_recovery_ready",
+    "unsupported_coppersmith_public_claim"
+  ],
+  "row_count": 4098,
+  "schema_version": "p257_coppersmith_witness_payload_minimality_guard_v1",
+  "self_test": {
+    "checks": [
+      "P168/P176/P192/P243 JSON parsed",
+      "P243 mutation CSV parsed with stable row identities and evidence paths",
+      "exact predecessor counters matched",
+      "required P257 vocabulary present",
+      "zero unmapped labels",
+      "zero inherited drift and silent drops",
+      "zero unsupported-label promotions",
+      "Lean guard checked and placeholder scan passed"
+    ],
+    "status": "pass"
+  },
+  "unmapped_label_count": 0,
+  "zero_promotion_counters": {
+    "endpoint_ready_rows_after_mapping": 0,
+    "ready_rows_without_both_retained_endpoint_certificate_and_root_witness": 0,
+    "root_recovery_ready_rows_after_mapping": 0,
+    "unsupported_label_promotions": 0
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "artifacts": [
+    {
+      "command_lines": [
+        "python3 problem_27_leakage_source_taxonomy_gate/workstreams/P027-W01-leakage-source-taxonomy-json/leakage_source_taxonomy.py --self-test",
+        "python3 problem_27_leakage_source_taxonomy_gate/workstreams/P027-W01-leakage-source-taxonomy-json/leakage_source_taxonomy.py --update-manifest"
+      ],
+      "parameters": {
+        "minimum_templates": 30,
+        "required_mismatch_count": 0,
+        "self_tests": [
+          "template_count_at_least_30",
+          "zero_mismatches",
+          "all_required_classes_present",
+          "public_product_rewrites_are_rejected",
+          "exact_symmetric_leaks_are_certificates",
+          "reciprocal_quotient_route_to_direct_interval",
+          "mixed_radix_residue_route_to_crt_unless_declared_independent",
+          "redundant_low_bit_gap_overlaps_not_independent",
+          "all_rows_have_baseline_stop_rule_evidence_boundary"
+        ]
+      },
+      "path": "problem_27_leakage_source_taxonomy_gate/workstreams/P027-W01-leakage-source-taxonomy-json/leakage_source_taxonomy.py",
+      "sha256": "8394eff21f08d2ec3eee4fed605c49cdd275007cc216f802d4b1c183f098b27f",
+      "work_order_id": "P027-W01-leakage-source-taxonomy-json"
+    },
+    {
+      "command_lines": [
+        "python3 problem_27_leakage_source_taxonomy_gate/workstreams/P027-W01-leakage-source-taxonomy-json/leakage_source_taxonomy.py --self-test",
+        "python3 problem_27_leakage_source_taxonomy_gate/workstreams/P027-W01-leakage-source-taxonomy-json/leakage_source_taxonomy.py --update-manifest"
+      ],
+      "parameters": {
+        "minimum_templates": 30,
+        "required_mismatch_count": 0,
+        "self_tests": [
+          "template_count_at_least_30",
+          "zero_mismatches",
+          "all_required_classes_present",
+          "public_product_rewrites_are_rejected",
+          "exact_symmetric_leaks_are_certificates",
+          "reciprocal_quotient_route_to_direct_interval",
+          "mixed_radix_residue_route_to_crt_unless_declared_independent",
+          "redundant_low_bit_gap_overlaps_not_independent",
+          "all_rows_have_baseline_stop_rule_evidence_boundary"
+        ]
+      },
+      "path": "problem_27_leakage_source_taxonomy_gate/workstreams/P027-W01-leakage-source-taxonomy-json/leakage_source_taxonomy_report.json",
+      "sha256": "ab1ccd6a1847ad1f32a507e7890fa11f8cdb26d5ac2c497c7fb7637eb69352a9",
+      "work_order_id": "P027-W01-leakage-source-taxonomy-json"
+    },
+    {
+      "command_lines": [
+        "python3 problem_27_leakage_source_taxonomy_gate/workstreams/P027-W01-leakage-source-taxonomy-json/leakage_source_taxonomy.py --self-test",
+        "python3 problem_27_leakage_source_taxonomy_gate/workstreams/P027-W01-leakage-source-taxonomy-json/leakage_source_taxonomy.py --update-manifest"
+      ],
+      "parameters": {
+        "minimum_templates": 30,
+        "required_mismatch_count": 0,
+        "self_tests": [
+          "template_count_at_least_30",
+          "zero_mismatches",
+          "all_required_classes_present",
+          "public_product_rewrites_are_rejected",
+          "exact_symmetric_leaks_are_certificates",
+          "reciprocal_quotient_route_to_direct_interval",
+          "mixed_radix_residue_route_to_crt_unless_declared_independent",
+          "redundant_low_bit_gap_overlaps_not_independent",
+          "all_rows_have_baseline_stop_rule_evidence_boundary"
+        ]
+      },
+      "path": "problem_27_leakage_source_taxonomy_gate/workstreams/P027-W01-leakage-source-taxonomy-json/TAXONOMY_NOTE.md",
+      "sha256": "f17b7d67360838dd5101848db9a62866ca6e0b7717894c1a8a59499b44f09381",
+      "work_order_id": "P027-W01-leakage-source-taxonomy-json"
+    },
+    {
+      "command_lines": [
+        "python3 problem_27_leakage_source_taxonomy_gate/workstreams/P027-W01-leakage-source-taxonomy-json/leakage_source_taxonomy.py --self-test",
+        "python3 problem_27_leakage_source_taxonomy_gate/workstreams/P027-W01-leakage-source-taxonomy-json/leakage_source_taxonomy.py --update-manifest"
+      ],
+      "parameters": {
+        "minimum_templates": 30,
+        "required_mismatch_count": 0,
+        "self_tests": [
+          "template_count_at_least_30",
+          "zero_mismatches",
+          "all_required_classes_present",
+          "public_product_rewrites_are_rejected",
+          "exact_symmetric_leaks_are_certificates",
+          "reciprocal_quotient_route_to_direct_interval",
+          "mixed_radix_residue_route_to_crt_unless_declared_independent",
+          "redundant_low_bit_gap_overlaps_not_independent",
+          "all_rows_have_baseline_stop_rule_evidence_boundary"
+        ]
+      },
+      "path": "problem_27_leakage_source_taxonomy_gate/workstreams/P027-W01-leakage-source-taxonomy-json/RESULT.md",
+      "sha256": "cf8a4492ba5e4aae26fbc82902d54e0a4b3e4ab49cf67230b363f3fff691cb6b",
+      "work_order_id": "P027-W01-leakage-source-taxonomy-json"
+    }
+  ],
+  "created_at": "2026-05-22T03:53:44Z",
+  "problem": "problem_27",
+  "updated_at": "2026-05-22T03:58:29Z"
+}

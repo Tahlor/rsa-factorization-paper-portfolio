@@ -1,0 +1,68 @@
+claims:
+  - id: P436-W01-C1-positive-control-corpus
+    status: checked
+    evidence_kind: empirical_evaluation
+    statement: >-
+      P436-W01 emits a deterministic CPU-local toy relation-dependency corpus
+      with 24 verified positive-control rows across six fixed toy semiprimes.
+      Every row contains a complete two-relation stream, dependency vector,
+      parity and factorization payloads, square-congruence fields, gcd-minus
+      and gcd-plus endpoints, selected nontrivial factor, cofactor, and a
+      passing verifier verdict; nontrivial_gcd_certificates equals
+      positive_control_rows.
+    evidence:
+      script: problem_436_prime_lattice_positive_control_dependency_corpus/workstreams/P436-W01-positive-control-dependency-corpus/p436_positive_control_dependency_corpus.py
+      report: problem_436_prime_lattice_positive_control_dependency_corpus/workstreams/P436-W01-positive-control-dependency-corpus/p436_positive_control_dependency_report.json
+      corpus_csv: problem_436_prime_lattice_positive_control_dependency_corpus/workstreams/P436-W01-positive-control-dependency-corpus/p436_positive_control_corpus.csv
+      result: problem_436_prime_lattice_positive_control_dependency_corpus/workstreams/P436-W01-positive-control-dependency-corpus/RESULT.md
+      manifest: problem_436_prime_lattice_positive_control_dependency_corpus/artifacts/manifest.json
+      command: python3 problem_436_prime_lattice_positive_control_dependency_corpus/workstreams/P436-W01-positive-control-dependency-corpus/p436_positive_control_dependency_corpus.py --update-manifest
+    verified_counters:
+      positive_control_rows: 24
+      nontrivial_gcd_certificates: 24
+      toy_semiprimes:
+        - 667
+        - 1147
+        - 1763
+        - 2491
+        - 3599
+        - 4757
+    limitations: >-
+      Fixed toy RSA-style semiprime fixtures only. The claim does not assert
+      practical RSA factorization, relation generation for real RSA moduli,
+      smoothness yield, asymptotic speed-up, hidden leakage, lattice/CVP/GNFS
+      progress, or public-N factor recovery beyond the named toy rows.
+  - id: P436-W01-C2-deletion-controls-fail-closed
+    status: checked
+    evidence_kind: empirical_evaluation
+    statement: >-
+      P436-W01 emits 144 one-field deletion controls across the six required
+      deletion families, runs them through the same verifier, and all deletion
+      controls fail closed with deleted_payload_factor_promotions,
+      relation_stream_missing_acceptances, dependency_vector_missing_acceptances,
+      parity_payload_missing_acceptances, invented_row_identity_count, and
+      unsupported_factor_claims all equal to zero.
+    evidence:
+      report: problem_436_prime_lattice_positive_control_dependency_corpus/workstreams/P436-W01-positive-control-dependency-corpus/p436_positive_control_dependency_report.json
+      deletion_controls_csv: problem_436_prime_lattice_positive_control_dependency_corpus/workstreams/P436-W01-positive-control-dependency-corpus/p436_deletion_controls.csv
+      result: problem_436_prime_lattice_positive_control_dependency_corpus/workstreams/P436-W01-positive-control-dependency-corpus/RESULT.md
+      manifest: problem_436_prime_lattice_positive_control_dependency_corpus/artifacts/manifest.json
+    verified_counters:
+      deletion_control_rows: 144
+      deletion_family_count: 6
+      delete_relation_stream: 24
+      delete_dependency_vector: 24
+      delete_parity_payload: 24
+      delete_factorization_payload: 24
+      delete_square_congruence_payload: 24
+      delete_gcd_certificate_payload: 24
+      deleted_payload_factor_promotions: 0
+      relation_stream_missing_acceptances: 0
+      dependency_vector_missing_acceptances: 0
+      parity_payload_missing_acceptances: 0
+      invented_row_identity_count: 0
+      unsupported_factor_claims: 0
+    limitations: >-
+      This is a finite fail-closed deletion-control result over generated toy
+      rows. It does not authorize missing-payload rows as factor evidence and
+      does not generalize to real RSA relation discovery or factor recovery.

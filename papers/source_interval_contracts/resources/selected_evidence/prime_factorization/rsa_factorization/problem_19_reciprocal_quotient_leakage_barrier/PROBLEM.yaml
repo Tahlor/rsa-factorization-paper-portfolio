@@ -1,0 +1,63 @@
+problem:
+  id: problem_19
+  title: "Reciprocal Quotient Leakage Barrier"
+  slug: reciprocal_quotient_leakage_barrier
+  created_at: 2026-05-21T23:09:01Z
+  source_candidate: "candidate_reciprocal_quotient_leakage_barrier_20260521T183808Z"
+  contribution_route: "barrier_result"
+  source_type: "self_originated"
+  summary: |-
+    Test whether reciprocal or quotient-style RSA side information is anything more than interval leakage with a different coordinate system.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "empirical_demo"
+  success_metric: |-
+    A reproducible benchmark JSON catalogue over 32-96 bit samples shows either a reciprocal threshold whose Coppersmith proxy beats direct interval enumeration by at least 10x, or exact interval-width evidence proving no advantage for the tested family.
+  baseline: |-
+    P010 covers p+q, phi(N), and |p-q| truncation; P005 covers midpoint/gap intervals. Neither covers quotient or reciprocal-style leakage such as floor(2^t/p) or approximate q/p.
+  selection_score: "8"
+  selection_rationale: |-
+    Novelty/importance/tractability: avoids closed leakage models, tests a precise adjacent family, and can be decided by exact CPU enumeration and inequalities.
+  first_artifact: |-
+    Build a reciprocal-leakage benchmark catalogue varying known high bits of floor(2^t/p), floor(2^t/q), and q/p approximants, reporting induced interval width, recovery cost, runtime, and comparison to P005/P010 baselines.
+  claim_boundary: |-
+    Claims are limited to explicitly supplied reciprocal or quotient leakage values. The candidate must not claim ordinary RSA leaks reciprocals and must compare against direct interval enumeration.
+  stop_condition: |-
+    Stop if all tested reciprocal leaks reduce to intervals where direct enumeration dominates, or if useful thresholds require factor-equivalent precision.
+  paper_potential: |-
+    A small barrier catalogue for reciprocal-style RSA semiprime leakage, showing when it is merely interval leakage in different coordinates.
+  next_thread_to_tug: |-
+    If reciprocal leakage yields a sharper polynomial system than direct intervals, route it to Coppersmith accounting; otherwise record it as another interval-equivalent barrier.
+  right_problem_rationale: |-
+    It is a concrete RSA leakage-barrier candidate with a local benchmark and conservative claim boundary.
+  deprecation_check: |-
+    This is not generic side-channel intake: it tests a precise algebraic leakage family adjacent to current symmetric and interval barriers with a fixed CPU-local metric.
+  source_motivation: |-
+    Current leakage tracks distinguish useful side information from direct enumeration costs. Reciprocal or quotient leakage is a natural adjacent family not yet mapped by P005/P010.
+  data_and_compute_plan: |-
+    CPU-only exact arithmetic over balanced semiprime samples, symbolic interval conversion for reciprocal/quotient leaks, and optional Lean inequalities bounding the induced p interval.
+  source_paths_or_urls:
+    - problem_5_interval_leakage_coppersmith_bridge/STATUS.md
+    - problem_10_symmetric_leakage_thresholds/STATUS.md
+    - problem_1_coppersmith_shift_synthesis/STATUS.md
+    - RESEARCH_FRONTIER_2026-05-21.md
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: "2026-05-21T23:26:15Z"
+  closed_by: "problem_19_manager"
+  close_reason: "route exhausted after reciprocal/quotient leakage catalogue found no 10x improvement over direct interval enumeration"
+  decision_basis: >-
+    Closed by manager review 2026-05-21T23:26:15Z: P019-W01 produced a
+    deterministic CPU-local catalogue with 15 generated balanced semiprime
+    samples at 32, 48, 64, 80, and 96 bits and 1188 rows across
+    floor(2^T/p), floor(2^T/q), and floor(2^U*q/p) explicit side-information
+    models. Every tested row was converted to exact induced factor intervals
+    and compared against direct interval enumeration. The recorded
+    Coppersmith-style accounting proxy justified zero follow-up rows by the
+    predeclared 10x metric. No non-speculative RSA-factorization successor
+    remains inside this explicit reciprocal/quotient leakage boundary without
+    widening into unsupported ordinary-RSA leakage claims, speculative
+    Coppersmith accounting, broader side-channel intake, GNFS tuning, remote
+    compute, or practical RSA-break claims.

@@ -1,0 +1,80 @@
+{
+  "artifacts": [
+    {
+      "blocker": null,
+      "commands": [
+        "python3 problem_345_square_gap_digest_mismatch_manifest_policy_bridge/workstreams/P345-W01-manifest-policy-bridge/p345_w01_manifest_policy_bridge.py --self-test",
+        "python3 problem_345_square_gap_digest_mismatch_manifest_policy_bridge/workstreams/P345-W01-manifest-policy-bridge/p345_w01_manifest_policy_bridge.py --self-test --update-manifest",
+        "python3 -m json.tool problem_345_square_gap_digest_mismatch_manifest_policy_bridge/workstreams/P345-W01-manifest-policy-bridge/p345_w01_manifest_policy_bridge_report.json >/dev/null",
+        "python3 -m json.tool problem_345_square_gap_digest_mismatch_manifest_policy_bridge/artifacts/manifest.json >/dev/null"
+      ],
+      "digest_gate": {
+        "actual_sha256": "e00b2417129388767bc0221df9cf81db7f70d4b4a84a09991f6d47af8d09184b",
+        "classification": "fail_closed_manifest_digest_mismatch",
+        "current_actual_sha256": "e00b2417129388767bc0221df9cf81db7f70d4b4a84a09991f6d47af8d09184b",
+        "effect": "provenance_blocker_not_endpoint_factor_evidence",
+        "expected_sha256": "e7e3b283d5a43c57d41c2ca486b08ebc3e804f6867684d2469d4cd4bc210c678",
+        "p269_recommendation": "fail_closed_on_precise_mismatch",
+        "p345_policy_decision": "deny_stale_manifest_digest",
+        "path": "problem_259_square_gap_fermat_policy_mutation_lean_guard/workstreams/P259-W01-square-gap-fermat-policy-mutation-lean-guard/p259_w01_policy_guard_report.json",
+        "status": "mismatch"
+      },
+      "digest_policy_decision_counts": {
+        "deny_stale_manifest_digest": 1
+      },
+      "input_paths": {
+        "p259_report": "problem_259_square_gap_fermat_policy_mutation_lean_guard/workstreams/P259-W01-square-gap-fermat-policy-mutation-lean-guard/p259_w01_policy_guard_report.json",
+        "p269_report": "problem_269_square_gap_fermat_policy_guard_independent_verifier/workstreams/P269-W01-p259-policy-guard-independent-verifier/p269_w01_independent_verification_report.json",
+        "p294_matrix": "problem_294_square_gap_fermat_policy_guard_mismatch_matrix/workstreams/P294-W01-mismatch-aware-count-matrix/p294_w01_p230_p259_matrix.csv",
+        "p294_report": "problem_294_square_gap_fermat_policy_guard_mismatch_matrix/workstreams/P294-W01-mismatch-aware-count-matrix/p294_w01_mismatch_aware_report.json",
+        "p310_certificate": "problem_310_square_gap_fermat_digest_mismatch_boundary_certificate/workstreams/P310-W01-provenance-boundary-certificate/p310_w01_provenance_boundary_certificate.json",
+        "p324_companion_rows": "problem_324_square_gap_fermat_fail_closed_digest_lean_boundary/workstreams/P324-W01-fail-closed-digest-lean-boundary/p324_w01_companion_rows.csv",
+        "p324_report": "problem_324_square_gap_fermat_fail_closed_digest_lean_boundary/workstreams/P324-W01-fail-closed-digest-lean-boundary/p324_w01_fail_closed_digest_boundary_report.json"
+      },
+      "input_sha256": {
+        "p259_report": "e00b2417129388767bc0221df9cf81db7f70d4b4a84a09991f6d47af8d09184b",
+        "p269_report": "463ab5f6e22d43f4adca00a5a15aeefdb15233227ef04b07db19b54bf1d62911",
+        "p294_matrix": "6d3cba1a9dee4c43b7d335eb08d693c9c2716bc971dae2ea3e4f1ed4181d21aa",
+        "p294_report": "06b621a8c6bbf1131eac4caf756cdfbfb928c5c60db4dfaa9e8235b5f6bd9943",
+        "p310_certificate": "194d9b26ff1259e84bd19a1bde7c4ef7d37b3c8add4ba8dd6f85a8a44d21e1e1",
+        "p324_companion_rows": "4a2e04b489f4805064edbd38a746155c6e31ec8f9f08c3e434ced4187bf0e744",
+        "p324_report": "0a26742acf83dfcd10b2d0e13c81979e3b8cd8f80cba9ba3d704b5f3cc42f71a"
+      },
+      "optional_lean_status": "not_emitted",
+      "output_paths": {
+        "bridge_csv": "problem_345_square_gap_digest_mismatch_manifest_policy_bridge/workstreams/P345-W01-manifest-policy-bridge/p345_w01_manifest_policy_bridge_rows.csv",
+        "report": "problem_345_square_gap_digest_mismatch_manifest_policy_bridge/workstreams/P345-W01-manifest-policy-bridge/p345_w01_manifest_policy_bridge_report.json",
+        "result": "problem_345_square_gap_digest_mismatch_manifest_policy_bridge/workstreams/P345-W01-manifest-policy-bridge/RESULT.md",
+        "script": "problem_345_square_gap_digest_mismatch_manifest_policy_bridge/workstreams/P345-W01-manifest-policy-bridge/p345_w01_manifest_policy_bridge.py"
+      },
+      "output_sha256": {
+        "bridge_csv": "cd2c7ab911e829cd64330d06cc19fe6af1fb11d84842e99f538ceee4d9cf5b92",
+        "report": "4eb358c69f01a53a35a3ea27891d690f5767ed097dea1fa2ba7be42e2bc6f193",
+        "result": "7fdbf14da056a03e09015e33d75b1e8a49f77fc8af23f4c8845aea0881552c86",
+        "script": "15f3f77a4a0205b6ea42dee26a7f1430f71629d9dba22dcb3ef31e0bdf2748fd"
+      },
+      "policy_decision_counts": {
+        "deny_fail_closed_row": 11,
+        "deny_nonendpoint": 87,
+        "retain_endpoint_direct_divisibility": 10,
+        "retain_endpoint_exact_square": 10,
+        "retain_endpoint_payload": 8
+      },
+      "problem_id": "problem_345",
+      "proof_escape_scan_status": "not_applicable_no_lean_emitted",
+      "row_counts": {
+        "fail_closed_rows": 11,
+        "forbidden_endpoint_evidence_promotions": 0,
+        "matrix_rows": 126,
+        "nonendpoint_denied_rows": 87,
+        "retained_endpoint_rows": 28
+      },
+      "schema_version": "p345_artifact_manifest_entry_v1",
+      "self_test_status": "passed",
+      "status": "passed",
+      "work_order_id": "P345-W01-manifest-policy-bridge"
+    }
+  ],
+  "created_at": "2026-05-24T00:59:58Z",
+  "problem": "problem_345"
+}

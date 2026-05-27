@@ -1,0 +1,38 @@
+{
+  "artifacts": [
+    {
+      "path": "problem_76_nonunit_product_residue_gcd_precondition_gate/workstreams/P076-W01-nonunit-product-residue-gcd-precondition-gate/nonunit_product_residue_gcd_gate.py",
+      "sha256": "034b5b3e792df1708119d86a8aebf49eefe20f09733083f30daf40e2a4767f79",
+      "description": "Deterministic pure-Python replay with internal self-tests for the P076 unit/nonunit gcd precondition gate.",
+      "commands": [
+        "python3 problem_76_nonunit_product_residue_gcd_precondition_gate/workstreams/P076-W01-nonunit-product-residue-gcd-precondition-gate/nonunit_product_residue_gcd_gate.py --self-test --write-json"
+      ]
+    },
+    {
+      "path": "problem_76_nonunit_product_residue_gcd_precondition_gate/workstreams/P076-W01-nonunit-product-residue-gcd-precondition-gate/nonunit_product_residue_gcd_gate_report.json",
+      "sha256": "d2d8e471f83a454bb99e5fc6637aeb09bbb19d39a5e31e6d45861a60556b868a",
+      "description": "Compact replay JSON report covering 26 generated rows, 10 unit rows, 16 nonunit rows, and zero classification mismatches.",
+      "commands": [
+        "python3 -m json.tool problem_76_nonunit_product_residue_gcd_precondition_gate/workstreams/P076-W01-nonunit-product-residue-gcd-precondition-gate/nonunit_product_residue_gcd_gate_report.json >/dev/null"
+      ]
+    },
+    {
+      "path": "problem_76_nonunit_product_residue_gcd_precondition_gate/workstreams/P076-W01-nonunit-product-residue-gcd-precondition-gate/NonunitProductResidueGcdGate.lean",
+      "sha256": "aabf703ca063228ddacf5d467c709a77771e8083a80f3a82985d8ed93eb53ad3",
+      "description": "Standalone Std-only Lean theorem file for the gcd common-divisor and nontrivial-divisor boundary.",
+      "commands": [
+        "lean problem_76_nonunit_product_residue_gcd_precondition_gate/workstreams/P076-W01-nonunit-product-residue-gcd-precondition-gate/NonunitProductResidueGcdGate.lean",
+        "rg -n \"s[o]rry|adm[i]t|ax[i]om|uns[a]fe\" problem_76_nonunit_product_residue_gcd_precondition_gate/workstreams/P076-W01-nonunit-product-residue-gcd-precondition-gate"
+      ]
+    },
+    {
+      "path": "problem_76_nonunit_product_residue_gcd_precondition_gate/workstreams/P076-W01-nonunit-product-residue-gcd-precondition-gate/RESULT.md",
+      "sha256": "328b9d40c5e75bdebbe3b9d1b9036704682d2c1b651d21f323c19efa62c9ed85",
+      "description": "Structured W01 result note with commands, replay summary, Lean theorem names, claim boundary, and paper effect.",
+      "commands": []
+    }
+  ],
+  "created_at": "2026-05-22T10:47:42Z",
+  "problem": "problem_76",
+  "updated_at": "2026-05-22T10:54:36Z"
+}

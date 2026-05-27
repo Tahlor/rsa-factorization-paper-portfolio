@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "path": "problem_88_phi_lambda_dual_source_consistency_gate/workstreams/P088-W01-dual-source-consistency-gate/dual_source_consistency_replay.py",
+      "sha256": "246b9870215ab8b82dedb64aff96707cccb3c3b9501259dccf5967fe2bc15223",
+      "type": "replay_script"
+    },
+    {
+      "path": "problem_88_phi_lambda_dual_source_consistency_gate/workstreams/P088-W01-dual-source-consistency-gate/replay_report.json",
+      "sha256": "ed9406c66efb7e02843e4376ca21696a0a17e63a2484a1e8ee2422d38910856a",
+      "type": "compact_json_report"
+    },
+    {
+      "path": "problem_88_phi_lambda_dual_source_consistency_gate/workstreams/P088-W01-dual-source-consistency-gate/DualSourceConsistencyGate.lean",
+      "sha256": "06e294530f159e17c1642da07470fa767dad98fdb61bcda6c2050e3863a2e99e",
+      "type": "standalone_lean_gate"
+    },
+    {
+      "path": "problem_88_phi_lambda_dual_source_consistency_gate/workstreams/P088-W01-dual-source-consistency-gate/RESULT.md",
+      "sha256": "42b17c1cfb861426a4b66228391aa778c9ac00a639eb7a2a2c60ddefd3985b84",
+      "type": "worker_result"
+    }
+  ],
+  "commands": [
+    "python3 problem_88_phi_lambda_dual_source_consistency_gate/workstreams/P088-W01-dual-source-consistency-gate/dual_source_consistency_replay.py --self-test",
+    "lean problem_88_phi_lambda_dual_source_consistency_gate/workstreams/P088-W01-dual-source-consistency-gate/DualSourceConsistencyGate.lean",
+    "rg -n \"s[o]rry|adm[i]t|ax[i]om|uns[a]fe\" problem_88_phi_lambda_dual_source_consistency_gate/workstreams/P088-W01-dual-source-consistency-gate",
+    "python3 -m json.tool problem_88_phi_lambda_dual_source_consistency_gate/workstreams/P088-W01-dual-source-consistency-gate/replay_report.json >/dev/null",
+    "python3 -m json.tool problem_88_phi_lambda_dual_source_consistency_gate/artifacts/manifest.json >/dev/null"
+  ],
+  "created_at": "2026-05-22T13:02:02Z",
+  "inputs": [
+    {
+      "path": "problem_30_totient_carmichael_leak_certificate_boundary/workstreams/P030-W01-phi-lambda-bridge-certificate/fixtures.json",
+      "sha256": "24a842480f71046a53e7a013955bc998108331a7325e13bacd22be2b8723bbd1"
+    },
+    {
+      "path": "problem_30_totient_carmichael_leak_certificate_boundary/workstreams/P030-W01-phi-lambda-bridge-certificate/results.json",
+      "sha256": "304bc8e5e39d611eba88daadc4ef09f41768b0be9688442433432b9d8b20b5a3"
+    },
+    {
+      "path": "problem_74_lambda_cofactor_divisor_set_formal_gate/workstreams/P074-W01-lambda-cofactor-divisor-set-formal-gate/replay_report.json",
+      "sha256": "288fe7f3429107020de53c58f98116c17a19064f13e34b7ebab55737785401da"
+    },
+    {
+      "path": "problem_45_bare_lambda_cofactor_ambiguity_gate/workstreams/P045-W01-bare-lambda-cofactor-catalogue/catalogue.json",
+      "sha256": "d98c8e38430357612902452e8fd6e599de2b49a9e1e7949cb8149ab6cfad869f"
+    }
+  ],
+  "parameters": {
+    "predicate_order": [
+      "reject_missing_cofactor",
+      "reject_phi_lambda_cofactor_mismatch",
+      "reject_discriminant_not_square",
+      "reject_factor_side_condition_mismatch",
+      "accepted_dual_source_consistent"
+    ],
+    "selected_row_ids": [
+      "p030_valid_lambda_cofactor_65",
+      "p074_p030_replay_valid_lambda_cofactor_65",
+      "p074_generated_001_small_divisor_candidate",
+      "p045_generated_001_product_side_condition_failure",
+      "p045_generated_001_bare_lambda_no_cofactor",
+      "p045_generated_001_small_divisor_candidate_true_phi_control"
+    ]
+  },
+  "problem": "problem_88",
+  "updated_at": "2026-05-22T13:11:50Z",
+  "work_order": "P088-W01-dual-source-consistency-gate"
+}

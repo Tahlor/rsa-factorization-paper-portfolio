@@ -1,0 +1,71 @@
+problem:
+  id: problem_216
+  title: "Factor Certificate Public/Private Control Mutation Suite"
+  slug: factor_certificate_public_private_control_mutation_suite
+  created_at: 2026-05-23T05:36:19Z
+  source_candidate: "candidate_factor_certificate_public_private_control_mutation_suite_20260523T051939Z"
+  contribution_route: "barrier_result"
+  source_type: "self_originated"
+  summary: |-
+    Test factor-certificate public-discovery boundaries with adversarial mutations of retained certificate fixtures.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "empirical_demo"
+  success_metric: |-
+    Generate at least 20 deterministic fixture mutations from P011 valid/invalid certificates; report zero schema-invalid acceptances, zero private_seeded_only rows classified as public_discovery_present, and zero public claims without endpoint_payload_present or a direct certificate.
+  baseline: |-
+    P011 proof-carrying factor certificate kernel, P102 factor-seeded certificate provenance gate, P186 factor-certificate public-discovery control matrix, and P202 factor-certificate taxonomy control bridge.
+  selection_score: "9"
+  selection_rationale: |-
+    Certificate tracks are closest to positive claims, so a mutation suite would materially reduce false positives and give the scheduler concrete evidence to require before promoting certificate-based candidates.
+  first_artifact: |-
+    Emit a mutation-suite report over valid and invalid certificate fixtures with direct_divisor_certificate, square_congruence_gcd_certificate, private_seeded_only, public_discovery_present, schema_invalid, endpoint_payload_present, and unsupported_public_claim labels.
+  claim_boundary: |-
+    Finite retained proof-carrying certificate, schema-validity, provenance, public-discovery, private-seeded, endpoint-payload, and direct-certificate rows only; no new factor search, relation generation, hidden seed use, practical RSA break, GNFS tuning, GPU or remote compute, paid API, private credential, bounty, or leaderboard work.
+  stop_condition: |-
+    Stop if P202 already covers mutation controls, if fixtures cannot be mutated without inventing evidence fields, or if progress requires discovering new factors.
+  paper_potential: |-
+    Section potential: a public/private factor-certificate control suite. A non-specialist abstract can say a certificate may verify a factor when it carries a public endpoint payload, but private-seeded provenance and schema-invalid rows are not evidence that a public RSA modulus was factored.
+  next_thread_to_tug: |-
+    Use P011 valid/invalid fixtures as mutation inputs, then classify each mutated row under the P186/P202 taxonomy and P102 provenance labels.
+  right_problem_rationale: |-
+    Fits exact certificate verifier-boundary work and starts from CPU-local fixture mutation with Lean-checkable certificates available.
+  deprecation_check: |-
+    Deprecate before promotion if P202 already includes adversarial private-seed/public-discovery mutation controls tied back to P011 fixtures.
+  source_motivation: |-
+    P011 defines proof-carrying factor certificates and valid/invalid fixtures; P102 labels factor-seeded provenance; P186 separates public-discovery controls; P202 bridges the taxonomy in Lean. Their combination can test whether private-seeded rows are ever misclassified as public factor discoveries.
+  data_and_compute_plan: |-
+    CPU-local JSON fixture mutation and optional Lean replay; no factor search, GPUs, paid APIs, private credentials, bounties, leaderboards, remote accelerators, or GNFS tuning.
+  source_paths_or_urls:
+    - problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W01-factor-certificate-kernel/factor_certificate_kernel.lean
+    - problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/valid_certificates.json
+    - problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/invalid_certificates.json
+    - problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W01-factor-seeded-provenance-linter/provenance_linter_report.json
+    - problem_186_factor_certificate_public_discovery_control_matrix/workstreams/P186-W01-factor-certificate-public-discovery-control-matrix/control_matrix_report.json
+    - problem_202_factor_certificate_taxonomy_control_bridge/workstreams/P202-W01-factor-certificate-taxonomy-control-bridge/taxonomy_control_bridge_summary.json
+    - problem_202_factor_certificate_taxonomy_control_bridge/workstreams/P202-W01-factor-certificate-taxonomy-control-bridge/FactorCertificateTaxonomyControlBridge.lean
+  publication_triage:
+    schema_version: publication_triage_v1
+    source: manager_review
+    abstract: |-
+      This completed problem tested whether adversarial mutations of retained P011 factor-certificate fixtures could accidentally look like public RSA factor discovery. The deterministic CPU-local P216-W01 replay classified 42 mutations over three valid and one invalid P011 fixture against the named P102/P186/P202 provenance and taxonomy controls. All requested guard totals were zero: schema-invalid rows, private-seeded-only rows, unsupported public claims, and public claims missing endpoint payload were not accepted as public discoveries.
+    what_happened: "P216-W01 produced a rerunnable CPU-local mutation suite, JSON report, CSV table, manifest entry, and checked claim over 42 deterministic retained-fixture mutations."
+    why_it_matters: |-
+      Certificate tracks are close to positive RSA-factorization claims because a valid certificate can verify a nontrivial factor. This result gives the scheduler paper-facing evidence that private-seeded provenance, malformed schema rows, unsupported public claims, and endpoint-payload omissions are not enough to claim that a public modulus was factored.
+    stopped_because: "The stated success metric is achieved by W01: at least 20 mutations were generated and the required public/private guard totals are zero, so no speculative follow-up is needed."
+    stop_category: goal_achieved
+    stop_label: "closed; finite mutation-suite guard result achieved"
+    recommendation: section_in_publication
+    recommendation_label: "Use as a certificate-control section table and guard summary"
+    meta_review_score_100: 76
+    novelty_usefulness_score_100: 84
+    progress_score_100: 100
+    confidence_score_100: 82
+    evidence_kind: empirical_evaluation
+    evidence_label: "P216-W01 deterministic mutation suite: 42 rows, zero requested guard violations"
+    started_at: "2026-05-23T05:36:19Z"
+    stopped_at: "2026-05-23T05:50:02Z"
+
+status:
+  lifecycle: closed
+  manager_review_required: false

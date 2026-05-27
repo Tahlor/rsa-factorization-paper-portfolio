@@ -1,0 +1,45 @@
+{
+  "artifacts": [
+    {
+      "bytes": 20935,
+      "path": "problem_45_bare_lambda_cofactor_ambiguity_gate/workstreams/P045-W01-bare-lambda-cofactor-catalogue/bare_lambda_cofactor_catalogue.py",
+      "sha256": "c1b2152220c8e3fe4e8da2105e5ab5cef15facdc2e7489eb6c9b3e61229ec6b7",
+      "work_order_id": "P045-W01-bare-lambda-cofactor-catalogue"
+    },
+    {
+      "bytes": 627993,
+      "path": "problem_45_bare_lambda_cofactor_ambiguity_gate/workstreams/P045-W01-bare-lambda-cofactor-catalogue/catalogue.json",
+      "sha256": "d98c8e38430357612902452e8fd6e599de2b49a9e1e7949cb8149ab6cfad869f",
+      "work_order_id": "P045-W01-bare-lambda-cofactor-catalogue"
+    },
+    {
+      "bytes": 4196,
+      "path": "problem_45_bare_lambda_cofactor_ambiguity_gate/workstreams/P045-W01-bare-lambda-cofactor-catalogue/RESULT.md",
+      "sha256": "a2623c3c855e73f01c701ddf2e6677a5256ee477f8717b3e01a232f2b86fc26e",
+      "work_order_id": "P045-W01-bare-lambda-cofactor-catalogue"
+    }
+  ],
+  "created_at": "2026-05-22T06:45:21Z",
+  "latest_work_order": {
+    "command_lines": [
+      "python3 problem_45_bare_lambda_cofactor_ambiguity_gate/workstreams/P045-W01-bare-lambda-cofactor-catalogue/bare_lambda_cofactor_catalogue.py --self-test",
+      "python3 problem_45_bare_lambda_cofactor_ambiguity_gate/workstreams/P045-W01-bare-lambda-cofactor-catalogue/bare_lambda_cofactor_catalogue.py --update-manifest",
+      "python3 -m json.tool problem_45_bare_lambda_cofactor_ambiguity_gate/workstreams/P045-W01-bare-lambda-cofactor-catalogue/catalogue.json >/dev/null",
+      "python3 -m json.tool problem_45_bare_lambda_cofactor_ambiguity_gate/artifacts/manifest.json >/dev/null"
+    ],
+    "id": "P045-W01-bare-lambda-cofactor-catalogue",
+    "parameters": {
+      "candidate_classes": [
+        "true_cofactor_certificate",
+        "small_divisor_candidate",
+        "nonsquare_discriminant_candidate",
+        "product_side_condition_failure",
+        "bare_lambda_no_cofactor"
+      ],
+      "generated_semiprimes": 120,
+      "p030_fixture_count": 4
+    }
+  },
+  "problem": "problem_45",
+  "updated_at": "2026-05-22T06:50:46Z"
+}

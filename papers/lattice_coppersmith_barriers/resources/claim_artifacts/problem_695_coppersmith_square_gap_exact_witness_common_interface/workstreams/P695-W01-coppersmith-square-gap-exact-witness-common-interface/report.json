@@ -1,0 +1,126 @@
+{
+  "artifact_kind": "Coppersmith/square-gap exact-witness common interface report plus CSV and Std-only Lean skeleton",
+  "blockers": [],
+  "claim_boundary": "Finite exact-witness certificate interface over completed toy RSA-semiprime P643/P666/P676/P679 artifacts only. No root recovery, square-gap search, Fermat scan, factor search, Coppersmith/lattice/GNFS execution, GPU, remote compute, paid APIs, private credentials, bounties, leaderboards, or practical RSA-break claim.",
+  "common_exact_witness_certificate_predicate": {
+    "accepted_retained_positive_requires": [
+      "explicit retained Coppersmith exact-root status or retained square-gap exact-witness status",
+      "explicit product or certificate payload status",
+      "explicit source identity",
+      "explicit source row or fixture identity",
+      "row-local no-inference guard",
+      "explicit P679 P011 witness-link evidence joined by source problem and source row identifier"
+    ],
+    "defined_before_selecting_rows": true,
+    "fail_closed_policy": "Missing retained payload, product or certificate payload, source identity, row identity, no-inference guard, or P679 P011 witness-link fields become denied or blocker rows and are never inferred.",
+    "non_evidence": [
+      "root labels",
+      "threshold/template/known-bit summaries",
+      "gap summaries",
+      "midpoint summaries",
+      "residue or gap public-predicate labels",
+      "theorem names",
+      "graph adjacency",
+      "filenames",
+      "hashes",
+      "row order",
+      "aggregate counts",
+      "schema labels",
+      "predecessor prose",
+      "P685/P690 theorem proximity",
+      "summary-family names"
+    ]
+  },
+  "counters": {
+    "accepted_rows_missing_common_field_count": 0,
+    "aggregate_count_acceptances": 0,
+    "coppersmith_denied_control_rows": 491,
+    "coppersmith_execution_count": 0,
+    "coppersmith_retained_positive_controls": 24,
+    "duplicate_predecessor_rows_promoted": 0,
+    "exact_witness_family_count": 2,
+    "factor_search_count": 0,
+    "fermat_search_count": 0,
+    "field_inference_count": 0,
+    "filename_hash_or_row_order_acceptances": 0,
+    "gnfs_execution_count": 0,
+    "graph_adjacency_acceptances": 0,
+    "invented_payload_count": 0,
+    "invented_row_identity_count": 0,
+    "invented_source_identity_count": 0,
+    "invented_witness_link_count": 0,
+    "lattice_reduction_execution_count": 0,
+    "missing_input_count": 0,
+    "p011_witness_link_count": 48,
+    "p679_rows_promoted_as_new_evidence": 0,
+    "p685_or_p690_proximity_acceptances": 0,
+    "remote_or_gpu_execution_count": 0,
+    "retained_positive_count": 48,
+    "root_label_or_gap_summary_acceptance_count": 0,
+    "solver_execution_count": 0,
+    "square_gap_denied_control_rows": 126,
+    "square_gap_retained_positive_controls": 24,
+    "summary_negative_controls": 617,
+    "theorem_label_only_acceptances": 0,
+    "unparsable_input_count": 0,
+    "unsupported_factor_claims": 0
+  },
+  "duplicate_boundary": {
+    "duplicate_predecessor_rows_promoted": 0,
+    "p666_rows_used_as_predecessor_inputs_not_new_factor_evidence": true,
+    "p676_rows_used_as_predecessor_inputs_not_new_factor_evidence": true,
+    "p679_rows_promoted_as_new_evidence": 0,
+    "p679_rows_used_only_for_explicit_witness_linkage": true,
+    "p685_or_p690_used_only_as_duplicate_boundary_context": true
+  },
+  "generated_at": "2026-05-25T04:39:33.136087+00:00",
+  "input_paths": {
+    "p643_report": "problem_643_retained_certificate_minimal_field_schema/workstreams/P643-W01-retained-certificate-minimal-field-schema/report.json",
+    "p666_report": "problem_666_coppersmith_retained_exact_root_boundary_theorem/workstreams/P666-W01-coppersmith-retained-exact-root-boundary-theorem/report.json",
+    "p666_rows": "problem_666_coppersmith_retained_exact_root_boundary_theorem/workstreams/P666-W01-coppersmith-retained-exact-root-boundary-theorem/exact_root_boundary_rows.csv",
+    "p676_report": "problem_676_square_gap_retained_exact_witness_boundary_theorem/workstreams/P676-W01-square-gap-retained-exact-witness-boundary-theorem/report.json",
+    "p676_rows": "problem_676_square_gap_retained_exact_witness_boundary_theorem/workstreams/P676-W01-square-gap-retained-exact-witness-boundary-theorem/square_gap_exact_witness_boundary_rows.csv",
+    "p679_report": "problem_679_family_boundary_p011_factor_certificate_witness_checker/workstreams/P679-W01-family-boundary-p011-witness-checker/report.json",
+    "p679_rows": "problem_679_family_boundary_p011_factor_certificate_witness_checker/workstreams/P679-W01-family-boundary-p011-witness-checker/p011_witness_rows.csv"
+  },
+  "input_sha256": {
+    "p643_report": "700b771b507a7c6a7e0f9f987e4896849dc3b89ea0d3737e2553cb2e71e99ea3",
+    "p666_report": "437ce89363333bd9e74b3366e0e97589a81e65af3b9ef056f001d3aaa03cdfdc",
+    "p666_rows": "e38fb3c63aec3e8d6ff6ff5ca7ce16f00aaf6c4322c88343df3256b16054a169",
+    "p676_report": "6cf62ec95783453169cb4469f2b20f5221239dbddd6e0b8ef4dffcf4bfc242c4",
+    "p676_rows": "a0eb9c1391fd4064d71ae6886c78cbda1738cfb32897262a796b097e72fca2fa",
+    "p679_report": "ac71fd8ad97a2c5883727ab5eaaa092d06942c47c7bf206fb073036fad9dedf5",
+    "p679_rows": "30d11a87758c0a5c6437fca2276107f936d454ca2f1691722381a0936c28557a"
+  },
+  "output_paths": {
+    "coppersmith_square_gap_common_rows_csv": "problem_695_coppersmith_square_gap_exact_witness_common_interface/workstreams/P695-W01-coppersmith-square-gap-exact-witness-common-interface/coppersmith_square_gap_common_rows.csv",
+    "lean_skeleton": "problem_695_coppersmith_square_gap_exact_witness_common_interface/workstreams/P695-W01-coppersmith-square-gap-exact-witness-common-interface/CoppersmithSquareGapExactWitnessInterface.lean",
+    "report_json": "problem_695_coppersmith_square_gap_exact_witness_common_interface/workstreams/P695-W01-coppersmith-square-gap-exact-witness-common-interface/report.json"
+  },
+  "p643_schema_check": {
+    "required_retained_field_groups_witnessed": true,
+    "used_as_schema_check_not_as_row_evidence": true
+  },
+  "paper_effect": "Adds a bounded two-family exact-witness interface table and Lean skeleton. It strengthens the paper claim by separating retained Coppersmith exact-root and square-gap exact-witness payload evidence from root labels, gap summaries, theorem names, graph adjacency, filenames, hashes, row order, aggregate counts, schema labels, adjacent P685/P690 proximity, and prose.",
+  "problem_id": "problem_695",
+  "row_counts": {
+    "csv_rows_emitted": 665,
+    "p666_denied_control_rows": 491,
+    "p666_retained_exact_root_positive_rows": 24,
+    "p676_denied_control_rows": 126,
+    "p676_retained_exact_witness_positive_rows": 24,
+    "p679_explicit_or_support_witness_rows_indexed": 160
+  },
+  "schema_version": "p695_coppersmith_square_gap_exact_witness_common_interface_v1",
+  "status": "pass",
+  "witness_join_policy": {
+    "join_keys": [
+      "source_problem_id",
+      "source_row_or_fixture_id"
+    ],
+    "p676_square_gap_prefix_key": "P676 rows with ids of the form P650-POS-NNNN::fixture are joined only to matching P679 source row ids P650-POS-NNNN from the same source_problem_id.",
+    "p679_rows_promoted_as_new_evidence": 0,
+    "p679_rows_used_only_for_linkage": true
+  },
+  "work_order_id": "P695-W01-coppersmith-square-gap-exact-witness-common-interface"
+}

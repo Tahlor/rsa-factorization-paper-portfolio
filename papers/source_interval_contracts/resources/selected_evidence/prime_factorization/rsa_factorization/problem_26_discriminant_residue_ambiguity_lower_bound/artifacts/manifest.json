@@ -1,0 +1,82 @@
+{
+  "artifacts": [
+    {
+      "path": "problem_26_discriminant_residue_ambiguity_lower_bound/workstreams/P026-W01-residue-ambiguity-family/extract_residue_ambiguity_family.py",
+      "kind": "script",
+      "sha256": "47e853dee84f4d66ea38f268ca7f258f8bd90468e49d247d3d1d92b6c30e57ee",
+      "commands": [
+        "python3 problem_26_discriminant_residue_ambiguity_lower_bound/workstreams/P026-W01-residue-ambiguity-family/extract_residue_ambiguity_family.py --self-test",
+        "python3 problem_26_discriminant_residue_ambiguity_lower_bound/workstreams/P026-W01-residue-ambiguity-family/extract_residue_ambiguity_family.py --input problem_15_discriminant_residue_ambiguity_barrier/workstreams/P015-W01-discriminant-residue-catalogue/discriminant_residue_catalogue_results.json"
+      ],
+      "parameters": {
+        "source_json": "problem_15_discriminant_residue_ambiguity_barrier/workstreams/P015-W01-discriminant-residue-catalogue/discriminant_residue_catalogue_results.json",
+        "selection_rule": "Filter residue rows with modulus > 1, candidate_space_size > 1, and multiple_candidate_d_for_fixed_sample=true; rank by (distinct bit sizes, row count, minimum candidate_space_size, modulus)."
+      }
+    },
+    {
+      "path": "problem_26_discriminant_residue_ambiguity_lower_bound/workstreams/P026-W01-residue-ambiguity-family/residue_ambiguity_witnesses.json",
+      "kind": "witness_table",
+      "sha256": "e6ab8a1438f4c39eed856b4f4a5d383125766f351bb9356104dc0b62b90ae477",
+      "commands": [
+        "python3 problem_26_discriminant_residue_ambiguity_lower_bound/workstreams/P026-W01-residue-ambiguity-family/extract_residue_ambiguity_family.py --input problem_15_discriminant_residue_ambiguity_barrier/workstreams/P015-W01-discriminant-residue-catalogue/discriminant_residue_catalogue_results.json"
+      ],
+      "parameters": {
+        "selected_modulus": 16,
+        "selected_rows": 15,
+        "selected_bit_sizes": [32, 48, 64, 80, 96],
+        "minimum_recomputed_congruence_count": 67104768
+      }
+    },
+    {
+      "path": "problem_26_discriminant_residue_ambiguity_lower_bound/workstreams/P026-W01-residue-ambiguity-family/THEOREM_TARGET.md",
+      "kind": "theorem_target",
+      "sha256": "925fb0e9f22c9c886fd6acb896ddf582896b20dd1a743dd3a950887ab0411694",
+      "commands": [],
+      "parameters": {
+        "scope": "Natural-number residue candidate-discriminant non-singleton theorem target; no Lean proof check in W01."
+      }
+    },
+    {
+      "path": "problem_26_discriminant_residue_ambiguity_lower_bound/workstreams/P026-W01-residue-ambiguity-family/RESULT.md",
+      "kind": "result_note",
+      "sha256": "52baed9ab3891a784cefd89d28d8bb7ea3c33b7121cb0c33b9c749a8e2d0fd62",
+      "commands": [
+        "python3 problem_26_discriminant_residue_ambiguity_lower_bound/workstreams/P026-W01-residue-ambiguity-family/extract_residue_ambiguity_family.py --self-test",
+        "python3 problem_26_discriminant_residue_ambiguity_lower_bound/workstreams/P026-W01-residue-ambiguity-family/extract_residue_ambiguity_family.py --input problem_15_discriminant_residue_ambiguity_barrier/workstreams/P015-W01-discriminant-residue-catalogue/discriminant_residue_catalogue_results.json"
+      ],
+      "parameters": {
+        "claim_boundary": "Candidate-discriminant ambiguity under explicit residue side information only."
+      }
+    },
+    {
+      "path": "problem_26_discriminant_residue_ambiguity_lower_bound/workstreams/P026-W02-residue-candidate-lean-formalization/residue_candidate_certificate.lean",
+      "kind": "lean_certificate",
+      "sha256": "b8ff42a56e94374e8c0a505e8f3c6ab4d43f37cb6560491287aeddcfa6bc562a",
+      "commands": [
+        "lean problem_26_discriminant_residue_ambiguity_lower_bound/workstreams/P026-W02-residue-candidate-lean-formalization/residue_candidate_certificate.lean",
+        "rg -n \"sorry|admit|axiom|unsafe\" problem_26_discriminant_residue_ambiguity_lower_bound/workstreams/P026-W02-residue-candidate-lean-formalization"
+      ],
+      "parameters": {
+        "checked_theorems": [
+          "residueCandidates_nonSingleton_of_two_witnesses",
+          "p026_w01_compact_row_nonSingleton"
+        ],
+        "scope": "Natural-number predicate-level residue candidate non-singleton theorem under explicit interval/residue witnesses."
+      }
+    },
+    {
+      "path": "problem_26_discriminant_residue_ambiguity_lower_bound/workstreams/P026-W02-residue-candidate-lean-formalization/RESULT.md",
+      "kind": "result_note",
+      "sha256": "811bb41738b1bd4805777c13d0c03b994d9b7c95bde963741d9859f4f6d9f358",
+      "commands": [
+        "lean problem_26_discriminant_residue_ambiguity_lower_bound/workstreams/P026-W02-residue-candidate-lean-formalization/residue_candidate_certificate.lean",
+        "rg -n \"sorry|admit|axiom|unsafe\" problem_26_discriminant_residue_ambiguity_lower_bound/workstreams/P026-W02-residue-candidate-lean-formalization"
+      ],
+      "parameters": {
+        "claim_boundary": "Predicate-level candidate-discriminant non-singleton theorem only; W01 remains the finite P015-family evidence."
+      }
+    }
+  ],
+  "created_at": "2026-05-22T03:40:55Z",
+  "problem": "problem_26"
+}

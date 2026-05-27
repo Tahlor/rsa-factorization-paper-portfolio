@@ -1,0 +1,65 @@
+problem:
+  id: problem_72
+  title: "CFRAC Denominator-Free Equivalence Gate"
+  slug: cfrac_denominator_free_equivalence_gate
+  created_at: 2026-05-22T09:23:23Z
+  source_candidate: "candidate_cfrac_denominator_free_equivalence_gate_20260522T083854Z"
+  contribution_route: "unpublished_formalization"
+  source_type: "self_originated"
+  summary: |-
+    Formalize the corrected denominator-free CFRAC certificate formula behind the finite linter rows.
+  domain: "formal_methods"
+  field: "formal_methods"
+  progress_mode: "lean_proof"
+  success_metric: |-
+    Lean checks one denominator-free aggregate congruence lemma or records the exact proof blocker, and CPU replay accepts the corrected fixture while rejecting the compact-invalid fixture with zero reason-code mismatches.
+  baseline: |-
+    P014 corrected CFRAC y-construction, P059 certificate linter, and P011 factor-certificate kernel.
+  selection_score: "8"
+  selection_rationale: |-
+    P059 checks accept/reject rows; this candidate targets the theorem-level equivalence that justifies the corrected accepted rule.
+  first_artifact: |-
+    Prove or block a Lean lemma that the corrected CFRAC aggregate certificate uses x = product p_k mod N and y = sqrt(product r_k) mod N without denominator products, then replay one accepted and one rejected fixture.
+  claim_boundary: |-
+    Claims are limited to supplied continued-fraction square-congruence certificates and their denominator-free aggregate congruence formula. No relation-generation, CFRAC performance, arbitrary dependency discovery, or practical RSA break is claimed.
+  stop_condition: |-
+    Stop if P059 already proves the denominator-free theorem or if source artifacts do not retain enough corrected row structure for replay.
+  paper_potential: |-
+    A proof appendix for continued-fraction square-congruence certificates explaining the corrected denominator-free endpoint.
+  next_thread_to_tug: |-
+    Extract one P014 compact-invalid row and one W04 corrected accepted row, then state the no-denominator equality target before generalizing.
+  right_problem_rationale: |-
+    Fits the frontier as certificate infrastructure around RSA semiprime square-congruence factoring mechanisms.
+  deprecation_check: |-
+    Deprecate if the accepted certificate rule is already fully formalized by P059 or if denominator handling cannot be stated from stored certificate fields.
+  source_motivation: |-
+    P014 corrected a malformed compact CFRAC certificate formula and P059 linted finite fixtures. A denominator-free Lean equivalence would make the correction reusable.
+  data_and_compute_plan: |-
+    Lean theorem skeleton over finite products plus CPU replay over P014/P059 accepted and rejected fixtures. No new relation generation, remote compute, GPU work, paid APIs, private credentials, or GNFS tuning.
+  source_paths_or_urls:
+    - problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W04-cfrac-y-construction-correction/RESULT.md
+    - problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W04-cfrac-y-construction-correction/cfrac_y_correction_result.json
+    - problem_59_cfrac_certificate_linter_formal_gate/STATUS.md
+    - problem_59_cfrac_certificate_linter_formal_gate/workstreams/P059-W02-lean-supplied-certificate-predicate/supplied_certificate_predicate.lean
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: "2026-05-22T09:45:54Z"
+  closed_by: "problem_72_manager"
+  close_reason: "success metric met; supplied-row denominator-free CFRAC aggregate proof gate complete"
+  decision_basis: >-
+    Closed by manager review 2026-05-22T09:45:54Z: P072-W01 replayed the
+    corrected P014 compact fixture
+    `w04_compact_repair_32-0_factor_recovery_sample_0` as `ACCEPT` and the
+    paired malformed compact fixture
+    `w03_original_malformed_32-0_factor_recovery_sample_0` as
+    `SQUARE_CONGRUENCE_MISMATCH` with zero reason-code mismatches, while Lean
+    checked the finite denominator-free aggregate congruence endpoint. P072-W02
+    Lean-checked the reusable finite-list product-congruence theorem
+    `p072_w02_prodMod_square_eq_prodMod_of_rows`, square-root bridge
+    `p072_w02_square_root_bridge`, and W01 fixture instantiation
+    `p072_w02_recovers_w01_denominator_free_aggregate_congruence`, with no
+    placeholder-token matches. The stronger recurrence-level CFRAC theorem is
+    outside the current retained source-data boundary because P014-W04 does not
+    store full exact high-index convergent `p_k,q_k` rows.

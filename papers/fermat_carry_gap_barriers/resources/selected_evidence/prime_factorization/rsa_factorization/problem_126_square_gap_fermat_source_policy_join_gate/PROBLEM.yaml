@@ -1,0 +1,92 @@
+problem:
+  id: problem_126
+  title: "Square-Gap and Fermat Source-Policy Join Gate"
+  slug: square_gap_fermat_source_policy_join_gate
+  created_at: 2026-05-22T23:03:41Z
+  source_candidate: "candidate_square_gap_fermat_source_policy_join_gate_20260522T222301Z"
+  contribution_route: "barrier_result"
+  source_type: "self_originated"
+  summary: |-
+    Join square-gap filters, adaptive transcripts, close-prime lower bounds, and Fermat first-success proofs into one public-vs-supplied source policy.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "empirical_demo"
+  success_metric: |-
+    Classify P002, P006, P009, P025, all P067, and P078 retained rows with zero inherited drift; zero supplied-ratio or close-prime-seeded rows may be labelled public speedups.
+  baseline: |-
+    P002 square-gap filters; P006 adaptive transcript barrier; P009 Fermat gap lower bound; P025 balanced-gap offset bound; P067 supplied ratio table; P078 first-success replay.
+  selection_score: "8"
+  selection_rationale: |-
+    Useful because it blocks a common overclaim: treating supplied closeness or balance as if it came from N alone.
+  first_artifact: |-
+    Build a CPU linter with public_fixed_predicate_barrier, adaptive_transcript_no_public_gain, supplied_balance_ratio_endpoint, close_prime_first_success, and unsupported_public_speedup verdicts.
+  claim_boundary: |-
+    Finite retained square-gap/Fermat rows and source-policy labels only; no new Fermat search, close-prime detector, public-N shortcut theorem, GNFS tuning, or practical RSA break.
+  stop_condition: |-
+    Stop if fixed public predicates cannot be separated from supplied balance/close-prime side information, or if broad Fermat scans would be required.
+  paper_potential: |-
+    Section potential: a source-policy table distinguishing public fixed-predicate barriers from supplied close-prime or balance endpoint checks.
+  next_thread_to_tug: |-
+    Define common source-policy labels, then replay only retained rows.
+  right_problem_rationale: |-
+    Fits the four-slot RSA frontier as a source-backed semiprime factorization barrier with a local first artifact and conservative claim boundary.
+  deprecation_check: |-
+    Deprecate before promotion if an active or closed problem already contains the exact joined boundary, if row joins require invented provenance, or if the task drifts outside the stated CPU/Lean barrier scope.
+  source_motivation: |-
+    Square-gap and Fermat progress depends on source class; supplied balance or close-prime evidence must not be promoted as a public shortcut.
+  data_and_compute_plan: |-
+    CPU-local JSON/CSV replay and, where stated, a Std-only Lean skeleton over finite labels; no GPU, remote accelerator, paid API, private credential, bounty, leaderboard, or routine GNFS tuning.
+  source_paths_or_urls:
+    - problem_2_square_gap_residue_filters/artifacts/square_gap_filter_results.json
+    - problem_6_adaptive_square_gap_filter_barrier/artifacts/adaptive_transcript_results.json
+    - problem_9_fermat_gap_interval_density_barrier/artifacts/fermat_step_gap_witnesses.json
+    - problem_25_balanced_gap_fermat_offset_lower_bound/workstreams/P025-W01-balanced-gap-offset-lower-bound/balanced_gap_fixtures.json
+    - problem_67_supplied_balance_ratio_fermat_lower_bound/workstreams/P067-W01-supplied-balance-ratio-fermat-table/supplied_balance_ratio_fermat_table.json
+    - problem_78_close_prime_square_method_first_success_lean_gate/workstreams/P078-W01-close-prime-first-success-lean-replay/p055_replay_report.json
+  publication_triage:
+    schema_version: publication_triage_v1
+    source: manager_closure_20260522T231522Z
+    abstract: |-
+      Problem 126 produced a deterministic CPU-local source-policy linter over
+      720 retained square-gap and Fermat predecessor rows from P002, P006, P009,
+      P025, P067, and P078. The W01 table separates public fixed-predicate
+      barriers, adaptive transcript no-gain rows, Fermat lower-bound witnesses,
+      supplied balance/ratio endpoints, and close-prime first-success replay.
+      It records zero finite-claim inherited drift, zero unsupported
+      public-speedup rows, zero supplied balance/ratio rows promoted as public
+      speedups, and zero close-prime family rows promoted as public-N shortcuts.
+      No new Fermat search method, asymptotic speedup, or RSA break is claimed.
+    what_happened: "P126-W01 completed the finite linter with 720 covered rows and zero silent drops: 108 P002, 504 P006, five P009, eight P025, 90 P067, and five P078 rows."
+    why_it_matters: |-
+      This prevents a common RSA-factorization overclaim: treating supplied
+      balance, supplied ratio, close-prime family metadata, or adaptive
+      transcript evidence as if it were a public shortcut available from `N`
+      alone.
+    stopped_because: "The declared finite source-policy success metric was met by W01; further work would be manuscript packaging or a new upstream provenance problem, not another P126 solver step."
+    stop_category: goal_achieved
+    stop_label: "finite source-policy linter complete"
+    recommendation: section_in_publication
+    recommendation_label: "Use as square-gap/Fermat source-policy table"
+    meta_review_score_100: 72
+    novelty_usefulness_score_100: 80
+    progress_score_100: 100
+    confidence_score_100: 82
+    evidence_kind: empirical_evaluation
+    evidence_label: "CPU-local source-policy verdict table with manifest digests"
+    started_at: "2026-05-22T23:03:41Z"
+    stopped_at: "2026-05-22T23:15:22Z"
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: "2026-05-22T23:15:22Z"
+  closed_by: "problem_126_manager"
+  close_reason: "success metric met; square-gap/Fermat source-policy linter complete"
+  close_decision_basis: |-
+    P126-W01 covers all named predecessor rows with zero silent drops and zero
+    finite-claim inherited drift. It records zero unsupported public-speedup
+    rows, zero supplied balance/ratio rows promoted as public speedups, and
+    zero close-prime family rows promoted as public-N shortcuts. No second
+    solver work order is opened because the remaining work is manuscript
+    packaging or a new upstream provenance/formalization problem outside this
+    bounded source-policy objective.

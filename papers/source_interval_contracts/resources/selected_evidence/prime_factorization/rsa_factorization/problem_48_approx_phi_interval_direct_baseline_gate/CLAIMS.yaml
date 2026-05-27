@@ -1,0 +1,64 @@
+claims:
+  - id: P048-C0-no-promoted-claim-before-w01
+    status: superseded_by_w01
+    statement: >-
+      No Problem 48 factoring or barrier claim is promoted before the first
+      approximate-phi interval catalogue exists and is checked.
+    evidence:
+      - problem_48_approx_phi_interval_direct_baseline_gate/workstreams/P048-W01-approx-phi-interval-catalogue/RESULT.md
+    scope: >-
+      Historical placeholder boundary superseded after W01 completed.
+  - id: P048-C1-w01-supplied-approx-phi-catalogue
+    status: supported
+    statement: >-
+      The W01 deterministic CPU-local catalogue covers 122 explicitly supplied
+      approximate phi(N) interval records, including 120 generated rows and 2
+      valid P030 exact seed rows, with zero generated interval-arithmetic
+      mismatches, zero exact-row recovery failures, no missing direct
+      factor-interval baselines, and an explicit 10x direct-baseline verdict for
+      every row.
+    evidence:
+      - problem_48_approx_phi_interval_direct_baseline_gate/workstreams/P048-W01-approx-phi-interval-catalogue/approx_phi_interval_catalogue.py
+      - problem_48_approx_phi_interval_direct_baseline_gate/workstreams/P048-W01-approx-phi-interval-catalogue/approx_phi_interval_catalogue.json
+      - problem_48_approx_phi_interval_direct_baseline_gate/workstreams/P048-W01-approx-phi-interval-catalogue/RESULT.md
+      - problem_48_approx_phi_interval_direct_baseline_gate/artifacts/manifest.json
+    scope: >-
+      Finite supplied-side-information accounting only. The evidence does not
+      claim ordinary public-N leakage, side-channel acquisition,
+      Coppersmith/lattice speed-up, GNFS relevance, GPU or remote-compute
+      results, private-key recovery, or a practical RSA break.
+  - id: P048-C2-w01-finite-10x-generated-families
+    status: supported
+    statement: >-
+      Under W01's predeclared accounting metric, 25 finite generated toy rows
+      clear the 10x comparison against direct factor-interval candidate-space
+      size; the named generated families are generated_b32_s1,
+      generated_b32_s2, generated_b64_s1, and generated_b64_s2 at the radii
+      recorded in the JSON catalogue.
+    evidence:
+      - problem_48_approx_phi_interval_direct_baseline_gate/workstreams/P048-W01-approx-phi-interval-catalogue/approx_phi_interval_catalogue.json
+      - problem_48_approx_phi_interval_direct_baseline_gate/workstreams/P048-W01-approx-phi-interval-catalogue/RESULT.md
+    scope: >-
+      Finite generated-row accounting only; the metric compares exact
+      candidate-space counts induced by explicitly supplied phi intervals and is
+      not an attack, leakage source, or asymptotic speed-up claim.
+  - id: P048-C3-w02-direct-baseline-replay
+    status: supported
+    statement: >-
+      The W02 replay recomputes W01's direct factor interval, direct
+      candidate-space size, and beats_direct_10x verdict from W01 row fields
+      N, s_low, and s_high for all 122 W01 rows with zero mismatches. The
+      compact W02 table contains exactly the 25 W01 rows marked
+      beats_direct_10x=true, all in generated_b32_s1, generated_b32_s2,
+      generated_b64_s1, and generated_b64_s2.
+    evidence:
+      - problem_48_approx_phi_interval_direct_baseline_gate/workstreams/P048-W02-direct-baseline-derivation-table/replay_direct_baseline_table.py
+      - problem_48_approx_phi_interval_direct_baseline_gate/workstreams/P048-W02-direct-baseline-derivation-table/direct_baseline_10x_table.json
+      - problem_48_approx_phi_interval_direct_baseline_gate/workstreams/P048-W02-direct-baseline-derivation-table/DIRECT_BASELINE_NOTE.md
+      - problem_48_approx_phi_interval_direct_baseline_gate/workstreams/P048-W02-direct-baseline-derivation-table/RESULT.md
+      - problem_48_approx_phi_interval_direct_baseline_gate/artifacts/manifest.json
+    scope: >-
+      Replay of finite supplied approximate-phi interval records only. The
+      evidence does not claim ordinary public-N leakage, side-channel
+      acquisition, Coppersmith/lattice speed-up, GNFS relevance, GPU or
+      remote-compute results, private-key recovery, or a practical RSA break.

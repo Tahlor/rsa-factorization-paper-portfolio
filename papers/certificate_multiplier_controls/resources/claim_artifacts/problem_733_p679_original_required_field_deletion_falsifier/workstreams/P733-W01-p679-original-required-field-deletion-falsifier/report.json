@@ -1,0 +1,144 @@
+{
+  "artifact_kind": "p679_original_required_field_deletion_falsifier",
+  "blockers": [],
+  "claim_boundary": "Finite fail-closed mutation test over completed toy RSA-semiprime original P679 accepted rows only. No certificate discovery, factor search, leakage discovery, Coppersmith/lattice/GNFS execution, GPU/remote compute, paid APIs, private credentials, bounties, leaderboards, or practical RSA-break claim.",
+  "counters": {
+    "ambiguous_join_count": 0,
+    "blocker_mutation_count": 0,
+    "coppersmith_execution_count": 0,
+    "denied_mutation_count": 1904,
+    "factor_search_count": 0,
+    "generated_single_field_mutations": 1904,
+    "gnfs_execution_count": 0,
+    "inferred_row_identity_count": 0,
+    "invented_field_count": 0,
+    "lattice_reduction_execution_count": 0,
+    "missing_input_count": 0,
+    "missing_join_count": 0,
+    "mutation_acceptance_count": 0,
+    "original_accepted_rows": 136,
+    "p011_validator_acceptance_after_deletion_count": 0,
+    "p722_original_accepted_rows": 136,
+    "p722_rows": 2761,
+    "p729_original_accepted_rows": 136,
+    "p729_rows": 2761,
+    "p732_original_accepted_rows": 136,
+    "p732_rows": 3328,
+    "predecessor_rows_promoted_as_new_factor_evidence": 0,
+    "remote_or_gpu_execution_count": 0,
+    "required_fields_tested": 14,
+    "solver_execution_count": 0,
+    "unparsable_input_count": 0,
+    "unsupported_factor_claims": 0
+  },
+  "denial_reason_counts": {
+    "missing_required_field:family": 136,
+    "missing_required_field:no_inference_guard": 136,
+    "missing_required_field:original_partition_key": 136,
+    "missing_required_field:p011_validator_status": 136,
+    "missing_required_field:p643_retained_field_guard_status": 136,
+    "missing_required_field:p679_verdict": 136,
+    "missing_required_field:product_or_certificate_status": 136,
+    "missing_required_field:replay_verdict": 136,
+    "missing_required_field:retained_witness_status": 136,
+    "missing_required_field:row_identity_status": 136,
+    "missing_required_field:row_role": 136,
+    "missing_required_field:source_artifact_path": 136,
+    "missing_required_field:source_provenance_status": 136,
+    "missing_required_field:source_row_or_fixture_id": 136
+  },
+  "duplicate_boundary": {
+    "assessment": "nonduplicate only as row-local deletion mutation corpus over 136 original accepted P679 rows",
+    "does_not_repackage": [
+      "P722 intact validator replay",
+      "P729 original partition",
+      "P731 extension-only deletion rows",
+      "P732 combined admission surface",
+      "theorem labels",
+      "graph adjacency",
+      "filenames",
+      "hashes",
+      "row order",
+      "aggregate counts",
+      "schema labels",
+      "predecessor prose"
+    ]
+  },
+  "family_counts": {
+    "cfrac": 12,
+    "coppersmith": 24,
+    "multiplier": 24,
+    "phi_lambda": 52,
+    "prime_lattice": 24
+  },
+  "generated_at": "2026-05-25T12:53:15Z",
+  "input_paths": {
+    "p722_report": "problem_722_p679_accepted_witness_validator_replay_manifest/workstreams/P722-W01-p679-accepted-witness-validator-replay/report.json",
+    "p722_rows": "problem_722_p679_accepted_witness_validator_replay_manifest/workstreams/P722-W01-p679-accepted-witness-validator-replay/p679_validator_replay_rows.csv",
+    "p729_report": "problem_729_p679_certificate_boundary_partition_theorem/workstreams/P729-W01-p679-certificate-boundary-partition-theorem/report.json",
+    "p729_rows": "problem_729_p679_certificate_boundary_partition_theorem/workstreams/P729-W01-p679-certificate-boundary-partition-theorem/p679_certificate_boundary_partition_rows.csv",
+    "p732_report": "problem_732_p679_original_extension_certificate_admission_surface/workstreams/P732-W01-p679-original-extension-certificate-admission-surface/report.json",
+    "p732_rows": "problem_732_p679_original_extension_certificate_admission_surface/workstreams/P732-W01-p679-original-extension-certificate-admission-surface/p679_admission_surface_rows.csv"
+  },
+  "input_sha256": {
+    "p722_report": "af7b5661f57167cae6a0f818aab66429ef1e98824908a45b85cb74867cb367d8",
+    "p722_rows": "f24e34f5d2ae5e5bf1b74ddbf8969fa57a95b79a6f6aeee8da62788445c47768",
+    "p729_report": "54a6a2ef44e6d6da2933cf10d5a54751d7eec0c2ed60d392bcb966ba2f931c0b",
+    "p729_rows": "518d0bf29ad3e6abbac53943641c874c0a6073faff8f87992206713ead1cbd45",
+    "p732_report": "f03a16f5410beb69b3e9957c011410fb1b104103ea7db6f27f57f86df704714b",
+    "p732_rows": "744d8ca0ce45af48657e94addfcbd9c9439927ae84eaafe86466491cba41b023"
+  },
+  "original_admission_predicate": {
+    "accepted_original_requires": [
+      "P732 admission_class=original_accepted",
+      "P729 partition_class=accepted",
+      "P722 p011_validator_status=ACCEPT",
+      "P722 replay_verdict=accepted_p011_validator_replay",
+      "all required fields are present and nonempty",
+      "the explicit P729/P732 original partition key matches a key built from explicit P722 row-local fields"
+    ],
+    "defined_before_selecting_mutations": true,
+    "fail_closed_policy": "A deleted required field yields a denied mutation with a missing_required_field reason. Missing values are not inferred, reconstructed, or borrowed from row ids, filenames, graph edges, aggregate counts, theorem labels, schema labels, hashes, row order, or predecessor prose.",
+    "required_fields": [
+      "source_artifact_path",
+      "source_row_or_fixture_id",
+      "family",
+      "row_role",
+      "p679_verdict",
+      "retained_witness_status",
+      "product_or_certificate_status",
+      "source_provenance_status",
+      "row_identity_status",
+      "p643_retained_field_guard_status",
+      "p011_validator_status",
+      "replay_verdict",
+      "original_partition_key",
+      "no_inference_guard"
+    ]
+  },
+  "output_paths": {
+    "lean_skeleton": "problem_733_p679_original_required_field_deletion_falsifier/workstreams/P733-W01-p679-original-required-field-deletion-falsifier/P679OriginalDeletionFalsifier.lean",
+    "original_required_field_mutation_rows_csv": "problem_733_p679_original_required_field_deletion_falsifier/workstreams/P733-W01-p679-original-required-field-deletion-falsifier/original_required_field_mutation_rows.csv",
+    "report_json": "problem_733_p679_original_required_field_deletion_falsifier/workstreams/P733-W01-p679-original-required-field-deletion-falsifier/report.json"
+  },
+  "output_sha256": {
+    "lean_skeleton": "a2451ebef1817fdf327d883143b00c6a8d353d91ec827ab16061e3cef08a3b5f",
+    "original_required_field_mutation_rows_csv": "49b786ad7b0f2c2603352036c419d584cb5d67c46611f4d9f7f028cd16a7c96a"
+  },
+  "paper_effect": "weakens shortcut claims by showing original P679 accepted rows fail closed under single required-field deletion",
+  "predecessor_report_status": {
+    "p722": "pass",
+    "p729": "pass",
+    "p732": "pass"
+  },
+  "problem_id": "problem_733",
+  "row_counts": {
+    "accepted_mutation_rows": 0,
+    "blocker_mutation_rows": 0,
+    "denied_mutation_rows": 1904,
+    "mutation_rows": 1904
+  },
+  "schema_version": "p733_original_required_field_deletion_falsifier_v1",
+  "status": "pass",
+  "work_order_id": "P733-W01-p679-original-required-field-deletion-falsifier"
+}

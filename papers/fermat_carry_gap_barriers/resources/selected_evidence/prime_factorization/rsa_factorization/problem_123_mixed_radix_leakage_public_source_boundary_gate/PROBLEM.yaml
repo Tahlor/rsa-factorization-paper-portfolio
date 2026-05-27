@@ -1,0 +1,70 @@
+problem:
+  id: problem_123
+  title: "Mixed-Radix Leakage Public-Source Boundary Gate"
+  slug: mixed_radix_leakage_public_source_boundary_gate
+  created_at: 2026-05-22T22:50:00Z
+  source_candidate: "candidate_mixed_radix_leakage_public_source_boundary_gate_20260522T222301Z"
+  contribution_route: "barrier_result"
+  source_type: "self_originated"
+  summary: |-
+    Audit mixed-radix and supplied prime-bit leakage rows so residue semantics are not misread as independent public-N Coppersmith hints.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "empirical_demo"
+  success_metric: |-
+    Classify all P012 threshold/semantics rows, retained P020/P043 rows, P071 formal rows, and all 90 P096 mixed bit/phi rows with zero drift; zero supplied mixed-radix rows may be independent public hints.
+  baseline: |-
+    P012 mixed-radix thresholds/semantics; P020 source-independence; P043 supplied prime-bit audit; P071 supplied-bit interval formal gate; P096 mixed bit/phi consistency.
+  selection_score: "8"
+  selection_rationale: |-
+    Gives managers a concrete rejection rule for mixed-radix handoffs lacking independent public source evidence.
+  first_artifact: |-
+    Build a CPU classifier with independent_public_hint, supplied_bit_interval, supplied_mixed_radix_residue, phi_intersection_side_information, and unsupported_coppersmith_handoff verdicts.
+  claim_boundary: |-
+    Finite source-boundary classification for retained leakage rows only; no hidden side-channel discovery, Coppersmith recovery theorem, LLL/BKZ run, or practical RSA break.
+  stop_condition: |-
+    Stop if mixed-radix rows cannot be mapped to explicit source fields, if P096 already has the exact verdict table, or if new leakage samples are required.
+  paper_potential: |-
+    Section potential: a source-boundary note explaining that exact reconstruction from supplied digits is not the same as discovering those digits from the modulus.
+  next_thread_to_tug: |-
+    Compare each retained leakage row against source-independence labels.
+  right_problem_rationale: |-
+    Fits the four-slot RSA frontier as a source-backed semiprime factorization barrier with a local first artifact and conservative claim boundary.
+  deprecation_check: |-
+    Deprecate before promotion if an active or closed problem already contains the exact joined boundary, if row joins require invented provenance, or if the task drifts outside the stated CPU/Lean barrier scope.
+  source_motivation: |-
+    Mixed-radix threshold and supplied p-bit rows can blur source independence; this gate keeps supplied residues separate from public-N hints.
+  data_and_compute_plan: |-
+    CPU-local JSON/CSV replay and, where stated, a Std-only Lean skeleton over finite labels; no GPU, remote accelerator, paid API, private credential, bounty, leaderboard, or routine GNFS tuning.
+  source_paths_or_urls:
+    - problem_12_independent_mixed_radix_leakage_thresholds/workstreams/P012-W01-independent-mixed-radix-threshold-catalogue/mixed_radix_threshold_results.json
+    - problem_12_independent_mixed_radix_leakage_thresholds/workstreams/P012-W02-mixed-radix-residue-semantics-barrier/mixed_radix_semantics_check.json
+    - problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json
+    - problem_43_supplied_prime_bits_coppersmith_boundary/workstreams/P043-W01-supplied-prime-bit-boundary-audit/supplied_prime_bit_boundary_audit_report.json
+    - problem_71_supplied_prime_bits_interval_formal_gate/workstreams/P071-W01-supplied-bit-interval-formal-gate/supplied_bit_replay_report.json
+    - problem_96_mixed_prime_bits_phi_interval_consistency_gate/workstreams/P096-W01-mixed-bit-phi-direct-intersection-catalogue/mixed_bit_phi_catalogue_report.json
+  publication_triage:
+    schema_version: publication_triage_v1
+    source: manager_review
+    abstract: |-
+      This problem produced a CPU-local public-source boundary classifier over 1,253 retained rows from prior mixed-radix, supplied-prime-bit, supplied-bit-interval, source-independence, and mixed p-bit/phi artifacts. The classifier distinguishes explicit independent small-root inputs from supplied bit intervals, supplied mixed-radix residues, phi-intersection side information, and unsupported public-N Coppersmith handoffs. It found zero supplied-source rows that qualify as independent public hints and zero rows claiming public-N Coppersmith support, so the result is a bounded source-boundary section rather than an RSA break or Coppersmith recovery theorem.
+    what_happened: "P123-W01 completed the finite classifier with 1,253 covered rows, zero silent drops, zero inherited mismatches/blockers/overclaims, and verdict counts of 4 independent public hints, 18 supplied bit intervals, 1,129 supplied mixed-radix residues, 92 phi-intersection side-information rows, and 10 unsupported Coppersmith handoffs."
+    why_it_matters: |-
+      Mixed-radix rows and supplied prime-bit rows can be misread as if the public modulus itself leaked Coppersmith-ready hints. The completed verdict table gives future RSA-factorization work a concrete rejection rule: exact reconstruction from supplied digits is not the same as discovering those digits from `N`.
+    stopped_because: "The declared finite success metric was met by W01; further work would be packaging or a broader synthesis, not a new solver step for this track."
+    stop_category: goal_achieved
+    stop_label: "finite source-boundary classifier complete"
+    recommendation: section_in_publication
+    recommendation_label: "Use as a source-boundary section"
+    meta_review_score_100: 74
+    novelty_usefulness_score_100: 80
+    progress_score_100: 100
+    confidence_score_100: 82
+    evidence_kind: empirical_evaluation
+    evidence_label: "CPU-local verdict table with manifest digests"
+    started_at: "2026-05-22T22:50:00Z"
+    stopped_at: "2026-05-22T23:08:00Z"
+
+status:
+  lifecycle: closed
+  manager_review_required: false

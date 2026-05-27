@@ -1,0 +1,50 @@
+{
+  "artifacts": [
+    {
+      "command_lines": [
+        "python3 problem_19_reciprocal_quotient_leakage_barrier/workstreams/P019-W01-reciprocal-quotient-leakage-catalogue/reciprocal_quotient_catalogue.py --self-test",
+        "python3 problem_19_reciprocal_quotient_leakage_barrier/workstreams/P019-W01-reciprocal-quotient-leakage-catalogue/reciprocal_quotient_catalogue.py --samples-per-bits 3"
+      ],
+      "description": "Deterministic exact-arithmetic reciprocal/quotient leakage catalogue for explicit side information.",
+      "digests": {
+        "problem_19_reciprocal_quotient_leakage_barrier/workstreams/P019-W01-reciprocal-quotient-leakage-catalogue/reciprocal_quotient_catalogue.json": "sha256:68e0cc063d1cc5c01b73735b941f74e3416d55c72caf28f9a47b7551795043f1",
+        "problem_19_reciprocal_quotient_leakage_barrier/workstreams/P019-W01-reciprocal-quotient-leakage-catalogue/reciprocal_quotient_catalogue.py": "sha256:ed911461df92f32c8a1f8089f7f3a5ce448b81c4727717a44e65ec6671ae83f4",
+        "problem_19_reciprocal_quotient_leakage_barrier/workstreams/P019-W01-reciprocal-quotient-leakage-catalogue/RESULT.md": "sha256:cf477d198b6d592a9d678bcf619f38157fca940264a0632d7d8e70f37ab33d86"
+      },
+      "output_paths": [
+        "problem_19_reciprocal_quotient_leakage_barrier/workstreams/P019-W01-reciprocal-quotient-leakage-catalogue/reciprocal_quotient_catalogue.py",
+        "problem_19_reciprocal_quotient_leakage_barrier/workstreams/P019-W01-reciprocal-quotient-leakage-catalogue/reciprocal_quotient_catalogue.json",
+        "problem_19_reciprocal_quotient_leakage_barrier/workstreams/P019-W01-reciprocal-quotient-leakage-catalogue/RESULT.md"
+      ],
+      "sample_parameters": {
+        "bit_sizes": [
+          32,
+          48,
+          64,
+          80,
+          96
+        ],
+        "enumeration_cap": 5000,
+        "known_fractions": [
+          0,
+          0.25,
+          0.5,
+          0.75,
+          1
+        ],
+        "precision_grid": [
+          8,
+          16,
+          24,
+          32
+        ],
+        "samples_per_bits": 3,
+        "seed": 20260521
+      },
+      "work_order_id": "P019-W01-reciprocal-quotient-leakage-catalogue"
+    }
+  ],
+  "created_at": "2026-05-21T23:09:01Z",
+  "problem": "problem_19",
+  "updated_at": "2026-05-21T23:12:42Z"
+}

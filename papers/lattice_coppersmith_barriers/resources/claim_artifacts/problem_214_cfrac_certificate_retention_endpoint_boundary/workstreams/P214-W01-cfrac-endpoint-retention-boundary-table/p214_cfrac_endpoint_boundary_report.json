@@ -1,0 +1,2509 @@
+{
+  "boundary_rows": [
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_108_cfrac_retained_convergent_field_gate/workstreams/P108-W01-retained-convergent-field-linter/retained_convergent_field_report.json",
+        "problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W02-optimized-cfrac-benchmark/optimized_cfrac_results.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p108_inherited_status_reason_code": "summary_only",
+      "p108_strongest_replay_class": "malformed_or_rejected",
+      "positive_constructor_absent": false,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": true,
+      "source_family": "P108_retained_convergent_field",
+      "source_row_id": "P014-W02:summary:32-0",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_108_cfrac_retained_convergent_field_gate/workstreams/P108-W01-retained-convergent-field-linter/retained_convergent_field_report.json",
+        "problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W02-optimized-cfrac-benchmark/optimized_cfrac_results.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p108_inherited_status_reason_code": "original_compact_sample",
+      "p108_strongest_replay_class": "malformed_or_rejected",
+      "positive_constructor_absent": false,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": true,
+      "source_family": "P108_retained_convergent_field",
+      "source_row_id": "P014-W02:compact:32-0:factor_recovery_sample[0]",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_108_cfrac_retained_convergent_field_gate/workstreams/P108-W01-retained-convergent-field-linter/retained_convergent_field_report.json",
+        "problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W02-optimized-cfrac-benchmark/optimized_cfrac_results.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p108_inherited_status_reason_code": "original_compact_sample",
+      "p108_strongest_replay_class": "malformed_or_rejected",
+      "positive_constructor_absent": false,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": true,
+      "source_family": "P108_retained_convergent_field",
+      "source_row_id": "P014-W02:compact:32-0:factor_recovery_sample[1]",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_108_cfrac_retained_convergent_field_gate/workstreams/P108-W01-retained-convergent-field-linter/retained_convergent_field_report.json",
+        "problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W02-optimized-cfrac-benchmark/optimized_cfrac_results.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p108_inherited_status_reason_code": "original_compact_sample",
+      "p108_strongest_replay_class": "malformed_or_rejected",
+      "positive_constructor_absent": false,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": true,
+      "source_family": "P108_retained_convergent_field",
+      "source_row_id": "P014-W02:compact:32-0:factor_recovery_sample[2]",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_108_cfrac_retained_convergent_field_gate/workstreams/P108-W01-retained-convergent-field-linter/retained_convergent_field_report.json",
+        "problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W02-optimized-cfrac-benchmark/optimized_cfrac_results.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p108_inherited_status_reason_code": "summary_only",
+      "p108_strongest_replay_class": "malformed_or_rejected",
+      "positive_constructor_absent": false,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": true,
+      "source_family": "P108_retained_convergent_field",
+      "source_row_id": "P014-W02:summary:32-1",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_108_cfrac_retained_convergent_field_gate/workstreams/P108-W01-retained-convergent-field-linter/retained_convergent_field_report.json",
+        "problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W02-optimized-cfrac-benchmark/optimized_cfrac_results.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p108_inherited_status_reason_code": "original_compact_sample",
+      "p108_strongest_replay_class": "malformed_or_rejected",
+      "positive_constructor_absent": false,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": true,
+      "source_family": "P108_retained_convergent_field",
+      "source_row_id": "P014-W02:compact:32-1:factor_recovery_sample[0]",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_108_cfrac_retained_convergent_field_gate/workstreams/P108-W01-retained-convergent-field-linter/retained_convergent_field_report.json",
+        "problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W02-optimized-cfrac-benchmark/optimized_cfrac_results.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p108_inherited_status_reason_code": "summary_only",
+      "p108_strongest_replay_class": "malformed_or_rejected",
+      "positive_constructor_absent": false,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": true,
+      "source_family": "P108_retained_convergent_field",
+      "source_row_id": "P014-W02:summary:40-0",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_108_cfrac_retained_convergent_field_gate/workstreams/P108-W01-retained-convergent-field-linter/retained_convergent_field_report.json",
+        "problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W02-optimized-cfrac-benchmark/optimized_cfrac_results.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p108_inherited_status_reason_code": "summary_only",
+      "p108_strongest_replay_class": "malformed_or_rejected",
+      "positive_constructor_absent": false,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": true,
+      "source_family": "P108_retained_convergent_field",
+      "source_row_id": "P014-W02:summary:40-1",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_108_cfrac_retained_convergent_field_gate/workstreams/P108-W01-retained-convergent-field-linter/retained_convergent_field_report.json",
+        "problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W02-optimized-cfrac-benchmark/optimized_cfrac_results.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p108_inherited_status_reason_code": "summary_only",
+      "p108_strongest_replay_class": "malformed_or_rejected",
+      "positive_constructor_absent": false,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": true,
+      "source_family": "P108_retained_convergent_field",
+      "source_row_id": "P014-W02:summary:48-0",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_108_cfrac_retained_convergent_field_gate/workstreams/P108-W01-retained-convergent-field-linter/retained_convergent_field_report.json",
+        "problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W02-optimized-cfrac-benchmark/optimized_cfrac_results.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p108_inherited_status_reason_code": "summary_only",
+      "p108_strongest_replay_class": "malformed_or_rejected",
+      "positive_constructor_absent": false,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": true,
+      "source_family": "P108_retained_convergent_field",
+      "source_row_id": "P014-W02:summary:48-1",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_108_cfrac_retained_convergent_field_gate/workstreams/P108-W01-retained-convergent-field-linter/retained_convergent_field_report.json",
+        "problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W02-optimized-cfrac-benchmark/optimized_cfrac_results.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p108_inherited_status_reason_code": "summary_only",
+      "p108_strongest_replay_class": "malformed_or_rejected",
+      "positive_constructor_absent": false,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": true,
+      "source_family": "P108_retained_convergent_field",
+      "source_row_id": "P014-W02:summary:56-0",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_108_cfrac_retained_convergent_field_gate/workstreams/P108-W01-retained-convergent-field-linter/retained_convergent_field_report.json",
+        "problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W02-optimized-cfrac-benchmark/optimized_cfrac_results.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p108_inherited_status_reason_code": "summary_only",
+      "p108_strongest_replay_class": "malformed_or_rejected",
+      "positive_constructor_absent": false,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": true,
+      "source_family": "P108_retained_convergent_field",
+      "source_row_id": "P014-W02:summary:56-1",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_108_cfrac_retained_convergent_field_gate/workstreams/P108-W01-retained-convergent-field-linter/retained_convergent_field_report.json",
+        "problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W04-cfrac-y-construction-correction/cfrac_y_correction_result.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p108_inherited_status_reason_code": "passed_summary_only",
+      "p108_strongest_replay_class": "malformed_or_rejected",
+      "positive_constructor_absent": false,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": true,
+      "source_family": "P108_retained_convergent_field",
+      "source_row_id": "P014-W04:summary:32-0",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_108_cfrac_retained_convergent_field_gate/workstreams/P108-W01-retained-convergent-field-linter/retained_convergent_field_report.json",
+        "problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W04-cfrac-y-construction-correction/cfrac_y_correction_result.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p108_inherited_status_reason_code": "passed_summary_only",
+      "p108_strongest_replay_class": "malformed_or_rejected",
+      "positive_constructor_absent": false,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": true,
+      "source_family": "P108_retained_convergent_field",
+      "source_row_id": "P014-W04:summary:32-1",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_108_cfrac_retained_convergent_field_gate/workstreams/P108-W01-retained-convergent-field-linter/retained_convergent_field_report.json",
+        "problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W04-cfrac-y-construction-correction/cfrac_y_correction_result.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p108_inherited_status_reason_code": "passed_summary_only",
+      "p108_strongest_replay_class": "malformed_or_rejected",
+      "positive_constructor_absent": false,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": true,
+      "source_family": "P108_retained_convergent_field",
+      "source_row_id": "P014-W04:summary:40-0",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_108_cfrac_retained_convergent_field_gate/workstreams/P108-W01-retained-convergent-field-linter/retained_convergent_field_report.json",
+        "problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W04-cfrac-y-construction-correction/cfrac_y_correction_result.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p108_inherited_status_reason_code": "passed_summary_only",
+      "p108_strongest_replay_class": "malformed_or_rejected",
+      "positive_constructor_absent": false,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": true,
+      "source_family": "P108_retained_convergent_field",
+      "source_row_id": "P014-W04:summary:40-1",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_108_cfrac_retained_convergent_field_gate/workstreams/P108-W01-retained-convergent-field-linter/retained_convergent_field_report.json",
+        "problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W04-cfrac-y-construction-correction/cfrac_y_correction_result.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p108_inherited_status_reason_code": "passed_summary_only",
+      "p108_strongest_replay_class": "malformed_or_rejected",
+      "positive_constructor_absent": false,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": true,
+      "source_family": "P108_retained_convergent_field",
+      "source_row_id": "P014-W04:summary:48-0",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_108_cfrac_retained_convergent_field_gate/workstreams/P108-W01-retained-convergent-field-linter/retained_convergent_field_report.json",
+        "problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W04-cfrac-y-construction-correction/cfrac_y_correction_result.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p108_inherited_status_reason_code": "passed_summary_only",
+      "p108_strongest_replay_class": "malformed_or_rejected",
+      "positive_constructor_absent": false,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": true,
+      "source_family": "P108_retained_convergent_field",
+      "source_row_id": "P014-W04:summary:48-1",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_108_cfrac_retained_convergent_field_gate/workstreams/P108-W01-retained-convergent-field-linter/retained_convergent_field_report.json",
+        "problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W04-cfrac-y-construction-correction/cfrac_y_correction_result.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p108_inherited_status_reason_code": "passed_summary_only",
+      "p108_strongest_replay_class": "malformed_or_rejected",
+      "positive_constructor_absent": false,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": true,
+      "source_family": "P108_retained_convergent_field",
+      "source_row_id": "P014-W04:summary:56-0",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_108_cfrac_retained_convergent_field_gate/workstreams/P108-W01-retained-convergent-field-linter/retained_convergent_field_report.json",
+        "problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W04-cfrac-y-construction-correction/cfrac_y_correction_result.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p108_inherited_status_reason_code": "passed_summary_only",
+      "p108_strongest_replay_class": "malformed_or_rejected",
+      "positive_constructor_absent": false,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": true,
+      "source_family": "P108_retained_convergent_field",
+      "source_row_id": "P014-W04:summary:56-1",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": true,
+      "evidence_paths": [
+        "problem_108_cfrac_retained_convergent_field_gate/workstreams/P108-W01-retained-convergent-field-linter/retained_convergent_field_report.json",
+        "problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W04-cfrac-y-construction-correction/cfrac_y_correction_result.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p108_inherited_status_reason_code": "repairable_with_corrected_y",
+      "p108_strongest_replay_class": "endpoint_only",
+      "positive_constructor_absent": false,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": true,
+      "source_family": "P108_retained_convergent_field",
+      "source_row_id": "P014-W04:compact-comparison:32-0:factor_recovery_sample[0]",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": true,
+      "evidence_paths": [
+        "problem_108_cfrac_retained_convergent_field_gate/workstreams/P108-W01-retained-convergent-field-linter/retained_convergent_field_report.json",
+        "problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W04-cfrac-y-construction-correction/cfrac_y_correction_result.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p108_inherited_status_reason_code": "excluded_trivial_under_corrected_formula",
+      "p108_strongest_replay_class": "malformed_or_rejected",
+      "positive_constructor_absent": false,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": true,
+      "source_family": "P108_retained_convergent_field",
+      "source_row_id": "P014-W04:compact-comparison:32-0:factor_recovery_sample[1]",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": true,
+      "evidence_paths": [
+        "problem_108_cfrac_retained_convergent_field_gate/workstreams/P108-W01-retained-convergent-field-linter/retained_convergent_field_report.json",
+        "problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W04-cfrac-y-construction-correction/cfrac_y_correction_result.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p108_inherited_status_reason_code": "repairable_with_corrected_y",
+      "p108_strongest_replay_class": "endpoint_only",
+      "positive_constructor_absent": false,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": true,
+      "source_family": "P108_retained_convergent_field",
+      "source_row_id": "P014-W04:compact-comparison:32-0:factor_recovery_sample[2]",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": true,
+      "evidence_paths": [
+        "problem_108_cfrac_retained_convergent_field_gate/workstreams/P108-W01-retained-convergent-field-linter/retained_convergent_field_report.json",
+        "problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W04-cfrac-y-construction-correction/cfrac_y_correction_result.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p108_inherited_status_reason_code": "excluded_trivial_under_corrected_formula",
+      "p108_strongest_replay_class": "malformed_or_rejected",
+      "positive_constructor_absent": false,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": true,
+      "source_family": "P108_retained_convergent_field",
+      "source_row_id": "P014-W04:compact-comparison:32-1:factor_recovery_sample[0]",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_108_cfrac_retained_convergent_field_gate/workstreams/P108-W01-retained-convergent-field-linter/retained_convergent_field_report.json",
+        "problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W05-certificate-appendix-table/cfrac_certificate_appendix_summary.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p108_inherited_status_reason_code": "pass",
+      "p108_strongest_replay_class": "malformed_or_rejected",
+      "positive_constructor_absent": false,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": true,
+      "source_family": "P108_retained_convergent_field",
+      "source_row_id": "P014-W05:appendix-summary:bit_size_32",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_108_cfrac_retained_convergent_field_gate/workstreams/P108-W01-retained-convergent-field-linter/retained_convergent_field_report.json",
+        "problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W05-certificate-appendix-table/cfrac_certificate_appendix_summary.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p108_inherited_status_reason_code": "pass",
+      "p108_strongest_replay_class": "malformed_or_rejected",
+      "positive_constructor_absent": false,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": true,
+      "source_family": "P108_retained_convergent_field",
+      "source_row_id": "P014-W05:appendix-summary:bit_size_40",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_108_cfrac_retained_convergent_field_gate/workstreams/P108-W01-retained-convergent-field-linter/retained_convergent_field_report.json",
+        "problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W05-certificate-appendix-table/cfrac_certificate_appendix_summary.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p108_inherited_status_reason_code": "pass",
+      "p108_strongest_replay_class": "malformed_or_rejected",
+      "positive_constructor_absent": false,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": true,
+      "source_family": "P108_retained_convergent_field",
+      "source_row_id": "P014-W05:appendix-summary:bit_size_48",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_108_cfrac_retained_convergent_field_gate/workstreams/P108-W01-retained-convergent-field-linter/retained_convergent_field_report.json",
+        "problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W05-certificate-appendix-table/cfrac_certificate_appendix_summary.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p108_inherited_status_reason_code": "pass",
+      "p108_strongest_replay_class": "malformed_or_rejected",
+      "positive_constructor_absent": false,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": true,
+      "source_family": "P108_retained_convergent_field",
+      "source_row_id": "P014-W05:appendix-summary:bit_size_56",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": true,
+      "evidence_paths": [
+        "problem_108_cfrac_retained_convergent_field_gate/workstreams/P108-W01-retained-convergent-field-linter/retained_convergent_field_report.json",
+        "problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W05-certificate-appendix-table/cfrac_certificate_appendix_summary.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p108_inherited_status_reason_code": "selected_corrected_certificate",
+      "p108_strongest_replay_class": "endpoint_only",
+      "positive_constructor_absent": false,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": true,
+      "source_family": "P108_retained_convergent_field",
+      "source_row_id": "P014-W05:selected-certificate:32-0:7-59",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": true,
+      "evidence_paths": [
+        "problem_108_cfrac_retained_convergent_field_gate/workstreams/P108-W01-retained-convergent-field-linter/retained_convergent_field_report.json",
+        "problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W05-certificate-appendix-table/cfrac_certificate_appendix_summary.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p108_inherited_status_reason_code": "selected_corrected_certificate",
+      "p108_strongest_replay_class": "endpoint_only",
+      "positive_constructor_absent": false,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": true,
+      "source_family": "P108_retained_convergent_field",
+      "source_row_id": "P014-W05:selected-certificate:40-0:0-412",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": true,
+      "evidence_paths": [
+        "problem_108_cfrac_retained_convergent_field_gate/workstreams/P108-W01-retained-convergent-field-linter/retained_convergent_field_report.json",
+        "problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W05-certificate-appendix-table/cfrac_certificate_appendix_summary.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p108_inherited_status_reason_code": "selected_corrected_certificate",
+      "p108_strongest_replay_class": "endpoint_only",
+      "positive_constructor_absent": false,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": true,
+      "source_family": "P108_retained_convergent_field",
+      "source_row_id": "P014-W05:selected-certificate:48-0:227-2342",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": true,
+      "evidence_paths": [
+        "problem_108_cfrac_retained_convergent_field_gate/workstreams/P108-W01-retained-convergent-field-linter/retained_convergent_field_report.json",
+        "problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W05-certificate-appendix-table/cfrac_certificate_appendix_summary.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p108_inherited_status_reason_code": "selected_corrected_certificate",
+      "p108_strongest_replay_class": "endpoint_only",
+      "positive_constructor_absent": false,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": true,
+      "source_family": "P108_retained_convergent_field",
+      "source_row_id": "P014-W05:selected-certificate:56-0:892-33822",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_108_cfrac_retained_convergent_field_gate/workstreams/P108-W01-retained-convergent-field-linter/retained_convergent_field_report.json",
+        "problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W05-certificate-appendix-table/cfrac_certificate_appendix_summary.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p108_inherited_status_reason_code": "repairable_with_corrected_y",
+      "p108_strongest_replay_class": "malformed_or_rejected",
+      "positive_constructor_absent": false,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": true,
+      "source_family": "P108_retained_convergent_field",
+      "source_row_id": "P014-W05:compact-disposition:32-0:factor_recovery_sample[0]",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_108_cfrac_retained_convergent_field_gate/workstreams/P108-W01-retained-convergent-field-linter/retained_convergent_field_report.json",
+        "problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W05-certificate-appendix-table/cfrac_certificate_appendix_summary.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p108_inherited_status_reason_code": "excluded_trivial_under_corrected_formula",
+      "p108_strongest_replay_class": "malformed_or_rejected",
+      "positive_constructor_absent": false,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": true,
+      "source_family": "P108_retained_convergent_field",
+      "source_row_id": "P014-W05:compact-disposition:32-0:factor_recovery_sample[1]",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_108_cfrac_retained_convergent_field_gate/workstreams/P108-W01-retained-convergent-field-linter/retained_convergent_field_report.json",
+        "problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W05-certificate-appendix-table/cfrac_certificate_appendix_summary.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p108_inherited_status_reason_code": "repairable_with_corrected_y",
+      "p108_strongest_replay_class": "malformed_or_rejected",
+      "positive_constructor_absent": false,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": true,
+      "source_family": "P108_retained_convergent_field",
+      "source_row_id": "P014-W05:compact-disposition:32-0:factor_recovery_sample[2]",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_108_cfrac_retained_convergent_field_gate/workstreams/P108-W01-retained-convergent-field-linter/retained_convergent_field_report.json",
+        "problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W05-certificate-appendix-table/cfrac_certificate_appendix_summary.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p108_inherited_status_reason_code": "excluded_trivial_under_corrected_formula",
+      "p108_strongest_replay_class": "malformed_or_rejected",
+      "positive_constructor_absent": false,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": true,
+      "source_family": "P108_retained_convergent_field",
+      "source_row_id": "P014-W05:compact-disposition:32-1:factor_recovery_sample[0]",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_108_cfrac_retained_convergent_field_gate/workstreams/P108-W01-retained-convergent-field-linter/retained_convergent_field_report.json",
+        "problem_72_cfrac_denominator_free_equivalence_gate/workstreams/P072-W01-denominator-free-equivalence-gate/p072_denominator_free_gate_result.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p108_inherited_status_reason_code": "SQUARE_CONGRUENCE_MISMATCH",
+      "p108_strongest_replay_class": "malformed_or_rejected",
+      "positive_constructor_absent": false,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": true,
+      "source_family": "P108_retained_convergent_field",
+      "source_row_id": "P072-W01:fixture:w03_original_malformed_32-0_factor_recovery_sample_0",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": true,
+      "evidence_paths": [
+        "problem_108_cfrac_retained_convergent_field_gate/workstreams/P108-W01-retained-convergent-field-linter/retained_convergent_field_report.json",
+        "problem_72_cfrac_denominator_free_equivalence_gate/workstreams/P072-W01-denominator-free-equivalence-gate/p072_denominator_free_gate_result.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p108_inherited_status_reason_code": "ACCEPT",
+      "p108_strongest_replay_class": "aggregate_only_replayable",
+      "positive_constructor_absent": false,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": true,
+      "source_family": "P108_retained_convergent_field",
+      "source_row_id": "P072-W01:fixture:w04_compact_repair_32-0_factor_recovery_sample_0",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_108_cfrac_retained_convergent_field_gate/workstreams/P108-W01-retained-convergent-field-linter/retained_convergent_field_report.json",
+        "problem_72_cfrac_denominator_free_equivalence_gate/workstreams/P072-W02-general-denominator-free-product-lemma/RESULT.md + problem_72_cfrac_denominator_free_equivalence_gate/workstreams/P072-W02-general-denominator-free-product-lemma/denominator_free_product_lemma.lean",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p108_inherited_status_reason_code": "lean_result_complete_supplied_rows_only",
+      "p108_strongest_replay_class": "aggregate_only_replayable",
+      "positive_constructor_absent": false,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": true,
+      "source_family": "P108_retained_convergent_field",
+      "source_row_id": "P072-W02:theorem-evidence:aggregate-rule",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": true,
+      "evidence_paths": [
+        "problem_108_cfrac_retained_convergent_field_gate/workstreams/P108-W01-retained-convergent-field-linter/retained_convergent_field_report.json",
+        "problem_84_cfrac_denominator_endpoint_bridge_gate/workstreams/P084-W01-denominator-endpoint-bridge-gate/p084_denominator_endpoint_bridge_report.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p108_inherited_status_reason_code": "selected_branch_nontrivial_factor",
+      "p108_strongest_replay_class": "endpoint_only",
+      "positive_constructor_absent": false,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": true,
+      "source_family": "P108_retained_convergent_field",
+      "source_row_id": "P084-W01:endpoint-row:w04_compact_repair_32-0_factor_recovery_sample_0",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": true,
+      "evidence_paths": [
+        "problem_108_cfrac_retained_convergent_field_gate/workstreams/P108-W01-retained-convergent-field-linter/retained_convergent_field_report.json",
+        "problem_84_cfrac_denominator_endpoint_bridge_gate/workstreams/P084-W01-denominator-endpoint-bridge-gate/p084_denominator_endpoint_bridge_report.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p108_inherited_status_reason_code": "SQUARE_CONGRUENCE_MISMATCH",
+      "p108_strongest_replay_class": "malformed_or_rejected",
+      "positive_constructor_absent": false,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": true,
+      "source_family": "P108_retained_convergent_field",
+      "source_row_id": "P084-W01:endpoint-row:w03_original_malformed_32-0_factor_recovery_sample_0",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": true,
+      "evidence_paths": [
+        "problem_108_cfrac_retained_convergent_field_gate/workstreams/P108-W01-retained-convergent-field-linter/retained_convergent_field_report.json",
+        "problem_84_cfrac_denominator_endpoint_bridge_gate/workstreams/P084-W02-denominator-endpoint-appendix-package/p084_w02_appendix_table.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p108_inherited_status_reason_code": "selected_branch_nontrivial_factor",
+      "p108_strongest_replay_class": "endpoint_only",
+      "positive_constructor_absent": false,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": true,
+      "source_family": "P108_retained_convergent_field",
+      "source_row_id": "P084-W02:appendix-endpoint:w04_compact_repair_32-0_factor_recovery_sample_0",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": true,
+      "evidence_paths": [
+        "problem_108_cfrac_retained_convergent_field_gate/workstreams/P108-W01-retained-convergent-field-linter/retained_convergent_field_report.json",
+        "problem_84_cfrac_denominator_endpoint_bridge_gate/workstreams/P084-W02-denominator-endpoint-appendix-package/p084_w02_appendix_table.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p108_inherited_status_reason_code": "SQUARE_CONGRUENCE_MISMATCH",
+      "p108_strongest_replay_class": "malformed_or_rejected",
+      "positive_constructor_absent": false,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": true,
+      "source_family": "P108_retained_convergent_field",
+      "source_row_id": "P084-W02:appendix-endpoint:w03_original_malformed_32-0_factor_recovery_sample_0",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_absence_report.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p185_unjoined_sources": [],
+      "p185_verdict": "unsupported_cfrac_endpoint",
+      "positive_constructor_absent": true,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": false,
+      "source_family": "P185_positive_constructor_absence",
+      "source_row_id": "P014-W02:compact:32-0:factor_recovery_sample[0]",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_absence_report.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p185_unjoined_sources": [],
+      "p185_verdict": "unsupported_cfrac_endpoint",
+      "positive_constructor_absent": true,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": false,
+      "source_family": "P185_positive_constructor_absence",
+      "source_row_id": "P014-W02:compact:32-0:factor_recovery_sample[1]",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_absence_report.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p185_unjoined_sources": [],
+      "p185_verdict": "unsupported_cfrac_endpoint",
+      "positive_constructor_absent": true,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": false,
+      "source_family": "P185_positive_constructor_absence",
+      "source_row_id": "P014-W02:compact:32-0:factor_recovery_sample[2]",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_absence_report.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p185_unjoined_sources": [],
+      "p185_verdict": "unsupported_cfrac_endpoint",
+      "positive_constructor_absent": true,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": false,
+      "source_family": "P185_positive_constructor_absence",
+      "source_row_id": "P014-W02:compact:32-1:factor_recovery_sample[0]",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_absence_report.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p185_unjoined_sources": [],
+      "p185_verdict": "unsupported_cfrac_endpoint",
+      "positive_constructor_absent": true,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": false,
+      "source_family": "P185_positive_constructor_absence",
+      "source_row_id": "P014-W02:summary:32-0",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_absence_report.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p185_unjoined_sources": [],
+      "p185_verdict": "unsupported_cfrac_endpoint",
+      "positive_constructor_absent": true,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": false,
+      "source_family": "P185_positive_constructor_absence",
+      "source_row_id": "P014-W02:summary:32-1",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_absence_report.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p185_unjoined_sources": [],
+      "p185_verdict": "unsupported_cfrac_endpoint",
+      "positive_constructor_absent": true,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": false,
+      "source_family": "P185_positive_constructor_absence",
+      "source_row_id": "P014-W02:summary:40-0",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_absence_report.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p185_unjoined_sources": [],
+      "p185_verdict": "unsupported_cfrac_endpoint",
+      "positive_constructor_absent": true,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": false,
+      "source_family": "P185_positive_constructor_absence",
+      "source_row_id": "P014-W02:summary:40-1",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_absence_report.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p185_unjoined_sources": [],
+      "p185_verdict": "unsupported_cfrac_endpoint",
+      "positive_constructor_absent": true,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": false,
+      "source_family": "P185_positive_constructor_absence",
+      "source_row_id": "P014-W02:summary:48-0",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_absence_report.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p185_unjoined_sources": [],
+      "p185_verdict": "unsupported_cfrac_endpoint",
+      "positive_constructor_absent": true,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": false,
+      "source_family": "P185_positive_constructor_absence",
+      "source_row_id": "P014-W02:summary:48-1",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_absence_report.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p185_unjoined_sources": [],
+      "p185_verdict": "unsupported_cfrac_endpoint",
+      "positive_constructor_absent": true,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": false,
+      "source_family": "P185_positive_constructor_absence",
+      "source_row_id": "P014-W02:summary:56-0",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_absence_report.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p185_unjoined_sources": [],
+      "p185_verdict": "unsupported_cfrac_endpoint",
+      "positive_constructor_absent": true,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": false,
+      "source_family": "P185_positive_constructor_absence",
+      "source_row_id": "P014-W02:summary:56-1",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_absence_report.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p185_unjoined_sources": [],
+      "p185_verdict": "unsupported_cfrac_endpoint",
+      "positive_constructor_absent": true,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": false,
+      "source_family": "P185_positive_constructor_absence",
+      "source_row_id": "P014-W03:mismatch:32-0:factor_recovery_sample[0]",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_absence_report.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p185_unjoined_sources": [],
+      "p185_verdict": "unsupported_cfrac_endpoint",
+      "positive_constructor_absent": true,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": false,
+      "source_family": "P185_positive_constructor_absence",
+      "source_row_id": "P014-W03:mismatch:32-0:factor_recovery_sample[1]",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_absence_report.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p185_unjoined_sources": [],
+      "p185_verdict": "unsupported_cfrac_endpoint",
+      "positive_constructor_absent": true,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": false,
+      "source_family": "P185_positive_constructor_absence",
+      "source_row_id": "P014-W03:mismatch:32-0:factor_recovery_sample[2]",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_absence_report.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p185_unjoined_sources": [],
+      "p185_verdict": "unsupported_cfrac_endpoint",
+      "positive_constructor_absent": true,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": false,
+      "source_family": "P185_positive_constructor_absence",
+      "source_row_id": "P014-W03:mismatch:32-1:factor_recovery_sample[0]",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_absence_report.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p185_unjoined_sources": [],
+      "p185_verdict": "unsupported_cfrac_endpoint",
+      "positive_constructor_absent": true,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": false,
+      "source_family": "P185_positive_constructor_absence",
+      "source_row_id": "P014-W03:summary:32-0",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_absence_report.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p185_unjoined_sources": [],
+      "p185_verdict": "unsupported_cfrac_endpoint",
+      "positive_constructor_absent": true,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": false,
+      "source_family": "P185_positive_constructor_absence",
+      "source_row_id": "P014-W03:summary:32-1",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_absence_report.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p185_unjoined_sources": [],
+      "p185_verdict": "unsupported_cfrac_endpoint",
+      "positive_constructor_absent": true,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": false,
+      "source_family": "P185_positive_constructor_absence",
+      "source_row_id": "P014-W03:summary:40-0",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_absence_report.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p185_unjoined_sources": [],
+      "p185_verdict": "unsupported_cfrac_endpoint",
+      "positive_constructor_absent": true,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": false,
+      "source_family": "P185_positive_constructor_absence",
+      "source_row_id": "P014-W03:summary:40-1",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_absence_report.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p185_unjoined_sources": [],
+      "p185_verdict": "unsupported_cfrac_endpoint",
+      "positive_constructor_absent": true,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": false,
+      "source_family": "P185_positive_constructor_absence",
+      "source_row_id": "P014-W03:summary:48-0",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_absence_report.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p185_unjoined_sources": [],
+      "p185_verdict": "unsupported_cfrac_endpoint",
+      "positive_constructor_absent": true,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": false,
+      "source_family": "P185_positive_constructor_absence",
+      "source_row_id": "P014-W03:summary:48-1",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_absence_report.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p185_unjoined_sources": [],
+      "p185_verdict": "unsupported_cfrac_endpoint",
+      "positive_constructor_absent": true,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": false,
+      "source_family": "P185_positive_constructor_absence",
+      "source_row_id": "P014-W03:summary:56-0",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_absence_report.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p185_unjoined_sources": [],
+      "p185_verdict": "unsupported_cfrac_endpoint",
+      "positive_constructor_absent": true,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": false,
+      "source_family": "P185_positive_constructor_absence",
+      "source_row_id": "P014-W03:summary:56-1",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_absence_report.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p185_unjoined_sources": [],
+      "p185_verdict": "unsupported_cfrac_endpoint",
+      "positive_constructor_absent": true,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": false,
+      "source_family": "P185_positive_constructor_absence",
+      "source_row_id": "P014-W04:compact-comparison:32-0:factor_recovery_sample[0]",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_absence_report.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p185_unjoined_sources": [],
+      "p185_verdict": "unsupported_cfrac_endpoint",
+      "positive_constructor_absent": true,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": false,
+      "source_family": "P185_positive_constructor_absence",
+      "source_row_id": "P014-W04:compact-comparison:32-0:factor_recovery_sample[1]",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_absence_report.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p185_unjoined_sources": [],
+      "p185_verdict": "unsupported_cfrac_endpoint",
+      "positive_constructor_absent": true,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": false,
+      "source_family": "P185_positive_constructor_absence",
+      "source_row_id": "P014-W04:compact-comparison:32-0:factor_recovery_sample[2]",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_absence_report.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p185_unjoined_sources": [],
+      "p185_verdict": "unsupported_cfrac_endpoint",
+      "positive_constructor_absent": true,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": false,
+      "source_family": "P185_positive_constructor_absence",
+      "source_row_id": "P014-W04:compact-comparison:32-1:factor_recovery_sample[0]",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_absence_report.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p185_unjoined_sources": [],
+      "p185_verdict": "unsupported_cfrac_endpoint",
+      "positive_constructor_absent": true,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": false,
+      "source_family": "P185_positive_constructor_absence",
+      "source_row_id": "P014-W04:summary:32-0",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_absence_report.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p185_unjoined_sources": [],
+      "p185_verdict": "unsupported_cfrac_endpoint",
+      "positive_constructor_absent": true,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": false,
+      "source_family": "P185_positive_constructor_absence",
+      "source_row_id": "P014-W04:summary:32-1",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_absence_report.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p185_unjoined_sources": [],
+      "p185_verdict": "unsupported_cfrac_endpoint",
+      "positive_constructor_absent": true,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": false,
+      "source_family": "P185_positive_constructor_absence",
+      "source_row_id": "P014-W04:summary:40-0",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_absence_report.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p185_unjoined_sources": [],
+      "p185_verdict": "unsupported_cfrac_endpoint",
+      "positive_constructor_absent": true,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": false,
+      "source_family": "P185_positive_constructor_absence",
+      "source_row_id": "P014-W04:summary:40-1",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_absence_report.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p185_unjoined_sources": [],
+      "p185_verdict": "unsupported_cfrac_endpoint",
+      "positive_constructor_absent": true,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": false,
+      "source_family": "P185_positive_constructor_absence",
+      "source_row_id": "P014-W04:summary:48-0",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_absence_report.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p185_unjoined_sources": [],
+      "p185_verdict": "unsupported_cfrac_endpoint",
+      "positive_constructor_absent": true,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": false,
+      "source_family": "P185_positive_constructor_absence",
+      "source_row_id": "P014-W04:summary:48-1",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_absence_report.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p185_unjoined_sources": [],
+      "p185_verdict": "unsupported_cfrac_endpoint",
+      "positive_constructor_absent": true,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": false,
+      "source_family": "P185_positive_constructor_absence",
+      "source_row_id": "P014-W04:summary:56-0",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_absence_report.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p185_unjoined_sources": [],
+      "p185_verdict": "unsupported_cfrac_endpoint",
+      "positive_constructor_absent": true,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": false,
+      "source_family": "P185_positive_constructor_absence",
+      "source_row_id": "P014-W04:summary:56-1",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_absence_report.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p185_unjoined_sources": [],
+      "p185_verdict": "unsupported_cfrac_endpoint",
+      "positive_constructor_absent": true,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": false,
+      "source_family": "P185_positive_constructor_absence",
+      "source_row_id": "P014-W05:appendix-summary:bit_size_32",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_absence_report.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p185_unjoined_sources": [],
+      "p185_verdict": "unsupported_cfrac_endpoint",
+      "positive_constructor_absent": true,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": false,
+      "source_family": "P185_positive_constructor_absence",
+      "source_row_id": "P014-W05:appendix-summary:bit_size_40",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_absence_report.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p185_unjoined_sources": [],
+      "p185_verdict": "unsupported_cfrac_endpoint",
+      "positive_constructor_absent": true,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": false,
+      "source_family": "P185_positive_constructor_absence",
+      "source_row_id": "P014-W05:appendix-summary:bit_size_48",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_absence_report.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p185_unjoined_sources": [],
+      "p185_verdict": "unsupported_cfrac_endpoint",
+      "positive_constructor_absent": true,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": false,
+      "source_family": "P185_positive_constructor_absence",
+      "source_row_id": "P014-W05:appendix-summary:bit_size_56",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_absence_report.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p185_unjoined_sources": [],
+      "p185_verdict": "unsupported_cfrac_endpoint",
+      "positive_constructor_absent": true,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": false,
+      "source_family": "P185_positive_constructor_absence",
+      "source_row_id": "P014-W05:compact-disposition:32-0:factor_recovery_sample[0]",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_absence_report.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p185_unjoined_sources": [],
+      "p185_verdict": "unsupported_cfrac_endpoint",
+      "positive_constructor_absent": true,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": false,
+      "source_family": "P185_positive_constructor_absence",
+      "source_row_id": "P014-W05:compact-disposition:32-0:factor_recovery_sample[1]",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_absence_report.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p185_unjoined_sources": [],
+      "p185_verdict": "unsupported_cfrac_endpoint",
+      "positive_constructor_absent": true,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": false,
+      "source_family": "P185_positive_constructor_absence",
+      "source_row_id": "P014-W05:compact-disposition:32-0:factor_recovery_sample[2]",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_absence_report.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p185_unjoined_sources": [],
+      "p185_verdict": "unsupported_cfrac_endpoint",
+      "positive_constructor_absent": true,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": false,
+      "source_family": "P185_positive_constructor_absence",
+      "source_row_id": "P014-W05:compact-disposition:32-1:factor_recovery_sample[0]",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": true,
+      "endpoint_payload_present": true,
+      "evidence_paths": [
+        "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_absence_report.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p185_unjoined_sources": [],
+      "p185_verdict": "unsupported_cfrac_endpoint",
+      "positive_constructor_absent": true,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": false,
+      "source_family": "P185_positive_constructor_absence",
+      "source_row_id": "P014-W05:selected-certificate:32-0:7-59",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": true,
+      "endpoint_payload_present": true,
+      "evidence_paths": [
+        "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_absence_report.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p185_unjoined_sources": [],
+      "p185_verdict": "unsupported_cfrac_endpoint",
+      "positive_constructor_absent": true,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": false,
+      "source_family": "P185_positive_constructor_absence",
+      "source_row_id": "P014-W05:selected-certificate:40-0:0-412",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": true,
+      "endpoint_payload_present": true,
+      "evidence_paths": [
+        "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_absence_report.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p185_unjoined_sources": [],
+      "p185_verdict": "unsupported_cfrac_endpoint",
+      "positive_constructor_absent": true,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": false,
+      "source_family": "P185_positive_constructor_absence",
+      "source_row_id": "P014-W05:selected-certificate:48-0:227-2342",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": true,
+      "endpoint_payload_present": true,
+      "evidence_paths": [
+        "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_absence_report.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p185_unjoined_sources": [],
+      "p185_verdict": "unsupported_cfrac_endpoint",
+      "positive_constructor_absent": true,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": false,
+      "source_family": "P185_positive_constructor_absence",
+      "source_row_id": "P014-W05:selected-certificate:56-0:892-33822",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_absence_report.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p185_unjoined_sources": [],
+      "p185_verdict": "unsupported_cfrac_endpoint",
+      "positive_constructor_absent": true,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": false,
+      "source_family": "P185_positive_constructor_absence",
+      "source_row_id": "P059-W01:fixture:deliberate_failed_strict_nontrivial_bounds",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_absence_report.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p185_unjoined_sources": [],
+      "p185_verdict": "unsupported_cfrac_endpoint",
+      "positive_constructor_absent": true,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": false,
+      "source_family": "P185_positive_constructor_absence",
+      "source_row_id": "P059-W01:fixture:deliberate_mismatched_declared_gcd",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_absence_report.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p185_unjoined_sources": [],
+      "p185_verdict": "unsupported_cfrac_endpoint",
+      "positive_constructor_absent": true,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": false,
+      "source_family": "P185_positive_constructor_absence",
+      "source_row_id": "P059-W01:fixture:deliberate_missing_y_field",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_absence_report.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p185_unjoined_sources": [],
+      "p185_verdict": "unsupported_cfrac_endpoint",
+      "positive_constructor_absent": true,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": false,
+      "source_family": "P185_positive_constructor_absence",
+      "source_row_id": "P059-W01:fixture:deliberate_wrong_branch",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_absence_report.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p185_unjoined_sources": [],
+      "p185_verdict": "unsupported_cfrac_endpoint",
+      "positive_constructor_absent": true,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": false,
+      "source_family": "P185_positive_constructor_absence",
+      "source_row_id": "P059-W01:fixture:w03_original_malformed_32-0_factor_recovery_sample_0",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_absence_report.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p185_unjoined_sources": [],
+      "p185_verdict": "unsupported_cfrac_endpoint",
+      "positive_constructor_absent": true,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": false,
+      "source_family": "P185_positive_constructor_absence",
+      "source_row_id": "P059-W01:fixture:w03_original_malformed_32-0_factor_recovery_sample_1",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_absence_report.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p185_unjoined_sources": [],
+      "p185_verdict": "unsupported_cfrac_endpoint",
+      "positive_constructor_absent": true,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": false,
+      "source_family": "P185_positive_constructor_absence",
+      "source_row_id": "P059-W01:fixture:w03_original_malformed_32-0_factor_recovery_sample_2",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_absence_report.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p185_unjoined_sources": [],
+      "p185_verdict": "unsupported_cfrac_endpoint",
+      "positive_constructor_absent": true,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": false,
+      "source_family": "P185_positive_constructor_absence",
+      "source_row_id": "P059-W01:fixture:w03_original_malformed_32-1_factor_recovery_sample_0",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_absence_report.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p185_unjoined_sources": [],
+      "p185_verdict": "unsupported_cfrac_endpoint",
+      "positive_constructor_absent": true,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": false,
+      "source_family": "P185_positive_constructor_absence",
+      "source_row_id": "P059-W01:fixture:w04_compact_repair_32-0_factor_recovery_sample_0",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_absence_report.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p185_unjoined_sources": [],
+      "p185_verdict": "unsupported_cfrac_endpoint",
+      "positive_constructor_absent": true,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": false,
+      "source_family": "P185_positive_constructor_absence",
+      "source_row_id": "P059-W01:fixture:w04_compact_repair_32-0_factor_recovery_sample_2",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_absence_report.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p185_unjoined_sources": [],
+      "p185_verdict": "unsupported_cfrac_endpoint",
+      "positive_constructor_absent": true,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": false,
+      "source_family": "P185_positive_constructor_absence",
+      "source_row_id": "P059-W01:fixture:w04_compact_trivial_32-0_factor_recovery_sample_1",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_absence_report.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p185_unjoined_sources": [],
+      "p185_verdict": "unsupported_cfrac_endpoint",
+      "positive_constructor_absent": true,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": false,
+      "source_family": "P185_positive_constructor_absence",
+      "source_row_id": "P059-W01:fixture:w04_compact_trivial_32-1_factor_recovery_sample_0",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_absence_report.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p185_unjoined_sources": [],
+      "p185_verdict": "unsupported_cfrac_endpoint",
+      "positive_constructor_absent": true,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": false,
+      "source_family": "P185_positive_constructor_absence",
+      "source_row_id": "P059-W01:fixture:w04_corrected_certificate_0_32-0",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_absence_report.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p185_unjoined_sources": [],
+      "p185_verdict": "unsupported_cfrac_endpoint",
+      "positive_constructor_absent": true,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": false,
+      "source_family": "P185_positive_constructor_absence",
+      "source_row_id": "P059-W01:fixture:w04_corrected_certificate_16334_40-0",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_absence_report.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p185_unjoined_sources": [],
+      "p185_verdict": "unsupported_cfrac_endpoint",
+      "positive_constructor_absent": true,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": false,
+      "source_family": "P185_positive_constructor_absence",
+      "source_row_id": "P059-W01:fixture:w04_corrected_certificate_19051_48-0",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_absence_report.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p185_unjoined_sources": [],
+      "p185_verdict": "unsupported_cfrac_endpoint",
+      "positive_constructor_absent": true,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": false,
+      "source_family": "P185_positive_constructor_absence",
+      "source_row_id": "P059-W01:fixture:w04_corrected_certificate_19570_56-0",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_absence_report.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p185_unjoined_sources": [],
+      "p185_verdict": "unsupported_cfrac_endpoint",
+      "positive_constructor_absent": true,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": false,
+      "source_family": "P185_positive_constructor_absence",
+      "source_row_id": "P072-W01:fixture:w03_original_malformed_32-0_factor_recovery_sample_0",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_absence_report.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p185_unjoined_sources": [],
+      "p185_verdict": "unsupported_cfrac_endpoint",
+      "positive_constructor_absent": true,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": false,
+      "source_family": "P185_positive_constructor_absence",
+      "source_row_id": "P072-W01:fixture:w04_compact_repair_32-0_factor_recovery_sample_0",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_absence_report.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unjoined_fail_closed",
+      "p185_unjoined_sources": [
+        "P120",
+        "P136"
+      ],
+      "p185_verdict": "unjoined_fail_closed",
+      "positive_constructor_absent": true,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": false,
+      "source_family": "P185_positive_constructor_absence",
+      "source_row_id": "P072-W02:theorem-evidence:aggregate-rule",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": true,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_absence_report.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p185_unjoined_sources": [],
+      "p185_verdict": "unsupported_cfrac_endpoint",
+      "positive_constructor_absent": true,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": false,
+      "source_family": "P185_positive_constructor_absence",
+      "source_row_id": "P072-W02:theorem-support:product-congruence",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_absence_report.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unjoined_fail_closed",
+      "p185_unjoined_sources": [
+        "P120",
+        "P136"
+      ],
+      "p185_verdict": "unjoined_fail_closed",
+      "positive_constructor_absent": true,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": false,
+      "source_family": "P185_positive_constructor_absence",
+      "source_row_id": "P084-W01:endpoint-row:w03_original_malformed_32-0_factor_recovery_sample_0",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": true,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_absence_report.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unjoined_fail_closed",
+      "p185_unjoined_sources": [
+        "P120",
+        "P136"
+      ],
+      "p185_verdict": "unjoined_fail_closed",
+      "positive_constructor_absent": true,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": false,
+      "source_family": "P185_positive_constructor_absence",
+      "source_row_id": "P084-W01:endpoint-row:w04_compact_repair_32-0_factor_recovery_sample_0",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": true,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_absence_report.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p185_unjoined_sources": [],
+      "p185_verdict": "unsupported_cfrac_endpoint",
+      "positive_constructor_absent": true,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": false,
+      "source_family": "P185_positive_constructor_absence",
+      "source_row_id": "P084-W01:endpoint:w03_original_malformed_32-0_factor_recovery_sample_0",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_absence_report.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p185_unjoined_sources": [],
+      "p185_verdict": "unsupported_cfrac_endpoint",
+      "positive_constructor_absent": true,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": false,
+      "source_family": "P185_positive_constructor_absence",
+      "source_row_id": "P084-W01:endpoint:w04_compact_repair_32-0_factor_recovery_sample_0",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_absence_report.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p185_unjoined_sources": [],
+      "p185_verdict": "unsupported_cfrac_endpoint",
+      "positive_constructor_absent": true,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": false,
+      "source_family": "P185_positive_constructor_absence",
+      "source_row_id": "P084-W02:appendix-endpoint:w03_original_malformed_32-0_factor_recovery_sample_0",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    },
+    {
+      "certificate_retained": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_absence_report.json",
+        "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+      ],
+      "final_boundary_verdict": "unsupported_cfrac_endpoint",
+      "p185_unjoined_sources": [],
+      "p185_verdict": "unsupported_cfrac_endpoint",
+      "positive_constructor_absent": true,
+      "recurrence_not_retained": true,
+      "recurrence_retained": false,
+      "retained_convergent_field": false,
+      "source_family": "P185_positive_constructor_absence",
+      "source_row_id": "P084-W02:appendix-endpoint:w04_compact_repair_32-0_factor_recovery_sample_0",
+      "synthetic_positive_control": false,
+      "unjoined_fail_closed": false,
+      "unsupported_cfrac_endpoint": true
+    }
+  ],
+  "claim_boundary": "Finite row-level endpoint-retention boundary over named local P108/P173/P185/P201 CFRAC artifacts only; no new CFRAC search, relation generation, dependency discovery, factor recovery, asymptotic speed-up, GNFS/lattice/Coppersmith improvement, GPU/remote compute, paid API, private credential, bounty, leaderboard, or practical RSA break claim.",
+  "closed_vocabularies": {
+    "final_boundary_verdict": [
+      "accepted_cfrac_endpoint",
+      "missing_certificate_retention",
+      "missing_endpoint_payload",
+      "missing_retention",
+      "synthetic_positive_control_denied",
+      "unjoined_fail_closed",
+      "unsupported_cfrac_endpoint"
+    ],
+    "source_family": [
+      "P108_retained_convergent_field",
+      "P185_positive_constructor_absence"
+    ]
+  },
+  "generated_at": "2026-05-23T05:38:47Z",
+  "guard_counters": {
+    "count_drift": 0,
+    "inherited_drift": 0,
+    "invalid_json": 0,
+    "invented_provenance": 0,
+    "missing_inputs": 0,
+    "retained_predecessor_rows_promoted_beyond_p201": 0,
+    "silent_drops": 0,
+    "unknown_labels_or_verdicts": 0
+  },
+  "input_paths": {
+    "P108": "problem_108_cfrac_retained_convergent_field_gate/workstreams/P108-W01-retained-convergent-field-linter/retained_convergent_field_report.json",
+    "P173_STATUS": "problem_173_cfrac_recurrence_endpoint_retention_kernel/STATUS.md",
+    "P185": "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_absence_report.json",
+    "P201_LEAN_BASELINE": "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_gate.lean",
+    "P201_SUMMARY": "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json"
+  },
+  "input_sha256": {
+    "problem_108_cfrac_retained_convergent_field_gate/workstreams/P108-W01-retained-convergent-field-linter/retained_convergent_field_report.json": "10c580c70aac8d8b989ee12b82523503bab50d534d7b59fdaf81647d127e24fc",
+    "problem_173_cfrac_recurrence_endpoint_retention_kernel/STATUS.md": "87dfee18ff0fdf879f7f3640aa8e7ce96f70c454d89885a6574ea64495a6cea1",
+    "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_absence_report.json": "bb4ec59c92819966f6f330b77f25076aae68adc6e5ea940490f6c53d8828939d",
+    "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_gate.lean": "754bb09fabd4fb84b42cd5e0adcc56dc36193dda0669d7dc29f93c4e5510a7f1",
+    "problem_201_cfrac_recurrence_certificate_retention_bridge/workstreams/P201-W01-cfrac-retention-bridge-lean-gate/p201_cfrac_retention_bridge_summary.json": "67688e86eabd41270876fd1c84299ed2d7173a421e86db9906a80964c9eb3780"
+  },
+  "lean_file": "problem_214_cfrac_certificate_retention_endpoint_boundary/workstreams/P214-W01-cfrac-endpoint-retention-boundary-table/p214_cfrac_endpoint_boundary_gate.lean",
+  "lean_output": "",
+  "lean_status": "passed",
+  "lean_theorem_names": [
+    "accepted_requires_retention",
+    "accepted_requires_endpoint_payload",
+    "accepted_requires_certificate_boundary",
+    "complete_endpoint_boundary_allowed",
+    "missing_retention_denied",
+    "missing_payload_denied",
+    "missing_certificate_denied",
+    "positive_constructor_absent_without_payload_denied",
+    "unsupported_endpoint_denied",
+    "unjoined_fail_closed_denied",
+    "synthetic_positive_only_denied"
+  ],
+  "manifest_path": "problem_214_cfrac_certificate_retention_endpoint_boundary/artifacts/manifest.json",
+  "manifest_status": "updated",
+  "output_paths": [
+    "problem_214_cfrac_certificate_retention_endpoint_boundary/workstreams/P214-W01-cfrac-endpoint-retention-boundary-table/p214_cfrac_endpoint_boundary_gate.lean",
+    "problem_214_cfrac_certificate_retention_endpoint_boundary/workstreams/P214-W01-cfrac-endpoint-retention-boundary-table/p214_cfrac_endpoint_boundary_replay.py",
+    "problem_214_cfrac_certificate_retention_endpoint_boundary/workstreams/P214-W01-cfrac-endpoint-retention-boundary-table/p214_cfrac_endpoint_boundary_report.json",
+    "problem_214_cfrac_certificate_retention_endpoint_boundary/workstreams/P214-W01-cfrac-endpoint-retention-boundary-table/p214_cfrac_endpoint_boundary_table.csv",
+    "problem_214_cfrac_certificate_retention_endpoint_boundary/workstreams/P214-W01-cfrac-endpoint-retention-boundary-table/RESULT.md"
+  ],
+  "predecessor_guard_facts": {
+    "P108": {
+      "aggregate_only_replayable": 2,
+      "endpoint_only": 8,
+      "malformed_or_rejected": 33,
+      "recurrence_replayable_rows": 0,
+      "row_count": 43
+    },
+    "P173_closure_context": "STATUS.md records P173 as superseded by P155; used as route-closure context only.",
+    "P185": {
+      "matrix_rows": 74,
+      "positive_constructor_instantiated": 0,
+      "silent_drops": 0,
+      "synthetic_positive_constructor": 0,
+      "total_retained_positive_constructor_rows": 0,
+      "unjoined_fail_closed": 3,
+      "unsupported_cfrac_endpoint": 71
+    },
+    "P201_guard_subset": {
+      "count_drift": 0,
+      "invalid_json": 0,
+      "invented_provenance": 0,
+      "missing_inputs": 0,
+      "p143_ready_rows": 0,
+      "p155_retained_predecessor_rows_accepted": 0,
+      "p185_retained_positive_constructor_rows": 0,
+      "p185_silent_drops": 0
+    }
+  },
+  "problem_id": "problem_214",
+  "proof_placeholder_hits": [],
+  "row_counts": {
+    "accepted_predecessor_endpoint_rows": 0,
+    "final_verdict_counts": {
+      "unjoined_fail_closed": 3,
+      "unsupported_cfrac_endpoint": 114
+    },
+    "source_family_counts": {
+      "P108_retained_convergent_field": 43,
+      "P185_positive_constructor_absence": 74
+    },
+    "total_boundary_rows": 117
+  },
+  "schema_version": 1,
+  "self_test_status": "passed",
+  "status": "passed",
+  "work_order_id": "P214-W01-cfrac-endpoint-retention-boundary-table"
+}

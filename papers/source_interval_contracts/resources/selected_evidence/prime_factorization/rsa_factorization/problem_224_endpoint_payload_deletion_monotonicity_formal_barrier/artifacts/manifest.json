@@ -1,0 +1,163 @@
+{
+  "artifacts": [
+    {
+      "accepted_retained_constructor_counts": {
+        "certificate_retained": 1,
+        "direct_divisibility": 614,
+        "endpoint_payload_present": 57,
+        "exact_square_endpoint": 32
+      },
+      "commands": [
+        "lean problem_224_endpoint_payload_deletion_monotonicity_formal_barrier/workstreams/P224-W01-endpoint-payload-deletion-monotonicity/p224_endpoint_payload_deletion_monotonicity.lean",
+        "python3 problem_224_endpoint_payload_deletion_monotonicity_formal_barrier/workstreams/P224-W01-endpoint-payload-deletion-monotonicity/p224_endpoint_payload_deletion_monotonicity.py --self-test",
+        "python3 problem_224_endpoint_payload_deletion_monotonicity_formal_barrier/workstreams/P224-W01-endpoint-payload-deletion-monotonicity/p224_endpoint_payload_deletion_monotonicity.py --self-test --update-manifest"
+      ],
+      "constructor_counts": {
+        "branch_only": 818,
+        "certificate_retained": 5,
+        "direct_divisibility": 614,
+        "endpoint_payload_present": 89,
+        "exact_square_endpoint": 32,
+        "malformed_or_drifted": 7,
+        "payload_deleted": 315,
+        "private_seeded_only": 2,
+        "provenance_only": 1730,
+        "source_policy_only": 1529,
+        "transfer_only": 36,
+        "unjoined_fail_closed": 3,
+        "unsupported_after_deletion": 439
+      },
+      "deletion_control_counts": {
+        "add_private_seeded_only": 4,
+        "add_supported_public_discovery_endpoint": 4,
+        "add_unsupported_public_claim": 4,
+        "alter_gcd_payload": 2,
+        "alter_product_payload": 2,
+        "approximate_phi_positive_width": 11,
+        "approximate_phi_singleton": 4,
+        "balance_ratio_source_only": 7,
+        "direct_divisibility": 5,
+        "drop_certificate_format": 4,
+        "drop_required_payload_field": 4,
+        "drop_strict_bounds": 4,
+        "endpoint_payload_present": 5,
+        "erase_source_paths_or_digests": 20,
+        "fermat_context_only": 4,
+        "flip_branch_label": 2,
+        "flip_variant_label": 4,
+        "force_source_policy_only_bookkeeping": 20,
+        "force_transfer_only_bookkeeping": 20,
+        "force_unsupported_multiplier_endpoint": 20,
+        "missing_singleton_or_payload": 5,
+        "provenance_only": 1,
+        "remove_endpoint_certificate_evidence": 20,
+        "remove_endpoint_payload_public_claim": 4,
+        "remove_retained_payload_evidence": 20,
+        "set_endpoint_certificate_without_payload_or_exact_square": 20,
+        "set_exact_square_endpoint_without_endpoint_certificate": 20,
+        "source_constructor_mapping_no_deletion_pair": 482,
+        "source_grouped_bucket_no_row_join": 4890,
+        "source_provenance_present": 1,
+        "unsupported_phi_balance_endpoint": 2,
+        "valid_payload_private_seeded_control": 4
+      },
+      "denied_after_deletion_counts": {
+        "branch_only": 818,
+        "certificate_retained": 20,
+        "endpoint_payload_present": 71,
+        "exact_square_endpoint": 20,
+        "malformed_or_drifted": 27,
+        "payload_deleted": 238,
+        "private_seeded_only": 6,
+        "provenance_only": 1730,
+        "source_policy_only": 1543,
+        "transfer_only": 44,
+        "unjoined_fail_closed": 3,
+        "unsupported_after_deletion": 472
+      },
+      "duplicate_or_supersession_check": {
+        "finding": "related appendix triage only; not a P224 deletion-monotonicity proof over P198/P204/P205/P214/P216/P217/P219",
+        "p208_matrix_path": "problem_208_cross_family_endpoint_evidence_triage_matrix/workstreams/P208-W01-cross-family-endpoint-evidence-triage-matrix/cross_family_endpoint_evidence_triage_matrix.json"
+      },
+      "id": "P224-W01-endpoint-payload-deletion-monotonicity",
+      "inputs": {
+        "P198": {
+          "path": "problem_198_dependency_public_discovery_payload_lean_bridge/workstreams/P198-W01-public-discovery-payload-lean-bridge/p198_public_discovery_payload_bridge_report.json",
+          "sha256": "1ae9935967c87cc8e75f301da65cc9edee8ed35801722a21991ca00ba9dfaa05"
+        },
+        "P204": {
+          "path": "problem_204_multiplier_certificate_transfer_source_union/workstreams/P204-W01-multiplier-certificate-source-union-lean-bridge/p204_endpoint_source_report.json",
+          "sha256": "9744f4dfbacef59ea3560222485799fb002d9aa01713f5817b69ad7b7e7f92d9"
+        },
+        "P205": {
+          "path": "problem_205_modular_sqrt_residue_precondition_endpoint_union/workstreams/P205-W01-union-replay-permission-predicate/p205_union_replay_report.json",
+          "sha256": "028fd80149ad55ce8832581ab239df4a084933907dae28a0cc0d06cf6d210e05"
+        },
+        "P214": {
+          "path": "problem_214_cfrac_certificate_retention_endpoint_boundary/workstreams/P214-W01-cfrac-endpoint-retention-boundary-table/p214_cfrac_endpoint_boundary_report.json",
+          "sha256": "01cce46ffeaf6cfb2bf157db4b3cef6c7a8b1643b26f7d7e67d76dc172d39585"
+        },
+        "P216": {
+          "path": "problem_216_factor_certificate_public_private_control_mutation_suite/workstreams/P216-W01-factor-certificate-control-mutation-suite/mutation_suite_report.json",
+          "sha256": "4dcde64a4face1d48efc92fd64e5f71edaec8a3c8e0526954305664616e255cf"
+        },
+        "P217": {
+          "path": "problem_217_approx_phi_balance_interval_mutation_suite/workstreams/P217-W01-approx-phi-balance-interval-mutation-suite/approx_phi_balance_interval_mutation_report.json",
+          "sha256": "75b568c03744f10e96ad820be8f5c185640bc3e50dc1426298242f21e86abc96"
+        },
+        "P219": {
+          "path": "problem_219_multiplier_certificate_transfer_payload_mutation_suite/workstreams/P219-W01-p204-payload-source-mutation-suite/p219_payload_source_mutation_report.json",
+          "sha256": "6d0f1ec889da11c2ade295d1d7b4b558c3c8e2298fa60676a3a4c5dfe9c2b491"
+        }
+      },
+      "lean_status": "passed",
+      "lean_theorem_names": [
+        "denied_without_retained_endpoint",
+        "payload_deleted_denied",
+        "private_seeded_only_denied",
+        "transfer_only_denied",
+        "source_policy_only_denied",
+        "provenance_only_denied",
+        "branch_only_denied",
+        "unsupported_after_deletion_denied",
+        "malformed_or_drifted_denied",
+        "unjoined_fail_closed_denied",
+        "retained_endpoint_payload_supported",
+        "retained_direct_divisibility_supported",
+        "retained_exact_square_supported",
+        "retained_certificate_supported"
+      ],
+      "outputs": {
+        "problem_224_endpoint_payload_deletion_monotonicity_formal_barrier/workstreams/P224-W01-endpoint-payload-deletion-monotonicity/RESULT.md": "1e5bcbfe1d3b4e6ebe8a3c50d77fa1baeb4786e3317047c96f749e3499690752",
+        "problem_224_endpoint_payload_deletion_monotonicity_formal_barrier/workstreams/P224-W01-endpoint-payload-deletion-monotonicity/p224_endpoint_payload_deletion_monotonicity.lean": "403741b666c4375525d852ea55b536fc8922f0f6f3a902351655c6eadb5d5101",
+        "problem_224_endpoint_payload_deletion_monotonicity_formal_barrier/workstreams/P224-W01-endpoint-payload-deletion-monotonicity/p224_endpoint_payload_deletion_monotonicity.py": "62023f5fe52e0ef529f639e56923508dac4526a708419036be4c1d025ed09f3f",
+        "problem_224_endpoint_payload_deletion_monotonicity_formal_barrier/workstreams/P224-W01-endpoint-payload-deletion-monotonicity/p224_endpoint_payload_deletion_monotonicity_report.json": "157ea283ae75feebc125d7c052347f1955ad90da0d7ede04dddec58867d80774",
+        "problem_224_endpoint_payload_deletion_monotonicity_formal_barrier/workstreams/P224-W01-endpoint-payload-deletion-monotonicity/p224_endpoint_payload_deletion_monotonicity_table.csv": "14544c9f8553129d9aa25a01b07b51cfea9a14fd68bada911c3d29de0710ad9a"
+      },
+      "proof_token_hits": [],
+      "row_counts_by_predecessor": {
+        "P198": 345,
+        "P204": 20,
+        "P205": 23,
+        "P214": 117,
+        "P216": 42,
+        "P217": 45,
+        "P219": 160
+      },
+      "source_record_counts_by_predecessor": {
+        "P198": 345,
+        "P204": 20,
+        "P205": 4890,
+        "P214": 117,
+        "P216": 42,
+        "P217": 45,
+        "P219": 160
+      },
+      "status": "passed",
+      "type": "finite_replay_plus_lean",
+      "work_order": "work_orders/P224-W01-endpoint-payload-deletion-monotonicity.yaml"
+    }
+  ],
+  "created_at": "2026-05-23T06:01:17Z",
+  "problem": "problem_224"
+}

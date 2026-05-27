@@ -1,0 +1,193 @@
+{
+  "claim_boundary": "Finite CPU-local replay and Std-only Lean endpoint guard over named P216/P224/P232/P236/P246/P262 factor-certificate source-union artifacts only; no factor discovery, certificate generation, row-join invention, asymptotic speed-up, GPU or remote compute relevance, or practical RSA break is claimed.",
+  "closed_p272_constructor_vocabulary": [
+    "private_control_only",
+    "public_discovery_without_payload",
+    "payload_deleted",
+    "invalid_certificate_mutation",
+    "schema_denied",
+    "unsupported_certificate_claim",
+    "positive_local_control",
+    "retained_endpoint_payload"
+  ],
+  "closed_p272_guard_verdict_vocabulary": [
+    "allowed",
+    "denied"
+  ],
+  "constructor_counts": {
+    "invalid_certificate_mutation": 27,
+    "payload_deleted": 3,
+    "positive_local_control": 3,
+    "private_control_only": 6,
+    "public_discovery_without_payload": 3,
+    "retained_endpoint_payload": 1,
+    "schema_denied": 4,
+    "unsupported_certificate_claim": 3
+  },
+  "duplicate_or_supersession_check": {
+    "finding": "not a duplicate; W01 adds a P272-specific finite replay and Lean theorem file",
+    "p232": "related P232 mutation guard exists, but it does not model P246 source-union row labels plus P236 schema buckets as the P272 closed constructor vocabulary",
+    "p236": "related P236 schema core exists, but it is endpoint-schema context rather than a P246/P262 factor-certificate source-union guard",
+    "p246": "P246 supplies the source-union audit table without a new P272 Lean guard",
+    "p262": "P262 independently verifies P216/P232/P246 reconciliation without adding a P272 source-union Lean guard"
+  },
+  "generated_at": "deterministic_no_runtime_timestamp",
+  "guard_counters": {
+    "guard_verdict_mismatches": 0,
+    "invented_endpoint_payload_fields": 0,
+    "invented_row_joins": 0,
+    "invented_source_paths": 0,
+    "schema_supported_denied_records": 0,
+    "silent_drops": 0,
+    "unmapped_certificate_labels": 0,
+    "unsupported_endpoint_promotions": 0
+  },
+  "guard_verdict_counts": {
+    "allowed": 4,
+    "denied": 43
+  },
+  "input_paths": {
+    "p216_report": "problem_216_factor_certificate_public_private_control_mutation_suite/workstreams/P216-W01-factor-certificate-control-mutation-suite/mutation_suite_report.json",
+    "p216_table": "problem_216_factor_certificate_public_private_control_mutation_suite/workstreams/P216-W01-factor-certificate-control-mutation-suite/mutation_table.csv",
+    "p224_report": "problem_224_endpoint_payload_deletion_monotonicity_formal_barrier/workstreams/P224-W01-endpoint-payload-deletion-monotonicity/p224_endpoint_payload_deletion_monotonicity_report.json",
+    "p224_table": "problem_224_endpoint_payload_deletion_monotonicity_formal_barrier/workstreams/P224-W01-endpoint-payload-deletion-monotonicity/p224_endpoint_payload_deletion_monotonicity_table.csv",
+    "p232_lean": "problem_232_factor_certificate_mutation_lean_guard/workstreams/P232-W01-factor-certificate-mutation-lean-guard/FactorCertificateMutationGuard.lean",
+    "p232_report": "problem_232_factor_certificate_mutation_lean_guard/workstreams/P232-W01-factor-certificate-mutation-lean-guard/mutation_guard_report.json",
+    "p232_table": "problem_232_factor_certificate_mutation_lean_guard/workstreams/P232-W01-factor-certificate-mutation-lean-guard/mutation_verdict_table.csv",
+    "p236_lean": "problem_236_cross_family_endpoint_schema_lean_core/workstreams/P236-W01-cross-family-endpoint-schema-lean-core/p236_endpoint_schema_core.lean",
+    "p236_report": "problem_236_cross_family_endpoint_schema_lean_core/workstreams/P236-W01-cross-family-endpoint-schema-lean-core/p236_endpoint_schema_report.json",
+    "p236_table": "problem_236_cross_family_endpoint_schema_lean_core/workstreams/P236-W01-cross-family-endpoint-schema-lean-core/p236_constructor_table.csv",
+    "p246_report": "problem_246_factor_certificate_mutation_source_union_audit/workstreams/P246-W01-factor-certificate-source-union-audit/p246_factor_certificate_source_union_audit_report.json",
+    "p246_table": "problem_246_factor_certificate_mutation_source_union_audit/workstreams/P246-W01-factor-certificate-source-union-audit/p246_factor_certificate_source_union_audit_table.csv",
+    "p262_report": "problem_262_factor_certificate_mutation_guard_independent_verifier/workstreams/P262-W01-factor-certificate-mutation-guard-independent-verifier/p262_factor_certificate_mutation_guard_independent_verifier_report.json",
+    "p262_table": "problem_262_factor_certificate_mutation_guard_independent_verifier/workstreams/P262-W01-factor-certificate-mutation-guard-independent-verifier/p262_factor_certificate_mutation_guard_independent_verifier_table.csv"
+  },
+  "lean_guard": {
+    "blocker": null,
+    "lean_command": "lean problem_272_factor_certificate_source_union_lean_guard/workstreams/P272-W01-factor-certificate-source-union-lean-guard/P272SourceUnionGuard.lean",
+    "lean_returncode": 0,
+    "lean_stderr": "",
+    "lean_stdout": "",
+    "proof_escape_scan": {
+      "hit_count": 0,
+      "hits": []
+    },
+    "status": "passed",
+    "theorem_names": [
+      "private_control_only_rows_denied",
+      "public_discovery_without_payload_rows_denied",
+      "payload_deleted_rows_denied",
+      "invalid_certificate_mutation_rows_denied",
+      "schema_denied_rows_denied",
+      "unsupported_certificate_claim_rows_denied",
+      "positive_local_control_rows_supported",
+      "retained_endpoint_payload_rows_supported",
+      "private_control_constructor_denied",
+      "public_discovery_without_payload_constructor_denied",
+      "payload_deleted_constructor_denied",
+      "invalid_certificate_mutation_constructor_denied",
+      "schema_denied_constructor_denied",
+      "unsupported_certificate_claim_constructor_denied",
+      "positive_local_control_constructor_supported",
+      "retained_endpoint_payload_constructor_supported"
+    ]
+  },
+  "negative_constructor_vocabulary": [
+    "invalid_certificate_mutation",
+    "payload_deleted",
+    "private_control_only",
+    "public_discovery_without_payload",
+    "schema_denied",
+    "unsupported_certificate_claim"
+  ],
+  "output_paths": {
+    "lean_guard": "problem_272_factor_certificate_source_union_lean_guard/workstreams/P272-W01-factor-certificate-source-union-lean-guard/P272SourceUnionGuard.lean",
+    "mapping_table": "problem_272_factor_certificate_source_union_lean_guard/workstreams/P272-W01-factor-certificate-source-union-lean-guard/p272_source_union_guard_table.csv",
+    "replay_script": "problem_272_factor_certificate_source_union_lean_guard/workstreams/P272-W01-factor-certificate-source-union-lean-guard/p272_source_union_guard_replay.py",
+    "report": "problem_272_factor_certificate_source_union_lean_guard/workstreams/P272-W01-factor-certificate-source-union-lean-guard/p272_source_union_guard_report.json",
+    "result": "problem_272_factor_certificate_source_union_lean_guard/workstreams/P272-W01-factor-certificate-source-union-lean-guard/RESULT.md"
+  },
+  "p246_bucket_verdict_counts": {
+    "public_discovery": 1,
+    "rejected_endpoint_payload_missing": 1,
+    "rejected_private_seeded_only": 1,
+    "rejected_schema_invalid": 1,
+    "rejected_unsupported_public_claim": 1
+  },
+  "p246_drift_counters": {
+    "p216_p232_mutation_id_symmetric_difference": 0,
+    "p216_p232_row_count_drift": 0,
+    "p224_invented_join_markers": 0,
+    "p224_p216_row_count_drift": 0,
+    "p224_unsupported_endpoint_promotions": 0,
+    "p227_p216_bucket_represented_count_drift_total": 0,
+    "p227_unsupported_factor_claim_promoted_count": 0,
+    "p236_p227_bucket_represented_count_drift_total": 0,
+    "p236_unsupported_public_factor_promotions": 0,
+    "schema_supported_denied_bucket_record_count": 0,
+    "schema_supported_denied_row_count": 0,
+    "schema_supported_public_control_without_payload_count": 0,
+    "unmapped_certificate_labels": 0
+  },
+  "p246_row_label_counts": {
+    "invalid_certificate_mutation": 27,
+    "payload_deleted": 3,
+    "positive_local_control": 3,
+    "private_control_only": 6,
+    "unsupported_certificate_claim": 3
+  },
+  "p246_row_level_permission_counts": {
+    "allowed_positive_local_control": 3,
+    "denied": 39
+  },
+  "p262_source_id_symmetric_differences": {
+    "p216_p232_missing_or_extra_ids": [],
+    "p216_p246_missing_or_extra_ids": [],
+    "p216_unique_mutation_ids": 42,
+    "p232_unique_mutation_ids": 42,
+    "p246_unique_mutation_ids": 42
+  },
+  "positive_evidence_constructors": [
+    "positive_local_control",
+    "retained_endpoint_payload"
+  ],
+  "predecessor_status": {
+    "p216_verdict_counts": {
+      "public_discovery": 3,
+      "rejected_endpoint_payload_missing": 3,
+      "rejected_private_seeded_only": 6,
+      "rejected_schema_invalid": 27,
+      "rejected_unsupported_public_claim": 3
+    },
+    "p232_lean_status_from_p262": "passed",
+    "p232_status": "passed",
+    "p246_status": "passed",
+    "p262_mismatch_rows": 0,
+    "p262_status": "passed"
+  },
+  "problem_id": "problem_272",
+  "row_counts": {
+    "mapping_records": 47,
+    "p246_bucket_level_records": 5,
+    "p246_row_level_records": 42
+  },
+  "schema": "p272_factor_certificate_source_union_guard_report_v1",
+  "source_digests": {
+    "p216_report": "4dcde64a4face1d48efc92fd64e5f71edaec8a3c8e0526954305664616e255cf",
+    "p216_table": "dbd73ab72b51668a5a63d125de49b5e947b88e25029c530c4dc4d1338ea26467",
+    "p224_report": "157ea283ae75feebc125d7c052347f1955ad90da0d7ede04dddec58867d80774",
+    "p224_table": "14544c9f8553129d9aa25a01b07b51cfea9a14fd68bada911c3d29de0710ad9a",
+    "p232_lean": "20dc7855442fb95eab6c6a08d8753930150a725315b9c449c5347937415220d4",
+    "p232_report": "f5bf3b50d685491abd89ce30452733278b43550d0cdfc0c1cdfa1340c0add9fa",
+    "p232_table": "a2d5742d4b9a1502f9645d65040d4a85c8d8b421fbae2a0b0fcd512838b005c2",
+    "p236_lean": "235d580f84c0c854907bed9103ed1a91943a5b615ac8a73508d2b2dd49fbea08",
+    "p236_report": "f59c29c7d08cb0a3f2abd5c4755730da17000091a33a4417bcca0aef2df927c5",
+    "p236_table": "d2d038c5253a8c2cf99e9e137aa4431a99cef67190d9d71d1ab9a15ae8b61bc5",
+    "p246_report": "1f89ea4082a2d583434fa28ad66599007bd64f62f60da86753106212ae1586e0",
+    "p246_table": "3e9752c68e6d594ba9d0eb8e0bc8f538a1ffa5c316390e4964901b21375d9c44",
+    "p262_report": "89425a0df3749ccc596c6c5f0fc19b156d9f006aba78685256ceb6d8be53678a",
+    "p262_table": "fc54f0a204206d06ae5db6b17618fa4192537abe271e590d1c9fca427b16eefa"
+  },
+  "status": "passed",
+  "work_order_id": "P272-W01-factor-certificate-source-union-lean-guard"
+}

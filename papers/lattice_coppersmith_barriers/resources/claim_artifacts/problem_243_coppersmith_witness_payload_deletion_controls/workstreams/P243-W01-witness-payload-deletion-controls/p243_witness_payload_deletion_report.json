@@ -1,0 +1,175 @@
+{
+  "artifact": "P243-W01-witness-payload-deletion-controls",
+  "claim_boundary": "Finite deletion-control replay over named local P168/P176/P192 retained Coppersmith rows only; P207 is closure context. No Coppersmith execution, lattice reduction, public-N factor recovery, hidden leakage discovery, GNFS tuning, GPU or remote compute, paid API, private credential, bounty, leaderboard result, asymptotic speed-up, or practical RSA break is asserted.",
+  "deterministic_replay": true,
+  "inherited_checks": {
+    "P168_emitted_rows": {
+      "expected": 243,
+      "observed": 243,
+      "pass": true
+    },
+    "P168_total_root_recovery_ready_rows": {
+      "expected": 0,
+      "observed": 0,
+      "pass": true
+    },
+    "P176_emitted_rows": {
+      "expected": 644,
+      "observed": 644,
+      "pass": true
+    },
+    "P176_p168_rows_inside": {
+      "expected": 243,
+      "observed": 243,
+      "pass": true
+    },
+    "P176_silent_drop_count": {
+      "expected": 0,
+      "observed": 0,
+      "pass": true
+    },
+    "P176_total_endpoint_ready_rows": {
+      "expected": 0,
+      "observed": 0,
+      "pass": true
+    },
+    "P192_denied_constructor_promotions": {
+      "expected": 0,
+      "observed": 0,
+      "pass": true
+    },
+    "P192_emitted_rows": {
+      "expected": 644,
+      "observed": 644,
+      "pass": true
+    },
+    "P192_silent_drop_count": {
+      "expected": 0,
+      "observed": 0,
+      "pass": true
+    },
+    "P192_total_endpoint_ready_rows": {
+      "expected": 0,
+      "observed": 0,
+      "pass": true
+    }
+  },
+  "input_paths": {
+    "P168_report": "problem_168_coppersmith_no_leak_rewrite_normal_form/workstreams/P168-W01-coppersmith-no-leak-normal-form-replay/no_leak_normal_form_report.json",
+    "P176_csv_context": "problem_176_coppersmith_witness_support_minimality_matrix/workstreams/P176-W01-coppersmith-witness-support-minimality-matrix/coppersmith_witness_support_minimality_matrix.csv",
+    "P176_report": "problem_176_coppersmith_witness_support_minimality_matrix/workstreams/P176-W01-coppersmith-witness-support-minimality-matrix/coppersmith_witness_support_minimality_report.json",
+    "P192_constructor_csv_context": "problem_192_coppersmith_no_leak_witness_denial_lean_ladder/workstreams/P192-W01-no-leak-witness-denial-lean-ladder/p192_constructor_table.csv",
+    "P192_report": "problem_192_coppersmith_no_leak_witness_denial_lean_ladder/workstreams/P192-W01-no-leak-witness-denial-lean-ladder/p192_no_leak_witness_denial_report.json",
+    "P207_close_review_context": "problem_207_coppersmith_source_witness_denial_compaction/manager_reviews/20260523T050325Z_manager_close_review.md",
+    "P207_status_context": "problem_207_coppersmith_source_witness_denial_compaction/STATUS.md"
+  },
+  "mutation_counts": {
+    "by_deletion_label": {
+      "endpoint_certificate_present": 0,
+      "endpoint_payload_deleted": 1531,
+      "explicit_witness_deleted": 1531,
+      "no_leak_rewrite_only": 177,
+      "root_recovery_ready": 0,
+      "unsupported_coppersmith_public_claim": 610,
+      "witness_source_declared": 249
+    },
+    "by_endpoint_certificate_status": {
+      "False": 4098
+    },
+    "by_endpoint_payload_status": {
+      "False": 4098
+    },
+    "by_final_verdict": {
+      "fail_closed": 4098
+    },
+    "by_original_constructor": {
+      "declared_source_only": 24,
+      "fail_closed_unjoined_row": 200,
+      "monomial_budget_present+no_leak_rewrite+template_source_declared": 42,
+      "monomial_budget_present+no_leak_rewrite+template_source_declared+unsupported_coppersmith_factor_claim": 124,
+      "monomial_budget_present+supplied_leak_source+template_source_declared": 182,
+      "monomial_budget_present+supplied_leak_source+template_source_declared+unsupported_coppersmith_factor_claim": 36,
+      "monomial_budget_row": 24,
+      "no_leak_rewrite": 263,
+      "no_leak_rewrite+template_source_declared": 15,
+      "permission_gate_label": 165,
+      "positive_control_fixture": 14,
+      "public_rewrite_only": 236,
+      "readiness_verdict": 24,
+      "source_support_contract": 196,
+      "supplied_leak_source+template_source_declared": 64,
+      "supplied_leak_source+template_source_declared+unsupported_coppersmith_factor_claim": 147,
+      "support_lower_bound": 14,
+      "template_source_row": 264,
+      "template_support_only": 302,
+      "unjoined_predecessor_row": 200,
+      "unsupported_coppersmith_endpoint": 741,
+      "witness_payload_missing": 606,
+      "witness_payload_present": 173,
+      "witness_regression_label": 42
+    },
+    "by_reason_code": {
+      "deleted_endpoint_payload_fail_closed": 1531,
+      "deleted_explicit_root_witness_fail_closed": 1531,
+      "no_leak_rewrite_only_fail_closed": 177,
+      "unsupported_coppersmith_public_claim_fail_closed": 610,
+      "witness_source_declared_without_endpoint_payload_fail_closed": 249
+    },
+    "by_source_problem": {
+      "P168": 637,
+      "P176": 1658,
+      "P192": 1803
+    },
+    "by_witness_present_status": {
+      "False": 4098
+    },
+    "endpoint_ready_rows": 0,
+    "root_recovery_ready_rows": 0,
+    "unsupported_public_claim_rows": 2011
+  },
+  "mutation_row_count": 4098,
+  "output_sha256": {
+    "json_report": "08291e6cf08b39a2ee29c70743b642a95e8bd5bef462d8cdd09b35026517e998",
+    "mutation_table_csv": "4d2e279c0c73ff03cf84bf22a7db9671efc6698132e83767123c78023e592967"
+  },
+  "outputs": {
+    "json_report": "problem_243_coppersmith_witness_payload_deletion_controls/workstreams/P243-W01-witness-payload-deletion-controls/p243_witness_payload_deletion_report.json",
+    "mutation_table_csv": "problem_243_coppersmith_witness_payload_deletion_controls/workstreams/P243-W01-witness-payload-deletion-controls/p243_witness_payload_deletion_mutations.csv"
+  },
+  "problem_id": "problem_243",
+  "required_labels": [
+    "no_leak_rewrite_only",
+    "witness_source_declared",
+    "explicit_witness_deleted",
+    "endpoint_payload_deleted",
+    "root_recovery_ready",
+    "endpoint_certificate_present",
+    "unsupported_coppersmith_public_claim"
+  ],
+  "selection_rule": "All normalized retained rows from P168, P176, and P192 are selected, sorted by source problem and stable row id.",
+  "self_test": {
+    "checks": [
+      "inputs parsed as JSON",
+      "inherited row counts and zero-promotion guard counters matched expected values",
+      "rows normalized with stable row identity and evidence paths",
+      "at least 80 mutation rows emitted",
+      "explicit witness deletion and endpoint payload deletion forced fail-closed ready flags",
+      "all zero-promotion counters held at zero"
+    ],
+    "status": "pass"
+  },
+  "source_row_counts": {
+    "P168": 243,
+    "P176": 644,
+    "P192": 644
+  },
+  "total_source_rows": 1531,
+  "zero_promotion_counters": {
+    "endpoint_payload_deleted_endpoint_ready_promotions": 0,
+    "endpoint_payload_deleted_root_recovery_ready_promotions": 0,
+    "explicit_witness_deleted_endpoint_ready_promotions": 0,
+    "explicit_witness_deleted_root_recovery_ready_promotions": 0,
+    "total_endpoint_ready_rows_after_mutation": 0,
+    "total_root_recovery_ready_rows_after_mutation": 0
+  }
+}

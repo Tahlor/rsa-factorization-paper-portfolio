@@ -1,0 +1,96 @@
+problem:
+  id: problem_318
+  title: "Supplied-Bit Deletion Minimality Theorem Citation Index"
+  slug: supplied_bit_deletion_minimality_theorem_citation_index
+  created_at: 2026-05-23T23:04:07Z
+  source_candidate: "candidate_supplied_bit_deletion_minimality_theorem_citation_index_20260523T222357Z"
+  contribution_route: "unpublished_formalization"
+  source_type: "self_originated"
+  summary: |-
+    Build a theorem citation index for supplied-bit payload/source deletion minimality.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "lean_proof"
+  success_metric: |-
+    Represent all 51 P295 rows exactly once, preserve deny=50/support=1, record zero negative-control endpoint supports, zero row drift, zero theorem-name gaps, and a passing Lean recheck.
+  baseline: |-
+    P295 supplied-bit deletion-minimality bridge, with predecessor supplied-bit permission status from P172 and P177.
+  selection_score: "8"
+  selection_rationale: |-
+    Good backlog item because it preserves a narrow Lean result in a form managers can cite without reopening supplied-bit experiments.
+  first_artifact: |-
+    Emit a theorem citation index mapping each P295 row class to denial/support theorem names and predecessor status references.
+  claim_boundary: |-
+    Finite supplied-prime-bit, mixed-radix, endpoint-payload, singleton direct-divisibility, deletion-minimality, and Lean theorem rows only; no factor search, no hidden leakage discovery, no Coppersmith/lattice/GNFS execution or tuning, no GPU or remote compute, no paid API, no private credential, no bounty, no leaderboard, and no practical RSA-break claim.
+  stop_condition: |-
+    Stop if P295 already emits the citation index, if any theorem name cannot be tied to a row class, or if progress requires new supplied-bit leakage examples.
+  paper_potential: |-
+    Appendix potential: supplied-bit deletion minimality theorem index. A non-specialist abstract can say supplied-bit metadata is not factor evidence after endpoint payload deletion, except for one explicitly retained singleton control, and each class has a named theorem.
+  next_thread_to_tug: |-
+    Parse P295 table classes and Lean theorem names, then attach predecessor status links for supplied-bit and mixed-radix sources.
+  right_problem_rationale: |-
+    Fits precise leakage/barrier work and starts from a Lean-checkable proof surface.
+  deprecation_check: |-
+    Deprecate before promotion if P295 already has a row-level theorem citation index.
+  source_motivation: |-
+    P295 proves a small Lean bridge over 51 supplied-bit rows and records one retained singleton direct-divisibility positive control. The theorem names are useful only if tied to the row classes and predecessor permission status.
+  data_and_compute_plan: |-
+    CPU-local CSV/JSON indexing and local Lean recheck; no new leakage generation or factor search.
+  source_paths_or_urls:
+    - problem_295_supplied_bit_payload_source_deletion_minimality_bridge/workstreams/P295-W01-deletion-minimality-lean-bridge/p295_deletion_minimality_bridge.lean
+    - problem_295_supplied_bit_payload_source_deletion_minimality_bridge/workstreams/P295-W01-deletion-minimality-lean-bridge/p295_deletion_minimality_bridge_report.json
+    - problem_295_supplied_bit_payload_source_deletion_minimality_bridge/workstreams/P295-W01-deletion-minimality-lean-bridge/p295_deletion_minimality_bridge_table.csv
+    - problem_295_supplied_bit_payload_source_deletion_minimality_bridge/workstreams/P295-W01-deletion-minimality-lean-bridge/RESULT.md
+    - problem_172_supplied_prime_bit_source_permission_matrix/STATUS.md
+    - problem_177_mixed_radix_public_source_permission_regression/STATUS.md
+  publication_triage:
+    schema_version: publication_triage_v1
+    source: manager_initial_review_20260523T230505Z
+    abstract: |-
+      Problem 318 is active after manager review. The source P295 artifact
+      already verifies the finite supplied-bit deletion-minimality bridge over
+      51 rows, with 50 denied rows, one retained singleton direct-divisibility
+      support row, zero row drift, zero unmapped labels, zero negative-control
+      endpoint support, and ten checked P295 Lean theorem names. The remaining
+      scoped work is not a new factoring mechanism: it is a compact citation
+      index that maps each P295 row and theorem name to the predecessor evidence
+      and source-permission status needed for appendix use.
+    what_happened: |-
+      Manager review found that P295 has the checked Lean bridge and row table
+      but not the row-level theorem citation index requested by P318. One
+      narrow CPU-local worker order, P318-W01, is ready to build that index from
+      retained P295/P172/P177 artifacts without editing predecessor proofs or
+      adding new supplied-bit examples.
+    why_it_matters: |-
+      The index would let a reviewer cite the supplied-bit deletion-minimality
+      theorem surface without reopening the supplied-bit experiments. It should
+      make clear that supplied-bit metadata is not factor evidence after
+      endpoint-payload deletion, except for the one explicitly retained
+      singleton direct-divisibility positive control already present in P295.
+    stopped_because: "Still active; no stop decision has been made."
+    stop_category: active
+    stop_label: "worker citation index pending"
+    recommendation: continue_work
+    recommendation_label: "Continue with one theorem citation index worker order"
+    meta_review_score_100: 56
+    novelty_usefulness_score_100: 76
+    progress_score_100: 20
+    confidence_score_100: 62
+    evidence_kind: formal_verification
+    evidence_label: "Inherited P295 Lean bridge plus pending citation-index worker order"
+    started_at: "2026-05-23T23:04:07Z"
+    stopped_at: ""
+    reviewed_at: "2026-05-23T23:05:05Z"
+    evidence_paths:
+      - problem_318_supplied_bit_deletion_minimality_theorem_citation_index/manager_reviews/20260523T230505Z_initial_manager_review.md
+      - problem_318_supplied_bit_deletion_minimality_theorem_citation_index/work_orders/P318-W01-supplied-bit-theorem-citation-index.yaml
+      - problem_295_supplied_bit_payload_source_deletion_minimality_bridge/workstreams/P295-W01-deletion-minimality-lean-bridge/RESULT.md
+      - problem_295_supplied_bit_payload_source_deletion_minimality_bridge/workstreams/P295-W01-deletion-minimality-lean-bridge/p295_deletion_minimality_bridge_report.json
+      - problem_295_supplied_bit_payload_source_deletion_minimality_bridge/workstreams/P295-W01-deletion-minimality-lean-bridge/p295_deletion_minimality_bridge_table.csv
+      - problem_295_supplied_bit_payload_source_deletion_minimality_bridge/workstreams/P295-W01-deletion-minimality-lean-bridge/p295_deletion_minimality_bridge.lean
+
+status:
+  lifecycle: "closed"
+  manager_review_required: false
+  active_work_order: ""
+  finalized_for_publication_at: "2026-05-26T06:40:39Z"

@@ -1,0 +1,44 @@
+claims:
+- id: P012-C01
+  status: supported_bounded
+  statement: >-
+    In the P012-W01 deterministic CPU-local grid over 32, 48, 64, 80, and
+    96-bit balanced RSA-style semiprimes, explicitly supplied `gap_mod_m` and
+    `sum_mod_m` residues combined with `p mod 2^k` did not yield any row whose
+    accounting-only Coppersmith proxy showed a reproducible at-least-10x
+    advantage over exact direct enumeration.
+  evidence:
+  - problem_12_independent_mixed_radix_leakage_thresholds/workstreams/P012-W01-independent-mixed-radix-threshold-catalogue/mixed_radix_threshold_results.json
+  - problem_12_independent_mixed_radix_leakage_thresholds/workstreams/P012-W01-independent-mixed-radix-threshold-catalogue/RESULT.md
+  scope: >-
+    Applies only to the tested small CPU-local samples and to explicitly
+    supplied independent odd-modulus sources. It is not an asymptotic theorem,
+    not a Coppersmith implementation, and not an ordinary-RSA leakage claim.
+  verification:
+  - python3 problem_12_independent_mixed_radix_leakage_thresholds/workstreams/P012-W01-independent-mixed-radix-threshold-catalogue/mixed_radix_threshold_catalogue.py --self-test
+  - python3 problem_12_independent_mixed_radix_leakage_thresholds/workstreams/P012-W01-independent-mixed-radix-threshold-catalogue/mixed_radix_threshold_catalogue.py --samples-per-bits 3
+  - python3 -m json.tool problem_12_independent_mixed_radix_leakage_thresholds/workstreams/P012-W01-independent-mixed-radix-threshold-catalogue/mixed_radix_threshold_results.json >/dev/null
+  paper_effect: weakens_or_falsifies_first_coppersmith_followup_gate
+- id: P012-C02
+  status: supported_bounded
+  statement: >-
+    For every P012-W01 row, the tested explicit mixed-radix residue semantics
+    reproduce finite CRT candidate classes for p: `gap_mod_m` unit residues
+    satisfy `r^2 + leak*r - N = 0 mod m`, `sum_mod_m` unit residues satisfy
+    `r^2 - leak*r + N = 0 mod m`, and `p_mod_m_control` is direct precision in
+    `p mod m`. Recomputing source leaks, allowed residues, CRT classes modulo
+    `2^k*m`, and balanced-interval candidate-space counts reproduced all 1,125
+    W01 rows with zero mismatches.
+  evidence:
+  - problem_12_independent_mixed_radix_leakage_thresholds/workstreams/P012-W02-mixed-radix-residue-semantics-barrier/PROOF_NOTE.md
+  - problem_12_independent_mixed_radix_leakage_thresholds/workstreams/P012-W02-mixed-radix-residue-semantics-barrier/mixed_radix_semantics_check.json
+  - problem_12_independent_mixed_radix_leakage_thresholds/workstreams/P012-W02-mixed-radix-residue-semantics-barrier/RESULT.md
+  scope: >-
+    Applies only to the W01 grid and the explicit independent mixed-radix
+    leakage semantics checked by W02. It is not an asymptotic impossibility
+    theorem, not a completed Coppersmith or lattice attack, and not an
+    ordinary-RSA leakage claim.
+  verification:
+  - python3 problem_12_independent_mixed_radix_leakage_thresholds/workstreams/P012-W02-mixed-radix-residue-semantics-barrier/mixed_radix_semantics_check.py
+  - python3 -m json.tool problem_12_independent_mixed_radix_leakage_thresholds/workstreams/P012-W02-mixed-radix-residue-semantics-barrier/mixed_radix_semantics_check.json >/dev/null
+  paper_effect: sharpens_bounded_mixed_radix_leakage_barrier

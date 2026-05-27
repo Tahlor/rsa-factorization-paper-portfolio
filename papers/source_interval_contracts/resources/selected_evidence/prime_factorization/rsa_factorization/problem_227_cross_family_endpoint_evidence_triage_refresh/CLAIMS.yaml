@@ -1,0 +1,22 @@
+claims:
+  - id: P227-W01-finite-cross-family-endpoint-refresh
+    status: supported
+    evidence:
+      - problem_227_cross_family_endpoint_evidence_triage_refresh/workstreams/P227-W01-cross-family-endpoint-evidence-refresh-matrix/p227_cross_family_endpoint_evidence_refresh_report.json
+      - problem_227_cross_family_endpoint_evidence_triage_refresh/workstreams/P227-W01-cross-family-endpoint-evidence-refresh-matrix/p227_cross_family_endpoint_evidence_refresh_matrix.csv
+      - problem_227_cross_family_endpoint_evidence_triage_refresh/workstreams/P227-W01-cross-family-endpoint-evidence-refresh-matrix/RESULT.md
+    statement: |-
+      A deterministic CPU-local refresh over the named P208, P214, P216, P217,
+      and P219 artifacts preserves the required source counts (42, 117, 42, 45,
+      and 160 mutation rows over 20 retained P204 rows), reports zero
+      unsupported factor-claim promotions, and gives every denied summarized
+      source class a retained-source blocker reason.
+    boundary: |-
+      Finite local endpoint-evidence triage over named retained RSA-style
+      semiprime artifacts only. This claim does not assert new factor recovery,
+      public leakage, asymptotic speed-up, practical RSA breakage, or a
+      generalized theorem beyond the checked artifact rows.
+    verification:
+      command: python3 problem_227_cross_family_endpoint_evidence_triage_refresh/workstreams/P227-W01-cross-family-endpoint-evidence-refresh-matrix/build_cross_family_endpoint_evidence_refresh_matrix.py --self-test --update-manifest
+      status: pass
+      checked_at: "2026-05-23T06:24:02Z"

@@ -1,0 +1,73 @@
+claims:
+  - id: P072-W01-finite-denominator-free-bridge-20260522
+    status: checked
+    statement: >-
+      For the named toy fixture
+      `w04_compact_repair_32-0_factor_recovery_sample_0` over
+      `N=2386591561`, the P072-W01 CPU extractor reconstructs an 8-row CFRAC
+      relation multiset whose denominator-free aggregate endpoint has
+      `x = prod(p_k) mod N = 2162071595` and
+      `y = sqrt(prod(r_k)) mod N = 1811955009`, with
+      `x^2 == y^2 == 489482672 (mod N)`. The paired original compact row
+      `w03_original_malformed_32-0_factor_recovery_sample_0` remains rejected
+      as `SQUARE_CONGRUENCE_MISMATCH`, and the two-row local replay has zero
+      expected-vs-observed outcome/reason-code mismatches.
+    evidence:
+      - problem_72_cfrac_denominator_free_equivalence_gate/workstreams/P072-W01-denominator-free-equivalence-gate/p072_denominator_free_gate.py
+      - problem_72_cfrac_denominator_free_equivalence_gate/workstreams/P072-W01-denominator-free-equivalence-gate/p072_denominator_free_gate_result.json
+      - problem_72_cfrac_denominator_free_equivalence_gate/workstreams/P072-W01-denominator-free-equivalence-gate/RESULT.md
+    checked_commands:
+      - python3 problem_72_cfrac_denominator_free_equivalence_gate/workstreams/P072-W01-denominator-free-equivalence-gate/p072_denominator_free_gate.py --self-test
+      - python3 problem_72_cfrac_denominator_free_equivalence_gate/workstreams/P072-W01-denominator-free-equivalence-gate/p072_denominator_free_gate.py
+      - python3 -m json.tool problem_72_cfrac_denominator_free_equivalence_gate/workstreams/P072-W01-denominator-free-equivalence-gate/p072_denominator_free_gate_result.json >/dev/null
+    limitations:
+      - The claim applies only to the two named finite supplied-certificate fixture rows.
+      - The reconstructed W01 relation witness checks `p_k^2 == r_k (mod N)` and the aggregate endpoint, not full exact source identities with stored integer `p_k,q_k`.
+      - No relation generation, dependency discovery, CFRAC performance, asymptotic improvement, larger RSA claim, or practical RSA breakage is claimed.
+  - id: P072-W01-lean-finite-aggregate-20260522
+    status: checked
+    statement: >-
+      The P072-W01 Lean file locally checks a finite denominator-free aggregate
+      congruence target for the selected accepted fixture: the product of the
+      reconstructed `p_k mod N` residues and the square root of the signed
+      residual product satisfy the same square modulo `N`, without using a
+      denominator product in the endpoint.
+    evidence:
+      - problem_72_cfrac_denominator_free_equivalence_gate/workstreams/P072-W01-denominator-free-equivalence-gate/denominator_free_aggregate.lean
+      - problem_72_cfrac_denominator_free_equivalence_gate/workstreams/P072-W01-denominator-free-equivalence-gate/RESULT.md
+    checked_commands:
+      - lean problem_72_cfrac_denominator_free_equivalence_gate/workstreams/P072-W01-denominator-free-equivalence-gate/denominator_free_aggregate.lean
+      - rg -n "s[o]rry|adm[i]t|ax[i]om|uns[a]fe" problem_72_cfrac_denominator_free_equivalence_gate/workstreams/P072-W01-denominator-free-equivalence-gate
+    theorem_names:
+      - p072_w01_relation_rows_modular
+      - p072_w01_fixture_x_product
+      - p072_w01_residual_product_is_square
+      - p072_w01_denominator_free_aggregate_congruence
+    limitations:
+      - The Lean target is a finite fixture theorem, not a general CFRAC theorem.
+      - The theorem uses reconstructed modular relation rows and does not formalize the full continued-fraction recurrence identities for the selected high-index convergents.
+      - No theorem is claimed beyond the listed checked names.
+  - id: P072-W02-lean-product-congruence-20260522
+    status: checked
+    statement: >-
+      The P072-W02 Lean file checks a reusable finite-list denominator-free
+      product congruence theorem over supplied modular row facts: if paired
+      finite lists satisfy `(p_i * p_i) % N = r_i % N`, then
+      `((prodMod N ps) * (prodMod N ps)) % N = prodMod N rs`; if additionally
+      `prodMod N rs = (y * y) % N`, the supplied square root gives
+      `((prodMod N ps) * (prodMod N ps)) % N = (y * y) % N`. The file also
+      instantiates this bridge on the W01 accepted fixture lists.
+    evidence:
+      - problem_72_cfrac_denominator_free_equivalence_gate/workstreams/P072-W02-general-denominator-free-product-lemma/denominator_free_product_lemma.lean
+      - problem_72_cfrac_denominator_free_equivalence_gate/workstreams/P072-W02-general-denominator-free-product-lemma/RESULT.md
+    checked_commands:
+      - lean problem_72_cfrac_denominator_free_equivalence_gate/workstreams/P072-W02-general-denominator-free-product-lemma/denominator_free_product_lemma.lean
+      - rg -n "s[o]rry|adm[i]t|ax[i]om|uns[a]fe" problem_72_cfrac_denominator_free_equivalence_gate/workstreams/P072-W02-general-denominator-free-product-lemma
+    theorem_names:
+      - p072_w02_prodMod_square_eq_prodMod_of_rows
+      - p072_w02_square_root_bridge
+      - p072_w02_recovers_w01_denominator_free_aggregate_congruence
+    limitations:
+      - The theorem is over supplied modular row facts, not over generated CFRAC relations.
+      - The W01 fixture instantiation uses reconstructed modular row residues and a supplied square-root fact; it does not recover missing full integer convergent `p_k,q_k` source rows.
+      - No relation generation, dependency discovery, CFRAC performance, asymptotic improvement, larger RSA claim, or practical RSA breakage is claimed.

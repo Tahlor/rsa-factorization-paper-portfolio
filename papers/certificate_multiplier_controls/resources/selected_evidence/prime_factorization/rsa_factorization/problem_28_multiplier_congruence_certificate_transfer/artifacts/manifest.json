@@ -1,0 +1,104 @@
+{
+  "artifacts": [
+    {
+      "path": "problem_28_multiplier_congruence_certificate_transfer/workstreams/P028-W01-kN-to-N-square-congruence-transfer/kN_transfer_certificate.lean",
+      "kind": "lean_certificate_kernel",
+      "sha256": "29430fb0ba77f250c7ba309118c0e84d6cb3658ec12e920976b3a6ce02049439",
+      "command": "lean problem_28_multiplier_congruence_certificate_transfer/workstreams/P028-W01-kN-to-N-square-congruence-transfer/kN_transfer_certificate.lean",
+      "parameters": {
+        "lean_version": "4.29.1",
+        "imports": "none"
+      },
+      "description": "Standalone copied P011-style gcd endpoints plus Lean-checked k*N-to-N square-congruence transfer theorem."
+    },
+    {
+      "path": "problem_28_multiplier_congruence_certificate_transfer/workstreams/P028-W01-kN-to-N-square-congruence-transfer/fixtures.json",
+      "kind": "cpu_fixture_data",
+      "sha256": "6ba930bd6da321774e013929df73f2b837c66e30eb47f113787da7f7a6dcbf8b",
+      "command": "python3 -m json.tool problem_28_multiplier_congruence_certificate_transfer/workstreams/P028-W01-kN-to-N-square-congruence-transfer/fixtures.json >/dev/null",
+      "parameters": {
+        "case_count": 3,
+        "case_names": [
+          "accepted_nontrivial_gcd_transfer",
+          "accepted_transfer_only_trivial_gcd_branches",
+          "rejected_invalid_kN_transfer"
+        ]
+      },
+      "description": "Exactly three tiny transfer fixtures required by P028-W01."
+    },
+    {
+      "path": "problem_28_multiplier_congruence_certificate_transfer/workstreams/P028-W01-kN-to-N-square-congruence-transfer/validate_fixtures.py",
+      "kind": "cpu_validator",
+      "sha256": "c4025d182ad5f67b69df60cf3dc1ec285ebe783eb8fa84e7e377d47a012ca985",
+      "command": "python3 problem_28_multiplier_congruence_certificate_transfer/workstreams/P028-W01-kN-to-N-square-congruence-transfer/validate_fixtures.py --self-test",
+      "parameters": {
+        "fixtures": "problem_28_multiplier_congruence_certificate_transfer/workstreams/P028-W01-kN-to-N-square-congruence-transfer/fixtures.json",
+        "mode": "self-test"
+      },
+      "description": "Deterministic CPU-local validator for the three W01 fixtures."
+    },
+    {
+      "path": "problem_28_multiplier_congruence_certificate_transfer/workstreams/P028-W01-kN-to-N-square-congruence-transfer/RESULT.md",
+      "kind": "structured_worker_result",
+      "sha256": "31881194e41a9076f6c3eba629eb18e73b71c3083f4971fefdc56ea0cc2ffced",
+      "command": "sed -n '1,220p' problem_28_multiplier_congruence_certificate_transfer/workstreams/P028-W01-kN-to-N-square-congruence-transfer/RESULT.md",
+      "parameters": {
+        "work_order": "P028-W01-kN-to-N-square-congruence-transfer"
+      },
+      "description": "Structured result with commands, pass/fail status, claim boundaries, and paper effect."
+    },
+    {
+      "path": "problem_28_multiplier_congruence_certificate_transfer/workstreams/P028-W02-paper-transfer-packaging/extract_w01_paper_package.py",
+      "kind": "cpu_paper_packaging_extractor",
+      "sha256": "d720efb1e45beb716dbb9cdd6863e19bf631454df8d0723cea5372e818998aef",
+      "command": "python3 problem_28_multiplier_congruence_certificate_transfer/workstreams/P028-W02-paper-transfer-packaging/extract_w01_paper_package.py --self-test",
+      "parameters": {
+        "inputs": [
+          "problem_28_multiplier_congruence_certificate_transfer/workstreams/P028-W01-kN-to-N-square-congruence-transfer/fixtures.json",
+          "problem_28_multiplier_congruence_certificate_transfer/CLAIMS.yaml",
+          "problem_28_multiplier_congruence_certificate_transfer/artifacts/manifest.json"
+        ],
+        "mode": "self-test",
+        "expected_w01_case_count": 3
+      },
+      "description": "CPU-local extractor that verifies W01 fixture names and W01 manifest digests, then packages W01 evidence for paper use."
+    },
+    {
+      "path": "problem_28_multiplier_congruence_certificate_transfer/workstreams/P028-W02-paper-transfer-packaging/w01_transfer_paper_summary.json",
+      "kind": "paper_packaging_summary_json",
+      "sha256": "cc5cf21cfd3b152463e529ee32be29021f20f3eac9138291d56922e8c20b51a3",
+      "command": "python3 problem_28_multiplier_congruence_certificate_transfer/workstreams/P028-W02-paper-transfer-packaging/extract_w01_paper_package.py",
+      "parameters": {
+        "source_work_order": "P028-W01-kN-to-N-square-congruence-transfer",
+        "output": "summary_json",
+        "claim_boundary": "packages W01 evidence only"
+      },
+      "description": "Structured W02 summary of W01 theorem names, transfer and branch premises, fixture dispositions, commands, and W01 digests."
+    },
+    {
+      "path": "problem_28_multiplier_congruence_certificate_transfer/workstreams/P028-W02-paper-transfer-packaging/w01_transfer_paper_note.md",
+      "kind": "paper_ready_markdown_note",
+      "sha256": "82d5a8b3e2aa46331bf63991ec775396ded2c9f4c238088fc5d20a338ce11214",
+      "command": "python3 problem_28_multiplier_congruence_certificate_transfer/workstreams/P028-W02-paper-transfer-packaging/extract_w01_paper_package.py",
+      "parameters": {
+        "source_work_order": "P028-W01-kN-to-N-square-congruence-transfer",
+        "output": "markdown_note",
+        "separates_lean_from_fixtures": true
+      },
+      "description": "Compact paper-ready note/table for W01 transfer theorem evidence and tiny CPU fixture sanity checks."
+    },
+    {
+      "path": "problem_28_multiplier_congruence_certificate_transfer/workstreams/P028-W02-paper-transfer-packaging/RESULT.md",
+      "kind": "structured_worker_result",
+      "sha256": "1da80db9cab5abd9c4e90a13947a425c98c8b54724798625f59f4ee0f9b3037f",
+      "command": "sed -n '1,220p' problem_28_multiplier_congruence_certificate_transfer/workstreams/P028-W02-paper-transfer-packaging/RESULT.md",
+      "parameters": {
+        "work_order": "P028-W02-paper-transfer-packaging"
+      },
+      "description": "Structured W02 result with commands, pass/fail criteria, claim boundaries, and paper effect."
+    }
+  ],
+  "created_at": "2026-05-22T03:53:44Z",
+  "updated_at": "2026-05-22T04:07:58Z",
+  "problem": "problem_28"
+}

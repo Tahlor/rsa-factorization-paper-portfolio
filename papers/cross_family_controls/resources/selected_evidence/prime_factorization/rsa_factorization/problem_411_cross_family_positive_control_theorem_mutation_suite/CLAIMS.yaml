@@ -1,0 +1,33 @@
+claims:
+  - id: P411-C01
+    status: supported
+    statement: >-
+      Over the fixed 101-row P403 theorem/citation bridge, the P411-W01
+      deterministic CPU-local mutation checker generated exactly four mutation
+      families over every row: theorem-label deletion, source-problem swap,
+      duplicate citation-key injection, and attachment-status flip. All 404
+      mutated cases failed closed, with unsupported endpoint/factor promotions=0,
+      inferred cross-family identities=0, row_drops=0, silent_row_additions=0,
+      rows_with_direct_or_source_labels=76, rows_missing_explicit_labels=25,
+      and the original P403 family totals preserved.
+    evidence:
+      - problem_411_cross_family_positive_control_theorem_mutation_suite/workstreams/P411-W01-p403-theorem-mutation-suite/p411_p403_theorem_mutation_suite.py
+      - problem_411_cross_family_positive_control_theorem_mutation_suite/workstreams/P411-W01-p403-theorem-mutation-suite/p411_p403_theorem_mutation_report.json
+      - problem_411_cross_family_positive_control_theorem_mutation_suite/workstreams/P411-W01-p403-theorem-mutation-suite/p411_p403_theorem_mutation_matrix.csv
+      - problem_411_cross_family_positive_control_theorem_mutation_suite/workstreams/P411-W01-p403-theorem-mutation-suite/RESULT.md
+      - problem_411_cross_family_positive_control_theorem_mutation_suite/artifacts/manifest.json
+      - problem_403_cross_family_positive_control_theorem_index/workstreams/P403-W01-positive-control-theorem-index/p403_positive_control_theorem_index.csv
+      - problem_403_cross_family_positive_control_theorem_index/workstreams/P403-W01-positive-control-theorem-index/p403_positive_control_theorem_index_report.json
+    verification:
+      commands:
+        - python3 problem_411_cross_family_positive_control_theorem_mutation_suite/workstreams/P411-W01-p403-theorem-mutation-suite/p411_p403_theorem_mutation_suite.py --self-test
+        - python3 problem_411_cross_family_positive_control_theorem_mutation_suite/workstreams/P411-W01-p403-theorem-mutation-suite/p411_p403_theorem_mutation_suite.py --self-test --update-manifest
+        - python3 -m json.tool problem_411_cross_family_positive_control_theorem_mutation_suite/workstreams/P411-W01-p403-theorem-mutation-suite/p411_p403_theorem_mutation_report.json >/dev/null
+        - python3 -m json.tool problem_411_cross_family_positive_control_theorem_mutation_suite/artifacts/manifest.json >/dev/null
+    claim_boundary: >-
+      Finite local fail-closed mutation evidence over named P403 predecessor
+      artifacts only; no endpoint discovery, factor recovery, hidden leakage,
+      relation generation, public-N factoring, asymptotic speed-up,
+      Coppersmith/lattice/GNFS progress, GPU or remote compute relevance, paid
+      API use, private credentials, bounties, leaderboards, routine tuning, or
+      practical RSA breakage is claimed.

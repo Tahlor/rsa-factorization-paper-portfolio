@@ -1,0 +1,53 @@
+claims:
+  - id: P246-W01-C1
+    status: checked
+    evidence_kind: finite_source_union_audit
+    artifact: problem_246_factor_certificate_mutation_source_union_audit/workstreams/P246-W01-factor-certificate-source-union-audit/p246_factor_certificate_source_union_audit_report.json
+    verification:
+      self_test: python3 problem_246_factor_certificate_mutation_source_union_audit/workstreams/P246-W01-factor-certificate-source-union-audit/p246_factor_certificate_source_union_audit.py --self-test
+      manifest_update_self_test: python3 problem_246_factor_certificate_mutation_source_union_audit/workstreams/P246-W01-factor-certificate-source-union-audit/p246_factor_certificate_source_union_audit.py --self-test --update-manifest
+      report_json_parse: python3 -m json.tool problem_246_factor_certificate_mutation_source_union_audit/workstreams/P246-W01-factor-certificate-source-union-audit/p246_factor_certificate_source_union_audit_report.json >/dev/null
+      manifest_json_parse: python3 -m json.tool problem_246_factor_certificate_mutation_source_union_audit/artifacts/manifest.json >/dev/null
+    evidence_paths:
+      - problem_246_factor_certificate_mutation_source_union_audit/workstreams/P246-W01-factor-certificate-source-union-audit/p246_factor_certificate_source_union_audit_report.json
+      - problem_246_factor_certificate_mutation_source_union_audit/workstreams/P246-W01-factor-certificate-source-union-audit/p246_factor_certificate_source_union_audit_table.csv
+      - problem_246_factor_certificate_mutation_source_union_audit/artifacts/manifest.json
+      - problem_216_factor_certificate_public_private_control_mutation_suite/workstreams/P216-W01-factor-certificate-control-mutation-suite/mutation_suite_report.json
+      - problem_232_factor_certificate_mutation_lean_guard/workstreams/P232-W01-factor-certificate-mutation-lean-guard/mutation_guard_report.json
+      - problem_227_cross_family_endpoint_evidence_triage_refresh/workstreams/P227-W01-cross-family-endpoint-evidence-refresh-matrix/p227_cross_family_endpoint_evidence_refresh_report.json
+      - problem_236_cross_family_endpoint_schema_lean_core/workstreams/P236-W01-cross-family-endpoint-schema-lean-core/p236_endpoint_schema_report.json
+      - problem_224_endpoint_payload_deletion_monotonicity_formal_barrier/workstreams/P224-W01-endpoint-payload-deletion-monotonicity/p224_endpoint_payload_deletion_monotonicity_report.json
+    exact_facts:
+      row_level_records: 42
+      bucket_level_records: 5
+      p216_p232_row_count_drift: 0
+      p216_p232_mutation_id_symmetric_difference: 0
+      p227_p216_bucket_represented_count_drift_total: 0
+      p236_p227_bucket_represented_count_drift_total: 0
+      unmapped_certificate_labels: 0
+      schema_supported_denied_row_count: 0
+      schema_supported_denied_bucket_record_count: 0
+      schema_supported_public_control_without_payload_count: 0
+      p224_p216_source_rows: 42
+      p224_represented_source_records: 42
+      p224_invented_join_markers: 0
+      p224_unsupported_endpoint_promotions: 0
+      p216_public_discovery: 3
+      p216_rejected_endpoint_payload_missing: 3
+      p216_rejected_private_seeded_only: 6
+      p216_rejected_schema_invalid: 27
+      p216_rejected_unsupported_public_claim: 3
+      p236_p216_p227_schema_supported_records: 3
+      p236_p216_p227_schema_denied_records: 39
+    claim: >-
+      Over the named local P216/P224/P227/P232/P236 artifacts, the P246 W01
+      checker reconciles the 42-row P216/P232 factor-certificate mutation spine
+      and the five P227/P236 P216 verdict buckets with zero row-count drift,
+      zero represented-count drift, zero unmapped certificate labels, and zero
+      schema-supported denied or endpoint-payload-missing public-control records.
+    boundary: >-
+      Finite source-union audit only; P227/P236 are reconciled at bucket
+      granularity, no aggregate row joins are inferred, and no new
+      factorization, public-N recovery, certificate discovery, relation
+      generation, asymptotic speed-up, Coppersmith/lattice/GNFS improvement, GPU
+      or remote-compute relevance, or practical RSA breakage is claimed.

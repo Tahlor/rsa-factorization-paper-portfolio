@@ -1,0 +1,23 @@
+claims:
+  - id: P751-C1
+    status: supported
+    statement: >-
+      Over the fixed local P750/P742/P743/P744 artifacts, all 30 P750
+      composite non-evidence closure states have an explicit row-local
+      blocking guard cutset drawn from the six P742 package-integrity guards,
+      with P743 witness ids and exact P744 omitted-guard subset ids recorded
+      in `guard_cutset_rows.csv`.
+    evidence:
+      - problem_751_p679_composite_guard_cutset_lean_surface/workstreams/P751-W01-p679-composite-guard-cutset-lean-surface/report.json
+      - problem_751_p679_composite_guard_cutset_lean_surface/workstreams/P751-W01-p679-composite-guard-cutset-lean-surface/guard_cutset_rows.csv
+      - problem_751_p679_composite_guard_cutset_lean_surface/workstreams/P751-W01-p679-composite-guard-cutset-lean-surface/P679CompositeGuardCutset.lean
+      - problem_751_p679_composite_guard_cutset_lean_surface/workstreams/P751-W01-p679-composite-guard-cutset-lean-surface/RESULT.md
+    scope: >-
+      Finite transition-aware guard-cutset theorem/index over completed toy
+      RSA-semiprime P679/P011/P643/P722/P732/P742/P743/P744/P750 local
+      artifacts only.
+    limitations: >-
+      No certificate discovery, factor search, leakage discovery, relation
+      generation, Coppersmith/lattice/GNFS execution, GPU/remote compute,
+      statistical cryptanalysis claim, asymptotic speed-up, or practical
+      RSA-break claim.

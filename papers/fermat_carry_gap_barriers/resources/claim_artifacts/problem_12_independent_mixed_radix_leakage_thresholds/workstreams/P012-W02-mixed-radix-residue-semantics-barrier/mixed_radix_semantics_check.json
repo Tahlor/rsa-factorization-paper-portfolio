@@ -1,0 +1,44 @@
+{
+  "bit_size_coverage": [
+    32,
+    48,
+    64,
+    80,
+    96
+  ],
+  "command_line": "python3 problem_12_independent_mixed_radix_leakage_thresholds/workstreams/P012-W02-mixed-radix-residue-semantics-barrier/mixed_radix_semantics_check.py",
+  "input": "/home/ubuntu/Projects/prime_factorization/rsa_factorization/problem_12_independent_mixed_radix_leakage_thresholds/workstreams/P012-W01-independent-mixed-radix-threshold-catalogue/mixed_radix_threshold_results.json",
+  "input_sha256": "37f4ef898829e1dbcaf79b5bca539d69d0f19907b6af8e3565460977d4b7d7ae",
+  "mismatch_count": 0,
+  "mismatches": [],
+  "odd_moduli_coverage": [
+    3,
+    5,
+    17,
+    257,
+    65537
+  ],
+  "row_count": 1125,
+  "semantics": {
+    "crt": "each allowed odd residue combines with p mod 2^k into a class modulo 2^k*m",
+    "gap_mod_m": "unit r modulo m satisfies r^2 + leak*r - N = 0 mod m",
+    "p_mod_m_control": "r equals the supplied p mod m residue; this is direct precision in p",
+    "sum_mod_m": "unit r modulo m satisfies r^2 - leak*r + N = 0 mod m"
+  },
+  "source_allowed_residue_totals": {
+    "gap_mod_m": 705,
+    "p_mod_m_control": 375,
+    "sum_mod_m": 700
+  },
+  "source_candidate_space_totals": {
+    "gap_mod_m": 286879081609209,
+    "p_mod_m_control": 162016785379319,
+    "sum_mod_m": 257714219742921
+  },
+  "source_type_coverage": {
+    "gap_mod_m": 375,
+    "p_mod_m_control": 375,
+    "sum_mod_m": 375
+  },
+  "work_order_id": "P012-W02-mixed-radix-residue-semantics-barrier"
+}

@@ -1,0 +1,95 @@
+{
+  "artifacts": [
+    {
+      "commands": [
+        "python3 problem_73_dependency_mask_minimality_gate/workstreams/P073-W01-supplied-mask-minimality-gate/supplied_mask_minimality_replay.py --self-test",
+        "python3 problem_73_dependency_mask_minimality_gate/workstreams/P073-W01-supplied-mask-minimality-gate/supplied_mask_minimality_replay.py --update-manifest",
+        "lean problem_73_dependency_mask_minimality_gate/workstreams/P073-W01-supplied-mask-minimality-gate/supplied_mask_minimality.lean",
+        "rg -n \"s[o]rry|adm[i]t|ax[i]om|uns[a]fe\" problem_73_dependency_mask_minimality_gate/workstreams/P073-W01-supplied-mask-minimality-gate",
+        "python3 -m json.tool problem_73_dependency_mask_minimality_gate/workstreams/P073-W01-supplied-mask-minimality-gate/supplied_mask_minimality_report.json >/dev/null",
+        "python3 -m json.tool problem_73_dependency_mask_minimality_gate/artifacts/manifest.json >/dev/null"
+      ],
+      "description": "P073 supplied finite dependency-mask validity/minimality gate replay, Lean predicate example, and result note.",
+      "outputs": [
+        {
+          "path": "problem_73_dependency_mask_minimality_gate/workstreams/P073-W01-supplied-mask-minimality-gate/supplied_mask_minimality_replay.py",
+          "sha256": "cc36427715ffb4ff457de637551b8d9e01035b4a9a4f7c152d940b1f1023222f"
+        },
+        {
+          "path": "problem_73_dependency_mask_minimality_gate/workstreams/P073-W01-supplied-mask-minimality-gate/supplied_mask_minimality_report.json",
+          "sha256": "5e5cbbeb0d1a74e27b84a17250d6c56104be797a04f1edc603ff8af4d285cd61"
+        },
+        {
+          "path": "problem_73_dependency_mask_minimality_gate/workstreams/P073-W01-supplied-mask-minimality-gate/supplied_mask_minimality.lean",
+          "sha256": "a9f2c5598f2b7ab3f5104c378688bb7591c29cd05da8e19a11caa032f6869ddf"
+        },
+        {
+          "path": "problem_73_dependency_mask_minimality_gate/workstreams/P073-W01-supplied-mask-minimality-gate/RESULT.md",
+          "sha256": "b786881a409ad1cb7f3b5382a96eb7e8f5565ebf58e95c7df6ad4ffbdd3b5067"
+        }
+      ],
+      "parameters": {
+        "p014_mask": [
+          6,
+          8
+        ],
+        "p014_row_id": "32-0",
+        "p018_mask": [
+          0,
+          14,
+          23,
+          32
+        ],
+        "p018_row_id": "32:0:uniform_residue_blake2b",
+        "toy_mask": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "source_paths": [
+        "problem_36_relation_matrix_rank_threshold_gate/workstreams/P036-W01-relation-rank-threshold-replay/relation_rank_threshold_report.json",
+        "problem_36_relation_matrix_rank_threshold_gate/workstreams/P036-W01-relation-rank-threshold-replay/relation_rank_threshold_replay.py"
+      ],
+      "work_order_id": "P073-W01-supplied-mask-minimality-gate"
+    },
+    {
+      "commands": [
+        "python3 -m json.tool problem_73_dependency_mask_minimality_gate/workstreams/P073-W01-supplied-mask-minimality-gate/supplied_mask_minimality_report.json >/dev/null",
+        "lean problem_73_dependency_mask_minimality_gate/workstreams/P073-W02-appendix-boundary-bridge/minimality_boundary_bridge.lean",
+        "rg -n \"s[o]rry|adm[i]t|ax[i]om|uns[a]fe\" problem_73_dependency_mask_minimality_gate/workstreams/P073-W02-appendix-boundary-bridge",
+        "python3 -m json.tool problem_73_dependency_mask_minimality_gate/artifacts/manifest.json >/dev/null"
+      ],
+      "description": "P073 appendix boundary bridge connecting supplied-mask minimality as a side condition beside P061-style aggregate square-congruence and P011-style gcd endpoint checks.",
+      "outputs": [
+        {
+          "path": "problem_73_dependency_mask_minimality_gate/workstreams/P073-W02-appendix-boundary-bridge/appendix_boundary_bridge.md",
+          "sha256": "57cbe23933fa72d922fdc65eae64b708722a2353404828858a2f9437d0d6723d"
+        },
+        {
+          "path": "problem_73_dependency_mask_minimality_gate/workstreams/P073-W02-appendix-boundary-bridge/minimality_boundary_bridge.lean",
+          "sha256": "a64c1d7bf46117a36ca030fe28915b4ca9d87284a2ad3f6cb034fdeec427725c"
+        },
+        {
+          "path": "problem_73_dependency_mask_minimality_gate/workstreams/P073-W02-appendix-boundary-bridge/RESULT.md",
+          "sha256": "db247bb9daef4ce8c29ff5bcd5704f76fa776fb58895e0120b1a5986844ddf12"
+        }
+      ],
+      "parameters": {
+        "bridge_scope": "supplied finite-mask side condition beside supplied aggregate square-congruence and gcd endpoint certificates",
+        "p014_row_id": "32-0",
+        "p018_row_id": "32:0:uniform_residue_blake2b",
+        "toy_row_id": "toy-valid-nonminimal"
+      },
+      "source_paths": [
+        "problem_73_dependency_mask_minimality_gate/workstreams/P073-W01-supplied-mask-minimality-gate/supplied_mask_minimality_report.json",
+        "problem_61_finite_list_dependency_certificate_kernel/workstreams/P061-W01-finite-list-dependency-kernel/finite_list_dependency_kernel.lean",
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W01-factor-certificate-kernel/factor_certificate_kernel.lean"
+      ],
+      "work_order_id": "P073-W02-appendix-boundary-bridge"
+    }
+  ],
+  "created_at": "2026-05-22T09:25:45Z",
+  "problem": "problem_73"
+}

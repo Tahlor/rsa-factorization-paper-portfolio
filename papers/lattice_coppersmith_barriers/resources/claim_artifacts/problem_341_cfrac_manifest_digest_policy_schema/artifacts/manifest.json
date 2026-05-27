@@ -1,0 +1,94 @@
+{
+  "artifacts": [
+    {
+      "claim_boundary": "Finite local P279/P296/P307/P332/P341 CFRAC artifact metadata only. This artifact does not assert continued-fraction search, relation generation, dependency solving, factor recovery, asymptotic speed-up, Coppersmith/lattice/GNFS progress, GPU or remote-compute relevance, paid API use, private credentials, bounties, leaderboards, routine tuning, or practical RSA breakage.",
+      "claim_ids_touched": [
+        "P341-CLAIM-01"
+      ],
+      "commands_run": [
+        "python3 problem_341_cfrac_manifest_digest_policy_schema/workstreams/P341-W01-cfrac-manifest-digest-policy-schema/cfrac_manifest_digest_policy_replay.py --self-test",
+        "python3 problem_341_cfrac_manifest_digest_policy_schema/workstreams/P341-W01-cfrac-manifest-digest-policy-schema/cfrac_manifest_digest_policy_replay.py --self-test --update-manifest"
+      ],
+      "created_at": "2026-05-24T00:40:12Z",
+      "digest_policy_counts": {
+        "counts": {
+          "manifest_digest_matched": 9,
+          "predecessor_digest_absent_from_manifest": 242,
+          "predecessor_path_missing_local": 1
+        },
+        "manifest_digest_entries": 9,
+        "p332_digest_parity": "passed",
+        "predecessor_counts": {
+          "predecessor_digest_absent_from_manifest": 242,
+          "predecessor_path_missing_local": 1
+        },
+        "predecessor_path_references": 243,
+        "unique_predecessor_paths": 14
+      },
+      "id": "P341-W01-cfrac-manifest-digest-policy-schema",
+      "input_paths": [
+        "problem_332_cfrac_dependency_manifest_replay_audit/workstreams/P332-W01-independent-cfrac-manifest-replay/p332_manifest_replay_report.json",
+        "problem_332_cfrac_dependency_manifest_replay_audit/workstreams/P332-W01-independent-cfrac-manifest-replay/p332_replay_table.csv",
+        "problem_332_cfrac_dependency_manifest_replay_audit/workstreams/P332-W01-independent-cfrac-manifest-replay/p332_digest_coverage.csv",
+        "problem_296_cfrac_retention_deletion_minimality_theorem_index/workstreams/P296-W01-theorem-surface-index/p296_theorem_surface_index_report.json",
+        "problem_296_cfrac_retention_deletion_minimality_theorem_index/workstreams/P296-W01-theorem-surface-index/p296_theorem_surface_row_index.csv",
+        "problem_296_cfrac_retention_deletion_minimality_theorem_index/workstreams/P296-W01-theorem-surface-index/p296_theorem_name_index.csv",
+        "problem_296_cfrac_retention_deletion_minimality_theorem_index/artifacts/manifest.json"
+      ],
+      "input_sha256": {
+        "problem_296_cfrac_retention_deletion_minimality_theorem_index/artifacts/manifest.json": "88a43ff2f2077e33fde145948d1c26970f98a9e893a45e6444e31c3dbb9deade",
+        "problem_296_cfrac_retention_deletion_minimality_theorem_index/workstreams/P296-W01-theorem-surface-index/p296_theorem_name_index.csv": "8c797e18b8f0a170dab62e41b26b6f73955af05e5fe2e994b984c95361836424",
+        "problem_296_cfrac_retention_deletion_minimality_theorem_index/workstreams/P296-W01-theorem-surface-index/p296_theorem_surface_index_report.json": "195068fe8759a61e6f6ce28eddb6b19795d8c492a27305f3bebaeeee2272f3f2",
+        "problem_296_cfrac_retention_deletion_minimality_theorem_index/workstreams/P296-W01-theorem-surface-index/p296_theorem_surface_row_index.csv": "80873417204c5bcf3d24c6491fd7f8d80f6a8b27094c550427bd86ec992dcf6c",
+        "problem_332_cfrac_dependency_manifest_replay_audit/workstreams/P332-W01-independent-cfrac-manifest-replay/p332_digest_coverage.csv": "d56ed4dc0a283c0c68f8c919dc6c01503febdf3ab28c3178d2fc997ec5955baa",
+        "problem_332_cfrac_dependency_manifest_replay_audit/workstreams/P332-W01-independent-cfrac-manifest-replay/p332_manifest_replay_report.json": "5f447815393f6f2ffd332d8bc18201ae414f99548baba7c688a1a2670c350c03",
+        "problem_332_cfrac_dependency_manifest_replay_audit/workstreams/P332-W01-independent-cfrac-manifest-replay/p332_replay_table.csv": "6230accf9d0a0a091c1684b028810fe743b3aecee9cab53702899bdee4fbd801"
+      },
+      "output_paths": [
+        "problem_341_cfrac_manifest_digest_policy_schema/workstreams/P341-W01-cfrac-manifest-digest-policy-schema/cfrac_manifest_digest_policy_replay.py",
+        "problem_341_cfrac_manifest_digest_policy_schema/workstreams/P341-W01-cfrac-manifest-digest-policy-schema/p341_manifest_digest_policy_report.json",
+        "problem_341_cfrac_manifest_digest_policy_schema/workstreams/P341-W01-cfrac-manifest-digest-policy-schema/p341_row_policy.csv",
+        "problem_341_cfrac_manifest_digest_policy_schema/workstreams/P341-W01-cfrac-manifest-digest-policy-schema/p341_theorem_policy.csv",
+        "problem_341_cfrac_manifest_digest_policy_schema/workstreams/P341-W01-cfrac-manifest-digest-policy-schema/p341_digest_policy.csv",
+        "problem_341_cfrac_manifest_digest_policy_schema/workstreams/P341-W01-cfrac-manifest-digest-policy-schema/RESULT.md",
+        "problem_341_cfrac_manifest_digest_policy_schema/artifacts/manifest.json"
+      ],
+      "output_sha256": {
+        "problem_341_cfrac_manifest_digest_policy_schema/workstreams/P341-W01-cfrac-manifest-digest-policy-schema/RESULT.md": "c3af8ffdb9d2d8c42af103c7548329527496e267789080407892d4b619fcc51d",
+        "problem_341_cfrac_manifest_digest_policy_schema/workstreams/P341-W01-cfrac-manifest-digest-policy-schema/cfrac_manifest_digest_policy_replay.py": "74343c885323768100cfa8281731e4e4946a011cd196ea81d652add4893d7681",
+        "problem_341_cfrac_manifest_digest_policy_schema/workstreams/P341-W01-cfrac-manifest-digest-policy-schema/p341_digest_policy.csv": "309a6532f357d3c46b78d442fe15c94f0a713756066212b74df63f02f2ffd734",
+        "problem_341_cfrac_manifest_digest_policy_schema/workstreams/P341-W01-cfrac-manifest-digest-policy-schema/p341_manifest_digest_policy_report.json": "77109b4694d9a7bfce636c40a21c2f1b40227d404a71f231e5c9eaf380dcfb1b",
+        "problem_341_cfrac_manifest_digest_policy_schema/workstreams/P341-W01-cfrac-manifest-digest-policy-schema/p341_row_policy.csv": "ea6b2c1213aa682e72ab5725050301f06be1d69e5e0a7c52bf2af9f56362f6e3",
+        "problem_341_cfrac_manifest_digest_policy_schema/workstreams/P341-W01-cfrac-manifest-digest-policy-schema/p341_theorem_policy.csv": "56a9ad8eb973aab826168123ef7da85a941eedcc3ec42b50d7eadabba9ceeca3"
+      },
+      "problem_id": "problem_341",
+      "row_policy_counts": {
+        "deletion_fail_closed_class_counts": {
+          "certificate_deleted": 4,
+          "recurrence_deleted": 43,
+          "unjoined_fail_closed": 3
+        },
+        "endpoint_factor_evidence_promotions": 0,
+        "public_claim_supported_rows": 0,
+        "support_verdict_counts": {
+          "unsupported_cfrac_endpoint": 50
+        },
+        "theorem_class_counts": {
+          "certificate_deleted_denial": 4,
+          "recurrence_deleted_denial": 43,
+          "unjoined_fail_closed_denial": 3
+        },
+        "total_rows": 50
+      },
+      "self_test_status": "passed",
+      "theorem_policy_counts": {
+        "direct_row_coverage_sum": 100,
+        "total_theorem_names": 16,
+        "zero_direct_row_coverage_marked": 12
+      },
+      "work_order_id": "P341-W01-cfrac-manifest-digest-policy-schema"
+    }
+  ],
+  "created_at": "2026-05-24T00:38:08Z",
+  "problem": "problem_341"
+}

@@ -1,0 +1,160 @@
+{
+  "artifacts": [
+    {
+      "claim_boundary": "Finite source-independent verification of named local P219/P241 multiplier payload/source bookkeeping artifacts only; no multiplier search, certificate discovery, relation generation, factor recovery, public leakage, asymptotic speed-up, lattice/Coppersmith/GNFS progress, GPU or remote compute, paid API use, private credentials, bounty, leaderboard, or practical RSA break claim.",
+      "commands": [
+        "python3 problem_254_multiplier_payload_source_independent_verifier/workstreams/P254-W01-p219-p241-independent-verifier/p254_p219_p241_independent_verifier.py --verify",
+        "python3 problem_254_multiplier_payload_source_independent_verifier/workstreams/P254-W01-p219-p241-independent-verifier/p254_p219_p241_independent_verifier.py --verify --update-manifest",
+        "python3 -m json.tool problem_254_multiplier_payload_source_independent_verifier/workstreams/P254-W01-p219-p241-independent-verifier/p254_p219_p241_independent_verification_report.json >/dev/null",
+        "python3 -m json.tool problem_254_multiplier_payload_source_independent_verifier/artifacts/manifest.json >/dev/null"
+      ],
+      "digest_comparison_status": "passed",
+      "id": "P254-W01-p219-p241-independent-verifier",
+      "input_paths": [
+        {
+          "p241_manifest_match": true,
+          "p241_manifest_sha256": "6d0f1ec889da11c2ade295d1d7b4b558c3c8e2298fa60676a3a4c5dfe9c2b491",
+          "p241_report_input_match": true,
+          "p241_report_input_sha256": "6d0f1ec889da11c2ade295d1d7b4b558c3c8e2298fa60676a3a4c5dfe9c2b491",
+          "path": "problem_219_multiplier_certificate_transfer_payload_mutation_suite/workstreams/P219-W01-p204-payload-source-mutation-suite/p219_payload_source_mutation_report.json",
+          "sha256": "6d0f1ec889da11c2ade295d1d7b4b558c3c8e2298fa60676a3a4c5dfe9c2b491"
+        },
+        {
+          "p241_manifest_match": true,
+          "p241_manifest_sha256": "a73c3e440435259e9bd2a424b02728d5462af3a3c00fd48aed2f8a5f64bcfc4b",
+          "p241_report_input_match": true,
+          "p241_report_input_sha256": "a73c3e440435259e9bd2a424b02728d5462af3a3c00fd48aed2f8a5f64bcfc4b",
+          "path": "problem_219_multiplier_certificate_transfer_payload_mutation_suite/workstreams/P219-W01-p204-payload-source-mutation-suite/p219_payload_source_mutation_table.csv",
+          "sha256": "a73c3e440435259e9bd2a424b02728d5462af3a3c00fd48aed2f8a5f64bcfc4b"
+        },
+        {
+          "p241_manifest_match": true,
+          "p241_manifest_sha256": "ec9f6243b7e956e8ab509358f5e7da9f284a1c1956981d836f642de30d6a1458",
+          "p241_report_input_match": null,
+          "p241_report_input_sha256": null,
+          "path": "problem_241_multiplier_payload_source_mutation_lean_guard/workstreams/P241-W01-multiplier-payload-source-lean-guard/p241_multiplier_payload_source_guard_report.json",
+          "sha256": "ec9f6243b7e956e8ab509358f5e7da9f284a1c1956981d836f642de30d6a1458"
+        },
+        {
+          "p241_manifest_match": true,
+          "p241_manifest_sha256": "028fbbe4e0f4ea074eea912c6cafa65c6e61e953c60249dea099ce753f4e4e7a",
+          "p241_report_input_match": null,
+          "p241_report_input_sha256": null,
+          "path": "problem_241_multiplier_payload_source_mutation_lean_guard/workstreams/P241-W01-multiplier-payload-source-lean-guard/p241_multiplier_payload_source_mapping.csv",
+          "sha256": "028fbbe4e0f4ea074eea912c6cafa65c6e61e953c60249dea099ce753f4e4e7a"
+        }
+      ],
+      "manifest_consistency_status": "passed",
+      "output_paths": [
+        {
+          "path": "problem_254_multiplier_payload_source_independent_verifier/workstreams/P254-W01-p219-p241-independent-verifier/p254_p219_p241_independent_verifier.py",
+          "sha256": "7650c0304fd8f71f90e3de6aa0d6c09189b7b8258169e5125dc7392242e01233"
+        },
+        {
+          "path": "problem_254_multiplier_payload_source_independent_verifier/workstreams/P254-W01-p219-p241-independent-verifier/p254_p219_p241_independent_verification_report.json",
+          "sha256": "87ddfaf005e79b9292ca88c01a2f7784a0dfd4bea85ff26dedf98ef45c15cf80"
+        },
+        {
+          "path": "problem_254_multiplier_payload_source_independent_verifier/workstreams/P254-W01-p219-p241-independent-verifier/p254_p219_p241_summary.csv",
+          "sha256": "a0026db433dd3d3d08b6c6bff6345bdbfd5b247ccca5833c4429df720063dffc"
+        },
+        {
+          "path": "problem_254_multiplier_payload_source_independent_verifier/workstreams/P254-W01-p219-p241-independent-verifier/RESULT.md",
+          "sha256": "aaae82bcf26e6e9c2208ffe5c3dcdac435105449c62f86a3a566ff70010453ec"
+        }
+      ],
+      "p219": {
+        "csv_rows": 160,
+        "guard_counters": {
+          "endpoint_promotion_count": 0,
+          "endpoint_promotions_without_exact_square_or_endpoint_certificate": 0,
+          "exact_square_rows_without_payload_complete": 0,
+          "expected_actual_mismatches": 0,
+          "mutation_count": 160,
+          "source_policy_only_acceptances": 0,
+          "transfer_only_acceptances": 0
+        },
+        "inherited_p204_drift_indicators": {
+          "denied_constructor_promotions": 0,
+          "endpoint_certificate_rows": 0,
+          "endpoint_source_allowed_rows": 0,
+          "fail_closed_guard_violations": 0,
+          "silent_drops": 0
+        },
+        "json_csv_agreement": true,
+        "json_rows": 160,
+        "mutation_family_counts": {
+          "erase_source_paths_or_digests": 20,
+          "force_source_policy_only_bookkeeping": 20,
+          "force_transfer_only_bookkeeping": 20,
+          "force_unsupported_multiplier_endpoint": 20,
+          "remove_endpoint_certificate_evidence": 20,
+          "remove_retained_payload_evidence": 20,
+          "set_endpoint_certificate_without_payload_or_exact_square": 20,
+          "set_exact_square_endpoint_without_endpoint_certificate": 20
+        },
+        "verdict_counts": {
+          "deny_endpoint_certificate_missing": 20,
+          "deny_endpoint_payload_or_square_missing": 8,
+          "deny_missing_payload": 32,
+          "deny_source_policy_only": 30,
+          "deny_transfer_only": 40,
+          "deny_unsupported_multiplier_endpoint": 30
+        }
+      },
+      "p241": {
+        "closed_evidence_vocabulary_count": 12,
+        "closed_permission_vocabulary_count": 10,
+        "guard_counters": {
+          "endpoint_promotions_without_retained_endpoint_support": 0,
+          "inherited_drift": 0,
+          "p219_rows_mapped": 160,
+          "unmapped_label_count": 0,
+          "unsupported_multiplier_claim_promotions": 0
+        },
+        "mapping_report_agreement": true,
+        "p219_family_mapping_counts": {
+          "erase_source_paths_or_digests": 20,
+          "force_source_policy_only_bookkeeping": 20,
+          "force_transfer_only_bookkeeping": 20,
+          "force_unsupported_multiplier_endpoint": 20,
+          "remove_endpoint_certificate_evidence": 20,
+          "remove_retained_payload_evidence": 20,
+          "set_endpoint_certificate_without_payload_or_exact_square": 20,
+          "set_exact_square_endpoint_without_endpoint_certificate": 20
+        },
+        "p241_evidence_counts": {
+          "p204_payload_or_square_with_endpoint_certificate": 40,
+          "payload_deleted": 20,
+          "payload_source_present": 40,
+          "source_policy_only": 20,
+          "transfer_source_only": 20,
+          "unsupported_multiplier_claim": 20
+        },
+        "p241_permission_counts": {
+          "deny_payload_or_certificate_missing": 60,
+          "deny_source_policy_only": 30,
+          "deny_transfer_source_only": 40,
+          "deny_unsupported_multiplier_claim": 30
+        },
+        "retained_endpoint_support_counts": {
+          "False": 160
+        }
+      },
+      "sha256": {
+        "problem_219_multiplier_certificate_transfer_payload_mutation_suite/workstreams/P219-W01-p204-payload-source-mutation-suite/p219_payload_source_mutation_report.json": "6d0f1ec889da11c2ade295d1d7b4b558c3c8e2298fa60676a3a4c5dfe9c2b491",
+        "problem_219_multiplier_certificate_transfer_payload_mutation_suite/workstreams/P219-W01-p204-payload-source-mutation-suite/p219_payload_source_mutation_table.csv": "a73c3e440435259e9bd2a424b02728d5462af3a3c00fd48aed2f8a5f64bcfc4b",
+        "problem_241_multiplier_payload_source_mutation_lean_guard/workstreams/P241-W01-multiplier-payload-source-lean-guard/p241_multiplier_payload_source_guard_report.json": "ec9f6243b7e956e8ab509358f5e7da9f284a1c1956981d836f642de30d6a1458",
+        "problem_241_multiplier_payload_source_mutation_lean_guard/workstreams/P241-W01-multiplier-payload-source-lean-guard/p241_multiplier_payload_source_mapping.csv": "028fbbe4e0f4ea074eea912c6cafa65c6e61e953c60249dea099ce753f4e4e7a",
+        "problem_254_multiplier_payload_source_independent_verifier/workstreams/P254-W01-p219-p241-independent-verifier/RESULT.md": "aaae82bcf26e6e9c2208ffe5c3dcdac435105449c62f86a3a566ff70010453ec",
+        "problem_254_multiplier_payload_source_independent_verifier/workstreams/P254-W01-p219-p241-independent-verifier/p254_p219_p241_independent_verification_report.json": "87ddfaf005e79b9292ca88c01a2f7784a0dfd4bea85ff26dedf98ef45c15cf80",
+        "problem_254_multiplier_payload_source_independent_verifier/workstreams/P254-W01-p219-p241-independent-verifier/p254_p219_p241_independent_verifier.py": "7650c0304fd8f71f90e3de6aa0d6c09189b7b8258169e5125dc7392242e01233",
+        "problem_254_multiplier_payload_source_independent_verifier/workstreams/P254-W01-p219-p241-independent-verifier/p254_p219_p241_summary.csv": "a0026db433dd3d3d08b6c6bff6345bdbfd5b247ccca5833c4429df720063dffc"
+      },
+      "status": "passed",
+      "type": "independent_p219_p241_payload_source_verifier"
+    }
+  ],
+  "created_at": "2026-05-23T08:33:08Z",
+  "problem": "problem_254"
+}

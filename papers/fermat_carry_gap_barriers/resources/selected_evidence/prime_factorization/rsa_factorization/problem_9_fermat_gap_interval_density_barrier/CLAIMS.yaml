@@ -1,0 +1,40 @@
+claims:
+  - id: P009-C0
+    status: supported
+    statement: "This problem started as an active barrier seed with no validated Fermat-step lower-bound theorem, benchmark witness table, or RSA factoring speed-up claim."
+    evidence:
+      - PROBLEM.yaml
+      - STATUS.md
+      - artifacts/manifest.json
+    limitations: "Superseded by P009-C1 and P009-C2 for the first artifact. No practical RSA break or asymptotic speed-up is claimed."
+  - id: P009-C1
+    status: supported
+    statement: "For natural numbers with explicit even gap q = p + 2*g and A = (p + q) / 2, Lean checks the Fermat square-gap identity A*A = p*q + g*g."
+    evidence:
+      - workstreams/P009-W01-fermat-step-gap-lower-bound/fermat_step_gap_certificate.lean
+      - workstreams/P009-W01-fermat-step-gap-lower-bound/RESULT.md
+    limitations: "The Lean file proves the explicit-gap success identity and scan-length unfolding only. It does not prove that no earlier a from ceil_sqrt(N) succeeds for all semiprimes."
+  - id: P009-C2
+    status: supported
+    statement: "A deterministic CPU-local witness table verifies that for five balanced odd semiprimes from 40 to 160 bits, Fermat scanning from ceil_sqrt(N) first finds a square gap at A = (p + q) / 2, with exact steps 7, 15, 31, 63, and 127."
+    evidence:
+      - workstreams/P009-W01-fermat-step-gap-lower-bound/fermat_step_gap_witnesses.py
+      - artifacts/fermat_step_gap_witnesses.json
+      - workstreams/P009-W01-fermat-step-gap-lower-bound/RESULT.md
+    limitations: "These are deterministic finite witnesses, not a random-prime distribution law, asymptotic lower bound, or practical RSA factorization claim."
+  - id: P009-C3
+    status: supported
+    statement: "P009-W02 Lean-checks a finite reduction: from an explicit even factor gap, an IsCeilSqrtWitness, and the added assumption that all Fermat square-gap representations of N occur at or after A, the W01-style first-success target follows."
+    evidence:
+      - workstreams/P009-W02-first-success-ceil-witness-proof/fermat_first_success_reduction.lean
+      - workstreams/P009-W02-first-success-ceil-witness-proof/RESULT.md
+    limitations: "The artifact does not prove the needed factor-pair uniqueness or minimal-midpoint assumption from odd factors, primality, or RSA semiprime structure. It is a reduction/blocker, not an independent Fermat barrier theorem."
+  - id: P009-C4
+    status: supported
+    statement: "The problem_9 route is closed as a barrier track: the remaining full first-success theorem would require a separate factor-pair uniqueness/minimal-midpoint result, while the completed artifacts support only finite identity, witness-table, and reduction claims."
+    evidence:
+      - STATUS.md
+      - DEAD_END_LEDGER.md
+      - workstreams/P009-W02-first-success-ceil-witness-proof/RESULT.md
+      - manager_reviews/20260521T182629Z_manager_review.md
+    limitations: "This is a manager route decision, not a new mathematical theorem. It does not rule out a future separate uniqueness theorem or claim any RSA factoring speed-up."

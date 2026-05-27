@@ -1,0 +1,59 @@
+problem:
+  id: problem_33
+  title: "Multiplier Certificate Source Gate"
+  slug: multiplier_certificate_source_gate
+  created_at: 2026-05-22T05:53:30Z
+  source_candidate: "candidate_multiplier_certificate_source_gate_20260522T053806Z"
+  contribution_route: "unpublished_formalization"
+  source_type: "self_originated"
+  summary: |-
+    Create a reusable source/precondition gate for supplied public multiplier square-congruence certificates before they are handed to the P028 transfer theorem.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "empirical_demo"
+  success_metric: |-
+    A reproducible validator classifies at least 12 valid and invalid supplied-k certificate rows with zero mismatches and emits a Lean-ready list of transfer preconditions and rejection reasons.
+  baseline: |-
+    P028 supplied kN-to-N transfer theorem and P011 square-congruence certificate kernel.
+  selection_score: "10"
+  selection_rationale: |-
+    The completed P028 route is useful only if future candidates can be rejected or accepted by the same explicit precondition gate.
+  first_artifact: |-
+    Build a JSON fixture table that labels each kN square-congruence row by k source, transfer premise, branch gcd premise, expected acceptance, and rejection reason, seeded from P028 W01/W02.
+  claim_boundary: |-
+    Claims are limited to source classification and finite precondition validation for supplied public multiplier certificates. No public multiplier search, relation generator, factoring speed-up, or useful-k existence claim is made.
+  stop_condition: |-
+    Stop if the gate is equivalent to P028's existing fixture self-test with no reusable source labels or if meaningful cases require searching for k values.
+  paper_potential: |-
+    A compact verifier appendix for multiplier square-congruence certificates, separating valid transfer preconditions from invalid kN congruence coincidences.
+  next_thread_to_tug: |-
+    Start from the three P028 W01 fixtures and add only mutated rows that isolate one failed transfer precondition at a time.
+  right_problem_rationale: |-
+    Fits the frontier as a precise certificate barrier adjacent to multiplier and square-congruence tracks, with no search or accelerator dependency.
+  deprecation_check: |-
+    Deprecate if P028 already exposes the needed reusable source/precondition linter, or if any proposed row depends on hidden factor-derived k values rather than declared supplied certificate data.
+  source_motivation: |-
+    P028 proved that a supplied kN square-congruence certificate transfers to N only under explicit side conditions, and its validator rejects an invalid kN congruence that happens to hold modulo N. A reusable source/precondition gate prevents future multiplier claims from overusing that theorem.
+  data_and_compute_plan: |-
+    CPU-local fixture replay over supplied k,N,x,y records plus a small Lean-checkable predicate skeleton for the exact transfer side conditions. No multiplier sweeps, GPU work, remote accelerators, paid APIs, private credentials, or GNFS tuning.
+  source_paths_or_urls:
+    - problem_28_multiplier_congruence_certificate_transfer/STATUS.md
+    - problem_28_multiplier_congruence_certificate_transfer/workstreams/P028-W01-kN-to-N-square-congruence-transfer/RESULT.md
+    - problem_28_multiplier_congruence_certificate_transfer/workstreams/P028-W01-kN-to-N-square-congruence-transfer/kN_transfer_certificate.lean
+    - problem_28_multiplier_congruence_certificate_transfer/workstreams/P028-W02-paper-transfer-packaging/w01_transfer_paper_summary.json
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: 2026-05-22T06:04:32Z
+  closed_by: "problem_33_manager"
+  close_reason: "success metric met; supplied multiplier certificate source gate route complete"
+  close_decision_basis: |-
+    P033-W01 produced the planned CPU-local fixture table, deterministic validator,
+    and Lean-ready precondition emitter for supplied public multiplier certificate
+    rows. The self-test classifies 12 valid and invalid rows with zero mismatches,
+    including source-label rejection, invalid k/N cases, modulo-N-only coincidences,
+    transfer-only trivial branches, and nontrivial plus/minus branch-ready accepted
+    rows. The emitter writes 5 accepted rows and excludes rejected rows. No further
+    solver work is justified inside this problem; remaining appendix packaging can
+    cite the W01 result without opening a new RSA-factorization work order.

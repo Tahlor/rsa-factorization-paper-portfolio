@@ -1,0 +1,49 @@
+problem:
+  id: problem_62
+  title: "Modular Square-Root Lift Ambiguity Lean Gate"
+  slug: modular_sqrt_lift_ambiguity_lean_gate
+  created_at: 2026-05-22T08:11:24Z
+  source_candidate: "candidate_modular_sqrt_lift_ambiguity_lean_gate_20260522T063837Z"
+  contribution_route: "unpublished_formalization"
+  source_type: "self_originated"
+  summary: |-
+    Turn the modular square-root lift final-row ambiguity evidence into a reusable Lean-checkable non-singleton barrier.
+  domain: "formal_methods"
+  field: "formal_methods"
+  progress_mode: "lean_proof"
+  success_metric: |-
+    Lean checks a non-singleton witness theorem for at least one P016 row or identifies the exact missing mathlib lemma, and CPU replay reports a reproducible result with zero fixture mismatches.
+  baseline: |-
+    P016 lift-tree density enumerator and final-row ambiguity certificate.
+  selection_score: "8"
+  selection_rationale: |-
+    It promotes a recorded theorem target into a bounded formal barrier with no new search.
+  first_artifact: |-
+    Create a Lean skeleton from P016's finite ambiguity theorem target and replay the final-row ambiguity certificate as JSON fixtures.
+  claim_boundary: |-
+    Claims are limited to finite public modular square-root lift ambiguity for supplied toy rows. No claim asserts all lift mechanisms fail, no Coppersmith handoff, and no practical factorization claim is made.
+  stop_condition: |-
+    Stop if P016's theorem target cannot be stated without importing factor-derived information or if the result is only a restatement of the JSON certificate.
+  paper_potential: |-
+    A concise Lean-backed source gate for modular square-root lift proposals, showing final-row compatibility is not a factor singleton.
+  next_thread_to_tug: |-
+    Start from the smallest P016 W02 ambiguity row and state the witness-pair non-singleton lemma before generalizing.
+  right_problem_rationale: |-
+    Fits the frontier as a semiprime-specific residue/lift barrier with a Lean-checkable first artifact.
+  deprecation_check: |-
+    Deprecate if no reusable theorem target remains beyond P016's existing finite certificate.
+  source_motivation: |-
+    P016 found final-level ambiguity witnesses for public modular square-root lift predicates and recorded a theorem target, but did not promote a reusable Lean non-singleton theorem.
+  data_and_compute_plan: |-
+    Lean proof skeleton and CPU fixture replay over existing small JSON artifacts. No new modulus search, remote compute, accelerators, paid APIs, private credentials, GNFS tuning, or practical RSA-break work.
+  source_paths_or_urls:
+    - problem_16_modular_square_root_lift_gate/STATUS.md
+    - problem_16_modular_square_root_lift_gate/workstreams/P016-W01-lift-tree-density-enumerator/RESULT.md
+    - problem_16_modular_square_root_lift_gate/workstreams/P016-W02-final-row-ambiguity-certificate/FINITE_AMBIGUITY_THEOREM_TARGET.md
+    - problem_16_modular_square_root_lift_gate/workstreams/P016-W02-final-row-ambiguity-certificate/final_row_ambiguity_certificate.json
+
+status:
+  lifecycle: "closed"
+  manager_review_required: false
+  active_work_order: ""
+  finalized_for_publication_at: "2026-05-26T06:40:39Z"

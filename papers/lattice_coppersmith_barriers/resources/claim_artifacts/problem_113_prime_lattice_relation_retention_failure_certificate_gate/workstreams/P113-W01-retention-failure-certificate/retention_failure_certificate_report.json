@@ -1,0 +1,2862 @@
+{
+  "aggregates": {
+    "aggregate_only_rows": 40,
+    "endpoint_certificate_rows": 0,
+    "labels_assigned": {
+      "aggregate_only_relation_yield": 40,
+      "named_row_rank_threshold_replay": 3
+    },
+    "mismatches": 0,
+    "named_rank_threshold_replay_rows": 3,
+    "p018_finite_gate_rows": 0,
+    "p035_rows_covered": 40,
+    "p036_rows_covered": 3,
+    "p094_classifications_covered": 5,
+    "p094_observed_labels": {
+      "aggregate_only_relation_yield": 1,
+      "named_row_rank_threshold_replay": 1,
+      "supplied_dependency_mask_minimality": 2,
+      "supplied_finite_list_dependency_endpoint": 1
+    },
+    "relation_yield_comparable_rows": 0,
+    "source_field_blockers": {
+      "p035_rows_with_strict_replay_blockers": 40,
+      "p036_rows_with_strict_replay_blockers": 3,
+      "p094_classifications_with_strict_replay_blockers": 5
+    },
+    "strict_recorded_row_rank_replay_rows": 0
+  },
+  "claim_boundary": "Finite retained-field classification for named local toy semiprime relation artifacts only; no relation generation, smoothness-yield improvement, dependency discovery claim, asymptotic factorization claim, practical RSA break, GPU, remote accelerator, or paid API work.",
+  "generated_at_utc": "2026-05-22T22:09:26Z",
+  "input_paths": {
+    "p003_sweep": "problem_3_prime_lattice_cvp_barriers/artifacts/prime_lattice_parameter_sweep_results.json",
+    "p035_adapted_rows": "problem_35_prime_lattice_relation_scarcity_formal_gate/workstreams/P035-W01-p003-finite-gate-adapter/adapted_p003_rows.json",
+    "p036_rank_threshold_report": "problem_36_relation_matrix_rank_threshold_gate/workstreams/P036-W01-relation-rank-threshold-replay/relation_rank_threshold_report.json",
+    "p094_source_field_completeness_report": "problem_94_relation_source_field_completeness_gate/workstreams/P094-W01-source-field-completeness-linter/source_field_completeness_report.json"
+  },
+  "input_sha256": {
+    "p003_sweep": "9b8dbcb9c49bff75eaace78136b93d7ac01ad4a2f85cf94ab1f2d526e5eb6d83",
+    "p035_adapted_rows": "a6b8c45650900ab42b5639bc3b4531c0c1dd3618f17ab254841c68c19b83dc22",
+    "p036_rank_threshold_report": "6f460cf89ed218bc9293328bcce60af67c35d2c31bf52fb93dfa83d2d18af670",
+    "p094_source_field_completeness_report": "baf649c12e0134219a054e18d55b580b2015a2e84371d5c4f0a06c9ab603d987"
+  },
+  "p003_source_summary": {
+    "row_count": 40,
+    "schema_version": "prime_lattice_parameter_sweep_v1",
+    "summary": {
+      "by_bits": {
+        "32": {
+          "candidates": 951393,
+          "dependencies": 6,
+          "factors": 4,
+          "relations": 92,
+          "relations_per_100k": 9.67003120687245,
+          "rows": 10
+        },
+        "40": {
+          "candidates": 1152354,
+          "dependencies": 1,
+          "factors": 1,
+          "relations": 13,
+          "relations_per_100k": 1.1281255586390988,
+          "rows": 10
+        },
+        "48": {
+          "candidates": 1152354,
+          "dependencies": 0,
+          "factors": 0,
+          "relations": 2,
+          "relations_per_100k": 0.17355777825216903,
+          "rows": 10
+        },
+        "56": {
+          "candidates": 1152354,
+          "dependencies": 0,
+          "factors": 0,
+          "relations": 0,
+          "relations_per_100k": 0.0,
+          "rows": 10
+        }
+      },
+      "by_config": {
+        "baseline_u1": {
+          "candidates": 16008,
+          "dependencies": 0,
+          "factors": 0,
+          "relations": 2,
+          "relations_per_100k": 12.493753123438282,
+          "rows": 8
+        },
+        "proxy_w1_fb8": {
+          "candidates": 144072,
+          "dependencies": 0,
+          "factors": 0,
+          "relations": 4,
+          "relations_per_100k": 2.7763895829862846,
+          "rows": 8
+        },
+        "proxy_w2_fb10": {
+          "candidates": 592296,
+          "dependencies": 2,
+          "factors": 2,
+          "relations": 19,
+          "relations_per_100k": 3.2078555316936126,
+          "rows": 8
+        },
+        "proxy_w2_fb10_bigwin": {
+          "candidates": 2328337,
+          "dependencies": 3,
+          "factors": 2,
+          "relations": 33,
+          "relations_per_100k": 1.4173206026447203,
+          "rows": 8
+        },
+        "proxy_w3_fb12": {
+          "candidates": 1327742,
+          "dependencies": 2,
+          "factors": 1,
+          "relations": 49,
+          "relations_per_100k": 3.6904760111527692,
+          "rows": 8
+        }
+      },
+      "max_dependency_bits": 40,
+      "max_factored_bits": 40
+    }
+  },
+  "p035_adapted_rows": [
+    {
+      "absent_fields_by_claim_class": {
+        "aggregate_only_relation_yield": [],
+        "named_row_rank_threshold_replay": [
+          "source_id",
+          "sample_or_row_id",
+          "source_budget",
+          "source_budget_type",
+          "relations_scanned",
+          "final_rank",
+          "parity_dimension",
+          "factor_base_bound",
+          "first_dependency_index",
+          "first_dependency_source_index",
+          "first_dependency_relation_indices",
+          "dependency_size",
+          "square_congruence_valid",
+          "threshold_crossing_without_nontrivial_certificate",
+          "threshold_note"
+        ],
+        "p018_relation_yield_comparison": [],
+        "strict_recorded_row_rank_replay": [
+          "ordered relation stream",
+          "per-relation source label or source index",
+          "per-relation x endpoint",
+          "per-relation residual or equivalent y/residual endpoint",
+          "per-relation exponent vector or GF(2) parity vector",
+          "explicit sign convention for negative residuals",
+          "ordered factor-base metadata including sign bit if used",
+          "dependency masks or relation-index lists",
+          "first_dependency_index when claimed",
+          "first_dependency_source_index when claimed",
+          "rank or row-reduction convention sufficient to replay thresholds"
+        ],
+        "strict_square_congruence_gcd_certificate": [
+          "aggregate x and aggregate y/square-root endpoints",
+          "x^2 mod N and y^2 mod N or square-congruence check",
+          "dependency mask or relation indices producing the aggregate",
+          "retained relation rows with x/residual endpoints",
+          "retained exponent/parity vectors with sign convention",
+          "factor-base metadata needed to replay the selected aggregate"
+        ]
+      },
+      "bit_size": 32,
+      "config_name": "baseline_u1",
+      "mismatch_list": [],
+      "p018_comparability_flag": false,
+      "p018_finite_gate_flag": false,
+      "p018_parameter_mismatches": [
+        "candidate_budget 2001 != P018 candidate_budget 20000",
+        "factor_base_bound 29 != P018 factor_base_bound 257"
+      ],
+      "sample_id": 0,
+      "source_id": "P035_adapted_P003",
+      "source_p003_path": "problem_3_prime_lattice_cvp_barriers/artifacts/prime_lattice_parameter_sweep_results.json",
+      "source_path": "problem_35_prime_lattice_relation_scarcity_formal_gate/workstreams/P035-W01-p003-finite-gate-adapter/adapted_p003_rows.json",
+      "stable_row_key": "P035:P003:bits=32:sample=0:config=baseline_u1",
+      "strongest_supported_verdict": "aggregate_only_relation_yield"
+    },
+    {
+      "absent_fields_by_claim_class": {
+        "aggregate_only_relation_yield": [],
+        "named_row_rank_threshold_replay": [
+          "source_id",
+          "sample_or_row_id",
+          "source_budget",
+          "source_budget_type",
+          "relations_scanned",
+          "final_rank",
+          "parity_dimension",
+          "factor_base_bound",
+          "first_dependency_index",
+          "first_dependency_source_index",
+          "first_dependency_relation_indices",
+          "dependency_size",
+          "square_congruence_valid",
+          "threshold_crossing_without_nontrivial_certificate",
+          "threshold_note"
+        ],
+        "p018_relation_yield_comparison": [],
+        "strict_recorded_row_rank_replay": [
+          "ordered relation stream",
+          "per-relation source label or source index",
+          "per-relation x endpoint",
+          "per-relation residual or equivalent y/residual endpoint",
+          "per-relation exponent vector or GF(2) parity vector",
+          "explicit sign convention for negative residuals",
+          "ordered factor-base metadata including sign bit if used",
+          "dependency masks or relation-index lists",
+          "first_dependency_index when claimed",
+          "first_dependency_source_index when claimed",
+          "rank or row-reduction convention sufficient to replay thresholds"
+        ],
+        "strict_square_congruence_gcd_certificate": [
+          "aggregate x and aggregate y/square-root endpoints",
+          "x^2 mod N and y^2 mod N or square-congruence check",
+          "dependency mask or relation indices producing the aggregate",
+          "retained relation rows with x/residual endpoints",
+          "retained exponent/parity vectors with sign convention",
+          "factor-base metadata needed to replay the selected aggregate"
+        ]
+      },
+      "bit_size": 32,
+      "config_name": "proxy_w1_fb8",
+      "mismatch_list": [],
+      "p018_comparability_flag": false,
+      "p018_finite_gate_flag": false,
+      "p018_parameter_mismatches": [
+        "candidate_budget 18009 != P018 candidate_budget 20000",
+        "factor_base_bound 19 != P018 factor_base_bound 257"
+      ],
+      "sample_id": 0,
+      "source_id": "P035_adapted_P003",
+      "source_p003_path": "problem_3_prime_lattice_cvp_barriers/artifacts/prime_lattice_parameter_sweep_results.json",
+      "source_path": "problem_35_prime_lattice_relation_scarcity_formal_gate/workstreams/P035-W01-p003-finite-gate-adapter/adapted_p003_rows.json",
+      "stable_row_key": "P035:P003:bits=32:sample=0:config=proxy_w1_fb8",
+      "strongest_supported_verdict": "aggregate_only_relation_yield"
+    },
+    {
+      "absent_fields_by_claim_class": {
+        "aggregate_only_relation_yield": [],
+        "named_row_rank_threshold_replay": [
+          "source_id",
+          "sample_or_row_id",
+          "source_budget",
+          "source_budget_type",
+          "relations_scanned",
+          "final_rank",
+          "parity_dimension",
+          "factor_base_bound",
+          "first_dependency_index",
+          "first_dependency_source_index",
+          "first_dependency_relation_indices",
+          "dependency_size",
+          "square_congruence_valid",
+          "threshold_crossing_without_nontrivial_certificate",
+          "threshold_note"
+        ],
+        "p018_relation_yield_comparison": [],
+        "strict_recorded_row_rank_replay": [
+          "ordered relation stream",
+          "per-relation source label or source index",
+          "per-relation x endpoint",
+          "per-relation residual or equivalent y/residual endpoint",
+          "per-relation exponent vector or GF(2) parity vector",
+          "explicit sign convention for negative residuals",
+          "ordered factor-base metadata including sign bit if used",
+          "dependency masks or relation-index lists",
+          "first_dependency_index when claimed",
+          "first_dependency_source_index when claimed",
+          "rank or row-reduction convention sufficient to replay thresholds"
+        ],
+        "strict_square_congruence_gcd_certificate": [
+          "aggregate x and aggregate y/square-root endpoints",
+          "x^2 mod N and y^2 mod N or square-congruence check",
+          "dependency mask or relation indices producing the aggregate",
+          "retained relation rows with x/residual endpoints",
+          "retained exponent/parity vectors with sign convention",
+          "factor-base metadata needed to replay the selected aggregate"
+        ]
+      },
+      "bit_size": 32,
+      "config_name": "proxy_w2_fb10",
+      "mismatch_list": [],
+      "p018_comparability_flag": false,
+      "p018_finite_gate_flag": false,
+      "p018_parameter_mismatches": [
+        "candidate_budget 74037 != P018 candidate_budget 20000",
+        "factor_base_bound 29 != P018 factor_base_bound 257"
+      ],
+      "sample_id": 0,
+      "source_id": "P035_adapted_P003",
+      "source_p003_path": "problem_3_prime_lattice_cvp_barriers/artifacts/prime_lattice_parameter_sweep_results.json",
+      "source_path": "problem_35_prime_lattice_relation_scarcity_formal_gate/workstreams/P035-W01-p003-finite-gate-adapter/adapted_p003_rows.json",
+      "stable_row_key": "P035:P003:bits=32:sample=0:config=proxy_w2_fb10",
+      "strongest_supported_verdict": "aggregate_only_relation_yield"
+    },
+    {
+      "absent_fields_by_claim_class": {
+        "aggregate_only_relation_yield": [],
+        "named_row_rank_threshold_replay": [
+          "source_id",
+          "sample_or_row_id",
+          "source_budget",
+          "source_budget_type",
+          "relations_scanned",
+          "final_rank",
+          "parity_dimension",
+          "factor_base_bound",
+          "first_dependency_index",
+          "first_dependency_source_index",
+          "first_dependency_relation_indices",
+          "dependency_size",
+          "square_congruence_valid",
+          "threshold_crossing_without_nontrivial_certificate",
+          "threshold_note"
+        ],
+        "p018_relation_yield_comparison": [],
+        "strict_recorded_row_rank_replay": [
+          "ordered relation stream",
+          "per-relation source label or source index",
+          "per-relation x endpoint",
+          "per-relation residual or equivalent y/residual endpoint",
+          "per-relation exponent vector or GF(2) parity vector",
+          "explicit sign convention for negative residuals",
+          "ordered factor-base metadata including sign bit if used",
+          "dependency masks or relation-index lists",
+          "first_dependency_index when claimed",
+          "first_dependency_source_index when claimed",
+          "rank or row-reduction convention sufficient to replay thresholds"
+        ],
+        "strict_square_congruence_gcd_certificate": [
+          "aggregate x and aggregate y/square-root endpoints",
+          "x^2 mod N and y^2 mod N or square-congruence check",
+          "dependency mask or relation indices producing the aggregate",
+          "retained relation rows with x/residual endpoints",
+          "retained exponent/parity vectors with sign convention",
+          "factor-base metadata needed to replay the selected aggregate"
+        ]
+      },
+      "bit_size": 32,
+      "config_name": "proxy_w2_fb10_bigwin",
+      "mismatch_list": [],
+      "p018_comparability_flag": false,
+      "p018_finite_gate_flag": false,
+      "p018_parameter_mismatches": [
+        "candidate_budget 296037 != P018 candidate_budget 20000",
+        "factor_base_bound 29 != P018 factor_base_bound 257"
+      ],
+      "sample_id": 0,
+      "source_id": "P035_adapted_P003",
+      "source_p003_path": "problem_3_prime_lattice_cvp_barriers/artifacts/prime_lattice_parameter_sweep_results.json",
+      "source_path": "problem_35_prime_lattice_relation_scarcity_formal_gate/workstreams/P035-W01-p003-finite-gate-adapter/adapted_p003_rows.json",
+      "stable_row_key": "P035:P003:bits=32:sample=0:config=proxy_w2_fb10_bigwin",
+      "strongest_supported_verdict": "aggregate_only_relation_yield"
+    },
+    {
+      "absent_fields_by_claim_class": {
+        "aggregate_only_relation_yield": [],
+        "named_row_rank_threshold_replay": [
+          "source_id",
+          "sample_or_row_id",
+          "source_budget",
+          "source_budget_type",
+          "relations_scanned",
+          "final_rank",
+          "parity_dimension",
+          "factor_base_bound",
+          "first_dependency_index",
+          "first_dependency_source_index",
+          "first_dependency_relation_indices",
+          "dependency_size",
+          "square_congruence_valid",
+          "threshold_crossing_without_nontrivial_certificate",
+          "threshold_note"
+        ],
+        "p018_relation_yield_comparison": [],
+        "strict_recorded_row_rank_replay": [
+          "ordered relation stream",
+          "per-relation source label or source index",
+          "per-relation x endpoint",
+          "per-relation residual or equivalent y/residual endpoint",
+          "per-relation exponent vector or GF(2) parity vector",
+          "explicit sign convention for negative residuals",
+          "ordered factor-base metadata including sign bit if used",
+          "dependency masks or relation-index lists",
+          "first_dependency_index when claimed",
+          "first_dependency_source_index when claimed",
+          "rank or row-reduction convention sufficient to replay thresholds"
+        ],
+        "strict_square_congruence_gcd_certificate": [
+          "aggregate x and aggregate y/square-root endpoints",
+          "x^2 mod N and y^2 mod N or square-congruence check",
+          "dependency mask or relation indices producing the aggregate",
+          "retained relation rows with x/residual endpoints",
+          "retained exponent/parity vectors with sign convention",
+          "factor-base metadata needed to replay the selected aggregate"
+        ]
+      },
+      "bit_size": 32,
+      "config_name": "proxy_w3_fb12",
+      "mismatch_list": [],
+      "p018_comparability_flag": false,
+      "p018_finite_gate_flag": false,
+      "p018_parameter_mismatches": [
+        "candidate_budget 148497 != P018 candidate_budget 20000",
+        "factor_base_bound 37 != P018 factor_base_bound 257"
+      ],
+      "sample_id": 0,
+      "source_id": "P035_adapted_P003",
+      "source_p003_path": "problem_3_prime_lattice_cvp_barriers/artifacts/prime_lattice_parameter_sweep_results.json",
+      "source_path": "problem_35_prime_lattice_relation_scarcity_formal_gate/workstreams/P035-W01-p003-finite-gate-adapter/adapted_p003_rows.json",
+      "stable_row_key": "P035:P003:bits=32:sample=0:config=proxy_w3_fb12",
+      "strongest_supported_verdict": "aggregate_only_relation_yield"
+    },
+    {
+      "absent_fields_by_claim_class": {
+        "aggregate_only_relation_yield": [],
+        "named_row_rank_threshold_replay": [
+          "source_id",
+          "sample_or_row_id",
+          "source_budget",
+          "source_budget_type",
+          "relations_scanned",
+          "final_rank",
+          "parity_dimension",
+          "factor_base_bound",
+          "first_dependency_index",
+          "first_dependency_source_index",
+          "first_dependency_relation_indices",
+          "dependency_size",
+          "square_congruence_valid",
+          "threshold_crossing_without_nontrivial_certificate",
+          "threshold_note"
+        ],
+        "p018_relation_yield_comparison": [],
+        "strict_recorded_row_rank_replay": [
+          "ordered relation stream",
+          "per-relation source label or source index",
+          "per-relation x endpoint",
+          "per-relation residual or equivalent y/residual endpoint",
+          "per-relation exponent vector or GF(2) parity vector",
+          "explicit sign convention for negative residuals",
+          "ordered factor-base metadata including sign bit if used",
+          "dependency masks or relation-index lists",
+          "first_dependency_index when claimed",
+          "first_dependency_source_index when claimed",
+          "rank or row-reduction convention sufficient to replay thresholds"
+        ],
+        "strict_square_congruence_gcd_certificate": [
+          "aggregate x and aggregate y/square-root endpoints",
+          "x^2 mod N and y^2 mod N or square-congruence check",
+          "dependency mask or relation indices producing the aggregate",
+          "retained relation rows with x/residual endpoints",
+          "retained exponent/parity vectors with sign convention",
+          "factor-base metadata needed to replay the selected aggregate"
+        ]
+      },
+      "bit_size": 32,
+      "config_name": "baseline_u1",
+      "mismatch_list": [],
+      "p018_comparability_flag": false,
+      "p018_finite_gate_flag": false,
+      "p018_parameter_mismatches": [
+        "candidate_budget 2001 != P018 candidate_budget 20000",
+        "factor_base_bound 29 != P018 factor_base_bound 257"
+      ],
+      "sample_id": 1,
+      "source_id": "P035_adapted_P003",
+      "source_p003_path": "problem_3_prime_lattice_cvp_barriers/artifacts/prime_lattice_parameter_sweep_results.json",
+      "source_path": "problem_35_prime_lattice_relation_scarcity_formal_gate/workstreams/P035-W01-p003-finite-gate-adapter/adapted_p003_rows.json",
+      "stable_row_key": "P035:P003:bits=32:sample=1:config=baseline_u1",
+      "strongest_supported_verdict": "aggregate_only_relation_yield"
+    },
+    {
+      "absent_fields_by_claim_class": {
+        "aggregate_only_relation_yield": [],
+        "named_row_rank_threshold_replay": [
+          "source_id",
+          "sample_or_row_id",
+          "source_budget",
+          "source_budget_type",
+          "relations_scanned",
+          "final_rank",
+          "parity_dimension",
+          "factor_base_bound",
+          "first_dependency_index",
+          "first_dependency_source_index",
+          "first_dependency_relation_indices",
+          "dependency_size",
+          "square_congruence_valid",
+          "threshold_crossing_without_nontrivial_certificate",
+          "threshold_note"
+        ],
+        "p018_relation_yield_comparison": [],
+        "strict_recorded_row_rank_replay": [
+          "ordered relation stream",
+          "per-relation source label or source index",
+          "per-relation x endpoint",
+          "per-relation residual or equivalent y/residual endpoint",
+          "per-relation exponent vector or GF(2) parity vector",
+          "explicit sign convention for negative residuals",
+          "ordered factor-base metadata including sign bit if used",
+          "dependency masks or relation-index lists",
+          "first_dependency_index when claimed",
+          "first_dependency_source_index when claimed",
+          "rank or row-reduction convention sufficient to replay thresholds"
+        ],
+        "strict_square_congruence_gcd_certificate": [
+          "aggregate x and aggregate y/square-root endpoints",
+          "x^2 mod N and y^2 mod N or square-congruence check",
+          "dependency mask or relation indices producing the aggregate",
+          "retained relation rows with x/residual endpoints",
+          "retained exponent/parity vectors with sign convention",
+          "factor-base metadata needed to replay the selected aggregate"
+        ]
+      },
+      "bit_size": 32,
+      "config_name": "proxy_w1_fb8",
+      "mismatch_list": [],
+      "p018_comparability_flag": false,
+      "p018_finite_gate_flag": false,
+      "p018_parameter_mismatches": [
+        "candidate_budget 18009 != P018 candidate_budget 20000",
+        "factor_base_bound 19 != P018 factor_base_bound 257"
+      ],
+      "sample_id": 1,
+      "source_id": "P035_adapted_P003",
+      "source_p003_path": "problem_3_prime_lattice_cvp_barriers/artifacts/prime_lattice_parameter_sweep_results.json",
+      "source_path": "problem_35_prime_lattice_relation_scarcity_formal_gate/workstreams/P035-W01-p003-finite-gate-adapter/adapted_p003_rows.json",
+      "stable_row_key": "P035:P003:bits=32:sample=1:config=proxy_w1_fb8",
+      "strongest_supported_verdict": "aggregate_only_relation_yield"
+    },
+    {
+      "absent_fields_by_claim_class": {
+        "aggregate_only_relation_yield": [],
+        "named_row_rank_threshold_replay": [
+          "source_id",
+          "sample_or_row_id",
+          "source_budget",
+          "source_budget_type",
+          "relations_scanned",
+          "final_rank",
+          "parity_dimension",
+          "factor_base_bound",
+          "first_dependency_index",
+          "first_dependency_source_index",
+          "first_dependency_relation_indices",
+          "dependency_size",
+          "square_congruence_valid",
+          "threshold_crossing_without_nontrivial_certificate",
+          "threshold_note"
+        ],
+        "p018_relation_yield_comparison": [],
+        "strict_recorded_row_rank_replay": [
+          "ordered relation stream",
+          "per-relation source label or source index",
+          "per-relation x endpoint",
+          "per-relation residual or equivalent y/residual endpoint",
+          "per-relation exponent vector or GF(2) parity vector",
+          "explicit sign convention for negative residuals",
+          "ordered factor-base metadata including sign bit if used",
+          "dependency masks or relation-index lists",
+          "first_dependency_index when claimed",
+          "first_dependency_source_index when claimed",
+          "rank or row-reduction convention sufficient to replay thresholds"
+        ],
+        "strict_square_congruence_gcd_certificate": [
+          "aggregate x and aggregate y/square-root endpoints",
+          "x^2 mod N and y^2 mod N or square-congruence check",
+          "dependency mask or relation indices producing the aggregate",
+          "retained relation rows with x/residual endpoints",
+          "retained exponent/parity vectors with sign convention",
+          "factor-base metadata needed to replay the selected aggregate"
+        ]
+      },
+      "bit_size": 32,
+      "config_name": "proxy_w2_fb10",
+      "mismatch_list": [],
+      "p018_comparability_flag": false,
+      "p018_finite_gate_flag": false,
+      "p018_parameter_mismatches": [
+        "candidate_budget 74037 != P018 candidate_budget 20000",
+        "factor_base_bound 29 != P018 factor_base_bound 257"
+      ],
+      "sample_id": 1,
+      "source_id": "P035_adapted_P003",
+      "source_p003_path": "problem_3_prime_lattice_cvp_barriers/artifacts/prime_lattice_parameter_sweep_results.json",
+      "source_path": "problem_35_prime_lattice_relation_scarcity_formal_gate/workstreams/P035-W01-p003-finite-gate-adapter/adapted_p003_rows.json",
+      "stable_row_key": "P035:P003:bits=32:sample=1:config=proxy_w2_fb10",
+      "strongest_supported_verdict": "aggregate_only_relation_yield"
+    },
+    {
+      "absent_fields_by_claim_class": {
+        "aggregate_only_relation_yield": [],
+        "named_row_rank_threshold_replay": [
+          "source_id",
+          "sample_or_row_id",
+          "source_budget",
+          "source_budget_type",
+          "relations_scanned",
+          "final_rank",
+          "parity_dimension",
+          "factor_base_bound",
+          "first_dependency_index",
+          "first_dependency_source_index",
+          "first_dependency_relation_indices",
+          "dependency_size",
+          "square_congruence_valid",
+          "threshold_crossing_without_nontrivial_certificate",
+          "threshold_note"
+        ],
+        "p018_relation_yield_comparison": [],
+        "strict_recorded_row_rank_replay": [
+          "ordered relation stream",
+          "per-relation source label or source index",
+          "per-relation x endpoint",
+          "per-relation residual or equivalent y/residual endpoint",
+          "per-relation exponent vector or GF(2) parity vector",
+          "explicit sign convention for negative residuals",
+          "ordered factor-base metadata including sign bit if used",
+          "dependency masks or relation-index lists",
+          "first_dependency_index when claimed",
+          "first_dependency_source_index when claimed",
+          "rank or row-reduction convention sufficient to replay thresholds"
+        ],
+        "strict_square_congruence_gcd_certificate": [
+          "aggregate x and aggregate y/square-root endpoints",
+          "x^2 mod N and y^2 mod N or square-congruence check",
+          "dependency mask or relation indices producing the aggregate",
+          "retained relation rows with x/residual endpoints",
+          "retained exponent/parity vectors with sign convention",
+          "factor-base metadata needed to replay the selected aggregate"
+        ]
+      },
+      "bit_size": 32,
+      "config_name": "proxy_w2_fb10_bigwin",
+      "mismatch_list": [],
+      "p018_comparability_flag": false,
+      "p018_finite_gate_flag": false,
+      "p018_parameter_mismatches": [
+        "candidate_budget 256078 != P018 candidate_budget 20000",
+        "factor_base_bound 29 != P018 factor_base_bound 257"
+      ],
+      "sample_id": 1,
+      "source_id": "P035_adapted_P003",
+      "source_p003_path": "problem_3_prime_lattice_cvp_barriers/artifacts/prime_lattice_parameter_sweep_results.json",
+      "source_path": "problem_35_prime_lattice_relation_scarcity_formal_gate/workstreams/P035-W01-p003-finite-gate-adapter/adapted_p003_rows.json",
+      "stable_row_key": "P035:P003:bits=32:sample=1:config=proxy_w2_fb10_bigwin",
+      "strongest_supported_verdict": "aggregate_only_relation_yield"
+    },
+    {
+      "absent_fields_by_claim_class": {
+        "aggregate_only_relation_yield": [],
+        "named_row_rank_threshold_replay": [
+          "source_id",
+          "sample_or_row_id",
+          "source_budget",
+          "source_budget_type",
+          "relations_scanned",
+          "final_rank",
+          "parity_dimension",
+          "factor_base_bound",
+          "first_dependency_index",
+          "first_dependency_source_index",
+          "first_dependency_relation_indices",
+          "dependency_size",
+          "square_congruence_valid",
+          "threshold_crossing_without_nontrivial_certificate",
+          "threshold_note"
+        ],
+        "p018_relation_yield_comparison": [],
+        "strict_recorded_row_rank_replay": [
+          "ordered relation stream",
+          "per-relation source label or source index",
+          "per-relation x endpoint",
+          "per-relation residual or equivalent y/residual endpoint",
+          "per-relation exponent vector or GF(2) parity vector",
+          "explicit sign convention for negative residuals",
+          "ordered factor-base metadata including sign bit if used",
+          "dependency masks or relation-index lists",
+          "first_dependency_index when claimed",
+          "first_dependency_source_index when claimed",
+          "rank or row-reduction convention sufficient to replay thresholds"
+        ],
+        "strict_square_congruence_gcd_certificate": [
+          "aggregate x and aggregate y/square-root endpoints",
+          "x^2 mod N and y^2 mod N or square-congruence check",
+          "dependency mask or relation indices producing the aggregate",
+          "retained relation rows with x/residual endpoints",
+          "retained exponent/parity vectors with sign convention",
+          "factor-base metadata needed to replay the selected aggregate"
+        ]
+      },
+      "bit_size": 32,
+      "config_name": "proxy_w3_fb12",
+      "mismatch_list": [],
+      "p018_comparability_flag": false,
+      "p018_finite_gate_flag": false,
+      "p018_parameter_mismatches": [
+        "candidate_budget 62687 != P018 candidate_budget 20000",
+        "factor_base_bound 37 != P018 factor_base_bound 257"
+      ],
+      "sample_id": 1,
+      "source_id": "P035_adapted_P003",
+      "source_p003_path": "problem_3_prime_lattice_cvp_barriers/artifacts/prime_lattice_parameter_sweep_results.json",
+      "source_path": "problem_35_prime_lattice_relation_scarcity_formal_gate/workstreams/P035-W01-p003-finite-gate-adapter/adapted_p003_rows.json",
+      "stable_row_key": "P035:P003:bits=32:sample=1:config=proxy_w3_fb12",
+      "strongest_supported_verdict": "aggregate_only_relation_yield"
+    },
+    {
+      "absent_fields_by_claim_class": {
+        "aggregate_only_relation_yield": [],
+        "named_row_rank_threshold_replay": [
+          "source_id",
+          "sample_or_row_id",
+          "source_budget",
+          "source_budget_type",
+          "relations_scanned",
+          "final_rank",
+          "parity_dimension",
+          "factor_base_bound",
+          "first_dependency_index",
+          "first_dependency_source_index",
+          "first_dependency_relation_indices",
+          "dependency_size",
+          "square_congruence_valid",
+          "threshold_crossing_without_nontrivial_certificate",
+          "threshold_note"
+        ],
+        "p018_relation_yield_comparison": [],
+        "strict_recorded_row_rank_replay": [
+          "ordered relation stream",
+          "per-relation source label or source index",
+          "per-relation x endpoint",
+          "per-relation residual or equivalent y/residual endpoint",
+          "per-relation exponent vector or GF(2) parity vector",
+          "explicit sign convention for negative residuals",
+          "ordered factor-base metadata including sign bit if used",
+          "dependency masks or relation-index lists",
+          "first_dependency_index when claimed",
+          "first_dependency_source_index when claimed",
+          "rank or row-reduction convention sufficient to replay thresholds"
+        ],
+        "strict_square_congruence_gcd_certificate": [
+          "aggregate x and aggregate y/square-root endpoints",
+          "x^2 mod N and y^2 mod N or square-congruence check",
+          "dependency mask or relation indices producing the aggregate",
+          "retained relation rows with x/residual endpoints",
+          "retained exponent/parity vectors with sign convention",
+          "factor-base metadata needed to replay the selected aggregate"
+        ]
+      },
+      "bit_size": 40,
+      "config_name": "baseline_u1",
+      "mismatch_list": [],
+      "p018_comparability_flag": false,
+      "p018_finite_gate_flag": false,
+      "p018_parameter_mismatches": [
+        "candidate_budget 2001 != P018 candidate_budget 20000",
+        "factor_base_bound 29 != P018 factor_base_bound 257"
+      ],
+      "sample_id": 0,
+      "source_id": "P035_adapted_P003",
+      "source_p003_path": "problem_3_prime_lattice_cvp_barriers/artifacts/prime_lattice_parameter_sweep_results.json",
+      "source_path": "problem_35_prime_lattice_relation_scarcity_formal_gate/workstreams/P035-W01-p003-finite-gate-adapter/adapted_p003_rows.json",
+      "stable_row_key": "P035:P003:bits=40:sample=0:config=baseline_u1",
+      "strongest_supported_verdict": "aggregate_only_relation_yield"
+    },
+    {
+      "absent_fields_by_claim_class": {
+        "aggregate_only_relation_yield": [],
+        "named_row_rank_threshold_replay": [
+          "source_id",
+          "sample_or_row_id",
+          "source_budget",
+          "source_budget_type",
+          "relations_scanned",
+          "final_rank",
+          "parity_dimension",
+          "factor_base_bound",
+          "first_dependency_index",
+          "first_dependency_source_index",
+          "first_dependency_relation_indices",
+          "dependency_size",
+          "square_congruence_valid",
+          "threshold_crossing_without_nontrivial_certificate",
+          "threshold_note"
+        ],
+        "p018_relation_yield_comparison": [],
+        "strict_recorded_row_rank_replay": [
+          "ordered relation stream",
+          "per-relation source label or source index",
+          "per-relation x endpoint",
+          "per-relation residual or equivalent y/residual endpoint",
+          "per-relation exponent vector or GF(2) parity vector",
+          "explicit sign convention for negative residuals",
+          "ordered factor-base metadata including sign bit if used",
+          "dependency masks or relation-index lists",
+          "first_dependency_index when claimed",
+          "first_dependency_source_index when claimed",
+          "rank or row-reduction convention sufficient to replay thresholds"
+        ],
+        "strict_square_congruence_gcd_certificate": [
+          "aggregate x and aggregate y/square-root endpoints",
+          "x^2 mod N and y^2 mod N or square-congruence check",
+          "dependency mask or relation indices producing the aggregate",
+          "retained relation rows with x/residual endpoints",
+          "retained exponent/parity vectors with sign convention",
+          "factor-base metadata needed to replay the selected aggregate"
+        ]
+      },
+      "bit_size": 40,
+      "config_name": "proxy_w1_fb8",
+      "mismatch_list": [],
+      "p018_comparability_flag": false,
+      "p018_finite_gate_flag": false,
+      "p018_parameter_mismatches": [
+        "candidate_budget 18009 != P018 candidate_budget 20000",
+        "factor_base_bound 19 != P018 factor_base_bound 257"
+      ],
+      "sample_id": 0,
+      "source_id": "P035_adapted_P003",
+      "source_p003_path": "problem_3_prime_lattice_cvp_barriers/artifacts/prime_lattice_parameter_sweep_results.json",
+      "source_path": "problem_35_prime_lattice_relation_scarcity_formal_gate/workstreams/P035-W01-p003-finite-gate-adapter/adapted_p003_rows.json",
+      "stable_row_key": "P035:P003:bits=40:sample=0:config=proxy_w1_fb8",
+      "strongest_supported_verdict": "aggregate_only_relation_yield"
+    },
+    {
+      "absent_fields_by_claim_class": {
+        "aggregate_only_relation_yield": [],
+        "named_row_rank_threshold_replay": [
+          "source_id",
+          "sample_or_row_id",
+          "source_budget",
+          "source_budget_type",
+          "relations_scanned",
+          "final_rank",
+          "parity_dimension",
+          "factor_base_bound",
+          "first_dependency_index",
+          "first_dependency_source_index",
+          "first_dependency_relation_indices",
+          "dependency_size",
+          "square_congruence_valid",
+          "threshold_crossing_without_nontrivial_certificate",
+          "threshold_note"
+        ],
+        "p018_relation_yield_comparison": [],
+        "strict_recorded_row_rank_replay": [
+          "ordered relation stream",
+          "per-relation source label or source index",
+          "per-relation x endpoint",
+          "per-relation residual or equivalent y/residual endpoint",
+          "per-relation exponent vector or GF(2) parity vector",
+          "explicit sign convention for negative residuals",
+          "ordered factor-base metadata including sign bit if used",
+          "dependency masks or relation-index lists",
+          "first_dependency_index when claimed",
+          "first_dependency_source_index when claimed",
+          "rank or row-reduction convention sufficient to replay thresholds"
+        ],
+        "strict_square_congruence_gcd_certificate": [
+          "aggregate x and aggregate y/square-root endpoints",
+          "x^2 mod N and y^2 mod N or square-congruence check",
+          "dependency mask or relation indices producing the aggregate",
+          "retained relation rows with x/residual endpoints",
+          "retained exponent/parity vectors with sign convention",
+          "factor-base metadata needed to replay the selected aggregate"
+        ]
+      },
+      "bit_size": 40,
+      "config_name": "proxy_w2_fb10",
+      "mismatch_list": [],
+      "p018_comparability_flag": false,
+      "p018_finite_gate_flag": false,
+      "p018_parameter_mismatches": [
+        "candidate_budget 74037 != P018 candidate_budget 20000",
+        "factor_base_bound 29 != P018 factor_base_bound 257"
+      ],
+      "sample_id": 0,
+      "source_id": "P035_adapted_P003",
+      "source_p003_path": "problem_3_prime_lattice_cvp_barriers/artifacts/prime_lattice_parameter_sweep_results.json",
+      "source_path": "problem_35_prime_lattice_relation_scarcity_formal_gate/workstreams/P035-W01-p003-finite-gate-adapter/adapted_p003_rows.json",
+      "stable_row_key": "P035:P003:bits=40:sample=0:config=proxy_w2_fb10",
+      "strongest_supported_verdict": "aggregate_only_relation_yield"
+    },
+    {
+      "absent_fields_by_claim_class": {
+        "aggregate_only_relation_yield": [],
+        "named_row_rank_threshold_replay": [
+          "source_id",
+          "sample_or_row_id",
+          "source_budget",
+          "source_budget_type",
+          "relations_scanned",
+          "final_rank",
+          "parity_dimension",
+          "factor_base_bound",
+          "first_dependency_index",
+          "first_dependency_source_index",
+          "first_dependency_relation_indices",
+          "dependency_size",
+          "square_congruence_valid",
+          "threshold_crossing_without_nontrivial_certificate",
+          "threshold_note"
+        ],
+        "p018_relation_yield_comparison": [],
+        "strict_recorded_row_rank_replay": [
+          "ordered relation stream",
+          "per-relation source label or source index",
+          "per-relation x endpoint",
+          "per-relation residual or equivalent y/residual endpoint",
+          "per-relation exponent vector or GF(2) parity vector",
+          "explicit sign convention for negative residuals",
+          "ordered factor-base metadata including sign bit if used",
+          "dependency masks or relation-index lists",
+          "first_dependency_index when claimed",
+          "first_dependency_source_index when claimed",
+          "rank or row-reduction convention sufficient to replay thresholds"
+        ],
+        "strict_square_congruence_gcd_certificate": [
+          "aggregate x and aggregate y/square-root endpoints",
+          "x^2 mod N and y^2 mod N or square-congruence check",
+          "dependency mask or relation indices producing the aggregate",
+          "retained relation rows with x/residual endpoints",
+          "retained exponent/parity vectors with sign convention",
+          "factor-base metadata needed to replay the selected aggregate"
+        ]
+      },
+      "bit_size": 40,
+      "config_name": "proxy_w2_fb10_bigwin",
+      "mismatch_list": [],
+      "p018_comparability_flag": false,
+      "p018_finite_gate_flag": false,
+      "p018_parameter_mismatches": [
+        "candidate_budget 296037 != P018 candidate_budget 20000",
+        "factor_base_bound 29 != P018 factor_base_bound 257"
+      ],
+      "sample_id": 0,
+      "source_id": "P035_adapted_P003",
+      "source_p003_path": "problem_3_prime_lattice_cvp_barriers/artifacts/prime_lattice_parameter_sweep_results.json",
+      "source_path": "problem_35_prime_lattice_relation_scarcity_formal_gate/workstreams/P035-W01-p003-finite-gate-adapter/adapted_p003_rows.json",
+      "stable_row_key": "P035:P003:bits=40:sample=0:config=proxy_w2_fb10_bigwin",
+      "strongest_supported_verdict": "aggregate_only_relation_yield"
+    },
+    {
+      "absent_fields_by_claim_class": {
+        "aggregate_only_relation_yield": [],
+        "named_row_rank_threshold_replay": [
+          "source_id",
+          "sample_or_row_id",
+          "source_budget",
+          "source_budget_type",
+          "relations_scanned",
+          "final_rank",
+          "parity_dimension",
+          "factor_base_bound",
+          "first_dependency_index",
+          "first_dependency_source_index",
+          "first_dependency_relation_indices",
+          "dependency_size",
+          "square_congruence_valid",
+          "threshold_crossing_without_nontrivial_certificate",
+          "threshold_note"
+        ],
+        "p018_relation_yield_comparison": [],
+        "strict_recorded_row_rank_replay": [
+          "ordered relation stream",
+          "per-relation source label or source index",
+          "per-relation x endpoint",
+          "per-relation residual or equivalent y/residual endpoint",
+          "per-relation exponent vector or GF(2) parity vector",
+          "explicit sign convention for negative residuals",
+          "ordered factor-base metadata including sign bit if used",
+          "dependency masks or relation-index lists",
+          "first_dependency_index when claimed",
+          "first_dependency_source_index when claimed",
+          "rank or row-reduction convention sufficient to replay thresholds"
+        ],
+        "strict_square_congruence_gcd_certificate": [
+          "aggregate x and aggregate y/square-root endpoints",
+          "x^2 mod N and y^2 mod N or square-congruence check",
+          "dependency mask or relation indices producing the aggregate",
+          "retained relation rows with x/residual endpoints",
+          "retained exponent/parity vectors with sign convention",
+          "factor-base metadata needed to replay the selected aggregate"
+        ]
+      },
+      "bit_size": 40,
+      "config_name": "proxy_w3_fb12",
+      "mismatch_list": [],
+      "p018_comparability_flag": false,
+      "p018_finite_gate_flag": false,
+      "p018_parameter_mismatches": [
+        "candidate_budget 186093 != P018 candidate_budget 20000",
+        "factor_base_bound 37 != P018 factor_base_bound 257"
+      ],
+      "sample_id": 0,
+      "source_id": "P035_adapted_P003",
+      "source_p003_path": "problem_3_prime_lattice_cvp_barriers/artifacts/prime_lattice_parameter_sweep_results.json",
+      "source_path": "problem_35_prime_lattice_relation_scarcity_formal_gate/workstreams/P035-W01-p003-finite-gate-adapter/adapted_p003_rows.json",
+      "stable_row_key": "P035:P003:bits=40:sample=0:config=proxy_w3_fb12",
+      "strongest_supported_verdict": "aggregate_only_relation_yield"
+    },
+    {
+      "absent_fields_by_claim_class": {
+        "aggregate_only_relation_yield": [],
+        "named_row_rank_threshold_replay": [
+          "source_id",
+          "sample_or_row_id",
+          "source_budget",
+          "source_budget_type",
+          "relations_scanned",
+          "final_rank",
+          "parity_dimension",
+          "factor_base_bound",
+          "first_dependency_index",
+          "first_dependency_source_index",
+          "first_dependency_relation_indices",
+          "dependency_size",
+          "square_congruence_valid",
+          "threshold_crossing_without_nontrivial_certificate",
+          "threshold_note"
+        ],
+        "p018_relation_yield_comparison": [],
+        "strict_recorded_row_rank_replay": [
+          "ordered relation stream",
+          "per-relation source label or source index",
+          "per-relation x endpoint",
+          "per-relation residual or equivalent y/residual endpoint",
+          "per-relation exponent vector or GF(2) parity vector",
+          "explicit sign convention for negative residuals",
+          "ordered factor-base metadata including sign bit if used",
+          "dependency masks or relation-index lists",
+          "first_dependency_index when claimed",
+          "first_dependency_source_index when claimed",
+          "rank or row-reduction convention sufficient to replay thresholds"
+        ],
+        "strict_square_congruence_gcd_certificate": [
+          "aggregate x and aggregate y/square-root endpoints",
+          "x^2 mod N and y^2 mod N or square-congruence check",
+          "dependency mask or relation indices producing the aggregate",
+          "retained relation rows with x/residual endpoints",
+          "retained exponent/parity vectors with sign convention",
+          "factor-base metadata needed to replay the selected aggregate"
+        ]
+      },
+      "bit_size": 40,
+      "config_name": "baseline_u1",
+      "mismatch_list": [],
+      "p018_comparability_flag": false,
+      "p018_finite_gate_flag": false,
+      "p018_parameter_mismatches": [
+        "candidate_budget 2001 != P018 candidate_budget 20000",
+        "factor_base_bound 29 != P018 factor_base_bound 257"
+      ],
+      "sample_id": 1,
+      "source_id": "P035_adapted_P003",
+      "source_p003_path": "problem_3_prime_lattice_cvp_barriers/artifacts/prime_lattice_parameter_sweep_results.json",
+      "source_path": "problem_35_prime_lattice_relation_scarcity_formal_gate/workstreams/P035-W01-p003-finite-gate-adapter/adapted_p003_rows.json",
+      "stable_row_key": "P035:P003:bits=40:sample=1:config=baseline_u1",
+      "strongest_supported_verdict": "aggregate_only_relation_yield"
+    },
+    {
+      "absent_fields_by_claim_class": {
+        "aggregate_only_relation_yield": [],
+        "named_row_rank_threshold_replay": [
+          "source_id",
+          "sample_or_row_id",
+          "source_budget",
+          "source_budget_type",
+          "relations_scanned",
+          "final_rank",
+          "parity_dimension",
+          "factor_base_bound",
+          "first_dependency_index",
+          "first_dependency_source_index",
+          "first_dependency_relation_indices",
+          "dependency_size",
+          "square_congruence_valid",
+          "threshold_crossing_without_nontrivial_certificate",
+          "threshold_note"
+        ],
+        "p018_relation_yield_comparison": [],
+        "strict_recorded_row_rank_replay": [
+          "ordered relation stream",
+          "per-relation source label or source index",
+          "per-relation x endpoint",
+          "per-relation residual or equivalent y/residual endpoint",
+          "per-relation exponent vector or GF(2) parity vector",
+          "explicit sign convention for negative residuals",
+          "ordered factor-base metadata including sign bit if used",
+          "dependency masks or relation-index lists",
+          "first_dependency_index when claimed",
+          "first_dependency_source_index when claimed",
+          "rank or row-reduction convention sufficient to replay thresholds"
+        ],
+        "strict_square_congruence_gcd_certificate": [
+          "aggregate x and aggregate y/square-root endpoints",
+          "x^2 mod N and y^2 mod N or square-congruence check",
+          "dependency mask or relation indices producing the aggregate",
+          "retained relation rows with x/residual endpoints",
+          "retained exponent/parity vectors with sign convention",
+          "factor-base metadata needed to replay the selected aggregate"
+        ]
+      },
+      "bit_size": 40,
+      "config_name": "proxy_w1_fb8",
+      "mismatch_list": [],
+      "p018_comparability_flag": false,
+      "p018_finite_gate_flag": false,
+      "p018_parameter_mismatches": [
+        "candidate_budget 18009 != P018 candidate_budget 20000",
+        "factor_base_bound 19 != P018 factor_base_bound 257"
+      ],
+      "sample_id": 1,
+      "source_id": "P035_adapted_P003",
+      "source_p003_path": "problem_3_prime_lattice_cvp_barriers/artifacts/prime_lattice_parameter_sweep_results.json",
+      "source_path": "problem_35_prime_lattice_relation_scarcity_formal_gate/workstreams/P035-W01-p003-finite-gate-adapter/adapted_p003_rows.json",
+      "stable_row_key": "P035:P003:bits=40:sample=1:config=proxy_w1_fb8",
+      "strongest_supported_verdict": "aggregate_only_relation_yield"
+    },
+    {
+      "absent_fields_by_claim_class": {
+        "aggregate_only_relation_yield": [],
+        "named_row_rank_threshold_replay": [
+          "source_id",
+          "sample_or_row_id",
+          "source_budget",
+          "source_budget_type",
+          "relations_scanned",
+          "final_rank",
+          "parity_dimension",
+          "factor_base_bound",
+          "first_dependency_index",
+          "first_dependency_source_index",
+          "first_dependency_relation_indices",
+          "dependency_size",
+          "square_congruence_valid",
+          "threshold_crossing_without_nontrivial_certificate",
+          "threshold_note"
+        ],
+        "p018_relation_yield_comparison": [],
+        "strict_recorded_row_rank_replay": [
+          "ordered relation stream",
+          "per-relation source label or source index",
+          "per-relation x endpoint",
+          "per-relation residual or equivalent y/residual endpoint",
+          "per-relation exponent vector or GF(2) parity vector",
+          "explicit sign convention for negative residuals",
+          "ordered factor-base metadata including sign bit if used",
+          "dependency masks or relation-index lists",
+          "first_dependency_index when claimed",
+          "first_dependency_source_index when claimed",
+          "rank or row-reduction convention sufficient to replay thresholds"
+        ],
+        "strict_square_congruence_gcd_certificate": [
+          "aggregate x and aggregate y/square-root endpoints",
+          "x^2 mod N and y^2 mod N or square-congruence check",
+          "dependency mask or relation indices producing the aggregate",
+          "retained relation rows with x/residual endpoints",
+          "retained exponent/parity vectors with sign convention",
+          "factor-base metadata needed to replay the selected aggregate"
+        ]
+      },
+      "bit_size": 40,
+      "config_name": "proxy_w2_fb10",
+      "mismatch_list": [],
+      "p018_comparability_flag": false,
+      "p018_finite_gate_flag": false,
+      "p018_parameter_mismatches": [
+        "candidate_budget 74037 != P018 candidate_budget 20000",
+        "factor_base_bound 29 != P018 factor_base_bound 257"
+      ],
+      "sample_id": 1,
+      "source_id": "P035_adapted_P003",
+      "source_p003_path": "problem_3_prime_lattice_cvp_barriers/artifacts/prime_lattice_parameter_sweep_results.json",
+      "source_path": "problem_35_prime_lattice_relation_scarcity_formal_gate/workstreams/P035-W01-p003-finite-gate-adapter/adapted_p003_rows.json",
+      "stable_row_key": "P035:P003:bits=40:sample=1:config=proxy_w2_fb10",
+      "strongest_supported_verdict": "aggregate_only_relation_yield"
+    },
+    {
+      "absent_fields_by_claim_class": {
+        "aggregate_only_relation_yield": [],
+        "named_row_rank_threshold_replay": [
+          "source_id",
+          "sample_or_row_id",
+          "source_budget",
+          "source_budget_type",
+          "relations_scanned",
+          "final_rank",
+          "parity_dimension",
+          "factor_base_bound",
+          "first_dependency_index",
+          "first_dependency_source_index",
+          "first_dependency_relation_indices",
+          "dependency_size",
+          "square_congruence_valid",
+          "threshold_crossing_without_nontrivial_certificate",
+          "threshold_note"
+        ],
+        "p018_relation_yield_comparison": [],
+        "strict_recorded_row_rank_replay": [
+          "ordered relation stream",
+          "per-relation source label or source index",
+          "per-relation x endpoint",
+          "per-relation residual or equivalent y/residual endpoint",
+          "per-relation exponent vector or GF(2) parity vector",
+          "explicit sign convention for negative residuals",
+          "ordered factor-base metadata including sign bit if used",
+          "dependency masks or relation-index lists",
+          "first_dependency_index when claimed",
+          "first_dependency_source_index when claimed",
+          "rank or row-reduction convention sufficient to replay thresholds"
+        ],
+        "strict_square_congruence_gcd_certificate": [
+          "aggregate x and aggregate y/square-root endpoints",
+          "x^2 mod N and y^2 mod N or square-congruence check",
+          "dependency mask or relation indices producing the aggregate",
+          "retained relation rows with x/residual endpoints",
+          "retained exponent/parity vectors with sign convention",
+          "factor-base metadata needed to replay the selected aggregate"
+        ]
+      },
+      "bit_size": 40,
+      "config_name": "proxy_w2_fb10_bigwin",
+      "mismatch_list": [],
+      "p018_comparability_flag": false,
+      "p018_finite_gate_flag": false,
+      "p018_parameter_mismatches": [
+        "candidate_budget 296037 != P018 candidate_budget 20000",
+        "factor_base_bound 29 != P018 factor_base_bound 257"
+      ],
+      "sample_id": 1,
+      "source_id": "P035_adapted_P003",
+      "source_p003_path": "problem_3_prime_lattice_cvp_barriers/artifacts/prime_lattice_parameter_sweep_results.json",
+      "source_path": "problem_35_prime_lattice_relation_scarcity_formal_gate/workstreams/P035-W01-p003-finite-gate-adapter/adapted_p003_rows.json",
+      "stable_row_key": "P035:P003:bits=40:sample=1:config=proxy_w2_fb10_bigwin",
+      "strongest_supported_verdict": "aggregate_only_relation_yield"
+    },
+    {
+      "absent_fields_by_claim_class": {
+        "aggregate_only_relation_yield": [],
+        "named_row_rank_threshold_replay": [
+          "source_id",
+          "sample_or_row_id",
+          "source_budget",
+          "source_budget_type",
+          "relations_scanned",
+          "final_rank",
+          "parity_dimension",
+          "factor_base_bound",
+          "first_dependency_index",
+          "first_dependency_source_index",
+          "first_dependency_relation_indices",
+          "dependency_size",
+          "square_congruence_valid",
+          "threshold_crossing_without_nontrivial_certificate",
+          "threshold_note"
+        ],
+        "p018_relation_yield_comparison": [],
+        "strict_recorded_row_rank_replay": [
+          "ordered relation stream",
+          "per-relation source label or source index",
+          "per-relation x endpoint",
+          "per-relation residual or equivalent y/residual endpoint",
+          "per-relation exponent vector or GF(2) parity vector",
+          "explicit sign convention for negative residuals",
+          "ordered factor-base metadata including sign bit if used",
+          "dependency masks or relation-index lists",
+          "first_dependency_index when claimed",
+          "first_dependency_source_index when claimed",
+          "rank or row-reduction convention sufficient to replay thresholds"
+        ],
+        "strict_square_congruence_gcd_certificate": [
+          "aggregate x and aggregate y/square-root endpoints",
+          "x^2 mod N and y^2 mod N or square-congruence check",
+          "dependency mask or relation indices producing the aggregate",
+          "retained relation rows with x/residual endpoints",
+          "retained exponent/parity vectors with sign convention",
+          "factor-base metadata needed to replay the selected aggregate"
+        ]
+      },
+      "bit_size": 40,
+      "config_name": "proxy_w3_fb12",
+      "mismatch_list": [],
+      "p018_comparability_flag": false,
+      "p018_finite_gate_flag": false,
+      "p018_parameter_mismatches": [
+        "candidate_budget 186093 != P018 candidate_budget 20000",
+        "factor_base_bound 37 != P018 factor_base_bound 257"
+      ],
+      "sample_id": 1,
+      "source_id": "P035_adapted_P003",
+      "source_p003_path": "problem_3_prime_lattice_cvp_barriers/artifacts/prime_lattice_parameter_sweep_results.json",
+      "source_path": "problem_35_prime_lattice_relation_scarcity_formal_gate/workstreams/P035-W01-p003-finite-gate-adapter/adapted_p003_rows.json",
+      "stable_row_key": "P035:P003:bits=40:sample=1:config=proxy_w3_fb12",
+      "strongest_supported_verdict": "aggregate_only_relation_yield"
+    },
+    {
+      "absent_fields_by_claim_class": {
+        "aggregate_only_relation_yield": [],
+        "named_row_rank_threshold_replay": [
+          "source_id",
+          "sample_or_row_id",
+          "source_budget",
+          "source_budget_type",
+          "relations_scanned",
+          "final_rank",
+          "parity_dimension",
+          "factor_base_bound",
+          "first_dependency_index",
+          "first_dependency_source_index",
+          "first_dependency_relation_indices",
+          "dependency_size",
+          "square_congruence_valid",
+          "threshold_crossing_without_nontrivial_certificate",
+          "threshold_note"
+        ],
+        "p018_relation_yield_comparison": [],
+        "strict_recorded_row_rank_replay": [
+          "ordered relation stream",
+          "per-relation source label or source index",
+          "per-relation x endpoint",
+          "per-relation residual or equivalent y/residual endpoint",
+          "per-relation exponent vector or GF(2) parity vector",
+          "explicit sign convention for negative residuals",
+          "ordered factor-base metadata including sign bit if used",
+          "dependency masks or relation-index lists",
+          "first_dependency_index when claimed",
+          "first_dependency_source_index when claimed",
+          "rank or row-reduction convention sufficient to replay thresholds"
+        ],
+        "strict_square_congruence_gcd_certificate": [
+          "aggregate x and aggregate y/square-root endpoints",
+          "x^2 mod N and y^2 mod N or square-congruence check",
+          "dependency mask or relation indices producing the aggregate",
+          "retained relation rows with x/residual endpoints",
+          "retained exponent/parity vectors with sign convention",
+          "factor-base metadata needed to replay the selected aggregate"
+        ]
+      },
+      "bit_size": 48,
+      "config_name": "baseline_u1",
+      "mismatch_list": [],
+      "p018_comparability_flag": false,
+      "p018_finite_gate_flag": false,
+      "p018_parameter_mismatches": [
+        "candidate_budget 2001 != P018 candidate_budget 20000",
+        "factor_base_bound 29 != P018 factor_base_bound 257"
+      ],
+      "sample_id": 0,
+      "source_id": "P035_adapted_P003",
+      "source_p003_path": "problem_3_prime_lattice_cvp_barriers/artifacts/prime_lattice_parameter_sweep_results.json",
+      "source_path": "problem_35_prime_lattice_relation_scarcity_formal_gate/workstreams/P035-W01-p003-finite-gate-adapter/adapted_p003_rows.json",
+      "stable_row_key": "P035:P003:bits=48:sample=0:config=baseline_u1",
+      "strongest_supported_verdict": "aggregate_only_relation_yield"
+    },
+    {
+      "absent_fields_by_claim_class": {
+        "aggregate_only_relation_yield": [],
+        "named_row_rank_threshold_replay": [
+          "source_id",
+          "sample_or_row_id",
+          "source_budget",
+          "source_budget_type",
+          "relations_scanned",
+          "final_rank",
+          "parity_dimension",
+          "factor_base_bound",
+          "first_dependency_index",
+          "first_dependency_source_index",
+          "first_dependency_relation_indices",
+          "dependency_size",
+          "square_congruence_valid",
+          "threshold_crossing_without_nontrivial_certificate",
+          "threshold_note"
+        ],
+        "p018_relation_yield_comparison": [],
+        "strict_recorded_row_rank_replay": [
+          "ordered relation stream",
+          "per-relation source label or source index",
+          "per-relation x endpoint",
+          "per-relation residual or equivalent y/residual endpoint",
+          "per-relation exponent vector or GF(2) parity vector",
+          "explicit sign convention for negative residuals",
+          "ordered factor-base metadata including sign bit if used",
+          "dependency masks or relation-index lists",
+          "first_dependency_index when claimed",
+          "first_dependency_source_index when claimed",
+          "rank or row-reduction convention sufficient to replay thresholds"
+        ],
+        "strict_square_congruence_gcd_certificate": [
+          "aggregate x and aggregate y/square-root endpoints",
+          "x^2 mod N and y^2 mod N or square-congruence check",
+          "dependency mask or relation indices producing the aggregate",
+          "retained relation rows with x/residual endpoints",
+          "retained exponent/parity vectors with sign convention",
+          "factor-base metadata needed to replay the selected aggregate"
+        ]
+      },
+      "bit_size": 48,
+      "config_name": "proxy_w1_fb8",
+      "mismatch_list": [],
+      "p018_comparability_flag": false,
+      "p018_finite_gate_flag": false,
+      "p018_parameter_mismatches": [
+        "candidate_budget 18009 != P018 candidate_budget 20000",
+        "factor_base_bound 19 != P018 factor_base_bound 257"
+      ],
+      "sample_id": 0,
+      "source_id": "P035_adapted_P003",
+      "source_p003_path": "problem_3_prime_lattice_cvp_barriers/artifacts/prime_lattice_parameter_sweep_results.json",
+      "source_path": "problem_35_prime_lattice_relation_scarcity_formal_gate/workstreams/P035-W01-p003-finite-gate-adapter/adapted_p003_rows.json",
+      "stable_row_key": "P035:P003:bits=48:sample=0:config=proxy_w1_fb8",
+      "strongest_supported_verdict": "aggregate_only_relation_yield"
+    },
+    {
+      "absent_fields_by_claim_class": {
+        "aggregate_only_relation_yield": [],
+        "named_row_rank_threshold_replay": [
+          "source_id",
+          "sample_or_row_id",
+          "source_budget",
+          "source_budget_type",
+          "relations_scanned",
+          "final_rank",
+          "parity_dimension",
+          "factor_base_bound",
+          "first_dependency_index",
+          "first_dependency_source_index",
+          "first_dependency_relation_indices",
+          "dependency_size",
+          "square_congruence_valid",
+          "threshold_crossing_without_nontrivial_certificate",
+          "threshold_note"
+        ],
+        "p018_relation_yield_comparison": [],
+        "strict_recorded_row_rank_replay": [
+          "ordered relation stream",
+          "per-relation source label or source index",
+          "per-relation x endpoint",
+          "per-relation residual or equivalent y/residual endpoint",
+          "per-relation exponent vector or GF(2) parity vector",
+          "explicit sign convention for negative residuals",
+          "ordered factor-base metadata including sign bit if used",
+          "dependency masks or relation-index lists",
+          "first_dependency_index when claimed",
+          "first_dependency_source_index when claimed",
+          "rank or row-reduction convention sufficient to replay thresholds"
+        ],
+        "strict_square_congruence_gcd_certificate": [
+          "aggregate x and aggregate y/square-root endpoints",
+          "x^2 mod N and y^2 mod N or square-congruence check",
+          "dependency mask or relation indices producing the aggregate",
+          "retained relation rows with x/residual endpoints",
+          "retained exponent/parity vectors with sign convention",
+          "factor-base metadata needed to replay the selected aggregate"
+        ]
+      },
+      "bit_size": 48,
+      "config_name": "proxy_w2_fb10",
+      "mismatch_list": [],
+      "p018_comparability_flag": false,
+      "p018_finite_gate_flag": false,
+      "p018_parameter_mismatches": [
+        "candidate_budget 74037 != P018 candidate_budget 20000",
+        "factor_base_bound 29 != P018 factor_base_bound 257"
+      ],
+      "sample_id": 0,
+      "source_id": "P035_adapted_P003",
+      "source_p003_path": "problem_3_prime_lattice_cvp_barriers/artifacts/prime_lattice_parameter_sweep_results.json",
+      "source_path": "problem_35_prime_lattice_relation_scarcity_formal_gate/workstreams/P035-W01-p003-finite-gate-adapter/adapted_p003_rows.json",
+      "stable_row_key": "P035:P003:bits=48:sample=0:config=proxy_w2_fb10",
+      "strongest_supported_verdict": "aggregate_only_relation_yield"
+    },
+    {
+      "absent_fields_by_claim_class": {
+        "aggregate_only_relation_yield": [],
+        "named_row_rank_threshold_replay": [
+          "source_id",
+          "sample_or_row_id",
+          "source_budget",
+          "source_budget_type",
+          "relations_scanned",
+          "final_rank",
+          "parity_dimension",
+          "factor_base_bound",
+          "first_dependency_index",
+          "first_dependency_source_index",
+          "first_dependency_relation_indices",
+          "dependency_size",
+          "square_congruence_valid",
+          "threshold_crossing_without_nontrivial_certificate",
+          "threshold_note"
+        ],
+        "p018_relation_yield_comparison": [],
+        "strict_recorded_row_rank_replay": [
+          "ordered relation stream",
+          "per-relation source label or source index",
+          "per-relation x endpoint",
+          "per-relation residual or equivalent y/residual endpoint",
+          "per-relation exponent vector or GF(2) parity vector",
+          "explicit sign convention for negative residuals",
+          "ordered factor-base metadata including sign bit if used",
+          "dependency masks or relation-index lists",
+          "first_dependency_index when claimed",
+          "first_dependency_source_index when claimed",
+          "rank or row-reduction convention sufficient to replay thresholds"
+        ],
+        "strict_square_congruence_gcd_certificate": [
+          "aggregate x and aggregate y/square-root endpoints",
+          "x^2 mod N and y^2 mod N or square-congruence check",
+          "dependency mask or relation indices producing the aggregate",
+          "retained relation rows with x/residual endpoints",
+          "retained exponent/parity vectors with sign convention",
+          "factor-base metadata needed to replay the selected aggregate"
+        ]
+      },
+      "bit_size": 48,
+      "config_name": "proxy_w2_fb10_bigwin",
+      "mismatch_list": [],
+      "p018_comparability_flag": false,
+      "p018_finite_gate_flag": false,
+      "p018_parameter_mismatches": [
+        "candidate_budget 296037 != P018 candidate_budget 20000",
+        "factor_base_bound 29 != P018 factor_base_bound 257"
+      ],
+      "sample_id": 0,
+      "source_id": "P035_adapted_P003",
+      "source_p003_path": "problem_3_prime_lattice_cvp_barriers/artifacts/prime_lattice_parameter_sweep_results.json",
+      "source_path": "problem_35_prime_lattice_relation_scarcity_formal_gate/workstreams/P035-W01-p003-finite-gate-adapter/adapted_p003_rows.json",
+      "stable_row_key": "P035:P003:bits=48:sample=0:config=proxy_w2_fb10_bigwin",
+      "strongest_supported_verdict": "aggregate_only_relation_yield"
+    },
+    {
+      "absent_fields_by_claim_class": {
+        "aggregate_only_relation_yield": [],
+        "named_row_rank_threshold_replay": [
+          "source_id",
+          "sample_or_row_id",
+          "source_budget",
+          "source_budget_type",
+          "relations_scanned",
+          "final_rank",
+          "parity_dimension",
+          "factor_base_bound",
+          "first_dependency_index",
+          "first_dependency_source_index",
+          "first_dependency_relation_indices",
+          "dependency_size",
+          "square_congruence_valid",
+          "threshold_crossing_without_nontrivial_certificate",
+          "threshold_note"
+        ],
+        "p018_relation_yield_comparison": [],
+        "strict_recorded_row_rank_replay": [
+          "ordered relation stream",
+          "per-relation source label or source index",
+          "per-relation x endpoint",
+          "per-relation residual or equivalent y/residual endpoint",
+          "per-relation exponent vector or GF(2) parity vector",
+          "explicit sign convention for negative residuals",
+          "ordered factor-base metadata including sign bit if used",
+          "dependency masks or relation-index lists",
+          "first_dependency_index when claimed",
+          "first_dependency_source_index when claimed",
+          "rank or row-reduction convention sufficient to replay thresholds"
+        ],
+        "strict_square_congruence_gcd_certificate": [
+          "aggregate x and aggregate y/square-root endpoints",
+          "x^2 mod N and y^2 mod N or square-congruence check",
+          "dependency mask or relation indices producing the aggregate",
+          "retained relation rows with x/residual endpoints",
+          "retained exponent/parity vectors with sign convention",
+          "factor-base metadata needed to replay the selected aggregate"
+        ]
+      },
+      "bit_size": 48,
+      "config_name": "proxy_w3_fb12",
+      "mismatch_list": [],
+      "p018_comparability_flag": false,
+      "p018_finite_gate_flag": false,
+      "p018_parameter_mismatches": [
+        "candidate_budget 186093 != P018 candidate_budget 20000",
+        "factor_base_bound 37 != P018 factor_base_bound 257"
+      ],
+      "sample_id": 0,
+      "source_id": "P035_adapted_P003",
+      "source_p003_path": "problem_3_prime_lattice_cvp_barriers/artifacts/prime_lattice_parameter_sweep_results.json",
+      "source_path": "problem_35_prime_lattice_relation_scarcity_formal_gate/workstreams/P035-W01-p003-finite-gate-adapter/adapted_p003_rows.json",
+      "stable_row_key": "P035:P003:bits=48:sample=0:config=proxy_w3_fb12",
+      "strongest_supported_verdict": "aggregate_only_relation_yield"
+    },
+    {
+      "absent_fields_by_claim_class": {
+        "aggregate_only_relation_yield": [],
+        "named_row_rank_threshold_replay": [
+          "source_id",
+          "sample_or_row_id",
+          "source_budget",
+          "source_budget_type",
+          "relations_scanned",
+          "final_rank",
+          "parity_dimension",
+          "factor_base_bound",
+          "first_dependency_index",
+          "first_dependency_source_index",
+          "first_dependency_relation_indices",
+          "dependency_size",
+          "square_congruence_valid",
+          "threshold_crossing_without_nontrivial_certificate",
+          "threshold_note"
+        ],
+        "p018_relation_yield_comparison": [],
+        "strict_recorded_row_rank_replay": [
+          "ordered relation stream",
+          "per-relation source label or source index",
+          "per-relation x endpoint",
+          "per-relation residual or equivalent y/residual endpoint",
+          "per-relation exponent vector or GF(2) parity vector",
+          "explicit sign convention for negative residuals",
+          "ordered factor-base metadata including sign bit if used",
+          "dependency masks or relation-index lists",
+          "first_dependency_index when claimed",
+          "first_dependency_source_index when claimed",
+          "rank or row-reduction convention sufficient to replay thresholds"
+        ],
+        "strict_square_congruence_gcd_certificate": [
+          "aggregate x and aggregate y/square-root endpoints",
+          "x^2 mod N and y^2 mod N or square-congruence check",
+          "dependency mask or relation indices producing the aggregate",
+          "retained relation rows with x/residual endpoints",
+          "retained exponent/parity vectors with sign convention",
+          "factor-base metadata needed to replay the selected aggregate"
+        ]
+      },
+      "bit_size": 48,
+      "config_name": "baseline_u1",
+      "mismatch_list": [],
+      "p018_comparability_flag": false,
+      "p018_finite_gate_flag": false,
+      "p018_parameter_mismatches": [
+        "candidate_budget 2001 != P018 candidate_budget 20000",
+        "factor_base_bound 29 != P018 factor_base_bound 257"
+      ],
+      "sample_id": 1,
+      "source_id": "P035_adapted_P003",
+      "source_p003_path": "problem_3_prime_lattice_cvp_barriers/artifacts/prime_lattice_parameter_sweep_results.json",
+      "source_path": "problem_35_prime_lattice_relation_scarcity_formal_gate/workstreams/P035-W01-p003-finite-gate-adapter/adapted_p003_rows.json",
+      "stable_row_key": "P035:P003:bits=48:sample=1:config=baseline_u1",
+      "strongest_supported_verdict": "aggregate_only_relation_yield"
+    },
+    {
+      "absent_fields_by_claim_class": {
+        "aggregate_only_relation_yield": [],
+        "named_row_rank_threshold_replay": [
+          "source_id",
+          "sample_or_row_id",
+          "source_budget",
+          "source_budget_type",
+          "relations_scanned",
+          "final_rank",
+          "parity_dimension",
+          "factor_base_bound",
+          "first_dependency_index",
+          "first_dependency_source_index",
+          "first_dependency_relation_indices",
+          "dependency_size",
+          "square_congruence_valid",
+          "threshold_crossing_without_nontrivial_certificate",
+          "threshold_note"
+        ],
+        "p018_relation_yield_comparison": [],
+        "strict_recorded_row_rank_replay": [
+          "ordered relation stream",
+          "per-relation source label or source index",
+          "per-relation x endpoint",
+          "per-relation residual or equivalent y/residual endpoint",
+          "per-relation exponent vector or GF(2) parity vector",
+          "explicit sign convention for negative residuals",
+          "ordered factor-base metadata including sign bit if used",
+          "dependency masks or relation-index lists",
+          "first_dependency_index when claimed",
+          "first_dependency_source_index when claimed",
+          "rank or row-reduction convention sufficient to replay thresholds"
+        ],
+        "strict_square_congruence_gcd_certificate": [
+          "aggregate x and aggregate y/square-root endpoints",
+          "x^2 mod N and y^2 mod N or square-congruence check",
+          "dependency mask or relation indices producing the aggregate",
+          "retained relation rows with x/residual endpoints",
+          "retained exponent/parity vectors with sign convention",
+          "factor-base metadata needed to replay the selected aggregate"
+        ]
+      },
+      "bit_size": 48,
+      "config_name": "proxy_w1_fb8",
+      "mismatch_list": [],
+      "p018_comparability_flag": false,
+      "p018_finite_gate_flag": false,
+      "p018_parameter_mismatches": [
+        "candidate_budget 18009 != P018 candidate_budget 20000",
+        "factor_base_bound 19 != P018 factor_base_bound 257"
+      ],
+      "sample_id": 1,
+      "source_id": "P035_adapted_P003",
+      "source_p003_path": "problem_3_prime_lattice_cvp_barriers/artifacts/prime_lattice_parameter_sweep_results.json",
+      "source_path": "problem_35_prime_lattice_relation_scarcity_formal_gate/workstreams/P035-W01-p003-finite-gate-adapter/adapted_p003_rows.json",
+      "stable_row_key": "P035:P003:bits=48:sample=1:config=proxy_w1_fb8",
+      "strongest_supported_verdict": "aggregate_only_relation_yield"
+    },
+    {
+      "absent_fields_by_claim_class": {
+        "aggregate_only_relation_yield": [],
+        "named_row_rank_threshold_replay": [
+          "source_id",
+          "sample_or_row_id",
+          "source_budget",
+          "source_budget_type",
+          "relations_scanned",
+          "final_rank",
+          "parity_dimension",
+          "factor_base_bound",
+          "first_dependency_index",
+          "first_dependency_source_index",
+          "first_dependency_relation_indices",
+          "dependency_size",
+          "square_congruence_valid",
+          "threshold_crossing_without_nontrivial_certificate",
+          "threshold_note"
+        ],
+        "p018_relation_yield_comparison": [],
+        "strict_recorded_row_rank_replay": [
+          "ordered relation stream",
+          "per-relation source label or source index",
+          "per-relation x endpoint",
+          "per-relation residual or equivalent y/residual endpoint",
+          "per-relation exponent vector or GF(2) parity vector",
+          "explicit sign convention for negative residuals",
+          "ordered factor-base metadata including sign bit if used",
+          "dependency masks or relation-index lists",
+          "first_dependency_index when claimed",
+          "first_dependency_source_index when claimed",
+          "rank or row-reduction convention sufficient to replay thresholds"
+        ],
+        "strict_square_congruence_gcd_certificate": [
+          "aggregate x and aggregate y/square-root endpoints",
+          "x^2 mod N and y^2 mod N or square-congruence check",
+          "dependency mask or relation indices producing the aggregate",
+          "retained relation rows with x/residual endpoints",
+          "retained exponent/parity vectors with sign convention",
+          "factor-base metadata needed to replay the selected aggregate"
+        ]
+      },
+      "bit_size": 48,
+      "config_name": "proxy_w2_fb10",
+      "mismatch_list": [],
+      "p018_comparability_flag": false,
+      "p018_finite_gate_flag": false,
+      "p018_parameter_mismatches": [
+        "candidate_budget 74037 != P018 candidate_budget 20000",
+        "factor_base_bound 29 != P018 factor_base_bound 257"
+      ],
+      "sample_id": 1,
+      "source_id": "P035_adapted_P003",
+      "source_p003_path": "problem_3_prime_lattice_cvp_barriers/artifacts/prime_lattice_parameter_sweep_results.json",
+      "source_path": "problem_35_prime_lattice_relation_scarcity_formal_gate/workstreams/P035-W01-p003-finite-gate-adapter/adapted_p003_rows.json",
+      "stable_row_key": "P035:P003:bits=48:sample=1:config=proxy_w2_fb10",
+      "strongest_supported_verdict": "aggregate_only_relation_yield"
+    },
+    {
+      "absent_fields_by_claim_class": {
+        "aggregate_only_relation_yield": [],
+        "named_row_rank_threshold_replay": [
+          "source_id",
+          "sample_or_row_id",
+          "source_budget",
+          "source_budget_type",
+          "relations_scanned",
+          "final_rank",
+          "parity_dimension",
+          "factor_base_bound",
+          "first_dependency_index",
+          "first_dependency_source_index",
+          "first_dependency_relation_indices",
+          "dependency_size",
+          "square_congruence_valid",
+          "threshold_crossing_without_nontrivial_certificate",
+          "threshold_note"
+        ],
+        "p018_relation_yield_comparison": [],
+        "strict_recorded_row_rank_replay": [
+          "ordered relation stream",
+          "per-relation source label or source index",
+          "per-relation x endpoint",
+          "per-relation residual or equivalent y/residual endpoint",
+          "per-relation exponent vector or GF(2) parity vector",
+          "explicit sign convention for negative residuals",
+          "ordered factor-base metadata including sign bit if used",
+          "dependency masks or relation-index lists",
+          "first_dependency_index when claimed",
+          "first_dependency_source_index when claimed",
+          "rank or row-reduction convention sufficient to replay thresholds"
+        ],
+        "strict_square_congruence_gcd_certificate": [
+          "aggregate x and aggregate y/square-root endpoints",
+          "x^2 mod N and y^2 mod N or square-congruence check",
+          "dependency mask or relation indices producing the aggregate",
+          "retained relation rows with x/residual endpoints",
+          "retained exponent/parity vectors with sign convention",
+          "factor-base metadata needed to replay the selected aggregate"
+        ]
+      },
+      "bit_size": 48,
+      "config_name": "proxy_w2_fb10_bigwin",
+      "mismatch_list": [],
+      "p018_comparability_flag": false,
+      "p018_finite_gate_flag": false,
+      "p018_parameter_mismatches": [
+        "candidate_budget 296037 != P018 candidate_budget 20000",
+        "factor_base_bound 29 != P018 factor_base_bound 257"
+      ],
+      "sample_id": 1,
+      "source_id": "P035_adapted_P003",
+      "source_p003_path": "problem_3_prime_lattice_cvp_barriers/artifacts/prime_lattice_parameter_sweep_results.json",
+      "source_path": "problem_35_prime_lattice_relation_scarcity_formal_gate/workstreams/P035-W01-p003-finite-gate-adapter/adapted_p003_rows.json",
+      "stable_row_key": "P035:P003:bits=48:sample=1:config=proxy_w2_fb10_bigwin",
+      "strongest_supported_verdict": "aggregate_only_relation_yield"
+    },
+    {
+      "absent_fields_by_claim_class": {
+        "aggregate_only_relation_yield": [],
+        "named_row_rank_threshold_replay": [
+          "source_id",
+          "sample_or_row_id",
+          "source_budget",
+          "source_budget_type",
+          "relations_scanned",
+          "final_rank",
+          "parity_dimension",
+          "factor_base_bound",
+          "first_dependency_index",
+          "first_dependency_source_index",
+          "first_dependency_relation_indices",
+          "dependency_size",
+          "square_congruence_valid",
+          "threshold_crossing_without_nontrivial_certificate",
+          "threshold_note"
+        ],
+        "p018_relation_yield_comparison": [],
+        "strict_recorded_row_rank_replay": [
+          "ordered relation stream",
+          "per-relation source label or source index",
+          "per-relation x endpoint",
+          "per-relation residual or equivalent y/residual endpoint",
+          "per-relation exponent vector or GF(2) parity vector",
+          "explicit sign convention for negative residuals",
+          "ordered factor-base metadata including sign bit if used",
+          "dependency masks or relation-index lists",
+          "first_dependency_index when claimed",
+          "first_dependency_source_index when claimed",
+          "rank or row-reduction convention sufficient to replay thresholds"
+        ],
+        "strict_square_congruence_gcd_certificate": [
+          "aggregate x and aggregate y/square-root endpoints",
+          "x^2 mod N and y^2 mod N or square-congruence check",
+          "dependency mask or relation indices producing the aggregate",
+          "retained relation rows with x/residual endpoints",
+          "retained exponent/parity vectors with sign convention",
+          "factor-base metadata needed to replay the selected aggregate"
+        ]
+      },
+      "bit_size": 48,
+      "config_name": "proxy_w3_fb12",
+      "mismatch_list": [],
+      "p018_comparability_flag": false,
+      "p018_finite_gate_flag": false,
+      "p018_parameter_mismatches": [
+        "candidate_budget 186093 != P018 candidate_budget 20000",
+        "factor_base_bound 37 != P018 factor_base_bound 257"
+      ],
+      "sample_id": 1,
+      "source_id": "P035_adapted_P003",
+      "source_p003_path": "problem_3_prime_lattice_cvp_barriers/artifacts/prime_lattice_parameter_sweep_results.json",
+      "source_path": "problem_35_prime_lattice_relation_scarcity_formal_gate/workstreams/P035-W01-p003-finite-gate-adapter/adapted_p003_rows.json",
+      "stable_row_key": "P035:P003:bits=48:sample=1:config=proxy_w3_fb12",
+      "strongest_supported_verdict": "aggregate_only_relation_yield"
+    },
+    {
+      "absent_fields_by_claim_class": {
+        "aggregate_only_relation_yield": [],
+        "named_row_rank_threshold_replay": [
+          "source_id",
+          "sample_or_row_id",
+          "source_budget",
+          "source_budget_type",
+          "relations_scanned",
+          "final_rank",
+          "parity_dimension",
+          "factor_base_bound",
+          "first_dependency_index",
+          "first_dependency_source_index",
+          "first_dependency_relation_indices",
+          "dependency_size",
+          "square_congruence_valid",
+          "threshold_crossing_without_nontrivial_certificate",
+          "threshold_note"
+        ],
+        "p018_relation_yield_comparison": [],
+        "strict_recorded_row_rank_replay": [
+          "ordered relation stream",
+          "per-relation source label or source index",
+          "per-relation x endpoint",
+          "per-relation residual or equivalent y/residual endpoint",
+          "per-relation exponent vector or GF(2) parity vector",
+          "explicit sign convention for negative residuals",
+          "ordered factor-base metadata including sign bit if used",
+          "dependency masks or relation-index lists",
+          "first_dependency_index when claimed",
+          "first_dependency_source_index when claimed",
+          "rank or row-reduction convention sufficient to replay thresholds"
+        ],
+        "strict_square_congruence_gcd_certificate": [
+          "aggregate x and aggregate y/square-root endpoints",
+          "x^2 mod N and y^2 mod N or square-congruence check",
+          "dependency mask or relation indices producing the aggregate",
+          "retained relation rows with x/residual endpoints",
+          "retained exponent/parity vectors with sign convention",
+          "factor-base metadata needed to replay the selected aggregate"
+        ]
+      },
+      "bit_size": 56,
+      "config_name": "baseline_u1",
+      "mismatch_list": [],
+      "p018_comparability_flag": false,
+      "p018_finite_gate_flag": false,
+      "p018_parameter_mismatches": [
+        "candidate_budget 2001 != P018 candidate_budget 20000",
+        "factor_base_bound 29 != P018 factor_base_bound 257"
+      ],
+      "sample_id": 0,
+      "source_id": "P035_adapted_P003",
+      "source_p003_path": "problem_3_prime_lattice_cvp_barriers/artifacts/prime_lattice_parameter_sweep_results.json",
+      "source_path": "problem_35_prime_lattice_relation_scarcity_formal_gate/workstreams/P035-W01-p003-finite-gate-adapter/adapted_p003_rows.json",
+      "stable_row_key": "P035:P003:bits=56:sample=0:config=baseline_u1",
+      "strongest_supported_verdict": "aggregate_only_relation_yield"
+    },
+    {
+      "absent_fields_by_claim_class": {
+        "aggregate_only_relation_yield": [],
+        "named_row_rank_threshold_replay": [
+          "source_id",
+          "sample_or_row_id",
+          "source_budget",
+          "source_budget_type",
+          "relations_scanned",
+          "final_rank",
+          "parity_dimension",
+          "factor_base_bound",
+          "first_dependency_index",
+          "first_dependency_source_index",
+          "first_dependency_relation_indices",
+          "dependency_size",
+          "square_congruence_valid",
+          "threshold_crossing_without_nontrivial_certificate",
+          "threshold_note"
+        ],
+        "p018_relation_yield_comparison": [],
+        "strict_recorded_row_rank_replay": [
+          "ordered relation stream",
+          "per-relation source label or source index",
+          "per-relation x endpoint",
+          "per-relation residual or equivalent y/residual endpoint",
+          "per-relation exponent vector or GF(2) parity vector",
+          "explicit sign convention for negative residuals",
+          "ordered factor-base metadata including sign bit if used",
+          "dependency masks or relation-index lists",
+          "first_dependency_index when claimed",
+          "first_dependency_source_index when claimed",
+          "rank or row-reduction convention sufficient to replay thresholds"
+        ],
+        "strict_square_congruence_gcd_certificate": [
+          "aggregate x and aggregate y/square-root endpoints",
+          "x^2 mod N and y^2 mod N or square-congruence check",
+          "dependency mask or relation indices producing the aggregate",
+          "retained relation rows with x/residual endpoints",
+          "retained exponent/parity vectors with sign convention",
+          "factor-base metadata needed to replay the selected aggregate"
+        ]
+      },
+      "bit_size": 56,
+      "config_name": "proxy_w1_fb8",
+      "mismatch_list": [],
+      "p018_comparability_flag": false,
+      "p018_finite_gate_flag": false,
+      "p018_parameter_mismatches": [
+        "candidate_budget 18009 != P018 candidate_budget 20000",
+        "factor_base_bound 19 != P018 factor_base_bound 257"
+      ],
+      "sample_id": 0,
+      "source_id": "P035_adapted_P003",
+      "source_p003_path": "problem_3_prime_lattice_cvp_barriers/artifacts/prime_lattice_parameter_sweep_results.json",
+      "source_path": "problem_35_prime_lattice_relation_scarcity_formal_gate/workstreams/P035-W01-p003-finite-gate-adapter/adapted_p003_rows.json",
+      "stable_row_key": "P035:P003:bits=56:sample=0:config=proxy_w1_fb8",
+      "strongest_supported_verdict": "aggregate_only_relation_yield"
+    },
+    {
+      "absent_fields_by_claim_class": {
+        "aggregate_only_relation_yield": [],
+        "named_row_rank_threshold_replay": [
+          "source_id",
+          "sample_or_row_id",
+          "source_budget",
+          "source_budget_type",
+          "relations_scanned",
+          "final_rank",
+          "parity_dimension",
+          "factor_base_bound",
+          "first_dependency_index",
+          "first_dependency_source_index",
+          "first_dependency_relation_indices",
+          "dependency_size",
+          "square_congruence_valid",
+          "threshold_crossing_without_nontrivial_certificate",
+          "threshold_note"
+        ],
+        "p018_relation_yield_comparison": [],
+        "strict_recorded_row_rank_replay": [
+          "ordered relation stream",
+          "per-relation source label or source index",
+          "per-relation x endpoint",
+          "per-relation residual or equivalent y/residual endpoint",
+          "per-relation exponent vector or GF(2) parity vector",
+          "explicit sign convention for negative residuals",
+          "ordered factor-base metadata including sign bit if used",
+          "dependency masks or relation-index lists",
+          "first_dependency_index when claimed",
+          "first_dependency_source_index when claimed",
+          "rank or row-reduction convention sufficient to replay thresholds"
+        ],
+        "strict_square_congruence_gcd_certificate": [
+          "aggregate x and aggregate y/square-root endpoints",
+          "x^2 mod N and y^2 mod N or square-congruence check",
+          "dependency mask or relation indices producing the aggregate",
+          "retained relation rows with x/residual endpoints",
+          "retained exponent/parity vectors with sign convention",
+          "factor-base metadata needed to replay the selected aggregate"
+        ]
+      },
+      "bit_size": 56,
+      "config_name": "proxy_w2_fb10",
+      "mismatch_list": [],
+      "p018_comparability_flag": false,
+      "p018_finite_gate_flag": false,
+      "p018_parameter_mismatches": [
+        "candidate_budget 74037 != P018 candidate_budget 20000",
+        "factor_base_bound 29 != P018 factor_base_bound 257"
+      ],
+      "sample_id": 0,
+      "source_id": "P035_adapted_P003",
+      "source_p003_path": "problem_3_prime_lattice_cvp_barriers/artifacts/prime_lattice_parameter_sweep_results.json",
+      "source_path": "problem_35_prime_lattice_relation_scarcity_formal_gate/workstreams/P035-W01-p003-finite-gate-adapter/adapted_p003_rows.json",
+      "stable_row_key": "P035:P003:bits=56:sample=0:config=proxy_w2_fb10",
+      "strongest_supported_verdict": "aggregate_only_relation_yield"
+    },
+    {
+      "absent_fields_by_claim_class": {
+        "aggregate_only_relation_yield": [],
+        "named_row_rank_threshold_replay": [
+          "source_id",
+          "sample_or_row_id",
+          "source_budget",
+          "source_budget_type",
+          "relations_scanned",
+          "final_rank",
+          "parity_dimension",
+          "factor_base_bound",
+          "first_dependency_index",
+          "first_dependency_source_index",
+          "first_dependency_relation_indices",
+          "dependency_size",
+          "square_congruence_valid",
+          "threshold_crossing_without_nontrivial_certificate",
+          "threshold_note"
+        ],
+        "p018_relation_yield_comparison": [],
+        "strict_recorded_row_rank_replay": [
+          "ordered relation stream",
+          "per-relation source label or source index",
+          "per-relation x endpoint",
+          "per-relation residual or equivalent y/residual endpoint",
+          "per-relation exponent vector or GF(2) parity vector",
+          "explicit sign convention for negative residuals",
+          "ordered factor-base metadata including sign bit if used",
+          "dependency masks or relation-index lists",
+          "first_dependency_index when claimed",
+          "first_dependency_source_index when claimed",
+          "rank or row-reduction convention sufficient to replay thresholds"
+        ],
+        "strict_square_congruence_gcd_certificate": [
+          "aggregate x and aggregate y/square-root endpoints",
+          "x^2 mod N and y^2 mod N or square-congruence check",
+          "dependency mask or relation indices producing the aggregate",
+          "retained relation rows with x/residual endpoints",
+          "retained exponent/parity vectors with sign convention",
+          "factor-base metadata needed to replay the selected aggregate"
+        ]
+      },
+      "bit_size": 56,
+      "config_name": "proxy_w2_fb10_bigwin",
+      "mismatch_list": [],
+      "p018_comparability_flag": false,
+      "p018_finite_gate_flag": false,
+      "p018_parameter_mismatches": [
+        "candidate_budget 296037 != P018 candidate_budget 20000",
+        "factor_base_bound 29 != P018 factor_base_bound 257"
+      ],
+      "sample_id": 0,
+      "source_id": "P035_adapted_P003",
+      "source_p003_path": "problem_3_prime_lattice_cvp_barriers/artifacts/prime_lattice_parameter_sweep_results.json",
+      "source_path": "problem_35_prime_lattice_relation_scarcity_formal_gate/workstreams/P035-W01-p003-finite-gate-adapter/adapted_p003_rows.json",
+      "stable_row_key": "P035:P003:bits=56:sample=0:config=proxy_w2_fb10_bigwin",
+      "strongest_supported_verdict": "aggregate_only_relation_yield"
+    },
+    {
+      "absent_fields_by_claim_class": {
+        "aggregate_only_relation_yield": [],
+        "named_row_rank_threshold_replay": [
+          "source_id",
+          "sample_or_row_id",
+          "source_budget",
+          "source_budget_type",
+          "relations_scanned",
+          "final_rank",
+          "parity_dimension",
+          "factor_base_bound",
+          "first_dependency_index",
+          "first_dependency_source_index",
+          "first_dependency_relation_indices",
+          "dependency_size",
+          "square_congruence_valid",
+          "threshold_crossing_without_nontrivial_certificate",
+          "threshold_note"
+        ],
+        "p018_relation_yield_comparison": [],
+        "strict_recorded_row_rank_replay": [
+          "ordered relation stream",
+          "per-relation source label or source index",
+          "per-relation x endpoint",
+          "per-relation residual or equivalent y/residual endpoint",
+          "per-relation exponent vector or GF(2) parity vector",
+          "explicit sign convention for negative residuals",
+          "ordered factor-base metadata including sign bit if used",
+          "dependency masks or relation-index lists",
+          "first_dependency_index when claimed",
+          "first_dependency_source_index when claimed",
+          "rank or row-reduction convention sufficient to replay thresholds"
+        ],
+        "strict_square_congruence_gcd_certificate": [
+          "aggregate x and aggregate y/square-root endpoints",
+          "x^2 mod N and y^2 mod N or square-congruence check",
+          "dependency mask or relation indices producing the aggregate",
+          "retained relation rows with x/residual endpoints",
+          "retained exponent/parity vectors with sign convention",
+          "factor-base metadata needed to replay the selected aggregate"
+        ]
+      },
+      "bit_size": 56,
+      "config_name": "proxy_w3_fb12",
+      "mismatch_list": [],
+      "p018_comparability_flag": false,
+      "p018_finite_gate_flag": false,
+      "p018_parameter_mismatches": [
+        "candidate_budget 186093 != P018 candidate_budget 20000",
+        "factor_base_bound 37 != P018 factor_base_bound 257"
+      ],
+      "sample_id": 0,
+      "source_id": "P035_adapted_P003",
+      "source_p003_path": "problem_3_prime_lattice_cvp_barriers/artifacts/prime_lattice_parameter_sweep_results.json",
+      "source_path": "problem_35_prime_lattice_relation_scarcity_formal_gate/workstreams/P035-W01-p003-finite-gate-adapter/adapted_p003_rows.json",
+      "stable_row_key": "P035:P003:bits=56:sample=0:config=proxy_w3_fb12",
+      "strongest_supported_verdict": "aggregate_only_relation_yield"
+    },
+    {
+      "absent_fields_by_claim_class": {
+        "aggregate_only_relation_yield": [],
+        "named_row_rank_threshold_replay": [
+          "source_id",
+          "sample_or_row_id",
+          "source_budget",
+          "source_budget_type",
+          "relations_scanned",
+          "final_rank",
+          "parity_dimension",
+          "factor_base_bound",
+          "first_dependency_index",
+          "first_dependency_source_index",
+          "first_dependency_relation_indices",
+          "dependency_size",
+          "square_congruence_valid",
+          "threshold_crossing_without_nontrivial_certificate",
+          "threshold_note"
+        ],
+        "p018_relation_yield_comparison": [],
+        "strict_recorded_row_rank_replay": [
+          "ordered relation stream",
+          "per-relation source label or source index",
+          "per-relation x endpoint",
+          "per-relation residual or equivalent y/residual endpoint",
+          "per-relation exponent vector or GF(2) parity vector",
+          "explicit sign convention for negative residuals",
+          "ordered factor-base metadata including sign bit if used",
+          "dependency masks or relation-index lists",
+          "first_dependency_index when claimed",
+          "first_dependency_source_index when claimed",
+          "rank or row-reduction convention sufficient to replay thresholds"
+        ],
+        "strict_square_congruence_gcd_certificate": [
+          "aggregate x and aggregate y/square-root endpoints",
+          "x^2 mod N and y^2 mod N or square-congruence check",
+          "dependency mask or relation indices producing the aggregate",
+          "retained relation rows with x/residual endpoints",
+          "retained exponent/parity vectors with sign convention",
+          "factor-base metadata needed to replay the selected aggregate"
+        ]
+      },
+      "bit_size": 56,
+      "config_name": "baseline_u1",
+      "mismatch_list": [],
+      "p018_comparability_flag": false,
+      "p018_finite_gate_flag": false,
+      "p018_parameter_mismatches": [
+        "candidate_budget 2001 != P018 candidate_budget 20000",
+        "factor_base_bound 29 != P018 factor_base_bound 257"
+      ],
+      "sample_id": 1,
+      "source_id": "P035_adapted_P003",
+      "source_p003_path": "problem_3_prime_lattice_cvp_barriers/artifacts/prime_lattice_parameter_sweep_results.json",
+      "source_path": "problem_35_prime_lattice_relation_scarcity_formal_gate/workstreams/P035-W01-p003-finite-gate-adapter/adapted_p003_rows.json",
+      "stable_row_key": "P035:P003:bits=56:sample=1:config=baseline_u1",
+      "strongest_supported_verdict": "aggregate_only_relation_yield"
+    },
+    {
+      "absent_fields_by_claim_class": {
+        "aggregate_only_relation_yield": [],
+        "named_row_rank_threshold_replay": [
+          "source_id",
+          "sample_or_row_id",
+          "source_budget",
+          "source_budget_type",
+          "relations_scanned",
+          "final_rank",
+          "parity_dimension",
+          "factor_base_bound",
+          "first_dependency_index",
+          "first_dependency_source_index",
+          "first_dependency_relation_indices",
+          "dependency_size",
+          "square_congruence_valid",
+          "threshold_crossing_without_nontrivial_certificate",
+          "threshold_note"
+        ],
+        "p018_relation_yield_comparison": [],
+        "strict_recorded_row_rank_replay": [
+          "ordered relation stream",
+          "per-relation source label or source index",
+          "per-relation x endpoint",
+          "per-relation residual or equivalent y/residual endpoint",
+          "per-relation exponent vector or GF(2) parity vector",
+          "explicit sign convention for negative residuals",
+          "ordered factor-base metadata including sign bit if used",
+          "dependency masks or relation-index lists",
+          "first_dependency_index when claimed",
+          "first_dependency_source_index when claimed",
+          "rank or row-reduction convention sufficient to replay thresholds"
+        ],
+        "strict_square_congruence_gcd_certificate": [
+          "aggregate x and aggregate y/square-root endpoints",
+          "x^2 mod N and y^2 mod N or square-congruence check",
+          "dependency mask or relation indices producing the aggregate",
+          "retained relation rows with x/residual endpoints",
+          "retained exponent/parity vectors with sign convention",
+          "factor-base metadata needed to replay the selected aggregate"
+        ]
+      },
+      "bit_size": 56,
+      "config_name": "proxy_w1_fb8",
+      "mismatch_list": [],
+      "p018_comparability_flag": false,
+      "p018_finite_gate_flag": false,
+      "p018_parameter_mismatches": [
+        "candidate_budget 18009 != P018 candidate_budget 20000",
+        "factor_base_bound 19 != P018 factor_base_bound 257"
+      ],
+      "sample_id": 1,
+      "source_id": "P035_adapted_P003",
+      "source_p003_path": "problem_3_prime_lattice_cvp_barriers/artifacts/prime_lattice_parameter_sweep_results.json",
+      "source_path": "problem_35_prime_lattice_relation_scarcity_formal_gate/workstreams/P035-W01-p003-finite-gate-adapter/adapted_p003_rows.json",
+      "stable_row_key": "P035:P003:bits=56:sample=1:config=proxy_w1_fb8",
+      "strongest_supported_verdict": "aggregate_only_relation_yield"
+    },
+    {
+      "absent_fields_by_claim_class": {
+        "aggregate_only_relation_yield": [],
+        "named_row_rank_threshold_replay": [
+          "source_id",
+          "sample_or_row_id",
+          "source_budget",
+          "source_budget_type",
+          "relations_scanned",
+          "final_rank",
+          "parity_dimension",
+          "factor_base_bound",
+          "first_dependency_index",
+          "first_dependency_source_index",
+          "first_dependency_relation_indices",
+          "dependency_size",
+          "square_congruence_valid",
+          "threshold_crossing_without_nontrivial_certificate",
+          "threshold_note"
+        ],
+        "p018_relation_yield_comparison": [],
+        "strict_recorded_row_rank_replay": [
+          "ordered relation stream",
+          "per-relation source label or source index",
+          "per-relation x endpoint",
+          "per-relation residual or equivalent y/residual endpoint",
+          "per-relation exponent vector or GF(2) parity vector",
+          "explicit sign convention for negative residuals",
+          "ordered factor-base metadata including sign bit if used",
+          "dependency masks or relation-index lists",
+          "first_dependency_index when claimed",
+          "first_dependency_source_index when claimed",
+          "rank or row-reduction convention sufficient to replay thresholds"
+        ],
+        "strict_square_congruence_gcd_certificate": [
+          "aggregate x and aggregate y/square-root endpoints",
+          "x^2 mod N and y^2 mod N or square-congruence check",
+          "dependency mask or relation indices producing the aggregate",
+          "retained relation rows with x/residual endpoints",
+          "retained exponent/parity vectors with sign convention",
+          "factor-base metadata needed to replay the selected aggregate"
+        ]
+      },
+      "bit_size": 56,
+      "config_name": "proxy_w2_fb10",
+      "mismatch_list": [],
+      "p018_comparability_flag": false,
+      "p018_finite_gate_flag": false,
+      "p018_parameter_mismatches": [
+        "candidate_budget 74037 != P018 candidate_budget 20000",
+        "factor_base_bound 29 != P018 factor_base_bound 257"
+      ],
+      "sample_id": 1,
+      "source_id": "P035_adapted_P003",
+      "source_p003_path": "problem_3_prime_lattice_cvp_barriers/artifacts/prime_lattice_parameter_sweep_results.json",
+      "source_path": "problem_35_prime_lattice_relation_scarcity_formal_gate/workstreams/P035-W01-p003-finite-gate-adapter/adapted_p003_rows.json",
+      "stable_row_key": "P035:P003:bits=56:sample=1:config=proxy_w2_fb10",
+      "strongest_supported_verdict": "aggregate_only_relation_yield"
+    },
+    {
+      "absent_fields_by_claim_class": {
+        "aggregate_only_relation_yield": [],
+        "named_row_rank_threshold_replay": [
+          "source_id",
+          "sample_or_row_id",
+          "source_budget",
+          "source_budget_type",
+          "relations_scanned",
+          "final_rank",
+          "parity_dimension",
+          "factor_base_bound",
+          "first_dependency_index",
+          "first_dependency_source_index",
+          "first_dependency_relation_indices",
+          "dependency_size",
+          "square_congruence_valid",
+          "threshold_crossing_without_nontrivial_certificate",
+          "threshold_note"
+        ],
+        "p018_relation_yield_comparison": [],
+        "strict_recorded_row_rank_replay": [
+          "ordered relation stream",
+          "per-relation source label or source index",
+          "per-relation x endpoint",
+          "per-relation residual or equivalent y/residual endpoint",
+          "per-relation exponent vector or GF(2) parity vector",
+          "explicit sign convention for negative residuals",
+          "ordered factor-base metadata including sign bit if used",
+          "dependency masks or relation-index lists",
+          "first_dependency_index when claimed",
+          "first_dependency_source_index when claimed",
+          "rank or row-reduction convention sufficient to replay thresholds"
+        ],
+        "strict_square_congruence_gcd_certificate": [
+          "aggregate x and aggregate y/square-root endpoints",
+          "x^2 mod N and y^2 mod N or square-congruence check",
+          "dependency mask or relation indices producing the aggregate",
+          "retained relation rows with x/residual endpoints",
+          "retained exponent/parity vectors with sign convention",
+          "factor-base metadata needed to replay the selected aggregate"
+        ]
+      },
+      "bit_size": 56,
+      "config_name": "proxy_w2_fb10_bigwin",
+      "mismatch_list": [],
+      "p018_comparability_flag": false,
+      "p018_finite_gate_flag": false,
+      "p018_parameter_mismatches": [
+        "candidate_budget 296037 != P018 candidate_budget 20000",
+        "factor_base_bound 29 != P018 factor_base_bound 257"
+      ],
+      "sample_id": 1,
+      "source_id": "P035_adapted_P003",
+      "source_p003_path": "problem_3_prime_lattice_cvp_barriers/artifacts/prime_lattice_parameter_sweep_results.json",
+      "source_path": "problem_35_prime_lattice_relation_scarcity_formal_gate/workstreams/P035-W01-p003-finite-gate-adapter/adapted_p003_rows.json",
+      "stable_row_key": "P035:P003:bits=56:sample=1:config=proxy_w2_fb10_bigwin",
+      "strongest_supported_verdict": "aggregate_only_relation_yield"
+    },
+    {
+      "absent_fields_by_claim_class": {
+        "aggregate_only_relation_yield": [],
+        "named_row_rank_threshold_replay": [
+          "source_id",
+          "sample_or_row_id",
+          "source_budget",
+          "source_budget_type",
+          "relations_scanned",
+          "final_rank",
+          "parity_dimension",
+          "factor_base_bound",
+          "first_dependency_index",
+          "first_dependency_source_index",
+          "first_dependency_relation_indices",
+          "dependency_size",
+          "square_congruence_valid",
+          "threshold_crossing_without_nontrivial_certificate",
+          "threshold_note"
+        ],
+        "p018_relation_yield_comparison": [],
+        "strict_recorded_row_rank_replay": [
+          "ordered relation stream",
+          "per-relation source label or source index",
+          "per-relation x endpoint",
+          "per-relation residual or equivalent y/residual endpoint",
+          "per-relation exponent vector or GF(2) parity vector",
+          "explicit sign convention for negative residuals",
+          "ordered factor-base metadata including sign bit if used",
+          "dependency masks or relation-index lists",
+          "first_dependency_index when claimed",
+          "first_dependency_source_index when claimed",
+          "rank or row-reduction convention sufficient to replay thresholds"
+        ],
+        "strict_square_congruence_gcd_certificate": [
+          "aggregate x and aggregate y/square-root endpoints",
+          "x^2 mod N and y^2 mod N or square-congruence check",
+          "dependency mask or relation indices producing the aggregate",
+          "retained relation rows with x/residual endpoints",
+          "retained exponent/parity vectors with sign convention",
+          "factor-base metadata needed to replay the selected aggregate"
+        ]
+      },
+      "bit_size": 56,
+      "config_name": "proxy_w3_fb12",
+      "mismatch_list": [],
+      "p018_comparability_flag": false,
+      "p018_finite_gate_flag": false,
+      "p018_parameter_mismatches": [
+        "candidate_budget 186093 != P018 candidate_budget 20000",
+        "factor_base_bound 37 != P018 factor_base_bound 257"
+      ],
+      "sample_id": 1,
+      "source_id": "P035_adapted_P003",
+      "source_p003_path": "problem_3_prime_lattice_cvp_barriers/artifacts/prime_lattice_parameter_sweep_results.json",
+      "source_path": "problem_35_prime_lattice_relation_scarcity_formal_gate/workstreams/P035-W01-p003-finite-gate-adapter/adapted_p003_rows.json",
+      "stable_row_key": "P035:P003:bits=56:sample=1:config=proxy_w3_fb12",
+      "strongest_supported_verdict": "aggregate_only_relation_yield"
+    }
+  ],
+  "p036_rank_threshold_rows": [
+    {
+      "absent_fields_by_claim_class": {
+        "aggregate_only_relation_yield": [
+          "candidate_budget",
+          "candidates_tested",
+          "factor_base_size",
+          "relation_count",
+          "relation_yield_per_100k",
+          "dependency_count",
+          "nontrivial_gcd_count"
+        ],
+        "named_row_rank_threshold_replay": [],
+        "p018_relation_yield_comparison": [
+          "bit_size",
+          "candidate_budget",
+          "factor_base_bound",
+          "public_candidate_rule",
+          "relation_count",
+          "relation_yield_per_100k",
+          "checked_nontrivial_gcd_certificates",
+          "p018_gate.comparable_to_p018_finite_gate",
+          "p018_gate.passes_p018_finite_gate",
+          "p018_gate.required_relation_yield_per_100k",
+          "p018_gate.baseline_relation_yield_per_100k",
+          "p018_gate.parameter_mismatches",
+          "p018_gate.reasons"
+        ],
+        "strict_recorded_row_rank_replay": [
+          "ordered relation stream",
+          "per-relation exponent vector or GF(2) parity vector",
+          "per-relation residual/y endpoint",
+          "per-relation source index/label",
+          "per-relation x endpoint",
+          "sign convention tied to retained parity vectors"
+        ],
+        "strict_square_congruence_gcd_certificate": [
+          "factor-base metadata sufficient for selected aggregate",
+          "retained exponent/parity vectors with sign convention",
+          "retained relation rows with x/residual endpoints"
+        ]
+      },
+      "bit_size": 32,
+      "config_name": "convergents",
+      "mismatch_list": [],
+      "p018_comparability_flag": null,
+      "p018_finite_gate_flag": null,
+      "sample_or_row_id": "32-0",
+      "source_id": "P014-W02/W04-CFRAC",
+      "source_path": "problem_36_relation_matrix_rank_threshold_gate/workstreams/P036-W01-relation-rank-threshold-replay/relation_rank_threshold_report.json",
+      "stable_row_key": "P036:P014-W02/W04-CFRAC:32-0",
+      "strongest_supported_verdict": "named_row_rank_threshold_replay",
+      "threshold_crossing_without_nontrivial_certificate": false
+    },
+    {
+      "absent_fields_by_claim_class": {
+        "aggregate_only_relation_yield": [
+          "candidate_budget",
+          "candidates_tested",
+          "factor_base_size",
+          "relation_count",
+          "relation_yield_per_100k",
+          "dependency_count",
+          "nontrivial_gcd_count"
+        ],
+        "named_row_rank_threshold_replay": [],
+        "p018_relation_yield_comparison": [
+          "bit_size",
+          "candidate_budget",
+          "factor_base_bound",
+          "public_candidate_rule",
+          "relation_count",
+          "relation_yield_per_100k",
+          "checked_nontrivial_gcd_certificates",
+          "p018_gate.comparable_to_p018_finite_gate",
+          "p018_gate.passes_p018_finite_gate",
+          "p018_gate.required_relation_yield_per_100k",
+          "p018_gate.baseline_relation_yield_per_100k",
+          "p018_gate.parameter_mismatches",
+          "p018_gate.reasons"
+        ],
+        "strict_recorded_row_rank_replay": [
+          "ordered relation stream",
+          "per-relation exponent vector or GF(2) parity vector",
+          "per-relation residual/y endpoint",
+          "per-relation source index/label",
+          "per-relation x endpoint",
+          "sign convention tied to retained parity vectors"
+        ],
+        "strict_square_congruence_gcd_certificate": [
+          "factor and cofactor when a nontrivial factor certificate is claimed",
+          "selected gcd branch",
+          "factor-base metadata sufficient for selected aggregate",
+          "retained exponent/parity vectors with sign convention",
+          "retained relation rows with x/residual endpoints"
+        ]
+      },
+      "bit_size": 32,
+      "config_name": "public_candidates",
+      "mismatch_list": [],
+      "p018_comparability_flag": null,
+      "p018_finite_gate_flag": null,
+      "sample_or_row_id": "32:0:uniform_residue_blake2b",
+      "source_id": "P018-W01/W02-public-candidate",
+      "source_path": "problem_36_relation_matrix_rank_threshold_gate/workstreams/P036-W01-relation-rank-threshold-replay/relation_rank_threshold_report.json",
+      "stable_row_key": "P036:P018-W01/W02-public-candidate:32:0:uniform_residue_blake2b",
+      "strongest_supported_verdict": "named_row_rank_threshold_replay",
+      "threshold_crossing_without_nontrivial_certificate": true
+    },
+    {
+      "absent_fields_by_claim_class": {
+        "aggregate_only_relation_yield": [
+          "candidate_budget",
+          "candidates_tested",
+          "factor_base_size",
+          "relation_count",
+          "relation_yield_per_100k",
+          "dependency_count",
+          "nontrivial_gcd_count"
+        ],
+        "named_row_rank_threshold_replay": [],
+        "p018_relation_yield_comparison": [
+          "bit_size",
+          "candidate_budget",
+          "factor_base_bound",
+          "public_candidate_rule",
+          "relation_count",
+          "relation_yield_per_100k",
+          "checked_nontrivial_gcd_certificates",
+          "p018_gate.comparable_to_p018_finite_gate",
+          "p018_gate.passes_p018_finite_gate",
+          "p018_gate.required_relation_yield_per_100k",
+          "p018_gate.baseline_relation_yield_per_100k",
+          "p018_gate.parameter_mismatches",
+          "p018_gate.reasons"
+        ],
+        "strict_recorded_row_rank_replay": [
+          "ordered relation stream",
+          "per-relation exponent vector or GF(2) parity vector",
+          "per-relation residual/y endpoint",
+          "per-relation source index/label",
+          "per-relation x endpoint",
+          "sign convention tied to retained parity vectors"
+        ],
+        "strict_square_congruence_gcd_certificate": [
+          "aggregate x and aggregate y/square-root endpoints",
+          "x^2 mod N and y^2 mod N or square-congruence check",
+          "factor and cofactor when a nontrivial factor certificate is claimed",
+          "selected gcd branch",
+          "factor-base metadata sufficient for selected aggregate",
+          "retained exponent/parity vectors with sign convention",
+          "retained relation rows with x/residual endpoints"
+        ]
+      },
+      "bit_size": 56,
+      "config_name": "public_candidates",
+      "mismatch_list": [],
+      "p018_comparability_flag": null,
+      "p018_finite_gate_flag": null,
+      "sample_or_row_id": "56:0:fermat_midpoint_offsets",
+      "source_id": "P018-W01/W02-public-candidate",
+      "source_path": "problem_36_relation_matrix_rank_threshold_gate/workstreams/P036-W01-relation-rank-threshold-replay/relation_rank_threshold_report.json",
+      "stable_row_key": "P036:P018-W01/W02-public-candidate:56:0:fermat_midpoint_offsets",
+      "strongest_supported_verdict": "named_row_rank_threshold_replay",
+      "threshold_crossing_without_nontrivial_certificate": false
+    }
+  ],
+  "p094_cross_checks": [
+    {
+      "expected_label": "aggregate_only_relation_yield",
+      "mismatch_flag": false,
+      "observed_label": "aggregate_only_relation_yield",
+      "p094_id": "P018_W01_results",
+      "primary_missing_fields": [],
+      "source_path": "problem_18_public_relation_yield_null_model/workstreams/P018-W01-public-relation-yield-null-model/public_relation_yield_null_model_results.json",
+      "strict_replay_missing_fields": {
+        "strict_recorded_row_rank_replay": [
+          "dependency masks or full relation-index lists for recorded stream",
+          "ordered relation stream",
+          "per-relation exponent vector or GF(2) parity vector",
+          "per-relation residual/y endpoint",
+          "per-relation source index/label",
+          "per-relation x endpoint",
+          "sign convention tied to retained parity vectors"
+        ],
+        "strict_square_congruence_gcd_certificate": [
+          "dependency mask or relation indices producing aggregate",
+          "factor-base metadata sufficient for selected aggregate",
+          "retained exponent/parity vectors with sign convention",
+          "retained relation rows with x/residual endpoints"
+        ]
+      }
+    },
+    {
+      "expected_label": "named_row_rank_threshold_replay",
+      "mismatch_flag": false,
+      "observed_label": "named_row_rank_threshold_replay",
+      "p094_id": "P036_W01_report",
+      "primary_missing_fields": [],
+      "source_path": "problem_36_relation_matrix_rank_threshold_gate/workstreams/P036-W01-relation-rank-threshold-replay/relation_rank_threshold_report.json",
+      "strict_replay_missing_fields": {
+        "strict_recorded_row_rank_replay": [
+          "ordered relation stream",
+          "per-relation exponent vector or GF(2) parity vector",
+          "per-relation residual/y endpoint",
+          "per-relation source index/label",
+          "per-relation x endpoint",
+          "sign convention tied to retained parity vectors"
+        ],
+        "strict_square_congruence_gcd_certificate": [
+          "factor-base metadata sufficient for selected aggregate",
+          "retained exponent/parity vectors with sign convention",
+          "retained relation rows with x/residual endpoints"
+        ]
+      }
+    },
+    {
+      "expected_label": "supplied_finite_list_dependency_endpoint",
+      "mismatch_flag": false,
+      "observed_label": "supplied_finite_list_dependency_endpoint",
+      "p094_id": "P061_W01_lean",
+      "primary_missing_fields": [],
+      "source_path": "problem_61_finite_list_dependency_certificate_kernel/workstreams/P061-W01-finite-list-dependency-kernel/finite_list_dependency_kernel.lean",
+      "strict_replay_missing_fields": {
+        "strict_recorded_row_rank_replay": [
+          "dependency masks or full relation-index lists for recorded stream",
+          "ordered relation stream",
+          "per-relation exponent vector or GF(2) parity vector",
+          "per-relation residual/y endpoint",
+          "per-relation source index/label",
+          "per-relation x endpoint",
+          "sign convention tied to retained parity vectors"
+        ],
+        "strict_square_congruence_gcd_certificate": [
+          "dependency mask or relation indices producing aggregate",
+          "factor-base metadata sufficient for selected aggregate",
+          "factor/cofactor certificate fields",
+          "retained exponent/parity vectors with sign convention"
+        ]
+      }
+    },
+    {
+      "expected_label": "supplied_dependency_mask_minimality",
+      "mismatch_flag": false,
+      "observed_label": "supplied_dependency_mask_minimality",
+      "p094_id": "P073_W01_report",
+      "primary_missing_fields": [],
+      "source_path": "problem_73_dependency_mask_minimality_gate/workstreams/P073-W01-supplied-mask-minimality-gate/supplied_mask_minimality_report.json",
+      "strict_replay_missing_fields": {
+        "strict_recorded_row_rank_replay": [
+          "ordered relation stream",
+          "per-relation exponent vector or GF(2) parity vector",
+          "per-relation residual/y endpoint",
+          "per-relation source index/label",
+          "per-relation x endpoint",
+          "sign convention tied to retained parity vectors"
+        ],
+        "strict_square_congruence_gcd_certificate": [
+          "factor-base metadata sufficient for selected aggregate",
+          "factor/cofactor certificate fields",
+          "retained exponent/parity vectors with sign convention",
+          "retained relation rows with x/residual endpoints"
+        ]
+      }
+    },
+    {
+      "expected_label": "supplied_dependency_mask_minimality",
+      "mismatch_flag": false,
+      "observed_label": "supplied_dependency_mask_minimality",
+      "p094_id": "P073_W02_bridge_note",
+      "primary_missing_fields": [],
+      "source_path": "problem_73_dependency_mask_minimality_gate/workstreams/P073-W02-appendix-boundary-bridge/appendix_boundary_bridge.md",
+      "strict_replay_missing_fields": {
+        "strict_recorded_row_rank_replay": [
+          "dependency masks or full relation-index lists for recorded stream",
+          "ordered relation stream",
+          "per-relation exponent vector or GF(2) parity vector",
+          "per-relation residual/y endpoint",
+          "per-relation source index/label",
+          "per-relation x endpoint",
+          "sign convention tied to retained parity vectors"
+        ],
+        "strict_square_congruence_gcd_certificate": [
+          "aggregate x/y square-root endpoints",
+          "dependency mask or relation indices producing aggregate",
+          "factor-base metadata sufficient for selected aggregate",
+          "factor/cofactor certificate fields",
+          "gcd plus/minus endpoints",
+          "retained exponent/parity vectors with sign convention",
+          "retained relation rows with x/residual endpoints"
+        ]
+      }
+    }
+  ],
+  "p094_subsumes_w01": false,
+  "p094_subsumption_note": "P094 is reused as source evidence and has zero expected-vs-observed mismatches, but it does not emit the 40 P035 adapted P003 rows as row-level P113 certificate records.",
+  "problem_id": "problem_113",
+  "required_field_sets": {
+    "aggregate_only_relation_yield": [
+      "N",
+      "bit_size",
+      "sample_id",
+      "candidate_budget",
+      "candidates_tested",
+      "factor_base_bound",
+      "factor_base_size",
+      "relation_count",
+      "dependency_available",
+      "checked_nontrivial_gcd_certificates",
+      "relation_yield_per_100k"
+    ],
+    "named_row_rank_threshold_replay": [
+      "source_id",
+      "sample_or_row_id",
+      "source_budget",
+      "source_budget_type",
+      "relations_scanned",
+      "final_rank",
+      "parity_dimension",
+      "factor_base_bound",
+      "first_dependency_index",
+      "first_dependency_source_index",
+      "first_dependency_relation_indices",
+      "dependency_size",
+      "square_congruence_valid",
+      "threshold_crossing_without_nontrivial_certificate",
+      "threshold_note"
+    ],
+    "p018_relation_yield_comparison": [
+      "bit_size",
+      "candidate_budget",
+      "factor_base_bound",
+      "public_candidate_rule",
+      "relation_count",
+      "relation_yield_per_100k",
+      "checked_nontrivial_gcd_certificates",
+      "p018_gate.comparable_to_p018_finite_gate",
+      "p018_gate.passes_p018_finite_gate",
+      "p018_gate.required_relation_yield_per_100k",
+      "p018_gate.baseline_relation_yield_per_100k",
+      "p018_gate.parameter_mismatches",
+      "p018_gate.reasons"
+    ],
+    "strict_recorded_row_rank_replay": [
+      "ordered relation stream",
+      "per-relation source label or source index",
+      "per-relation x endpoint",
+      "per-relation residual or equivalent y/residual endpoint",
+      "per-relation exponent vector or GF(2) parity vector",
+      "explicit sign convention for negative residuals",
+      "ordered factor-base metadata including sign bit if used",
+      "dependency masks or relation-index lists",
+      "first_dependency_index when claimed",
+      "first_dependency_source_index when claimed",
+      "rank or row-reduction convention sufficient to replay thresholds"
+    ],
+    "strict_square_congruence_gcd_certificate": [
+      "N",
+      "factor and cofactor when a nontrivial factor certificate is claimed",
+      "factor*cofactor == N check or equivalent certificate field",
+      "aggregate x and aggregate y/square-root endpoints",
+      "x^2 mod N and y^2 mod N or square-congruence check",
+      "gcd-minus and gcd-plus endpoints",
+      "selected gcd branch",
+      "dependency mask or relation indices producing the aggregate",
+      "retained relation rows with x/residual endpoints",
+      "retained exponent/parity vectors with sign convention",
+      "factor-base metadata needed to replay the selected aggregate"
+    ]
+  },
+  "schema_version": 1,
+  "status": "pass",
+  "work_order_id": "P113-W01-retention-failure-certificate"
+}

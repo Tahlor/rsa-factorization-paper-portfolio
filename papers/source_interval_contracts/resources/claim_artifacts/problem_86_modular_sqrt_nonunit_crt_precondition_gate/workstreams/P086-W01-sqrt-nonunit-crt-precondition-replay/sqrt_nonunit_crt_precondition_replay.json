@@ -1,0 +1,3819 @@
+{
+  "aggregate": {
+    "classification_mismatch_count": 0,
+    "coprime_crt_sqrt_branch_ambiguity_rows": 24,
+    "fixture_gcd_metadata_counts": {
+      "equals_N": 0,
+      "equals_p": 12,
+      "equals_q": 8,
+      "other_public_common_divisor": 0
+    },
+    "min_distinct_product_branch_count": 4,
+    "min_satisfying_product_branch_count": 4,
+    "nonunit_direct_gcd_baseline_rows": 20,
+    "row_count": 44
+  },
+  "artifact": "sqrt_nonunit_crt_precondition_replay",
+  "claim_boundary": "Generated toy RSA-style semiprime rows only: coprime rows show finite public modular-square-root CRT branch ambiguity under gcd(N,M1*M2)=1; nonunit rows are classified only as direct gcd/divisibility baselines.",
+  "generator": "replay_sqrt_nonunit_crt_precondition.py",
+  "public_predicate_definition": "PublicPredicate N M r means (r*r + M - (N % M)) % M is a square modulo M.",
+  "rows": [
+    {
+      "N": 11413,
+      "N_mod_M": 37,
+      "classification": "coprime_crt_sqrt_branch_ambiguity",
+      "component_public_predicate_witnesses": {
+        "M1": [
+          {
+            "public_square_residue": 4,
+            "residue": 3,
+            "square_root_witness_count": 2,
+            "square_root_witness_residue": 2
+          },
+          {
+            "public_square_residue": 4,
+            "residue": 1,
+            "square_root_witness_count": 2,
+            "square_root_witness_residue": 2
+          }
+        ],
+        "M2": [
+          {
+            "public_square_residue": 0,
+            "residue": 8,
+            "square_root_witness_count": 3,
+            "square_root_witness_residue": 0
+          },
+          {
+            "public_square_residue": 0,
+            "residue": 1,
+            "square_root_witness_count": 3,
+            "square_root_witness_residue": 0
+          }
+        ]
+      },
+      "crt_branch_witnesses": [
+        {
+          "component_residues": {
+            "M1": 3,
+            "M2": 8
+          },
+          "component_square_root_witnesses": {
+            "M1": 2,
+            "M2": 0
+          },
+          "label": "true_true",
+          "product_residue": 35,
+          "product_square_root_witness_residue": 18,
+          "public_square_residue_mod_product": 36,
+          "satisfies_public_predicate": true
+        },
+        {
+          "component_residues": {
+            "M1": 1,
+            "M2": 8
+          },
+          "component_square_root_witnesses": {
+            "M1": 2,
+            "M2": 0
+          },
+          "label": "alternate_left_true_right",
+          "product_residue": 17,
+          "product_square_root_witness_residue": 18,
+          "public_square_residue_mod_product": 36,
+          "satisfies_public_predicate": true
+        },
+        {
+          "component_residues": {
+            "M1": 3,
+            "M2": 1
+          },
+          "component_square_root_witnesses": {
+            "M1": 2,
+            "M2": 0
+          },
+          "label": "true_left_alternate_right",
+          "product_residue": 19,
+          "product_square_root_witness_residue": 18,
+          "public_square_residue_mod_product": 36,
+          "satisfies_public_predicate": true
+        },
+        {
+          "component_residues": {
+            "M1": 1,
+            "M2": 1
+          },
+          "component_square_root_witnesses": {
+            "M1": 2,
+            "M2": 0
+          },
+          "label": "alternate_alternate",
+          "product_residue": 1,
+          "product_square_root_witness_residue": 18,
+          "public_square_residue_mod_product": 36,
+          "satisfies_public_predicate": true
+        }
+      ],
+      "distinct_product_branch_count": 4,
+      "expected_classification": "coprime_crt_sqrt_branch_ambiguity",
+      "fermat_midpoint": {
+        "a": 107,
+        "fermat_midpoint_identity_holds": true,
+        "g": 6
+      },
+      "gcd_N_M": 1,
+      "mismatch_flag": false,
+      "mismatch_flags": {
+        "classification_mismatch": false,
+        "component_moduli_not_coprime": false,
+        "fermat_midpoint_identity_failed": false,
+        "fewer_than_two_distinct_product_residues": false,
+        "fewer_than_two_product_public_predicate_witnesses": false,
+        "missing_component_true_and_alternate_witnesses": false,
+        "product_modulus_not_coprime_to_N": false
+      },
+      "modulus_data": {
+        "M": 72,
+        "M1": 8,
+        "M2": 9,
+        "components_coprime": true,
+        "kind": "coprime_crt_product"
+      },
+      "p": 101,
+      "q": 113,
+      "reason_code": "gcd_one_and_distinct_public_predicate_crt_branches",
+      "sample_id": "toy_101_113_crt_8x9",
+      "satisfying_product_branch_count": 4,
+      "square_root_witness_residue": 6,
+      "true_midpoint_residue": 35
+    },
+    {
+      "N": 11413,
+      "N_mod_M": 13,
+      "classification": "coprime_crt_sqrt_branch_ambiguity",
+      "component_public_predicate_witnesses": {
+        "M1": [
+          {
+            "public_square_residue": 4,
+            "residue": 3,
+            "square_root_witness_count": 2,
+            "square_root_witness_residue": 2
+          },
+          {
+            "public_square_residue": 4,
+            "residue": 1,
+            "square_root_witness_count": 2,
+            "square_root_witness_residue": 2
+          }
+        ],
+        "M2": [
+          {
+            "public_square_residue": 11,
+            "residue": 7,
+            "square_root_witness_count": 2,
+            "square_root_witness_residue": 6
+          },
+          {
+            "public_square_residue": 16,
+            "residue": 2,
+            "square_root_witness_count": 2,
+            "square_root_witness_residue": 4
+          }
+        ]
+      },
+      "crt_branch_witnesses": [
+        {
+          "component_residues": {
+            "M1": 3,
+            "M2": 7
+          },
+          "component_square_root_witnesses": {
+            "M1": 2,
+            "M2": 6
+          },
+          "label": "true_true",
+          "product_residue": 107,
+          "product_square_root_witness_residue": 106,
+          "public_square_residue_mod_product": 36,
+          "satisfies_public_predicate": true
+        },
+        {
+          "component_residues": {
+            "M1": 1,
+            "M2": 7
+          },
+          "component_square_root_witnesses": {
+            "M1": 2,
+            "M2": 6
+          },
+          "label": "alternate_left_true_right",
+          "product_residue": 57,
+          "product_square_root_witness_residue": 106,
+          "public_square_residue_mod_product": 36,
+          "satisfies_public_predicate": true
+        },
+        {
+          "component_residues": {
+            "M1": 3,
+            "M2": 2
+          },
+          "component_square_root_witnesses": {
+            "M1": 2,
+            "M2": 4
+          },
+          "label": "true_left_alternate_right",
+          "product_residue": 27,
+          "product_square_root_witness_residue": 154,
+          "public_square_residue_mod_product": 116,
+          "satisfies_public_predicate": true
+        },
+        {
+          "component_residues": {
+            "M1": 1,
+            "M2": 2
+          },
+          "component_square_root_witnesses": {
+            "M1": 2,
+            "M2": 4
+          },
+          "label": "alternate_alternate",
+          "product_residue": 177,
+          "product_square_root_witness_residue": 154,
+          "public_square_residue_mod_product": 116,
+          "satisfies_public_predicate": true
+        }
+      ],
+      "distinct_product_branch_count": 4,
+      "expected_classification": "coprime_crt_sqrt_branch_ambiguity",
+      "fermat_midpoint": {
+        "a": 107,
+        "fermat_midpoint_identity_holds": true,
+        "g": 6
+      },
+      "gcd_N_M": 1,
+      "mismatch_flag": false,
+      "mismatch_flags": {
+        "classification_mismatch": false,
+        "component_moduli_not_coprime": false,
+        "fermat_midpoint_identity_failed": false,
+        "fewer_than_two_distinct_product_residues": false,
+        "fewer_than_two_product_public_predicate_witnesses": false,
+        "missing_component_true_and_alternate_witnesses": false,
+        "product_modulus_not_coprime_to_N": false
+      },
+      "modulus_data": {
+        "M": 200,
+        "M1": 8,
+        "M2": 25,
+        "components_coprime": true,
+        "kind": "coprime_crt_product"
+      },
+      "p": 101,
+      "q": 113,
+      "reason_code": "gcd_one_and_distinct_public_predicate_crt_branches",
+      "sample_id": "toy_101_113_crt_8x25",
+      "satisfying_product_branch_count": 4,
+      "square_root_witness_residue": 6,
+      "true_midpoint_residue": 107
+    },
+    {
+      "N": 11413,
+      "N_mod_M": 37,
+      "classification": "coprime_crt_sqrt_branch_ambiguity",
+      "component_public_predicate_witnesses": {
+        "M1": [
+          {
+            "public_square_residue": 4,
+            "residue": 11,
+            "square_root_witness_count": 4,
+            "square_root_witness_residue": 2
+          },
+          {
+            "public_square_residue": 4,
+            "residue": 3,
+            "square_root_witness_count": 4,
+            "square_root_witness_residue": 2
+          }
+        ],
+        "M2": [
+          {
+            "public_square_residue": 0,
+            "residue": 8,
+            "square_root_witness_count": 3,
+            "square_root_witness_residue": 0
+          },
+          {
+            "public_square_residue": 0,
+            "residue": 1,
+            "square_root_witness_count": 3,
+            "square_root_witness_residue": 0
+          }
+        ]
+      },
+      "crt_branch_witnesses": [
+        {
+          "component_residues": {
+            "M1": 11,
+            "M2": 8
+          },
+          "component_square_root_witnesses": {
+            "M1": 2,
+            "M2": 0
+          },
+          "label": "true_true",
+          "product_residue": 107,
+          "product_square_root_witness_residue": 18,
+          "public_square_residue_mod_product": 36,
+          "satisfies_public_predicate": true
+        },
+        {
+          "component_residues": {
+            "M1": 3,
+            "M2": 8
+          },
+          "component_square_root_witnesses": {
+            "M1": 2,
+            "M2": 0
+          },
+          "label": "alternate_left_true_right",
+          "product_residue": 35,
+          "product_square_root_witness_residue": 18,
+          "public_square_residue_mod_product": 36,
+          "satisfies_public_predicate": true
+        },
+        {
+          "component_residues": {
+            "M1": 11,
+            "M2": 1
+          },
+          "component_square_root_witnesses": {
+            "M1": 2,
+            "M2": 0
+          },
+          "label": "true_left_alternate_right",
+          "product_residue": 91,
+          "product_square_root_witness_residue": 18,
+          "public_square_residue_mod_product": 36,
+          "satisfies_public_predicate": true
+        },
+        {
+          "component_residues": {
+            "M1": 3,
+            "M2": 1
+          },
+          "component_square_root_witnesses": {
+            "M1": 2,
+            "M2": 0
+          },
+          "label": "alternate_alternate",
+          "product_residue": 19,
+          "product_square_root_witness_residue": 18,
+          "public_square_residue_mod_product": 36,
+          "satisfies_public_predicate": true
+        }
+      ],
+      "distinct_product_branch_count": 4,
+      "expected_classification": "coprime_crt_sqrt_branch_ambiguity",
+      "fermat_midpoint": {
+        "a": 107,
+        "fermat_midpoint_identity_holds": true,
+        "g": 6
+      },
+      "gcd_N_M": 1,
+      "mismatch_flag": false,
+      "mismatch_flags": {
+        "classification_mismatch": false,
+        "component_moduli_not_coprime": false,
+        "fermat_midpoint_identity_failed": false,
+        "fewer_than_two_distinct_product_residues": false,
+        "fewer_than_two_product_public_predicate_witnesses": false,
+        "missing_component_true_and_alternate_witnesses": false,
+        "product_modulus_not_coprime_to_N": false
+      },
+      "modulus_data": {
+        "M": 144,
+        "M1": 16,
+        "M2": 9,
+        "components_coprime": true,
+        "kind": "coprime_crt_product"
+      },
+      "p": 101,
+      "q": 113,
+      "reason_code": "gcd_one_and_distinct_public_predicate_crt_branches",
+      "sample_id": "toy_101_113_crt_16x9",
+      "satisfying_product_branch_count": 4,
+      "square_root_witness_residue": 6,
+      "true_midpoint_residue": 107
+    },
+    {
+      "N": 11413,
+      "N_mod_M": 0,
+      "classification": "nonunit_direct_gcd_baseline",
+      "crt_branch_witnesses": [],
+      "expected_classification": "nonunit_direct_gcd_baseline",
+      "fermat_midpoint": {
+        "a": 107,
+        "fermat_midpoint_identity_holds": true,
+        "g": 6
+      },
+      "fixture_gcd_metadata": "equals_p",
+      "gcd_N_M": 101,
+      "gcd_divides_M": true,
+      "gcd_divides_N": true,
+      "mismatch_flag": false,
+      "mismatch_flags": {
+        "classification_mismatch": false,
+        "fermat_midpoint_identity_failed": false,
+        "gcd_does_not_divide_M": false,
+        "gcd_does_not_divide_N": false,
+        "gcd_not_greater_than_one": false
+      },
+      "modulus_data": {
+        "M": 101,
+        "kind": "nonunit_public_modulus"
+      },
+      "p": 101,
+      "q": 113,
+      "reason_code": "public_gcd_exceeds_one_so_direct_divisibility_baseline",
+      "sample_id": "toy_101_113_nonunit_M101",
+      "square_root_witness_residue": null,
+      "true_midpoint_residue": 6
+    },
+    {
+      "N": 11413,
+      "N_mod_M": 0,
+      "classification": "nonunit_direct_gcd_baseline",
+      "crt_branch_witnesses": [],
+      "expected_classification": "nonunit_direct_gcd_baseline",
+      "fermat_midpoint": {
+        "a": 107,
+        "fermat_midpoint_identity_holds": true,
+        "g": 6
+      },
+      "fixture_gcd_metadata": "equals_q",
+      "gcd_N_M": 113,
+      "gcd_divides_M": true,
+      "gcd_divides_N": true,
+      "mismatch_flag": false,
+      "mismatch_flags": {
+        "classification_mismatch": false,
+        "fermat_midpoint_identity_failed": false,
+        "gcd_does_not_divide_M": false,
+        "gcd_does_not_divide_N": false,
+        "gcd_not_greater_than_one": false
+      },
+      "modulus_data": {
+        "M": 113,
+        "kind": "nonunit_public_modulus"
+      },
+      "p": 101,
+      "q": 113,
+      "reason_code": "public_gcd_exceeds_one_so_direct_divisibility_baseline",
+      "sample_id": "toy_101_113_nonunit_M113",
+      "square_root_witness_residue": null,
+      "true_midpoint_residue": 107
+    },
+    {
+      "N": 11413,
+      "N_mod_M": 202,
+      "classification": "nonunit_direct_gcd_baseline",
+      "crt_branch_witnesses": [],
+      "expected_classification": "nonunit_direct_gcd_baseline",
+      "fermat_midpoint": {
+        "a": 107,
+        "fermat_midpoint_identity_holds": true,
+        "g": 6
+      },
+      "fixture_gcd_metadata": "equals_p",
+      "gcd_N_M": 101,
+      "gcd_divides_M": true,
+      "gcd_divides_N": true,
+      "mismatch_flag": false,
+      "mismatch_flags": {
+        "classification_mismatch": false,
+        "fermat_midpoint_identity_failed": false,
+        "gcd_does_not_divide_M": false,
+        "gcd_does_not_divide_N": false,
+        "gcd_not_greater_than_one": false
+      },
+      "modulus_data": {
+        "M": 303,
+        "kind": "nonunit_public_modulus"
+      },
+      "p": 101,
+      "q": 113,
+      "reason_code": "public_gcd_exceeds_one_so_direct_divisibility_baseline",
+      "sample_id": "toy_101_113_nonunit_M303",
+      "square_root_witness_residue": null,
+      "true_midpoint_residue": 107
+    },
+    {
+      "N": 13081,
+      "N_mod_M": 49,
+      "classification": "coprime_crt_sqrt_branch_ambiguity",
+      "component_public_predicate_witnesses": {
+        "M1": [
+          {
+            "public_square_residue": 0,
+            "residue": 3,
+            "square_root_witness_count": 2,
+            "square_root_witness_residue": 0
+          },
+          {
+            "public_square_residue": 0,
+            "residue": 1,
+            "square_root_witness_count": 2,
+            "square_root_witness_residue": 0
+          }
+        ],
+        "M2": [
+          {
+            "public_square_residue": 0,
+            "residue": 7,
+            "square_root_witness_count": 3,
+            "square_root_witness_residue": 0
+          },
+          {
+            "public_square_residue": 0,
+            "residue": 2,
+            "square_root_witness_count": 3,
+            "square_root_witness_residue": 0
+          }
+        ]
+      },
+      "crt_branch_witnesses": [
+        {
+          "component_residues": {
+            "M1": 3,
+            "M2": 7
+          },
+          "component_square_root_witnesses": {
+            "M1": 0,
+            "M2": 0
+          },
+          "label": "true_true",
+          "product_residue": 43,
+          "product_square_root_witness_residue": 0,
+          "public_square_residue_mod_product": 0,
+          "satisfies_public_predicate": true
+        },
+        {
+          "component_residues": {
+            "M1": 1,
+            "M2": 7
+          },
+          "component_square_root_witnesses": {
+            "M1": 0,
+            "M2": 0
+          },
+          "label": "alternate_left_true_right",
+          "product_residue": 25,
+          "product_square_root_witness_residue": 0,
+          "public_square_residue_mod_product": 0,
+          "satisfies_public_predicate": true
+        },
+        {
+          "component_residues": {
+            "M1": 3,
+            "M2": 2
+          },
+          "component_square_root_witnesses": {
+            "M1": 0,
+            "M2": 0
+          },
+          "label": "true_left_alternate_right",
+          "product_residue": 11,
+          "product_square_root_witness_residue": 0,
+          "public_square_residue_mod_product": 0,
+          "satisfies_public_predicate": true
+        },
+        {
+          "component_residues": {
+            "M1": 1,
+            "M2": 2
+          },
+          "component_square_root_witnesses": {
+            "M1": 0,
+            "M2": 0
+          },
+          "label": "alternate_alternate",
+          "product_residue": 65,
+          "product_square_root_witness_residue": 0,
+          "public_square_residue_mod_product": 0,
+          "satisfies_public_predicate": true
+        }
+      ],
+      "distinct_product_branch_count": 4,
+      "expected_classification": "coprime_crt_sqrt_branch_ambiguity",
+      "fermat_midpoint": {
+        "a": 115,
+        "fermat_midpoint_identity_holds": true,
+        "g": 12
+      },
+      "gcd_N_M": 1,
+      "mismatch_flag": false,
+      "mismatch_flags": {
+        "classification_mismatch": false,
+        "component_moduli_not_coprime": false,
+        "fermat_midpoint_identity_failed": false,
+        "fewer_than_two_distinct_product_residues": false,
+        "fewer_than_two_product_public_predicate_witnesses": false,
+        "missing_component_true_and_alternate_witnesses": false,
+        "product_modulus_not_coprime_to_N": false
+      },
+      "modulus_data": {
+        "M": 72,
+        "M1": 8,
+        "M2": 9,
+        "components_coprime": true,
+        "kind": "coprime_crt_product"
+      },
+      "p": 103,
+      "q": 127,
+      "reason_code": "gcd_one_and_distinct_public_predicate_crt_branches",
+      "sample_id": "toy_103_127_crt_8x9",
+      "satisfying_product_branch_count": 4,
+      "square_root_witness_residue": 12,
+      "true_midpoint_residue": 43
+    },
+    {
+      "N": 13081,
+      "N_mod_M": 81,
+      "classification": "coprime_crt_sqrt_branch_ambiguity",
+      "component_public_predicate_witnesses": {
+        "M1": [
+          {
+            "public_square_residue": 0,
+            "residue": 3,
+            "square_root_witness_count": 2,
+            "square_root_witness_residue": 0
+          },
+          {
+            "public_square_residue": 0,
+            "residue": 1,
+            "square_root_witness_count": 2,
+            "square_root_witness_residue": 0
+          }
+        ],
+        "M2": [
+          {
+            "public_square_residue": 19,
+            "residue": 15,
+            "square_root_witness_count": 2,
+            "square_root_witness_residue": 12
+          },
+          {
+            "public_square_residue": 19,
+            "residue": 0,
+            "square_root_witness_count": 2,
+            "square_root_witness_residue": 12
+          }
+        ]
+      },
+      "crt_branch_witnesses": [
+        {
+          "component_residues": {
+            "M1": 3,
+            "M2": 15
+          },
+          "component_square_root_witnesses": {
+            "M1": 0,
+            "M2": 12
+          },
+          "label": "true_true",
+          "product_residue": 115,
+          "product_square_root_witness_residue": 112,
+          "public_square_residue_mod_product": 144,
+          "satisfies_public_predicate": true
+        },
+        {
+          "component_residues": {
+            "M1": 1,
+            "M2": 15
+          },
+          "component_square_root_witnesses": {
+            "M1": 0,
+            "M2": 12
+          },
+          "label": "alternate_left_true_right",
+          "product_residue": 65,
+          "product_square_root_witness_residue": 112,
+          "public_square_residue_mod_product": 144,
+          "satisfies_public_predicate": true
+        },
+        {
+          "component_residues": {
+            "M1": 3,
+            "M2": 0
+          },
+          "component_square_root_witnesses": {
+            "M1": 0,
+            "M2": 12
+          },
+          "label": "true_left_alternate_right",
+          "product_residue": 75,
+          "product_square_root_witness_residue": 112,
+          "public_square_residue_mod_product": 144,
+          "satisfies_public_predicate": true
+        },
+        {
+          "component_residues": {
+            "M1": 1,
+            "M2": 0
+          },
+          "component_square_root_witnesses": {
+            "M1": 0,
+            "M2": 12
+          },
+          "label": "alternate_alternate",
+          "product_residue": 25,
+          "product_square_root_witness_residue": 112,
+          "public_square_residue_mod_product": 144,
+          "satisfies_public_predicate": true
+        }
+      ],
+      "distinct_product_branch_count": 4,
+      "expected_classification": "coprime_crt_sqrt_branch_ambiguity",
+      "fermat_midpoint": {
+        "a": 115,
+        "fermat_midpoint_identity_holds": true,
+        "g": 12
+      },
+      "gcd_N_M": 1,
+      "mismatch_flag": false,
+      "mismatch_flags": {
+        "classification_mismatch": false,
+        "component_moduli_not_coprime": false,
+        "fermat_midpoint_identity_failed": false,
+        "fewer_than_two_distinct_product_residues": false,
+        "fewer_than_two_product_public_predicate_witnesses": false,
+        "missing_component_true_and_alternate_witnesses": false,
+        "product_modulus_not_coprime_to_N": false
+      },
+      "modulus_data": {
+        "M": 200,
+        "M1": 8,
+        "M2": 25,
+        "components_coprime": true,
+        "kind": "coprime_crt_product"
+      },
+      "p": 103,
+      "q": 127,
+      "reason_code": "gcd_one_and_distinct_public_predicate_crt_branches",
+      "sample_id": "toy_103_127_crt_8x25",
+      "satisfying_product_branch_count": 4,
+      "square_root_witness_residue": 12,
+      "true_midpoint_residue": 115
+    },
+    {
+      "N": 13081,
+      "N_mod_M": 281,
+      "classification": "coprime_crt_sqrt_branch_ambiguity",
+      "component_public_predicate_witnesses": {
+        "M1": [
+          {
+            "public_square_residue": 0,
+            "residue": 3,
+            "square_root_witness_count": 4,
+            "square_root_witness_residue": 0
+          },
+          {
+            "public_square_residue": 0,
+            "residue": 5,
+            "square_root_witness_count": 4,
+            "square_root_witness_residue": 0
+          }
+        ],
+        "M2": [
+          {
+            "public_square_residue": 19,
+            "residue": 15,
+            "square_root_witness_count": 2,
+            "square_root_witness_residue": 12
+          },
+          {
+            "public_square_residue": 19,
+            "residue": 0,
+            "square_root_witness_count": 2,
+            "square_root_witness_residue": 12
+          }
+        ]
+      },
+      "crt_branch_witnesses": [
+        {
+          "component_residues": {
+            "M1": 3,
+            "M2": 15
+          },
+          "component_square_root_witnesses": {
+            "M1": 0,
+            "M2": 12
+          },
+          "label": "true_true",
+          "product_residue": 115,
+          "product_square_root_witness_residue": 112,
+          "public_square_residue_mod_product": 144,
+          "satisfies_public_predicate": true
+        },
+        {
+          "component_residues": {
+            "M1": 5,
+            "M2": 15
+          },
+          "component_square_root_witnesses": {
+            "M1": 0,
+            "M2": 12
+          },
+          "label": "alternate_left_true_right",
+          "product_residue": 165,
+          "product_square_root_witness_residue": 112,
+          "public_square_residue_mod_product": 144,
+          "satisfies_public_predicate": true
+        },
+        {
+          "component_residues": {
+            "M1": 3,
+            "M2": 0
+          },
+          "component_square_root_witnesses": {
+            "M1": 0,
+            "M2": 12
+          },
+          "label": "true_left_alternate_right",
+          "product_residue": 275,
+          "product_square_root_witness_residue": 112,
+          "public_square_residue_mod_product": 144,
+          "satisfies_public_predicate": true
+        },
+        {
+          "component_residues": {
+            "M1": 5,
+            "M2": 0
+          },
+          "component_square_root_witnesses": {
+            "M1": 0,
+            "M2": 12
+          },
+          "label": "alternate_alternate",
+          "product_residue": 325,
+          "product_square_root_witness_residue": 112,
+          "public_square_residue_mod_product": 144,
+          "satisfies_public_predicate": true
+        }
+      ],
+      "distinct_product_branch_count": 4,
+      "expected_classification": "coprime_crt_sqrt_branch_ambiguity",
+      "fermat_midpoint": {
+        "a": 115,
+        "fermat_midpoint_identity_holds": true,
+        "g": 12
+      },
+      "gcd_N_M": 1,
+      "mismatch_flag": false,
+      "mismatch_flags": {
+        "classification_mismatch": false,
+        "component_moduli_not_coprime": false,
+        "fermat_midpoint_identity_failed": false,
+        "fewer_than_two_distinct_product_residues": false,
+        "fewer_than_two_product_public_predicate_witnesses": false,
+        "missing_component_true_and_alternate_witnesses": false,
+        "product_modulus_not_coprime_to_N": false
+      },
+      "modulus_data": {
+        "M": 400,
+        "M1": 16,
+        "M2": 25,
+        "components_coprime": true,
+        "kind": "coprime_crt_product"
+      },
+      "p": 103,
+      "q": 127,
+      "reason_code": "gcd_one_and_distinct_public_predicate_crt_branches",
+      "sample_id": "toy_103_127_crt_16x25",
+      "satisfying_product_branch_count": 4,
+      "square_root_witness_residue": 12,
+      "true_midpoint_residue": 115
+    },
+    {
+      "N": 13081,
+      "N_mod_M": 0,
+      "classification": "nonunit_direct_gcd_baseline",
+      "crt_branch_witnesses": [],
+      "expected_classification": "nonunit_direct_gcd_baseline",
+      "fermat_midpoint": {
+        "a": 115,
+        "fermat_midpoint_identity_holds": true,
+        "g": 12
+      },
+      "fixture_gcd_metadata": "equals_p",
+      "gcd_N_M": 103,
+      "gcd_divides_M": true,
+      "gcd_divides_N": true,
+      "mismatch_flag": false,
+      "mismatch_flags": {
+        "classification_mismatch": false,
+        "fermat_midpoint_identity_failed": false,
+        "gcd_does_not_divide_M": false,
+        "gcd_does_not_divide_N": false,
+        "gcd_not_greater_than_one": false
+      },
+      "modulus_data": {
+        "M": 103,
+        "kind": "nonunit_public_modulus"
+      },
+      "p": 103,
+      "q": 127,
+      "reason_code": "public_gcd_exceeds_one_so_direct_divisibility_baseline",
+      "sample_id": "toy_103_127_nonunit_M103",
+      "square_root_witness_residue": null,
+      "true_midpoint_residue": 12
+    },
+    {
+      "N": 13081,
+      "N_mod_M": 0,
+      "classification": "nonunit_direct_gcd_baseline",
+      "crt_branch_witnesses": [],
+      "expected_classification": "nonunit_direct_gcd_baseline",
+      "fermat_midpoint": {
+        "a": 115,
+        "fermat_midpoint_identity_holds": true,
+        "g": 12
+      },
+      "fixture_gcd_metadata": "equals_q",
+      "gcd_N_M": 127,
+      "gcd_divides_M": true,
+      "gcd_divides_N": true,
+      "mismatch_flag": false,
+      "mismatch_flags": {
+        "classification_mismatch": false,
+        "fermat_midpoint_identity_failed": false,
+        "gcd_does_not_divide_M": false,
+        "gcd_does_not_divide_N": false,
+        "gcd_not_greater_than_one": false
+      },
+      "modulus_data": {
+        "M": 127,
+        "kind": "nonunit_public_modulus"
+      },
+      "p": 103,
+      "q": 127,
+      "reason_code": "public_gcd_exceeds_one_so_direct_divisibility_baseline",
+      "sample_id": "toy_103_127_nonunit_M127",
+      "square_root_witness_residue": null,
+      "true_midpoint_residue": 115
+    },
+    {
+      "N": 13081,
+      "N_mod_M": 206,
+      "classification": "nonunit_direct_gcd_baseline",
+      "crt_branch_witnesses": [],
+      "expected_classification": "nonunit_direct_gcd_baseline",
+      "fermat_midpoint": {
+        "a": 115,
+        "fermat_midpoint_identity_holds": true,
+        "g": 12
+      },
+      "fixture_gcd_metadata": "equals_p",
+      "gcd_N_M": 103,
+      "gcd_divides_M": true,
+      "gcd_divides_N": true,
+      "mismatch_flag": false,
+      "mismatch_flags": {
+        "classification_mismatch": false,
+        "fermat_midpoint_identity_failed": false,
+        "gcd_does_not_divide_M": false,
+        "gcd_does_not_divide_N": false,
+        "gcd_not_greater_than_one": false
+      },
+      "modulus_data": {
+        "M": 515,
+        "kind": "nonunit_public_modulus"
+      },
+      "p": 103,
+      "q": 127,
+      "reason_code": "public_gcd_exceeds_one_so_direct_divisibility_baseline",
+      "sample_id": "toy_103_127_nonunit_M515",
+      "square_root_witness_residue": null,
+      "true_midpoint_residue": 115
+    },
+    {
+      "N": 14279,
+      "N_mod_M": 23,
+      "classification": "coprime_crt_sqrt_branch_ambiguity",
+      "component_public_predicate_witnesses": {
+        "M1": [
+          {
+            "public_square_residue": 1,
+            "residue": 0,
+            "square_root_witness_count": 4,
+            "square_root_witness_residue": 1
+          },
+          {
+            "public_square_residue": 1,
+            "residue": 4,
+            "square_root_witness_count": 4,
+            "square_root_witness_residue": 1
+          }
+        ],
+        "M2": [
+          {
+            "public_square_residue": 4,
+            "residue": 3,
+            "square_root_witness_count": 2,
+            "square_root_witness_residue": 2
+          },
+          {
+            "public_square_residue": 4,
+            "residue": 0,
+            "square_root_witness_count": 2,
+            "square_root_witness_residue": 2
+          }
+        ]
+      },
+      "crt_branch_witnesses": [
+        {
+          "component_residues": {
+            "M1": 0,
+            "M2": 3
+          },
+          "component_square_root_witnesses": {
+            "M1": 1,
+            "M2": 2
+          },
+          "label": "true_true",
+          "product_residue": 48,
+          "product_square_root_witness_residue": 65,
+          "public_square_residue_mod_product": 49,
+          "satisfies_public_predicate": true
+        },
+        {
+          "component_residues": {
+            "M1": 4,
+            "M2": 3
+          },
+          "component_square_root_witnesses": {
+            "M1": 1,
+            "M2": 2
+          },
+          "label": "alternate_left_true_right",
+          "product_residue": 12,
+          "product_square_root_witness_residue": 65,
+          "public_square_residue_mod_product": 49,
+          "satisfies_public_predicate": true
+        },
+        {
+          "component_residues": {
+            "M1": 0,
+            "M2": 0
+          },
+          "component_square_root_witnesses": {
+            "M1": 1,
+            "M2": 2
+          },
+          "label": "true_left_alternate_right",
+          "product_residue": 0,
+          "product_square_root_witness_residue": 65,
+          "public_square_residue_mod_product": 49,
+          "satisfies_public_predicate": true
+        },
+        {
+          "component_residues": {
+            "M1": 4,
+            "M2": 0
+          },
+          "component_square_root_witnesses": {
+            "M1": 1,
+            "M2": 2
+          },
+          "label": "alternate_alternate",
+          "product_residue": 36,
+          "product_square_root_witness_residue": 65,
+          "public_square_residue_mod_product": 49,
+          "satisfies_public_predicate": true
+        }
+      ],
+      "distinct_product_branch_count": 4,
+      "expected_classification": "coprime_crt_sqrt_branch_ambiguity",
+      "fermat_midpoint": {
+        "a": 120,
+        "fermat_midpoint_identity_holds": true,
+        "g": 11
+      },
+      "gcd_N_M": 1,
+      "mismatch_flag": false,
+      "mismatch_flags": {
+        "classification_mismatch": false,
+        "component_moduli_not_coprime": false,
+        "fermat_midpoint_identity_failed": false,
+        "fewer_than_two_distinct_product_residues": false,
+        "fewer_than_two_product_public_predicate_witnesses": false,
+        "missing_component_true_and_alternate_witnesses": false,
+        "product_modulus_not_coprime_to_N": false
+      },
+      "modulus_data": {
+        "M": 72,
+        "M1": 8,
+        "M2": 9,
+        "components_coprime": true,
+        "kind": "coprime_crt_product"
+      },
+      "p": 109,
+      "q": 131,
+      "reason_code": "gcd_one_and_distinct_public_predicate_crt_branches",
+      "sample_id": "toy_109_131_crt_8x9",
+      "satisfying_product_branch_count": 4,
+      "square_root_witness_residue": 11,
+      "true_midpoint_residue": 48
+    },
+    {
+      "N": 14279,
+      "N_mod_M": 79,
+      "classification": "coprime_crt_sqrt_branch_ambiguity",
+      "component_public_predicate_witnesses": {
+        "M1": [
+          {
+            "public_square_residue": 1,
+            "residue": 0,
+            "square_root_witness_count": 4,
+            "square_root_witness_residue": 1
+          },
+          {
+            "public_square_residue": 1,
+            "residue": 4,
+            "square_root_witness_count": 4,
+            "square_root_witness_residue": 1
+          }
+        ],
+        "M2": [
+          {
+            "public_square_residue": 21,
+            "residue": 20,
+            "square_root_witness_count": 2,
+            "square_root_witness_residue": 11
+          },
+          {
+            "public_square_residue": 21,
+            "residue": 0,
+            "square_root_witness_count": 2,
+            "square_root_witness_residue": 11
+          }
+        ]
+      },
+      "crt_branch_witnesses": [
+        {
+          "component_residues": {
+            "M1": 0,
+            "M2": 20
+          },
+          "component_square_root_witnesses": {
+            "M1": 1,
+            "M2": 11
+          },
+          "label": "true_true",
+          "product_residue": 120,
+          "product_square_root_witness_residue": 161,
+          "public_square_residue_mod_product": 121,
+          "satisfies_public_predicate": true
+        },
+        {
+          "component_residues": {
+            "M1": 4,
+            "M2": 20
+          },
+          "component_square_root_witnesses": {
+            "M1": 1,
+            "M2": 11
+          },
+          "label": "alternate_left_true_right",
+          "product_residue": 20,
+          "product_square_root_witness_residue": 161,
+          "public_square_residue_mod_product": 121,
+          "satisfies_public_predicate": true
+        },
+        {
+          "component_residues": {
+            "M1": 0,
+            "M2": 0
+          },
+          "component_square_root_witnesses": {
+            "M1": 1,
+            "M2": 11
+          },
+          "label": "true_left_alternate_right",
+          "product_residue": 0,
+          "product_square_root_witness_residue": 161,
+          "public_square_residue_mod_product": 121,
+          "satisfies_public_predicate": true
+        },
+        {
+          "component_residues": {
+            "M1": 4,
+            "M2": 0
+          },
+          "component_square_root_witnesses": {
+            "M1": 1,
+            "M2": 11
+          },
+          "label": "alternate_alternate",
+          "product_residue": 100,
+          "product_square_root_witness_residue": 161,
+          "public_square_residue_mod_product": 121,
+          "satisfies_public_predicate": true
+        }
+      ],
+      "distinct_product_branch_count": 4,
+      "expected_classification": "coprime_crt_sqrt_branch_ambiguity",
+      "fermat_midpoint": {
+        "a": 120,
+        "fermat_midpoint_identity_holds": true,
+        "g": 11
+      },
+      "gcd_N_M": 1,
+      "mismatch_flag": false,
+      "mismatch_flags": {
+        "classification_mismatch": false,
+        "component_moduli_not_coprime": false,
+        "fermat_midpoint_identity_failed": false,
+        "fewer_than_two_distinct_product_residues": false,
+        "fewer_than_two_product_public_predicate_witnesses": false,
+        "missing_component_true_and_alternate_witnesses": false,
+        "product_modulus_not_coprime_to_N": false
+      },
+      "modulus_data": {
+        "M": 200,
+        "M1": 8,
+        "M2": 25,
+        "components_coprime": true,
+        "kind": "coprime_crt_product"
+      },
+      "p": 109,
+      "q": 131,
+      "reason_code": "gcd_one_and_distinct_public_predicate_crt_branches",
+      "sample_id": "toy_109_131_crt_8x25",
+      "satisfying_product_branch_count": 4,
+      "square_root_witness_residue": 11,
+      "true_midpoint_residue": 120
+    },
+    {
+      "N": 14279,
+      "N_mod_M": 23,
+      "classification": "coprime_crt_sqrt_branch_ambiguity",
+      "component_public_predicate_witnesses": {
+        "M1": [
+          {
+            "public_square_residue": 9,
+            "residue": 8,
+            "square_root_witness_count": 4,
+            "square_root_witness_residue": 3
+          },
+          {
+            "public_square_residue": 9,
+            "residue": 0,
+            "square_root_witness_count": 4,
+            "square_root_witness_residue": 3
+          }
+        ],
+        "M2": [
+          {
+            "public_square_residue": 4,
+            "residue": 3,
+            "square_root_witness_count": 2,
+            "square_root_witness_residue": 2
+          },
+          {
+            "public_square_residue": 4,
+            "residue": 0,
+            "square_root_witness_count": 2,
+            "square_root_witness_residue": 2
+          }
+        ]
+      },
+      "crt_branch_witnesses": [
+        {
+          "component_residues": {
+            "M1": 8,
+            "M2": 3
+          },
+          "component_square_root_witnesses": {
+            "M1": 3,
+            "M2": 2
+          },
+          "label": "true_true",
+          "product_residue": 120,
+          "product_square_root_witness_residue": 83,
+          "public_square_residue_mod_product": 121,
+          "satisfies_public_predicate": true
+        },
+        {
+          "component_residues": {
+            "M1": 0,
+            "M2": 3
+          },
+          "component_square_root_witnesses": {
+            "M1": 3,
+            "M2": 2
+          },
+          "label": "alternate_left_true_right",
+          "product_residue": 48,
+          "product_square_root_witness_residue": 83,
+          "public_square_residue_mod_product": 121,
+          "satisfies_public_predicate": true
+        },
+        {
+          "component_residues": {
+            "M1": 8,
+            "M2": 0
+          },
+          "component_square_root_witnesses": {
+            "M1": 3,
+            "M2": 2
+          },
+          "label": "true_left_alternate_right",
+          "product_residue": 72,
+          "product_square_root_witness_residue": 83,
+          "public_square_residue_mod_product": 121,
+          "satisfies_public_predicate": true
+        },
+        {
+          "component_residues": {
+            "M1": 0,
+            "M2": 0
+          },
+          "component_square_root_witnesses": {
+            "M1": 3,
+            "M2": 2
+          },
+          "label": "alternate_alternate",
+          "product_residue": 0,
+          "product_square_root_witness_residue": 83,
+          "public_square_residue_mod_product": 121,
+          "satisfies_public_predicate": true
+        }
+      ],
+      "distinct_product_branch_count": 4,
+      "expected_classification": "coprime_crt_sqrt_branch_ambiguity",
+      "fermat_midpoint": {
+        "a": 120,
+        "fermat_midpoint_identity_holds": true,
+        "g": 11
+      },
+      "gcd_N_M": 1,
+      "mismatch_flag": false,
+      "mismatch_flags": {
+        "classification_mismatch": false,
+        "component_moduli_not_coprime": false,
+        "fermat_midpoint_identity_failed": false,
+        "fewer_than_two_distinct_product_residues": false,
+        "fewer_than_two_product_public_predicate_witnesses": false,
+        "missing_component_true_and_alternate_witnesses": false,
+        "product_modulus_not_coprime_to_N": false
+      },
+      "modulus_data": {
+        "M": 144,
+        "M1": 16,
+        "M2": 9,
+        "components_coprime": true,
+        "kind": "coprime_crt_product"
+      },
+      "p": 109,
+      "q": 131,
+      "reason_code": "gcd_one_and_distinct_public_predicate_crt_branches",
+      "sample_id": "toy_109_131_crt_16x9",
+      "satisfying_product_branch_count": 4,
+      "square_root_witness_residue": 11,
+      "true_midpoint_residue": 120
+    },
+    {
+      "N": 14279,
+      "N_mod_M": 0,
+      "classification": "nonunit_direct_gcd_baseline",
+      "crt_branch_witnesses": [],
+      "expected_classification": "nonunit_direct_gcd_baseline",
+      "fermat_midpoint": {
+        "a": 120,
+        "fermat_midpoint_identity_holds": true,
+        "g": 11
+      },
+      "fixture_gcd_metadata": "equals_p",
+      "gcd_N_M": 109,
+      "gcd_divides_M": true,
+      "gcd_divides_N": true,
+      "mismatch_flag": false,
+      "mismatch_flags": {
+        "classification_mismatch": false,
+        "fermat_midpoint_identity_failed": false,
+        "gcd_does_not_divide_M": false,
+        "gcd_does_not_divide_N": false,
+        "gcd_not_greater_than_one": false
+      },
+      "modulus_data": {
+        "M": 109,
+        "kind": "nonunit_public_modulus"
+      },
+      "p": 109,
+      "q": 131,
+      "reason_code": "public_gcd_exceeds_one_so_direct_divisibility_baseline",
+      "sample_id": "toy_109_131_nonunit_M109",
+      "square_root_witness_residue": null,
+      "true_midpoint_residue": 11
+    },
+    {
+      "N": 14279,
+      "N_mod_M": 0,
+      "classification": "nonunit_direct_gcd_baseline",
+      "crt_branch_witnesses": [],
+      "expected_classification": "nonunit_direct_gcd_baseline",
+      "fermat_midpoint": {
+        "a": 120,
+        "fermat_midpoint_identity_holds": true,
+        "g": 11
+      },
+      "fixture_gcd_metadata": "equals_q",
+      "gcd_N_M": 131,
+      "gcd_divides_M": true,
+      "gcd_divides_N": true,
+      "mismatch_flag": false,
+      "mismatch_flags": {
+        "classification_mismatch": false,
+        "fermat_midpoint_identity_failed": false,
+        "gcd_does_not_divide_M": false,
+        "gcd_does_not_divide_N": false,
+        "gcd_not_greater_than_one": false
+      },
+      "modulus_data": {
+        "M": 131,
+        "kind": "nonunit_public_modulus"
+      },
+      "p": 109,
+      "q": 131,
+      "reason_code": "public_gcd_exceeds_one_so_direct_divisibility_baseline",
+      "sample_id": "toy_109_131_nonunit_M131",
+      "square_root_witness_residue": null,
+      "true_midpoint_residue": 120
+    },
+    {
+      "N": 14279,
+      "N_mod_M": 545,
+      "classification": "nonunit_direct_gcd_baseline",
+      "crt_branch_witnesses": [],
+      "expected_classification": "nonunit_direct_gcd_baseline",
+      "fermat_midpoint": {
+        "a": 120,
+        "fermat_midpoint_identity_holds": true,
+        "g": 11
+      },
+      "fixture_gcd_metadata": "equals_p",
+      "gcd_N_M": 109,
+      "gcd_divides_M": true,
+      "gcd_divides_N": true,
+      "mismatch_flag": false,
+      "mismatch_flags": {
+        "classification_mismatch": false,
+        "fermat_midpoint_identity_failed": false,
+        "gcd_does_not_divide_M": false,
+        "gcd_does_not_divide_N": false,
+        "gcd_not_greater_than_one": false
+      },
+      "modulus_data": {
+        "M": 763,
+        "kind": "nonunit_public_modulus"
+      },
+      "p": 109,
+      "q": 131,
+      "reason_code": "public_gcd_exceeds_one_so_direct_divisibility_baseline",
+      "sample_id": "toy_109_131_nonunit_M763",
+      "square_root_witness_residue": null,
+      "true_midpoint_residue": 120
+    },
+    {
+      "N": 20413,
+      "N_mod_M": 37,
+      "classification": "coprime_crt_sqrt_branch_ambiguity",
+      "component_public_predicate_witnesses": {
+        "M1": [
+          {
+            "public_square_residue": 4,
+            "residue": 7,
+            "square_root_witness_count": 2,
+            "square_root_witness_residue": 2
+          },
+          {
+            "public_square_residue": 4,
+            "residue": 1,
+            "square_root_witness_count": 2,
+            "square_root_witness_residue": 2
+          }
+        ],
+        "M2": [
+          {
+            "public_square_residue": 0,
+            "residue": 8,
+            "square_root_witness_count": 3,
+            "square_root_witness_residue": 0
+          },
+          {
+            "public_square_residue": 0,
+            "residue": 1,
+            "square_root_witness_count": 3,
+            "square_root_witness_residue": 0
+          }
+        ]
+      },
+      "crt_branch_witnesses": [
+        {
+          "component_residues": {
+            "M1": 7,
+            "M2": 8
+          },
+          "component_square_root_witnesses": {
+            "M1": 2,
+            "M2": 0
+          },
+          "label": "true_true",
+          "product_residue": 71,
+          "product_square_root_witness_residue": 18,
+          "public_square_residue_mod_product": 36,
+          "satisfies_public_predicate": true
+        },
+        {
+          "component_residues": {
+            "M1": 1,
+            "M2": 8
+          },
+          "component_square_root_witnesses": {
+            "M1": 2,
+            "M2": 0
+          },
+          "label": "alternate_left_true_right",
+          "product_residue": 17,
+          "product_square_root_witness_residue": 18,
+          "public_square_residue_mod_product": 36,
+          "satisfies_public_predicate": true
+        },
+        {
+          "component_residues": {
+            "M1": 7,
+            "M2": 1
+          },
+          "component_square_root_witnesses": {
+            "M1": 2,
+            "M2": 0
+          },
+          "label": "true_left_alternate_right",
+          "product_residue": 55,
+          "product_square_root_witness_residue": 18,
+          "public_square_residue_mod_product": 36,
+          "satisfies_public_predicate": true
+        },
+        {
+          "component_residues": {
+            "M1": 1,
+            "M2": 1
+          },
+          "component_square_root_witnesses": {
+            "M1": 2,
+            "M2": 0
+          },
+          "label": "alternate_alternate",
+          "product_residue": 1,
+          "product_square_root_witness_residue": 18,
+          "public_square_residue_mod_product": 36,
+          "satisfies_public_predicate": true
+        }
+      ],
+      "distinct_product_branch_count": 4,
+      "expected_classification": "coprime_crt_sqrt_branch_ambiguity",
+      "fermat_midpoint": {
+        "a": 143,
+        "fermat_midpoint_identity_holds": true,
+        "g": 6
+      },
+      "gcd_N_M": 1,
+      "mismatch_flag": false,
+      "mismatch_flags": {
+        "classification_mismatch": false,
+        "component_moduli_not_coprime": false,
+        "fermat_midpoint_identity_failed": false,
+        "fewer_than_two_distinct_product_residues": false,
+        "fewer_than_two_product_public_predicate_witnesses": false,
+        "missing_component_true_and_alternate_witnesses": false,
+        "product_modulus_not_coprime_to_N": false
+      },
+      "modulus_data": {
+        "M": 72,
+        "M1": 8,
+        "M2": 9,
+        "components_coprime": true,
+        "kind": "coprime_crt_product"
+      },
+      "p": 137,
+      "q": 149,
+      "reason_code": "gcd_one_and_distinct_public_predicate_crt_branches",
+      "sample_id": "toy_137_149_crt_8x9",
+      "satisfying_product_branch_count": 4,
+      "square_root_witness_residue": 6,
+      "true_midpoint_residue": 71
+    },
+    {
+      "N": 20413,
+      "N_mod_M": 13,
+      "classification": "coprime_crt_sqrt_branch_ambiguity",
+      "component_public_predicate_witnesses": {
+        "M1": [
+          {
+            "public_square_residue": 4,
+            "residue": 7,
+            "square_root_witness_count": 2,
+            "square_root_witness_residue": 2
+          },
+          {
+            "public_square_residue": 4,
+            "residue": 1,
+            "square_root_witness_count": 2,
+            "square_root_witness_residue": 2
+          }
+        ],
+        "M2": [
+          {
+            "public_square_residue": 11,
+            "residue": 18,
+            "square_root_witness_count": 2,
+            "square_root_witness_residue": 6
+          },
+          {
+            "public_square_residue": 16,
+            "residue": 2,
+            "square_root_witness_count": 2,
+            "square_root_witness_residue": 4
+          }
+        ]
+      },
+      "crt_branch_witnesses": [
+        {
+          "component_residues": {
+            "M1": 7,
+            "M2": 18
+          },
+          "component_square_root_witnesses": {
+            "M1": 2,
+            "M2": 6
+          },
+          "label": "true_true",
+          "product_residue": 143,
+          "product_square_root_witness_residue": 106,
+          "public_square_residue_mod_product": 36,
+          "satisfies_public_predicate": true
+        },
+        {
+          "component_residues": {
+            "M1": 1,
+            "M2": 18
+          },
+          "component_square_root_witnesses": {
+            "M1": 2,
+            "M2": 6
+          },
+          "label": "alternate_left_true_right",
+          "product_residue": 193,
+          "product_square_root_witness_residue": 106,
+          "public_square_residue_mod_product": 36,
+          "satisfies_public_predicate": true
+        },
+        {
+          "component_residues": {
+            "M1": 7,
+            "M2": 2
+          },
+          "component_square_root_witnesses": {
+            "M1": 2,
+            "M2": 4
+          },
+          "label": "true_left_alternate_right",
+          "product_residue": 127,
+          "product_square_root_witness_residue": 154,
+          "public_square_residue_mod_product": 116,
+          "satisfies_public_predicate": true
+        },
+        {
+          "component_residues": {
+            "M1": 1,
+            "M2": 2
+          },
+          "component_square_root_witnesses": {
+            "M1": 2,
+            "M2": 4
+          },
+          "label": "alternate_alternate",
+          "product_residue": 177,
+          "product_square_root_witness_residue": 154,
+          "public_square_residue_mod_product": 116,
+          "satisfies_public_predicate": true
+        }
+      ],
+      "distinct_product_branch_count": 4,
+      "expected_classification": "coprime_crt_sqrt_branch_ambiguity",
+      "fermat_midpoint": {
+        "a": 143,
+        "fermat_midpoint_identity_holds": true,
+        "g": 6
+      },
+      "gcd_N_M": 1,
+      "mismatch_flag": false,
+      "mismatch_flags": {
+        "classification_mismatch": false,
+        "component_moduli_not_coprime": false,
+        "fermat_midpoint_identity_failed": false,
+        "fewer_than_two_distinct_product_residues": false,
+        "fewer_than_two_product_public_predicate_witnesses": false,
+        "missing_component_true_and_alternate_witnesses": false,
+        "product_modulus_not_coprime_to_N": false
+      },
+      "modulus_data": {
+        "M": 200,
+        "M1": 8,
+        "M2": 25,
+        "components_coprime": true,
+        "kind": "coprime_crt_product"
+      },
+      "p": 137,
+      "q": 149,
+      "reason_code": "gcd_one_and_distinct_public_predicate_crt_branches",
+      "sample_id": "toy_137_149_crt_8x25",
+      "satisfying_product_branch_count": 4,
+      "square_root_witness_residue": 6,
+      "true_midpoint_residue": 143
+    },
+    {
+      "N": 20413,
+      "N_mod_M": 13,
+      "classification": "coprime_crt_sqrt_branch_ambiguity",
+      "component_public_predicate_witnesses": {
+        "M1": [
+          {
+            "public_square_residue": 4,
+            "residue": 15,
+            "square_root_witness_count": 4,
+            "square_root_witness_residue": 2
+          },
+          {
+            "public_square_residue": 4,
+            "residue": 1,
+            "square_root_witness_count": 4,
+            "square_root_witness_residue": 2
+          }
+        ],
+        "M2": [
+          {
+            "public_square_residue": 11,
+            "residue": 18,
+            "square_root_witness_count": 2,
+            "square_root_witness_residue": 6
+          },
+          {
+            "public_square_residue": 16,
+            "residue": 2,
+            "square_root_witness_count": 2,
+            "square_root_witness_residue": 4
+          }
+        ]
+      },
+      "crt_branch_witnesses": [
+        {
+          "component_residues": {
+            "M1": 15,
+            "M2": 18
+          },
+          "component_square_root_witnesses": {
+            "M1": 2,
+            "M2": 6
+          },
+          "label": "true_true",
+          "product_residue": 143,
+          "product_square_root_witness_residue": 306,
+          "public_square_residue_mod_product": 36,
+          "satisfies_public_predicate": true
+        },
+        {
+          "component_residues": {
+            "M1": 1,
+            "M2": 18
+          },
+          "component_square_root_witnesses": {
+            "M1": 2,
+            "M2": 6
+          },
+          "label": "alternate_left_true_right",
+          "product_residue": 193,
+          "product_square_root_witness_residue": 306,
+          "public_square_residue_mod_product": 36,
+          "satisfies_public_predicate": true
+        },
+        {
+          "component_residues": {
+            "M1": 15,
+            "M2": 2
+          },
+          "component_square_root_witnesses": {
+            "M1": 2,
+            "M2": 4
+          },
+          "label": "true_left_alternate_right",
+          "product_residue": 127,
+          "product_square_root_witness_residue": 354,
+          "public_square_residue_mod_product": 116,
+          "satisfies_public_predicate": true
+        },
+        {
+          "component_residues": {
+            "M1": 1,
+            "M2": 2
+          },
+          "component_square_root_witnesses": {
+            "M1": 2,
+            "M2": 4
+          },
+          "label": "alternate_alternate",
+          "product_residue": 177,
+          "product_square_root_witness_residue": 354,
+          "public_square_residue_mod_product": 116,
+          "satisfies_public_predicate": true
+        }
+      ],
+      "distinct_product_branch_count": 4,
+      "expected_classification": "coprime_crt_sqrt_branch_ambiguity",
+      "fermat_midpoint": {
+        "a": 143,
+        "fermat_midpoint_identity_holds": true,
+        "g": 6
+      },
+      "gcd_N_M": 1,
+      "mismatch_flag": false,
+      "mismatch_flags": {
+        "classification_mismatch": false,
+        "component_moduli_not_coprime": false,
+        "fermat_midpoint_identity_failed": false,
+        "fewer_than_two_distinct_product_residues": false,
+        "fewer_than_two_product_public_predicate_witnesses": false,
+        "missing_component_true_and_alternate_witnesses": false,
+        "product_modulus_not_coprime_to_N": false
+      },
+      "modulus_data": {
+        "M": 400,
+        "M1": 16,
+        "M2": 25,
+        "components_coprime": true,
+        "kind": "coprime_crt_product"
+      },
+      "p": 137,
+      "q": 149,
+      "reason_code": "gcd_one_and_distinct_public_predicate_crt_branches",
+      "sample_id": "toy_137_149_crt_16x25",
+      "satisfying_product_branch_count": 4,
+      "square_root_witness_residue": 6,
+      "true_midpoint_residue": 143
+    },
+    {
+      "N": 20413,
+      "N_mod_M": 0,
+      "classification": "nonunit_direct_gcd_baseline",
+      "crt_branch_witnesses": [],
+      "expected_classification": "nonunit_direct_gcd_baseline",
+      "fermat_midpoint": {
+        "a": 143,
+        "fermat_midpoint_identity_holds": true,
+        "g": 6
+      },
+      "fixture_gcd_metadata": "equals_p",
+      "gcd_N_M": 137,
+      "gcd_divides_M": true,
+      "gcd_divides_N": true,
+      "mismatch_flag": false,
+      "mismatch_flags": {
+        "classification_mismatch": false,
+        "fermat_midpoint_identity_failed": false,
+        "gcd_does_not_divide_M": false,
+        "gcd_does_not_divide_N": false,
+        "gcd_not_greater_than_one": false
+      },
+      "modulus_data": {
+        "M": 137,
+        "kind": "nonunit_public_modulus"
+      },
+      "p": 137,
+      "q": 149,
+      "reason_code": "public_gcd_exceeds_one_so_direct_divisibility_baseline",
+      "sample_id": "toy_137_149_nonunit_M137",
+      "square_root_witness_residue": null,
+      "true_midpoint_residue": 6
+    },
+    {
+      "N": 20413,
+      "N_mod_M": 0,
+      "classification": "nonunit_direct_gcd_baseline",
+      "crt_branch_witnesses": [],
+      "expected_classification": "nonunit_direct_gcd_baseline",
+      "fermat_midpoint": {
+        "a": 143,
+        "fermat_midpoint_identity_holds": true,
+        "g": 6
+      },
+      "fixture_gcd_metadata": "equals_q",
+      "gcd_N_M": 149,
+      "gcd_divides_M": true,
+      "gcd_divides_N": true,
+      "mismatch_flag": false,
+      "mismatch_flags": {
+        "classification_mismatch": false,
+        "fermat_midpoint_identity_failed": false,
+        "gcd_does_not_divide_M": false,
+        "gcd_does_not_divide_N": false,
+        "gcd_not_greater_than_one": false
+      },
+      "modulus_data": {
+        "M": 149,
+        "kind": "nonunit_public_modulus"
+      },
+      "p": 137,
+      "q": 149,
+      "reason_code": "public_gcd_exceeds_one_so_direct_divisibility_baseline",
+      "sample_id": "toy_137_149_nonunit_M149",
+      "square_root_witness_residue": null,
+      "true_midpoint_residue": 143
+    },
+    {
+      "N": 20413,
+      "N_mod_M": 274,
+      "classification": "nonunit_direct_gcd_baseline",
+      "crt_branch_witnesses": [],
+      "expected_classification": "nonunit_direct_gcd_baseline",
+      "fermat_midpoint": {
+        "a": 143,
+        "fermat_midpoint_identity_holds": true,
+        "g": 6
+      },
+      "fixture_gcd_metadata": "equals_p",
+      "gcd_N_M": 137,
+      "gcd_divides_M": true,
+      "gcd_divides_N": true,
+      "mismatch_flag": false,
+      "mismatch_flags": {
+        "classification_mismatch": false,
+        "fermat_midpoint_identity_failed": false,
+        "gcd_does_not_divide_M": false,
+        "gcd_does_not_divide_N": false,
+        "gcd_not_greater_than_one": false
+      },
+      "modulus_data": {
+        "M": 411,
+        "kind": "nonunit_public_modulus"
+      },
+      "p": 137,
+      "q": 149,
+      "reason_code": "public_gcd_exceeds_one_so_direct_divisibility_baseline",
+      "sample_id": "toy_137_149_nonunit_M411",
+      "square_root_witness_residue": null,
+      "true_midpoint_residue": 143
+    },
+    {
+      "N": 24613,
+      "N_mod_M": 61,
+      "classification": "coprime_crt_sqrt_branch_ambiguity",
+      "component_public_predicate_witnesses": {
+        "M1": [
+          {
+            "public_square_residue": 4,
+            "residue": 5,
+            "square_root_witness_count": 2,
+            "square_root_witness_residue": 2
+          },
+          {
+            "public_square_residue": 4,
+            "residue": 1,
+            "square_root_witness_count": 2,
+            "square_root_witness_residue": 2
+          }
+        ],
+        "M2": [
+          {
+            "public_square_residue": 0,
+            "residue": 4,
+            "square_root_witness_count": 3,
+            "square_root_witness_residue": 0
+          },
+          {
+            "public_square_residue": 0,
+            "residue": 5,
+            "square_root_witness_count": 3,
+            "square_root_witness_residue": 0
+          }
+        ]
+      },
+      "crt_branch_witnesses": [
+        {
+          "component_residues": {
+            "M1": 5,
+            "M2": 4
+          },
+          "component_square_root_witnesses": {
+            "M1": 2,
+            "M2": 0
+          },
+          "label": "true_true",
+          "product_residue": 13,
+          "product_square_root_witness_residue": 18,
+          "public_square_residue_mod_product": 36,
+          "satisfies_public_predicate": true
+        },
+        {
+          "component_residues": {
+            "M1": 1,
+            "M2": 4
+          },
+          "component_square_root_witnesses": {
+            "M1": 2,
+            "M2": 0
+          },
+          "label": "alternate_left_true_right",
+          "product_residue": 49,
+          "product_square_root_witness_residue": 18,
+          "public_square_residue_mod_product": 36,
+          "satisfies_public_predicate": true
+        },
+        {
+          "component_residues": {
+            "M1": 5,
+            "M2": 5
+          },
+          "component_square_root_witnesses": {
+            "M1": 2,
+            "M2": 0
+          },
+          "label": "true_left_alternate_right",
+          "product_residue": 5,
+          "product_square_root_witness_residue": 18,
+          "public_square_residue_mod_product": 36,
+          "satisfies_public_predicate": true
+        },
+        {
+          "component_residues": {
+            "M1": 1,
+            "M2": 5
+          },
+          "component_square_root_witnesses": {
+            "M1": 2,
+            "M2": 0
+          },
+          "label": "alternate_alternate",
+          "product_residue": 41,
+          "product_square_root_witness_residue": 18,
+          "public_square_residue_mod_product": 36,
+          "satisfies_public_predicate": true
+        }
+      ],
+      "distinct_product_branch_count": 4,
+      "expected_classification": "coprime_crt_sqrt_branch_ambiguity",
+      "fermat_midpoint": {
+        "a": 157,
+        "fermat_midpoint_identity_holds": true,
+        "g": 6
+      },
+      "gcd_N_M": 1,
+      "mismatch_flag": false,
+      "mismatch_flags": {
+        "classification_mismatch": false,
+        "component_moduli_not_coprime": false,
+        "fermat_midpoint_identity_failed": false,
+        "fewer_than_two_distinct_product_residues": false,
+        "fewer_than_two_product_public_predicate_witnesses": false,
+        "missing_component_true_and_alternate_witnesses": false,
+        "product_modulus_not_coprime_to_N": false
+      },
+      "modulus_data": {
+        "M": 72,
+        "M1": 8,
+        "M2": 9,
+        "components_coprime": true,
+        "kind": "coprime_crt_product"
+      },
+      "p": 151,
+      "q": 163,
+      "reason_code": "gcd_one_and_distinct_public_predicate_crt_branches",
+      "sample_id": "toy_151_163_crt_8x9",
+      "satisfying_product_branch_count": 4,
+      "square_root_witness_residue": 6,
+      "true_midpoint_residue": 13
+    },
+    {
+      "N": 24613,
+      "N_mod_M": 13,
+      "classification": "coprime_crt_sqrt_branch_ambiguity",
+      "component_public_predicate_witnesses": {
+        "M1": [
+          {
+            "public_square_residue": 4,
+            "residue": 5,
+            "square_root_witness_count": 2,
+            "square_root_witness_residue": 2
+          },
+          {
+            "public_square_residue": 4,
+            "residue": 1,
+            "square_root_witness_count": 2,
+            "square_root_witness_residue": 2
+          }
+        ],
+        "M2": [
+          {
+            "public_square_residue": 11,
+            "residue": 7,
+            "square_root_witness_count": 2,
+            "square_root_witness_residue": 6
+          },
+          {
+            "public_square_residue": 16,
+            "residue": 2,
+            "square_root_witness_count": 2,
+            "square_root_witness_residue": 4
+          }
+        ]
+      },
+      "crt_branch_witnesses": [
+        {
+          "component_residues": {
+            "M1": 5,
+            "M2": 7
+          },
+          "component_square_root_witnesses": {
+            "M1": 2,
+            "M2": 6
+          },
+          "label": "true_true",
+          "product_residue": 157,
+          "product_square_root_witness_residue": 106,
+          "public_square_residue_mod_product": 36,
+          "satisfies_public_predicate": true
+        },
+        {
+          "component_residues": {
+            "M1": 1,
+            "M2": 7
+          },
+          "component_square_root_witnesses": {
+            "M1": 2,
+            "M2": 6
+          },
+          "label": "alternate_left_true_right",
+          "product_residue": 57,
+          "product_square_root_witness_residue": 106,
+          "public_square_residue_mod_product": 36,
+          "satisfies_public_predicate": true
+        },
+        {
+          "component_residues": {
+            "M1": 5,
+            "M2": 2
+          },
+          "component_square_root_witnesses": {
+            "M1": 2,
+            "M2": 4
+          },
+          "label": "true_left_alternate_right",
+          "product_residue": 77,
+          "product_square_root_witness_residue": 154,
+          "public_square_residue_mod_product": 116,
+          "satisfies_public_predicate": true
+        },
+        {
+          "component_residues": {
+            "M1": 1,
+            "M2": 2
+          },
+          "component_square_root_witnesses": {
+            "M1": 2,
+            "M2": 4
+          },
+          "label": "alternate_alternate",
+          "product_residue": 177,
+          "product_square_root_witness_residue": 154,
+          "public_square_residue_mod_product": 116,
+          "satisfies_public_predicate": true
+        }
+      ],
+      "distinct_product_branch_count": 4,
+      "expected_classification": "coprime_crt_sqrt_branch_ambiguity",
+      "fermat_midpoint": {
+        "a": 157,
+        "fermat_midpoint_identity_holds": true,
+        "g": 6
+      },
+      "gcd_N_M": 1,
+      "mismatch_flag": false,
+      "mismatch_flags": {
+        "classification_mismatch": false,
+        "component_moduli_not_coprime": false,
+        "fermat_midpoint_identity_failed": false,
+        "fewer_than_two_distinct_product_residues": false,
+        "fewer_than_two_product_public_predicate_witnesses": false,
+        "missing_component_true_and_alternate_witnesses": false,
+        "product_modulus_not_coprime_to_N": false
+      },
+      "modulus_data": {
+        "M": 200,
+        "M1": 8,
+        "M2": 25,
+        "components_coprime": true,
+        "kind": "coprime_crt_product"
+      },
+      "p": 151,
+      "q": 163,
+      "reason_code": "gcd_one_and_distinct_public_predicate_crt_branches",
+      "sample_id": "toy_151_163_crt_8x25",
+      "satisfying_product_branch_count": 4,
+      "square_root_witness_residue": 6,
+      "true_midpoint_residue": 157
+    },
+    {
+      "N": 24613,
+      "N_mod_M": 133,
+      "classification": "coprime_crt_sqrt_branch_ambiguity",
+      "component_public_predicate_witnesses": {
+        "M1": [
+          {
+            "public_square_residue": 4,
+            "residue": 13,
+            "square_root_witness_count": 4,
+            "square_root_witness_residue": 2
+          },
+          {
+            "public_square_residue": 4,
+            "residue": 3,
+            "square_root_witness_count": 4,
+            "square_root_witness_residue": 2
+          }
+        ],
+        "M2": [
+          {
+            "public_square_residue": 0,
+            "residue": 4,
+            "square_root_witness_count": 3,
+            "square_root_witness_residue": 0
+          },
+          {
+            "public_square_residue": 0,
+            "residue": 5,
+            "square_root_witness_count": 3,
+            "square_root_witness_residue": 0
+          }
+        ]
+      },
+      "crt_branch_witnesses": [
+        {
+          "component_residues": {
+            "M1": 13,
+            "M2": 4
+          },
+          "component_square_root_witnesses": {
+            "M1": 2,
+            "M2": 0
+          },
+          "label": "true_true",
+          "product_residue": 13,
+          "product_square_root_witness_residue": 18,
+          "public_square_residue_mod_product": 36,
+          "satisfies_public_predicate": true
+        },
+        {
+          "component_residues": {
+            "M1": 3,
+            "M2": 4
+          },
+          "component_square_root_witnesses": {
+            "M1": 2,
+            "M2": 0
+          },
+          "label": "alternate_left_true_right",
+          "product_residue": 67,
+          "product_square_root_witness_residue": 18,
+          "public_square_residue_mod_product": 36,
+          "satisfies_public_predicate": true
+        },
+        {
+          "component_residues": {
+            "M1": 13,
+            "M2": 5
+          },
+          "component_square_root_witnesses": {
+            "M1": 2,
+            "M2": 0
+          },
+          "label": "true_left_alternate_right",
+          "product_residue": 77,
+          "product_square_root_witness_residue": 18,
+          "public_square_residue_mod_product": 36,
+          "satisfies_public_predicate": true
+        },
+        {
+          "component_residues": {
+            "M1": 3,
+            "M2": 5
+          },
+          "component_square_root_witnesses": {
+            "M1": 2,
+            "M2": 0
+          },
+          "label": "alternate_alternate",
+          "product_residue": 131,
+          "product_square_root_witness_residue": 18,
+          "public_square_residue_mod_product": 36,
+          "satisfies_public_predicate": true
+        }
+      ],
+      "distinct_product_branch_count": 4,
+      "expected_classification": "coprime_crt_sqrt_branch_ambiguity",
+      "fermat_midpoint": {
+        "a": 157,
+        "fermat_midpoint_identity_holds": true,
+        "g": 6
+      },
+      "gcd_N_M": 1,
+      "mismatch_flag": false,
+      "mismatch_flags": {
+        "classification_mismatch": false,
+        "component_moduli_not_coprime": false,
+        "fermat_midpoint_identity_failed": false,
+        "fewer_than_two_distinct_product_residues": false,
+        "fewer_than_two_product_public_predicate_witnesses": false,
+        "missing_component_true_and_alternate_witnesses": false,
+        "product_modulus_not_coprime_to_N": false
+      },
+      "modulus_data": {
+        "M": 144,
+        "M1": 16,
+        "M2": 9,
+        "components_coprime": true,
+        "kind": "coprime_crt_product"
+      },
+      "p": 151,
+      "q": 163,
+      "reason_code": "gcd_one_and_distinct_public_predicate_crt_branches",
+      "sample_id": "toy_151_163_crt_16x9",
+      "satisfying_product_branch_count": 4,
+      "square_root_witness_residue": 6,
+      "true_midpoint_residue": 13
+    },
+    {
+      "N": 24613,
+      "N_mod_M": 0,
+      "classification": "nonunit_direct_gcd_baseline",
+      "crt_branch_witnesses": [],
+      "expected_classification": "nonunit_direct_gcd_baseline",
+      "fermat_midpoint": {
+        "a": 157,
+        "fermat_midpoint_identity_holds": true,
+        "g": 6
+      },
+      "fixture_gcd_metadata": "equals_p",
+      "gcd_N_M": 151,
+      "gcd_divides_M": true,
+      "gcd_divides_N": true,
+      "mismatch_flag": false,
+      "mismatch_flags": {
+        "classification_mismatch": false,
+        "fermat_midpoint_identity_failed": false,
+        "gcd_does_not_divide_M": false,
+        "gcd_does_not_divide_N": false,
+        "gcd_not_greater_than_one": false
+      },
+      "modulus_data": {
+        "M": 151,
+        "kind": "nonunit_public_modulus"
+      },
+      "p": 151,
+      "q": 163,
+      "reason_code": "public_gcd_exceeds_one_so_direct_divisibility_baseline",
+      "sample_id": "toy_151_163_nonunit_M151",
+      "square_root_witness_residue": null,
+      "true_midpoint_residue": 6
+    },
+    {
+      "N": 24613,
+      "N_mod_M": 0,
+      "classification": "nonunit_direct_gcd_baseline",
+      "crt_branch_witnesses": [],
+      "expected_classification": "nonunit_direct_gcd_baseline",
+      "fermat_midpoint": {
+        "a": 157,
+        "fermat_midpoint_identity_holds": true,
+        "g": 6
+      },
+      "fixture_gcd_metadata": "equals_q",
+      "gcd_N_M": 163,
+      "gcd_divides_M": true,
+      "gcd_divides_N": true,
+      "mismatch_flag": false,
+      "mismatch_flags": {
+        "classification_mismatch": false,
+        "fermat_midpoint_identity_failed": false,
+        "gcd_does_not_divide_M": false,
+        "gcd_does_not_divide_N": false,
+        "gcd_not_greater_than_one": false
+      },
+      "modulus_data": {
+        "M": 163,
+        "kind": "nonunit_public_modulus"
+      },
+      "p": 151,
+      "q": 163,
+      "reason_code": "public_gcd_exceeds_one_so_direct_divisibility_baseline",
+      "sample_id": "toy_151_163_nonunit_M163",
+      "square_root_witness_residue": null,
+      "true_midpoint_residue": 157
+    },
+    {
+      "N": 27161,
+      "N_mod_M": 17,
+      "classification": "coprime_crt_sqrt_branch_ambiguity",
+      "component_public_predicate_witnesses": {
+        "M1": [
+          {
+            "public_square_residue": 0,
+            "residue": 5,
+            "square_root_witness_count": 2,
+            "square_root_witness_residue": 0
+          },
+          {
+            "public_square_residue": 0,
+            "residue": 1,
+            "square_root_witness_count": 2,
+            "square_root_witness_residue": 0
+          }
+        ],
+        "M2": [
+          {
+            "public_square_residue": 1,
+            "residue": 3,
+            "square_root_witness_count": 2,
+            "square_root_witness_residue": 1
+          },
+          {
+            "public_square_residue": 1,
+            "residue": 0,
+            "square_root_witness_count": 2,
+            "square_root_witness_residue": 1
+          }
+        ]
+      },
+      "crt_branch_witnesses": [
+        {
+          "component_residues": {
+            "M1": 5,
+            "M2": 3
+          },
+          "component_square_root_witnesses": {
+            "M1": 0,
+            "M2": 1
+          },
+          "label": "true_true",
+          "product_residue": 21,
+          "product_square_root_witness_residue": 64,
+          "public_square_residue_mod_product": 64,
+          "satisfies_public_predicate": true
+        },
+        {
+          "component_residues": {
+            "M1": 1,
+            "M2": 3
+          },
+          "component_square_root_witnesses": {
+            "M1": 0,
+            "M2": 1
+          },
+          "label": "alternate_left_true_right",
+          "product_residue": 57,
+          "product_square_root_witness_residue": 64,
+          "public_square_residue_mod_product": 64,
+          "satisfies_public_predicate": true
+        },
+        {
+          "component_residues": {
+            "M1": 5,
+            "M2": 0
+          },
+          "component_square_root_witnesses": {
+            "M1": 0,
+            "M2": 1
+          },
+          "label": "true_left_alternate_right",
+          "product_residue": 45,
+          "product_square_root_witness_residue": 64,
+          "public_square_residue_mod_product": 64,
+          "satisfies_public_predicate": true
+        },
+        {
+          "component_residues": {
+            "M1": 1,
+            "M2": 0
+          },
+          "component_square_root_witnesses": {
+            "M1": 0,
+            "M2": 1
+          },
+          "label": "alternate_alternate",
+          "product_residue": 9,
+          "product_square_root_witness_residue": 64,
+          "public_square_residue_mod_product": 64,
+          "satisfies_public_predicate": true
+        }
+      ],
+      "distinct_product_branch_count": 4,
+      "expected_classification": "coprime_crt_sqrt_branch_ambiguity",
+      "fermat_midpoint": {
+        "a": 165,
+        "fermat_midpoint_identity_holds": true,
+        "g": 8
+      },
+      "gcd_N_M": 1,
+      "mismatch_flag": false,
+      "mismatch_flags": {
+        "classification_mismatch": false,
+        "component_moduli_not_coprime": false,
+        "fermat_midpoint_identity_failed": false,
+        "fewer_than_two_distinct_product_residues": false,
+        "fewer_than_two_product_public_predicate_witnesses": false,
+        "missing_component_true_and_alternate_witnesses": false,
+        "product_modulus_not_coprime_to_N": false
+      },
+      "modulus_data": {
+        "M": 72,
+        "M1": 8,
+        "M2": 9,
+        "components_coprime": true,
+        "kind": "coprime_crt_product"
+      },
+      "p": 157,
+      "q": 173,
+      "reason_code": "gcd_one_and_distinct_public_predicate_crt_branches",
+      "sample_id": "toy_157_173_crt_8x9",
+      "satisfying_product_branch_count": 4,
+      "square_root_witness_residue": 8,
+      "true_midpoint_residue": 21
+    },
+    {
+      "N": 27161,
+      "N_mod_M": 161,
+      "classification": "coprime_crt_sqrt_branch_ambiguity",
+      "component_public_predicate_witnesses": {
+        "M1": [
+          {
+            "public_square_residue": 0,
+            "residue": 5,
+            "square_root_witness_count": 2,
+            "square_root_witness_residue": 0
+          },
+          {
+            "public_square_residue": 0,
+            "residue": 1,
+            "square_root_witness_count": 2,
+            "square_root_witness_residue": 0
+          }
+        ],
+        "M2": [
+          {
+            "public_square_residue": 14,
+            "residue": 15,
+            "square_root_witness_count": 2,
+            "square_root_witness_residue": 8
+          },
+          {
+            "public_square_residue": 14,
+            "residue": 0,
+            "square_root_witness_count": 2,
+            "square_root_witness_residue": 8
+          }
+        ]
+      },
+      "crt_branch_witnesses": [
+        {
+          "component_residues": {
+            "M1": 5,
+            "M2": 15
+          },
+          "component_square_root_witnesses": {
+            "M1": 0,
+            "M2": 8
+          },
+          "label": "true_true",
+          "product_residue": 165,
+          "product_square_root_witness_residue": 8,
+          "public_square_residue_mod_product": 64,
+          "satisfies_public_predicate": true
+        },
+        {
+          "component_residues": {
+            "M1": 1,
+            "M2": 15
+          },
+          "component_square_root_witnesses": {
+            "M1": 0,
+            "M2": 8
+          },
+          "label": "alternate_left_true_right",
+          "product_residue": 65,
+          "product_square_root_witness_residue": 8,
+          "public_square_residue_mod_product": 64,
+          "satisfies_public_predicate": true
+        },
+        {
+          "component_residues": {
+            "M1": 5,
+            "M2": 0
+          },
+          "component_square_root_witnesses": {
+            "M1": 0,
+            "M2": 8
+          },
+          "label": "true_left_alternate_right",
+          "product_residue": 125,
+          "product_square_root_witness_residue": 8,
+          "public_square_residue_mod_product": 64,
+          "satisfies_public_predicate": true
+        },
+        {
+          "component_residues": {
+            "M1": 1,
+            "M2": 0
+          },
+          "component_square_root_witnesses": {
+            "M1": 0,
+            "M2": 8
+          },
+          "label": "alternate_alternate",
+          "product_residue": 25,
+          "product_square_root_witness_residue": 8,
+          "public_square_residue_mod_product": 64,
+          "satisfies_public_predicate": true
+        }
+      ],
+      "distinct_product_branch_count": 4,
+      "expected_classification": "coprime_crt_sqrt_branch_ambiguity",
+      "fermat_midpoint": {
+        "a": 165,
+        "fermat_midpoint_identity_holds": true,
+        "g": 8
+      },
+      "gcd_N_M": 1,
+      "mismatch_flag": false,
+      "mismatch_flags": {
+        "classification_mismatch": false,
+        "component_moduli_not_coprime": false,
+        "fermat_midpoint_identity_failed": false,
+        "fewer_than_two_distinct_product_residues": false,
+        "fewer_than_two_product_public_predicate_witnesses": false,
+        "missing_component_true_and_alternate_witnesses": false,
+        "product_modulus_not_coprime_to_N": false
+      },
+      "modulus_data": {
+        "M": 200,
+        "M1": 8,
+        "M2": 25,
+        "components_coprime": true,
+        "kind": "coprime_crt_product"
+      },
+      "p": 157,
+      "q": 173,
+      "reason_code": "gcd_one_and_distinct_public_predicate_crt_branches",
+      "sample_id": "toy_157_173_crt_8x25",
+      "satisfying_product_branch_count": 4,
+      "square_root_witness_residue": 8,
+      "true_midpoint_residue": 165
+    },
+    {
+      "N": 27161,
+      "N_mod_M": 361,
+      "classification": "coprime_crt_sqrt_branch_ambiguity",
+      "component_public_predicate_witnesses": {
+        "M1": [
+          {
+            "public_square_residue": 0,
+            "residue": 5,
+            "square_root_witness_count": 4,
+            "square_root_witness_residue": 0
+          },
+          {
+            "public_square_residue": 0,
+            "residue": 3,
+            "square_root_witness_count": 4,
+            "square_root_witness_residue": 0
+          }
+        ],
+        "M2": [
+          {
+            "public_square_residue": 14,
+            "residue": 15,
+            "square_root_witness_count": 2,
+            "square_root_witness_residue": 8
+          },
+          {
+            "public_square_residue": 14,
+            "residue": 0,
+            "square_root_witness_count": 2,
+            "square_root_witness_residue": 8
+          }
+        ]
+      },
+      "crt_branch_witnesses": [
+        {
+          "component_residues": {
+            "M1": 5,
+            "M2": 15
+          },
+          "component_square_root_witnesses": {
+            "M1": 0,
+            "M2": 8
+          },
+          "label": "true_true",
+          "product_residue": 165,
+          "product_square_root_witness_residue": 208,
+          "public_square_residue_mod_product": 64,
+          "satisfies_public_predicate": true
+        },
+        {
+          "component_residues": {
+            "M1": 3,
+            "M2": 15
+          },
+          "component_square_root_witnesses": {
+            "M1": 0,
+            "M2": 8
+          },
+          "label": "alternate_left_true_right",
+          "product_residue": 115,
+          "product_square_root_witness_residue": 208,
+          "public_square_residue_mod_product": 64,
+          "satisfies_public_predicate": true
+        },
+        {
+          "component_residues": {
+            "M1": 5,
+            "M2": 0
+          },
+          "component_square_root_witnesses": {
+            "M1": 0,
+            "M2": 8
+          },
+          "label": "true_left_alternate_right",
+          "product_residue": 325,
+          "product_square_root_witness_residue": 208,
+          "public_square_residue_mod_product": 64,
+          "satisfies_public_predicate": true
+        },
+        {
+          "component_residues": {
+            "M1": 3,
+            "M2": 0
+          },
+          "component_square_root_witnesses": {
+            "M1": 0,
+            "M2": 8
+          },
+          "label": "alternate_alternate",
+          "product_residue": 275,
+          "product_square_root_witness_residue": 208,
+          "public_square_residue_mod_product": 64,
+          "satisfies_public_predicate": true
+        }
+      ],
+      "distinct_product_branch_count": 4,
+      "expected_classification": "coprime_crt_sqrt_branch_ambiguity",
+      "fermat_midpoint": {
+        "a": 165,
+        "fermat_midpoint_identity_holds": true,
+        "g": 8
+      },
+      "gcd_N_M": 1,
+      "mismatch_flag": false,
+      "mismatch_flags": {
+        "classification_mismatch": false,
+        "component_moduli_not_coprime": false,
+        "fermat_midpoint_identity_failed": false,
+        "fewer_than_two_distinct_product_residues": false,
+        "fewer_than_two_product_public_predicate_witnesses": false,
+        "missing_component_true_and_alternate_witnesses": false,
+        "product_modulus_not_coprime_to_N": false
+      },
+      "modulus_data": {
+        "M": 400,
+        "M1": 16,
+        "M2": 25,
+        "components_coprime": true,
+        "kind": "coprime_crt_product"
+      },
+      "p": 157,
+      "q": 173,
+      "reason_code": "gcd_one_and_distinct_public_predicate_crt_branches",
+      "sample_id": "toy_157_173_crt_16x25",
+      "satisfying_product_branch_count": 4,
+      "square_root_witness_residue": 8,
+      "true_midpoint_residue": 165
+    },
+    {
+      "N": 27161,
+      "N_mod_M": 0,
+      "classification": "nonunit_direct_gcd_baseline",
+      "crt_branch_witnesses": [],
+      "expected_classification": "nonunit_direct_gcd_baseline",
+      "fermat_midpoint": {
+        "a": 165,
+        "fermat_midpoint_identity_holds": true,
+        "g": 8
+      },
+      "fixture_gcd_metadata": "equals_p",
+      "gcd_N_M": 157,
+      "gcd_divides_M": true,
+      "gcd_divides_N": true,
+      "mismatch_flag": false,
+      "mismatch_flags": {
+        "classification_mismatch": false,
+        "fermat_midpoint_identity_failed": false,
+        "gcd_does_not_divide_M": false,
+        "gcd_does_not_divide_N": false,
+        "gcd_not_greater_than_one": false
+      },
+      "modulus_data": {
+        "M": 157,
+        "kind": "nonunit_public_modulus"
+      },
+      "p": 157,
+      "q": 173,
+      "reason_code": "public_gcd_exceeds_one_so_direct_divisibility_baseline",
+      "sample_id": "toy_157_173_nonunit_M157",
+      "square_root_witness_residue": null,
+      "true_midpoint_residue": 8
+    },
+    {
+      "N": 27161,
+      "N_mod_M": 0,
+      "classification": "nonunit_direct_gcd_baseline",
+      "crt_branch_witnesses": [],
+      "expected_classification": "nonunit_direct_gcd_baseline",
+      "fermat_midpoint": {
+        "a": 165,
+        "fermat_midpoint_identity_holds": true,
+        "g": 8
+      },
+      "fixture_gcd_metadata": "equals_q",
+      "gcd_N_M": 173,
+      "gcd_divides_M": true,
+      "gcd_divides_N": true,
+      "mismatch_flag": false,
+      "mismatch_flags": {
+        "classification_mismatch": false,
+        "fermat_midpoint_identity_failed": false,
+        "gcd_does_not_divide_M": false,
+        "gcd_does_not_divide_N": false,
+        "gcd_not_greater_than_one": false
+      },
+      "modulus_data": {
+        "M": 173,
+        "kind": "nonunit_public_modulus"
+      },
+      "p": 157,
+      "q": 173,
+      "reason_code": "public_gcd_exceeds_one_so_direct_divisibility_baseline",
+      "sample_id": "toy_157_173_nonunit_M173",
+      "square_root_witness_residue": null,
+      "true_midpoint_residue": 165
+    },
+    {
+      "N": 30227,
+      "N_mod_M": 59,
+      "classification": "coprime_crt_sqrt_branch_ambiguity",
+      "component_public_predicate_witnesses": {
+        "M1": [
+          {
+            "public_square_residue": 1,
+            "residue": 6,
+            "square_root_witness_count": 4,
+            "square_root_witness_residue": 1
+          },
+          {
+            "public_square_residue": 1,
+            "residue": 2,
+            "square_root_witness_count": 4,
+            "square_root_witness_residue": 1
+          }
+        ],
+        "M2": [
+          {
+            "public_square_residue": 4,
+            "residue": 3,
+            "square_root_witness_count": 2,
+            "square_root_witness_residue": 2
+          },
+          {
+            "public_square_residue": 4,
+            "residue": 0,
+            "square_root_witness_count": 2,
+            "square_root_witness_residue": 2
+          }
+        ]
+      },
+      "crt_branch_witnesses": [
+        {
+          "component_residues": {
+            "M1": 6,
+            "M2": 3
+          },
+          "component_square_root_witnesses": {
+            "M1": 1,
+            "M2": 2
+          },
+          "label": "true_true",
+          "product_residue": 30,
+          "product_square_root_witness_residue": 65,
+          "public_square_residue_mod_product": 49,
+          "satisfies_public_predicate": true
+        },
+        {
+          "component_residues": {
+            "M1": 2,
+            "M2": 3
+          },
+          "component_square_root_witnesses": {
+            "M1": 1,
+            "M2": 2
+          },
+          "label": "alternate_left_true_right",
+          "product_residue": 66,
+          "product_square_root_witness_residue": 65,
+          "public_square_residue_mod_product": 49,
+          "satisfies_public_predicate": true
+        },
+        {
+          "component_residues": {
+            "M1": 6,
+            "M2": 0
+          },
+          "component_square_root_witnesses": {
+            "M1": 1,
+            "M2": 2
+          },
+          "label": "true_left_alternate_right",
+          "product_residue": 54,
+          "product_square_root_witness_residue": 65,
+          "public_square_residue_mod_product": 49,
+          "satisfies_public_predicate": true
+        },
+        {
+          "component_residues": {
+            "M1": 2,
+            "M2": 0
+          },
+          "component_square_root_witnesses": {
+            "M1": 1,
+            "M2": 2
+          },
+          "label": "alternate_alternate",
+          "product_residue": 18,
+          "product_square_root_witness_residue": 65,
+          "public_square_residue_mod_product": 49,
+          "satisfies_public_predicate": true
+        }
+      ],
+      "distinct_product_branch_count": 4,
+      "expected_classification": "coprime_crt_sqrt_branch_ambiguity",
+      "fermat_midpoint": {
+        "a": 174,
+        "fermat_midpoint_identity_holds": true,
+        "g": 7
+      },
+      "gcd_N_M": 1,
+      "mismatch_flag": false,
+      "mismatch_flags": {
+        "classification_mismatch": false,
+        "component_moduli_not_coprime": false,
+        "fermat_midpoint_identity_failed": false,
+        "fewer_than_two_distinct_product_residues": false,
+        "fewer_than_two_product_public_predicate_witnesses": false,
+        "missing_component_true_and_alternate_witnesses": false,
+        "product_modulus_not_coprime_to_N": false
+      },
+      "modulus_data": {
+        "M": 72,
+        "M1": 8,
+        "M2": 9,
+        "components_coprime": true,
+        "kind": "coprime_crt_product"
+      },
+      "p": 167,
+      "q": 181,
+      "reason_code": "gcd_one_and_distinct_public_predicate_crt_branches",
+      "sample_id": "toy_167_181_crt_8x9",
+      "satisfying_product_branch_count": 4,
+      "square_root_witness_residue": 7,
+      "true_midpoint_residue": 30
+    },
+    {
+      "N": 30227,
+      "N_mod_M": 27,
+      "classification": "coprime_crt_sqrt_branch_ambiguity",
+      "component_public_predicate_witnesses": {
+        "M1": [
+          {
+            "public_square_residue": 1,
+            "residue": 6,
+            "square_root_witness_count": 4,
+            "square_root_witness_residue": 1
+          },
+          {
+            "public_square_residue": 1,
+            "residue": 2,
+            "square_root_witness_count": 4,
+            "square_root_witness_residue": 1
+          }
+        ],
+        "M2": [
+          {
+            "public_square_residue": 24,
+            "residue": 24,
+            "square_root_witness_count": 2,
+            "square_root_witness_residue": 7
+          },
+          {
+            "public_square_residue": 24,
+            "residue": 1,
+            "square_root_witness_count": 2,
+            "square_root_witness_residue": 7
+          }
+        ]
+      },
+      "crt_branch_witnesses": [
+        {
+          "component_residues": {
+            "M1": 6,
+            "M2": 24
+          },
+          "component_square_root_witnesses": {
+            "M1": 1,
+            "M2": 7
+          },
+          "label": "true_true",
+          "product_residue": 174,
+          "product_square_root_witness_residue": 57,
+          "public_square_residue_mod_product": 49,
+          "satisfies_public_predicate": true
+        },
+        {
+          "component_residues": {
+            "M1": 2,
+            "M2": 24
+          },
+          "component_square_root_witnesses": {
+            "M1": 1,
+            "M2": 7
+          },
+          "label": "alternate_left_true_right",
+          "product_residue": 74,
+          "product_square_root_witness_residue": 57,
+          "public_square_residue_mod_product": 49,
+          "satisfies_public_predicate": true
+        },
+        {
+          "component_residues": {
+            "M1": 6,
+            "M2": 1
+          },
+          "component_square_root_witnesses": {
+            "M1": 1,
+            "M2": 7
+          },
+          "label": "true_left_alternate_right",
+          "product_residue": 126,
+          "product_square_root_witness_residue": 57,
+          "public_square_residue_mod_product": 49,
+          "satisfies_public_predicate": true
+        },
+        {
+          "component_residues": {
+            "M1": 2,
+            "M2": 1
+          },
+          "component_square_root_witnesses": {
+            "M1": 1,
+            "M2": 7
+          },
+          "label": "alternate_alternate",
+          "product_residue": 26,
+          "product_square_root_witness_residue": 57,
+          "public_square_residue_mod_product": 49,
+          "satisfies_public_predicate": true
+        }
+      ],
+      "distinct_product_branch_count": 4,
+      "expected_classification": "coprime_crt_sqrt_branch_ambiguity",
+      "fermat_midpoint": {
+        "a": 174,
+        "fermat_midpoint_identity_holds": true,
+        "g": 7
+      },
+      "gcd_N_M": 1,
+      "mismatch_flag": false,
+      "mismatch_flags": {
+        "classification_mismatch": false,
+        "component_moduli_not_coprime": false,
+        "fermat_midpoint_identity_failed": false,
+        "fewer_than_two_distinct_product_residues": false,
+        "fewer_than_two_product_public_predicate_witnesses": false,
+        "missing_component_true_and_alternate_witnesses": false,
+        "product_modulus_not_coprime_to_N": false
+      },
+      "modulus_data": {
+        "M": 200,
+        "M1": 8,
+        "M2": 25,
+        "components_coprime": true,
+        "kind": "coprime_crt_product"
+      },
+      "p": 167,
+      "q": 181,
+      "reason_code": "gcd_one_and_distinct_public_predicate_crt_branches",
+      "sample_id": "toy_167_181_crt_8x25",
+      "satisfying_product_branch_count": 4,
+      "square_root_witness_residue": 7,
+      "true_midpoint_residue": 174
+    },
+    {
+      "N": 30227,
+      "N_mod_M": 131,
+      "classification": "coprime_crt_sqrt_branch_ambiguity",
+      "component_public_predicate_witnesses": {
+        "M1": [
+          {
+            "public_square_residue": 1,
+            "residue": 14,
+            "square_root_witness_count": 4,
+            "square_root_witness_residue": 1
+          },
+          {
+            "public_square_residue": 1,
+            "residue": 2,
+            "square_root_witness_count": 4,
+            "square_root_witness_residue": 1
+          }
+        ],
+        "M2": [
+          {
+            "public_square_residue": 4,
+            "residue": 3,
+            "square_root_witness_count": 2,
+            "square_root_witness_residue": 2
+          },
+          {
+            "public_square_residue": 4,
+            "residue": 0,
+            "square_root_witness_count": 2,
+            "square_root_witness_residue": 2
+          }
+        ]
+      },
+      "crt_branch_witnesses": [
+        {
+          "component_residues": {
+            "M1": 14,
+            "M2": 3
+          },
+          "component_square_root_witnesses": {
+            "M1": 1,
+            "M2": 2
+          },
+          "label": "true_true",
+          "product_residue": 30,
+          "product_square_root_witness_residue": 65,
+          "public_square_residue_mod_product": 49,
+          "satisfies_public_predicate": true
+        },
+        {
+          "component_residues": {
+            "M1": 2,
+            "M2": 3
+          },
+          "component_square_root_witnesses": {
+            "M1": 1,
+            "M2": 2
+          },
+          "label": "alternate_left_true_right",
+          "product_residue": 66,
+          "product_square_root_witness_residue": 65,
+          "public_square_residue_mod_product": 49,
+          "satisfies_public_predicate": true
+        },
+        {
+          "component_residues": {
+            "M1": 14,
+            "M2": 0
+          },
+          "component_square_root_witnesses": {
+            "M1": 1,
+            "M2": 2
+          },
+          "label": "true_left_alternate_right",
+          "product_residue": 126,
+          "product_square_root_witness_residue": 65,
+          "public_square_residue_mod_product": 49,
+          "satisfies_public_predicate": true
+        },
+        {
+          "component_residues": {
+            "M1": 2,
+            "M2": 0
+          },
+          "component_square_root_witnesses": {
+            "M1": 1,
+            "M2": 2
+          },
+          "label": "alternate_alternate",
+          "product_residue": 18,
+          "product_square_root_witness_residue": 65,
+          "public_square_residue_mod_product": 49,
+          "satisfies_public_predicate": true
+        }
+      ],
+      "distinct_product_branch_count": 4,
+      "expected_classification": "coprime_crt_sqrt_branch_ambiguity",
+      "fermat_midpoint": {
+        "a": 174,
+        "fermat_midpoint_identity_holds": true,
+        "g": 7
+      },
+      "gcd_N_M": 1,
+      "mismatch_flag": false,
+      "mismatch_flags": {
+        "classification_mismatch": false,
+        "component_moduli_not_coprime": false,
+        "fermat_midpoint_identity_failed": false,
+        "fewer_than_two_distinct_product_residues": false,
+        "fewer_than_two_product_public_predicate_witnesses": false,
+        "missing_component_true_and_alternate_witnesses": false,
+        "product_modulus_not_coprime_to_N": false
+      },
+      "modulus_data": {
+        "M": 144,
+        "M1": 16,
+        "M2": 9,
+        "components_coprime": true,
+        "kind": "coprime_crt_product"
+      },
+      "p": 167,
+      "q": 181,
+      "reason_code": "gcd_one_and_distinct_public_predicate_crt_branches",
+      "sample_id": "toy_167_181_crt_16x9",
+      "satisfying_product_branch_count": 4,
+      "square_root_witness_residue": 7,
+      "true_midpoint_residue": 30
+    },
+    {
+      "N": 30227,
+      "N_mod_M": 0,
+      "classification": "nonunit_direct_gcd_baseline",
+      "crt_branch_witnesses": [],
+      "expected_classification": "nonunit_direct_gcd_baseline",
+      "fermat_midpoint": {
+        "a": 174,
+        "fermat_midpoint_identity_holds": true,
+        "g": 7
+      },
+      "fixture_gcd_metadata": "equals_p",
+      "gcd_N_M": 167,
+      "gcd_divides_M": true,
+      "gcd_divides_N": true,
+      "mismatch_flag": false,
+      "mismatch_flags": {
+        "classification_mismatch": false,
+        "fermat_midpoint_identity_failed": false,
+        "gcd_does_not_divide_M": false,
+        "gcd_does_not_divide_N": false,
+        "gcd_not_greater_than_one": false
+      },
+      "modulus_data": {
+        "M": 167,
+        "kind": "nonunit_public_modulus"
+      },
+      "p": 167,
+      "q": 181,
+      "reason_code": "public_gcd_exceeds_one_so_direct_divisibility_baseline",
+      "sample_id": "toy_167_181_nonunit_M167",
+      "square_root_witness_residue": null,
+      "true_midpoint_residue": 7
+    },
+    {
+      "N": 30227,
+      "N_mod_M": 0,
+      "classification": "nonunit_direct_gcd_baseline",
+      "crt_branch_witnesses": [],
+      "expected_classification": "nonunit_direct_gcd_baseline",
+      "fermat_midpoint": {
+        "a": 174,
+        "fermat_midpoint_identity_holds": true,
+        "g": 7
+      },
+      "fixture_gcd_metadata": "equals_q",
+      "gcd_N_M": 181,
+      "gcd_divides_M": true,
+      "gcd_divides_N": true,
+      "mismatch_flag": false,
+      "mismatch_flags": {
+        "classification_mismatch": false,
+        "fermat_midpoint_identity_failed": false,
+        "gcd_does_not_divide_M": false,
+        "gcd_does_not_divide_N": false,
+        "gcd_not_greater_than_one": false
+      },
+      "modulus_data": {
+        "M": 181,
+        "kind": "nonunit_public_modulus"
+      },
+      "p": 167,
+      "q": 181,
+      "reason_code": "public_gcd_exceeds_one_so_direct_divisibility_baseline",
+      "sample_id": "toy_167_181_nonunit_M181",
+      "square_root_witness_residue": null,
+      "true_midpoint_residue": 174
+    },
+    {
+      "N": 34189,
+      "N_mod_M": 61,
+      "classification": "coprime_crt_sqrt_branch_ambiguity",
+      "component_public_predicate_witnesses": {
+        "M1": [
+          {
+            "public_square_residue": 4,
+            "residue": 1,
+            "square_root_witness_count": 2,
+            "square_root_witness_residue": 2
+          },
+          {
+            "public_square_residue": 4,
+            "residue": 3,
+            "square_root_witness_count": 2,
+            "square_root_witness_residue": 2
+          }
+        ],
+        "M2": [
+          {
+            "public_square_residue": 0,
+            "residue": 5,
+            "square_root_witness_count": 3,
+            "square_root_witness_residue": 0
+          },
+          {
+            "public_square_residue": 0,
+            "residue": 4,
+            "square_root_witness_count": 3,
+            "square_root_witness_residue": 0
+          }
+        ]
+      },
+      "crt_branch_witnesses": [
+        {
+          "component_residues": {
+            "M1": 1,
+            "M2": 5
+          },
+          "component_square_root_witnesses": {
+            "M1": 2,
+            "M2": 0
+          },
+          "label": "true_true",
+          "product_residue": 41,
+          "product_square_root_witness_residue": 18,
+          "public_square_residue_mod_product": 36,
+          "satisfies_public_predicate": true
+        },
+        {
+          "component_residues": {
+            "M1": 3,
+            "M2": 5
+          },
+          "component_square_root_witnesses": {
+            "M1": 2,
+            "M2": 0
+          },
+          "label": "alternate_left_true_right",
+          "product_residue": 59,
+          "product_square_root_witness_residue": 18,
+          "public_square_residue_mod_product": 36,
+          "satisfies_public_predicate": true
+        },
+        {
+          "component_residues": {
+            "M1": 1,
+            "M2": 4
+          },
+          "component_square_root_witnesses": {
+            "M1": 2,
+            "M2": 0
+          },
+          "label": "true_left_alternate_right",
+          "product_residue": 49,
+          "product_square_root_witness_residue": 18,
+          "public_square_residue_mod_product": 36,
+          "satisfies_public_predicate": true
+        },
+        {
+          "component_residues": {
+            "M1": 3,
+            "M2": 4
+          },
+          "component_square_root_witnesses": {
+            "M1": 2,
+            "M2": 0
+          },
+          "label": "alternate_alternate",
+          "product_residue": 67,
+          "product_square_root_witness_residue": 18,
+          "public_square_residue_mod_product": 36,
+          "satisfies_public_predicate": true
+        }
+      ],
+      "distinct_product_branch_count": 4,
+      "expected_classification": "coprime_crt_sqrt_branch_ambiguity",
+      "fermat_midpoint": {
+        "a": 185,
+        "fermat_midpoint_identity_holds": true,
+        "g": 6
+      },
+      "gcd_N_M": 1,
+      "mismatch_flag": false,
+      "mismatch_flags": {
+        "classification_mismatch": false,
+        "component_moduli_not_coprime": false,
+        "fermat_midpoint_identity_failed": false,
+        "fewer_than_two_distinct_product_residues": false,
+        "fewer_than_two_product_public_predicate_witnesses": false,
+        "missing_component_true_and_alternate_witnesses": false,
+        "product_modulus_not_coprime_to_N": false
+      },
+      "modulus_data": {
+        "M": 72,
+        "M1": 8,
+        "M2": 9,
+        "components_coprime": true,
+        "kind": "coprime_crt_product"
+      },
+      "p": 179,
+      "q": 191,
+      "reason_code": "gcd_one_and_distinct_public_predicate_crt_branches",
+      "sample_id": "toy_179_191_crt_8x9",
+      "satisfying_product_branch_count": 4,
+      "square_root_witness_residue": 6,
+      "true_midpoint_residue": 41
+    },
+    {
+      "N": 34189,
+      "N_mod_M": 189,
+      "classification": "coprime_crt_sqrt_branch_ambiguity",
+      "component_public_predicate_witnesses": {
+        "M1": [
+          {
+            "public_square_residue": 4,
+            "residue": 1,
+            "square_root_witness_count": 2,
+            "square_root_witness_residue": 2
+          },
+          {
+            "public_square_residue": 4,
+            "residue": 3,
+            "square_root_witness_count": 2,
+            "square_root_witness_residue": 2
+          }
+        ],
+        "M2": [
+          {
+            "public_square_residue": 11,
+            "residue": 10,
+            "square_root_witness_count": 2,
+            "square_root_witness_residue": 6
+          },
+          {
+            "public_square_residue": 11,
+            "residue": 0,
+            "square_root_witness_count": 2,
+            "square_root_witness_residue": 6
+          }
+        ]
+      },
+      "crt_branch_witnesses": [
+        {
+          "component_residues": {
+            "M1": 1,
+            "M2": 10
+          },
+          "component_square_root_witnesses": {
+            "M1": 2,
+            "M2": 6
+          },
+          "label": "true_true",
+          "product_residue": 185,
+          "product_square_root_witness_residue": 106,
+          "public_square_residue_mod_product": 36,
+          "satisfies_public_predicate": true
+        },
+        {
+          "component_residues": {
+            "M1": 3,
+            "M2": 10
+          },
+          "component_square_root_witnesses": {
+            "M1": 2,
+            "M2": 6
+          },
+          "label": "alternate_left_true_right",
+          "product_residue": 35,
+          "product_square_root_witness_residue": 106,
+          "public_square_residue_mod_product": 36,
+          "satisfies_public_predicate": true
+        },
+        {
+          "component_residues": {
+            "M1": 1,
+            "M2": 0
+          },
+          "component_square_root_witnesses": {
+            "M1": 2,
+            "M2": 6
+          },
+          "label": "true_left_alternate_right",
+          "product_residue": 25,
+          "product_square_root_witness_residue": 106,
+          "public_square_residue_mod_product": 36,
+          "satisfies_public_predicate": true
+        },
+        {
+          "component_residues": {
+            "M1": 3,
+            "M2": 0
+          },
+          "component_square_root_witnesses": {
+            "M1": 2,
+            "M2": 6
+          },
+          "label": "alternate_alternate",
+          "product_residue": 75,
+          "product_square_root_witness_residue": 106,
+          "public_square_residue_mod_product": 36,
+          "satisfies_public_predicate": true
+        }
+      ],
+      "distinct_product_branch_count": 4,
+      "expected_classification": "coprime_crt_sqrt_branch_ambiguity",
+      "fermat_midpoint": {
+        "a": 185,
+        "fermat_midpoint_identity_holds": true,
+        "g": 6
+      },
+      "gcd_N_M": 1,
+      "mismatch_flag": false,
+      "mismatch_flags": {
+        "classification_mismatch": false,
+        "component_moduli_not_coprime": false,
+        "fermat_midpoint_identity_failed": false,
+        "fewer_than_two_distinct_product_residues": false,
+        "fewer_than_two_product_public_predicate_witnesses": false,
+        "missing_component_true_and_alternate_witnesses": false,
+        "product_modulus_not_coprime_to_N": false
+      },
+      "modulus_data": {
+        "M": 200,
+        "M1": 8,
+        "M2": 25,
+        "components_coprime": true,
+        "kind": "coprime_crt_product"
+      },
+      "p": 179,
+      "q": 191,
+      "reason_code": "gcd_one_and_distinct_public_predicate_crt_branches",
+      "sample_id": "toy_179_191_crt_8x25",
+      "satisfying_product_branch_count": 4,
+      "square_root_witness_residue": 6,
+      "true_midpoint_residue": 185
+    },
+    {
+      "N": 34189,
+      "N_mod_M": 189,
+      "classification": "coprime_crt_sqrt_branch_ambiguity",
+      "component_public_predicate_witnesses": {
+        "M1": [
+          {
+            "public_square_residue": 4,
+            "residue": 9,
+            "square_root_witness_count": 4,
+            "square_root_witness_residue": 2
+          },
+          {
+            "public_square_residue": 4,
+            "residue": 1,
+            "square_root_witness_count": 4,
+            "square_root_witness_residue": 2
+          }
+        ],
+        "M2": [
+          {
+            "public_square_residue": 11,
+            "residue": 10,
+            "square_root_witness_count": 2,
+            "square_root_witness_residue": 6
+          },
+          {
+            "public_square_residue": 11,
+            "residue": 0,
+            "square_root_witness_count": 2,
+            "square_root_witness_residue": 6
+          }
+        ]
+      },
+      "crt_branch_witnesses": [
+        {
+          "component_residues": {
+            "M1": 9,
+            "M2": 10
+          },
+          "component_square_root_witnesses": {
+            "M1": 2,
+            "M2": 6
+          },
+          "label": "true_true",
+          "product_residue": 185,
+          "product_square_root_witness_residue": 306,
+          "public_square_residue_mod_product": 36,
+          "satisfies_public_predicate": true
+        },
+        {
+          "component_residues": {
+            "M1": 1,
+            "M2": 10
+          },
+          "component_square_root_witnesses": {
+            "M1": 2,
+            "M2": 6
+          },
+          "label": "alternate_left_true_right",
+          "product_residue": 385,
+          "product_square_root_witness_residue": 306,
+          "public_square_residue_mod_product": 36,
+          "satisfies_public_predicate": true
+        },
+        {
+          "component_residues": {
+            "M1": 9,
+            "M2": 0
+          },
+          "component_square_root_witnesses": {
+            "M1": 2,
+            "M2": 6
+          },
+          "label": "true_left_alternate_right",
+          "product_residue": 25,
+          "product_square_root_witness_residue": 306,
+          "public_square_residue_mod_product": 36,
+          "satisfies_public_predicate": true
+        },
+        {
+          "component_residues": {
+            "M1": 1,
+            "M2": 0
+          },
+          "component_square_root_witnesses": {
+            "M1": 2,
+            "M2": 6
+          },
+          "label": "alternate_alternate",
+          "product_residue": 225,
+          "product_square_root_witness_residue": 306,
+          "public_square_residue_mod_product": 36,
+          "satisfies_public_predicate": true
+        }
+      ],
+      "distinct_product_branch_count": 4,
+      "expected_classification": "coprime_crt_sqrt_branch_ambiguity",
+      "fermat_midpoint": {
+        "a": 185,
+        "fermat_midpoint_identity_holds": true,
+        "g": 6
+      },
+      "gcd_N_M": 1,
+      "mismatch_flag": false,
+      "mismatch_flags": {
+        "classification_mismatch": false,
+        "component_moduli_not_coprime": false,
+        "fermat_midpoint_identity_failed": false,
+        "fewer_than_two_distinct_product_residues": false,
+        "fewer_than_two_product_public_predicate_witnesses": false,
+        "missing_component_true_and_alternate_witnesses": false,
+        "product_modulus_not_coprime_to_N": false
+      },
+      "modulus_data": {
+        "M": 400,
+        "M1": 16,
+        "M2": 25,
+        "components_coprime": true,
+        "kind": "coprime_crt_product"
+      },
+      "p": 179,
+      "q": 191,
+      "reason_code": "gcd_one_and_distinct_public_predicate_crt_branches",
+      "sample_id": "toy_179_191_crt_16x25",
+      "satisfying_product_branch_count": 4,
+      "square_root_witness_residue": 6,
+      "true_midpoint_residue": 185
+    },
+    {
+      "N": 34189,
+      "N_mod_M": 0,
+      "classification": "nonunit_direct_gcd_baseline",
+      "crt_branch_witnesses": [],
+      "expected_classification": "nonunit_direct_gcd_baseline",
+      "fermat_midpoint": {
+        "a": 185,
+        "fermat_midpoint_identity_holds": true,
+        "g": 6
+      },
+      "fixture_gcd_metadata": "equals_p",
+      "gcd_N_M": 179,
+      "gcd_divides_M": true,
+      "gcd_divides_N": true,
+      "mismatch_flag": false,
+      "mismatch_flags": {
+        "classification_mismatch": false,
+        "fermat_midpoint_identity_failed": false,
+        "gcd_does_not_divide_M": false,
+        "gcd_does_not_divide_N": false,
+        "gcd_not_greater_than_one": false
+      },
+      "modulus_data": {
+        "M": 179,
+        "kind": "nonunit_public_modulus"
+      },
+      "p": 179,
+      "q": 191,
+      "reason_code": "public_gcd_exceeds_one_so_direct_divisibility_baseline",
+      "sample_id": "toy_179_191_nonunit_M179",
+      "square_root_witness_residue": null,
+      "true_midpoint_residue": 6
+    },
+    {
+      "N": 34189,
+      "N_mod_M": 0,
+      "classification": "nonunit_direct_gcd_baseline",
+      "crt_branch_witnesses": [],
+      "expected_classification": "nonunit_direct_gcd_baseline",
+      "fermat_midpoint": {
+        "a": 185,
+        "fermat_midpoint_identity_holds": true,
+        "g": 6
+      },
+      "fixture_gcd_metadata": "equals_q",
+      "gcd_N_M": 191,
+      "gcd_divides_M": true,
+      "gcd_divides_N": true,
+      "mismatch_flag": false,
+      "mismatch_flags": {
+        "classification_mismatch": false,
+        "fermat_midpoint_identity_failed": false,
+        "gcd_does_not_divide_M": false,
+        "gcd_does_not_divide_N": false,
+        "gcd_not_greater_than_one": false
+      },
+      "modulus_data": {
+        "M": 191,
+        "kind": "nonunit_public_modulus"
+      },
+      "p": 179,
+      "q": 191,
+      "reason_code": "public_gcd_exceeds_one_so_direct_divisibility_baseline",
+      "sample_id": "toy_179_191_nonunit_M191",
+      "square_root_witness_residue": null,
+      "true_midpoint_residue": 185
+    }
+  ],
+  "self_tests": {
+    "branch_distinctness_failures": [],
+    "classification_exclusivity_failures": [],
+    "gcd_divisibility_failures": [],
+    "mismatch_rows": [],
+    "pass": true,
+    "public_predicate_failures": [],
+    "schema_failures": [],
+    "tests": {
+      "classification_exclusivity": true,
+      "coprime_rows_at_least_16": true,
+      "crt_branch_distinctness": true,
+      "json_schema_completeness": true,
+      "nonunit_gcd_divisibility": true,
+      "nonunit_rows_at_least_16": true,
+      "public_predicate_witness_validity": true,
+      "row_count_at_least_40": true,
+      "zero_classification_mismatches": true
+    }
+  },
+  "workstream_id": "P086-W01-sqrt-nonunit-crt-precondition-replay"
+}

@@ -1,0 +1,365 @@
+{
+  "artifacts": [
+    {
+      "command_lines": [
+        "python3 problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_classifier.py --self-test",
+        "python3 problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_classifier.py --update-manifest"
+      ],
+      "created_or_updated_at": "2026-05-21T23:19:47Z",
+      "id": "P020-W01-source-independence-normal-form-classifier",
+      "parameters": {
+        "classes": [
+          "explicit_leak_system",
+          "independent_small_root_input",
+          "overlapping_or_redundant_leak",
+          "public_product_rewrite"
+        ],
+        "cpu_local": true,
+        "lattice_reduction": false,
+        "template_count": 23
+      },
+      "paths": [
+        "workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_classifier.py",
+        "workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json",
+        "workstreams/P020-W01-source-independence-normal-form-classifier/NORMAL_FORM_NOTE.md",
+        "workstreams/P020-W01-source-independence-normal-form-classifier/RESULT.md"
+      ],
+      "sha256": {
+        "workstreams/P020-W01-source-independence-normal-form-classifier/NORMAL_FORM_NOTE.md": "7a65778abb67646da9169becd52c54837432831ae7ef213d399641ededceb6bd",
+        "workstreams/P020-W01-source-independence-normal-form-classifier/RESULT.md": "0e0453ad3051376855fc6a1f2e268fc6a6aabcac12fb68e0f9ae37ddaf8b9028",
+        "workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_classifier.py": "c566111eed11ea5904046a2577019c03dc256df5237aa8c0813f6d7e9c74ed53",
+        "workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json": "4ab3b8ab630ba798eee5df35eac710a4b599cb6adb548b8cdd4ca08ef209535e"
+      },
+      "summary": {
+        "class_counts": {
+          "explicit_leak_system": 9,
+          "independent_small_root_input": 4,
+          "overlapping_or_redundant_leak": 5,
+          "public_product_rewrite": 5
+        },
+        "mismatch_count": 0,
+        "mismatches": [],
+        "no_leak_public_rewrite_missing_witness": [],
+        "template_count": 23
+      },
+      "type": "source_independence_classifier"
+    },
+    {
+      "command_lines": [
+        "python3 problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W02-residue-rho-monomial-accounting/residue_rho_monomial_accounting.py --self-test",
+        "python3 problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W02-residue-rho-monomial-accounting/residue_rho_monomial_accounting.py --update-manifest"
+      ],
+      "created_or_updated_at": "2026-05-21T23:41:45Z",
+      "id": "P020-W02-residue-rho-monomial-accounting",
+      "parameters": {
+        "cpu_local": true,
+        "external_source": "rho_mod_105",
+        "follow_up_gate": 10.0,
+        "lattice_reduction": false,
+        "sample_bits": [
+          32,
+          48,
+          64,
+          80,
+          96
+        ],
+        "target_row": "residue_lifted_fermat_with_external_rho"
+      },
+      "paths": [
+        "workstreams/P020-W02-residue-rho-monomial-accounting/residue_rho_monomial_accounting.py",
+        "workstreams/P020-W02-residue-rho-monomial-accounting/residue_rho_monomial_accounting_report.json",
+        "workstreams/P020-W02-residue-rho-monomial-accounting/RESULT.md"
+      ],
+      "sha256": {
+        "workstreams/P020-W02-residue-rho-monomial-accounting/RESULT.md": "cdd50bb2417cadb83a4c54aa46895bc23215236e80d82d5087c6baad0efd2d12",
+        "workstreams/P020-W02-residue-rho-monomial-accounting/residue_rho_monomial_accounting.py": "015442b14c8d7e21cb237d595dd8c9590ac58c6893118ffc49cdedf813d0aa48",
+        "workstreams/P020-W02-residue-rho-monomial-accounting/residue_rho_monomial_accounting_report.json": "870fc0b51dcd136d0ececcd6ba5d3c6e4b15357b52ec6aaa76155337f1604739"
+      },
+      "summary": {
+        "gate_met": true,
+        "minimum_observed_reduction_factor": 98.58333333333333,
+        "sample_count": 5,
+        "support_terms_z_v": 4,
+        "support_terms_z_v_rho": 7
+      },
+      "type": "residue_rho_fermat_monomial_accounting"
+    },
+    {
+      "command_lines": [
+        "python3 problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W03-shift-accounting-vs-residue-enumeration/shift_accounting_vs_residue_enumeration.py --self-test",
+        "python3 problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W03-shift-accounting-vs-residue-enumeration/shift_accounting_vs_residue_enumeration.py --update-manifest"
+      ],
+      "created_or_updated_at": "2026-05-21T23:56:40Z",
+      "id": "P020-W03-shift-accounting-vs-residue-enumeration",
+      "parameters": {
+        "cpu_local": true,
+        "external_source": "rho_mod_105",
+        "lattice_reduction": false,
+        "shift_grid": [
+          {
+            "m": 1,
+            "t_v": 0,
+            "t_z": 0
+          },
+          {
+            "m": 1,
+            "t_v": 1,
+            "t_z": 0
+          },
+          {
+            "m": 1,
+            "t_v": 2,
+            "t_z": 0
+          },
+          {
+            "m": 1,
+            "t_v": 3,
+            "t_z": 0
+          },
+          {
+            "m": 1,
+            "t_v": 0,
+            "t_z": 1
+          },
+          {
+            "m": 1,
+            "t_v": 1,
+            "t_z": 1
+          },
+          {
+            "m": 1,
+            "t_v": 2,
+            "t_z": 1
+          },
+          {
+            "m": 1,
+            "t_v": 3,
+            "t_z": 1
+          },
+          {
+            "m": 1,
+            "t_v": 0,
+            "t_z": 2
+          },
+          {
+            "m": 1,
+            "t_v": 1,
+            "t_z": 2
+          },
+          {
+            "m": 1,
+            "t_v": 2,
+            "t_z": 2
+          },
+          {
+            "m": 1,
+            "t_v": 3,
+            "t_z": 2
+          },
+          {
+            "m": 1,
+            "t_v": 0,
+            "t_z": 3
+          },
+          {
+            "m": 1,
+            "t_v": 1,
+            "t_z": 3
+          },
+          {
+            "m": 1,
+            "t_v": 2,
+            "t_z": 3
+          },
+          {
+            "m": 1,
+            "t_v": 3,
+            "t_z": 3
+          },
+          {
+            "m": 2,
+            "t_v": 0,
+            "t_z": 0
+          },
+          {
+            "m": 2,
+            "t_v": 1,
+            "t_z": 0
+          },
+          {
+            "m": 2,
+            "t_v": 2,
+            "t_z": 0
+          },
+          {
+            "m": 2,
+            "t_v": 3,
+            "t_z": 0
+          },
+          {
+            "m": 2,
+            "t_v": 0,
+            "t_z": 1
+          },
+          {
+            "m": 2,
+            "t_v": 1,
+            "t_z": 1
+          },
+          {
+            "m": 2,
+            "t_v": 2,
+            "t_z": 1
+          },
+          {
+            "m": 2,
+            "t_v": 3,
+            "t_z": 1
+          },
+          {
+            "m": 2,
+            "t_v": 0,
+            "t_z": 2
+          },
+          {
+            "m": 2,
+            "t_v": 1,
+            "t_z": 2
+          },
+          {
+            "m": 2,
+            "t_v": 2,
+            "t_z": 2
+          },
+          {
+            "m": 2,
+            "t_v": 3,
+            "t_z": 2
+          },
+          {
+            "m": 2,
+            "t_v": 0,
+            "t_z": 3
+          },
+          {
+            "m": 2,
+            "t_v": 1,
+            "t_z": 3
+          },
+          {
+            "m": 2,
+            "t_v": 2,
+            "t_z": 3
+          },
+          {
+            "m": 2,
+            "t_v": 3,
+            "t_z": 3
+          },
+          {
+            "m": 3,
+            "t_v": 0,
+            "t_z": 0
+          },
+          {
+            "m": 3,
+            "t_v": 1,
+            "t_z": 0
+          },
+          {
+            "m": 3,
+            "t_v": 2,
+            "t_z": 0
+          },
+          {
+            "m": 3,
+            "t_v": 3,
+            "t_z": 0
+          },
+          {
+            "m": 3,
+            "t_v": 0,
+            "t_z": 1
+          },
+          {
+            "m": 3,
+            "t_v": 1,
+            "t_z": 1
+          },
+          {
+            "m": 3,
+            "t_v": 2,
+            "t_z": 1
+          },
+          {
+            "m": 3,
+            "t_v": 3,
+            "t_z": 1
+          },
+          {
+            "m": 3,
+            "t_v": 0,
+            "t_z": 2
+          },
+          {
+            "m": 3,
+            "t_v": 1,
+            "t_z": 2
+          },
+          {
+            "m": 3,
+            "t_v": 2,
+            "t_z": 2
+          },
+          {
+            "m": 3,
+            "t_v": 3,
+            "t_z": 2
+          },
+          {
+            "m": 3,
+            "t_v": 0,
+            "t_z": 3
+          },
+          {
+            "m": 3,
+            "t_v": 1,
+            "t_z": 3
+          },
+          {
+            "m": 3,
+            "t_v": 2,
+            "t_z": 3
+          },
+          {
+            "m": 3,
+            "t_v": 3,
+            "t_z": 3
+          }
+        ],
+        "target_row": "residue_lifted_fermat_with_external_rho"
+      },
+      "paths": [
+        "workstreams/P020-W03-shift-accounting-vs-residue-enumeration/shift_accounting_vs_residue_enumeration.py",
+        "workstreams/P020-W03-shift-accounting-vs-residue-enumeration/shift_accounting_vs_residue_enumeration_report.json",
+        "workstreams/P020-W03-shift-accounting-vs-residue-enumeration/RESULT.md"
+      ],
+      "sha256": {
+        "workstreams/P020-W03-shift-accounting-vs-residue-enumeration/RESULT.md": "c2dbc0cbcf269f585bbe37496724b999aeac4f16513737add287f596eb447bf7",
+        "workstreams/P020-W03-shift-accounting-vs-residue-enumeration/shift_accounting_vs_residue_enumeration.py": "74da519394a5279f9effd52bd308747e7268b56b0b3055c14b9246f5c33e966c",
+        "workstreams/P020-W03-shift-accounting-vs-residue-enumeration/shift_accounting_vs_residue_enumeration_report.json": "b00e6823a0e7b91e35c9d35347a95b548f025fb1610303d7116840b150948240"
+      },
+      "summary": {
+        "any_parameter_row_beats_w02_direct_residue_enumeration": false,
+        "max_distinct_shifted_monomial_support_count": 76,
+        "max_shift_row_count": 64,
+        "parameter_row_count": 48,
+        "passing_parameter_count": 0,
+        "sample_count": 5
+      },
+      "type": "shift_accounting_vs_residue_enumeration"
+    }
+  ],
+  "created_at": "2026-05-21T23:15:19Z",
+  "problem": "problem_20"
+}

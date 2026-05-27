@@ -1,0 +1,90 @@
+claims:
+  - id: P029-C01-reciprocal-floor-positive-endpoint-exactness
+    status: checked
+    scope: "Explicit supplied reciprocal leakage only: y_min <= floor(S/f) <= y_max with S > 0, f > 0, y_min > 0, and y_min <= y_max."
+    statement: "Lean proves the band is equivalent to S // (y_max + 1) + 1 <= f and f <= S // y_min."
+    evidence:
+      - path: problem_29_reciprocal_quotient_interval_exactness_theorem/workstreams/P029-W01-reciprocal-floor-interval-exactness/reciprocal_floor_interval_exactness.lean
+        theorem: P029.reciprocal_floor_interval_exact
+        command: "lean problem_29_reciprocal_quotient_interval_exactness_theorem/workstreams/P029-W01-reciprocal-floor-interval-exactness/reciprocal_floor_interval_exactness.lean"
+    boundaries:
+      - "No ordinary-RSA leakage claim."
+      - "No factoring speed-up, Coppersmith, lattice, GNFS, GPU, remote-compute, paid API, or private-credential claim."
+      - "No quotient-template theorem is promoted by this claim."
+  - id: P029-C02-reciprocal-floor-zero-lower-range-side-case
+    status: checked
+    scope: "Explicit supplied reciprocal leakage where y_min = 0 and a declared factor range supplies the upper endpoint."
+    statement: "Lean proves floor-band membership plus the declared factor range is equivalent to the reciprocal lower endpoint plus the declared range; no division by zero endpoint is used."
+    evidence:
+      - path: problem_29_reciprocal_quotient_interval_exactness_theorem/workstreams/P029-W01-reciprocal-floor-interval-exactness/reciprocal_floor_interval_exactness.lean
+        theorem: P029.reciprocal_floor_zero_lower_range_exact
+        command: "lean problem_29_reciprocal_quotient_interval_exactness_theorem/workstreams/P029-W01-reciprocal-floor-interval-exactness/reciprocal_floor_interval_exactness.lean"
+    boundaries:
+      - "Upper endpoint comes from the supplied factor range, not S // 0."
+      - "No ordinary-RSA leakage or quotient exactness claim."
+  - id: P029-C03-p019-reciprocal-floor-p-replay-zero-mismatch
+    status: checked
+    scope: "P019 generated catalogue rows with leak_model == reciprocal_floor_2T_over_p."
+    statement: "CPU replay recomputes endpoint intervals from leak_min, leak_max, prime_bit_length, and precision_bits, intersects the declared prime-size range, and matches P019 intervals, widths, and expected-factor containment on all rows."
+    evidence:
+      - path: problem_29_reciprocal_quotient_interval_exactness_theorem/workstreams/P029-W01-reciprocal-floor-interval-exactness/replay_reciprocal_floor_p019.py
+        command: "python3 problem_29_reciprocal_quotient_interval_exactness_theorem/workstreams/P029-W01-reciprocal-floor-interval-exactness/replay_reciprocal_floor_p019.py --write-json"
+      - path: problem_29_reciprocal_quotient_interval_exactness_theorem/workstreams/P029-W01-reciprocal-floor-interval-exactness/reciprocal_floor_p019_replay.json
+        row_count: 396
+        exact_leak_rows: 66
+        high_bits_truncated_rows: 330
+        zero_lower_rows: 66
+        mismatch_count: 0
+    boundaries:
+      - "Finite CPU replay evidence for the P019 generated catalogue, not a proof over all semiprimes."
+      - "Explicit reciprocal side information only."
+  - id: P029-C04-quotient-square-product-endpoint-exactness
+    status: checked
+    scope: "Explicit supplied quotient leakage only after rewriting floor(2^U*q/p) as floor(A/(p*p)) with A > 0, p > 0, z_min > 0, and z_min <= z_max."
+    statement: "Lean proves the floor band is equivalent to A // (z_max + 1) + 1 <= p * p and p * p <= A // z_min."
+    evidence:
+      - path: problem_29_reciprocal_quotient_interval_exactness_theorem/workstreams/P029-W02-quotient-square-interval-exactness/quotient_square_interval_exactness.lean
+        theorem: P029.quotient_square_floor_product_interval_exact
+        command: "lean problem_29_reciprocal_quotient_interval_exactness_theorem/workstreams/P029-W02-quotient-square-interval-exactness/quotient_square_interval_exactness.lean"
+    boundaries:
+      - "This is a product-bound theorem for p * p, not a checked square-root endpoint theorem."
+      - "No ordinary-RSA leakage claim."
+      - "No factoring speed-up, Coppersmith, lattice, GNFS, GPU, remote-compute, paid API, or private-credential claim."
+  - id: P029-C05-quotient-square-zero-lower-range-product-side-case
+    status: checked
+    scope: "Explicit supplied quotient leakage where z_min = 0 and a declared factor range supplies the upper endpoint."
+    statement: "Lean proves floor-band membership plus the declared factor range is equivalent to the lower product endpoint plus the declared range; no division by zero endpoint is used."
+    evidence:
+      - path: problem_29_reciprocal_quotient_interval_exactness_theorem/workstreams/P029-W02-quotient-square-interval-exactness/quotient_square_interval_exactness.lean
+        theorem: P029.quotient_square_floor_zero_lower_range_product_exact
+        command: "lean problem_29_reciprocal_quotient_interval_exactness_theorem/workstreams/P029-W02-quotient-square-interval-exactness/quotient_square_interval_exactness.lean"
+    boundaries:
+      - "Upper p endpoint comes from the supplied factor range, not A // 0."
+      - "No checked square-root endpoint theorem or ordinary-RSA leakage claim."
+  - id: P029-C06-p019-quotient-square-replay-zero-mismatch
+    status: checked
+    scope: "P019 generated catalogue rows with leak_model == quotient_floor_2U_times_q_over_p."
+    statement: "CPU replay recomputes square-root endpoint intervals from N, leak_min, leak_max, prime_bit_length, and precision_bits using A = (1 << precision_bits) * N, intersects [2^(prime_bit_length-1), isqrt(N)], and matches P019 intervals, widths, and expected-factor containment on all rows."
+    evidence:
+      - path: problem_29_reciprocal_quotient_interval_exactness_theorem/workstreams/P029-W02-quotient-square-interval-exactness/replay_quotient_square_p019.py
+        command: "python3 problem_29_reciprocal_quotient_interval_exactness_theorem/workstreams/P029-W02-quotient-square-interval-exactness/replay_quotient_square_p019.py --write-json"
+      - path: problem_29_reciprocal_quotient_interval_exactness_theorem/workstreams/P029-W02-quotient-square-interval-exactness/quotient_square_p019_replay.json
+        row_count: 396
+        exact_leak_rows: 66
+        high_bits_truncated_rows: 330
+        zero_lower_rows: 66
+        mismatch_count: 0
+    boundaries:
+      - "Finite CPU replay evidence for the P019 generated catalogue, not a proof over all semiprimes."
+      - "Explicit quotient side information only."
+      - "No checked Lean square-root endpoint theorem is claimed."
+  - id: P029-C07-quotient-square-root-endpoint-formalization-blocker
+    status: blocked
+    scope: "Final Lean theorem converting the checked p * p bounds into floor_sqrt endpoints for quotient leakage."
+    statement: "W02 does not promote the square-root endpoint theorem as Lean-checked because local Lean 4.29.1 with Std does not expose Nat.sqrt; the remaining task is a narrow square-root API formalization, not a new factoring route."
+    evidence:
+      - path: problem_29_reciprocal_quotient_interval_exactness_theorem/workstreams/P029-W02-quotient-square-interval-exactness/RESULT.md
+        blocker: "Local Lean Std has no Nat.sqrt constant; checked theorem stops at product endpoints."
+    boundaries:
+      - "Do not treat the CPU replay as a Lean proof of the square-root endpoint theorem."
+      - "Do not broaden this blocker into Coppersmith, lattice, ordinary-RSA leakage, or practical-break follow-up."

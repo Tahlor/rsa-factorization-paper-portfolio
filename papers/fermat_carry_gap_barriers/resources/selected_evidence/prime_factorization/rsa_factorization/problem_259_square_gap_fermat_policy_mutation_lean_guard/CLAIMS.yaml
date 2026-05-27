@@ -1,0 +1,63 @@
+claims:
+  - id: P259-W01-C1
+    status: supported
+    kind: finite_permission_boundary
+    statement: |-
+      Over the named local P174/P179/P187/P211/P230 predecessor artifacts,
+      P259 maps 11,891 retained rows or mutations into a closed constructor
+      vocabulary with zero unmapped predecessor labels, zero unmapped P259
+      constructors, zero inherited drift or silent-drop failures, and zero
+      promotions of balance-ratio-only, Fermat-window/rounding-policy-only,
+      aggregate or under-specified, source-only, payload-deleted, or unsupported
+      square-gap/Fermat labels.
+    evidence:
+      - problem_259_square_gap_fermat_policy_mutation_lean_guard/workstreams/P259-W01-square-gap-fermat-policy-mutation-lean-guard/p259_w01_policy_guard_report.json
+      - problem_259_square_gap_fermat_policy_mutation_lean_guard/workstreams/P259-W01-square-gap-fermat-policy-mutation-lean-guard/p259_w01_mapped_label_table.csv
+      - problem_259_square_gap_fermat_policy_mutation_lean_guard/artifacts/manifest.json
+    predecessor_inputs:
+      - problem_174_fermat_window_endpoint_normal_form_kernel/workstreams/P174-W01-fermat-endpoint-normal-form-lean-bridge/fermat_endpoint_normal_form_report.json
+      - problem_179_square_gap_balance_source_endpoint_regression/workstreams/P179-W01-cross-source-endpoint-regression/p179_w01_endpoint_regression_report.json
+      - problem_187_fermat_rounding_policy_row_level_endpoint_audit/workstreams/P187-W01-row-level-endpoint-audit/p187_w01_row_level_endpoint_audit_report.json
+      - problem_211_square_gap_fermat_balance_policy_union/workstreams/P211-W01-policy-union-replay/p211_w01_policy_union_report.json
+      - problem_230_square_gap_fermat_balance_policy_mutation_suite/workstreams/P230-W01-policy-mutation-suite/p230_w01_policy_mutation_report.json
+      - problem_230_square_gap_fermat_balance_policy_mutation_suite/workstreams/P230-W01-policy-mutation-suite/p230_w01_mutation_table.csv
+    verification:
+      self_test_status: passed
+      lean_status: checked
+      placeholder_scan_status: passed
+      exact_predecessor_counter_checks: passed
+      manifest_consistency: checked
+    limitations: |-
+      Finite local artifact guard only. Does not assert new factor discovery,
+      Fermat scanning, near-square search, public-N factor recovery,
+      asymptotic speed-up, Coppersmith/lattice/GNFS progress, GPU or remote
+      compute relevance, paid API use, private credentials, bounties,
+      leaderboards, or practical RSA breakage.
+  - id: P259-W01-C2
+    status: supported
+    kind: lean_guard
+    statement: |-
+      The Std-only P259 Lean guard denies endpoint evidence permission for
+      `balance_ratio_only`, `fermat_window_rounding_policy_only`,
+      `aggregate_under_specified`, `source_only`, `payload_deleted`, and
+      `unsupported_square_gap_claim`, and proves that any allowed permission
+      from `permissionFor` implies retained `exact_square_endpoint`,
+      `direct_divisibility_endpoint`, or `endpoint_payload_present` evidence.
+    evidence:
+      - problem_259_square_gap_fermat_policy_mutation_lean_guard/workstreams/P259-W01-square-gap-fermat-policy-mutation-lean-guard/p259_w01_endpoint_permission_guard.lean
+      - problem_259_square_gap_fermat_policy_mutation_lean_guard/workstreams/P259-W01-square-gap-fermat-policy-mutation-lean-guard/p259_w01_policy_guard_report.json
+    theorem_names:
+      - balance_ratio_only_denied
+      - fermat_window_rounding_policy_only_denied
+      - aggregate_under_specified_denied
+      - source_only_denied
+      - payload_deleted_denied
+      - unsupported_square_gap_claim_denied
+      - allowed_permission_implies_retained_positive_evidence
+    verification:
+      command: lean problem_259_square_gap_fermat_policy_mutation_lean_guard/workstreams/P259-W01-square-gap-fermat-policy-mutation-lean-guard/p259_w01_endpoint_permission_guard.lean
+      lean_status: checked
+      placeholder_scan_status: passed
+    limitations: |-
+      The Lean file formalizes the finite permission rule only; it contains no
+      theorem that factors a public RSA modulus.

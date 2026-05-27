@@ -1,0 +1,185 @@
+{
+  "artifacts": [
+    {
+      "commands": [
+        "python3 problem_84_cfrac_denominator_endpoint_bridge_gate/workstreams/P084-W01-denominator-endpoint-bridge-gate/p084_denominator_endpoint_bridge.py --self-test",
+        "python3 problem_84_cfrac_denominator_endpoint_bridge_gate/workstreams/P084-W01-denominator-endpoint-bridge-gate/p084_denominator_endpoint_bridge.py"
+      ],
+      "description": "CPU-local bridge replay from the two named P072 denominator-free CFRAC fixtures to P082-style endpoint reason codes.",
+      "parameters": {
+        "accepted_row_id": "w04_compact_repair_32-0_factor_recovery_sample_0",
+        "minus_branch_subtraction": "Nat.sub/max(x-y,0)",
+        "rejected_row_id": "w03_original_malformed_32-0_factor_recovery_sample_0",
+        "rows_checked": 2
+      },
+      "path": "problem_84_cfrac_denominator_endpoint_bridge_gate/workstreams/P084-W01-denominator-endpoint-bridge-gate/p084_denominator_endpoint_bridge.py",
+      "sha256": "22c5465d55096c6b63c44c6cc17c7e04826b32cdd2fdb9f3dd7a3754f8df949c",
+      "source_paths": [
+        "problem_72_cfrac_denominator_free_equivalence_gate/workstreams/P072-W01-denominator-free-equivalence-gate/p072_denominator_free_gate_result.json",
+        "problem_72_cfrac_denominator_free_equivalence_gate/workstreams/P072-W02-general-denominator-free-product-lemma/denominator_free_product_lemma.lean",
+        "problem_82_square_congruence_trivial_endpoint_boundary/workstreams/P082-W01-square-congruence-endpoint-classifier/square_endpoint_classifier.lean",
+        "problem_82_square_congruence_trivial_endpoint_boundary/workstreams/P082-W01-square-congruence-endpoint-classifier/square_endpoint_replay_report.json"
+      ],
+      "type": "script"
+    },
+    {
+      "commands": [
+        "python3 problem_84_cfrac_denominator_endpoint_bridge_gate/workstreams/P084-W01-denominator-endpoint-bridge-gate/p084_denominator_endpoint_bridge.py",
+        "python3 -m json.tool problem_84_cfrac_denominator_endpoint_bridge_gate/workstreams/P084-W01-denominator-endpoint-bridge-gate/p084_denominator_endpoint_bridge_report.json >/dev/null"
+      ],
+      "description": "Machine-readable two-row bridge replay report with zero expected-vs-observed mismatches.",
+      "parameters": {
+        "expected_vs_observed_mismatch_count": 0,
+        "rows_checked": 2,
+        "zero_mismatches": true
+      },
+      "path": "problem_84_cfrac_denominator_endpoint_bridge_gate/workstreams/P084-W01-denominator-endpoint-bridge-gate/p084_denominator_endpoint_bridge_report.json",
+      "sha256": "f5e021783ec8e6c7d7729d2e40ccab30b250b1b2548750306bf6098ff8341899",
+      "source_paths": [
+        "problem_72_cfrac_denominator_free_equivalence_gate/workstreams/P072-W01-denominator-free-equivalence-gate/p072_denominator_free_gate_result.json",
+        "problem_82_square_congruence_trivial_endpoint_boundary/workstreams/P082-W01-square-congruence-endpoint-classifier/square_endpoint_replay_report.json"
+      ],
+      "type": "report"
+    },
+    {
+      "commands": [
+        "lean problem_84_cfrac_denominator_endpoint_bridge_gate/workstreams/P084-W01-denominator-endpoint-bridge-gate/p084_denominator_endpoint_bridge.lean",
+        "rg -n \"s[o]rry|adm[i]t|ax[i]om|uns[a]fe\" problem_84_cfrac_denominator_endpoint_bridge_gate/workstreams/P084-W01-denominator-endpoint-bridge-gate"
+      ],
+      "description": "Standalone Lean finite fixture theorem connecting the P072 denominator-free square congruence endpoint to P082-style nontrivial minus endpoint classification.",
+      "parameters": {
+        "theorem_names": [
+          "p084_w01_denominator_free_square_congruence",
+          "p084_w01_denominator_free_minus_nontrivial_endpoint",
+          "p084_w01_denominator_free_minus_nontrivial_factor"
+        ]
+      },
+      "path": "problem_84_cfrac_denominator_endpoint_bridge_gate/workstreams/P084-W01-denominator-endpoint-bridge-gate/p084_denominator_endpoint_bridge.lean",
+      "sha256": "ad27e72867cf92238a62e279e4b09ee277847903487dc8ae65c21cdfa8c382dd",
+      "source_paths": [
+        "problem_72_cfrac_denominator_free_equivalence_gate/workstreams/P072-W02-general-denominator-free-product-lemma/denominator_free_product_lemma.lean",
+        "problem_82_square_congruence_trivial_endpoint_boundary/workstreams/P082-W01-square-congruence-endpoint-classifier/square_endpoint_classifier.lean"
+      ],
+      "type": "lean"
+    },
+    {
+      "commands": [
+        "python3 problem_84_cfrac_denominator_endpoint_bridge_gate/workstreams/P084-W01-denominator-endpoint-bridge-gate/p084_denominator_endpoint_bridge.py --self-test",
+        "python3 problem_84_cfrac_denominator_endpoint_bridge_gate/workstreams/P084-W01-denominator-endpoint-bridge-gate/p084_denominator_endpoint_bridge.py",
+        "lean problem_84_cfrac_denominator_endpoint_bridge_gate/workstreams/P084-W01-denominator-endpoint-bridge-gate/p084_denominator_endpoint_bridge.lean"
+      ],
+      "description": "Worker result note with pass/fail status, commands, row reason codes, checked theorem names, claim boundaries, and recommendation.",
+      "parameters": {
+        "recommendation": "continue",
+        "work_order_id": "P084-W01-denominator-endpoint-bridge-gate"
+      },
+      "path": "problem_84_cfrac_denominator_endpoint_bridge_gate/workstreams/P084-W01-denominator-endpoint-bridge-gate/RESULT.md",
+      "sha256": "acd14ca139791990476227a618bb4244775c7601d7caaa652a8cedd6f6e27687",
+      "source_paths": [
+        "problem_84_cfrac_denominator_endpoint_bridge_gate/work_orders/P084-W01-denominator-endpoint-bridge-gate.yaml"
+      ],
+      "type": "result_note"
+    },
+    {
+      "commands": [
+        "python3 problem_84_cfrac_denominator_endpoint_bridge_gate/workstreams/P084-W02-denominator-endpoint-appendix-package/verify_p084_w02_appendix_table.py"
+      ],
+      "description": "Compact paper-facing appendix note for the verified P084 denominator-endpoint bridge package.",
+      "parameters": {
+        "paper_boundary": "supplied denominator-free CFRAC rows to endpoint classification only",
+        "work_order_id": "P084-W02-denominator-endpoint-appendix-package"
+      },
+      "path": "problem_84_cfrac_denominator_endpoint_bridge_gate/workstreams/P084-W02-denominator-endpoint-appendix-package/APPENDIX_NOTE.md",
+      "sha256": "eda02569c5c0f822c4a70ff3f725d1bcf3697712534ad916af2f0bd0c034cd9d",
+      "source_paths": [
+        "problem_84_cfrac_denominator_endpoint_bridge_gate/workstreams/P084-W01-denominator-endpoint-bridge-gate/p084_denominator_endpoint_bridge_report.json",
+        "problem_84_cfrac_denominator_endpoint_bridge_gate/workstreams/P084-W01-denominator-endpoint-bridge-gate/p084_denominator_endpoint_bridge.lean"
+      ],
+      "type": "appendix_note"
+    },
+    {
+      "commands": [
+        "python3 problem_84_cfrac_denominator_endpoint_bridge_gate/workstreams/P084-W02-denominator-endpoint-appendix-package/verify_p084_w02_appendix_table.py --write",
+        "python3 problem_84_cfrac_denominator_endpoint_bridge_gate/workstreams/P084-W02-denominator-endpoint-appendix-package/verify_p084_w02_appendix_table.py",
+        "python3 -m json.tool problem_84_cfrac_denominator_endpoint_bridge_gate/workstreams/P084-W02-denominator-endpoint-appendix-package/p084_w02_appendix_table.json >/dev/null"
+      ],
+      "description": "Machine-readable appendix table derived directly from the W01 bridge report.",
+      "parameters": {
+        "expected_vs_observed_mismatch_count": 0,
+        "rows_checked": 2,
+        "source_report_sha256": "f5e021783ec8e6c7d7729d2e40ccab30b250b1b2548750306bf6098ff8341899",
+        "zero_mismatches": true
+      },
+      "path": "problem_84_cfrac_denominator_endpoint_bridge_gate/workstreams/P084-W02-denominator-endpoint-appendix-package/p084_w02_appendix_table.json",
+      "sha256": "a3c8d11f39a335f2d698a744fc4d50fffd895a4fbd4586bec9907f977b4449aa",
+      "source_paths": [
+        "problem_84_cfrac_denominator_endpoint_bridge_gate/workstreams/P084-W01-denominator-endpoint-bridge-gate/p084_denominator_endpoint_bridge_report.json"
+      ],
+      "type": "appendix_table"
+    },
+    {
+      "commands": [
+        "python3 problem_84_cfrac_denominator_endpoint_bridge_gate/workstreams/P084-W02-denominator-endpoint-appendix-package/verify_p084_w02_appendix_table.py"
+      ],
+      "description": "Fail-closed verifier for the W02 appendix table against the W01 report.",
+      "parameters": {
+        "fail_closed_checks": [
+          "W01 report exists",
+          "W01 report is valid JSON",
+          "W01 report has exactly two rows",
+          "W01 report has zero mismatches",
+          "W02 table equals fields derived from W01"
+        ],
+        "work_order_id": "P084-W02-denominator-endpoint-appendix-package"
+      },
+      "path": "problem_84_cfrac_denominator_endpoint_bridge_gate/workstreams/P084-W02-denominator-endpoint-appendix-package/verify_p084_w02_appendix_table.py",
+      "sha256": "0df27c206914b4c5929f569d5d99b6569179355a20bbcb5945767172cbff8d6c",
+      "source_paths": [
+        "problem_84_cfrac_denominator_endpoint_bridge_gate/workstreams/P084-W01-denominator-endpoint-bridge-gate/p084_denominator_endpoint_bridge_report.json"
+      ],
+      "type": "script"
+    },
+    {
+      "commands": [
+        "rg -n \"s[o]rry|adm[i]t|ax[i]om|uns[a]fe\" problem_84_cfrac_denominator_endpoint_bridge_gate/workstreams/P084-W02-denominator-endpoint-appendix-package"
+      ],
+      "description": "Import-composition decision note recording why W02 adds no distinct Lean theorem.",
+      "parameters": {
+        "new_theorem_names": [],
+        "reason": "W02 import composition would only duplicate W01 standalone finite theorem"
+      },
+      "path": "problem_84_cfrac_denominator_endpoint_bridge_gate/workstreams/P084-W02-denominator-endpoint-appendix-package/LEAN_IMPORT_DECISION.md",
+      "sha256": "b5f39e6389fe6f32f2987d9347ebbf20744724c4e411a3b35902ef194d90542c",
+      "source_paths": [
+        "problem_84_cfrac_denominator_endpoint_bridge_gate/workstreams/P084-W01-denominator-endpoint-bridge-gate/p084_denominator_endpoint_bridge.lean",
+        "problem_84_cfrac_denominator_endpoint_bridge_gate/DEAD_END_LEDGER.md"
+      ],
+      "type": "lean_import_decision"
+    },
+    {
+      "commands": [
+        "python3 -m json.tool problem_84_cfrac_denominator_endpoint_bridge_gate/workstreams/P084-W01-denominator-endpoint-bridge-gate/p084_denominator_endpoint_bridge_report.json >/dev/null",
+        "python3 problem_84_cfrac_denominator_endpoint_bridge_gate/workstreams/P084-W02-denominator-endpoint-appendix-package/verify_p084_w02_appendix_table.py --write",
+        "python3 problem_84_cfrac_denominator_endpoint_bridge_gate/workstreams/P084-W02-denominator-endpoint-appendix-package/verify_p084_w02_appendix_table.py",
+        "rg -n \"s[o]rry|adm[i]t|ax[i]om|uns[a]fe\" problem_84_cfrac_denominator_endpoint_bridge_gate/workstreams/P084-W02-denominator-endpoint-appendix-package",
+        "python3 -m json.tool problem_84_cfrac_denominator_endpoint_bridge_gate/workstreams/P084-W02-denominator-endpoint-appendix-package/p084_w02_appendix_table.json >/dev/null",
+        "python3 -m json.tool problem_84_cfrac_denominator_endpoint_bridge_gate/artifacts/manifest.json >/dev/null"
+      ],
+      "description": "Worker result note with W02 pass/fail status, table verifier status, import decision, manifest status, and recommendation.",
+      "parameters": {
+        "recommendation": "close after manager review",
+        "work_order_id": "P084-W02-denominator-endpoint-appendix-package"
+      },
+      "path": "problem_84_cfrac_denominator_endpoint_bridge_gate/workstreams/P084-W02-denominator-endpoint-appendix-package/RESULT.md",
+      "sha256": "bda0e1522f9172a0bab27f73b5d21f1dd6ec133538319c8e7f1b90af36990757",
+      "source_paths": [
+        "problem_84_cfrac_denominator_endpoint_bridge_gate/work_orders/P084-W02-denominator-endpoint-appendix-package.yaml",
+        "problem_84_cfrac_denominator_endpoint_bridge_gate/workstreams/P084-W01-denominator-endpoint-bridge-gate/p084_denominator_endpoint_bridge_report.json"
+      ],
+      "type": "result_note"
+    }
+  ],
+  "created_at": "2026-05-22T12:41:18Z",
+  "problem": "problem_84",
+  "updated_at": "2026-05-22T12:59:00Z"
+}

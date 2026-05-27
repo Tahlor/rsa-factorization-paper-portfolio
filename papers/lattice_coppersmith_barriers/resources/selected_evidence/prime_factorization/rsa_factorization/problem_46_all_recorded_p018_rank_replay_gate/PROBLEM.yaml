@@ -1,0 +1,62 @@
+problem:
+  id: problem_46
+  title: "All-Recorded P018 Rank Replay Gate"
+  slug: all_recorded_p018_rank_replay_gate
+  created_at: 2026-05-22T06:49:56Z
+  source_candidate: "candidate_all_recorded_p018_rank_replay_gate_20260522T063837Z"
+  contribution_route: "barrier_result"
+  source_type: "self_originated"
+  summary: |-
+    Replay recorded P018 public-relation rows through a GF(2) rank-threshold gate so relation yields are separated from actual square-congruence dependencies.
+  domain: "cryptanalysis"
+  field: "cryptanalysis"
+  progress_mode: "empirical_demo"
+  success_metric: |-
+    A reproducible benchmark table covers every P018 row with available exponent-parity data, reports first-dependency index, final rank, trivial/nontrivial gcd disposition, and zero verifier mismatches against recorded certificates.
+  baseline: |-
+    P036 three-row rank-threshold replay and P018 public relation-yield finite gate.
+  selection_score: "9"
+  selection_rationale: |-
+    It turns an explicit P036 follow-up boundary into a bounded CPU-local aggregate barrier, not another generator run.
+  first_artifact: |-
+    Build a CPU replay that parses all recorded P018 relation rows with parity vectors, computes first dependency index per row, and records whether the dependency yields nontrivial gcd branches.
+  claim_boundary: |-
+    Claims are limited to recorded P018 finite relation rows and dependency thresholds. No new relation generator, smoothness probability claim, larger sweep, or practical factoring claim is made.
+  stop_condition: |-
+    Stop if P018 lacks the parity vectors needed for strict replay or if the all-recorded result collapses to P036's already packaged examples without a distinct aggregate statement.
+  paper_potential: |-
+    An appendix table distinguishing public relation yield, dependency threshold crossing, and checked nontrivial factor certificates for all replayable P018 rows.
+  next_thread_to_tug: |-
+    Start with the P036 P018 rows, generalize only the parser, and mark rows without parity vectors as non-replayable rather than regenerating data.
+  right_problem_rationale: |-
+    Fits the frontier as a precise barrier around square-congruence relation mechanisms and proof-carrying factor endpoints.
+  deprecation_check: |-
+    Deprecate if strict replay would require rerunning relation generation or inventing missing P018 source fields.
+  source_motivation: |-
+    P036 proved a bounded three-row rank replay, while its closure explicitly leaves an all-recorded P018 replay as a separate aggregate claim if selected later.
+  data_and_compute_plan: |-
+    CPU-only GF(2) matrix replay over existing JSON artifacts and certificate checks. No new sweeps, remote accelerators, paid APIs, private credentials, GPU work, or GNFS tuning.
+  source_paths_or_urls:
+    - problem_36_relation_matrix_rank_threshold_gate/STATUS.md
+    - problem_36_relation_matrix_rank_threshold_gate/workstreams/P036-W01-relation-rank-threshold-replay/RESULT.md
+    - problem_18_public_relation_yield_null_model/workstreams/P018-W01-public-relation-yield-null-model/public_relation_yield_null_model_results.json
+    - problem_18_public_relation_yield_null_model/workstreams/P018-W02-finite-gate-spec-and-verifier/FINITE_GATE_SPEC.json
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: 2026-05-22T06:53:04Z
+  closed_by: "problem_46_manager"
+  close_reason: "strict replay source fields unavailable"
+  close_decision_basis: |-
+    Manager review found that the durable P018 public relation-yield artifact has
+    24 aggregate rows, but those rows store only row-level counts and capped
+    certificate summaries. They do not store the full relation streams,
+    exponent vectors, parity vectors, dependency relation indices, or
+    first-dependency indices needed for an all-recorded GF(2) rank-threshold
+    replay. The cited P018 script can deterministically recompute those fields
+    by rerunning the public candidate scan, but problem_46's own stop condition
+    forbids strict replay when it would require rerunning relation generation or
+    inventing missing P018 source fields. P036 already covers two named P018
+    rows by deterministic reconstruction and records that this is not an
+    aggregate P018 rank-threshold claim. No P046 worker order is opened.

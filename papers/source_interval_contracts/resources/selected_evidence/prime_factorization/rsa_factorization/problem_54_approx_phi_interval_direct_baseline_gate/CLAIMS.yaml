@@ -1,0 +1,65 @@
+claims:
+  - id: P054-C01-finite-approx-phi-baseline-catalogue
+    status: supported
+    scope: finite_cpu_local_generated_rows
+    statement: >-
+      For the P054-W01 deterministic generated row set, 135 supplied
+      approximate-phi interval rows over balanced RSA-style semiprimes at bit
+      sizes 32, 48, 64, 80, and 96 have zero interval-arithmetic mismatches
+      between the induced s/discriminant path and divisibility-checked direct
+      p-interval enumeration.
+    evidence:
+      - problem_54_approx_phi_interval_direct_baseline_gate/workstreams/P054-W01-approx-phi-interval-baseline-catalogue/approx_phi_interval_catalogue.json
+      - problem_54_approx_phi_interval_direct_baseline_gate/workstreams/P054-W01-approx-phi-interval-baseline-catalogue/RESULT.md
+    verifier_command: >-
+      python3 problem_54_approx_phi_interval_direct_baseline_gate/workstreams/P054-W01-approx-phi-interval-baseline-catalogue/approx_phi_interval_catalogue.py --self-test
+    boundaries:
+      - Explicitly supplied approximate-phi intervals only.
+      - Finite generated CPU-local rows only.
+      - No ordinary public-N leakage, practical RSA break, private-key recovery,
+        Coppersmith/lattice result, side-channel claim, GNFS claim, GPU result,
+        or remote-compute result.
+  - id: P054-C02-finite-10x-count-gate-rows
+    status: supported
+    scope: finite_cpu_local_generated_rows
+    statement: >-
+      Under the W01 count metric direct_p_candidate_space_size >= 10 *
+      discriminant_candidate_count, exactly four generated rows clear the 10x
+      direct-baseline gate: bits_96_radius_16, bits_96_radius_32,
+      bits_96_radius_64, and bits_96_radius_128, all for generated sample_id 1.
+    evidence:
+      - problem_54_approx_phi_interval_direct_baseline_gate/workstreams/P054-W01-approx-phi-interval-baseline-catalogue/approx_phi_interval_catalogue.json
+      - problem_54_approx_phi_interval_direct_baseline_gate/workstreams/P054-W01-approx-phi-interval-baseline-catalogue/RESULT.md
+    verifier_command: >-
+      python3 problem_54_approx_phi_interval_direct_baseline_gate/workstreams/P054-W01-approx-phi-interval-baseline-catalogue/approx_phi_interval_catalogue.py --self-test
+    boundaries:
+      - The 10x result is finite count accounting, not a solver result.
+      - Exact P030 controls are excluded from approximate-interval speed-up
+        evidence.
+  - id: P054-C03-supplied-interval-accounting-equivalence
+    status: supported
+    scope: w01_row_format_exact_integer_accounting
+    statement: >-
+      For the W01 row format, a supplied closed phi(N) interval
+      [phi_min, phi_max] maps exactly to the closed s=p+q interval
+      [N - phi_max + 1, N - phi_min + 1]; under non-capped direct
+      enumeration, accepted discriminant-square candidates and
+      divisibility-checked direct p candidates whose computed phi lies in the
+      supplied interval agree as unordered factor pairs. The W02 audit verifies
+      this accounting statement for all 135 W01 generated approximate-phi rows
+      and four exact P030 supplied-phi controls, with zero violating rows.
+    evidence:
+      - problem_54_approx_phi_interval_direct_baseline_gate/workstreams/P054-W02-supplied-interval-accounting-proof-note/SUPPLIED_INTERVAL_ACCOUNTING_PROOF_NOTE.md
+      - problem_54_approx_phi_interval_direct_baseline_gate/workstreams/P054-W02-supplied-interval-accounting-proof-note/supplied_interval_accounting_checker.py
+      - problem_54_approx_phi_interval_direct_baseline_gate/workstreams/P054-W02-supplied-interval-accounting-proof-note/supplied_interval_accounting_audit.json
+      - problem_54_approx_phi_interval_direct_baseline_gate/workstreams/P054-W02-supplied-interval-accounting-proof-note/RESULT.md
+    verifier_command: >-
+      python3 problem_54_approx_phi_interval_direct_baseline_gate/workstreams/P054-W02-supplied-interval-accounting-proof-note/supplied_interval_accounting_checker.py --audit-w01
+    boundaries:
+      - Explicitly supplied approximate-phi intervals only.
+      - Exact integer accounting for the W01 row format only.
+      - P030 exact supplied-phi rows are controls, not approximate-interval
+        speed-up evidence.
+      - No ordinary public-N leakage, practical RSA break, private-key
+        recovery, Coppersmith/lattice result, side-channel claim, GNFS claim,
+        GPU result, remote-compute result, or solver-progress claim.

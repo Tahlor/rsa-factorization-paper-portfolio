@@ -1,0 +1,114 @@
+problem:
+  id: problem_272
+  title: "Factor Certificate Source Union Lean Guard"
+  slug: factor_certificate_source_union_lean_guard
+  created_at: 2026-05-23T20:25:34Z
+  source_candidate: "candidate_factor_certificate_source_union_lean_guard_20260523T194308Z"
+  contribution_route: "unpublished_formalization"
+  source_type: "self_originated"
+  summary: |-
+    Formalize the factor-certificate source-union audit as a Lean endpoint guard.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "lean_proof"
+  success_metric: |-
+    Replay P216/P224/P232/P236/P246/P262 with zero inherited drift and zero unmapped certificate labels; Lean must deny private_control_only, public_discovery_without_payload, payload_deleted, invalid_certificate_mutation, schema_denied, and unsupported_certificate_claim rows unless positive_local_control or retained endpoint payload evidence is present.
+  baseline: |-
+    P216 factor-certificate mutation suite, P224 endpoint deletion monotonicity, P232 Lean mutation guard, P236 endpoint schema, P246 source-union audit, and P262 independent verifier.
+  selection_score: "9"
+  selection_rationale: |-
+    P216, P232, P246, and P262 separate public certificate evidence from private controls and generator artifacts. A Lean source-union guard would make that boundary durable for future RSA certificate claims without proposing a new factoring method.
+  first_artifact: |-
+    Build a Lean guard with private_control_only, public_discovery_without_payload, payload_deleted, invalid_certificate_mutation, schema_denied, positive_local_control, retained_endpoint_payload, and unsupported_certificate_claim constructors.
+  claim_boundary: |-
+    Finite retained factor-certificate, public/private provenance, endpoint-payload, schema-constructor, deletion-mutation, source-union, and verifier rows only; no factor search, certificate generation, relation generation, Coppersmith/lattice/GNFS handoff, GPU or remote compute, paid API, private credential, bounty, leaderboard, or practical RSA break.
+  stop_condition: |-
+    Stop if the source-union labels cannot be mapped without changing P232/P236 meanings, if an equivalent Lean guard already exists, or if progress requires generating new certificates or factors.
+  paper_potential: |-
+    Section potential: factor-certificate source-union guard. A non-specialist abstract can say a certificate supports a factoring claim only when explicit public endpoint evidence or retained payload evidence is present; private controls, deleted payloads, and schema-denied rows are checked as non-evidence.
+  next_thread_to_tug: |-
+    Use P246's source-union table and P262's reconciliation table as finite row spines, then map P216/P232/P236 labels into accepted and denied constructors.
+  right_problem_rationale: |-
+    Fits exact-certificate verifier-boundary work and can start from finite local mutation/source-union artifacts already verified by P262.
+  deprecation_check: |-
+    Deprecate before promotion if P246, P262, or a successor already records a Lean source-union guard over the P216/P232/P236 labels rather than only an audit or independent verifier.
+  source_motivation: |-
+    P216 supplied mutation controls, P232 proved a Lean guard over certificate mutations, P236 supplied cross-family endpoint constructors, P246 joined source-union evidence, and P262 independently verified the path. The missing piece is a reusable proof-facing source-union permission guard.
+  data_and_compute_plan: |-
+    CPU-local replay of existing JSON/CSV rows plus Std-only Lean; no arithmetic search, GPUs, paid APIs, private credentials, bounties, leaderboards, remote accelerators, or GNFS tuning.
+  source_paths_or_urls:
+    - problem_216_factor_certificate_public_private_control_mutation_suite/workstreams/P216-W01-factor-certificate-control-mutation-suite/mutation_suite_report.json
+    - problem_216_factor_certificate_public_private_control_mutation_suite/workstreams/P216-W01-factor-certificate-control-mutation-suite/mutation_table.csv
+    - problem_224_endpoint_payload_deletion_monotonicity_formal_barrier/workstreams/P224-W01-endpoint-payload-deletion-monotonicity/p224_endpoint_payload_deletion_monotonicity.lean
+    - problem_232_factor_certificate_mutation_lean_guard/workstreams/P232-W01-factor-certificate-mutation-lean-guard/FactorCertificateMutationGuard.lean
+    - problem_232_factor_certificate_mutation_lean_guard/workstreams/P232-W01-factor-certificate-mutation-lean-guard/mutation_guard_report.json
+    - problem_236_cross_family_endpoint_schema_lean_core/workstreams/P236-W01-cross-family-endpoint-schema-lean-core/p236_endpoint_schema_report.json
+    - problem_246_factor_certificate_mutation_source_union_audit/workstreams/P246-W01-factor-certificate-source-union-audit/p246_factor_certificate_source_union_audit_report.json
+    - problem_246_factor_certificate_mutation_source_union_audit/workstreams/P246-W01-factor-certificate-source-union-audit/p246_factor_certificate_source_union_audit_table.csv
+    - problem_262_factor_certificate_mutation_guard_independent_verifier/workstreams/P262-W01-factor-certificate-mutation-guard-independent-verifier/p262_factor_certificate_mutation_guard_independent_verifier_report.json
+    - problem_262_factor_certificate_mutation_guard_independent_verifier/workstreams/P262-W01-factor-certificate-mutation-guard-independent-verifier/p262_factor_certificate_mutation_guard_independent_verifier_table.csv
+  publication_triage:
+    schema_version: publication_triage_v1
+    source: manager_closure_20260523T203835Z
+    abstract: |-
+      P272 closed after converting the P246/P262 factor-certificate
+      source-union audit into a deterministic CPU-local replay and Std-only
+      Lean endpoint guard. W01 covers 42 P246 row-level mutation records plus
+      five P246 bucket-level schema records, maps them into the closed P272
+      constructor vocabulary with zero silent drops, unmapped labels, invented
+      joins, unsupported endpoint promotions, schema-supported denied records,
+      or guard-verdict mismatches, and checks the Lean guard locally without
+      proof escapes. The result says explicit positive local-control or
+      retained endpoint-payload evidence is required before a finite local
+      factor-certificate source record supports an RSA-style factor claim; it
+      does not claim factor discovery, certificate generation, public-N factor
+      recovery, asymptotic speed-up, or practical RSA breakage.
+    what_happened: "P272-W01 completed the CPU-local replay, compact JSON report, mapping table, manifest entry, RESULT note, and Std-only Lean source-union guard over the named P216/P224/P232/P236/P246/P262 artifacts."
+    why_it_matters: |-
+      A non-specialist reader can treat the result as a checked audit rule: a
+      factor certificate supports a factoring claim only when explicit
+      positive local-control or retained endpoint-payload evidence is present.
+      Private controls, public discovery without retained payload, deleted
+      payloads, invalid mutations, schema-denied buckets, and unsupported
+      certificate claims are preserved as negative controls rather than
+      promoted into factor evidence.
+    stopped_because: "The scoped W01 success metric is met. Further solver work would repackage the same finite guard or broaden into new certificate generation, factor search, relation generation, lattice/GNFS work, remote compute, or practical RSA-break claims outside P272's boundary."
+    stop_category: goal_achieved
+    stop_label: "source-union Lean guard complete"
+    recommendation: section_in_publication
+    recommendation_label: "Use as factor-certificate source-union guard section material"
+    meta_review_score_100: 78
+    novelty_usefulness_score_100: 82
+    progress_score_100: 100
+    confidence_score_100: 88
+    evidence_kind: mixed_evidence
+    evidence_label: "CPU-local replay plus Std-only Lean guard over 47 finite P246/P262 source-union records"
+    started_at: "2026-05-23T20:25:34Z"
+    stopped_at: "2026-05-23T20:38:35Z"
+    reviewed_at: "2026-05-23T20:38:35Z"
+    evidence_paths:
+      - problem_272_factor_certificate_source_union_lean_guard/manager_reviews/20260523T202619Z_initial_manager_review.md
+      - problem_272_factor_certificate_source_union_lean_guard/manager_reviews/20260523T203835Z_closure_review.md
+      - problem_272_factor_certificate_source_union_lean_guard/work_orders/P272-W01-factor-certificate-source-union-lean-guard.yaml
+      - problem_272_factor_certificate_source_union_lean_guard/workstreams/P272-W01-factor-certificate-source-union-lean-guard/RESULT.md
+      - problem_272_factor_certificate_source_union_lean_guard/workstreams/P272-W01-factor-certificate-source-union-lean-guard/p272_source_union_guard_report.json
+      - problem_272_factor_certificate_source_union_lean_guard/workstreams/P272-W01-factor-certificate-source-union-lean-guard/p272_source_union_guard_table.csv
+      - problem_272_factor_certificate_source_union_lean_guard/workstreams/P272-W01-factor-certificate-source-union-lean-guard/P272SourceUnionGuard.lean
+      - problem_272_factor_certificate_source_union_lean_guard/artifacts/manifest.json
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: "2026-05-23T20:38:35Z"
+  closed_by: "problem_272_manager"
+  close_reason: "success metric met; finite factor-certificate source-union Lean guard complete"
+  close_decision_basis: |-
+    P272-W01 passes local Lean checking, replay self-test, manifest update
+    self-test, JSON parse gates, and proof-token scan. The artifact validates
+    the named predecessor expectations, maps all 42 P246 row-level records plus
+    five P246 bucket-level schema records into the closed P272 constructor
+    vocabulary, records four allowed and 43 denied guard verdicts, reports zero
+    drift and invention counters, and proves the negative and positive guard
+    theorem coverage in Std-only Lean. No W02 is opened because the finite
+    formal route is complete and the remaining useful work is manuscript
+    packaging or broader cross-problem integration.

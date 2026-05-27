@@ -1,0 +1,80 @@
+claims:
+  - id: P063-C01-reciprocal-band-range-composition
+    status: verified
+    scope: "Explicit P019 reciprocal_floor_2T_over_p fixture rows and Nat interval theorem over supplied leak bands."
+    statement: >-
+      For positive y_min, a supplied reciprocal floor leak band together with a
+      declared factor range is equivalent to membership in the intersection of
+      the reciprocal endpoint interval and that declared range; for y_min = 0,
+      the upper reciprocal endpoint is replaced by the declared factor_hi bound.
+    evidence:
+      lean_file: "workstreams/P063-W01-reciprocal-band-composition-kernel/reciprocal_band_composition_kernel.lean"
+      theorem_names:
+        - "P063.reciprocal_positive_band_range_intersection_exact"
+        - "P063.reciprocal_zero_band_range_intersection_exact"
+      check_command: "lean problem_63_reciprocal_quotient_interval_composition_kernel/workstreams/P063-W01-reciprocal-band-composition-kernel/reciprocal_band_composition_kernel.lean"
+    boundaries:
+      - "No ordinary RSA leakage claim."
+      - "No practical RSA breakage or asymptotic speed-up claim."
+      - "No quotient composition claim."
+  - id: P063-C02-p019-reciprocal-replay-zero-mismatch
+    status: verified
+    scope: "All 396 P019 rows with leak_model == reciprocal_floor_2T_over_p."
+    statement: >-
+      Exact CPU replay of the P063 band/range interval convention matches the
+      P019 recorded interval endpoints, total interval widths, and
+      expected-factor containment for every selected row.
+    evidence:
+      replay_json: "workstreams/P063-W01-reciprocal-band-composition-kernel/reciprocal_band_p019_replay.json"
+      replay_script: "workstreams/P063-W01-reciprocal-band-composition-kernel/replay_reciprocal_band_p019.py"
+      rows: 396
+      exact_leak_rows: 66
+      high_bit_truncated_rows: 330
+      zero_lower_rows: 66
+      mismatch_count: 0
+      command: "python3 problem_63_reciprocal_quotient_interval_composition_kernel/workstreams/P063-W01-reciprocal-band-composition-kernel/replay_reciprocal_band_p019.py --write-json"
+    boundaries:
+      - "Finite generated fixture replay only."
+      - "No claim beyond explicit reciprocal_floor_2T_over_p rows."
+  - id: P063-C03-quotient-band-witness-range-composition
+    status: verified
+    scope: "Explicit P019 quotient_floor_2U_times_q_over_p fixture rows and Nat interval theorem over supplied quotient leak bands."
+    statement: >-
+      For positive z_min, supplied quotient floor leak-band membership together
+      with a declared factor range is equivalent to membership in the
+      intersection of local root-witness endpoints rlo + 1 <= p <= rhi and
+      that declared factor range; for z_min = 0, only the lower witness
+      endpoint is required and the upper endpoint is supplied by factor_hi.
+    evidence:
+      lean_file: "workstreams/P063-W02-quotient-band-witness-composition-kernel/quotient_band_witness_composition_kernel.lean"
+      theorem_names:
+        - "P063.quotient_positive_band_range_witness_intersection_exact"
+        - "P063.quotient_zero_band_range_witness_intersection_exact"
+      check_command: "lean problem_63_reciprocal_quotient_interval_composition_kernel/workstreams/P063-W02-quotient-band-witness-composition-kernel/quotient_band_witness_composition_kernel.lean"
+    boundaries:
+      - "No ordinary RSA leakage claim."
+      - "No practical RSA breakage or asymptotic speed-up claim."
+      - "No new endpoint arithmetic theorem beyond the locally restated P029/P031 shapes."
+  - id: P063-C04-p019-quotient-replay-zero-mismatch
+    status: verified
+    scope: "All 396 P019 rows with leak_model == quotient_floor_2U_times_q_over_p."
+    statement: >-
+      Exact CPU replay of the P063 witness/range interval convention matches
+      the P019 recorded interval endpoints, total interval widths, and
+      expected-factor containment for every selected row, with every emitted
+      root witness satisfying the local RootSpec inequalities.
+    evidence:
+      replay_json: "workstreams/P063-W02-quotient-band-witness-composition-kernel/quotient_band_p019_replay.json"
+      replay_script: "workstreams/P063-W02-quotient-band-witness-composition-kernel/replay_quotient_band_p019.py"
+      rows: 396
+      exact_leak_rows: 66
+      high_bit_truncated_rows: 330
+      zero_z_min_rows: 66
+      lower_root_witnesses_validated: 396
+      upper_root_witnesses_validated: 330
+      mismatch_count: 0
+      root_witness_validation_failure_count: 0
+      command: "python3 problem_63_reciprocal_quotient_interval_composition_kernel/workstreams/P063-W02-quotient-band-witness-composition-kernel/replay_quotient_band_p019.py --write-json"
+    boundaries:
+      - "Finite generated fixture replay only."
+      - "No claim beyond explicit quotient_floor_2U_times_q_over_p rows."

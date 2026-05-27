@@ -1,0 +1,32 @@
+claims:
+  - id: P099-W01-finite-reason-code-replay
+    status: checked
+    statement: >-
+      The P099 W01 CPU-local replay classified all 604 P045 rows, including all
+      600 generated candidate rows and four P030 replay rows, into normalized
+      supplied-certificate reason codes with zero baseline mismatches against
+      mapped P045/P030/P074/P088 source outcomes and zero source-field blockers.
+    evidence:
+      - problem_99_lambda_cofactor_catalogue_reason_code_gate/workstreams/P099-W01-lambda-cofactor-reason-code-catalogue/reason_code_report.json
+      - problem_99_lambda_cofactor_catalogue_reason_code_gate/workstreams/P099-W01-lambda-cofactor-reason-code-catalogue/p099_reason_code_catalogue.py
+    scope: >-
+      Finite toy RSA-style semiprime rows with explicitly supplied source fields
+      from P045 and mapped P030/P074/P088 controls only.
+    excludes: >-
+      No public-N recovery, bare-lambda recovery, private-key recovery, large-N
+      behavior, Coppersmith/lattice/GNFS speedup, or practical RSA-break claim.
+  - id: P099-W01-finite-lean-reason-predicate
+    status: checked
+    statement: >-
+      The standalone Lean predicate checks representative accepted and rejected
+      P099 reason-code cases by decide, covering supplied-phi acceptance,
+      lambda/cofactor acceptance, missing cofactor rejection,
+      phi/lambda/cofactor mismatch rejection, non-square discriminant rejection,
+      and factor side-condition failure rejection.
+    evidence:
+      - problem_99_lambda_cofactor_catalogue_reason_code_gate/workstreams/P099-W01-lambda-cofactor-reason-code-catalogue/P099ReasonCodeGate.lean
+    scope: >-
+      Compact finite predicate over representative Boolean check outcomes; it is
+      not a general theorem about RSA factorization.
+    excludes: >-
+      No claim beyond the finite predicate examples checked in Lean.

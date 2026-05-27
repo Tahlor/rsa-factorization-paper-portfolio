@@ -1,0 +1,654 @@
+{
+  "cases": [
+    {
+      "N": 2386591561,
+      "branch": "plus",
+      "certificate": {
+        "N": 2386591561,
+        "branch": "plus",
+        "congruence_mod_N": {
+          "x_squared_mod_N": 489482672,
+          "y_squared_mod_N": 2375084726
+        },
+        "d": 47609,
+        "format": "p011-factor-certificate-v1",
+        "gcd_equality": {
+          "branch": "plus",
+          "value": 47609
+        },
+        "strict_bounds": {
+          "d_lt_N": true,
+          "one_lt_d": true
+        },
+        "variant": "square_congruence_gcd_plus",
+        "x": 2162071595,
+        "y": 2097791289
+      },
+      "declared_d": 47609,
+      "expected_outcome": "reject",
+      "expected_reason_code": "SQUARE_CONGRUENCE_MISMATCH",
+      "id": "w03_original_malformed_32-0_factor_recovery_sample_0",
+      "lean_ready": true,
+      "row_class": "w03_original_malformed_compact",
+      "source_artifact_path": "problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W03-cfrac-certificate-check/cfrac_certificate_result.json",
+      "source_notes": {
+        "dependency_size": 8,
+        "first_convergent_index": 7,
+        "last_convergent_index": 39673
+      },
+      "source_row_id": "32-0:factor_recovery_sample[0]",
+      "x": 2162071595,
+      "y": 2097791289
+    },
+    {
+      "N": 2386591561,
+      "branch": "plus",
+      "certificate": {
+        "N": 2386591561,
+        "branch": "plus",
+        "congruence_mod_N": {
+          "x_squared_mod_N": 2320256067,
+          "y_squared_mod_N": 428702888
+        },
+        "d": 47609,
+        "format": "p011-factor-certificate-v1",
+        "gcd_equality": {
+          "branch": "plus",
+          "value": 47609
+        },
+        "strict_bounds": {
+          "d_lt_N": true,
+          "one_lt_d": true
+        },
+        "variant": "square_congruence_gcd_plus",
+        "x": 1864461850,
+        "y": 114263408
+      },
+      "declared_d": 47609,
+      "expected_outcome": "reject",
+      "expected_reason_code": "SQUARE_CONGRUENCE_MISMATCH",
+      "id": "w03_original_malformed_32-0_factor_recovery_sample_1",
+      "lean_ready": true,
+      "row_class": "w03_original_malformed_compact",
+      "source_artifact_path": "problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W03-cfrac-certificate-check/cfrac_certificate_result.json",
+      "source_notes": {
+        "dependency_size": 10,
+        "first_convergent_index": 7,
+        "last_convergent_index": 53947
+      },
+      "source_row_id": "32-0:factor_recovery_sample[1]",
+      "x": 1864461850,
+      "y": 114263408
+    },
+    {
+      "N": 2386591561,
+      "branch": "plus",
+      "certificate": {
+        "N": 2386591561,
+        "branch": "plus",
+        "congruence_mod_N": {
+          "x_squared_mod_N": 875052066,
+          "y_squared_mod_N": 2154115460
+        },
+        "d": 47609,
+        "format": "p011-factor-certificate-v1",
+        "gcd_equality": {
+          "branch": "plus",
+          "value": 47609
+        },
+        "strict_bounds": {
+          "d_lt_N": true,
+          "one_lt_d": true
+        },
+        "variant": "square_congruence_gcd_plus",
+        "x": 384597134,
+        "y": 972402193
+      },
+      "declared_d": 47609,
+      "expected_outcome": "reject",
+      "expected_reason_code": "SQUARE_CONGRUENCE_MISMATCH",
+      "id": "w03_original_malformed_32-0_factor_recovery_sample_2",
+      "lean_ready": true,
+      "row_class": "w03_original_malformed_compact",
+      "source_artifact_path": "problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W03-cfrac-certificate-check/cfrac_certificate_result.json",
+      "source_notes": {
+        "dependency_size": 8,
+        "first_convergent_index": 7,
+        "last_convergent_index": 83117
+      },
+      "source_row_id": "32-0:factor_recovery_sample[2]",
+      "x": 384597134,
+      "y": 972402193
+    },
+    {
+      "N": 2954349899,
+      "branch": "minus",
+      "certificate": {
+        "N": 2954349899,
+        "branch": "minus",
+        "congruence_mod_N": {
+          "x_squared_mod_N": 207734835,
+          "y_squared_mod_N": 431496919
+        },
+        "d": 47287,
+        "format": "p011-factor-certificate-v1",
+        "gcd_equality": {
+          "branch": "minus",
+          "value": 2954349899
+        },
+        "strict_bounds": {
+          "d_lt_N": true,
+          "one_lt_d": true
+        },
+        "variant": "square_congruence_gcd_minus",
+        "x": 753930672,
+        "y": 1263258949
+      },
+      "declared_d": 47287,
+      "expected_outcome": "reject",
+      "expected_reason_code": "SQUARE_CONGRUENCE_MISMATCH",
+      "id": "w03_original_malformed_32-1_factor_recovery_sample_0",
+      "lean_ready": true,
+      "row_class": "w03_original_malformed_compact",
+      "source_artifact_path": "problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W03-cfrac-certificate-check/cfrac_certificate_result.json",
+      "source_notes": {
+        "dependency_size": 14,
+        "first_convergent_index": 4,
+        "last_convergent_index": 2466
+      },
+      "source_row_id": "32-1:factor_recovery_sample[0]",
+      "x": 753930672,
+      "y": 1263258949
+    },
+    {
+      "N": 2386591561,
+      "branch": "minus",
+      "certificate": {
+        "N": 2386591561,
+        "branch": "minus",
+        "congruence_mod_N": {
+          "x_squared_mod_N": 489482672,
+          "y_squared_mod_N": 489482672
+        },
+        "d": 47609,
+        "format": "p011-factor-certificate-v1",
+        "gcd_equality": {
+          "branch": "minus",
+          "value": 47609
+        },
+        "strict_bounds": {
+          "d_lt_N": true,
+          "one_lt_d": true
+        },
+        "variant": "square_congruence_gcd_minus",
+        "x": 2162071595,
+        "y": 1811955009
+      },
+      "declared_d": 47609,
+      "expected_outcome": "accept",
+      "expected_reason_code": "ACCEPT",
+      "id": "w04_compact_repair_32-0_factor_recovery_sample_0",
+      "lean_ready": true,
+      "row_class": "w04_repairable_corrected_compact",
+      "source_artifact_path": "problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W04-cfrac-y-construction-correction/cfrac_y_correction_result.json",
+      "source_notes": {
+        "decision": "repairable_with_corrected_y",
+        "p011_minus_gcd": 47609,
+        "p011_plus_gcd": 50129
+      },
+      "source_row_id": "32-0:factor_recovery_sample[0]",
+      "x": 2162071595,
+      "y": 1811955009
+    },
+    {
+      "N": 2386591561,
+      "branch": "minus",
+      "certificate": {
+        "N": 2386591561,
+        "branch": "minus",
+        "congruence_mod_N": {
+          "x_squared_mod_N": 2320256067,
+          "y_squared_mod_N": 2320256067
+        },
+        "d": 2386591561,
+        "format": "p011-factor-certificate-v1",
+        "gcd_equality": {
+          "branch": "minus",
+          "value": 2386591561
+        },
+        "strict_bounds": {
+          "d_lt_N": false,
+          "one_lt_d": true
+        },
+        "variant": "square_congruence_gcd_minus",
+        "x": 1864461850,
+        "y": 1864461850
+      },
+      "declared_d": 2386591561,
+      "expected_outcome": "reject",
+      "expected_reason_code": "STRICT_NONTRIVIAL_BOUNDS",
+      "id": "w04_compact_trivial_32-0_factor_recovery_sample_1",
+      "lean_ready": true,
+      "row_class": "w04_corrected_but_trivial_compact",
+      "source_artifact_path": "problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W04-cfrac-y-construction-correction/cfrac_y_correction_result.json",
+      "source_notes": {
+        "decision": "excluded_trivial_under_corrected_formula"
+      },
+      "source_row_id": "32-0:factor_recovery_sample[1]",
+      "x": 1864461850,
+      "y": 1864461850
+    },
+    {
+      "N": 2386591561,
+      "branch": "plus",
+      "certificate": {
+        "N": 2386591561,
+        "branch": "plus",
+        "congruence_mod_N": {
+          "x_squared_mod_N": 875052066,
+          "y_squared_mod_N": 875052066
+        },
+        "d": 47609,
+        "format": "p011-factor-certificate-v1",
+        "gcd_equality": {
+          "branch": "plus",
+          "value": 47609
+        },
+        "strict_bounds": {
+          "d_lt_N": true,
+          "one_lt_d": true
+        },
+        "variant": "square_congruence_gcd_plus",
+        "x": 384597134,
+        "y": 1535759490
+      },
+      "declared_d": 47609,
+      "expected_outcome": "accept",
+      "expected_reason_code": "ACCEPT",
+      "id": "w04_compact_repair_32-0_factor_recovery_sample_2",
+      "lean_ready": true,
+      "row_class": "w04_repairable_corrected_compact",
+      "source_artifact_path": "problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W04-cfrac-y-construction-correction/cfrac_y_correction_result.json",
+      "source_notes": {
+        "decision": "repairable_with_corrected_y",
+        "p011_minus_gcd": 2386591561,
+        "p011_plus_gcd": 47609
+      },
+      "source_row_id": "32-0:factor_recovery_sample[2]",
+      "x": 384597134,
+      "y": 1535759490
+    },
+    {
+      "N": 2954349899,
+      "branch": "minus",
+      "certificate": {
+        "N": 2954349899,
+        "branch": "minus",
+        "congruence_mod_N": {
+          "x_squared_mod_N": 207734835,
+          "y_squared_mod_N": 207734835
+        },
+        "d": 2954349899,
+        "format": "p011-factor-certificate-v1",
+        "gcd_equality": {
+          "branch": "minus",
+          "value": 2954349899
+        },
+        "strict_bounds": {
+          "d_lt_N": false,
+          "one_lt_d": true
+        },
+        "variant": "square_congruence_gcd_minus",
+        "x": 753930672,
+        "y": 753930672
+      },
+      "declared_d": 2954349899,
+      "expected_outcome": "reject",
+      "expected_reason_code": "STRICT_NONTRIVIAL_BOUNDS",
+      "id": "w04_compact_trivial_32-1_factor_recovery_sample_0",
+      "lean_ready": true,
+      "row_class": "w04_corrected_but_trivial_compact",
+      "source_artifact_path": "problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W04-cfrac-y-construction-correction/cfrac_y_correction_result.json",
+      "source_notes": {
+        "decision": "excluded_trivial_under_corrected_formula"
+      },
+      "source_row_id": "32-1:factor_recovery_sample[0]",
+      "x": 753930672,
+      "y": 753930672
+    },
+    {
+      "N": 2386591561,
+      "branch": "minus",
+      "certificate": {
+        "N": 2386591561,
+        "branch": "minus",
+        "congruence_mod_N": {
+          "x_squared_mod_N": 406425600,
+          "y_squared_mod_N": 406425600
+        },
+        "d": 47609,
+        "format": "p011-factor-certificate-v1",
+        "gcd_equality": {
+          "branch": "minus",
+          "value": 47609
+        },
+        "strict_bounds": {
+          "d_lt_N": true,
+          "one_lt_d": true
+        },
+        "variant": "square_congruence_gcd_minus",
+        "x": 781904,
+        "y": 20160
+      },
+      "declared_d": 47609,
+      "expected_outcome": "accept",
+      "expected_reason_code": "ACCEPT",
+      "id": "w04_corrected_certificate_0_32-0",
+      "lean_ready": true,
+      "row_class": "w04_corrected_certificate_sample",
+      "source_artifact_path": "problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W04-cfrac-y-construction-correction/cfrac_y_correction_result.json",
+      "source_notes": {
+        "corrected_certificate_row_id": "32-0",
+        "dependency_size": 2,
+        "first_convergent_index": 25,
+        "last_convergent_index": 31
+      },
+      "source_row_id": "corrected_certificates[0]",
+      "x": 781904,
+      "y": 20160
+    },
+    {
+      "N": 777661721203,
+      "branch": "minus",
+      "certificate": {
+        "N": 777661721203,
+        "branch": "minus",
+        "congruence_mod_N": {
+          "x_squared_mod_N": 700569,
+          "y_squared_mod_N": 700569
+        },
+        "d": 772691,
+        "format": "p011-factor-certificate-v1",
+        "gcd_equality": {
+          "branch": "minus",
+          "value": 772691
+        },
+        "strict_bounds": {
+          "d_lt_N": true,
+          "one_lt_d": true
+        },
+        "variant": "square_congruence_gcd_minus",
+        "x": 715440006574,
+        "y": 837
+      },
+      "declared_d": 772691,
+      "expected_outcome": "accept",
+      "expected_reason_code": "ACCEPT",
+      "id": "w04_corrected_certificate_16334_40-0",
+      "lean_ready": true,
+      "row_class": "w04_corrected_certificate_sample",
+      "source_artifact_path": "problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W04-cfrac-y-construction-correction/cfrac_y_correction_result.json",
+      "source_notes": {
+        "corrected_certificate_row_id": "40-0",
+        "dependency_size": 1,
+        "first_convergent_index": 317,
+        "last_convergent_index": 317
+      },
+      "source_row_id": "corrected_certificates[16334]",
+      "x": 715440006574,
+      "y": 837
+    },
+    {
+      "N": 201823560963383,
+      "branch": "minus",
+      "certificate": {
+        "N": 201823560963383,
+        "branch": "minus",
+        "congruence_mod_N": {
+          "x_squared_mod_N": 16540489,
+          "y_squared_mod_N": 16540489
+        },
+        "d": 15955553,
+        "format": "p011-factor-certificate-v1",
+        "gcd_equality": {
+          "branch": "minus",
+          "value": 15955553
+        },
+        "strict_bounds": {
+          "d_lt_N": true,
+          "one_lt_d": true
+        },
+        "variant": "square_congruence_gcd_minus",
+        "x": 181788444309751,
+        "y": 4067
+      },
+      "declared_d": 15955553,
+      "expected_outcome": "accept",
+      "expected_reason_code": "ACCEPT",
+      "id": "w04_corrected_certificate_19051_48-0",
+      "lean_ready": true,
+      "row_class": "w04_corrected_certificate_sample",
+      "source_artifact_path": "problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W04-cfrac-y-construction-correction/cfrac_y_correction_result.json",
+      "source_notes": {
+        "corrected_certificate_row_id": "48-0",
+        "dependency_size": 1,
+        "first_convergent_index": 1127,
+        "last_convergent_index": 1127
+      },
+      "source_row_id": "corrected_certificates[19051]",
+      "x": 181788444309751,
+      "y": 4067
+    },
+    {
+      "N": 36969417508919171,
+      "branch": "minus",
+      "certificate": {
+        "N": 36969417508919171,
+        "branch": "minus",
+        "congruence_mod_N": {
+          "x_squared_mod_N": 36286288338487941,
+          "y_squared_mod_N": 36286288338487941
+        },
+        "d": 259598453,
+        "format": "p011-factor-certificate-v1",
+        "gcd_equality": {
+          "branch": "minus",
+          "value": 259598453
+        },
+        "strict_bounds": {
+          "d_lt_N": true,
+          "one_lt_d": true
+        },
+        "variant": "square_congruence_gcd_minus",
+        "x": 26597978856362228,
+        "y": 59769173750
+      },
+      "declared_d": 259598453,
+      "expected_outcome": "accept",
+      "expected_reason_code": "ACCEPT",
+      "id": "w04_corrected_certificate_19570_56-0",
+      "lean_ready": true,
+      "row_class": "w04_corrected_certificate_sample",
+      "source_artifact_path": "problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W04-cfrac-y-construction-correction/cfrac_y_correction_result.json",
+      "source_notes": {
+        "corrected_certificate_row_id": "56-0",
+        "dependency_size": 3,
+        "first_convergent_index": 1113,
+        "last_convergent_index": 10962
+      },
+      "source_row_id": "corrected_certificates[19570]",
+      "x": 26597978856362228,
+      "y": 59769173750
+    },
+    {
+      "N": 2386591561,
+      "branch": "minus",
+      "certificate": {
+        "N": 2386591561,
+        "branch": "minus",
+        "congruence_mod_N": {
+          "x_squared_mod_N": 406425600,
+          "y_squared_mod_N": 406425600
+        },
+        "d": 47609,
+        "format": "p011-factor-certificate-v1",
+        "gcd_equality": {
+          "branch": "minus",
+          "value": 47609
+        },
+        "strict_bounds": {
+          "d_lt_N": true,
+          "one_lt_d": true
+        },
+        "variant": "square_congruence_gcd_minus",
+        "x": 781904
+      },
+      "declared_d": 47609,
+      "expected_outcome": "reject",
+      "expected_reason_code": "MISSING_FIELD",
+      "id": "deliberate_missing_y_field",
+      "lean_ready": false,
+      "row_class": "deliberate_malformed_dependency",
+      "source_artifact_path": "problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W04-cfrac-y-construction-correction/cfrac_y_correction_result.json",
+      "source_notes": {
+        "mutation": "certificate.y omitted"
+      },
+      "source_row_id": "corrected_certificates[0]",
+      "x": 781904,
+      "y": 20160
+    },
+    {
+      "N": 2386591561,
+      "branch": "sideways",
+      "certificate": {
+        "N": 2386591561,
+        "branch": "sideways",
+        "congruence_mod_N": {
+          "x_squared_mod_N": 406425600,
+          "y_squared_mod_N": 406425600
+        },
+        "d": 47609,
+        "format": "p011-factor-certificate-v1",
+        "gcd_equality": {
+          "branch": "sideways",
+          "value": 47609
+        },
+        "strict_bounds": {
+          "d_lt_N": true,
+          "one_lt_d": true
+        },
+        "variant": "square_congruence_gcd_minus",
+        "x": 781904,
+        "y": 20160
+      },
+      "declared_d": 47609,
+      "expected_outcome": "reject",
+      "expected_reason_code": "BAD_BRANCH",
+      "id": "deliberate_wrong_branch",
+      "lean_ready": false,
+      "row_class": "deliberate_malformed_dependency",
+      "source_artifact_path": "problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W04-cfrac-y-construction-correction/cfrac_y_correction_result.json",
+      "source_notes": {
+        "mutation": "certificate.branch and gcd_equality.branch set outside vocabulary"
+      },
+      "source_row_id": "corrected_certificates[0]",
+      "x": 781904,
+      "y": 20160
+    },
+    {
+      "N": 2386591561,
+      "branch": "minus",
+      "certificate": {
+        "N": 2386591561,
+        "branch": "minus",
+        "congruence_mod_N": {
+          "x_squared_mod_N": 406425600,
+          "y_squared_mod_N": 406425600
+        },
+        "d": 47610,
+        "format": "p011-factor-certificate-v1",
+        "gcd_equality": {
+          "branch": "minus",
+          "value": 47609
+        },
+        "strict_bounds": {
+          "d_lt_N": true,
+          "one_lt_d": true
+        },
+        "variant": "square_congruence_gcd_minus",
+        "x": 781904,
+        "y": 20160
+      },
+      "declared_d": 47610,
+      "expected_outcome": "reject",
+      "expected_reason_code": "DECLARED_GCD_MISMATCH",
+      "id": "deliberate_mismatched_declared_gcd",
+      "lean_ready": false,
+      "row_class": "deliberate_malformed_dependency",
+      "source_artifact_path": "problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W04-cfrac-y-construction-correction/cfrac_y_correction_result.json",
+      "source_notes": {
+        "mutation": "certificate.d incremented while gcd_equality.value remains recomputed value"
+      },
+      "source_row_id": "corrected_certificates[0]",
+      "x": 781904,
+      "y": 20160
+    },
+    {
+      "N": 2386591561,
+      "branch": "minus",
+      "certificate": {
+        "N": 2386591561,
+        "branch": "minus",
+        "congruence_mod_N": {
+          "x_squared_mod_N": 406425600,
+          "y_squared_mod_N": 406425600
+        },
+        "d": 2386591561,
+        "format": "p011-factor-certificate-v1",
+        "gcd_equality": {
+          "branch": "minus",
+          "value": 2386591561
+        },
+        "strict_bounds": {
+          "d_lt_N": false,
+          "one_lt_d": true
+        },
+        "variant": "square_congruence_gcd_minus",
+        "x": 20160,
+        "y": 20160
+      },
+      "declared_d": 2386591561,
+      "expected_outcome": "reject",
+      "expected_reason_code": "STRICT_NONTRIVIAL_BOUNDS",
+      "id": "deliberate_failed_strict_nontrivial_bounds",
+      "lean_ready": false,
+      "row_class": "deliberate_malformed_dependency",
+      "source_artifact_path": "problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W04-cfrac-y-construction-correction/cfrac_y_correction_result.json",
+      "source_notes": {
+        "mutation": "x=y so minus gcd is N"
+      },
+      "source_row_id": "corrected_certificates[0]",
+      "x": 20160,
+      "y": 20160
+    }
+  ],
+  "claim_boundary": "This artifact checks only the finite named P014/P011 supplied square-congruence fixture rows in cfrac_certificate_linter_fixtures.json. It does not certify relation generation, CFRAC speed, asymptotic behavior, GNFS behavior, practical RSA breakage, or any row outside this fixture set.",
+  "fixture_set": "P059-W01-cfrac-certificate-linter-fixtures",
+  "reason_code_vocabulary": [
+    "ACCEPT",
+    "MISSING_FIELD",
+    "BAD_BRANCH",
+    "SQUARE_CONGRUENCE_MISMATCH",
+    "GCD_EQUALITY_MISMATCH",
+    "DECLARED_GCD_MISMATCH",
+    "STRICT_NONTRIVIAL_BOUNDS"
+  ],
+  "source_digests": {
+    "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/CERTIFICATE_FORMAT.md": "d2556e257bd677fbb5f62f892ee5203efd2875312d894c78bfa74c41efea14e2",
+    "problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W03-cfrac-certificate-check/RESULT.md": "6397af824ec918a62df78a218a652e9a34b76cc1842fc534dd3d30ef7fca43bc",
+    "problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W03-cfrac-certificate-check/cfrac_certificate_result.json": "7104e437f264d0b6fc81f3b8b466e927d81bff756721e517127df4a533aa5e5f",
+    "problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W04-cfrac-y-construction-correction/RESULT.md": "dc8b9b05d56ac4719eded72a210779fa15ecd2a7a63f05530f81e3ee12b1ad11",
+    "problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W04-cfrac-y-construction-correction/cfrac_y_correction_result.json": "48dc728def5966322326d56c61de65b327aa8329135d49048974a72e7b0f87dd"
+  },
+  "work_order_id": "P059-W01-cfrac-certificate-linter-fixtures"
+}

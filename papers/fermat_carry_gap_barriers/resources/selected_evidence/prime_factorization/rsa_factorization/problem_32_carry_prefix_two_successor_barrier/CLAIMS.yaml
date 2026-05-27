@@ -1,0 +1,39 @@
+claims:
+  - id: P032-W01-C1
+    status: supported
+    kind: checked_lean_skeleton
+    statement: |-
+      The Lean theorem `two_successors_for_public_parity` checks the finite
+      Boolean successor core: for any fixed old-prefix parity and public column
+      parity, the induced required parity for the newly introduced bit pair has
+      exactly two compatible assignments among the four Boolean pairs. The
+      theorem `next_carry_is_recurrence_value` checks that, after the pair is
+      fixed, the next carry is the defined recurrence value.
+    evidence:
+      - problem_32_carry_prefix_two_successor_barrier/workstreams/P032-W01-two-successor-recurrence-and-p021-replay/two_successor_recurrence.lean
+    verification:
+      - lean problem_32_carry_prefix_two_successor_barrier/workstreams/P032-W01-two-successor-recurrence-and-p021-replay/two_successor_recurrence.lean
+      - rg -n "s[o]rry|adm[i]t|ax[i]om|uns[a]fe" problem_32_carry_prefix_two_successor_barrier/workstreams/P032-W01-two-successor-recurrence-and-p021-replay
+    boundary: |-
+      This is a checked finite parity skeleton, not yet a full Lean theorem
+      over arbitrary balanced m-bit schoolbook factor prefixes and index bounds.
+  - id: P032-W01-C2
+    status: supported
+    kind: replay_evidence
+    statement: |-
+      The P032 replay of P021 W01 covers all eight recorded rows and reports
+      zero mismatches. The 24-bit and 32-bit rows match P021 on completed
+      status, branch count, leaf count, singleton-agreement status, and first
+      non-doubling top-bit column. The 40-bit and 48-bit rows match P021 on
+      branch_count 524287, live-state count 262144, cutoff at column 18, and
+      zero nonpublic forced-bit fraction at cutoff.
+    evidence:
+      - problem_32_carry_prefix_two_successor_barrier/workstreams/P032-W01-two-successor-recurrence-and-p021-replay/replay_p021_w01.py
+      - problem_32_carry_prefix_two_successor_barrier/workstreams/P032-W01-two-successor-recurrence-and-p021-replay/p021_replay_summary.json
+    verification:
+      - python3 problem_32_carry_prefix_two_successor_barrier/workstreams/P032-W01-two-successor-recurrence-and-p021-replay/replay_p021_w01.py --write-json
+      - python3 -m json.tool problem_32_carry_prefix_two_successor_barrier/workstreams/P032-W01-two-successor-recurrence-and-p021-replay/p021_replay_summary.json >/dev/null
+    boundary: |-
+      This is an exact replay of P021 W01 public carry-prefix row evidence, not
+      a practical factorization claim, private-bit leakage claim, solver
+      benchmark, or theorem for all semiprimes.

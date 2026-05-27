@@ -1,0 +1,92 @@
+problem:
+  id: problem_246
+  title: "Factor Certificate Mutation Source Union Audit"
+  slug: factor_certificate_mutation_source_union_audit
+  created_at: 2026-05-23T07:47:36Z
+  source_candidate: "candidate_factor_certificate_mutation_source_union_audit_20260523T071539Z"
+  contribution_route: "barrier_result"
+  source_type: "self_originated"
+  summary: |-
+    Audit factor-certificate mutation labels against the cross-family endpoint schema and existing Lean guard.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "empirical_demo"
+  success_metric: |-
+    Join P216/P224/P227/P232/P236 with zero source-count drift, zero unmapped certificate labels, and zero schema-supported rows for private_control_only, public_control_only, payload_deleted, invalid_certificate_mutation, or unsupported_certificate_claim cases.
+  baseline: |-
+    P216 factor-certificate mutation suite, P224 endpoint payload deletion barrier, P227 endpoint evidence refresh, P232 factor-certificate mutation Lean guard, and P236 endpoint schema core.
+  selection_score: "8"
+  selection_rationale: |-
+    P232 proves the factor-certificate mutation guard, but a source-union audit would check how its labels line up with the newer P236 cross-family endpoint schema and P227 refresh matrix.
+  first_artifact: |-
+    Emit a source-union audit table with certificate_payload_present, private_control_only, public_control_only, payload_deleted, invalid_certificate_mutation, schema_supported, schema_denied, and unsupported_certificate_claim labels.
+  claim_boundary: |-
+    Finite retained factor-certificate, public/private control, mutation, endpoint-payload, direct-divisibility, square-congruence, and schema-constructor rows only; no factor search, relation generation, certificate discovery, GNFS tuning, GPU or remote compute, paid API, private credential, bounty, leaderboard, or practical RSA break.
+  stop_condition: |-
+    Stop if P216/P232/P236 row keys cannot be joined deterministically, if P232 already contains a source-union audit report, or if progress requires discovering new factor certificates.
+  paper_potential: |-
+    Appendix potential: factor-certificate source-union audit. A non-specialist abstract can say valid divisor or square-congruence payloads are factor evidence, while public/private controls and payload-deleted mutations are regression tests; the audit checks that the formal schema keeps those cases separate.
+  next_thread_to_tug: |-
+    Use P216 mutation rows and P232 verdicts as the certificate spine, then map each label into P236 schema-supported or schema-denied buckets.
+  right_problem_rationale: |-
+    Fits exact-certificate verifier-boundary work and starts from closed local reports.
+  deprecation_check: |-
+    Deprecate before promotion if P232 or P236 already records a certificate-family source-union audit with P216 coverage.
+  source_motivation: |-
+    P216 supplied finite certificate mutations, P232 formalized them in Lean, and P236 gave a cross-family endpoint schema. The audit tests that schema-level reuse preserves the certificate-specific boundary.
+  data_and_compute_plan: |-
+    CPU-local JSON/CSV join and invariant checks; no new certificates, GPUs, paid APIs, private credentials, bounties, leaderboards, remote accelerators, or GNFS tuning.
+  source_paths_or_urls:
+    - problem_216_factor_certificate_public_private_control_mutation_suite/workstreams/P216-W01-factor-certificate-control-mutation-suite/mutation_suite_report.json
+    - problem_216_factor_certificate_public_private_control_mutation_suite/workstreams/P216-W01-factor-certificate-control-mutation-suite/mutation_table.csv
+    - problem_224_endpoint_payload_deletion_monotonicity_formal_barrier/workstreams/P224-W01-endpoint-payload-deletion-monotonicity/p224_endpoint_payload_deletion_monotonicity_report.json
+    - problem_227_cross_family_endpoint_evidence_triage_refresh/workstreams/P227-W01-cross-family-endpoint-evidence-refresh-matrix/p227_cross_family_endpoint_evidence_refresh_report.json
+    - problem_232_factor_certificate_mutation_lean_guard/workstreams/P232-W01-factor-certificate-mutation-lean-guard/mutation_guard_report.json
+    - problem_232_factor_certificate_mutation_lean_guard/workstreams/P232-W01-factor-certificate-mutation-lean-guard/FactorCertificateMutationGuard.lean
+    - problem_236_cross_family_endpoint_schema_lean_core/workstreams/P236-W01-cross-family-endpoint-schema-lean-core/p236_endpoint_schema_report.json
+  publication_triage:
+    schema_version: publication_triage_v1
+    source: manager_close_review_20260523T080323Z
+    abstract: |-
+      Problem 246 closed after W01 produced a deterministic CPU-local source-union audit for the finite factor-certificate mutation family. The checker reconciles the 42-row P216/P232 mutation spine and the five P227/P236 P216 verdict buckets with zero row-count drift, zero represented-count drift, zero unmapped certificate labels, and zero schema-supported denied or endpoint-payload-missing public-control records. P224 also agrees as a 42-row endpoint-payload deletion vocabulary/count baseline. The result is appendix-grade boundary evidence: valid retained certificate payloads remain separated from private controls, public controls without payloads, payload-deleted cases, invalid mutations, and unsupported certificate claims. No new factorization method, certificate discovery route, or RSA break is claimed.
+    what_happened: "W01 completed the scoped source-union checker, JSON report, CSV audit table, RESULT note, and manifest update; manager review re-ran the self-test and closed the route as appendix material."
+    why_it_matters: |-
+      P216 and P232 already check the certificate mutation guard, while P227 and P236 summarize the same evidence family in broader endpoint-schema terms. A source-union audit can catch accidental overpromotion when row-level mutation evidence is compressed into cross-family buckets.
+    stopped_because: |-
+      The declared finite success metric is met. W01 checks the named local P216/P224/P227/P232/P236 artifacts at their native granularity, records all relevant zero-drift counters, and preserves the bucket-only limitation for P227/P236 instead of inventing row joins. No narrower solver work remains without duplicating the completed audit or widening into new certificate discovery, factor search, relation generation, Coppersmith/lattice/GNFS work, remote compute, or practical RSA-break claims.
+    stop_category: goal_achieved
+    stop_label: "finite source-union audit complete"
+    recommendation: appendix_or_footnote
+    recommendation_label: "Use as factor-certificate source-union appendix"
+    meta_review_score_100: 68
+    novelty_usefulness_score_100: 76
+    progress_score_100: 100
+    confidence_score_100: 86
+    evidence_kind: empirical_evaluation
+    evidence_label: "CPU-local source-union audit over 42 mutation rows and five schema buckets"
+    started_at: "2026-05-23T07:47:36Z"
+    stopped_at: "2026-05-23T08:03:23Z"
+    evidence_paths:
+      - problem_246_factor_certificate_mutation_source_union_audit/workstreams/P246-W01-factor-certificate-source-union-audit/p246_factor_certificate_source_union_audit.py
+      - problem_246_factor_certificate_mutation_source_union_audit/workstreams/P246-W01-factor-certificate-source-union-audit/p246_factor_certificate_source_union_audit_report.json
+      - problem_246_factor_certificate_mutation_source_union_audit/workstreams/P246-W01-factor-certificate-source-union-audit/p246_factor_certificate_source_union_audit_table.csv
+      - problem_246_factor_certificate_mutation_source_union_audit/workstreams/P246-W01-factor-certificate-source-union-audit/RESULT.md
+      - problem_246_factor_certificate_mutation_source_union_audit/artifacts/manifest.json
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: "2026-05-23T08:03:23Z"
+  closed_by: "problem_246_manager"
+  close_reason: "success metric met; finite factor-certificate source-union audit complete"
+  close_decision_basis: |-
+    P246-W01 met the finite success metric by reconciling the 42-row P216/P232
+    mutation spine, the five P227/P236 P216 verdict buckets, and the P224
+    endpoint-payload deletion vocabulary/count baseline. The W01 report records
+    zero P216/P232 row-count drift, zero P216/P232 mutation-id symmetric
+    difference, zero P227/P216 and P236/P227 represented-count drift, zero
+    unmapped certificate labels, zero schema-supported denied row or bucket
+    records, zero supported public-control rows without endpoint payload, zero
+    P224 invented join markers, and zero unsupported endpoint promotions. P227
+    and P236 remain bucket-granularity evidence, so the route closes as
+    appendix material rather than opening a speculative W02.

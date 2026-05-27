@@ -1,0 +1,82 @@
+claims:
+  - id: P008-W01-C1
+    status: supported_by_artifact
+    updated_at: "2026-05-21T18:11:09Z"
+    statement: >-
+      On deterministic generated balanced semiprimes with total N bit sizes
+      16, 17, and 18, WECP-w fixed windows 2, 3, and 4 inferred zero additional
+      factor bits over the width-1 baseline while recording no contradictions
+      and no incorrect singleton inferences.
+    evidence:
+      - problem_8_carry_propagation_window_barrier/workstreams/P008-W01-carry-window-propagation-benchmark/carry_window_results.json
+      - problem_8_carry_propagation_window_barrier/workstreams/P008-W01-carry-window-propagation-benchmark/carry_window_summary.csv
+      - problem_8_carry_propagation_window_barrier/workstreams/P008-W01-carry-window-propagation-benchmark/RESULT.md
+    scope: >-
+      Small generated samples only; exact WECP-w propagation as implemented;
+      not a theorem for all fixed windows and not a practical factoring claim.
+  - id: P008-W02-C1
+    status: supported_by_artifact
+    updated_at: "2026-05-21T18:23:31Z"
+    statement: >-
+      The P008-W01 ambiguity audit contains representative WECP-w local
+      windows of widths 2, 3, and 4 on the recorded 16-bit generated sample
+      whose listed schoolbook column equations admit at least two compatible
+      local completions with different factor-bit assignments, while the
+      P008-W01 non-baseline rows for widths 2, 3, and 4 infer zero additional
+      factor bits over the width-1 baseline and remain below the 25 percent
+      additional inferred-bit threshold.
+    evidence:
+      - problem_8_carry_propagation_window_barrier/workstreams/P008-W01-carry-window-propagation-benchmark/carry_window_results.json
+      - problem_8_carry_propagation_window_barrier/workstreams/P008-W01-carry-window-propagation-benchmark/carry_window_summary.csv
+      - problem_8_carry_propagation_window_barrier/workstreams/P008-W02-finite-window-ambiguity-note/witness_table.json
+      - problem_8_carry_propagation_window_barrier/workstreams/P008-W02-finite-window-ambiguity-note/NOTE.md
+    scope: >-
+      Empirical and artifact-specific; limited to exact WECP-w, exact
+      schoolbook multiplication constraints, and the deterministic P008-W01
+      generated samples. The witness lemma checks only the extracted local
+      rows and is not a theorem for arbitrary propagation rules, larger
+      windows, all semiprimes, or practical RSA factoring.
+  - id: P008-W03-C1
+    status: supported_by_artifact
+    updated_at: "2026-05-21T18:41:09Z"
+    statement: >-
+      The P008-W03 exact local checker verifies a WECP-w local ambiguity family
+      for widths 2 through 10: using the lower w product bits of 21, two listed
+      local schoolbook completions satisfy every checked column equation and
+      differ at least on factor bits p1 and q1. The width 2, 3, and 4 generated
+      rows reproduce the selected P008-W02 witness local bits, carry sequences,
+      and product bits.
+    evidence:
+      - problem_8_carry_propagation_window_barrier/workstreams/P008-W03-parametric-ambiguity-family/local_window_family.py
+      - problem_8_carry_propagation_window_barrier/workstreams/P008-W03-parametric-ambiguity-family/family_table.json
+      - problem_8_carry_propagation_window_barrier/workstreams/P008-W03-parametric-ambiguity-family/NOTE.md
+      - problem_8_carry_propagation_window_barrier/workstreams/P008-W03-parametric-ambiguity-family/RESULT.md
+    scope: >-
+      Exact local schoolbook windows for the named WECP-w setting only; verified
+      for widths 2 through 10 by the checker output. This is not a practical
+      RSA factoring claim, not a global factor non-uniqueness theorem, not a
+      claim about arbitrary propagation rules or all semiprimes, and not
+      evidence about SAT/SMT, GNFS, or Coppersmith side information.
+  - id: P008-W04-C1
+    status: supported_by_artifact
+    updated_at: "2026-05-21T18:51:43Z"
+    statement: >-
+      For every integer local width w >= 2, the exact WECP-w schoolbook window
+      on the lower w product bits of 21 admits two local completions satisfying
+      every listed column equation by the base-2 carry recurrence: Completion A
+      has p_i=1 for i in {0,2,4} within the window and q_0=1, while Completion
+      B has p_i=1 for i in {0,1,2} within the window and q_i=1 for i in {0,1}.
+      The two completions differ on p1 and q1. P008-W03 cross-checks the same
+      statement for widths 2 through 10.
+    evidence:
+      - problem_8_carry_propagation_window_barrier/workstreams/P008-W04-all-width-local-ambiguity-proof/NOTE.md
+      - problem_8_carry_propagation_window_barrier/workstreams/P008-W04-all-width-local-ambiguity-proof/RESULT.md
+      - problem_8_carry_propagation_window_barrier/workstreams/P008-W03-parametric-ambiguity-family/local_window_family.py
+      - problem_8_carry_propagation_window_barrier/workstreams/P008-W03-parametric-ambiguity-family/family_table.json
+    scope: >-
+      Exact local schoolbook windows for the named WECP-w setting only, starting
+      at the least significant column and using the lower w bits of 21. This is
+      not a practical RSA factoring claim, not a global factor non-uniqueness
+      theorem, not an impossibility theorem for arbitrary propagation rules or
+      all semiprimes, and not evidence about SAT/SMT, GNFS, or Coppersmith side
+      information.

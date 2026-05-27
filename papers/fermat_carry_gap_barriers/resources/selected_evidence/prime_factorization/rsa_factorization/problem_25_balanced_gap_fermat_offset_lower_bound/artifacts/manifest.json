@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "commands": [
+        "lean problem_25_balanced_gap_fermat_offset_lower_bound/workstreams/P025-W01-balanced-gap-offset-lower-bound/balanced_gap_offset_lower_bound.lean",
+        "rg -n \"sorry|admit|axiom|unsafe\" problem_25_balanced_gap_fermat_offset_lower_bound/workstreams/P025-W01-balanced-gap-offset-lower-bound"
+      ],
+      "created_at": "2026-05-22T03:48:18Z",
+      "description": "Standalone Lean certificate for the balanced-gap Fermat offset lower bound.",
+      "parameters": {
+        "imports": "Std",
+        "theorems": [
+          "offset_lower_bound_from_half_gap",
+          "offset_lower_bound_from_upper_factor_bound"
+        ]
+      },
+      "path": "problem_25_balanced_gap_fermat_offset_lower_bound/workstreams/P025-W01-balanced-gap-offset-lower-bound/balanced_gap_offset_lower_bound.lean",
+      "sha256": "9305991d0e5b2fc25cc2a7455535b8acaabffc0aa84c04c83c3576954a6af4a4",
+      "type": "lean_certificate"
+    },
+    {
+      "commands": [
+        "python3 problem_25_balanced_gap_fermat_offset_lower_bound/workstreams/P025-W01-balanced-gap-offset-lower-bound/generate_balanced_gap_fixtures.py --self-test --write-json"
+      ],
+      "created_at": "2026-05-22T03:48:18Z",
+      "description": "Deterministic CPU fixture generator and verifier for balanced odd semiprimes.",
+      "parameters": {
+        "bits": [
+          32,
+          48,
+          64,
+          80
+        ],
+        "samples_per_bits": 2,
+        "seed": "P025-W01-deterministic-v1"
+      },
+      "path": "problem_25_balanced_gap_fermat_offset_lower_bound/workstreams/P025-W01-balanced-gap-offset-lower-bound/generate_balanced_gap_fixtures.py",
+      "sha256": "af64eec5237f0797e886814dd5f42fd40553b015ccd2e85146de56e1733c2f47",
+      "type": "fixture_generator"
+    },
+    {
+      "commands": [
+        "python3 problem_25_balanced_gap_fermat_offset_lower_bound/workstreams/P025-W01-balanced-gap-offset-lower-bound/generate_balanced_gap_fixtures.py --self-test --write-json",
+        "python3 -m json.tool problem_25_balanced_gap_fermat_offset_lower_bound/workstreams/P025-W01-balanced-gap-offset-lower-bound/balanced_gap_fixtures.json >/dev/null"
+      ],
+      "created_at": "2026-05-22T03:48:18Z",
+      "description": "Compact fixture JSON with eight generated balanced odd semiprime rows and per-row self-test booleans.",
+      "parameters": {
+        "bits": [
+          32,
+          48,
+          64,
+          80
+        ],
+        "samples_per_bits": 2,
+        "seed": "P025-W01-deterministic-v1"
+      },
+      "path": "problem_25_balanced_gap_fermat_offset_lower_bound/workstreams/P025-W01-balanced-gap-offset-lower-bound/balanced_gap_fixtures.json",
+      "sha256": "0e42ad47c6f66fd06beb5feab9e68027d4807ba8fed856d9833c250400b98f12",
+      "type": "fixture_json"
+    },
+    {
+      "commands": [],
+      "created_at": "2026-05-22T03:48:18Z",
+      "description": "Workstream result summary with commands, theorem names, fixture checks, and claim boundaries.",
+      "path": "problem_25_balanced_gap_fermat_offset_lower_bound/workstreams/P025-W01-balanced-gap-offset-lower-bound/RESULT.md",
+      "sha256": "bbe0e7844e9f97c67ed8c3318f8cfcb65220f25f6aded327a5d801896a5128ed",
+      "type": "result_note"
+    }
+  ],
+  "created_at": "2026-05-22T03:40:55Z",
+  "problem": "problem_25",
+  "updated_at": "2026-05-22T03:48:18Z"
+}

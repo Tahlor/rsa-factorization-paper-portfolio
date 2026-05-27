@@ -1,0 +1,95 @@
+problem:
+  id: problem_105
+  title: "Multiplier Certificate Payload Completeness Gate"
+  slug: multiplier_certificate_payload_completeness_gate
+  created_at: 2026-05-22T21:27:54Z
+  source_candidate: "candidate_multiplier_certificate_payload_completeness_gate_20260522T204446Z"
+  contribution_route: "barrier_result"
+  source_type: "self_originated"
+  summary: |-
+    Check that supplied multiplier square certificates carry enough fields to distinguish Fermat offsets from square-congruence transfer evidence.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "empirical_demo"
+  success_metric: |-
+    Classify all 12 P033 fixture rows, 5 emitted P033 precondition rows, 240 P034/P069 retained rows through the P087 report, and 10 P091 payload fixtures with zero expected-outcome drift; no square-congruence-transfer row may be labelled exact Fermat-offset evidence without the required offset and parity fields.
+  baseline: |-
+    P087 multiplier certificate offset normal form, P033 multiplier square certificate source gate, P034 multiplier square-to-Fermat bridge, P069 same-parity minimum offset gate, and P091 factor certificate payload normal form.
+  selection_score: "8"
+  selection_rationale: |-
+    The candidate gives managers a simple intake rule: a supplied multiplier certificate must carry source, parity, offset, square, and endpoint payload fields before it can support even a bounded Fermat-offset claim. It is a narrow local linter, not a new multiplier search.
+  first_artifact: |-
+    Build a CPU-local payload linter over P033/P034/P069/P087/P091 retained rows that checks required fields for multiplier, parity, midpoint/offset, square witness, source class, and nontrivial factor endpoint.
+  claim_boundary: |-
+    Claims are limited to finite payload-completeness checks for supplied multiplier certificates on retained toy RSA-style rows. No public multiplier discovery, Coppersmith/lattice route, GNFS tuning, factor database lookup, remote/GPU compute, paid/private resource, or practical RSA break is claimed.
+  stop_condition: |-
+    Stop if P087 already exposes every required field with no additional completeness boundary, if source rows cannot be joined without inventing fields, or if the linter cannot emit machine-readable verdicts.
+  paper_potential: |-
+    Appendix-note potential: define a completeness checklist for multiplier square certificates. The non-specialist story is that checking a supplied square relation is useful, but it is not the same as discovering the first Fermat offset unless the payload proves that exact boundary.
+  next_thread_to_tug: |-
+    Extract the P087 joined rows, define the required-field table, replay P091-style payload verdicts, and report any missing fields as claim-boundary blockers.
+  right_problem_rationale: |-
+    Fits the frontier as a precise factorization-certificate barrier adjacent to multiplier and Fermat-offset mechanisms.
+  deprecation_check: |-
+    Deprecate before promotion if an active or closed problem already covers this exact gate, if the first artifact cannot remain CPU-local or Lean-checkable, or if the claim would require bounties, leaderboards, routine GNFS tuning, GPU/remote acceleration, paid APIs, private credentials, broad source collection, or a practical RSA-break assertion beyond the stated boundary.
+  source_motivation: |-
+    P087 shows when supplied multiplier certificates become exact Fermat offset rows and when they remain square-congruence transfer metadata; P091 supplies a general payload normal-form validator. A completeness gate would ensure future multiplier-certificate rows include the exact fields needed before claiming first-offset factorization evidence.
+  data_and_compute_plan: |-
+    CPU-local JSON report join and linter only, with optional Lean predicate over required-field labels; no multiplier sweeps, remote compute, GPU work, paid APIs, private credentials, lattice/GNFS tuning, bounties, or leaderboard work.
+  source_paths_or_urls:
+    - problem_87_multiplier_certificate_offset_normal_form_gate/STATUS.md
+    - problem_87_multiplier_certificate_offset_normal_form_gate/workstreams/P087-W01-certificate-offset-normal-form-gate/certificate_offset_normal_form_report.json
+    - problem_87_multiplier_certificate_offset_normal_form_gate/workstreams/P087-W01-certificate-offset-normal-form-gate/certificate_offset_normal_form_gate.lean
+    - problem_33_multiplier_certificate_source_gate/STATUS.md
+    - problem_34_multiplier_fermat_offset_transfer_barrier/STATUS.md
+    - problem_69_multiplier_same_parity_minimum_offset_gate/workstreams/P069-W01-same-parity-minimum-offset-gate/same_parity_minimum_offset_replay.json
+    - problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/validation_report.json
+  publication_triage:
+    schema_version: publication_triage_v1
+    source: manager_closure_20260522T214004Z
+    abstract: |-
+      Problem 105 produced a finite payload-completeness gate for supplied multiplier certificates. W01 built a CPU-local linter and required-field table over the P087/P091 source artifacts: 12 P033 fixture rows, 5 P033 emitted precondition rows, P087's aggregate count for 240 P034/P069 joined rows, 51 selected square-found P034/P069 rows retained in detail, and 10 P091 schema-control fixtures. The report records zero expected-outcome drift and zero transfer-only square-congruence rows mislabeled as exact Fermat-offset evidence. This is certificate-boundary evidence, not a multiplier search or factoring method.
+    what_happened: "W01 created a required-field spec, pure-Python linter, JSON report, RESULT note, and manifest entry for the multiplier-certificate payload completeness gate; manager review closed the route after re-running the self-test and validating JSON artifacts."
+    why_it_matters: |-
+      A supplied square relation can be useful transfer metadata without proving where Fermat's scan first succeeds. A finite completeness checklist prevents transfer-only multiplier rows from being cited as exact offset evidence unless the payload exposes the required normal-form fields.
+    stopped_because: |-
+      The declared finite success metric is met. W01 checks the requested retained rows/control fixtures with all drift counters equal to zero and preserves the aggregate-only boundary for P087 rows that were not retained in detail. No narrower solver work remains without restating the linter, duplicating P087/P091, or widening into unsupported multiplier discovery, Coppersmith/lattice/GNFS work, remote compute, or practical RSA-break claims.
+    stop_category: goal_achieved
+    stop_label: "finite payload-completeness gate complete"
+    recommendation: appendix_or_footnote
+    recommendation_label: "Use as multiplier-certificate payload checklist appendix"
+    meta_review_score_100: 70
+    novelty_usefulness_score_100: 76
+    progress_score_100: 100
+    confidence_score_100: 88
+    evidence_kind: empirical_evaluation
+    evidence_label: "CPU-local payload linter over P087/P091 retained rows with zero drift"
+    started_at: "2026-05-22T21:27:54Z"
+    stopped_at: "2026-05-22T21:40:04Z"
+    evidence_paths:
+      - problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/multiplier_payload_completeness_spec.md
+      - problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/multiplier_payload_completeness_linter.py
+      - problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/multiplier_payload_completeness_report.json
+      - problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/RESULT.md
+      - problem_105_multiplier_certificate_payload_completeness_gate/artifacts/manifest.json
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: "2026-05-22T21:40:04Z"
+  closed_by: "problem_105_manager"
+  close_reason: "success metric met; finite multiplier-certificate payload completeness gate complete"
+  close_decision_basis: |-
+    P105-W01 met the finite success metric by building a CPU-local linter and
+    JSON report over the cited P087/P091 artifacts. It checks all 12 P033
+    fixture rows, all 5 P033 emitted precondition rows, P087's aggregate count
+    for all 240 P034/P069 joined rows, all 51 selected square-found P034/P069
+    rows retained in detail, and all 10 P091 schema-control fixtures. The
+    report records zero P087 replay mismatch fields, zero P105 per-row payload
+    check drift, zero P087 aggregate count drift, zero P091 expected-outcome
+    drift, and zero transfer-only rows labeled exact Fermat-offset evidence.
+    P087's 70 mod-4 obstruction rows and 119 scan-cap-exhausted rows remain
+    aggregate-count evidence with retained examples, not invented per-row
+    payloads. No P105-W02 is opened because the remaining work would only
+    repackage the checked table or widen beyond the finite supplied-certificate
+    payload boundary.

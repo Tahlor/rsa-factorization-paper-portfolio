@@ -1,0 +1,46 @@
+claims:
+  - id: P034-C01-factor-pair-offset-transfer
+    status: checked
+    scope: supplied_target_factor_pair
+    statement: >-
+      For a supplied target T with an explicit same-parity factor pair encoded
+      by T = u*v, v = u + 2*B, and midpoint A = u+B, Fermat's square-gap row
+      is A*A = T + B*B; from a ceil-square-root witness s with s <= A, the
+      scan offset for that pair is A - s.
+    evidence:
+      - problem_34_multiplier_fermat_offset_transfer_barrier/workstreams/P034-W01-factor-pair-offset-transfer/factor_pair_offset_transfer.lean
+      - theorem: factor_pair_midpoint_square_gap
+      - theorem: supplied_pair_midpoint_after_ceil_sqrt
+      - theorem: supplied_pair_offset_square_gap
+    limitations: >-
+      This is a supplied factor-pair offset transfer statement. It does not
+      assert that public multipliers producing useful pairs can be found.
+  - id: P034-C02-first-success-explicit-no-earlier-premise
+    status: checked
+    scope: supplied_target_first_success_boundary
+    statement: >-
+      If no earlier Fermat square row exists for T between s and A, then the
+      supplied same-parity pair's offset A - s is the first Fermat success
+      offset for that row.
+    evidence:
+      - problem_34_multiplier_fermat_offset_transfer_barrier/workstreams/P034-W01-factor-pair-offset-transfer/factor_pair_offset_transfer.lean
+      - theorem: first_success_from_no_earlier_square
+    limitations: >-
+      The work order used the explicit no-earlier-square premise form rather
+      than a quantified minimum theorem over all same-parity factor pairs.
+  - id: P034-C03-p017-retained-row-replay-zero-mismatch
+    status: checked
+    scope: deterministic_p017_retained_rows
+    statement: >-
+      Replaying all 240 retained P017 public multiplier rows recomputes the
+      near-square score, first-offset disposition, gcd branches, and mod-4
+      skip disposition with zero mismatches; 51 rows have square/gcd recovery
+      explanations and 70 rows are verified as kN == 2 mod 4 no-square skips.
+    evidence:
+      - problem_34_multiplier_fermat_offset_transfer_barrier/workstreams/P034-W01-factor-pair-offset-transfer/replay_p017_multiplier_offsets.py
+      - problem_34_multiplier_fermat_offset_transfer_barrier/workstreams/P034-W01-factor-pair-offset-transfer/p017_multiplier_offset_replay.json
+      - problem_34_multiplier_fermat_offset_transfer_barrier/workstreams/P034-W01-factor-pair-offset-transfer/RESULT.md
+    limitations: >-
+      This is finite fixture evidence over the retained P017 rows only. It is
+      not an asymptotic RSA claim, not a new multiplier search, and not a
+      practical factorization claim.

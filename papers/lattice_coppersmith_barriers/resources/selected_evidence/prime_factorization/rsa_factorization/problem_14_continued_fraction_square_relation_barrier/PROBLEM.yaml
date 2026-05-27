@@ -1,0 +1,67 @@
+problem:
+  id: problem_14
+  title: "Continued-Fraction Square Relation Barrier"
+  slug: continued_fraction_square_relation_barrier
+  created_at: 2026-05-21T19:26:41Z
+  source_candidate: "candidate_continued_fraction_square_relation_barrier_20260521T183808Z"
+  contribution_route: "barrier_result"
+  source_type: "self_originated"
+  summary: |-
+    Use continued-fraction square congruences as a CPU-local null model for RSA relation-generation barriers.
+  domain: "cryptanalysis"
+  field: "cryptanalysis"
+  progress_mode: "empirical_demo"
+  success_metric: |-
+    A benchmark table over 32, 40, 48, and 56 bit semiprimes reports relation yield per 100k convergents, runtime, smoothness rate, and gcd-verified factors; positive success requires at least 3x the P003/P004 yield at two adjacent bit sizes.
+  baseline: |-
+    P003/P004 relation-generation attempts found smooth relation scarcity; the baseline is P003-W02's prime-product multiplier yield curve and P004's no-improvement residue-guided multiplier benchmark.
+  selection_score: "8"
+  selection_rationale: |-
+    Novelty/importance/tractability: tests a distinct public-N relation source, informs future CVP claims, and uses deterministic small-instance evidence.
+  first_artifact: |-
+    Implement a reproducible continued-fraction relation benchmark and compare relation yield per candidate and per second against P003-W02 and P004-W01 on matched 32-56 bit samples.
+  claim_boundary: |-
+    Claims are limited to continued-fraction square-congruence relation yield and gcd-verified toy recoveries under a fixed CPU budget. This is not GNFS tuning and not a practical RSA-breaking claim.
+  stop_condition: |-
+    Stop if yields are not statistically above P003/P004 under equal CPU budgets, or if any positive result depends on hidden factor-equivalent information.
+  paper_potential: |-
+    A bounded comparison note showing whether simple continued-fraction square relations already match or dominate proposed small relation generators for RSA semiprimes.
+  next_thread_to_tug: |-
+    If relation yield beats the closed baselines, require proof-carrying gcd certificates; if not, use the null result as a barrier for future public-N-only relation generators.
+  right_problem_rationale: |-
+    It fits the frontier because it is RSA relation-generation barrier work with a named baseline and a local first artifact.
+  deprecation_check: |-
+    This is not routine GNFS or leaderboard work; it is a bounded relation-source null model for RSA square-congruence claims, compared against existing local relation baselines.
+  source_motivation: |-
+    P003 and P004 closed because public relation yield collapsed; a continued-fraction null model can tell whether future relation generators beat a simple classical square-congruence baseline.
+  data_and_compute_plan: |-
+    CPU-only exact arithmetic over deterministic balanced semiprime seeds. Generate sqrt(N) continued-fraction convergents, collect square-congruence candidates, smoothness data, and nontrivial gcd verification.
+  source_paths_or_urls:
+    - problem_3_prime_lattice_cvp_barriers/STATUS.md
+    - problem_3_prime_lattice_cvp_barriers/workstreams/P003-W04-smoothness-bottleneck-barrier-note/BARRIER_NOTE.md
+    - problem_4_residue_guided_multiplier_relations/STATUS.md
+    - RESEARCH_FRONTIER_2026-05-21.md
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: "2026-05-21T23:24:59Z"
+  closed_by: "problem_14_manager"
+  close_reason: "success metric met; bounded continued-fraction relation-yield and corrected certificate appendix complete"
+  decision_basis: >-
+    Closed by manager review 2026-05-21T23:24:59Z: P014-W02 produced the
+    deterministic CPU-local CFRAC-style relation-yield benchmark on balanced
+    generated RSA-style semiprimes at 32, 40, 48, and 56 bits, two samples per
+    bit size, factor-base bound 97, and 100000 convergents per sample. P014-W03
+    independently replayed the W02 rows and certified the relation-yield rows
+    and adjacent-bit 3x gate while rejecting the original compact W02
+    factor-recovery samples as square-congruence certificates. P014-W04
+    corrected the certificate formula to x = prod(p_k) mod N and
+    y = sqrt(prod(r_k)) mod N with no denominator product, preserving relation
+    rows with zero drift and validating 19772 corrected nontrivial-gcd toy-grid
+    certificates. P014-W05 extracted a compact paper appendix and validated all
+    19772 corrected certificates with zero mismatches. No non-speculative
+    RSA-factorization successor remains inside this continued-fraction
+    toy-grid claim boundary without widening into larger sweeps, GNFS,
+    lattice/Coppersmith pivots, hidden-factor parameter selection, Lean work,
+    asymptotic claims, or practical-break claims.

@@ -1,0 +1,32 @@
+claims:
+  - id: P262-C01
+    status: supported
+    kind: finite_independent_verification
+    statement: |-
+      The P262 W01 verifier independently re-parsed the named P216, P232, and
+      P246 factor-certificate mutation artifacts and reconciled all 42 P216
+      mutation rows exactly once to P232 verdicts and P246 row labels with zero
+      mismatch rows. The checked local evidence has verdict counts of 3
+      `public_discovery`, 3 `rejected_endpoint_payload_missing`, 6
+      `rejected_private_seeded_only`, 27 `rejected_schema_invalid`, and 3
+      `rejected_unsupported_public_claim`; P246 row permissions are 3
+      `allowed_positive_local_control` and 39 `denied`.
+    evidence:
+      - problem_262_factor_certificate_mutation_guard_independent_verifier/workstreams/P262-W01-factor-certificate-mutation-guard-independent-verifier/p262_factor_certificate_mutation_guard_independent_verifier_report.json
+      - problem_262_factor_certificate_mutation_guard_independent_verifier/workstreams/P262-W01-factor-certificate-mutation-guard-independent-verifier/p262_factor_certificate_mutation_guard_independent_verifier_table.csv
+      - problem_262_factor_certificate_mutation_guard_independent_verifier/artifacts/manifest.json
+    verification:
+      verifier_status: passed
+      reconciliation_rows: 42
+      mismatch_rows: 0
+      p232_lean_status: passed
+      p232_lean_returncode: 0
+      p232_forbidden_token_hits: 0
+      p232_theorem_names_match_report: true
+    boundary: |-
+      Finite CPU-local verification over named P216/P232/P246 mutation artifacts
+      only. This does not claim factor discovery, certificate generation,
+      relation generation, public-N factor recovery, asymptotic speed-up,
+      Coppersmith/lattice/GNFS progress, GPU or remote compute relevance, paid
+      API use, private credentials, bounties, leaderboards, or practical RSA
+      breakage.

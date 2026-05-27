@@ -1,0 +1,49 @@
+problem:
+  id: problem_74
+  title: "Lambda Cofactor Divisor-Set Formal Gate"
+  slug: lambda_cofactor_divisor_set_formal_gate
+  created_at: 2026-05-22T10:47:42Z
+  source_candidate: "candidate_lambda_cofactor_divisor_set_formal_gate_20260522T093912Z"
+  contribution_route: "unpublished_formalization"
+  source_type: "self_originated"
+  summary: |-
+    Formalize the finite cofactor-candidate boundary for lambda(N) side information.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "lean_proof"
+  success_metric: |-
+    Lean checks one supplied-cofactor acceptance lemma and one ambiguous-candidate predicate lemma, or records the exact missing lemma, and CPU replay reports zero mismatches on selected P045 rows.
+  baseline: |-
+    P045 bare-lambda cofactor ambiguity catalogue, P030 supplied lambda-with-cofactor theorem, and P015 exact-D recovery.
+  selection_score: "10"
+  selection_rationale: |-
+    Novelty: turns P045's empirical cofactor ambiguity into a checked finite predicate. Importance: Carmichael-lambda leakage claims are easy to overstate. Tractability: divisor checks, supplied cofactor predicates, and discriminant-square predicates are finite arithmetic over stored rows.
+  first_artifact: |-
+    Define a Lean finite candidate-cofactor predicate for supplied lambda(N) rows and replay one accepted P030-style row plus one ambiguous P045 candidate row.
+  claim_boundary: |-
+    Claims are limited to explicitly supplied lambda(N) and candidate cofactor records for toy RSA-style semiprimes. No bare-lambda recovery from public N, no private-key recovery, and no practical RSA break is claimed.
+  stop_condition: |-
+    Stop if every checkable theorem needs the true supplied cofactor and no ambiguous candidate predicate remains distinct from P030, or if P045 rows lack replayable cofactor fields.
+  paper_potential: |-
+    Publishable as a narrow RSA semiprime factorization-barrier note if the first artifact turns the sourced ambiguity or certificate boundary into reproducible CPU evidence or a Lean-checkable statement.
+  next_thread_to_tug: |-
+    Closed after W01 met the finite gate success metric; no open solver thread remains.
+  right_problem_rationale: |-
+    Fits the frontier as a precise RSA semiprime leakage-barrier formalization with local fixture replay.
+  deprecation_check: |-
+    Closed complete after W01; reopen only for a new claim-bounded theorem target or replay gap beyond manuscript packaging.
+  source_motivation: |-
+    P045 found zero non-P030 bare-lambda promotions while P030 factors only when a cofactor is explicitly supplied. A finite divisor-set predicate would preserve the exact boundary between certified lambda/cofactor leakage and ambiguous candidate cofactors.
+  data_and_compute_plan: |-
+    Lean skeleton plus compact CPU replay over existing JSON; no remote compute, GPU work, paid APIs, private credentials, GNFS tuning, or lattice sweeps.
+  source_paths_or_urls:
+    - problem_45_bare_lambda_cofactor_ambiguity_gate/STATUS.md
+    - problem_45_bare_lambda_cofactor_ambiguity_gate/workstreams/P045-W01-bare-lambda-cofactor-catalogue/catalogue.json
+    - problem_30_totient_carmichael_leak_certificate_boundary/workstreams/P030-W01-phi-lambda-bridge-certificate/PhiLambdaBridge.lean
+    - problem_15_discriminant_residue_ambiguity_barrier/workstreams/P015-W03-exact-d-lean-formalization/ExactDRecovery.lean
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: 2026-05-22T11:07:00Z
+  closure_reason: "W01 met finite supplied-lambda/cofactor-candidate gate success metric; no further narrow solver work order justified."

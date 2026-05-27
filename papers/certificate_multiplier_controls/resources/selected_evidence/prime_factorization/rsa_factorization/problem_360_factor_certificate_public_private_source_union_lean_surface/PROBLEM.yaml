@@ -1,0 +1,100 @@
+problem:
+  id: problem_360
+  title: "Factor-Certificate Public/Private Source-Union Lean Surface"
+  slug: factor_certificate_public_private_source_union_lean_surface
+  created_at: 2026-05-24T01:45:22Z
+  source_candidate: "candidate_factor_certificate_public_private_source_union_lean_surface_20260524T013111Z"
+  contribution_route: "unpublished_formalization"
+  source_type: "self_originated"
+  summary: |-
+    Formalize the factor-certificate public/private source-union crosswalk as a Lean-checkable boundary.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "lean_proof"
+  success_metric: |-
+    Represent all 42 P343 crosswalk rows, preserve P314 allowed=3 denied=39, name mut_006/mut_017/mut_028 as the only public payload rows, and prove zero unsupported/private/malformed/missing-payload/control public-factor-evidence promotions.
+  baseline: |-
+    P343 public/private source-union crosswalk, P314 factor-certificate theorem surface, P328 public/private control theorem index, P232 Lean guard, and P262 independent verifier.
+  selection_score: "9"
+  selection_rationale: |-
+    Highest new backlog item because factor-certificate language carries the greatest practical-RSA-break overclaim risk. The first artifact is finite and checkable: 42 named rows, three allowed payloads, and 39 denied or fail-closed controls.
+  first_artifact: |-
+    A Lean skeleton and companion CSV representing the 42 P343 rows, with three public payload rows allowed and all private, malformed, missing-payload, and unsupported-public-claim rows denied.
+  claim_boundary: |-
+    Finite factor-certificate mutation ids, public/private control labels, source-union theorem rows, and explicit public payload identifiers only. No certificate generation, factor recovery, hidden-source discovery, Coppersmith/lattice/GNFS work, remote/GPU compute, paid/private resources, bounties, leaderboards, or practical RSA-break claim is in scope.
+  stop_condition: |-
+    Stop if the 42-row P343/P314/P328 ids drift, if the three public payload ids cannot be represented without inference, or if the route would require creating new certificate payloads.
+  paper_potential: |-
+    Section/appendix potential: factor-certificate public/private source-union Lean surface. It would give non-specialist readers a checked statement that only three explicit public certificate payload rows count as factor evidence while private controls, malformed rows, missing payloads, and unsupported public claims remain denied.
+  next_thread_to_tug: |-
+    Use P343's row spine, map mut_006, mut_017, and mut_028 as the only public payload constructors, and encode every other P328/P314 status as fail-closed.
+  right_problem_rationale: |-
+    Fits exact certificate verifier boundaries and can start from compact local CSV/JSON plus existing Lean guard files.
+  deprecation_check: |-
+    Deprecate if P343 is extended with an equivalent Lean theorem surface before promotion, or if P314/P328 theorem names already subsume the crosswalk rule.
+  source_motivation: |-
+    P343 preserved P314 allowed=3 denied=39 and P328/P262 42-row agreement, reporting zero unsupported, private, malformed, missing-payload, control, or absent-key public-factor-evidence promotions.
+  data_and_compute_plan: |-
+    CPU-local replay of the 42-row crosswalk plus a Std-only Lean skeleton over public-payload and fail-closed constructors; no new certificates or factor search.
+  source_paths_or_urls:
+    - problem_343_factor_certificate_public_private_source_union_crosswalk/workstreams/P343-W01-public-private-source-union-crosswalk/p343_public_private_source_union_crosswalk_report.json
+    - problem_343_factor_certificate_public_private_source_union_crosswalk/workstreams/P343-W01-public-private-source-union-crosswalk/p343_public_private_source_union_crosswalk.csv
+    - problem_314_factor_certificate_source_union_theorem_surface_matrix/workstreams/P314-W01-theorem-surface-matrix/p314_theorem_surface_report.json
+    - problem_314_factor_certificate_source_union_theorem_surface_matrix/workstreams/P314-W01-theorem-surface-matrix/P314TheoremSurface.lean
+    - problem_328_factor_certificate_public_private_control_theorem_index/workstreams/P328-W01-public-private-control-theorem-index/p328_public_private_control_theorem_index_report.json
+    - problem_232_factor_certificate_mutation_lean_guard/workstreams/P232-W01-factor-certificate-mutation-lean-guard/FactorCertificateMutationGuard.lean
+    - problem_262_factor_certificate_mutation_guard_independent_verifier/workstreams/P262-W01-factor-certificate-mutation-guard-independent-verifier/p262_factor_certificate_mutation_guard_independent_verifier_report.json
+  publication_triage:
+    schema_version: publication_triage_v1
+    source: manager_closure_20260524T015533Z
+    abstract: |-
+      P360 completed a compact Lean-checkable surface and deterministic CSV
+      replay for the P343 public/private source-union crosswalk. The artifact
+      represents all 42 named mutation rows, keeps only mut_006, mut_017, and
+      mut_028 as public payload rows, and checks that malformed,
+      private-control, missing-payload, unsupported-public-claim, and control
+      rows do not promote to public factor evidence. No new factoring method or
+      RSA break is claimed; the result is a checked boundary that reduces
+      overclaim risk around factor-certificate language.
+    what_happened: "P360-W01 produced a Std-only Lean file, deterministic Python replay, compact CSV, JSON report, summary, manifest entry, and RESULT.md; manager review reran the Lean check, replay self-test, forbidden-token scan, and JSON validations."
+    why_it_matters: |-
+      A checked surface can support a section or appendix explaining that the certificate pathway is a guardrail over named local artifacts, not a public-N factoring mechanism: exactly three explicit public payload rows count as factor evidence and 39 other rows remain denied or fail-closed.
+    stopped_because: "The finite Lean-surface success metric is complete: 42 unique represented rows, P314 allowed=3 and denied=39, public payload permission only for mut_006/mut_017/mut_028, zero forbidden public promotions, passing Lean check, passing replay self-test, and no remaining non-duplicative solver gap."
+    stop_category: goal_achieved
+    stop_label: "finite public/private source-union Lean surface complete"
+    recommendation: section_in_publication
+    recommendation_label: "Use as a section or appendix theorem surface"
+    meta_review_score_100: 68
+    novelty_usefulness_score_100: 90
+    progress_score_100: 100
+    confidence_score_100: 88
+    evidence_kind: mixed_evidence
+    evidence_label: "Checked finite Lean surface over replayed P343 crosswalk"
+    started_at: "2026-05-24T01:45:22Z"
+    stopped_at: "2026-05-24T01:55:33Z"
+    evidence_paths:
+      - problem_360_factor_certificate_public_private_source_union_lean_surface/workstreams/P360-W01-lean-source-union-surface/P360SourceUnionSurface.lean
+      - problem_360_factor_certificate_public_private_source_union_lean_surface/workstreams/P360-W01-lean-source-union-surface/p360_source_union_surface_replay.py
+      - problem_360_factor_certificate_public_private_source_union_lean_surface/workstreams/P360-W01-lean-source-union-surface/p360_source_union_surface.csv
+      - problem_360_factor_certificate_public_private_source_union_lean_surface/workstreams/P360-W01-lean-source-union-surface/p360_source_union_surface_report.json
+      - problem_360_factor_certificate_public_private_source_union_lean_surface/workstreams/P360-W01-lean-source-union-surface/p360_source_union_surface_summary.md
+      - problem_360_factor_certificate_public_private_source_union_lean_surface/workstreams/P360-W01-lean-source-union-surface/RESULT.md
+      - problem_360_factor_certificate_public_private_source_union_lean_surface/artifacts/manifest.json
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: "2026-05-24T01:55:33Z"
+  closed_by: "problem_360_manager"
+  close_reason: "success metric met; public/private source-union Lean surface complete"
+  close_decision_basis: |-
+    P360-W01 covers the fixed 42-row P343 public/private source-union crosswalk
+    exactly once and preserves P314 allowed=3 and denied=39. Its deterministic
+    replay reports final public-payload permission only for mut_006, mut_017,
+    and mut_028, with zero unsupported, private, malformed, missing-payload, or
+    control public-factor-evidence promotions. The Std-only Lean surface checks
+    locally and proves that public payload permission implies membership in the
+    three named public payload ids; the replay self-test, JSON validations, and
+    forbidden Lean-token scan passed during manager review. No further solver
+    work order is opened because remaining work would be manuscript packaging or
+    duplicate replay, not a new RSA-factorization artifact.

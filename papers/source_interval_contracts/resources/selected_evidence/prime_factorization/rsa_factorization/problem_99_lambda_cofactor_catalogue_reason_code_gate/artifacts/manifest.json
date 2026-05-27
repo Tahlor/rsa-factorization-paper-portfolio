@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "path": "problem_99_lambda_cofactor_catalogue_reason_code_gate/workstreams/P099-W01-lambda-cofactor-reason-code-catalogue/p099_reason_code_catalogue.py",
+      "sha256": "5c6812cb5365b7c6f53b9d6f1e0f48ec2dc9d0b03442e5b80cdce992a5a52ad5",
+      "type": "script"
+    },
+    {
+      "path": "problem_99_lambda_cofactor_catalogue_reason_code_gate/workstreams/P099-W01-lambda-cofactor-reason-code-catalogue/reason_code_report.json",
+      "sha256": "9b3a7f6bbe66a62d75b5f55c0abde5ffe4fcd7add7073933f1a310cff7cc6cf0",
+      "type": "report"
+    },
+    {
+      "path": "problem_99_lambda_cofactor_catalogue_reason_code_gate/workstreams/P099-W01-lambda-cofactor-reason-code-catalogue/SCHEMA_NOTE.md",
+      "sha256": "1003befdeb8b8f2ce73a8aab436b3a44222492f603aef8a71fc98c38a13d3945",
+      "type": "schema_note"
+    },
+    {
+      "path": "problem_99_lambda_cofactor_catalogue_reason_code_gate/workstreams/P099-W01-lambda-cofactor-reason-code-catalogue/P099ReasonCodeGate.lean",
+      "sha256": "be78ff0ef89dffe79aeb54a5e964c4fc935947cec53e6bfd5503531e3344007e",
+      "type": "lean"
+    },
+    {
+      "path": "problem_99_lambda_cofactor_catalogue_reason_code_gate/workstreams/P099-W01-lambda-cofactor-reason-code-catalogue/RESULT.md",
+      "sha256": "302fccc3466f31c000e219ece82145c0b845444a1f4f04a46575574c08d9c136",
+      "type": "result"
+    }
+  ],
+  "commands": [
+    "python3 problem_99_lambda_cofactor_catalogue_reason_code_gate/workstreams/P099-W01-lambda-cofactor-reason-code-catalogue/p099_reason_code_catalogue.py --self-test",
+    "lean problem_99_lambda_cofactor_catalogue_reason_code_gate/workstreams/P099-W01-lambda-cofactor-reason-code-catalogue/P099ReasonCodeGate.lean",
+    "rg -n \"s[o]rry|adm[i]t|ax[i]om|uns[a]fe\" problem_99_lambda_cofactor_catalogue_reason_code_gate/workstreams/P099-W01-lambda-cofactor-reason-code-catalogue",
+    "python3 -m json.tool problem_99_lambda_cofactor_catalogue_reason_code_gate/workstreams/P099-W01-lambda-cofactor-reason-code-catalogue/reason_code_report.json >/dev/null",
+    "python3 -m json.tool problem_99_lambda_cofactor_catalogue_reason_code_gate/artifacts/manifest.json >/dev/null"
+  ],
+  "created_at": "2026-05-22T21:03:27Z",
+  "inputs": [
+    {
+      "path": "problem_45_bare_lambda_cofactor_ambiguity_gate/workstreams/P045-W01-bare-lambda-cofactor-catalogue/catalogue.json",
+      "sha256": "d98c8e38430357612902452e8fd6e599de2b49a9e1e7949cb8149ab6cfad869f"
+    },
+    {
+      "path": "problem_30_totient_carmichael_leak_certificate_boundary/workstreams/P030-W01-phi-lambda-bridge-certificate/results.json",
+      "sha256": "304bc8e5e39d611eba88daadc4ef09f41768b0be9688442433432b9d8b20b5a3"
+    },
+    {
+      "path": "problem_74_lambda_cofactor_divisor_set_formal_gate/workstreams/P074-W01-lambda-cofactor-divisor-set-formal-gate/replay_report.json",
+      "sha256": "288fe7f3429107020de53c58f98116c17a19064f13e34b7ebab55737785401da"
+    },
+    {
+      "path": "problem_88_phi_lambda_dual_source_consistency_gate/workstreams/P088-W01-dual-source-consistency-gate/replay_report.json",
+      "sha256": "ed9406c66efb7e02843e4376ca21696a0a17e63a2484a1e8ee2422d38910856a"
+    }
+  ],
+  "parameters": {
+    "expected_p045_generated_rows": 600,
+    "expected_p045_p030_replay_rows": 4,
+    "normalized_reason_codes": [
+      "accept_exact_D_supplied_phi",
+      "accept_exact_D_lambda_cofactor",
+      "reject_missing_cofactor",
+      "reject_phi_lambda_cofactor_mismatch",
+      "reject_discriminant_not_square",
+      "reject_factor_side_condition_failure"
+    ]
+  },
+  "problem": "problem_99",
+  "updated_at": "2026-05-22T21:06:10Z",
+  "work_order": "P099-W01-lambda-cofactor-reason-code-catalogue"
+}

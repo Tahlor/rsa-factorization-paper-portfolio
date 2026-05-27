@@ -1,0 +1,162 @@
+{
+  "artifacts": [
+    {
+      "aggregate_guard_totals": {
+        "P214": {
+          "count_drift": 0,
+          "inherited_drift": 0,
+          "invalid_json": 0,
+          "invented_provenance": 0,
+          "missing_inputs": 0,
+          "retained_predecessor_rows_promoted_beyond_p201": 0,
+          "silent_drops": 0,
+          "unknown_labels_or_verdicts": 0
+        },
+        "P216": {
+          "invented_factor_evidence": 0,
+          "private_seeded_only_public_discovery": 0,
+          "public_claims_without_endpoint_payload": 0,
+          "schema_invalid_acceptances": 0,
+          "silent_drops": 0,
+          "unknown_taxonomy_labels": 0,
+          "unsupported_public_claims_accepted": 0
+        },
+        "P217": {
+          "accepted_endpoint_rows_without_retained_singleton_direct_payload_or_provenance_evidence": 0,
+          "approximate_phi_positive_width_promotions": 0,
+          "balance_ratio_source_only_promotions": 0,
+          "deterministic_mutation_count": 45,
+          "fermat_context_only_promotions": 0,
+          "inherited_drift": 0,
+          "missing_singleton_or_payload_promotions": 0,
+          "provenance_only_promotions": 0,
+          "silent_drops": 0,
+          "unsupported_phi_balance_endpoint_promotions": 0
+        },
+        "P219": {
+          "endpoint_promotion_count": 0,
+          "endpoint_promotions_without_exact_square_or_endpoint_certificate": 0,
+          "exact_square_rows_without_payload_complete": 0,
+          "expected_actual_mismatches": 0,
+          "mutation_count": 160,
+          "source_policy_only_acceptances": 0,
+          "transfer_only_acceptances": 0
+        },
+        "P219_inherited_p204": {
+          "constructor_vocabulary": [
+            "endpoint_certificate_present",
+            "exact_square_endpoint",
+            "fermat_offset_payload",
+            "multiplier_certificate_payload",
+            "payload_complete",
+            "row_level_unjoinable",
+            "source_policy_only",
+            "transfer_permission",
+            "unsupported_multiplier_endpoint"
+          ],
+          "denied_constructor_promotions": 0,
+          "endpoint_certificate_rows": 0,
+          "endpoint_source_allowed_rows": 0,
+          "fail_closed_guard_violations": 0,
+          "permission_vocabulary": [
+            "allow_endpoint_source_certificate",
+            "deny_missing_payload",
+            "deny_offset_only",
+            "deny_parity_only",
+            "deny_row_level_unjoinable",
+            "deny_source_policy_only",
+            "deny_source_unknown",
+            "deny_transfer_only",
+            "deny_unsupported_multiplier_endpoint"
+          ],
+          "retained_rows": 20,
+          "silent_drops": 0
+        }
+      },
+      "allowed_control_count_total": 25,
+      "claim_boundary": "Finite local endpoint-evidence triage over named P208, P214, P216, P217, and P219 artifacts only; no new factor recovery, public leakage, asymptotic speed-up, or practical RSA break claim.",
+      "command_lines": [
+        "python3 problem_227_cross_family_endpoint_evidence_triage_refresh/workstreams/P227-W01-cross-family-endpoint-evidence-refresh-matrix/build_cross_family_endpoint_evidence_refresh_matrix.py --self-test",
+        "python3 problem_227_cross_family_endpoint_evidence_triage_refresh/workstreams/P227-W01-cross-family-endpoint-evidence-refresh-matrix/build_cross_family_endpoint_evidence_refresh_matrix.py --self-test --update-manifest",
+        "python3 -m json.tool problem_227_cross_family_endpoint_evidence_triage_refresh/workstreams/P227-W01-cross-family-endpoint-evidence-refresh-matrix/p227_cross_family_endpoint_evidence_refresh_report.json >/dev/null",
+        "python3 -m json.tool problem_227_cross_family_endpoint_evidence_triage_refresh/artifacts/manifest.json >/dev/null"
+      ],
+      "denied_row_count_total": 381,
+      "id": "P227-W01-cross-family-endpoint-evidence-refresh-matrix",
+      "kind": "cross_family_endpoint_evidence_refresh_matrix",
+      "matrix_family_counts": {
+        "P186_certificate_public_discovery_control": 1,
+        "P193_lattice_scarcity_permission": 1,
+        "P194_carry_embedding_projection_permission": 1,
+        "P198_dependency_public_discovery_payload": 1,
+        "P200_sum_residue_discriminant_bridge": 1,
+        "P214_cfrac_endpoint_retention": 2,
+        "P216_factor_certificate_mutation_controls": 5,
+        "P217_approx_phi_mutation_controls": 10,
+        "P219_multiplier_payload_source_mutation_controls": 6
+      },
+      "matrix_row_count": 28,
+      "output_paths": [
+        {
+          "key": "script",
+          "path": "problem_227_cross_family_endpoint_evidence_triage_refresh/workstreams/P227-W01-cross-family-endpoint-evidence-refresh-matrix/build_cross_family_endpoint_evidence_refresh_matrix.py",
+          "sha256": "f9db4a06205a7b082b734a272794ceee9535393008324d56e2bb5c9d44298e4c"
+        },
+        {
+          "key": "json_report",
+          "path": "problem_227_cross_family_endpoint_evidence_triage_refresh/workstreams/P227-W01-cross-family-endpoint-evidence-refresh-matrix/p227_cross_family_endpoint_evidence_refresh_report.json",
+          "sha256": "dd83bb2b00b9eace35cdb2f1fd277a72f126899a56bf3420254e5d93c0088ea6"
+        },
+        {
+          "key": "csv_matrix",
+          "path": "problem_227_cross_family_endpoint_evidence_triage_refresh/workstreams/P227-W01-cross-family-endpoint-evidence-refresh-matrix/p227_cross_family_endpoint_evidence_refresh_matrix.csv",
+          "sha256": "b2aed9890046bf2006566e12debefddfa95c917ec002bdd0f5b643d28336fbc1"
+        },
+        {
+          "key": "result",
+          "path": "problem_227_cross_family_endpoint_evidence_triage_refresh/workstreams/P227-W01-cross-family-endpoint-evidence-refresh-matrix/RESULT.md",
+          "sha256": "c69a289890bfe2a6f09183fd17e37924e9f7e8e240f7ea5694fa11c91d86982b"
+        }
+      ],
+      "problem_id": "problem_227",
+      "source_counts": {
+        "P208_matrix_rows": 42,
+        "P214_boundary_rows": 117,
+        "P216_mutation_rows": 42,
+        "P217_mutation_rows": 45,
+        "P219_mutation_rows": 160,
+        "P219_retained_P204_rows": 20
+      },
+      "source_paths": [
+        {
+          "key": "P208",
+          "path": "problem_208_cross_family_endpoint_evidence_triage_matrix/workstreams/P208-W01-cross-family-endpoint-evidence-triage-matrix/cross_family_endpoint_evidence_triage_matrix.json",
+          "sha256": "bc8d07977c2edb5ca7d3a94c1887447f220636ab4108d775f7df35376ba27f2b"
+        },
+        {
+          "key": "P214",
+          "path": "problem_214_cfrac_certificate_retention_endpoint_boundary/workstreams/P214-W01-cfrac-endpoint-retention-boundary-table/p214_cfrac_endpoint_boundary_report.json",
+          "sha256": "01cce46ffeaf6cfb2bf157db4b3cef6c7a8b1643b26f7d7e67d76dc172d39585"
+        },
+        {
+          "key": "P216",
+          "path": "problem_216_factor_certificate_public_private_control_mutation_suite/workstreams/P216-W01-factor-certificate-control-mutation-suite/mutation_suite_report.json",
+          "sha256": "4dcde64a4face1d48efc92fd64e5f71edaec8a3c8e0526954305664616e255cf"
+        },
+        {
+          "key": "P217",
+          "path": "problem_217_approx_phi_balance_interval_mutation_suite/workstreams/P217-W01-approx-phi-balance-interval-mutation-suite/approx_phi_balance_interval_mutation_report.json",
+          "sha256": "75b568c03744f10e96ad820be8f5c185640bc3e50dc1426298242f21e86abc96"
+        },
+        {
+          "key": "P219",
+          "path": "problem_219_multiplier_certificate_transfer_payload_mutation_suite/workstreams/P219-W01-p204-payload-source-mutation-suite/p219_payload_source_mutation_report.json",
+          "sha256": "6d0f1ec889da11c2ade295d1d7b4b558c3c8e2298fa60676a3a4c5dfe9c2b491"
+        }
+      ],
+      "unsupported_factor_claim_promoted_count": 0
+    }
+  ],
+  "created_at": "2026-05-23T06:11:37Z",
+  "problem": "problem_227"
+}

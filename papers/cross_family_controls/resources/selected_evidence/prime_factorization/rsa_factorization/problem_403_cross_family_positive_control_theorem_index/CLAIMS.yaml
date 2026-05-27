@@ -1,0 +1,34 @@
+claims:
+  - id: P403-W01-theorem-index-no-promotion
+    status: checked
+    statement: >-
+      Over the fixed local P376 positive-control ledger, P403-W01 represents all
+      101 ledger rows exactly once, preserves the P319/P330/P360/P364/P371/P372
+      positive-control and denied totals, attaches only explicit predecessor
+      theorem/source labels or fail-closed missing/structural statuses, and the
+      Std-only Lean surface proves that valid P403 theorem-index rows cannot
+      promote unsupported endpoint or factor evidence.
+    evidence:
+      - problem_403_cross_family_positive_control_theorem_index/workstreams/P403-W01-positive-control-theorem-index/p403_positive_control_theorem_index_report.json
+      - problem_403_cross_family_positive_control_theorem_index/workstreams/P403-W01-positive-control-theorem-index/p403_positive_control_theorem_index.csv
+      - problem_403_cross_family_positive_control_theorem_index/workstreams/P403-W01-positive-control-theorem-index/P403PositiveControlTheoremIndex.lean
+      - problem_403_cross_family_positive_control_theorem_index/workstreams/P403-W01-positive-control-theorem-index/RESULT.md
+      - problem_376_cross_family_endpoint_positive_control_ledger/workstreams/P376-W01-cross-family-positive-control-ledger/p376_cross_family_positive_control_ledger_report.json
+      - problem_376_cross_family_endpoint_positive_control_ledger/workstreams/P376-W01-cross-family-positive-control-ledger/p376_cross_family_positive_control_ledger.csv
+      - problem_319_cross_family_endpoint_evidence_publication_spine/workstreams/P319-W01-publication-spine-index/p319_publication_spine_report.json
+      - problem_330_cross_family_endpoint_publication_boundary_independent_replay/workstreams/P330-W01-cross-family-boundary-replay/p330_cross_family_boundary_replay_report.json
+      - problem_360_factor_certificate_public_private_source_union_lean_surface/workstreams/P360-W01-lean-source-union-surface/P360SourceUnionSurface.lean
+      - problem_364_endpoint_positive_constructor_deletion_rollup_lean_surface/workstreams/P364-W01-endpoint-positive-constructor-deletion-rollup-lean-surface/p364_endpoint_positive_constructor_deletion_rollup_report.json
+      - problem_371_supplied_bit_mixed_radix_source_boundary_lean_surface/workstreams/P371-W01-supplied-bit-mixed-radix-denial-surface/p371_denial_surface.lean
+      - problem_372_prime_lattice_forbidden_label_independent_lean_surface/workstreams/P372-W01-forbidden-label-independent-lean-surface/p372_forbidden_label_independent_surface.lean
+    verified_by:
+      - python3 problem_403_cross_family_positive_control_theorem_index/workstreams/P403-W01-positive-control-theorem-index/p403_positive_control_theorem_index.py --self-test
+      - python3 problem_403_cross_family_positive_control_theorem_index/workstreams/P403-W01-positive-control-theorem-index/p403_positive_control_theorem_index.py --self-test --update-manifest
+      - lean problem_403_cross_family_positive_control_theorem_index/workstreams/P403-W01-positive-control-theorem-index/P403PositiveControlTheoremIndex.lean
+      - rg -n "s[o]rry|adm[i]t|ax[i]om|const[a]nt|uns[a]fe" problem_403_cross_family_positive_control_theorem_index/workstreams/P403-W01-positive-control-theorem-index
+    boundaries: >-
+      Finite local theorem/citation bridge evidence only. This claim does not
+      assert endpoint discovery, factor recovery, hidden leakage, relation
+      generation, public-N factoring, asymptotic speed-up, Coppersmith/lattice/GNFS
+      progress, GPU or remote compute relevance, paid/private resource use,
+      bounties, leaderboards, routine tuning, or practical RSA breakage.

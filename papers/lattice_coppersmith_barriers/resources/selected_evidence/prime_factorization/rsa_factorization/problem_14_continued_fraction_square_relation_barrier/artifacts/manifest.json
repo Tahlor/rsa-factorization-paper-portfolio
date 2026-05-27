@@ -1,0 +1,197 @@
+{
+  "artifacts": [
+    {
+      "command_lines": [
+        "python3 problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W02-optimized-cfrac-benchmark/optimized_cfrac_benchmark.py --self-test",
+        "python3 problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W02-optimized-cfrac-benchmark/optimized_cfrac_benchmark.py --samples-per-bits 2 --convergent-cap 100000",
+        "python3 -m json.tool problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W02-optimized-cfrac-benchmark/optimized_cfrac_results.json >/dev/null"
+      ],
+      "description": "Deterministic optimized CFRAC-style relation-yield benchmark with incremental dependency accumulators for P014-W02.",
+      "outputs": [
+        {
+          "path": "problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W02-optimized-cfrac-benchmark/optimized_cfrac_benchmark.py",
+          "sha256": "c099bde4a682eb97a45c8e8043333dcf1d735007d442ae93046a6651aaf97b8a"
+        },
+        {
+          "path": "problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W02-optimized-cfrac-benchmark/optimized_cfrac_results.json",
+          "sha256": "582eb03eec52c9cdbe5b2d97133311551bad7058c40b70d1f7b54c13aabe1401"
+        },
+        {
+          "path": "problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W02-optimized-cfrac-benchmark/RESULT.md",
+          "sha256": "ec63a5791c13fe26d4372d9eac4bed74055a921ff9eca3de79f6a430a33c1ee1"
+        }
+      ],
+      "sample_parameters": {
+        "bits": [
+          32,
+          40,
+          48,
+          56
+        ],
+        "convergent_cap": 100000,
+        "factor_base_bound": 97,
+        "samples_per_bits": 2,
+        "seed": 20260521
+      },
+      "work_order_id": "P014-W02-optimized-cfrac-benchmark"
+    },
+    {
+      "command_lines": [
+        "python3 problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W03-cfrac-certificate-check/cfrac_certificate_check.py --self-test",
+        "python3 problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W03-cfrac-certificate-check/cfrac_certificate_check.py --input problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W02-optimized-cfrac-benchmark/optimized_cfrac_results.json",
+        "python3 -m json.tool problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W03-cfrac-certificate-check/cfrac_certificate_result.json >/dev/null"
+      ],
+      "description": "Independent P014-W03 certificate checker for the recorded P014-W02 CFRAC rows. The full verifier intentionally exits nonzero because four compact factor-recovery samples fail square-congruence checks.",
+      "outputs": [
+        {
+          "path": "problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W03-cfrac-certificate-check/cfrac_certificate_check.py",
+          "sha256": "dfed18bae9cc6b4de6bec0f589dc33b9fb16d2facabbf7946d9ffe3f3bbfc61d"
+        },
+        {
+          "path": "problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W03-cfrac-certificate-check/cfrac_certificate_result.json",
+          "sha256": "7104e437f264d0b6fc81f3b8b466e927d81bff756721e517127df4a533aa5e5f"
+        },
+        {
+          "path": "problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W03-cfrac-certificate-check/RESULT.md",
+          "sha256": "6397af824ec918a62df78a218a652e9a34b76cc1842fc534dd3d30ef7fca43bc"
+        }
+      ],
+      "sample_parameters": {
+        "bits": [
+          32,
+          40,
+          48,
+          56
+        ],
+        "convergent_cap": 100000,
+        "factor_base_bound": 97,
+        "samples_per_bits": 2,
+        "seed": 20260521
+      },
+      "verification_result": {
+        "mismatch_count": 4,
+        "status": "failed",
+        "verified_rows": 8
+      },
+      "work_order_id": "P014-W03-cfrac-certificate-check"
+    },
+    {
+      "command_lines": [
+        "python3 problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W04-cfrac-y-construction-correction/cfrac_y_correction.py --self-test",
+        "python3 problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W04-cfrac-y-construction-correction/cfrac_y_correction.py --input problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W02-optimized-cfrac-benchmark/optimized_cfrac_results.json",
+        "python3 -m json.tool problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W04-cfrac-y-construction-correction/cfrac_y_correction_result.json >/dev/null",
+        "python3 -m json.tool problem_14_continued_fraction_square_relation_barrier/artifacts/manifest.json >/dev/null"
+      ],
+      "description": "P014-W04 corrected CFRAC dependency certificate replay using x = prod(p_k) mod N and y = sqrt(prod(r_k)) mod N with no denominator-product factor.",
+      "outputs": [
+        {
+          "path": "problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W04-cfrac-y-construction-correction/cfrac_y_correction.py",
+          "sha256": "68c7dbb0704b9dcf22fb295e7c24b07b61ab3e3dc6f2d2a8427ef469c718a525"
+        },
+        {
+          "path": "problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W04-cfrac-y-construction-correction/cfrac_y_correction_result.json",
+          "sha256": "48dc728def5966322326d56c61de65b327aa8329135d49048974a72e7b0f87dd"
+        },
+        {
+          "path": "problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W04-cfrac-y-construction-correction/RESULT.md",
+          "sha256": "dc8b9b05d56ac4719eded72a210779fa15ecd2a7a63f05530f81e3ee12b1ad11"
+        }
+      ],
+      "sample_parameters": {
+        "bits": [
+          32,
+          40,
+          48,
+          56
+        ],
+        "convergent_cap": 100000,
+        "factor_base_bound": 97,
+        "samples_per_bits": 2,
+        "seed": 20260521
+      },
+      "verification_result": {
+        "corrected_certificate_count": 19772,
+        "drift_mismatch_count": 0,
+        "excluded_w02_compact_records": 2,
+        "repairable_w02_compact_records": 2,
+        "status": "passed"
+      },
+      "work_order_id": "P014-W04-cfrac-y-construction-correction"
+    },
+    {
+      "work_order_id": "P014-W05-certificate-appendix-table",
+      "description": "P014-W05 compact manuscript appendix extraction from existing W02/W03/W04 CFRAC artifacts with validation of W04 corrected certificates.",
+      "command_lines": [
+        "python3 problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W05-certificate-appendix-table/extract_certificate_appendix.py --self-test",
+        "python3 problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W05-certificate-appendix-table/extract_certificate_appendix.py --w04 problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W04-cfrac-y-construction-correction/cfrac_y_correction_result.json --w03 problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W03-cfrac-certificate-check/cfrac_certificate_result.json --w02 problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W02-optimized-cfrac-benchmark/optimized_cfrac_results.json --update-manifest",
+        "python3 -m json.tool problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W05-certificate-appendix-table/cfrac_certificate_appendix_summary.json >/dev/null",
+        "python3 -m json.tool problem_14_continued_fraction_square_relation_barrier/artifacts/manifest.json >/dev/null"
+      ],
+      "sample_parameters": {
+        "bits": [
+          32,
+          40,
+          48,
+          56
+        ],
+        "convergent_cap": 100000,
+        "corrected_formula": "x = prod(p_k) mod N; y = sqrt(prod(r_k)) mod N; no prod(q_k) factor",
+        "factor_base": [
+          2,
+          3,
+          5,
+          7,
+          11,
+          13,
+          17,
+          19,
+          23,
+          29,
+          31,
+          37,
+          41,
+          43,
+          47,
+          53,
+          59,
+          61,
+          67,
+          71,
+          73,
+          79,
+          83,
+          89,
+          97
+        ],
+        "factor_base_bound": 97,
+        "samples_per_bits": 2,
+        "seed": 20260521
+      },
+      "verification_result": {
+        "summary_json": "problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W05-certificate-appendix-table/cfrac_certificate_appendix_summary.json",
+        "appendix_markdown": "problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W05-certificate-appendix-table/cfrac_certificate_appendix.md"
+      },
+      "outputs": [
+        {
+          "path": "problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W05-certificate-appendix-table/extract_certificate_appendix.py",
+          "sha256": "dc6b9af4f442c9c69f1daa8d2973629f6b1fed5512e629f1d0b290f230046929"
+        },
+        {
+          "path": "problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W05-certificate-appendix-table/cfrac_certificate_appendix_summary.json",
+          "sha256": "3ce58e27ef1f6a60e252cba0cfbebeb9c2a5b4235ac25454f3eea2b021fb2387"
+        },
+        {
+          "path": "problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W05-certificate-appendix-table/cfrac_certificate_appendix.md",
+          "sha256": "64cddbe9f67212557f8f0bf4e6b8538602afc906f24fd14ffa9dae841acb1b89"
+        },
+        {
+          "path": "problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W05-certificate-appendix-table/RESULT.md",
+          "sha256": "76369639b4b3a796746ff0281a24eab42a525f7ef841007356bfa8ebbc4bf849"
+        }
+      ]
+    }
+  ],
+  "created_at": "2026-05-21T19:26:41Z",
+  "problem": "problem_14",
+  "updated_at": "2026-05-21T23:21:56Z"
+}

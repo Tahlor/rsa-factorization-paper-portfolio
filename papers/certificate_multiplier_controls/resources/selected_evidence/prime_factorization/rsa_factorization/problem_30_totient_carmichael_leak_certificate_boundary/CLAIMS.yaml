@@ -1,0 +1,88 @@
+claims:
+  - id: P030-W01-C01
+    status: lean_checked
+    statement: >-
+      The P030-W01 standalone Lean certificate proves a supplied-phi bridge:
+      for fixed N with explicit phi, s = N - phi + 1, D = s*s - 4*N,
+      4*N <= s*s, square/order/parity side conditions, and recovered half
+      definitions, Lean derives p*q = N.
+    scope: >-
+      Certificate-side arithmetic only, over natural numbers, for fixed N with
+      explicitly supplied phi and exact-D side conditions. This claim does not
+      assert that public RSA moduli reveal phi, D, or factors, and does not
+      support practical RSA breakage, side-channel collection, Coppersmith or
+      lattice speed-up, or GNFS relevance.
+    evidence:
+      - problem_30_totient_carmichael_leak_certificate_boundary/workstreams/P030-W01-phi-lambda-bridge-certificate/PhiLambdaBridge.lean
+      - problem_30_totient_carmichael_leak_certificate_boundary/workstreams/P030-W01-phi-lambda-bridge-certificate/RESULT.md
+      - problem_30_totient_carmichael_leak_certificate_boundary/artifacts/manifest.json
+    verification:
+      - lean problem_30_totient_carmichael_leak_certificate_boundary/workstreams/P030-W01-phi-lambda-bridge-certificate/PhiLambdaBridge.lean
+      - rg -n "s[o]rry|adm[i]t|ax[i]om|uns[a]fe" problem_30_totient_carmichael_leak_certificate_boundary/workstreams/P030-W01-phi-lambda-bridge-certificate
+      - python3 -m json.tool problem_30_totient_carmichael_leak_certificate_boundary/artifacts/manifest.json >/dev/null
+    summary:
+      lean_version: "Lean 4.29.1"
+      checked_theorems:
+        - P030.discriminant_sub_to_sum_square
+        - P030.phi_bridge_exact_d_recovers_product
+        - P030.lambda_cofactor_bridge_exact_d_recovers_product
+      proof_placeholders_found: 0
+    limitations:
+      - The theorem checks supplied certificate fields; it does not generate phi or D from public N.
+      - It reuses the exact-D endpoint shape locally rather than importing a packaged P015 module.
+  - id: P030-W01-C02
+    status: lean_checked
+    statement: >-
+      The P030-W01 Lean certificate proves the certified lambda-with-cofactor
+      bridge: when the record explicitly supplies lambda, cofactor c, and
+      phi = lambda*c, the theorem reuses the supplied-phi bridge under the
+      same exact-D side conditions to derive p*q = N.
+    scope: >-
+      Certified lambda records only. Bare lambda without a supplied cofactor is
+      not promoted by this claim. The theorem does not support ordinary RSA
+      leakage, lambda-only recovery, side-channel collection, or practical
+      breakage claims.
+    evidence:
+      - problem_30_totient_carmichael_leak_certificate_boundary/workstreams/P030-W01-phi-lambda-bridge-certificate/PhiLambdaBridge.lean
+      - problem_30_totient_carmichael_leak_certificate_boundary/workstreams/P030-W01-phi-lambda-bridge-certificate/RESULT.md
+      - problem_30_totient_carmichael_leak_certificate_boundary/artifacts/manifest.json
+    verification:
+      - lean problem_30_totient_carmichael_leak_certificate_boundary/workstreams/P030-W01-phi-lambda-bridge-certificate/PhiLambdaBridge.lean
+      - rg -n "s[o]rry|adm[i]t|ax[i]om|uns[a]fe" problem_30_totient_carmichael_leak_certificate_boundary/workstreams/P030-W01-phi-lambda-bridge-certificate
+    summary:
+      required_lambda_fields:
+        - lambda
+        - cofactor
+        - phi = lambda * cofactor
+    limitations:
+      - Bare lambda is a recorded boundary for W01, not a proved recovery theorem.
+  - id: P030-W01-C03
+    status: cpu_fixture_checked
+    statement: >-
+      The P030-W01 CPU fixture validator accepts the valid supplied-phi and
+      valid lambda-with-cofactor toy records and rejects the invalid
+      non-square-discriminant and invalid factor-side-condition records with
+      exact expected reasons and zero mismatches.
+    scope: >-
+      Four compact odd-semiprime toy records only. This is finite fixture
+      evidence for validator behavior and does not extend the Lean theorem or
+      imply ordinary RSA leakage.
+    evidence:
+      - problem_30_totient_carmichael_leak_certificate_boundary/workstreams/P030-W01-phi-lambda-bridge-certificate/fixtures.json
+      - problem_30_totient_carmichael_leak_certificate_boundary/workstreams/P030-W01-phi-lambda-bridge-certificate/results.json
+      - problem_30_totient_carmichael_leak_certificate_boundary/workstreams/P030-W01-phi-lambda-bridge-certificate/phi_lambda_bridge_validator.py
+      - problem_30_totient_carmichael_leak_certificate_boundary/workstreams/P030-W01-phi-lambda-bridge-certificate/RESULT.md
+      - problem_30_totient_carmichael_leak_certificate_boundary/artifacts/manifest.json
+    verification:
+      - python3 problem_30_totient_carmichael_leak_certificate_boundary/workstreams/P030-W01-phi-lambda-bridge-certificate/phi_lambda_bridge_validator.py --self-test
+      - python3 -m json.tool problem_30_totient_carmichael_leak_certificate_boundary/workstreams/P030-W01-phi-lambda-bridge-certificate/results.json >/dev/null
+    summary:
+      records: 4
+      accepted: 2
+      rejected: 2
+      mismatches: 0
+      rejection_reasons:
+        - discriminant_not_square
+        - factor_side_condition_mismatch
+    limitations:
+      - Fixture rows are deterministic toy examples, not a benchmark or practical attack.

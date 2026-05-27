@@ -1,0 +1,89 @@
+problem:
+  id: problem_677
+  title: "Residue-Square-Gap Summary Collision Corpus"
+  slug: residue_square_gap_summary_collision_corpus
+  created_at: 2026-05-25T02:48:43Z
+  source_candidate: "candidate_residue_square_gap_summary_collision_corpus_20260525T023255Z"
+  contribution_route: "barrier_result"
+  source_type: "self_originated"
+  summary: |-
+    Generate a bounded cross-family corpus showing that public residue summaries and public square-gap summaries can collide on toy semiprimes while the retained CRT-lift and exact-witness payloads required for certification differ.
+  domain: "cryptanalysis"
+  field: "cryptanalysis"
+  progress_mode: "empirical_demo"
+  success_metric: |-
+    Report covers generated_semiprime_count>=3000, cross_family_summary_collision_pair_count>=24, retained_crt_payload_disagreement_count>=24, exact_square_gap_witness_disagreement_count>=24, summary_only_acceptances=0, invented_witness_count=0, duplicate_predecessor_rows_promoted=0, residue_oracle_count=0, fermat_search_count=0, factor_search_count=0, solver_execution_count=0, unsupported_factor_claims=0, and Lean checks finite collision rejection stubs.
+  baseline: |-
+    P639 residue CRT-lift ambiguity corpus, P653 residue retained CRT-lift pairing, P659 residue held-out summary falsifier, P650 square-gap retained exact-witness pairing, and P663 square-gap held-out collision falsifier.
+  selection_score: "9"
+  selection_rationale: |-
+    Because more than three scheduler-eligible rows are refreshed, this candidate supplies frontier diversity: its first artifact is a generated semiprime residue/square-gap construction rather than another near-neighbor retained-certificate matrix.
+  first_artifact: |-
+    A CPU-local generated corpus of toy semiprime pairs where residue public summaries and square-gap public summaries collide or agree while retained CRT-lift payloads and exact square-gap witnesses remain distinct and required.
+  claim_boundary: |-
+    Finite generated toy semiprime collision corpus only; no broad residue search, modular-square-root oracle, Fermat scan, factor search, Coppersmith/lattice/GNFS work, GPU, remote compute, paid APIs, private credentials, bounties, leaderboards, or practical RSA-break claim.
+  stop_condition: |-
+    Stop after one generated corpus/report/Lean skeleton, or earlier if no cross-family collisions are found within bound 25000, if retained witness fields must be inferred, if any summary-only collision validates as a certificate, or if the task becomes only P639/P663 packaging.
+  paper_potential: |-
+    Section potential: a concrete counterexample-style construction showing that two plausible public summaries can agree while the retained CRT-lift and exact Fermat-style witnesses needed for certification remain different.
+  next_thread_to_tug: |-
+    Dispatch work_orders/P677-W01-residue-square-gap-summary-collision-corpus.yaml: generate bounded odd toy semiprimes, parse P639/P653/P659/P650/P663 as controls, emit collision rows and Lean stubs, and fail closed on any summary-only certificate acceptance or invented retained witness.
+  right_problem_rationale: |-
+    This is a precise RSA-semiprime residue/square-gap barrier with a CPU-local first artifact, not generic math intake or routine benchmarking.
+  deprecation_check: |-
+    Not already solved: P639 is residue-only and P663/P650 are square-gap-specific; the graph does not show a cross-family generated corpus where public residue and square-gap summaries collide while retained CRT/exact-witness payloads disagree. Deprecate if W01 only replays P639 or P663, requires factor search, or emits only a renamed collision table.
+  source_motivation: |-
+    The graph has active residue and square-gap theorem tracks P675/P676 and predecessors P639/P650/P653/P659/P663, but it does not contain a cross-family generated corpus testing whether public residue summaries and square-gap summaries can be combined without retained payloads.
+  data_and_compute_plan: |-
+    CPU-local W01 should create workstreams/P677-W01-residue-square-gap-summary-collision-corpus/ and run the validation commands recorded in work_orders/P677-W01-residue-square-gap-summary-collision-corpus.yaml. It may parse only the named P639/P653/P659/P650/P663 local artifacts as controls, generate toy semiprimes up to bound 25000, emit report.json, residue_square_gap_collision_rows.csv, ResidueSquareGapSummaryCollisionCorpus.lean, RESULT.md, and update artifacts/manifest.json. It must fail closed on missing/unparsable inputs, inferred retained witnesses, duplicate predecessor-row promotion, summary-only acceptance, forbidden search/solver execution, or unsupported factor claims.
+  graph_family: |-
+    square_gap_fermat
+  predecessor_spine: |-
+    P639, P653, P659, P650, P663
+  graph_duplicate_check: |-
+    Manager review 2026-05-25T03:05:37Z checked the generated 2026-05-25T03:04:29Z portfolio_graph.md, duplicate_risk_report.md, and watch_status.json. P677 is dashboard-active in square_gap_fermat and is listed in raw_active_with_duplicate_alerts because its state correctly contains duplicate-boundary language. The graph shows predecessor/control edges to P639/P653/P659/P650/P663 and active P676. W01 satisfied the only nonduplicate artifact delta: a generated cross-family residue/square-gap summary-collision corpus with retained CRT and exact-witness disagreement checks, zero predecessor-row promotion, and zero P676 theorem packaging. No further active solver route is preserved because any successor currently visible would be P639/P650/P663 replay, P676 theorem packaging, aggregate-count prose, or inferred witness construction.
+  graph_new_artifact_delta: |-
+    New generated semiprime residue/square-gap cross-family collision corpus, report/CSV, and Lean skeleton; not duplicate prose packaging of P639/P650/P663 or the P676 square-gap theorem surface.
+  source_paths_or_urls:
+    - agent_system.yaml
+    - agent_scheduler/RESEARCH_AGENT_SYSTEM.md
+    - agent_scheduler/PROBLEM_SELECTION_STANDARDS.md
+    - agent_scheduler/prompts/researcher_turn.md
+    - ../reports/portfolio_graph/portfolio_graph.md
+    - ../reports/portfolio_graph/duplicate_risk_report.md
+    - ../reports/portfolio_graph/watch_status.json
+    - problem_639_residue_crt_lift_ambiguity_corpus/workstreams/P639-W01-residue-crt-lift-ambiguity-corpus/report.json
+    - problem_639_residue_crt_lift_ambiguity_corpus/workstreams/P639-W01-residue-crt-lift-ambiguity-corpus/ambiguity_corpus.json
+    - problem_653_residue_retained_crt_lift_summary_pairing/workstreams/P653-W01-residue-retained-crt-lift-summary-pairing/report.json
+    - problem_653_residue_retained_crt_lift_summary_pairing/workstreams/P653-W01-residue-retained-crt-lift-summary-pairing/retained_crt_positive_rows.csv
+    - problem_659_residue_heldout_crt_lift_summary_falsifier/workstreams/P659-W01-residue-heldout-crt-lift-summary-falsifier/report.json
+    - problem_659_residue_heldout_crt_lift_summary_falsifier/workstreams/P659-W01-residue-heldout-crt-lift-summary-falsifier/heldout_crt_summary_rows.json
+    - problem_650_square_gap_retained_exact_witness_pairing/workstreams/P650-W01-square-gap-retained-exact-witness-pairing/report.json
+    - problem_650_square_gap_retained_exact_witness_pairing/workstreams/P650-W01-square-gap-retained-exact-witness-pairing/paired_witness_rows.json
+    - problem_663_square_gap_heldout_residue_gap_collision_falsifier/workstreams/P663-W01-square-gap-heldout-residue-gap-collision-falsifier/report.json
+    - problem_663_square_gap_heldout_residue_gap_collision_falsifier/workstreams/P663-W01-square-gap-heldout-residue-gap-collision-falsifier/heldout_collision_rows.csv
+  publication_triage:
+    schema_version: publication_triage_v1
+    source: manager_close_P677_20260525T030537Z
+    abstract: |-
+      P677-W01 built a finite generated toy-semiprime corpus testing whether public residue summary tokens and public square-gap summary tokens can collide while the retained CRT-lift payloads and exact square-gap witnesses needed for certificate-style validation disagree. The checked report generated 4773 odd toy semiprimes up to bound 25000 and selected 48 generated collision pairs with retained CRT and exact square-gap witness disagreements. P639/P653/P659/P650/P663 were parsed as controls only, with zero missing or unparsable inputs, zero boundary mismatches, and zero predecessor rows promoted.
+    what_happened: "Worker completed P677-W01 with report.json, collision CSV, Std-only Lean skeleton, RESULT.md, manifest entry, and durable state updates; manager review closed the route as goal achieved after the refreshed graph check."
+    why_it_matters: |-
+      Section potential: a concrete counterexample-style construction showing that two plausible public summaries can agree while the retained CRT-lift and exact Fermat-style witnesses needed for certification remain different.
+    stopped_because: "The declared stop condition was one checked generated corpus/report/CSV/Lean skeleton. W01 met that condition, and the refreshed graph shows no concrete nonduplicate successor beyond packaging or predecessor replay."
+    stop_category: goal_achieved
+    stop_label: "closed after checked generated collision corpus"
+    recommendation: section_in_publication
+    recommendation_label: "Use as a bounded residue/square-gap barrier section"
+    meta_review_score_100: 82
+    novelty_usefulness_score_100: 88
+    progress_score_100: 100
+    confidence_score_100: 82
+    evidence_kind: mixed_evidence
+    evidence_label: "Generated empirical corpus plus Std-only Lean skeleton"
+    started_at: "2026-05-25T02:48:43Z"
+    stopped_at: "2026-05-25T03:05:37Z"
+
+status:
+  lifecycle: closed
+  manager_review_required: false

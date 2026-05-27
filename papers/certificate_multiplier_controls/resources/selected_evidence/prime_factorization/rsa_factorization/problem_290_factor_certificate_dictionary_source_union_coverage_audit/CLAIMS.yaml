@@ -1,0 +1,46 @@
+claims:
+  - id: P290-W01-C1
+    status: checked
+    evidence_kind: empirical_replay_coverage_audit
+    artifact: problem_290_factor_certificate_dictionary_source_union_coverage_audit/workstreams/P290-W01-source-union-coverage-matrix/p290_source_union_coverage_report.json
+    statement: |-
+      The P290 W01 verifier parses the named retained P216, P236, P247, and
+      P272 local artifacts and emits a finite source-union coverage matrix in
+      which all 47 P272 source-union records have explicit accepted-or-denied
+      coverage, all 42 P216 mutation labels map to P272 row records, all five
+      expected P236 P216 buckets map to P272 bucket records, and all 48 P247
+      dictionary rows are classified without silent drops. The W01 report
+      records zero unmapped P216 labels, zero unmapped P236 buckets, zero
+      unmapped P247 certificate/source-union-relevant labels, zero unsupported
+      public-discovery promotions, zero P272 accepted-or-denied gaps, zero P272
+      verdict mismatches, zero invented source paths, zero invented joins, and
+      zero source digest mismatches.
+    evidence:
+      - problem_290_factor_certificate_dictionary_source_union_coverage_audit/workstreams/P290-W01-source-union-coverage-matrix/p290_source_union_coverage_verifier.py
+      - problem_290_factor_certificate_dictionary_source_union_coverage_audit/workstreams/P290-W01-source-union-coverage-matrix/p290_source_union_coverage_report.json
+      - problem_290_factor_certificate_dictionary_source_union_coverage_audit/workstreams/P290-W01-source-union-coverage-matrix/p290_source_union_coverage_matrix.csv
+      - problem_290_factor_certificate_dictionary_source_union_coverage_audit/workstreams/P290-W01-source-union-coverage-matrix/RESULT.md
+      - problem_290_factor_certificate_dictionary_source_union_coverage_audit/artifacts/manifest.json
+    verification:
+      self_test: python3 problem_290_factor_certificate_dictionary_source_union_coverage_audit/workstreams/P290-W01-source-union-coverage-matrix/p290_source_union_coverage_verifier.py --self-test
+      manifest_update_self_test: python3 problem_290_factor_certificate_dictionary_source_union_coverage_audit/workstreams/P290-W01-source-union-coverage-matrix/p290_source_union_coverage_verifier.py --self-test --update-manifest
+      report_json_parse: python3 -m json.tool problem_290_factor_certificate_dictionary_source_union_coverage_audit/workstreams/P290-W01-source-union-coverage-matrix/p290_source_union_coverage_report.json >/dev/null
+      manifest_json_parse: python3 -m json.tool problem_290_factor_certificate_dictionary_source_union_coverage_audit/artifacts/manifest.json >/dev/null
+    exact_facts:
+      p272_source_union_records: 47
+      p216_mutation_labels: 42
+      p236_p216_constructor_buckets: 5
+      p247_dictionary_rows: 48
+      p247_represented_source_count: 8005
+      p247_safely_aligned_rows: 18
+      p247_fail_closed_or_non_applicable_rows: 30
+      guard_allowed_records: 4
+      guard_denied_records: 43
+    boundary: |-
+      Finite CPU-local coverage audit over named retained P216/P236/P247/P272
+      factor-certificate, endpoint-dictionary, and source-union artifacts only.
+      The result does not assert factor recovery, new certificate discovery,
+      public leakage, relation generation, Coppersmith/lattice/GNFS progress,
+      asymptotic speed-up, GPU or remote-compute relevance, paid API use,
+      private credentials, bounties, leaderboard results, routine tuning, or
+      practical RSA breakage.

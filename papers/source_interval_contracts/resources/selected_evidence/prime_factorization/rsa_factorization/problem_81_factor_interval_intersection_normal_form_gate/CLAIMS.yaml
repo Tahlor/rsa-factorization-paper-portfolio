@@ -1,0 +1,55 @@
+claims:
+  - id: P081-C01-closed-interval-intersection-lean
+    status: checked
+    evidence:
+      - workstreams/P081-W01-factor-interval-intersection-normal-form-gate/FactorIntervalIntersectionNormalForm.lean
+      - workstreams/P081-W01-factor-interval-intersection-normal-form-gate/RESULT.md
+      - artifacts/manifest.json
+    statement: >-
+      Lean checked P081.closedInterval_intersection_contains and
+      P081.closedInterval_intersection_contains_with_product_context: if p lies
+      in two closed Nat intervals, then p lies in their closed intersection
+      with lower endpoint max lo1 lo2 and upper endpoint min hi1 hi2; the row
+      packaged version carries an unused p*q=N context hypothesis.
+    scope: >-
+      Closed Nat interval containment only, with no theorem about obtaining
+      side information or factoring public RSA moduli.
+    limitations:
+      - Does not claim public-N-only leakage, source discovery, or practical RSA breakage.
+      - Does not claim Coppersmith, lattice, GNFS, GPU, remote-compute, paid API, or external factor database evidence.
+  - id: P081-C02-finite-supplied-row-normal-form-replay
+    status: supported_finite_replay
+    evidence:
+      - workstreams/P081-W01-factor-interval-intersection-normal-form-gate/replay_factor_interval_normal_form.py
+      - workstreams/P081-W01-factor-interval-intersection-normal-form-gate/factor_interval_normal_form_replay.json
+      - workstreams/P081-W01-factor-interval-intersection-normal-form-gate/RESULT.md
+      - artifacts/manifest.json
+    statement: >-
+      The deterministic CPU replay normalized 91 retained supplied
+      factor-interval rows into closed p-interval intersections: all 90 P067
+      rows plus one P068 retained direct-p-interval boundary. It reported zero
+      endpoint, candidate-count, direct-recovery-status, and expected-factor
+      containment mismatches.
+    scope: >-
+      Finite retained-row replay only: 45 P067 q/p ratio-band rows, 45 P067
+      direct p-interval rows, and one P068 retained direct p interval.
+    limitations:
+      - P063 W01/W02 were reviewed as source evidence but not included as row-level W01 input.
+      - P068 contributes only its retained direct_p_interval; no hidden approximate-phi leakage is inferred.
+      - Direct enumeration of supplied intersections is the baseline consequence, not a speed-up claim.
+      - No public-N-only leakage, side-information discovery, practical RSA breakage, Coppersmith/lattice/GNFS result, GPU result, remote compute, paid API use, or external factor database use is supported.
+    verification:
+      command: >-
+        python3 problem_81_factor_interval_intersection_normal_form_gate/workstreams/P081-W01-factor-interval-intersection-normal-form-gate/replay_factor_interval_normal_form.py --self-test
+      row_count: 91
+      source_counts:
+        problem_67: 90
+        problem_68: 1
+      family_counts:
+        ratio_band_q_over_p: 45
+        p_interval_band: 45
+        approx_phi_retained_direct_p_interval: 1
+      endpoint_mismatch_count: 0
+      candidate_count_mismatch_count: 0
+      direct_recovery_mismatch_count: 0
+      expected_factor_containment_mismatch_count: 0

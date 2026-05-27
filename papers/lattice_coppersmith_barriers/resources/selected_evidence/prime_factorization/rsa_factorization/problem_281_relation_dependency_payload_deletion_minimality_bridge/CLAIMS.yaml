@@ -1,0 +1,65 @@
+claims:
+  - id: P281-W01-C01-relation-payload-deletion-minimality-bridge
+    status: checked
+    evidence_kind: mixed_evidence
+    statement: >-
+      Over the named finite P234/P248/P268 relation-dependency replay/payload
+      artifacts, W01 maps all eight P234 mutation families, 959 rows each, into
+      the closed P281 constructor vocabulary dependency_mask_only,
+      replay_payload_deleted, retained_replay_payload, retained_endpoint_payload,
+      unsupported_dependency_claim, and endpoint_permission_denied. The mapping
+      preserves 36 retained replay/payload acceptances, zero negative-control
+      endpoint acceptances, zero inherited drift, zero silent drops, zero
+      invented provenance rows, zero malformed mutation rows, zero unmapped
+      labels, and zero denied-row endpoint promotions. The accompanying
+      Std-only Lean bridge proves support iff retained replay payload or
+      retained endpoint payload is present and no denial-forcing constructor is
+      present, with denial theorems for dependency-mask-only,
+      replay-payload-deleted, unsupported-dependency-claim, and
+      endpoint-permission-denied singleton rows without retained payload.
+    evidence:
+      script: problem_281_relation_dependency_payload_deletion_minimality_bridge/workstreams/P281-W01-relation-payload-deletion-minimality-bridge/p281_relation_payload_deletion_minimality_bridge.py
+      report: problem_281_relation_dependency_payload_deletion_minimality_bridge/workstreams/P281-W01-relation-payload-deletion-minimality-bridge/p281_relation_payload_deletion_minimality_report.json
+      mapping_table: problem_281_relation_dependency_payload_deletion_minimality_bridge/workstreams/P281-W01-relation-payload-deletion-minimality-bridge/p281_relation_payload_deletion_mapping.csv
+      lean: problem_281_relation_dependency_payload_deletion_minimality_bridge/workstreams/P281-W01-relation-payload-deletion-minimality-bridge/P281RelationPayloadDeletionMinimality.lean
+      result: problem_281_relation_dependency_payload_deletion_minimality_bridge/workstreams/P281-W01-relation-payload-deletion-minimality-bridge/RESULT.md
+      manifest: problem_281_relation_dependency_payload_deletion_minimality_bridge/artifacts/manifest.json
+      command: python3 problem_281_relation_dependency_payload_deletion_minimality_bridge/workstreams/P281-W01-relation-payload-deletion-minimality-bridge/p281_relation_payload_deletion_minimality_bridge.py --self-test --update-manifest
+    verified_counters:
+      p234_total_mutation_rows: 7672
+      p234_family_rows_each: 959
+      retained_replay_payload_acceptances: 18
+      retained_endpoint_payload_acceptances: 18
+      total_retained_replay_payload_acceptances: 36
+      negative_control_endpoint_acceptances: 0
+      inherited_drift: 0
+      silent_drops: 0
+      invented_provenance_rows: 0
+      malformed_mutation_rows: 0
+      unmapped_labels: 0
+      denied_row_endpoint_promotions: 0
+      represented_rows_by_p281_constructor:
+        dependency_mask_only: 959
+        replay_payload_deleted: 1918
+        retained_replay_payload: 959
+        retained_endpoint_payload: 959
+        unsupported_dependency_claim: 959
+        endpoint_permission_denied: 1918
+    theorem_names:
+      - relation_payload_deletion_supported_iff
+      - retained_replay_payload_supported
+      - retained_endpoint_payload_supported
+      - dependency_mask_only_denied_without_retained_payload
+      - replay_payload_deleted_denied_without_retained_payload
+      - unsupported_dependency_claim_denied_without_retained_payload
+      - endpoint_permission_denied_without_retained_payload
+      - dependency_mask_only_forces_denial_even_with_retained_payload
+      - replay_payload_deleted_forces_denial_even_with_retained_payload
+      - p281_constructor_vocabulary_witness_length
+    claim_boundary: >-
+      Finite local P234/P248/P268 relation-dependency replay/payload artifacts
+      only; no relation generation, dependency solving, factor recovery,
+      practical RSA breakage, asymptotic speed-up,
+      Coppersmith/lattice/GNFS progress, GPU or remote compute relevance, paid
+      API use, private credentials, bounties, leaderboards, or routine
+      parameter tuning is claimed.

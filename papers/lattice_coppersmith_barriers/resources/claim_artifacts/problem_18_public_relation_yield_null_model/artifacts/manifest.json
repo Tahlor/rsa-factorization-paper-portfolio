@@ -1,0 +1,138 @@
+{
+  "artifacts": [
+    {
+      "command": null,
+      "parameters": null,
+      "path": "problem_18_public_relation_yield_null_model/workstreams/P018-W01-public-relation-yield-null-model/public_relation_yield_null_model.py",
+      "sha256": "977fd29b46fb4595209c95fc55c20cf81f086a268057144b00e036a1f7b24498",
+      "work_order_id": "P018-W01-public-relation-yield-null-model"
+    },
+    {
+      "command": "python3 problem_18_public_relation_yield_null_model/workstreams/P018-W01-public-relation-yield-null-model/public_relation_yield_null_model.py --samples-per-bits 2 --candidate-budget 20000 --factor-base-bound 257 --seed 1801 --update-manifest",
+      "parameters": {
+        "bits": [
+          32,
+          40,
+          48,
+          56
+        ],
+        "candidate_budget": 20000,
+        "distributions": [
+          "uniform_residue_blake2b",
+          "fermat_midpoint_offsets",
+          "public_lcg_residue"
+        ],
+        "factor_base": [
+          2,
+          3,
+          5,
+          7,
+          11,
+          13,
+          17,
+          19,
+          23,
+          29,
+          31,
+          37,
+          41,
+          43,
+          47,
+          53,
+          59,
+          61,
+          67,
+          71,
+          73,
+          79,
+          83,
+          89,
+          97,
+          101,
+          103,
+          107,
+          109,
+          113,
+          127,
+          131,
+          137,
+          139,
+          149,
+          151,
+          157,
+          163,
+          167,
+          173,
+          179,
+          181,
+          191,
+          193,
+          197,
+          199,
+          211,
+          223,
+          227,
+          229,
+          233,
+          239,
+          241,
+          251,
+          257
+        ],
+        "factor_base_bound": 257,
+        "samples_per_bits": 2,
+        "seed": 1801
+      },
+      "path": "problem_18_public_relation_yield_null_model/workstreams/P018-W01-public-relation-yield-null-model/public_relation_yield_null_model_results.json",
+      "sha256": "cf8672fd66f031e5498e9c4fde20f4af37a416f004e6dd6fd479c426fe687630",
+      "work_order_id": "P018-W01-public-relation-yield-null-model"
+    },
+    {
+      "command": null,
+      "parameters": null,
+      "path": "problem_18_public_relation_yield_null_model/workstreams/P018-W01-public-relation-yield-null-model/NULL_MODEL_PROOF_NOTE.md",
+      "sha256": "18a255d156db860d892c04fe64bae771094900d8e2947a99a4f858757a4dbd7d",
+      "work_order_id": "P018-W01-public-relation-yield-null-model"
+    },
+    {
+      "command": null,
+      "parameters": null,
+      "path": "problem_18_public_relation_yield_null_model/workstreams/P018-W01-public-relation-yield-null-model/RESULT.md",
+      "sha256": "001ab110bef5879a2c8ce0dfb836c1d59c9b1bba7e0bb7e5e059e6fc44a849b2",
+      "work_order_id": "P018-W01-public-relation-yield-null-model"
+    },
+    {
+      "command": null,
+      "parameters": null,
+      "path": "problem_18_public_relation_yield_null_model/workstreams/P018-W02-finite-gate-spec-and-verifier/FINITE_GATE_SPEC.json",
+      "sha256": "2256fd3ecbdcf69b495948186bd27f94d27c429c8956cf85fdf5034493a20ff1",
+      "work_order_id": "P018-W02-finite-gate-spec-and-verifier"
+    },
+    {
+      "command": "python3 problem_18_public_relation_yield_null_model/workstreams/P018-W02-finite-gate-spec-and-verifier/finite_gate_checker.py --w01-json problem_18_public_relation_yield_null_model/workstreams/P018-W01-public-relation-yield-null-model/public_relation_yield_null_model_results.json --manifest problem_18_public_relation_yield_null_model/artifacts/manifest.json --spec problem_18_public_relation_yield_null_model/workstreams/P018-W02-finite-gate-spec-and-verifier/FINITE_GATE_SPEC.json",
+      "parameters": {
+        "checks": [
+          "w01_parameters",
+          "row_counts",
+          "aggregate_yields",
+          "w01_manifest_sha256",
+          "recorded_public_gcd_certificates"
+        ],
+        "source_work_order_id": "P018-W01-public-relation-yield-null-model"
+      },
+      "path": "problem_18_public_relation_yield_null_model/workstreams/P018-W02-finite-gate-spec-and-verifier/finite_gate_checker.py",
+      "sha256": "4d72d1b2a360256ea8a6f63298511c75fb6bb01941eaee685e830b967eae0340",
+      "work_order_id": "P018-W02-finite-gate-spec-and-verifier"
+    },
+    {
+      "command": null,
+      "parameters": null,
+      "path": "problem_18_public_relation_yield_null_model/workstreams/P018-W02-finite-gate-spec-and-verifier/RESULT.md",
+      "sha256": "deed788e81ffcc3e1d9dd2472e64e9218c70ba972d7335c981fb9c92d0011e5a",
+      "work_order_id": "P018-W02-finite-gate-spec-and-verifier"
+    }
+  ],
+  "created_at": "2026-05-21T23:07:39Z",
+  "problem": "problem_18",
+  "updated_at": "2026-05-21T23:21:02Z"
+}

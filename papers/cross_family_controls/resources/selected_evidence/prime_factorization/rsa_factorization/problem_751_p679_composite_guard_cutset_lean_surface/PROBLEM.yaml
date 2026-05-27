@@ -1,0 +1,113 @@
+problem:
+  id: problem_751
+  title: "P679 Composite Guard-Cutset Lean Surface"
+  slug: p679_composite_guard_cutset_lean_surface
+  created_at: 2026-05-26T01:19:29Z
+  source_candidate: "candidate_p679_composite_guard_cutset_lean_surface_20260526T011200Z"
+  contribution_route: "barrier_result"
+  source_type: "self_originated"
+  summary: |-
+    Build a CPU-local report/CSV and Std-only Lean skeleton that maps every P750 composite non-evidence closure state to the minimal P742 package-integrity guard cutsets that block admission, linking transition closure to the P743/P744 guard irredundancy and subset evidence without promoting any predecessor row as factor evidence.
+  domain: "cryptanalysis"
+  field: "cryptanalysis"
+  progress_mode: "lean_proof"
+  success_metric: |-
+    Report reads P750 closure_state_count=30, transition_family_count=15, P743 guard_witness_rows=6, and P744 proper_guard_subset_count=63; emits guard_cutset_rows.csv with one or more explicit guard-cutset rows for all 30 closure states, closure_states_without_cutset=0, inferred_identity_count=0, invented_field_count=0, predecessor_rows_promoted_as_new_factor_evidence=0, solver_execution_count=0, remote_or_gpu_execution_count=0, unsupported_factor_claims=0, and Lean checks composite_cutset_blocks_admission, no_summary_metadata_cutset_identity, and no_cutset_factor_claim.
+  baseline: |-
+    P750 proves zero admissions for 30 composite closure states but does not identify a transition-aware minimal guard cutset per state; P743 and P744 prove static guard irredundancy and 63 proper guard-subset witnesses before the P750 transition-closure artifact.
+  selection_score: "8"
+  selection_rationale: |-
+    The current 2026-05-26T01:08 graph has one dashboard-active slot, zero scheduler-eligible candidate rows, and certificate_multiplier_controls remains the highest-scoring active paper lane. P750 adds a nonduplicate composite closure artifact, while P743/P744 add static guard evidence; the graph does not contain the transition-aware bridge that explains which row-local package-integrity guards block each composed shortcut. This is a precise, Lean-checkable factor-certificate barrier rather than another near-neighbor import-denial matrix.
+  first_artifact: |-
+    guard_cutset_rows.csv, report.json, and P679CompositeGuardCutset.lean over P750 closure rows plus P742/P743/P744 guard artifacts, recording the transition-aware guard(s) blocking each composed non-evidence path.
+  claim_boundary: |-
+    Finite local barrier over completed toy RSA-semiprime P679/P011/P643/P722/P732/P742/P743/P744/P750 artifacts only; no certificate discovery, factor search, leakage discovery, relation generation, Coppersmith/lattice/GNFS execution, GPU/remote compute, paid APIs, private credentials, bounties, leaderboards, routine tuning, statistical cryptanalysis claim, or practical RSA-break claim.
+  stop_condition: |-
+    Stop after one checked report.json, guard_cutset_rows.csv, and P679CompositeGuardCutset.lean. Stop earlier if the refreshed graph already contains a transition-aware guard-cutset artifact over P750 closure states, if any closure row lacks an explicit P742/P743/P744 guard witness, if the result requires inferred row identity or invented fields, or if the route becomes a prose/table packaging replay of P743, P744, or P750.
+  paper_potential: |-
+    Short appendix or section for Factor-Certificate and Multiplier Control Surfaces: it turns the P750 closure result into a readable certificate-control theorem explaining, for each composed shortcut class, which explicit row-local guard prevents non-evidence from becoming P679/P011 factor-certificate evidence.
+  next_thread_to_tug: |-
+    Open W01 for P679 Composite Guard-Cutset Lean Surface: parse P750 report.json and composite_non_evidence_closure_rows.csv, parse P742 package-integrity index, P743 guard-irredundancy witnesses, and P744 guard-subset lattice rows, assign each P750 closure state to explicit blocking guard cutsets, and emit report.json, guard_cutset_rows.csv, and P679CompositeGuardCutset.lean.
+  right_problem_rationale: |-
+    After P750, the natural frontier question is not another P679 replay but a formal bridge from composed non-evidence paths to the exact row-local guards that block factor-certificate admission.
+  deprecation_check: |-
+    Not already solved: the graph lists P743/P744 static guard evidence and P750 composite closure separately, but no P750-conditioned guard-cutset report or Lean theorem. Deprecate if a refreshed graph records that exact transition-aware cutset artifact, if W01 only reprints predecessor counters, if any cutset requires inferred identities or invented fields, or if the route becomes governance/audit prose packaging instead of new checkable evidence.
+  source_motivation: |-
+    P742 defines P679 package integrity, P743/P744 show the fixed guard set is irredundant against predecessor controls, and P750 shows finite compositions of P733/P735-P749 non-evidence transformations still fail admission. The missing artifact is a row-local, transition-aware explanation of which guards block each P750 composed path.
+  data_and_compute_plan: |-
+    Create workstreams/W01-p679-composite-guard-cutset-lean-surface/build_p679_composite_guard_cutset.py, then run python3 workstreams/W01-p679-composite-guard-cutset-lean-surface/build_p679_composite_guard_cutset.py --p750-report problem_750_p679_composite_non_evidence_closure_falsifier/workstreams/P750-W01-p679-composite-non-evidence-closure-falsifier/report.json --p750-rows problem_750_p679_composite_non_evidence_closure_falsifier/workstreams/P750-W01-p679-composite-non-evidence-closure-falsifier/composite_non_evidence_closure_rows.csv --p742-report problem_742_p679_package_integrity_iff_lean_theorem/workstreams/P742-W01-p679-package-integrity-iff-lean-theorem/report.json --p742-index problem_742_p679_package_integrity_iff_lean_theorem/workstreams/P742-W01-p679-package-integrity-iff-lean-theorem/p679_package_integrity_index.csv --p743-report problem_743_p679_package_integrity_guard_irredundancy_theorem/workstreams/P743-W01-p679-package-integrity-guard-irredundancy-theorem/report.json --p743-witnesses problem_743_p679_package_integrity_guard_irredundancy_theorem/workstreams/P743-W01-p679-package-integrity-guard-irredundancy-theorem/p679_guard_irredundancy_witnesses.csv --p744-report problem_744_p679_guard_subset_lattice_theorem/workstreams/P744-W01-p679-guard-subset-lattice-theorem/report.json --p744-lattice problem_744_p679_guard_subset_lattice_theorem/workstreams/P744-W01-p679-guard-subset-lattice-theorem/p679_guard_subset_lattice.csv --out-json workstreams/W01-p679-composite-guard-cutset-lean-surface/report.json --out-csv workstreams/W01-p679-composite-guard-cutset-lean-surface/guard_cutset_rows.csv --out-lean workstreams/W01-p679-composite-guard-cutset-lean-surface/P679CompositeGuardCutset.lean; python3 -m json.tool workstreams/W01-p679-composite-guard-cutset-lean-surface/report.json >/tmp/p679_composite_guard_cutset_report.json; lean workstreams/W01-p679-composite-guard-cutset-lean-surface/P679CompositeGuardCutset.lean.
+  graph_family: |-
+    multiplier_factor_certificate
+  predecessor_spine: |-
+    P011, P643, P679, P722, P732, P733, P735, P736, P737, P738, P739, P740, P741, P742, P743, P744, P745, P746, P747, P748, P749, P750
+  graph_duplicate_check: |-
+    new artifact delta: non-duplicate; the 2026-05-26T01:08 graph contains P743/P744 static guard irredundancy/subset artifacts and the P750 composite closure artifact, but no transition-aware guard-cutset report or Lean surface assigning explicit blocking guards to every P750 closure state.
+  graph_new_artifact_delta: |-
+    A new guard_cutset_rows.csv/report and Lean skeleton that joins P750 closure states to P742 package-integrity guards through P743/P744 witnesses, proving every composed non-evidence path has an explicit row-local blocking guard without row-identity inference, invented fields, predecessor-row promotion, or unsupported factor claims.
+  manager_decision: continue_current_paper_lane
+  manager_action: retain_independent
+  main_search_effort: priority
+  manager_decision_at: "2026-05-26T01:22:16Z"
+  source_paths_or_urls:
+    - agent_system.yaml
+    - agent_scheduler/RESEARCH_AGENT_SYSTEM.md
+    - agent_scheduler/PROBLEM_SELECTION_STANDARDS.md
+    - agent_scheduler/prompts/researcher_turn.md
+    - agent_scheduler/prompts/manager_turn_v2.md
+    - ../reports/portfolio_graph/portfolio_graph.md
+    - ../reports/portfolio_graph/duplicate_risk_report.md
+    - ../reports/portfolio_graph/watch_status.json
+    - ../reports/research_directions/research_directions.md
+    - ../reports/research_directions/archive_index.md
+    - ../reports/research_directions/research_directions.json
+    - ../reports/research_directions/papers/certificate_multiplier_controls.md
+    - problem_750_p679_composite_non_evidence_closure_falsifier/workstreams/P750-W01-p679-composite-non-evidence-closure-falsifier/report.json
+    - problem_750_p679_composite_non_evidence_closure_falsifier/workstreams/P750-W01-p679-composite-non-evidence-closure-falsifier/composite_non_evidence_closure_rows.csv
+    - problem_742_p679_package_integrity_iff_lean_theorem/workstreams/P742-W01-p679-package-integrity-iff-lean-theorem/report.json
+    - problem_742_p679_package_integrity_iff_lean_theorem/workstreams/P742-W01-p679-package-integrity-iff-lean-theorem/p679_package_integrity_index.csv
+    - problem_743_p679_package_integrity_guard_irredundancy_theorem/workstreams/P743-W01-p679-package-integrity-guard-irredundancy-theorem/report.json
+    - problem_743_p679_package_integrity_guard_irredundancy_theorem/workstreams/P743-W01-p679-package-integrity-guard-irredundancy-theorem/p679_guard_irredundancy_witnesses.csv
+    - problem_744_p679_guard_subset_lattice_theorem/workstreams/P744-W01-p679-guard-subset-lattice-theorem/report.json
+    - problem_744_p679_guard_subset_lattice_theorem/workstreams/P744-W01-p679-guard-subset-lattice-theorem/p679_guard_subset_lattice.csv
+  publication_triage:
+    schema_version: publication_triage_v1
+    source: worker_result
+    abstract: |-
+      P751-W01 produced the transition-aware guard-cutset artifact for the
+      P679/P011 certificate-control lane. The checked report/CSV/Lean skeleton
+      maps each of the 30 P750 composite non-evidence closure states to an
+      explicit P742 package-integrity guard cutset, with P743 witness ids and
+      exact P744 omitted-guard subset ids recorded per row. It records 15 P750
+      transition families, six P743 guard witness rows, 63 P744 proper
+      guard-subset rows, 30 guard-cutset rows, zero closure states without a
+      cutset, zero missing/unparsable inputs, zero inferred identities, zero
+      invented fields, zero predecessor-row promotions as new factor evidence,
+      zero solver/search/remote/GPU executions, and zero unsupported factor
+      claims. No RSA break, factor discovery, certificate search, or practical
+      speed-up is claimed.
+    what_happened: "Worker W01 built the guard-cutset report, 30-row CSV, Std-only Lean skeleton, RESULT note, manifest, and durable problem-state updates."
+    why_it_matters: |-
+      Short appendix or section for Factor-Certificate and Multiplier Control
+      Surfaces: it turns the P750 closure result into a readable
+      certificate-control theorem explaining, for each composed shortcut class,
+      which explicit row-local guard prevents non-evidence from becoming
+      P679/P011 factor-certificate evidence.
+    stopped_because: "W01 achieved the bounded transition-aware guard-cutset objective; no successor solver work is open absent a future graph-backed nonduplicate delta."
+    stop_category: goal_achieved
+    stop_label: "W01 composite guard-cutset surface complete"
+    recommendation: appendix_or_footnote
+    recommendation_label: "Use W01 as section or appendix guard-cutset bridge evidence"
+    meta_review_score_100: 70
+    novelty_usefulness_score_100: 82
+    progress_score_100: 100
+    confidence_score_100: 84
+    evidence_kind: mixed_evidence
+    evidence_label: "CPU-local JSON/CSV guard-cutset join plus checked Std-only Lean skeleton"
+    started_at: "2026-05-26T01:19:29Z"
+    stopped_at: "2026-05-26T01:31:01Z"
+
+status:
+  lifecycle: complete
+  manager_review_required: false
+  active_work_order: null
+  last_completed_work_order: P751-W01-p679-composite-guard-cutset-lean-surface

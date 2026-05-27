@@ -1,0 +1,31 @@
+{
+  "artifacts": [
+    {
+      "path": "problem_21_global_carry_chain_consistency_barrier/workstreams/P021-W01-global-carry-branch-counter/global_carry_branch_counter.py",
+      "kind": "script",
+      "sha256": "29a7b6b3443b44ab26c8c8402d6fb18922e857ee875b91da024aa82816bc4dba",
+      "description": "Deterministic CPU-local public-N schoolbook carry-prefix branch counter with self-test."
+    },
+    {
+      "path": "problem_21_global_carry_chain_consistency_barrier/workstreams/P021-W01-global-carry-branch-counter/results.json",
+      "kind": "result_table",
+      "sha256": "c91f9fb227f079e15617717b4be7a100003342b7e2799ddc17b9bb79aebbbc01",
+      "description": "W01 JSON table over deterministic 24, 32, 40, and 48 bit balanced semiprime samples."
+    },
+        {
+            "path": "problem_21_global_carry_chain_consistency_barrier/workstreams/P021-W01-global-carry-branch-counter/RESULT.md",
+            "kind": "result_note",
+            "sha256": "c1a01fc9bb6b75725c1c3347885d5457e5605408e7959348f8f9419b38f2fa3f",
+            "description": "Commands, assumptions, baselines, bounded outcome, and claim boundary for P021-W01."
+        },
+        {
+            "path": "problem_21_global_carry_chain_consistency_barrier/workstreams/P021-W02-carry-prefix-growth-note/RESULT.md",
+            "kind": "result_note",
+            "sha256": "98dc6898d23ed75fb92adbac8c07e305a4e6cef5e465be387913abcc68ba2f69",
+            "description": "Public schoolbook carry-prefix recurrence note explaining W01 early live-state doubling and the 40/48-bit branch-growth cutoff barrier."
+        }
+    ],
+    "created_at": "2026-05-21T23:27:24Z",
+    "problem": "problem_21",
+    "updated_at": "2026-05-21T23:55:00Z"
+}

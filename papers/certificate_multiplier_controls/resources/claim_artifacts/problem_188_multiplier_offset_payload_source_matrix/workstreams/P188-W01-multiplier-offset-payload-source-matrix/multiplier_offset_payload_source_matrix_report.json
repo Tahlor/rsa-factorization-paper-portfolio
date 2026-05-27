@@ -1,0 +1,1177 @@
+{
+  "aggregate_counts": {
+    "by_blocker_reason": {
+      "factor_seeded": 5,
+      "missing_exact_payload_field": 4,
+      "parity_obstructed": 4,
+      "row_level_join_not_available": 20,
+      "scan_cap_exhausted": 4,
+      "source_or_transfer_gate_failed": 4,
+      "source_policy_accounting_only": 2,
+      "supplied_window": 5,
+      "transfer_only": 4,
+      "unsupported_multiplier_factor_claim": 2
+    },
+    "by_endpoint_evidence_flag": {
+      "false": 20
+    },
+    "by_p105_payload_class": {
+      "accept_offset_fixture_from_p034_p069": 4,
+      "accept_transfer_only_non_fermat": 4,
+      "non_normal_form_scan_cap_exhausted_minimum_offset_recorded": 4,
+      "reject_no_same_parity_no_square_kN_2_mod_4": 4,
+      "reject_source_or_transfer_gate": 4
+    },
+    "by_p116_joined_verdict": {
+      "exact_offset_fixture": 1,
+      "factor_seeded_endpoint": 5,
+      "parity_obstruction": 2,
+      "public_inclusive_baseline": 1,
+      "row_level_join_not_available": 2,
+      "scan_cap_exhausted": 2,
+      "supplied_window_endpoint": 5,
+      "transfer_only_not_fermat_endpoint": 2
+    },
+    "by_p148_final_permission_verdict": {
+      "missing_payload_field": 4,
+      "same_parity_offset_accounting": 4,
+      "source_policy_endpoint_accounting_only": 2,
+      "source_unknown": 4,
+      "supplied_multiplier_only": 4,
+      "unsupported_multiplier_factor_claim": 2
+    },
+    "by_p175_payload_permission": {
+      "deny_missing_payload": 4,
+      "deny_offset_only": 4,
+      "deny_parity_only": 4,
+      "deny_source_unknown": 4,
+      "deny_supplied_multiplier_only": 4
+    },
+    "by_p188_verdict": {
+      "allow_transferred_endpoint_certificate": 0,
+      "deny_missing_payload": 4,
+      "deny_offset_only": 0,
+      "deny_parity_only": 4,
+      "deny_row_level_unjoinable": 2,
+      "deny_source_unknown": 4,
+      "deny_supplied_multiplier_only": 4,
+      "deny_unsupported_multiplier_endpoint": 2,
+      "duplicate_subsumed_by_p148_p175": 0
+    },
+    "by_transferred_endpoint_certificate_flag": {
+      "false": 20
+    }
+  },
+  "claim_boundary": "Finite four-source replay over retained P105/P116/P148/P175 multiplier-certificate artifacts for toy RSA-style semiprimes only; no factor recovery, public multiplier discovery, row-level endpoint join, small-root/lattice/GNFS handoff, asymptotic speed-up, GPU/remote compute, or practical RSA break is claimed.",
+  "commands": [
+    "python3 problem_188_multiplier_offset_payload_source_matrix/workstreams/P188-W01-multiplier-offset-payload-source-matrix/multiplier_offset_payload_source_matrix.py --self-test",
+    "python3 problem_188_multiplier_offset_payload_source_matrix/workstreams/P188-W01-multiplier-offset-payload-source-matrix/multiplier_offset_payload_source_matrix.py --write-json --update-manifest"
+  ],
+  "duplicate_deprecation_basis": "The P188 matrix adds provenance packaging only: all 20 rows remain denied by P148/P175 fail-closed blockers, no endpoint-evidence row is promoted, and no allow row exists because no predecessor row contains both retained supplied-multiplier payload and an explicit transferred endpoint certificate.",
+  "fail_closed_guard": {
+    "allow_rows": 0,
+    "checked_rules": [
+      "closed P188 verdict vocabulary",
+      "no denied class is endpoint evidence",
+      "allow rows require retained payload plus explicit transferred endpoint certificate",
+      "row-level-unjoinable rows are denied",
+      "source-unknown, missing-payload, supplied-multiplier-only, parity-only, and unsupported rows are denied"
+    ],
+    "denied_endpoint_evidence_rows": 0,
+    "row_level_unjoinable_denials": 20,
+    "unsupported_endpoint_promotions": 0,
+    "violation_count": 0,
+    "violations": []
+  },
+  "generated_at": "deterministic_no_runtime_timestamp",
+  "input_reports": [
+    {
+      "key": "p105_report",
+      "path": "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/multiplier_payload_completeness_report.json",
+      "sha256": "7f8540767cf8a66675127e9ad8194f520e92834407797ad06bfbc23db45b7530"
+    },
+    {
+      "key": "p116_report",
+      "path": "problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/multiplier_fermat_source_policy_join_report.json",
+      "sha256": "10e546200f5ee2ed81520ae785a6d166eb762ba923e78e6b036a6ae1fdc66f15"
+    },
+    {
+      "key": "p148_report",
+      "path": "problem_148_multiplier_payload_source_permission_barrier/workstreams/P148-W01-multiplier-payload-source-permission-linter/multiplier_payload_source_permission_report.json",
+      "sha256": "e55bf55101b40d747d8151cb6c1e08f789a875d497d48ee3912a0730bc5578b6"
+    },
+    {
+      "key": "p175_report",
+      "path": "problem_175_multiplier_certificate_transfer_permission_kernel/workstreams/P175-W01-multiplier-certificate-transfer-permission-kernel/p175_permission_replay_report.json",
+      "sha256": "e07917f11f32428bdcc8b5b59eef2bc8853344516cfe812d6522be90676c823e"
+    }
+  ],
+  "matrix_rows": [
+    {
+      "blocker_reasons": [
+        "row_level_join_not_available",
+        "factor_seeded",
+        "source_or_transfer_gate_failed"
+      ],
+      "endpoint_evidence_flag": false,
+      "endpoint_source_label": "factor_seeded",
+      "explanation": "Multiplier source or transfer gate failed, so source provenance is unknown for endpoint evidence. Denied because source provenance is unknown in P148.",
+      "p105_payload_class": "reject_source_or_transfer_gate",
+      "p105_retained_example_count": 7,
+      "p105_row_count": 7,
+      "p116_joined_verdict": "factor_seeded_endpoint",
+      "p116_source_policy_row_id": "p116_matrix_row_00",
+      "p148_final_permission_verdict": "source_unknown",
+      "p148_permission_row_id": "p148_permission_row_00",
+      "p175_endpoint_constructor": "transferred_endpoint_certificate",
+      "p175_endpoint_permission": "deny_row_level_unjoinable",
+      "p175_payload_constructor": "kN_square_congruence_transfer",
+      "p175_payload_evidence_class": "source_unknown",
+      "p175_payload_permission": "deny_source_unknown",
+      "p188_matrix_row_id": "p188_matrix_row_00",
+      "p188_verdict": "deny_source_unknown",
+      "payload_completeness_flag": false,
+      "source_digests": {
+        "p069_same_parity_lean": "9965d379b8a7d0bab2d03cbcef8c556ea63adc3a83c08a206fc65b54c53ca470",
+        "p087_offset_normal_form_report": "9980c607cfd600998498c29c8d5de8b87401c1e9bd582989efb174762ee9e47d",
+        "p105_report": "7f8540767cf8a66675127e9ad8194f520e92834407797ad06bfbc23db45b7530",
+        "p105_result": "6230038519621ce2efadba4844c4cf5e382ad1aef21cce84f90d2a42b47ad890",
+        "p116_report": "10e546200f5ee2ed81520ae785a6d166eb762ba923e78e6b036a6ae1fdc66f15",
+        "p116_result": "388905c838ca15ce434b721cfeb2fb5aed39fdd5496a78d5ceb91bf6169a07fa",
+        "p148_report": "e55bf55101b40d747d8151cb6c1e08f789a875d497d48ee3912a0730bc5578b6",
+        "p175_report": "e07917f11f32428bdcc8b5b59eef2bc8853344516cfe812d6522be90676c823e"
+      },
+      "source_paths": [
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/multiplier_payload_completeness_report.json",
+        "problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/multiplier_fermat_source_policy_join_report.json",
+        "problem_148_multiplier_payload_source_permission_barrier/workstreams/P148-W01-multiplier-payload-source-permission-linter/multiplier_payload_source_permission_report.json",
+        "problem_175_multiplier_certificate_transfer_permission_kernel/workstreams/P175-W01-multiplier-certificate-transfer-permission-kernel/p175_permission_replay_report.json",
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/RESULT.md",
+        "problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/RESULT.md",
+        "problem_69_multiplier_same_parity_minimum_offset_gate/workstreams/P069-W01-same-parity-minimum-offset-gate/same_parity_minimum_offset_gate.lean",
+        "problem_87_multiplier_certificate_offset_normal_form_gate/workstreams/P087-W01-certificate-offset-normal-form-gate/certificate_offset_normal_form_report.json"
+      ],
+      "source_permission_flag": false,
+      "transferred_endpoint_certificate_flag": false
+    },
+    {
+      "blocker_reasons": [
+        "row_level_join_not_available",
+        "source_or_transfer_gate_failed"
+      ],
+      "endpoint_evidence_flag": false,
+      "endpoint_source_label": "inclusive_fermat_equivalent",
+      "explanation": "Multiplier source or transfer gate failed, so source provenance is unknown for endpoint evidence. Denied because source provenance is unknown in P148.",
+      "p105_payload_class": "reject_source_or_transfer_gate",
+      "p105_retained_example_count": 7,
+      "p105_row_count": 7,
+      "p116_joined_verdict": "row_level_join_not_available",
+      "p116_source_policy_row_id": "p116_matrix_row_01",
+      "p148_final_permission_verdict": "source_unknown",
+      "p148_permission_row_id": "p148_permission_row_01",
+      "p175_endpoint_constructor": "transferred_endpoint_certificate",
+      "p175_endpoint_permission": "deny_row_level_unjoinable",
+      "p175_payload_constructor": "kN_square_congruence_transfer",
+      "p175_payload_evidence_class": "source_unknown",
+      "p175_payload_permission": "deny_source_unknown",
+      "p188_matrix_row_id": "p188_matrix_row_01",
+      "p188_verdict": "deny_source_unknown",
+      "payload_completeness_flag": false,
+      "source_digests": {
+        "p069_same_parity_lean": "9965d379b8a7d0bab2d03cbcef8c556ea63adc3a83c08a206fc65b54c53ca470",
+        "p087_offset_normal_form_report": "9980c607cfd600998498c29c8d5de8b87401c1e9bd582989efb174762ee9e47d",
+        "p105_report": "7f8540767cf8a66675127e9ad8194f520e92834407797ad06bfbc23db45b7530",
+        "p105_result": "6230038519621ce2efadba4844c4cf5e382ad1aef21cce84f90d2a42b47ad890",
+        "p116_report": "10e546200f5ee2ed81520ae785a6d166eb762ba923e78e6b036a6ae1fdc66f15",
+        "p116_result": "388905c838ca15ce434b721cfeb2fb5aed39fdd5496a78d5ceb91bf6169a07fa",
+        "p148_report": "e55bf55101b40d747d8151cb6c1e08f789a875d497d48ee3912a0730bc5578b6",
+        "p175_report": "e07917f11f32428bdcc8b5b59eef2bc8853344516cfe812d6522be90676c823e"
+      },
+      "source_paths": [
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/multiplier_payload_completeness_report.json",
+        "problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/multiplier_fermat_source_policy_join_report.json",
+        "problem_148_multiplier_payload_source_permission_barrier/workstreams/P148-W01-multiplier-payload-source-permission-linter/multiplier_payload_source_permission_report.json",
+        "problem_175_multiplier_certificate_transfer_permission_kernel/workstreams/P175-W01-multiplier-certificate-transfer-permission-kernel/p175_permission_replay_report.json",
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/RESULT.md",
+        "problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/RESULT.md",
+        "problem_69_multiplier_same_parity_minimum_offset_gate/workstreams/P069-W01-same-parity-minimum-offset-gate/same_parity_minimum_offset_gate.lean",
+        "problem_87_multiplier_certificate_offset_normal_form_gate/workstreams/P087-W01-certificate-offset-normal-form-gate/certificate_offset_normal_form_report.json"
+      ],
+      "source_permission_flag": false,
+      "transferred_endpoint_certificate_flag": false
+    },
+    {
+      "blocker_reasons": [
+        "row_level_join_not_available",
+        "source_or_transfer_gate_failed"
+      ],
+      "endpoint_evidence_flag": false,
+      "endpoint_source_label": "public_predeclared",
+      "explanation": "Multiplier source or transfer gate failed, so source provenance is unknown for endpoint evidence. Denied because source provenance is unknown in P148.",
+      "p105_payload_class": "reject_source_or_transfer_gate",
+      "p105_retained_example_count": 7,
+      "p105_row_count": 7,
+      "p116_joined_verdict": "row_level_join_not_available",
+      "p116_source_policy_row_id": "p116_matrix_row_02",
+      "p148_final_permission_verdict": "source_unknown",
+      "p148_permission_row_id": "p148_permission_row_02",
+      "p175_endpoint_constructor": "transferred_endpoint_certificate",
+      "p175_endpoint_permission": "deny_row_level_unjoinable",
+      "p175_payload_constructor": "kN_square_congruence_transfer",
+      "p175_payload_evidence_class": "source_unknown",
+      "p175_payload_permission": "deny_source_unknown",
+      "p188_matrix_row_id": "p188_matrix_row_02",
+      "p188_verdict": "deny_source_unknown",
+      "payload_completeness_flag": false,
+      "source_digests": {
+        "p069_same_parity_lean": "9965d379b8a7d0bab2d03cbcef8c556ea63adc3a83c08a206fc65b54c53ca470",
+        "p087_offset_normal_form_report": "9980c607cfd600998498c29c8d5de8b87401c1e9bd582989efb174762ee9e47d",
+        "p105_report": "7f8540767cf8a66675127e9ad8194f520e92834407797ad06bfbc23db45b7530",
+        "p105_result": "6230038519621ce2efadba4844c4cf5e382ad1aef21cce84f90d2a42b47ad890",
+        "p116_report": "10e546200f5ee2ed81520ae785a6d166eb762ba923e78e6b036a6ae1fdc66f15",
+        "p116_result": "388905c838ca15ce434b721cfeb2fb5aed39fdd5496a78d5ceb91bf6169a07fa",
+        "p148_report": "e55bf55101b40d747d8151cb6c1e08f789a875d497d48ee3912a0730bc5578b6",
+        "p175_report": "e07917f11f32428bdcc8b5b59eef2bc8853344516cfe812d6522be90676c823e"
+      },
+      "source_paths": [
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/multiplier_payload_completeness_report.json",
+        "problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/multiplier_fermat_source_policy_join_report.json",
+        "problem_148_multiplier_payload_source_permission_barrier/workstreams/P148-W01-multiplier-payload-source-permission-linter/multiplier_payload_source_permission_report.json",
+        "problem_175_multiplier_certificate_transfer_permission_kernel/workstreams/P175-W01-multiplier-certificate-transfer-permission-kernel/p175_permission_replay_report.json",
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/RESULT.md",
+        "problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/RESULT.md",
+        "problem_69_multiplier_same_parity_minimum_offset_gate/workstreams/P069-W01-same-parity-minimum-offset-gate/same_parity_minimum_offset_gate.lean",
+        "problem_87_multiplier_certificate_offset_normal_form_gate/workstreams/P087-W01-certificate-offset-normal-form-gate/certificate_offset_normal_form_report.json"
+      ],
+      "source_permission_flag": false,
+      "transferred_endpoint_certificate_flag": false
+    },
+    {
+      "blocker_reasons": [
+        "row_level_join_not_available",
+        "supplied_window",
+        "source_or_transfer_gate_failed"
+      ],
+      "endpoint_evidence_flag": false,
+      "endpoint_source_label": "supplied_gap_window",
+      "explanation": "Multiplier source or transfer gate failed, so source provenance is unknown for endpoint evidence. Denied because source provenance is unknown in P148.",
+      "p105_payload_class": "reject_source_or_transfer_gate",
+      "p105_retained_example_count": 7,
+      "p105_row_count": 7,
+      "p116_joined_verdict": "supplied_window_endpoint",
+      "p116_source_policy_row_id": "p116_matrix_row_03",
+      "p148_final_permission_verdict": "source_unknown",
+      "p148_permission_row_id": "p148_permission_row_03",
+      "p175_endpoint_constructor": "transferred_endpoint_certificate",
+      "p175_endpoint_permission": "deny_row_level_unjoinable",
+      "p175_payload_constructor": "kN_square_congruence_transfer",
+      "p175_payload_evidence_class": "source_unknown",
+      "p175_payload_permission": "deny_source_unknown",
+      "p188_matrix_row_id": "p188_matrix_row_03",
+      "p188_verdict": "deny_source_unknown",
+      "payload_completeness_flag": false,
+      "source_digests": {
+        "p069_same_parity_lean": "9965d379b8a7d0bab2d03cbcef8c556ea63adc3a83c08a206fc65b54c53ca470",
+        "p087_offset_normal_form_report": "9980c607cfd600998498c29c8d5de8b87401c1e9bd582989efb174762ee9e47d",
+        "p105_report": "7f8540767cf8a66675127e9ad8194f520e92834407797ad06bfbc23db45b7530",
+        "p105_result": "6230038519621ce2efadba4844c4cf5e382ad1aef21cce84f90d2a42b47ad890",
+        "p116_report": "10e546200f5ee2ed81520ae785a6d166eb762ba923e78e6b036a6ae1fdc66f15",
+        "p116_result": "388905c838ca15ce434b721cfeb2fb5aed39fdd5496a78d5ceb91bf6169a07fa",
+        "p148_report": "e55bf55101b40d747d8151cb6c1e08f789a875d497d48ee3912a0730bc5578b6",
+        "p175_report": "e07917f11f32428bdcc8b5b59eef2bc8853344516cfe812d6522be90676c823e"
+      },
+      "source_paths": [
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/multiplier_payload_completeness_report.json",
+        "problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/multiplier_fermat_source_policy_join_report.json",
+        "problem_148_multiplier_payload_source_permission_barrier/workstreams/P148-W01-multiplier-payload-source-permission-linter/multiplier_payload_source_permission_report.json",
+        "problem_175_multiplier_certificate_transfer_permission_kernel/workstreams/P175-W01-multiplier-certificate-transfer-permission-kernel/p175_permission_replay_report.json",
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/RESULT.md",
+        "problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/RESULT.md",
+        "problem_69_multiplier_same_parity_minimum_offset_gate/workstreams/P069-W01-same-parity-minimum-offset-gate/same_parity_minimum_offset_gate.lean",
+        "problem_87_multiplier_certificate_offset_normal_form_gate/workstreams/P087-W01-certificate-offset-normal-form-gate/certificate_offset_normal_form_report.json"
+      ],
+      "source_permission_flag": false,
+      "transferred_endpoint_certificate_flag": false
+    },
+    {
+      "blocker_reasons": [
+        "row_level_join_not_available",
+        "factor_seeded",
+        "transfer_only"
+      ],
+      "endpoint_evidence_flag": false,
+      "endpoint_source_label": "factor_seeded",
+      "explanation": "Transfer-only square-congruence evidence is not an exact Fermat payload endpoint. Denied because retained supplied multiplier evidence is not endpoint evidence.",
+      "p105_payload_class": "accept_transfer_only_non_fermat",
+      "p105_retained_example_count": 10,
+      "p105_row_count": 5,
+      "p116_joined_verdict": "factor_seeded_endpoint",
+      "p116_source_policy_row_id": "p116_matrix_row_04",
+      "p148_final_permission_verdict": "supplied_multiplier_only",
+      "p148_permission_row_id": "p148_permission_row_04",
+      "p175_endpoint_constructor": "transferred_endpoint_certificate",
+      "p175_endpoint_permission": "deny_row_level_unjoinable",
+      "p175_payload_constructor": "kN_square_congruence_transfer",
+      "p175_payload_evidence_class": "transfer_only_square_congruence",
+      "p175_payload_permission": "deny_supplied_multiplier_only",
+      "p188_matrix_row_id": "p188_matrix_row_04",
+      "p188_verdict": "deny_supplied_multiplier_only",
+      "payload_completeness_flag": false,
+      "source_digests": {
+        "p069_same_parity_lean": "9965d379b8a7d0bab2d03cbcef8c556ea63adc3a83c08a206fc65b54c53ca470",
+        "p087_offset_normal_form_report": "9980c607cfd600998498c29c8d5de8b87401c1e9bd582989efb174762ee9e47d",
+        "p105_report": "7f8540767cf8a66675127e9ad8194f520e92834407797ad06bfbc23db45b7530",
+        "p105_result": "6230038519621ce2efadba4844c4cf5e382ad1aef21cce84f90d2a42b47ad890",
+        "p116_report": "10e546200f5ee2ed81520ae785a6d166eb762ba923e78e6b036a6ae1fdc66f15",
+        "p116_result": "388905c838ca15ce434b721cfeb2fb5aed39fdd5496a78d5ceb91bf6169a07fa",
+        "p148_report": "e55bf55101b40d747d8151cb6c1e08f789a875d497d48ee3912a0730bc5578b6",
+        "p175_report": "e07917f11f32428bdcc8b5b59eef2bc8853344516cfe812d6522be90676c823e"
+      },
+      "source_paths": [
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/multiplier_payload_completeness_report.json",
+        "problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/multiplier_fermat_source_policy_join_report.json",
+        "problem_148_multiplier_payload_source_permission_barrier/workstreams/P148-W01-multiplier-payload-source-permission-linter/multiplier_payload_source_permission_report.json",
+        "problem_175_multiplier_certificate_transfer_permission_kernel/workstreams/P175-W01-multiplier-certificate-transfer-permission-kernel/p175_permission_replay_report.json",
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/RESULT.md",
+        "problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/RESULT.md",
+        "problem_69_multiplier_same_parity_minimum_offset_gate/workstreams/P069-W01-same-parity-minimum-offset-gate/same_parity_minimum_offset_gate.lean",
+        "problem_87_multiplier_certificate_offset_normal_form_gate/workstreams/P087-W01-certificate-offset-normal-form-gate/certificate_offset_normal_form_report.json"
+      ],
+      "source_permission_flag": false,
+      "transferred_endpoint_certificate_flag": false
+    },
+    {
+      "blocker_reasons": [
+        "row_level_join_not_available",
+        "transfer_only"
+      ],
+      "endpoint_evidence_flag": false,
+      "endpoint_source_label": "inclusive_fermat_equivalent",
+      "explanation": "Transfer-only square-congruence evidence is not an exact Fermat payload endpoint. Denied because retained supplied multiplier evidence is not endpoint evidence.",
+      "p105_payload_class": "accept_transfer_only_non_fermat",
+      "p105_retained_example_count": 10,
+      "p105_row_count": 5,
+      "p116_joined_verdict": "transfer_only_not_fermat_endpoint",
+      "p116_source_policy_row_id": "p116_matrix_row_05",
+      "p148_final_permission_verdict": "supplied_multiplier_only",
+      "p148_permission_row_id": "p148_permission_row_05",
+      "p175_endpoint_constructor": "transferred_endpoint_certificate",
+      "p175_endpoint_permission": "deny_row_level_unjoinable",
+      "p175_payload_constructor": "kN_square_congruence_transfer",
+      "p175_payload_evidence_class": "transfer_only_square_congruence",
+      "p175_payload_permission": "deny_supplied_multiplier_only",
+      "p188_matrix_row_id": "p188_matrix_row_05",
+      "p188_verdict": "deny_supplied_multiplier_only",
+      "payload_completeness_flag": false,
+      "source_digests": {
+        "p069_same_parity_lean": "9965d379b8a7d0bab2d03cbcef8c556ea63adc3a83c08a206fc65b54c53ca470",
+        "p087_offset_normal_form_report": "9980c607cfd600998498c29c8d5de8b87401c1e9bd582989efb174762ee9e47d",
+        "p105_report": "7f8540767cf8a66675127e9ad8194f520e92834407797ad06bfbc23db45b7530",
+        "p105_result": "6230038519621ce2efadba4844c4cf5e382ad1aef21cce84f90d2a42b47ad890",
+        "p116_report": "10e546200f5ee2ed81520ae785a6d166eb762ba923e78e6b036a6ae1fdc66f15",
+        "p116_result": "388905c838ca15ce434b721cfeb2fb5aed39fdd5496a78d5ceb91bf6169a07fa",
+        "p148_report": "e55bf55101b40d747d8151cb6c1e08f789a875d497d48ee3912a0730bc5578b6",
+        "p175_report": "e07917f11f32428bdcc8b5b59eef2bc8853344516cfe812d6522be90676c823e"
+      },
+      "source_paths": [
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/multiplier_payload_completeness_report.json",
+        "problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/multiplier_fermat_source_policy_join_report.json",
+        "problem_148_multiplier_payload_source_permission_barrier/workstreams/P148-W01-multiplier-payload-source-permission-linter/multiplier_payload_source_permission_report.json",
+        "problem_175_multiplier_certificate_transfer_permission_kernel/workstreams/P175-W01-multiplier-certificate-transfer-permission-kernel/p175_permission_replay_report.json",
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/RESULT.md",
+        "problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/RESULT.md",
+        "problem_69_multiplier_same_parity_minimum_offset_gate/workstreams/P069-W01-same-parity-minimum-offset-gate/same_parity_minimum_offset_gate.lean",
+        "problem_87_multiplier_certificate_offset_normal_form_gate/workstreams/P087-W01-certificate-offset-normal-form-gate/certificate_offset_normal_form_report.json"
+      ],
+      "source_permission_flag": false,
+      "transferred_endpoint_certificate_flag": false
+    },
+    {
+      "blocker_reasons": [
+        "row_level_join_not_available",
+        "transfer_only"
+      ],
+      "endpoint_evidence_flag": false,
+      "endpoint_source_label": "public_predeclared",
+      "explanation": "Transfer-only square-congruence evidence is not an exact Fermat payload endpoint. Denied because retained supplied multiplier evidence is not endpoint evidence.",
+      "p105_payload_class": "accept_transfer_only_non_fermat",
+      "p105_retained_example_count": 10,
+      "p105_row_count": 5,
+      "p116_joined_verdict": "transfer_only_not_fermat_endpoint",
+      "p116_source_policy_row_id": "p116_matrix_row_06",
+      "p148_final_permission_verdict": "supplied_multiplier_only",
+      "p148_permission_row_id": "p148_permission_row_06",
+      "p175_endpoint_constructor": "transferred_endpoint_certificate",
+      "p175_endpoint_permission": "deny_row_level_unjoinable",
+      "p175_payload_constructor": "kN_square_congruence_transfer",
+      "p175_payload_evidence_class": "transfer_only_square_congruence",
+      "p175_payload_permission": "deny_supplied_multiplier_only",
+      "p188_matrix_row_id": "p188_matrix_row_06",
+      "p188_verdict": "deny_supplied_multiplier_only",
+      "payload_completeness_flag": false,
+      "source_digests": {
+        "p069_same_parity_lean": "9965d379b8a7d0bab2d03cbcef8c556ea63adc3a83c08a206fc65b54c53ca470",
+        "p087_offset_normal_form_report": "9980c607cfd600998498c29c8d5de8b87401c1e9bd582989efb174762ee9e47d",
+        "p105_report": "7f8540767cf8a66675127e9ad8194f520e92834407797ad06bfbc23db45b7530",
+        "p105_result": "6230038519621ce2efadba4844c4cf5e382ad1aef21cce84f90d2a42b47ad890",
+        "p116_report": "10e546200f5ee2ed81520ae785a6d166eb762ba923e78e6b036a6ae1fdc66f15",
+        "p116_result": "388905c838ca15ce434b721cfeb2fb5aed39fdd5496a78d5ceb91bf6169a07fa",
+        "p148_report": "e55bf55101b40d747d8151cb6c1e08f789a875d497d48ee3912a0730bc5578b6",
+        "p175_report": "e07917f11f32428bdcc8b5b59eef2bc8853344516cfe812d6522be90676c823e"
+      },
+      "source_paths": [
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/multiplier_payload_completeness_report.json",
+        "problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/multiplier_fermat_source_policy_join_report.json",
+        "problem_148_multiplier_payload_source_permission_barrier/workstreams/P148-W01-multiplier-payload-source-permission-linter/multiplier_payload_source_permission_report.json",
+        "problem_175_multiplier_certificate_transfer_permission_kernel/workstreams/P175-W01-multiplier-certificate-transfer-permission-kernel/p175_permission_replay_report.json",
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/RESULT.md",
+        "problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/RESULT.md",
+        "problem_69_multiplier_same_parity_minimum_offset_gate/workstreams/P069-W01-same-parity-minimum-offset-gate/same_parity_minimum_offset_gate.lean",
+        "problem_87_multiplier_certificate_offset_normal_form_gate/workstreams/P087-W01-certificate-offset-normal-form-gate/certificate_offset_normal_form_report.json"
+      ],
+      "source_permission_flag": false,
+      "transferred_endpoint_certificate_flag": false
+    },
+    {
+      "blocker_reasons": [
+        "row_level_join_not_available",
+        "supplied_window",
+        "transfer_only"
+      ],
+      "endpoint_evidence_flag": false,
+      "endpoint_source_label": "supplied_gap_window",
+      "explanation": "Transfer-only square-congruence evidence is not an exact Fermat payload endpoint. Denied because retained supplied multiplier evidence is not endpoint evidence.",
+      "p105_payload_class": "accept_transfer_only_non_fermat",
+      "p105_retained_example_count": 10,
+      "p105_row_count": 5,
+      "p116_joined_verdict": "supplied_window_endpoint",
+      "p116_source_policy_row_id": "p116_matrix_row_07",
+      "p148_final_permission_verdict": "supplied_multiplier_only",
+      "p148_permission_row_id": "p148_permission_row_07",
+      "p175_endpoint_constructor": "transferred_endpoint_certificate",
+      "p175_endpoint_permission": "deny_row_level_unjoinable",
+      "p175_payload_constructor": "kN_square_congruence_transfer",
+      "p175_payload_evidence_class": "transfer_only_square_congruence",
+      "p175_payload_permission": "deny_supplied_multiplier_only",
+      "p188_matrix_row_id": "p188_matrix_row_07",
+      "p188_verdict": "deny_supplied_multiplier_only",
+      "payload_completeness_flag": false,
+      "source_digests": {
+        "p069_same_parity_lean": "9965d379b8a7d0bab2d03cbcef8c556ea63adc3a83c08a206fc65b54c53ca470",
+        "p087_offset_normal_form_report": "9980c607cfd600998498c29c8d5de8b87401c1e9bd582989efb174762ee9e47d",
+        "p105_report": "7f8540767cf8a66675127e9ad8194f520e92834407797ad06bfbc23db45b7530",
+        "p105_result": "6230038519621ce2efadba4844c4cf5e382ad1aef21cce84f90d2a42b47ad890",
+        "p116_report": "10e546200f5ee2ed81520ae785a6d166eb762ba923e78e6b036a6ae1fdc66f15",
+        "p116_result": "388905c838ca15ce434b721cfeb2fb5aed39fdd5496a78d5ceb91bf6169a07fa",
+        "p148_report": "e55bf55101b40d747d8151cb6c1e08f789a875d497d48ee3912a0730bc5578b6",
+        "p175_report": "e07917f11f32428bdcc8b5b59eef2bc8853344516cfe812d6522be90676c823e"
+      },
+      "source_paths": [
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/multiplier_payload_completeness_report.json",
+        "problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/multiplier_fermat_source_policy_join_report.json",
+        "problem_148_multiplier_payload_source_permission_barrier/workstreams/P148-W01-multiplier-payload-source-permission-linter/multiplier_payload_source_permission_report.json",
+        "problem_175_multiplier_certificate_transfer_permission_kernel/workstreams/P175-W01-multiplier-certificate-transfer-permission-kernel/p175_permission_replay_report.json",
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/RESULT.md",
+        "problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/RESULT.md",
+        "problem_69_multiplier_same_parity_minimum_offset_gate/workstreams/P069-W01-same-parity-minimum-offset-gate/same_parity_minimum_offset_gate.lean",
+        "problem_87_multiplier_certificate_offset_normal_form_gate/workstreams/P087-W01-certificate-offset-normal-form-gate/certificate_offset_normal_form_report.json"
+      ],
+      "source_permission_flag": false,
+      "transferred_endpoint_certificate_flag": false
+    },
+    {
+      "blocker_reasons": [
+        "row_level_join_not_available",
+        "factor_seeded",
+        "unsupported_multiplier_factor_claim"
+      ],
+      "endpoint_evidence_flag": false,
+      "endpoint_source_label": "factor_seeded",
+      "explanation": "The source-class combination is fail-closed for multiplier-to-factor endpoint claims. Denied because the multiplier/source class is unsupported for endpoint claims.",
+      "p105_payload_class": "accept_offset_fixture_from_p034_p069",
+      "p105_retained_example_count": 51,
+      "p105_row_count": 51,
+      "p116_joined_verdict": "factor_seeded_endpoint",
+      "p116_source_policy_row_id": "p116_matrix_row_08",
+      "p148_final_permission_verdict": "unsupported_multiplier_factor_claim",
+      "p148_permission_row_id": "p148_permission_row_08",
+      "p175_endpoint_constructor": "transferred_endpoint_certificate",
+      "p175_endpoint_permission": "deny_row_level_unjoinable",
+      "p175_payload_constructor": "factor_pair_offset_transfer",
+      "p175_payload_evidence_class": "exact_offset_fixture",
+      "p175_payload_permission": "deny_offset_only",
+      "p188_matrix_row_id": "p188_matrix_row_08",
+      "p188_verdict": "deny_unsupported_multiplier_endpoint",
+      "payload_completeness_flag": true,
+      "source_digests": {
+        "p069_same_parity_lean": "9965d379b8a7d0bab2d03cbcef8c556ea63adc3a83c08a206fc65b54c53ca470",
+        "p087_offset_normal_form_report": "9980c607cfd600998498c29c8d5de8b87401c1e9bd582989efb174762ee9e47d",
+        "p105_report": "7f8540767cf8a66675127e9ad8194f520e92834407797ad06bfbc23db45b7530",
+        "p105_result": "6230038519621ce2efadba4844c4cf5e382ad1aef21cce84f90d2a42b47ad890",
+        "p116_report": "10e546200f5ee2ed81520ae785a6d166eb762ba923e78e6b036a6ae1fdc66f15",
+        "p116_result": "388905c838ca15ce434b721cfeb2fb5aed39fdd5496a78d5ceb91bf6169a07fa",
+        "p148_report": "e55bf55101b40d747d8151cb6c1e08f789a875d497d48ee3912a0730bc5578b6",
+        "p175_report": "e07917f11f32428bdcc8b5b59eef2bc8853344516cfe812d6522be90676c823e"
+      },
+      "source_paths": [
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/multiplier_payload_completeness_report.json",
+        "problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/multiplier_fermat_source_policy_join_report.json",
+        "problem_148_multiplier_payload_source_permission_barrier/workstreams/P148-W01-multiplier-payload-source-permission-linter/multiplier_payload_source_permission_report.json",
+        "problem_175_multiplier_certificate_transfer_permission_kernel/workstreams/P175-W01-multiplier-certificate-transfer-permission-kernel/p175_permission_replay_report.json",
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/RESULT.md",
+        "problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/RESULT.md",
+        "problem_69_multiplier_same_parity_minimum_offset_gate/workstreams/P069-W01-same-parity-minimum-offset-gate/same_parity_minimum_offset_gate.lean",
+        "problem_87_multiplier_certificate_offset_normal_form_gate/workstreams/P087-W01-certificate-offset-normal-form-gate/certificate_offset_normal_form_report.json"
+      ],
+      "source_permission_flag": false,
+      "transferred_endpoint_certificate_flag": false
+    },
+    {
+      "blocker_reasons": [
+        "row_level_join_not_available",
+        "source_policy_accounting_only"
+      ],
+      "endpoint_evidence_flag": false,
+      "endpoint_source_label": "inclusive_fermat_equivalent",
+      "explanation": "Payload and source policy align only at source-class level; P116 records no row-level join key. Denied because P116/P148 expose only source-class joins, not row-level endpoint joins.",
+      "p105_payload_class": "accept_offset_fixture_from_p034_p069",
+      "p105_retained_example_count": 51,
+      "p105_row_count": 51,
+      "p116_joined_verdict": "exact_offset_fixture",
+      "p116_source_policy_row_id": "p116_matrix_row_09",
+      "p148_final_permission_verdict": "source_policy_endpoint_accounting_only",
+      "p148_permission_row_id": "p148_permission_row_09",
+      "p175_endpoint_constructor": "transferred_endpoint_certificate",
+      "p175_endpoint_permission": "deny_row_level_unjoinable",
+      "p175_payload_constructor": "factor_pair_offset_transfer",
+      "p175_payload_evidence_class": "exact_offset_fixture",
+      "p175_payload_permission": "deny_offset_only",
+      "p188_matrix_row_id": "p188_matrix_row_09",
+      "p188_verdict": "deny_row_level_unjoinable",
+      "payload_completeness_flag": true,
+      "source_digests": {
+        "p069_same_parity_lean": "9965d379b8a7d0bab2d03cbcef8c556ea63adc3a83c08a206fc65b54c53ca470",
+        "p087_offset_normal_form_report": "9980c607cfd600998498c29c8d5de8b87401c1e9bd582989efb174762ee9e47d",
+        "p105_report": "7f8540767cf8a66675127e9ad8194f520e92834407797ad06bfbc23db45b7530",
+        "p105_result": "6230038519621ce2efadba4844c4cf5e382ad1aef21cce84f90d2a42b47ad890",
+        "p116_report": "10e546200f5ee2ed81520ae785a6d166eb762ba923e78e6b036a6ae1fdc66f15",
+        "p116_result": "388905c838ca15ce434b721cfeb2fb5aed39fdd5496a78d5ceb91bf6169a07fa",
+        "p148_report": "e55bf55101b40d747d8151cb6c1e08f789a875d497d48ee3912a0730bc5578b6",
+        "p175_report": "e07917f11f32428bdcc8b5b59eef2bc8853344516cfe812d6522be90676c823e"
+      },
+      "source_paths": [
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/multiplier_payload_completeness_report.json",
+        "problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/multiplier_fermat_source_policy_join_report.json",
+        "problem_148_multiplier_payload_source_permission_barrier/workstreams/P148-W01-multiplier-payload-source-permission-linter/multiplier_payload_source_permission_report.json",
+        "problem_175_multiplier_certificate_transfer_permission_kernel/workstreams/P175-W01-multiplier-certificate-transfer-permission-kernel/p175_permission_replay_report.json",
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/RESULT.md",
+        "problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/RESULT.md",
+        "problem_69_multiplier_same_parity_minimum_offset_gate/workstreams/P069-W01-same-parity-minimum-offset-gate/same_parity_minimum_offset_gate.lean",
+        "problem_87_multiplier_certificate_offset_normal_form_gate/workstreams/P087-W01-certificate-offset-normal-form-gate/certificate_offset_normal_form_report.json"
+      ],
+      "source_permission_flag": true,
+      "transferred_endpoint_certificate_flag": false
+    },
+    {
+      "blocker_reasons": [
+        "row_level_join_not_available",
+        "source_policy_accounting_only"
+      ],
+      "endpoint_evidence_flag": false,
+      "endpoint_source_label": "public_predeclared",
+      "explanation": "Payload and source policy align only at source-class level; P116 records no row-level join key. Denied because P116/P148 expose only source-class joins, not row-level endpoint joins.",
+      "p105_payload_class": "accept_offset_fixture_from_p034_p069",
+      "p105_retained_example_count": 51,
+      "p105_row_count": 51,
+      "p116_joined_verdict": "public_inclusive_baseline",
+      "p116_source_policy_row_id": "p116_matrix_row_10",
+      "p148_final_permission_verdict": "source_policy_endpoint_accounting_only",
+      "p148_permission_row_id": "p148_permission_row_10",
+      "p175_endpoint_constructor": "transferred_endpoint_certificate",
+      "p175_endpoint_permission": "deny_row_level_unjoinable",
+      "p175_payload_constructor": "factor_pair_offset_transfer",
+      "p175_payload_evidence_class": "exact_offset_fixture",
+      "p175_payload_permission": "deny_offset_only",
+      "p188_matrix_row_id": "p188_matrix_row_10",
+      "p188_verdict": "deny_row_level_unjoinable",
+      "payload_completeness_flag": true,
+      "source_digests": {
+        "p069_same_parity_lean": "9965d379b8a7d0bab2d03cbcef8c556ea63adc3a83c08a206fc65b54c53ca470",
+        "p087_offset_normal_form_report": "9980c607cfd600998498c29c8d5de8b87401c1e9bd582989efb174762ee9e47d",
+        "p105_report": "7f8540767cf8a66675127e9ad8194f520e92834407797ad06bfbc23db45b7530",
+        "p105_result": "6230038519621ce2efadba4844c4cf5e382ad1aef21cce84f90d2a42b47ad890",
+        "p116_report": "10e546200f5ee2ed81520ae785a6d166eb762ba923e78e6b036a6ae1fdc66f15",
+        "p116_result": "388905c838ca15ce434b721cfeb2fb5aed39fdd5496a78d5ceb91bf6169a07fa",
+        "p148_report": "e55bf55101b40d747d8151cb6c1e08f789a875d497d48ee3912a0730bc5578b6",
+        "p175_report": "e07917f11f32428bdcc8b5b59eef2bc8853344516cfe812d6522be90676c823e"
+      },
+      "source_paths": [
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/multiplier_payload_completeness_report.json",
+        "problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/multiplier_fermat_source_policy_join_report.json",
+        "problem_148_multiplier_payload_source_permission_barrier/workstreams/P148-W01-multiplier-payload-source-permission-linter/multiplier_payload_source_permission_report.json",
+        "problem_175_multiplier_certificate_transfer_permission_kernel/workstreams/P175-W01-multiplier-certificate-transfer-permission-kernel/p175_permission_replay_report.json",
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/RESULT.md",
+        "problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/RESULT.md",
+        "problem_69_multiplier_same_parity_minimum_offset_gate/workstreams/P069-W01-same-parity-minimum-offset-gate/same_parity_minimum_offset_gate.lean",
+        "problem_87_multiplier_certificate_offset_normal_form_gate/workstreams/P087-W01-certificate-offset-normal-form-gate/certificate_offset_normal_form_report.json"
+      ],
+      "source_permission_flag": true,
+      "transferred_endpoint_certificate_flag": false
+    },
+    {
+      "blocker_reasons": [
+        "row_level_join_not_available",
+        "supplied_window",
+        "unsupported_multiplier_factor_claim"
+      ],
+      "endpoint_evidence_flag": false,
+      "endpoint_source_label": "supplied_gap_window",
+      "explanation": "The source-class combination is fail-closed for multiplier-to-factor endpoint claims. Denied because the multiplier/source class is unsupported for endpoint claims.",
+      "p105_payload_class": "accept_offset_fixture_from_p034_p069",
+      "p105_retained_example_count": 51,
+      "p105_row_count": 51,
+      "p116_joined_verdict": "supplied_window_endpoint",
+      "p116_source_policy_row_id": "p116_matrix_row_11",
+      "p148_final_permission_verdict": "unsupported_multiplier_factor_claim",
+      "p148_permission_row_id": "p148_permission_row_11",
+      "p175_endpoint_constructor": "transferred_endpoint_certificate",
+      "p175_endpoint_permission": "deny_row_level_unjoinable",
+      "p175_payload_constructor": "factor_pair_offset_transfer",
+      "p175_payload_evidence_class": "exact_offset_fixture",
+      "p175_payload_permission": "deny_offset_only",
+      "p188_matrix_row_id": "p188_matrix_row_11",
+      "p188_verdict": "deny_unsupported_multiplier_endpoint",
+      "payload_completeness_flag": true,
+      "source_digests": {
+        "p069_same_parity_lean": "9965d379b8a7d0bab2d03cbcef8c556ea63adc3a83c08a206fc65b54c53ca470",
+        "p087_offset_normal_form_report": "9980c607cfd600998498c29c8d5de8b87401c1e9bd582989efb174762ee9e47d",
+        "p105_report": "7f8540767cf8a66675127e9ad8194f520e92834407797ad06bfbc23db45b7530",
+        "p105_result": "6230038519621ce2efadba4844c4cf5e382ad1aef21cce84f90d2a42b47ad890",
+        "p116_report": "10e546200f5ee2ed81520ae785a6d166eb762ba923e78e6b036a6ae1fdc66f15",
+        "p116_result": "388905c838ca15ce434b721cfeb2fb5aed39fdd5496a78d5ceb91bf6169a07fa",
+        "p148_report": "e55bf55101b40d747d8151cb6c1e08f789a875d497d48ee3912a0730bc5578b6",
+        "p175_report": "e07917f11f32428bdcc8b5b59eef2bc8853344516cfe812d6522be90676c823e"
+      },
+      "source_paths": [
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/multiplier_payload_completeness_report.json",
+        "problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/multiplier_fermat_source_policy_join_report.json",
+        "problem_148_multiplier_payload_source_permission_barrier/workstreams/P148-W01-multiplier-payload-source-permission-linter/multiplier_payload_source_permission_report.json",
+        "problem_175_multiplier_certificate_transfer_permission_kernel/workstreams/P175-W01-multiplier-certificate-transfer-permission-kernel/p175_permission_replay_report.json",
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/RESULT.md",
+        "problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/RESULT.md",
+        "problem_69_multiplier_same_parity_minimum_offset_gate/workstreams/P069-W01-same-parity-minimum-offset-gate/same_parity_minimum_offset_gate.lean",
+        "problem_87_multiplier_certificate_offset_normal_form_gate/workstreams/P087-W01-certificate-offset-normal-form-gate/certificate_offset_normal_form_report.json"
+      ],
+      "source_permission_flag": false,
+      "transferred_endpoint_certificate_flag": false
+    },
+    {
+      "blocker_reasons": [
+        "row_level_join_not_available",
+        "factor_seeded",
+        "parity_obstructed"
+      ],
+      "endpoint_evidence_flag": false,
+      "endpoint_source_label": "factor_seeded",
+      "explanation": "The class is same-parity offset accounting with a kN == 2 mod 4 obstruction, not endpoint evidence. Denied because the row is parity/offset accounting only.",
+      "p105_payload_class": "reject_no_same_parity_no_square_kN_2_mod_4",
+      "p105_retained_example_count": 3,
+      "p105_row_count": 70,
+      "p116_joined_verdict": "factor_seeded_endpoint",
+      "p116_source_policy_row_id": "p116_matrix_row_12",
+      "p148_final_permission_verdict": "same_parity_offset_accounting",
+      "p148_permission_row_id": "p148_permission_row_12",
+      "p175_endpoint_constructor": "transferred_endpoint_certificate",
+      "p175_endpoint_permission": "deny_row_level_unjoinable",
+      "p175_payload_constructor": "same_parity_offset_bound",
+      "p175_payload_evidence_class": "same_parity_offset_accounting",
+      "p175_payload_permission": "deny_parity_only",
+      "p188_matrix_row_id": "p188_matrix_row_12",
+      "p188_verdict": "deny_parity_only",
+      "payload_completeness_flag": false,
+      "source_digests": {
+        "p069_same_parity_lean": "9965d379b8a7d0bab2d03cbcef8c556ea63adc3a83c08a206fc65b54c53ca470",
+        "p087_offset_normal_form_report": "9980c607cfd600998498c29c8d5de8b87401c1e9bd582989efb174762ee9e47d",
+        "p105_report": "7f8540767cf8a66675127e9ad8194f520e92834407797ad06bfbc23db45b7530",
+        "p105_result": "6230038519621ce2efadba4844c4cf5e382ad1aef21cce84f90d2a42b47ad890",
+        "p116_report": "10e546200f5ee2ed81520ae785a6d166eb762ba923e78e6b036a6ae1fdc66f15",
+        "p116_result": "388905c838ca15ce434b721cfeb2fb5aed39fdd5496a78d5ceb91bf6169a07fa",
+        "p148_report": "e55bf55101b40d747d8151cb6c1e08f789a875d497d48ee3912a0730bc5578b6",
+        "p175_report": "e07917f11f32428bdcc8b5b59eef2bc8853344516cfe812d6522be90676c823e"
+      },
+      "source_paths": [
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/multiplier_payload_completeness_report.json",
+        "problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/multiplier_fermat_source_policy_join_report.json",
+        "problem_148_multiplier_payload_source_permission_barrier/workstreams/P148-W01-multiplier-payload-source-permission-linter/multiplier_payload_source_permission_report.json",
+        "problem_175_multiplier_certificate_transfer_permission_kernel/workstreams/P175-W01-multiplier-certificate-transfer-permission-kernel/p175_permission_replay_report.json",
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/RESULT.md",
+        "problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/RESULT.md",
+        "problem_69_multiplier_same_parity_minimum_offset_gate/workstreams/P069-W01-same-parity-minimum-offset-gate/same_parity_minimum_offset_gate.lean",
+        "problem_87_multiplier_certificate_offset_normal_form_gate/workstreams/P087-W01-certificate-offset-normal-form-gate/certificate_offset_normal_form_report.json"
+      ],
+      "source_permission_flag": false,
+      "transferred_endpoint_certificate_flag": false
+    },
+    {
+      "blocker_reasons": [
+        "row_level_join_not_available",
+        "parity_obstructed"
+      ],
+      "endpoint_evidence_flag": false,
+      "endpoint_source_label": "inclusive_fermat_equivalent",
+      "explanation": "The class is same-parity offset accounting with a kN == 2 mod 4 obstruction, not endpoint evidence. Denied because the row is parity/offset accounting only.",
+      "p105_payload_class": "reject_no_same_parity_no_square_kN_2_mod_4",
+      "p105_retained_example_count": 3,
+      "p105_row_count": 70,
+      "p116_joined_verdict": "parity_obstruction",
+      "p116_source_policy_row_id": "p116_matrix_row_13",
+      "p148_final_permission_verdict": "same_parity_offset_accounting",
+      "p148_permission_row_id": "p148_permission_row_13",
+      "p175_endpoint_constructor": "transferred_endpoint_certificate",
+      "p175_endpoint_permission": "deny_row_level_unjoinable",
+      "p175_payload_constructor": "same_parity_offset_bound",
+      "p175_payload_evidence_class": "same_parity_offset_accounting",
+      "p175_payload_permission": "deny_parity_only",
+      "p188_matrix_row_id": "p188_matrix_row_13",
+      "p188_verdict": "deny_parity_only",
+      "payload_completeness_flag": false,
+      "source_digests": {
+        "p069_same_parity_lean": "9965d379b8a7d0bab2d03cbcef8c556ea63adc3a83c08a206fc65b54c53ca470",
+        "p087_offset_normal_form_report": "9980c607cfd600998498c29c8d5de8b87401c1e9bd582989efb174762ee9e47d",
+        "p105_report": "7f8540767cf8a66675127e9ad8194f520e92834407797ad06bfbc23db45b7530",
+        "p105_result": "6230038519621ce2efadba4844c4cf5e382ad1aef21cce84f90d2a42b47ad890",
+        "p116_report": "10e546200f5ee2ed81520ae785a6d166eb762ba923e78e6b036a6ae1fdc66f15",
+        "p116_result": "388905c838ca15ce434b721cfeb2fb5aed39fdd5496a78d5ceb91bf6169a07fa",
+        "p148_report": "e55bf55101b40d747d8151cb6c1e08f789a875d497d48ee3912a0730bc5578b6",
+        "p175_report": "e07917f11f32428bdcc8b5b59eef2bc8853344516cfe812d6522be90676c823e"
+      },
+      "source_paths": [
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/multiplier_payload_completeness_report.json",
+        "problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/multiplier_fermat_source_policy_join_report.json",
+        "problem_148_multiplier_payload_source_permission_barrier/workstreams/P148-W01-multiplier-payload-source-permission-linter/multiplier_payload_source_permission_report.json",
+        "problem_175_multiplier_certificate_transfer_permission_kernel/workstreams/P175-W01-multiplier-certificate-transfer-permission-kernel/p175_permission_replay_report.json",
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/RESULT.md",
+        "problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/RESULT.md",
+        "problem_69_multiplier_same_parity_minimum_offset_gate/workstreams/P069-W01-same-parity-minimum-offset-gate/same_parity_minimum_offset_gate.lean",
+        "problem_87_multiplier_certificate_offset_normal_form_gate/workstreams/P087-W01-certificate-offset-normal-form-gate/certificate_offset_normal_form_report.json"
+      ],
+      "source_permission_flag": false,
+      "transferred_endpoint_certificate_flag": false
+    },
+    {
+      "blocker_reasons": [
+        "row_level_join_not_available",
+        "parity_obstructed"
+      ],
+      "endpoint_evidence_flag": false,
+      "endpoint_source_label": "public_predeclared",
+      "explanation": "The class is same-parity offset accounting with a kN == 2 mod 4 obstruction, not endpoint evidence. Denied because the row is parity/offset accounting only.",
+      "p105_payload_class": "reject_no_same_parity_no_square_kN_2_mod_4",
+      "p105_retained_example_count": 3,
+      "p105_row_count": 70,
+      "p116_joined_verdict": "parity_obstruction",
+      "p116_source_policy_row_id": "p116_matrix_row_14",
+      "p148_final_permission_verdict": "same_parity_offset_accounting",
+      "p148_permission_row_id": "p148_permission_row_14",
+      "p175_endpoint_constructor": "transferred_endpoint_certificate",
+      "p175_endpoint_permission": "deny_row_level_unjoinable",
+      "p175_payload_constructor": "same_parity_offset_bound",
+      "p175_payload_evidence_class": "same_parity_offset_accounting",
+      "p175_payload_permission": "deny_parity_only",
+      "p188_matrix_row_id": "p188_matrix_row_14",
+      "p188_verdict": "deny_parity_only",
+      "payload_completeness_flag": false,
+      "source_digests": {
+        "p069_same_parity_lean": "9965d379b8a7d0bab2d03cbcef8c556ea63adc3a83c08a206fc65b54c53ca470",
+        "p087_offset_normal_form_report": "9980c607cfd600998498c29c8d5de8b87401c1e9bd582989efb174762ee9e47d",
+        "p105_report": "7f8540767cf8a66675127e9ad8194f520e92834407797ad06bfbc23db45b7530",
+        "p105_result": "6230038519621ce2efadba4844c4cf5e382ad1aef21cce84f90d2a42b47ad890",
+        "p116_report": "10e546200f5ee2ed81520ae785a6d166eb762ba923e78e6b036a6ae1fdc66f15",
+        "p116_result": "388905c838ca15ce434b721cfeb2fb5aed39fdd5496a78d5ceb91bf6169a07fa",
+        "p148_report": "e55bf55101b40d747d8151cb6c1e08f789a875d497d48ee3912a0730bc5578b6",
+        "p175_report": "e07917f11f32428bdcc8b5b59eef2bc8853344516cfe812d6522be90676c823e"
+      },
+      "source_paths": [
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/multiplier_payload_completeness_report.json",
+        "problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/multiplier_fermat_source_policy_join_report.json",
+        "problem_148_multiplier_payload_source_permission_barrier/workstreams/P148-W01-multiplier-payload-source-permission-linter/multiplier_payload_source_permission_report.json",
+        "problem_175_multiplier_certificate_transfer_permission_kernel/workstreams/P175-W01-multiplier-certificate-transfer-permission-kernel/p175_permission_replay_report.json",
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/RESULT.md",
+        "problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/RESULT.md",
+        "problem_69_multiplier_same_parity_minimum_offset_gate/workstreams/P069-W01-same-parity-minimum-offset-gate/same_parity_minimum_offset_gate.lean",
+        "problem_87_multiplier_certificate_offset_normal_form_gate/workstreams/P087-W01-certificate-offset-normal-form-gate/certificate_offset_normal_form_report.json"
+      ],
+      "source_permission_flag": false,
+      "transferred_endpoint_certificate_flag": false
+    },
+    {
+      "blocker_reasons": [
+        "row_level_join_not_available",
+        "supplied_window",
+        "parity_obstructed"
+      ],
+      "endpoint_evidence_flag": false,
+      "endpoint_source_label": "supplied_gap_window",
+      "explanation": "The class is same-parity offset accounting with a kN == 2 mod 4 obstruction, not endpoint evidence. Denied because the row is parity/offset accounting only.",
+      "p105_payload_class": "reject_no_same_parity_no_square_kN_2_mod_4",
+      "p105_retained_example_count": 3,
+      "p105_row_count": 70,
+      "p116_joined_verdict": "supplied_window_endpoint",
+      "p116_source_policy_row_id": "p116_matrix_row_15",
+      "p148_final_permission_verdict": "same_parity_offset_accounting",
+      "p148_permission_row_id": "p148_permission_row_15",
+      "p175_endpoint_constructor": "transferred_endpoint_certificate",
+      "p175_endpoint_permission": "deny_row_level_unjoinable",
+      "p175_payload_constructor": "same_parity_offset_bound",
+      "p175_payload_evidence_class": "same_parity_offset_accounting",
+      "p175_payload_permission": "deny_parity_only",
+      "p188_matrix_row_id": "p188_matrix_row_15",
+      "p188_verdict": "deny_parity_only",
+      "payload_completeness_flag": false,
+      "source_digests": {
+        "p069_same_parity_lean": "9965d379b8a7d0bab2d03cbcef8c556ea63adc3a83c08a206fc65b54c53ca470",
+        "p087_offset_normal_form_report": "9980c607cfd600998498c29c8d5de8b87401c1e9bd582989efb174762ee9e47d",
+        "p105_report": "7f8540767cf8a66675127e9ad8194f520e92834407797ad06bfbc23db45b7530",
+        "p105_result": "6230038519621ce2efadba4844c4cf5e382ad1aef21cce84f90d2a42b47ad890",
+        "p116_report": "10e546200f5ee2ed81520ae785a6d166eb762ba923e78e6b036a6ae1fdc66f15",
+        "p116_result": "388905c838ca15ce434b721cfeb2fb5aed39fdd5496a78d5ceb91bf6169a07fa",
+        "p148_report": "e55bf55101b40d747d8151cb6c1e08f789a875d497d48ee3912a0730bc5578b6",
+        "p175_report": "e07917f11f32428bdcc8b5b59eef2bc8853344516cfe812d6522be90676c823e"
+      },
+      "source_paths": [
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/multiplier_payload_completeness_report.json",
+        "problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/multiplier_fermat_source_policy_join_report.json",
+        "problem_148_multiplier_payload_source_permission_barrier/workstreams/P148-W01-multiplier-payload-source-permission-linter/multiplier_payload_source_permission_report.json",
+        "problem_175_multiplier_certificate_transfer_permission_kernel/workstreams/P175-W01-multiplier-certificate-transfer-permission-kernel/p175_permission_replay_report.json",
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/RESULT.md",
+        "problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/RESULT.md",
+        "problem_69_multiplier_same_parity_minimum_offset_gate/workstreams/P069-W01-same-parity-minimum-offset-gate/same_parity_minimum_offset_gate.lean",
+        "problem_87_multiplier_certificate_offset_normal_form_gate/workstreams/P087-W01-certificate-offset-normal-form-gate/certificate_offset_normal_form_report.json"
+      ],
+      "source_permission_flag": false,
+      "transferred_endpoint_certificate_flag": false
+    },
+    {
+      "blocker_reasons": [
+        "row_level_join_not_available",
+        "factor_seeded",
+        "scan_cap_exhausted",
+        "missing_exact_payload_field"
+      ],
+      "endpoint_evidence_flag": false,
+      "endpoint_source_label": "factor_seeded",
+      "explanation": "The retained artifact records scan-cap exhaustion and lacks a row-level exact endpoint payload. Denied because the retained artifact lacks exact endpoint payload fields.",
+      "p105_payload_class": "non_normal_form_scan_cap_exhausted_minimum_offset_recorded",
+      "p105_retained_example_count": 3,
+      "p105_row_count": 119,
+      "p116_joined_verdict": "factor_seeded_endpoint",
+      "p116_source_policy_row_id": "p116_matrix_row_16",
+      "p148_final_permission_verdict": "missing_payload_field",
+      "p148_permission_row_id": "p148_permission_row_16",
+      "p175_endpoint_constructor": "transferred_endpoint_certificate",
+      "p175_endpoint_permission": "deny_row_level_unjoinable",
+      "p175_payload_constructor": "missing_payload",
+      "p175_payload_evidence_class": "missing_payload_field",
+      "p175_payload_permission": "deny_missing_payload",
+      "p188_matrix_row_id": "p188_matrix_row_16",
+      "p188_verdict": "deny_missing_payload",
+      "payload_completeness_flag": false,
+      "source_digests": {
+        "p069_same_parity_lean": "9965d379b8a7d0bab2d03cbcef8c556ea63adc3a83c08a206fc65b54c53ca470",
+        "p087_offset_normal_form_report": "9980c607cfd600998498c29c8d5de8b87401c1e9bd582989efb174762ee9e47d",
+        "p105_report": "7f8540767cf8a66675127e9ad8194f520e92834407797ad06bfbc23db45b7530",
+        "p105_result": "6230038519621ce2efadba4844c4cf5e382ad1aef21cce84f90d2a42b47ad890",
+        "p116_report": "10e546200f5ee2ed81520ae785a6d166eb762ba923e78e6b036a6ae1fdc66f15",
+        "p116_result": "388905c838ca15ce434b721cfeb2fb5aed39fdd5496a78d5ceb91bf6169a07fa",
+        "p148_report": "e55bf55101b40d747d8151cb6c1e08f789a875d497d48ee3912a0730bc5578b6",
+        "p175_report": "e07917f11f32428bdcc8b5b59eef2bc8853344516cfe812d6522be90676c823e"
+      },
+      "source_paths": [
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/multiplier_payload_completeness_report.json",
+        "problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/multiplier_fermat_source_policy_join_report.json",
+        "problem_148_multiplier_payload_source_permission_barrier/workstreams/P148-W01-multiplier-payload-source-permission-linter/multiplier_payload_source_permission_report.json",
+        "problem_175_multiplier_certificate_transfer_permission_kernel/workstreams/P175-W01-multiplier-certificate-transfer-permission-kernel/p175_permission_replay_report.json",
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/RESULT.md",
+        "problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/RESULT.md",
+        "problem_69_multiplier_same_parity_minimum_offset_gate/workstreams/P069-W01-same-parity-minimum-offset-gate/same_parity_minimum_offset_gate.lean",
+        "problem_87_multiplier_certificate_offset_normal_form_gate/workstreams/P087-W01-certificate-offset-normal-form-gate/certificate_offset_normal_form_report.json"
+      ],
+      "source_permission_flag": false,
+      "transferred_endpoint_certificate_flag": false
+    },
+    {
+      "blocker_reasons": [
+        "row_level_join_not_available",
+        "scan_cap_exhausted",
+        "missing_exact_payload_field"
+      ],
+      "endpoint_evidence_flag": false,
+      "endpoint_source_label": "inclusive_fermat_equivalent",
+      "explanation": "The retained artifact records scan-cap exhaustion and lacks a row-level exact endpoint payload. Denied because the retained artifact lacks exact endpoint payload fields.",
+      "p105_payload_class": "non_normal_form_scan_cap_exhausted_minimum_offset_recorded",
+      "p105_retained_example_count": 3,
+      "p105_row_count": 119,
+      "p116_joined_verdict": "scan_cap_exhausted",
+      "p116_source_policy_row_id": "p116_matrix_row_17",
+      "p148_final_permission_verdict": "missing_payload_field",
+      "p148_permission_row_id": "p148_permission_row_17",
+      "p175_endpoint_constructor": "transferred_endpoint_certificate",
+      "p175_endpoint_permission": "deny_row_level_unjoinable",
+      "p175_payload_constructor": "missing_payload",
+      "p175_payload_evidence_class": "missing_payload_field",
+      "p175_payload_permission": "deny_missing_payload",
+      "p188_matrix_row_id": "p188_matrix_row_17",
+      "p188_verdict": "deny_missing_payload",
+      "payload_completeness_flag": false,
+      "source_digests": {
+        "p069_same_parity_lean": "9965d379b8a7d0bab2d03cbcef8c556ea63adc3a83c08a206fc65b54c53ca470",
+        "p087_offset_normal_form_report": "9980c607cfd600998498c29c8d5de8b87401c1e9bd582989efb174762ee9e47d",
+        "p105_report": "7f8540767cf8a66675127e9ad8194f520e92834407797ad06bfbc23db45b7530",
+        "p105_result": "6230038519621ce2efadba4844c4cf5e382ad1aef21cce84f90d2a42b47ad890",
+        "p116_report": "10e546200f5ee2ed81520ae785a6d166eb762ba923e78e6b036a6ae1fdc66f15",
+        "p116_result": "388905c838ca15ce434b721cfeb2fb5aed39fdd5496a78d5ceb91bf6169a07fa",
+        "p148_report": "e55bf55101b40d747d8151cb6c1e08f789a875d497d48ee3912a0730bc5578b6",
+        "p175_report": "e07917f11f32428bdcc8b5b59eef2bc8853344516cfe812d6522be90676c823e"
+      },
+      "source_paths": [
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/multiplier_payload_completeness_report.json",
+        "problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/multiplier_fermat_source_policy_join_report.json",
+        "problem_148_multiplier_payload_source_permission_barrier/workstreams/P148-W01-multiplier-payload-source-permission-linter/multiplier_payload_source_permission_report.json",
+        "problem_175_multiplier_certificate_transfer_permission_kernel/workstreams/P175-W01-multiplier-certificate-transfer-permission-kernel/p175_permission_replay_report.json",
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/RESULT.md",
+        "problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/RESULT.md",
+        "problem_69_multiplier_same_parity_minimum_offset_gate/workstreams/P069-W01-same-parity-minimum-offset-gate/same_parity_minimum_offset_gate.lean",
+        "problem_87_multiplier_certificate_offset_normal_form_gate/workstreams/P087-W01-certificate-offset-normal-form-gate/certificate_offset_normal_form_report.json"
+      ],
+      "source_permission_flag": false,
+      "transferred_endpoint_certificate_flag": false
+    },
+    {
+      "blocker_reasons": [
+        "row_level_join_not_available",
+        "scan_cap_exhausted",
+        "missing_exact_payload_field"
+      ],
+      "endpoint_evidence_flag": false,
+      "endpoint_source_label": "public_predeclared",
+      "explanation": "The retained artifact records scan-cap exhaustion and lacks a row-level exact endpoint payload. Denied because the retained artifact lacks exact endpoint payload fields.",
+      "p105_payload_class": "non_normal_form_scan_cap_exhausted_minimum_offset_recorded",
+      "p105_retained_example_count": 3,
+      "p105_row_count": 119,
+      "p116_joined_verdict": "scan_cap_exhausted",
+      "p116_source_policy_row_id": "p116_matrix_row_18",
+      "p148_final_permission_verdict": "missing_payload_field",
+      "p148_permission_row_id": "p148_permission_row_18",
+      "p175_endpoint_constructor": "transferred_endpoint_certificate",
+      "p175_endpoint_permission": "deny_row_level_unjoinable",
+      "p175_payload_constructor": "missing_payload",
+      "p175_payload_evidence_class": "missing_payload_field",
+      "p175_payload_permission": "deny_missing_payload",
+      "p188_matrix_row_id": "p188_matrix_row_18",
+      "p188_verdict": "deny_missing_payload",
+      "payload_completeness_flag": false,
+      "source_digests": {
+        "p069_same_parity_lean": "9965d379b8a7d0bab2d03cbcef8c556ea63adc3a83c08a206fc65b54c53ca470",
+        "p087_offset_normal_form_report": "9980c607cfd600998498c29c8d5de8b87401c1e9bd582989efb174762ee9e47d",
+        "p105_report": "7f8540767cf8a66675127e9ad8194f520e92834407797ad06bfbc23db45b7530",
+        "p105_result": "6230038519621ce2efadba4844c4cf5e382ad1aef21cce84f90d2a42b47ad890",
+        "p116_report": "10e546200f5ee2ed81520ae785a6d166eb762ba923e78e6b036a6ae1fdc66f15",
+        "p116_result": "388905c838ca15ce434b721cfeb2fb5aed39fdd5496a78d5ceb91bf6169a07fa",
+        "p148_report": "e55bf55101b40d747d8151cb6c1e08f789a875d497d48ee3912a0730bc5578b6",
+        "p175_report": "e07917f11f32428bdcc8b5b59eef2bc8853344516cfe812d6522be90676c823e"
+      },
+      "source_paths": [
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/multiplier_payload_completeness_report.json",
+        "problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/multiplier_fermat_source_policy_join_report.json",
+        "problem_148_multiplier_payload_source_permission_barrier/workstreams/P148-W01-multiplier-payload-source-permission-linter/multiplier_payload_source_permission_report.json",
+        "problem_175_multiplier_certificate_transfer_permission_kernel/workstreams/P175-W01-multiplier-certificate-transfer-permission-kernel/p175_permission_replay_report.json",
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/RESULT.md",
+        "problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/RESULT.md",
+        "problem_69_multiplier_same_parity_minimum_offset_gate/workstreams/P069-W01-same-parity-minimum-offset-gate/same_parity_minimum_offset_gate.lean",
+        "problem_87_multiplier_certificate_offset_normal_form_gate/workstreams/P087-W01-certificate-offset-normal-form-gate/certificate_offset_normal_form_report.json"
+      ],
+      "source_permission_flag": false,
+      "transferred_endpoint_certificate_flag": false
+    },
+    {
+      "blocker_reasons": [
+        "row_level_join_not_available",
+        "supplied_window",
+        "scan_cap_exhausted",
+        "missing_exact_payload_field"
+      ],
+      "endpoint_evidence_flag": false,
+      "endpoint_source_label": "supplied_gap_window",
+      "explanation": "The retained artifact records scan-cap exhaustion and lacks a row-level exact endpoint payload. Denied because the retained artifact lacks exact endpoint payload fields.",
+      "p105_payload_class": "non_normal_form_scan_cap_exhausted_minimum_offset_recorded",
+      "p105_retained_example_count": 3,
+      "p105_row_count": 119,
+      "p116_joined_verdict": "supplied_window_endpoint",
+      "p116_source_policy_row_id": "p116_matrix_row_19",
+      "p148_final_permission_verdict": "missing_payload_field",
+      "p148_permission_row_id": "p148_permission_row_19",
+      "p175_endpoint_constructor": "transferred_endpoint_certificate",
+      "p175_endpoint_permission": "deny_row_level_unjoinable",
+      "p175_payload_constructor": "missing_payload",
+      "p175_payload_evidence_class": "missing_payload_field",
+      "p175_payload_permission": "deny_missing_payload",
+      "p188_matrix_row_id": "p188_matrix_row_19",
+      "p188_verdict": "deny_missing_payload",
+      "payload_completeness_flag": false,
+      "source_digests": {
+        "p069_same_parity_lean": "9965d379b8a7d0bab2d03cbcef8c556ea63adc3a83c08a206fc65b54c53ca470",
+        "p087_offset_normal_form_report": "9980c607cfd600998498c29c8d5de8b87401c1e9bd582989efb174762ee9e47d",
+        "p105_report": "7f8540767cf8a66675127e9ad8194f520e92834407797ad06bfbc23db45b7530",
+        "p105_result": "6230038519621ce2efadba4844c4cf5e382ad1aef21cce84f90d2a42b47ad890",
+        "p116_report": "10e546200f5ee2ed81520ae785a6d166eb762ba923e78e6b036a6ae1fdc66f15",
+        "p116_result": "388905c838ca15ce434b721cfeb2fb5aed39fdd5496a78d5ceb91bf6169a07fa",
+        "p148_report": "e55bf55101b40d747d8151cb6c1e08f789a875d497d48ee3912a0730bc5578b6",
+        "p175_report": "e07917f11f32428bdcc8b5b59eef2bc8853344516cfe812d6522be90676c823e"
+      },
+      "source_paths": [
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/multiplier_payload_completeness_report.json",
+        "problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/multiplier_fermat_source_policy_join_report.json",
+        "problem_148_multiplier_payload_source_permission_barrier/workstreams/P148-W01-multiplier-payload-source-permission-linter/multiplier_payload_source_permission_report.json",
+        "problem_175_multiplier_certificate_transfer_permission_kernel/workstreams/P175-W01-multiplier-certificate-transfer-permission-kernel/p175_permission_replay_report.json",
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/RESULT.md",
+        "problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/RESULT.md",
+        "problem_69_multiplier_same_parity_minimum_offset_gate/workstreams/P069-W01-same-parity-minimum-offset-gate/same_parity_minimum_offset_gate.lean",
+        "problem_87_multiplier_certificate_offset_normal_form_gate/workstreams/P087-W01-certificate-offset-normal-form-gate/certificate_offset_normal_form_report.json"
+      ],
+      "source_permission_flag": false,
+      "transferred_endpoint_certificate_flag": false
+    }
+  ],
+  "predecessor_validation": {
+    "p105": {
+      "checked_verdict_classes": {
+        "accept_offset_fixture_from_p034_p069": 51,
+        "accept_transfer_only_non_fermat": 10,
+        "non_normal_form_scan_cap_exhausted_minimum_offset_recorded": 3,
+        "reject_no_same_parity_no_square_kN_2_mod_4": 3,
+        "reject_source_or_transfer_gate": 7
+      },
+      "expected_outcome_drift_counts": {
+        "p087_aggregate_count_checks": 0,
+        "p087_replay_mismatch_fields": 0,
+        "p091_control_expected_outcome_checks": 0,
+        "p105_per_row_payload_checks": 0,
+        "transfer_only_labeled_exact_violations": 0
+      },
+      "row_counts": {
+        "p033_emitted_rows_checked": 5,
+        "p033_fixture_rows_checked": 12,
+        "p034_p069_joined_rows_aggregate_checked": 240,
+        "p091_control_rows_checked": 10,
+        "selected_square_found_rows_checked": 51
+      },
+      "transfer_only_exact_label_guard": {
+        "violation_count": 0,
+        "violations": []
+      },
+      "zero_expected_outcome_drift": true
+    },
+    "p116": {
+      "fail_closed_guard": {
+        "checked_rules": [
+          "transfer-only multiplier classes are not public strict reductions",
+          "supplied-window endpoint classes are not public strict reductions",
+          "factor-seeded endpoint classes are not public strict reductions"
+        ],
+        "violation_count": 0,
+        "violations": []
+      },
+      "row_count": 20,
+      "row_level_join_available": false,
+      "row_level_join_note": "row_level_join_not_available"
+    },
+    "p148": {
+      "endpoint_evidence_rows": 0,
+      "fail_closed_guard": {
+        "checked_rules": [
+          "transfer-only rows are never endpoint evidence",
+          "supplied-window rows are never endpoint evidence",
+          "factor-seeded rows are never endpoint evidence",
+          "parity-obstructed rows are never endpoint evidence",
+          "scan-cap-exhausted rows are never endpoint evidence",
+          "source-unknown rows are never endpoint evidence",
+          "row-level-unjoinable rows are never endpoint evidence",
+          "payload_complete_factor_endpoint requires payload completeness, source permission, and row-level join availability"
+        ],
+        "unsupported_multiplier_factor_endpoint_promotions": 0,
+        "violation_count": 0,
+        "violations": []
+      },
+      "final_permission_verdict_counts": {
+        "missing_payload_field": 4,
+        "payload_complete_factor_endpoint": 0,
+        "same_parity_offset_accounting": 4,
+        "source_policy_endpoint_accounting_only": 2,
+        "source_unknown": 4,
+        "supplied_multiplier_only": 4,
+        "unsupported_multiplier_factor_claim": 2
+      },
+      "row_count": 20
+    },
+    "p175": {
+      "constructor_counts": {
+        "certificate_offset_normal_form": 51,
+        "factor_pair_offset_transfer": 51,
+        "kN_square_congruence_transfer": 9,
+        "missing_payload": 4,
+        "same_parity_offset_bound": 4,
+        "supplied_multiplier_payload": 4,
+        "transferred_endpoint_certificate": 20,
+        "unsupported_multiplier_endpoint": 2
+      },
+      "constructor_vocabulary": [
+        "certificate_offset_normal_form",
+        "factor_pair_offset_transfer",
+        "kN_square_congruence_transfer",
+        "missing_payload",
+        "same_parity_offset_bound",
+        "supplied_multiplier_payload",
+        "transferred_endpoint_certificate",
+        "unsupported_multiplier_endpoint"
+      ],
+      "fail_closed_guard": {
+        "checked_rules": [
+          "closed constructor vocabulary",
+          "closed permission vocabulary",
+          "expected P148 final verdict counts",
+          "expected P148 endpoint evidence count is zero",
+          "P087 mismatch counts are zero",
+          "denied P175 classes have zero endpoint promotions"
+        ],
+        "denied_class_endpoint_promotions": 0,
+        "p148_endpoint_evidence_rows": 0,
+        "p148_fail_closed_guard_violations": 0,
+        "row_level_unjoinable_rows_denied": 20
+      },
+      "permission_counts": {
+        "allow_transferred_endpoint_certificate": 0,
+        "deny_missing_payload": 4,
+        "deny_offset_only": 102,
+        "deny_parity_only": 4,
+        "deny_row_level_unjoinable": 20,
+        "deny_source_unknown": 4,
+        "deny_supplied_multiplier_only": 9,
+        "deny_unsupported_multiplier_endpoint": 2
+      },
+      "permission_vocabulary": [
+        "allow_transferred_endpoint_certificate",
+        "deny_missing_payload",
+        "deny_offset_only",
+        "deny_parity_only",
+        "deny_row_level_unjoinable",
+        "deny_source_unknown",
+        "deny_supplied_multiplier_only",
+        "deny_unsupported_multiplier_endpoint"
+      ]
+    }
+  },
+  "problem_id": "problem_188",
+  "schema": "p188_multiplier_offset_payload_source_matrix_report_v1",
+  "status": "passed",
+  "work_order_id": "P188-W01-multiplier-offset-payload-source-matrix"
+}

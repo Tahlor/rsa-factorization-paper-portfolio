@@ -1,0 +1,71 @@
+claims:
+  - id: P071-W01-lean-supplied-bit-interval-gate-20260522
+    status: checked
+    statement: >-
+      Lean 4 checks a compact supplied-prime-bit gate with theorem
+      `P071.highBits_from_suffix` for high-bit interval containment,
+      `P071.lowBits_from_quotient` for low-bit quotient/residue enumeration,
+      and `P071.mixedBits_intro` for representing mixed high/low evidence as
+      the intersection of the high-bit and low-bit predicates.
+    evidence:
+      - problem_71_supplied_prime_bits_interval_formal_gate/workstreams/P071-W01-supplied-bit-interval-formal-gate/supplied_bit_interval_gate.lean
+      - problem_71_supplied_prime_bits_interval_formal_gate/workstreams/P071-W01-supplied-bit-interval-formal-gate/RESULT.md
+    checked_commands:
+      - lean problem_71_supplied_prime_bits_interval_formal_gate/workstreams/P071-W01-supplied-bit-interval-formal-gate/supplied_bit_interval_gate.lean
+      - rg -n "s[o]rry|adm[i]t|ax[i]om|uns[a]fe" problem_71_supplied_prime_bits_interval_formal_gate/workstreams/P071-W01-supplied-bit-interval-formal-gate
+    theorem_names:
+      - P071.highBits_from_suffix
+      - P071.lowBits_from_quotient
+      - P071.mixedBits_intro
+    limitations:
+      - The Lean file proves compact interval/residue predicates, not a Coppersmith recovery theorem.
+      - The mixed theorem is an intersection gate, not a direct proof that a concrete audit row's middle block recovers a factor.
+      - No public-N-only leakage, lattice success, root recovery, practical factorization, or asymptotic speed-up is claimed.
+  - id: P071-W01-three-row-direct-baseline-replay-20260522
+    status: checked
+    statement: >-
+      The CPU-local replay selects exactly three nonpublic supplied-bit rows:
+      P038 `supplied_p_high_256_bits`, P043
+      `supplied_low_bits_p_univariate`, and P038
+      `supplied_p_high_256_low_256_mixed_bits`. It recomputes the direct
+      baseline count bits from machine-readable width fields and reports zero
+      row-level mismatches and zero missing-field blockers against the recorded
+      exact count or symbolic count formulas available in the source reports.
+    evidence:
+      - problem_71_supplied_prime_bits_interval_formal_gate/workstreams/P071-W01-supplied-bit-interval-formal-gate/replay_supplied_bit_rows.py
+      - problem_71_supplied_prime_bits_interval_formal_gate/workstreams/P071-W01-supplied-bit-interval-formal-gate/supplied_bit_replay_report.json
+      - problem_71_supplied_prime_bits_interval_formal_gate/workstreams/P071-W01-supplied-bit-interval-formal-gate/RESULT.md
+    checked_commands:
+      - python3 problem_71_supplied_prime_bits_interval_formal_gate/workstreams/P071-W01-supplied-bit-interval-formal-gate/replay_supplied_bit_rows.py --write-json
+      - python3 -m json.tool problem_71_supplied_prime_bits_interval_formal_gate/workstreams/P071-W01-supplied-bit-interval-formal-gate/supplied_bit_replay_report.json >/dev/null
+    limitations:
+      - P038 rows provide symbolic formula strings and machine-readable width fields, not recorded exact integer counts.
+      - The replay does not use hidden factor values and does not run factor search beyond direct baseline arithmetic.
+      - The claim applies only to the three named finite audit rows.
+  - id: P071-W02-row-instantiated-appendix-bridge-20260522
+    status: checked
+    statement: >-
+      Lean 4 checks row-width instantiated symbolic fixtures for the three W01
+      selected supplied-bit rows: P038 `supplied_p_high_256_bits` at total
+      width 1024, high width 256, and suffix width 768; P043
+      `supplied_low_bits_p_univariate` at low width 16 with direct count
+      `65536 = 2^16`; and P038
+      `supplied_p_high_256_low_256_mixed_bits` at total width 1024, high width
+      256, low width 256, and middle width 512 as a same-prime high/low
+      intersection fixture.
+    evidence:
+      - problem_71_supplied_prime_bits_interval_formal_gate/workstreams/P071-W02-row-instantiated-appendix-bridge/row_instantiated_appendix_bridge.lean
+      - problem_71_supplied_prime_bits_interval_formal_gate/workstreams/P071-W02-row-instantiated-appendix-bridge/appendix_bridge_table.md
+      - problem_71_supplied_prime_bits_interval_formal_gate/workstreams/P071-W02-row-instantiated-appendix-bridge/RESULT.md
+    checked_commands:
+      - lean problem_71_supplied_prime_bits_interval_formal_gate/workstreams/P071-W02-row-instantiated-appendix-bridge/row_instantiated_appendix_bridge.lean
+      - rg -n "s[o]rry|adm[i]t|ax[i]om|uns[a]fe" problem_71_supplied_prime_bits_interval_formal_gate/workstreams/P071-W02-row-instantiated-appendix-bridge
+    theorem_names:
+      - P071.W02.P038_supplied_p_high_256_bits_fixture
+      - P071.W02.P043_supplied_low_bits_p_univariate_fixture
+      - P071.W02.P043_supplied_low_bits_p_univariate_direct_count
+      - P071.W02.P038_supplied_p_high_256_low_256_mixed_bits_fixture
+    limitations:
+      - The P038 fixtures remain symbolic over supplied high/low bit values because the source reports retain widths and formulas but not concrete supplied values.
+      - The mixed fixture records a same-prime high/low intersection gate, not root recovery or factorization.
+      - No public-N-only leakage, lattice success, Coppersmith recovery, practical factorization, or asymptotic speed-up is claimed.

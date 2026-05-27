@@ -1,0 +1,53 @@
+claims:
+  - id: P244-W01-claim-1
+    status: supported
+    evidence_kind: deterministic_cpu_local_replay
+    work_order_id: P244-W01-cross-family-constructor-minimality-audit
+    statement: |-
+      In the fixed P236 constructor table, every one of the 53 P236-supported
+      endpoint buckets has W01 deletion coverage: one row for each retained
+      accepted constructor present in the bucket and one row deleting all
+      retained accepted constructors.
+    evidence:
+      report: problem_244_cross_family_endpoint_constructor_minimality_audit/workstreams/P244-W01-cross-family-constructor-minimality-audit/p244_constructor_minimality_report.json
+      deletion_table: problem_244_cross_family_endpoint_constructor_minimality_audit/workstreams/P244-W01-cross-family-constructor-minimality-audit/p244_deletion_table.csv
+      manifest: problem_244_cross_family_endpoint_constructor_minimality_audit/artifacts/manifest.json
+      self_test_status: passed
+      deletion_rows: 111
+      per_constructor_deletion_rows: 58
+      all_positive_deleted_rows: 53
+    boundary: |-
+      Finite replay over the named local P236 supported endpoint-constructor
+      buckets and named P224/P227/P232/P237 guard reports only; no inferred
+      row joins, factor recovery, new residue/root discovery, public leakage,
+      asymptotic speed-up, Coppersmith/lattice/GNFS progress, or practical RSA
+      breakage.
+  - id: P244-W01-claim-2
+    status: supported
+    evidence_kind: deterministic_cpu_local_replay
+    work_order_id: P244-W01-cross-family-constructor-minimality-audit
+    statement: |-
+      Across the W01 deletion rows, deleting the last retained accepted
+      constructor never leaves a supported public-factor endpoint claim; rows
+      remain supported only when another retained accepted constructor remains
+      in the same original P236 bucket.
+    evidence:
+      report: problem_244_cross_family_endpoint_constructor_minimality_audit/workstreams/P244-W01-cross-family-constructor-minimality-audit/p244_constructor_minimality_report.json
+      deletion_table: problem_244_cross_family_endpoint_constructor_minimality_audit/workstreams/P244-W01-cross-family-constructor-minimality-audit/p244_deletion_table.csv
+      manifest: problem_244_cross_family_endpoint_constructor_minimality_audit/artifacts/manifest.json
+      self_test_status: passed
+      deletion_verdict_counts:
+        denied_after_last_positive_constructor_deleted: 101
+        still_supported_by_retained_positive_constructor: 10
+      ambiguous_positive_constructor_name_count: 0
+      unsupported_post_deletion_promotion_count: 0
+      silent_source_drop_counts:
+        P224: 0
+        P227: 0
+        P232: 0
+        P237: 0
+    boundary: |-
+      This is a constructor-minimality barrier for named local retained
+      RSA-style semiprime endpoint artifacts only. It does not assert a factor
+      search method, public-N factor recovery, public leakage, inferred joins,
+      or validity beyond the W01 evidence interfaces.

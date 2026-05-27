@@ -1,0 +1,179 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+
+\newtheorem{definition}{Definition}
+\newtheorem{proposition}{Proposition}
+\newtheorem{claim}{Claim}
+
+\title{Factor-Certificate and Multiplier Control Surfaces}
+\author{Prime Factorization Research Portfolio}
+\date{May 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+This paper turns a family of local RSA-semiprime artifacts into one
+publication-style account.  The claim is deliberately modest: multiplier and
+factor-certificate payloads are useful as proof-carrying evidence only when
+their sources, payload fields, and mutation checks are explicit and fail
+closed.  The paper does not give a public multiplier search, a faster factoring
+algorithm, or a practical attack on RSA.  Instead it isolates the verification
+contract that lets a reader distinguish a supplied factor certificate from a
+claim that such a certificate can be discovered from public data.
+\end{abstract}
+
+\section{Motivation}
+
+RSA starts with two large primes $p$ and $q$ and publishes their product
+$N=pq$ \cite{rsa1978}.  Factoring $N$ is enough to recover the usual private
+number-theoretic data, and standard texts explain why the greatest common
+divisor, modular arithmetic, and Euler's function are central to this story
+\cite{hac1996,shoup2008}.  The difficulty is that many experimental artifacts
+look close to a factorization without actually being one.  For example, a row
+may contain a congruence, a multiplier, or a gcd value, but the row is not
+factor evidence unless its fields imply a nontrivial divisor of $N$ by a
+checked argument.
+
+The intuitive distinction is the distinction between a key and a receipt.  A
+factoring algorithm is a way to find the key.  A proof-carrying certificate is
+a receipt showing that a supplied key-like object really opens the door.  This
+paper is about receipts, in the broad proof-carrying-code sense that the
+consumer checks an explicit proof against an explicit policy
+\cite{necula1997pcc}.  The source artifacts make that boundary explicit for
+multiplier certificates and factor-certificate payloads, using Lean-checked
+endpoint theorems and CPU mutation suites as local evidence.  Lean is an
+interactive theorem prover, so a Lean file is not a heuristic experiment: it is
+a machine-checked formal proof in the kernel's logic \cite{lean2015}.
+
+\section{Technical Setting}
+
+\begin{definition}[RSA semiprime]
+An RSA semiprime is an integer $N=pq$ where $p$ and $q$ are distinct odd
+primes.  In this paper $p$ and $q$ are hidden unless an artifact explicitly
+marks them as supplied fixture data.
+\end{definition}
+
+\begin{definition}[Nontrivial factor certificate]
+A nontrivial factor certificate for $N$ is data from which a verifier can
+compute an integer $d$ satisfying $1<d<N$ and $d\mid N$.  The usual endpoint is
+$d=\gcd(N,x-y)$ or $d=\gcd(N,x+y)$ after a square congruence
+$x^2\equiv y^2 \pmod N$ has been established.
+\end{definition}
+
+The fundamental theorem being used is elementary.  If $d=\gcd(N,z)$, then
+$d$ divides $N$.  If in addition $1<d<N$, then $d$ is a genuine proper factor.
+The hard part is not this last step; the hard part is making sure the value
+$z$ was obtained from evidence that the verifier is allowed to use.
+
+\begin{definition}[Source label]
+A source label records how a payload field entered the row.  The labels used
+by the local artifacts separate public data derived from $N$, supplied fixture
+data, retained certificates, private seeded data, and mutation rows.  A row is
+promoted only if its source labels match the theorem being invoked.
+\end{definition}
+
+\section{The Local Certificate Surface}
+
+The central formal artifact is P028, the multiplier congruence certificate
+transfer.  In plain language, P028 checks the following implication.  Suppose
+we are given a multiplier $k$ and a square congruence modulo $kN$:
+\[
+  x^2 \equiv y^2 \pmod {kN}.
+\]
+Because $N$ divides $kN$, the same congruence descends to modulo $N$:
+\[
+  x^2 \equiv y^2 \pmod N.
+\]
+If either $\gcd(N,x-y)$ or $\gcd(N,x+y)$ is strictly between $1$ and $N$, that
+gcd is a nontrivial factor of $N$.  This is mathematically simple, but the
+formal statement matters because it fixes the exact premises.  The theorem
+does not say that good multipliers $k$ can be found.  It says that a supplied
+modulo-$kN$ certificate can be verified as a modulo-$N$ certificate.
+
+\begin{proposition}[Certificate transfer boundary]
+Under the P028 premises, a square congruence modulo $kN$ can be transferred to
+one modulo $N$, and a bounded gcd branch then certifies a nontrivial factor of
+$N$.
+\end{proposition}
+
+\begin{proof}
+The divisibility $N\mid kN$ gives the congruence transfer.  The gcd endpoint is
+the standard divisor argument: $\gcd(N,x-y)$ and $\gcd(N,x+y)$ both divide
+$N$, and the explicit inequalities exclude the trivial divisors $1$ and $N$.
+The local Lean proof records these two steps under searchable theorem names:
+\begin{itemize}[nosep]
+\item \texttt{squareCongruenceMulLeftTransfer},
+\item \texttt{kNTransferGcdMinusFactor}, and
+\item \texttt{kNTransferGcdPlusFactor}.
+\end{itemize}
+The long names are part of the audit trail: they are identifiers a reader can
+search for in the copied proof artifact.
+\end{proof}
+
+The rest of the paper folder is a control surface around this proposition.
+P033 checks that a supplied multiplier certificate carries the necessary source
+and precondition fields before it is handed to P028.  P105 checks payload
+completeness, especially the difference between a Fermat-style offset and a
+square-congruence transfer.  P132, P272, and P360 formalize public/private and
+source-union labels for factor certificates.  P216, P246, P254, P262, P366,
+and P738 then mutate rows and check that unsupported payloads fail closed.
+
+\section{What Is Novel Here}
+
+The background mathematics is not new.  RSA, gcd endpoints, congrences, and
+factor certificates are standard material \cite{rsa1978,hac1996,shoup2008}.
+The local contribution is the packaging of a narrow verification discipline:
+for this portfolio, every promoted factor-certificate row must carry (i) a
+source label, (ii) the exact theorem-compatible payload fields, and (iii) a
+mutation or independent-verifier check showing that missing fields are not
+silently repaired.
+
+This is best understood as research hygiene rather than cryptanalysis.  A
+cryptanalytic paper would announce a new way to produce useful relations.  The
+present paper announces a checked way to keep relation verification separate
+from relation discovery.  That separation is important because many failed
+factoring experiments fail by smuggling in private data, by reusing a fixture
+outside its source contract, or by treating a digest of evidence as though it
+were the evidence itself.
+
+\section{How to Reproduce the Checks}
+
+The folder contains three layers of evidence.
+\begin{enumerate}[label=(\arabic*)]
+\item \path{resources/manifest.json} and \path{resources/selected_records.md}
+summarize the selected records and their original evidence paths.
+\item \path{proofs/} contains representative copied Lean files and proof
+summaries for the main control surfaces.
+\item \path{source_audit.md} and \path{demos/check_local_claims.py} connect
+the manuscript claims back to exact local paths and report counters.
+\end{enumerate}
+The demonstration script \path{demos/multiplier_certificate_demo.py} is not a
+replacement for the Lean proofs.  It is a small undergraduate-readable model
+of the same boundary: transfer works when the stronger congruence modulo $kN$
+is supplied, and it fails when that supplied congruence is absent.
+
+\section{Limitations}
+
+This paper explicitly excludes private certificate inference and factor
+recovery beyond the checked public payload contract.  It does not compare
+against the number field sieve, tune lattice attacks, or assert that multiplier
+search is efficient.  It also does not claim that the portfolio's source labels
+are universal.  They are a local contract for these artifacts, useful because
+they make the difference between verification and discovery visible.
+
+\section{Conclusion}
+
+The result of the paper is a conservative one: multiplier and factor
+certificates can be made proof-carrying when the verifier is told exactly what
+is supplied, what is public, what is private, and what must fail closed.  That
+is enough to turn a large collection of local RSA-semiprime experiments into a
+coherent verification package without overstating it as a new factoring method.
+
+\bibliographystyle{plain}
+\bibliography{references}
+
+\end{document}

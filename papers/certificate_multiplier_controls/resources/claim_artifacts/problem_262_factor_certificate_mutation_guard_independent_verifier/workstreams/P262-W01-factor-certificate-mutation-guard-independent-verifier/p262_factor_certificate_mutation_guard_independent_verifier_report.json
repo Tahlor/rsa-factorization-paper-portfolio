@@ -1,0 +1,175 @@
+{
+  "claim_boundary": "Finite independent CPU-local verification over named P216/P232/P246 factor-certificate mutation artifacts only; no factor discovery, certificate generation, relation generation, public-N factor recovery, asymptotic speed-up, Coppersmith/lattice/GNFS progress, GPU or remote compute relevance, paid API use, private credentials, bounties, leaderboards, or practical RSA breakage is claimed.",
+  "failures": [],
+  "generated_at": "deterministic_no_runtime_timestamp",
+  "input_paths": {
+    "p216_report": {
+      "path": "problem_216_factor_certificate_public_private_control_mutation_suite/workstreams/P216-W01-factor-certificate-control-mutation-suite/mutation_suite_report.json",
+      "sha256": "4dcde64a4face1d48efc92fd64e5f71edaec8a3c8e0526954305664616e255cf"
+    },
+    "p216_table": {
+      "path": "problem_216_factor_certificate_public_private_control_mutation_suite/workstreams/P216-W01-factor-certificate-control-mutation-suite/mutation_table.csv",
+      "sha256": "dbd73ab72b51668a5a63d125de49b5e947b88e25029c530c4dc4d1338ea26467"
+    },
+    "p232_lean": {
+      "path": "problem_232_factor_certificate_mutation_lean_guard/workstreams/P232-W01-factor-certificate-mutation-lean-guard/FactorCertificateMutationGuard.lean",
+      "sha256": "20dc7855442fb95eab6c6a08d8753930150a725315b9c449c5347937415220d4"
+    },
+    "p232_report": {
+      "path": "problem_232_factor_certificate_mutation_lean_guard/workstreams/P232-W01-factor-certificate-mutation-lean-guard/mutation_guard_report.json",
+      "sha256": "f5bf3b50d685491abd89ce30452733278b43550d0cdfc0c1cdfa1340c0add9fa"
+    },
+    "p232_table": {
+      "path": "problem_232_factor_certificate_mutation_lean_guard/workstreams/P232-W01-factor-certificate-mutation-lean-guard/mutation_verdict_table.csv",
+      "sha256": "a2d5742d4b9a1502f9645d65040d4a85c8d8b421fbae2a0b0fcd512838b005c2"
+    },
+    "p246_report": {
+      "path": "problem_246_factor_certificate_mutation_source_union_audit/workstreams/P246-W01-factor-certificate-source-union-audit/p246_factor_certificate_source_union_audit_report.json",
+      "sha256": "1f89ea4082a2d583434fa28ad66599007bd64f62f60da86753106212ae1586e0"
+    },
+    "p246_table": {
+      "path": "problem_246_factor_certificate_mutation_source_union_audit/workstreams/P246-W01-factor-certificate-source-union-audit/p246_factor_certificate_source_union_audit_table.csv",
+      "sha256": "3e9752c68e6d594ba9d0eb8e0bc8f538a1ffa5c316390e4964901b21375d9c44"
+    }
+  },
+  "lean_guard": {
+    "blocker": null,
+    "forbidden_token_scan": {
+      "hit_count": 0,
+      "hits": [],
+      "patterns": [
+        "sorry",
+        "admit",
+        "axiom",
+        "constant",
+        "unsafe"
+      ]
+    },
+    "lean_command": "lean problem_232_factor_certificate_mutation_lean_guard/workstreams/P232-W01-factor-certificate-mutation-lean-guard/FactorCertificateMutationGuard.lean",
+    "lean_returncode": 0,
+    "lean_stderr": "",
+    "lean_stdout": "",
+    "path": "problem_232_factor_certificate_mutation_lean_guard/workstreams/P232-W01-factor-certificate-mutation-lean-guard/FactorCertificateMutationGuard.lean",
+    "status": "passed",
+    "theorem_names_extracted": [
+      "schema_invalid_rows_denied",
+      "private_seeded_only_rows_denied",
+      "unsupported_public_claim_rows_denied",
+      "public_discovery_without_endpoint_payload_denied",
+      "retained_claim_requires_endpoint_payload",
+      "retained_claim_requires_no_blocking_mutation",
+      "retained_direct_divisor_certificate_constructor_guarded",
+      "retained_square_congruence_certificate_constructor_guarded",
+      "retained_public_claim_branch_permitted",
+      "retained_direct_divisor_certificate_branch_permitted",
+      "retained_square_congruence_certificate_branch_permitted"
+    ],
+    "theorem_names_match": true,
+    "theorem_names_reported": [
+      "schema_invalid_rows_denied",
+      "private_seeded_only_rows_denied",
+      "unsupported_public_claim_rows_denied",
+      "public_discovery_without_endpoint_payload_denied",
+      "retained_claim_requires_endpoint_payload",
+      "retained_claim_requires_no_blocking_mutation",
+      "retained_direct_divisor_certificate_constructor_guarded",
+      "retained_square_congruence_certificate_constructor_guarded",
+      "retained_public_claim_branch_permitted",
+      "retained_direct_divisor_certificate_branch_permitted",
+      "retained_square_congruence_certificate_branch_permitted"
+    ]
+  },
+  "mismatch_rows": [],
+  "output_paths": {
+    "reconciliation_table": {
+      "path": "problem_262_factor_certificate_mutation_guard_independent_verifier/workstreams/P262-W01-factor-certificate-mutation-guard-independent-verifier/p262_factor_certificate_mutation_guard_independent_verifier_table.csv"
+    },
+    "report": {
+      "path": "problem_262_factor_certificate_mutation_guard_independent_verifier/workstreams/P262-W01-factor-certificate-mutation-guard-independent-verifier/p262_factor_certificate_mutation_guard_independent_verifier_report.json"
+    },
+    "result": {
+      "path": "problem_262_factor_certificate_mutation_guard_independent_verifier/workstreams/P262-W01-factor-certificate-mutation-guard-independent-verifier/RESULT.md"
+    },
+    "verifier": {
+      "path": "problem_262_factor_certificate_mutation_guard_independent_verifier/workstreams/P262-W01-factor-certificate-mutation-guard-independent-verifier/p262_factor_certificate_mutation_guard_independent_verifier.py"
+    }
+  },
+  "p232_report_guard_totals": {
+    "computed_p232_guard_totals": {
+      "endpoint_missing_public_promotions": 0,
+      "invented_factor_evidence": 0,
+      "private_seeded_only_promotions": 0,
+      "schema_invalid_promotions": 0,
+      "silent_drops": 0,
+      "unknown_taxonomy_labels": 0,
+      "unsupported_public_claim_promotions": 0
+    },
+    "guard_totals": {
+      "invented_factor_evidence": 0,
+      "private_seeded_only_public_discovery": 0,
+      "public_claims_without_endpoint_payload": 0,
+      "schema_invalid_acceptances": 0,
+      "silent_drops": 0,
+      "unknown_taxonomy_labels": 0,
+      "unsupported_public_claims_accepted": 0
+    }
+  },
+  "p246_row_label_counts": {
+    "invalid_certificate_mutation": 27,
+    "payload_deleted": 3,
+    "positive_local_control": 3,
+    "private_control_only": 6,
+    "unsupported_certificate_claim": 3
+  },
+  "p246_row_level_permission_counts": {
+    "allowed_positive_local_control": 3,
+    "denied": 39
+  },
+  "problem_id": "problem_262",
+  "row_counts": {
+    "mismatch_rows": 0,
+    "p216_rows": 42,
+    "p232_rows": 42,
+    "p246_bucket_level_records": 5,
+    "p246_row_level_records": 42,
+    "reconciliation_rows": 42
+  },
+  "schema": "p262_factor_certificate_mutation_guard_independent_verifier_report_v1",
+  "self_test": {
+    "deterministic_output": "checked_by_self_test_mode",
+    "json_csv_parseability": "checked_by_self_test_mode",
+    "manifest_consistency": "checked_when_update_manifest_is_used"
+  },
+  "source_coverage": {
+    "p216_p232_missing_or_extra_ids": [],
+    "p216_p246_missing_or_extra_ids": [],
+    "p216_unique_mutation_ids": 42,
+    "p232_unique_mutation_ids": 42,
+    "p246_unique_mutation_ids": 42
+  },
+  "status": "passed",
+  "verdict_counts": {
+    "expected": {
+      "public_discovery": 3,
+      "rejected_endpoint_payload_missing": 3,
+      "rejected_private_seeded_only": 6,
+      "rejected_schema_invalid": 27,
+      "rejected_unsupported_public_claim": 3
+    },
+    "p216": {
+      "public_discovery": 3,
+      "rejected_endpoint_payload_missing": 3,
+      "rejected_private_seeded_only": 6,
+      "rejected_schema_invalid": 27,
+      "rejected_unsupported_public_claim": 3
+    },
+    "p232": {
+      "public_discovery": 3,
+      "rejected_endpoint_payload_missing": 3,
+      "rejected_private_seeded_only": 6,
+      "rejected_schema_invalid": 27,
+      "rejected_unsupported_public_claim": 3
+    }
+  },
+  "work_order_id": "P262-W01-factor-certificate-mutation-guard-independent-verifier"
+}

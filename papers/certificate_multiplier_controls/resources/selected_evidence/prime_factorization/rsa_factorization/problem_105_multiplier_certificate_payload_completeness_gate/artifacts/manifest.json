@@ -1,0 +1,73 @@
+{
+  "artifacts": [
+    {
+      "work_order_id": "P105-W01-multiplier-payload-completeness-linter",
+      "created_at": "2026-05-22T21:34:33Z",
+      "paths": [
+        {
+          "path": "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/multiplier_payload_completeness_spec.md",
+          "sha256": "da6082adfd4f6dc7007808d66c5e20a4de7fe38690aee09b840267fae526185e"
+        },
+        {
+          "path": "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/multiplier_payload_completeness_linter.py",
+          "sha256": "3bc3f28dfb3a7488db2464c0d74b8616094309ac1cc5123a5619385953bf16c7"
+        },
+        {
+          "path": "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/multiplier_payload_completeness_report.json",
+          "sha256": "7f8540767cf8a66675127e9ad8194f520e92834407797ad06bfbc23db45b7530"
+        },
+        {
+          "path": "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/RESULT.md",
+          "sha256": "6230038519621ce2efadba4844c4cf5e382ad1aef21cce84f90d2a42b47ad890"
+        }
+      ],
+      "commands": [
+        "python3 problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/multiplier_payload_completeness_linter.py --self-test",
+        "python3 problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/multiplier_payload_completeness_linter.py --write-json",
+        "python3 -m json.tool problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/multiplier_payload_completeness_report.json >/dev/null",
+        "python3 -m json.tool problem_105_multiplier_certificate_payload_completeness_gate/artifacts/manifest.json >/dev/null"
+      ],
+      "source_paths": [
+        {
+          "path": "problem_87_multiplier_certificate_offset_normal_form_gate/workstreams/P087-W01-certificate-offset-normal-form-gate/certificate_offset_normal_form_report.json",
+          "sha256": "9980c607cfd600998498c29c8d5de8b87401c1e9bd582989efb174762ee9e47d"
+        },
+        {
+          "path": "problem_87_multiplier_certificate_offset_normal_form_gate/workstreams/P087-W01-certificate-offset-normal-form-gate/classify_certificate_offset_normal_form.py",
+          "sha256": "0dc433b80edf8d48e586fd157c6c32cee8480d70bb17e64845618d40742f5ce7"
+        },
+        {
+          "path": "problem_87_multiplier_certificate_offset_normal_form_gate/workstreams/P087-W01-certificate-offset-normal-form-gate/RESULT.md",
+          "sha256": "737861761fdb47b6b262c3c1dc7d7c63d3288e5693f1420b7b70c210385da13d"
+        },
+        {
+          "path": "problem_34_multiplier_fermat_offset_transfer_barrier/workstreams/P034-W01-factor-pair-offset-transfer/p017_multiplier_offset_replay.json",
+          "sha256": "8fc928c6c502683b18f5a0610b93b25c8f2039d20edaf35c1f55cdbe31d0920f"
+        },
+        {
+          "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/normal_form_spec.md",
+          "sha256": "5ed90edb01b88dcf1dd28752bd92f4ef1185f44910a8b7f1b8b5945e0b80a8ae"
+        },
+        {
+          "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/fixtures.json",
+          "sha256": "02b5960a8ed5c29829ff7362413c7615b44061d98445b7e2d290b20110ac9586"
+        },
+        {
+          "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/payload_normal_form_validator.py",
+          "sha256": "ba628eba12cb692722be8a4070882c3668c4b401caffd964599a38826ea8f560"
+        },
+        {
+          "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/validation_report.json",
+          "sha256": "a6e83b3ae6ca36bfe7fbc6ec12025c2e222667648051a931c8c26483b9e59b27"
+        },
+        {
+          "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/RESULT.md",
+          "sha256": "6a33990f365d4e25e58cf543bc2ad4c454425444535e3e754b08e1787a3227d5"
+        }
+      ]
+    }
+  ],
+  "created_at": "2026-05-22T21:27:54Z",
+  "problem": "problem_105",
+  "updated_at": "2026-05-22T21:34:33Z"
+}

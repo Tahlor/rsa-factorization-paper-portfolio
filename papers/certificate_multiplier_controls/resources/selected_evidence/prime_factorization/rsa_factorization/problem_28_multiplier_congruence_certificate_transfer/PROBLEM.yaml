@@ -1,0 +1,66 @@
+problem:
+  id: problem_28
+  title: "Multiplier Congruence Certificate Transfer"
+  slug: multiplier_congruence_certificate_transfer
+  created_at: 2026-05-22T03:53:44Z
+  source_candidate: "candidate_multiplier_congruence_certificate_transfer_20260522T033704Z"
+  contribution_route: "unpublished_formalization"
+  source_type: "self_originated"
+  summary: |-
+    State exact conditions under which a square congruence modulo kN yields a valid factor certificate modulo N, separating certificate transfer from public multiplier search.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "lean_proof"
+  success_metric: |-
+    Lean checks a no-sorry theorem for at least one practical kN-to-N transfer shape and CPU fixtures demonstrate valid, trivial-gcd, and invalid side-condition cases.
+  baseline: |-
+    P017 public multiplier no-improvement benchmark and P011/P014 final gcd certificate kernels.
+  selection_score: "8"
+  selection_rationale: |-
+    It strengthens relation-certificate boundaries without rerunning P017 benchmarks.
+  first_artifact: |-
+    State and prove a finite Lean theorem identifying conditions under which x^2 = y^2 mod kN yields a valid gcd(x-y,N) or gcd(x+y,N) certificate for N.
+  claim_boundary: |-
+    Claims apply only to supplied public, factor-independent multipliers k and certificate transfer from kN to N. No claim says such k are easy to find or improve Fermat search.
+  stop_condition: |-
+    Stop if the theorem is an immediate P011 import with no multiplier-specific side conditions, or if useful transfer requires knowing factors of k or N.
+  paper_potential: |-
+    A compact formal boundary for public-multiplier relation claims, clarifying when a kN congruence actually certifies a factor of N.
+  next_thread_to_tug: |-
+    List the side conditions on k, N, x, and y, then test whether the proof can reuse P011's square-congruence gcd endpoint directly.
+  right_problem_rationale: |-
+    Fits the frontier as a proof-checkable barrier for public multiplier factoring mechanisms.
+  deprecation_check: |-
+    Deprecate if no multiplier-specific theorem remains after importing P011 or if it turns into a search over k values.
+  source_motivation: |-
+    P017 found no useful public near-square multiplier family, but future multiplier relation claims still need exact side conditions for transferring congruences modulo kN into factor certificates modulo N.
+  data_and_compute_plan: |-
+    Lean-first certificate-boundary work with CPU fixtures for small k,N,x,y examples. Avoid multiplier searches except tiny sanity rows.
+  source_paths_or_urls:
+    - problem_17_public_multiplier_near_square_bias_barrier/STATUS.md
+    - problem_17_public_multiplier_near_square_bias_barrier/workstreams/P017-W01-public-near-square-multiplier-benchmark/RESULT.md
+    - problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W01-factor-certificate-kernel/factor_certificate_kernel.lean
+    - problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W04-cfrac-y-construction-correction/RESULT.md
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: "2026-05-22T04:09:22Z"
+  closed_by: "problem_28_manager"
+  close_reason: "success metric met; supplied kN-to-N transfer theorem, CPU fixtures, and paper package complete"
+  decision_basis: >-
+    Closed by manager review 2026-05-22T04:09:22Z: P028-W01 produced a
+    Lean-checked standalone theorem showing that a supplied square congruence
+    modulo public k*N descends to modulo N, then feeds P011-style minus/plus
+    gcd endpoints under explicit nontrivial branch bounds. Its deterministic
+    CPU fixture validator accepts the requested nontrivial and trivial transfer
+    cases and rejects the invalid k*N transfer case. P028-W02 packaged the W01
+    theorem names, exact transfer premise, branch premises, fixture
+    dispositions, verification commands, and W01 manifest digests into a compact
+    JSON summary and markdown note. A manager rerun on 2026-05-22T04:09:22Z
+    rechecked the Lean file, W01 fixture self-test, W02 packaging self-test,
+    JSON syntax, manifest syntax, and forbidden proof-token scan. No
+    non-speculative successor remains inside this supplied-certificate boundary
+    without widening into public multiplier search, relation generation,
+    practical RSA-break claims, asymptotic speed-up claims, larger sweeps,
+    remote compute, or hidden factor-derived parameter selection.

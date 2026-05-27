@@ -1,0 +1,59 @@
+{
+  "all_control_rows_hold": true,
+  "all_generated_rows_hold": true,
+  "claim_boundary": "Exact-integer accounting for explicitly supplied phi(N) intervals on the W01 row format only; no public-N leakage, practical RSA break, Coppersmith/lattice, side-channel, GNFS, GPU, or remote-compute claim.",
+  "control_rows_with_violations": 0,
+  "exact_control_row_count": 4,
+  "generated_row_count": 135,
+  "generated_rows_with_violations": 0,
+  "problem_id": "problem_54",
+  "schema": "p054_w02_supplied_interval_accounting_audit_v1",
+  "source_catalogue": "problem_54_approx_phi_interval_direct_baseline_gate/workstreams/P054-W01-approx-phi-interval-baseline-catalogue/approx_phi_interval_catalogue.json",
+  "ten_x_generated_rows": [
+    {
+      "direct_p_candidate_space_size": 331,
+      "direct_to_discriminant_ratio": 10.030303030303031,
+      "discriminant_candidate_count": 33,
+      "error_radius": 16,
+      "family": "bits_96_radius_16",
+      "row_id": "bits_96_radius_16/sample_1/radius_16",
+      "sample_id": 1
+    },
+    {
+      "direct_p_candidate_space_size": 661,
+      "direct_to_discriminant_ratio": 10.169230769230769,
+      "discriminant_candidate_count": 65,
+      "error_radius": 32,
+      "family": "bits_96_radius_32",
+      "row_id": "bits_96_radius_32/sample_1/radius_32",
+      "sample_id": 1
+    },
+    {
+      "direct_p_candidate_space_size": 1323,
+      "direct_to_discriminant_ratio": 10.255813953488373,
+      "discriminant_candidate_count": 129,
+      "error_radius": 64,
+      "family": "bits_96_radius_64",
+      "row_id": "bits_96_radius_64/sample_1/radius_64",
+      "sample_id": 1
+    },
+    {
+      "direct_p_candidate_space_size": 2645,
+      "direct_to_discriminant_ratio": 10.29182879377432,
+      "discriminant_candidate_count": 257,
+      "error_radius": 128,
+      "family": "bits_96_radius_128",
+      "row_id": "bits_96_radius_128/sample_1/radius_128",
+      "sample_id": 1
+    }
+  ],
+  "theorem_hypotheses": [
+    "N is a positive integer and the supplied phi interval is closed with integer endpoints phi_min <= phi_max.",
+    "The induced s interval is the closed interval [N - phi_max + 1, N - phi_min + 1].",
+    "Accepted discriminant candidates require D=s^2-4N >= 0, D a square, matching parity of s and sqrt(D), positive factors p=(s-sqrt(D))/2 and q=(s+sqrt(D))/2, and p*q=N.",
+    "Direct p candidates are fully enumerated over the W01 p interval, are divisibility checked, and are accepted only when computed phi lies in the supplied interval.",
+    "P030 exact supplied-phi controls are labeled controls and excluded from approximate-interval speed-up evidence."
+  ],
+  "violations": [],
+  "work_order_id": "P054-W02-supplied-interval-accounting-proof-note"
+}

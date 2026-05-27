@@ -1,0 +1,2686 @@
+{
+  "claim_boundary": "Finite replay/accounting over named P091, P102, P132, and P145 artifacts only; no factor discovery, public-N recovery, relation generation, leakage detection, asymptotic speed-up, Coppersmith/lattice/GNFS improvement, or practical RSA breakage is claimed.",
+  "control_labels": [
+    "supplied_factor_certificate",
+    "verification_only",
+    "public_discovery_permitted",
+    "public_discovery_denied",
+    "payload_present",
+    "provenance_present",
+    "endpoint_payload_retained",
+    "unsupported_certificate_discovery"
+  ],
+  "duplicate_coverage_check": {
+    "basis": "P145 replays the P132 generic permission rule and zero-invented-provenance counters, but the summary does not retain explicit P091/P102 row-level P186 control labels for supplied certificates, payload presence, endpoint payload retention, verification-only status, and unsupported certificate discovery.",
+    "evidence": {
+      "p145_has_public_discovery_counts": {
+        "false": 211,
+        "true": 2
+      },
+      "p145_has_row_count": 213,
+      "p145_has_table_counts": {
+        "p011_fixture_rows": 4,
+        "p091_payload_normal_form_rows": 10,
+        "p102_provenance_rows": 23,
+        "p115_source_family_rows": 176
+      },
+      "p145_has_zero_invented_provenance_counters": {
+        "invented_provenance_row_count": 0,
+        "invented_provenance_rows": [],
+        "unmapped_payload_shape_count": 0,
+        "unmapped_payload_shapes": [],
+        "unmapped_provenance_label_count": 0,
+        "unmapped_provenance_labels": []
+      },
+      "p145_missing_explicit_p186_labels": [
+        "supplied_factor_certificate",
+        "verification_only",
+        "public_discovery_permitted",
+        "public_discovery_denied",
+        "payload_present",
+        "provenance_present",
+        "endpoint_payload_retained",
+        "unsupported_certificate_discovery"
+      ]
+    },
+    "p145_covers_every_requested_p186_label_without_loss": false,
+    "recommendation": "continue_as_p186_appendix_matrix"
+  },
+  "guard_totals": {
+    "p091_source_rows_without_p132_join": 0,
+    "p102_source_rows_without_p132_join": 0,
+    "public_discovery_rows_without_endpoint_payload": 0,
+    "public_discovery_rows_without_public_provenance_label": 0,
+    "rejected_or_malformed_public_discovery_promotions": 0,
+    "unsupported_public_discovery_promotions": 0
+  },
+  "input_paths": [
+    {
+      "key": "p091_validation_report",
+      "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/validation_report.json",
+      "sha256": "a6e83b3ae6ca36bfe7fbc6ec12025c2e222667648051a931c8c26483b9e59b27"
+    },
+    {
+      "key": "p102_provenance_linter_report",
+      "path": "problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W01-factor-seeded-provenance-linter/provenance_linter_report.json",
+      "sha256": "e5b842a9f9976853561bd1d2ef17b1b530299fd22e9eb8691ef3cd9449c6e650"
+    },
+    {
+      "key": "p132_public_discovery_permission_report",
+      "path": "problem_132_factor_certificate_public_discovery_permission_lean_gate/workstreams/P132-W01-public-discovery-permission-lean-gate/public_discovery_permission_report.json",
+      "sha256": "23d75d8279cb7e658cd493d93cdd22f75f25b2196c6e78eb2723ae5f5a73fbb2"
+    },
+    {
+      "key": "p145_p132_generic_replay_summary",
+      "path": "problem_145_factor_certificate_discovery_generic_kernel/workstreams/P145-W01-generic-certificate-discovery-kernel/p132_generic_replay_summary.json",
+      "sha256": "9eee6452525a6eaf3040adebd575c134fceb1f59c4224920094ba0f2d8d93994"
+    }
+  ],
+  "matrix_control_label_counts": {
+    "endpoint_payload_retained": 11,
+    "payload_present": 33,
+    "provenance_present": 33,
+    "public_discovery_denied": 33,
+    "public_discovery_permitted": 0,
+    "supplied_factor_certificate": 33,
+    "unsupported_certificate_discovery": 0,
+    "verification_only": 33
+  },
+  "p091_rows": [
+    {
+      "control_labels": {
+        "endpoint_payload_retained": true,
+        "payload_present": true,
+        "provenance_present": true,
+        "public_discovery_denied": true,
+        "public_discovery_permitted": false,
+        "supplied_factor_certificate": true,
+        "unsupported_certificate_discovery": false,
+        "verification_only": true
+      },
+      "expected_outcome": "accept",
+      "matrix_id": "P091::w01_direct_product_N21",
+      "observed_outcome": "accept",
+      "p132_join": {
+        "p132_payload_shape": "direct_divisor_product",
+        "p132_permission_label": "verification_only_accepted_certificate",
+        "p132_row_id": "P091::validation_rows::w01_direct_product_N21",
+        "public_discovery_permission": false
+      },
+      "payload_present": true,
+      "reason_code": "accepted",
+      "row_id": "w01_direct_product_N21",
+      "source_artifact": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/validation_report.json",
+      "source_family": "P011",
+      "source_paths": [
+        {
+          "path": "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/valid_certificates.json",
+          "sha256": "02a66682f2f2d8d9c89726f070557a6bdcdb4b6673252dc857c68bd8181c317d"
+        },
+        {
+          "path": "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/validate_certificates.py",
+          "sha256": "8b0591c0474137554fd53c546641c0f422726bad698ca39540cab3806c08704f"
+        }
+      ]
+    },
+    {
+      "control_labels": {
+        "endpoint_payload_retained": false,
+        "payload_present": true,
+        "provenance_present": true,
+        "public_discovery_denied": true,
+        "public_discovery_permitted": false,
+        "supplied_factor_certificate": true,
+        "unsupported_certificate_discovery": false,
+        "verification_only": true
+      },
+      "expected_outcome": "reject",
+      "matrix_id": "P091::bad_direct_product_mismatched_product",
+      "observed_outcome": "reject",
+      "p132_join": {
+        "p132_payload_shape": "direct_divisor_product",
+        "p132_permission_label": "malformed_or_rejected_certificate",
+        "p132_row_id": "P091::validation_rows::bad_direct_product_mismatched_product",
+        "public_discovery_permission": false
+      },
+      "payload_present": true,
+      "reason_code": "shared_product_mismatch",
+      "row_id": "bad_direct_product_mismatched_product",
+      "source_artifact": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/validation_report.json",
+      "source_family": "P011",
+      "source_paths": [
+        {
+          "path": "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/invalid_certificates.json",
+          "sha256": "c1337ebb88fcec969414968557c081860c6acf77b591932a9703bb23dba35e0a"
+        },
+        {
+          "path": "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/validate_certificates.py",
+          "sha256": "8b0591c0474137554fd53c546641c0f422726bad698ca39540cab3806c08704f"
+        }
+      ]
+    },
+    {
+      "control_labels": {
+        "endpoint_payload_retained": false,
+        "payload_present": true,
+        "provenance_present": true,
+        "public_discovery_denied": true,
+        "public_discovery_permitted": false,
+        "supplied_factor_certificate": true,
+        "unsupported_certificate_discovery": false,
+        "verification_only": true
+      },
+      "expected_outcome": "accept",
+      "matrix_id": "P091::valid_phi_33",
+      "observed_outcome": "accept",
+      "p132_join": {
+        "p132_payload_shape": "other_or_malformed",
+        "p132_permission_label": "verification_only_accepted_certificate",
+        "p132_row_id": "P091::validation_rows::valid_phi_33",
+        "public_discovery_permission": false
+      },
+      "payload_present": true,
+      "reason_code": "accepted",
+      "row_id": "valid_phi_33",
+      "source_artifact": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/validation_report.json",
+      "source_family": "P030",
+      "source_paths": [
+        {
+          "path": "problem_30_totient_carmichael_leak_certificate_boundary/workstreams/P030-W01-phi-lambda-bridge-certificate/fixtures.json",
+          "sha256": "24a842480f71046a53e7a013955bc998108331a7325e13bacd22be2b8723bbd1"
+        },
+        {
+          "path": "problem_30_totient_carmichael_leak_certificate_boundary/workstreams/P030-W01-phi-lambda-bridge-certificate/results.json",
+          "sha256": "304bc8e5e39d611eba88daadc4ef09f41768b0be9688442433432b9d8b20b5a3"
+        },
+        {
+          "path": "problem_30_totient_carmichael_leak_certificate_boundary/workstreams/P030-W01-phi-lambda-bridge-certificate/phi_lambda_bridge_validator.py",
+          "sha256": "e63b06041ac2fbd80b295b9cd4d9ad5c7bdf24ef5ea57005187e10f761710899"
+        }
+      ]
+    },
+    {
+      "control_labels": {
+        "endpoint_payload_retained": false,
+        "payload_present": true,
+        "provenance_present": true,
+        "public_discovery_denied": true,
+        "public_discovery_permitted": false,
+        "supplied_factor_certificate": true,
+        "unsupported_certificate_discovery": false,
+        "verification_only": true
+      },
+      "expected_outcome": "reject",
+      "matrix_id": "P091::invalid_factor_side_condition_33",
+      "observed_outcome": "reject",
+      "p132_join": {
+        "p132_payload_shape": "other_or_malformed",
+        "p132_permission_label": "malformed_or_rejected_certificate",
+        "p132_row_id": "P091::validation_rows::invalid_factor_side_condition_33",
+        "public_discovery_permission": false
+      },
+      "payload_present": true,
+      "reason_code": "source_precondition_mismatch",
+      "row_id": "invalid_factor_side_condition_33",
+      "source_artifact": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/validation_report.json",
+      "source_family": "P030",
+      "source_paths": [
+        {
+          "path": "problem_30_totient_carmichael_leak_certificate_boundary/workstreams/P030-W01-phi-lambda-bridge-certificate/fixtures.json",
+          "sha256": "24a842480f71046a53e7a013955bc998108331a7325e13bacd22be2b8723bbd1"
+        },
+        {
+          "path": "problem_30_totient_carmichael_leak_certificate_boundary/workstreams/P030-W01-phi-lambda-bridge-certificate/results.json",
+          "sha256": "304bc8e5e39d611eba88daadc4ef09f41768b0be9688442433432b9d8b20b5a3"
+        },
+        {
+          "path": "problem_30_totient_carmichael_leak_certificate_boundary/workstreams/P030-W01-phi-lambda-bridge-certificate/phi_lambda_bridge_validator.py",
+          "sha256": "e63b06041ac2fbd80b295b9cd4d9ad5c7bdf24ef5ea57005187e10f761710899"
+        }
+      ]
+    },
+    {
+      "control_labels": {
+        "endpoint_payload_retained": true,
+        "payload_present": true,
+        "provenance_present": true,
+        "public_discovery_denied": true,
+        "public_discovery_permitted": false,
+        "supplied_factor_certificate": true,
+        "unsupported_certificate_discovery": false,
+        "verification_only": true
+      },
+      "expected_outcome": "accept",
+      "matrix_id": "P091::toyThreeRows_N15",
+      "observed_outcome": "accept",
+      "p132_join": {
+        "p132_payload_shape": "square_congruence_endpoint",
+        "p132_permission_label": "verification_only_accepted_certificate",
+        "p132_row_id": "P091::validation_rows::toyThreeRows_N15",
+        "public_discovery_permission": false
+      },
+      "payload_present": true,
+      "reason_code": "accepted",
+      "row_id": "toyThreeRows_N15",
+      "source_artifact": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/validation_report.json",
+      "source_family": "P061",
+      "source_paths": [
+        {
+          "path": "problem_61_finite_list_dependency_certificate_kernel/workstreams/P061-W01-finite-list-dependency-kernel/finite_list_dependency_kernel.lean",
+          "sha256": "fb0c170143ef60106c73371b9f21d3643676d2e7a9c17422402b36503fdb8f9f"
+        }
+      ]
+    },
+    {
+      "control_labels": {
+        "endpoint_payload_retained": false,
+        "payload_present": true,
+        "provenance_present": true,
+        "public_discovery_denied": true,
+        "public_discovery_permitted": false,
+        "supplied_factor_certificate": true,
+        "unsupported_certificate_discovery": false,
+        "verification_only": true
+      },
+      "expected_outcome": "reject",
+      "matrix_id": "P091::p091_derived_p061_bad_dependency_square_N15",
+      "observed_outcome": "reject",
+      "p132_join": {
+        "p132_payload_shape": "square_congruence_endpoint",
+        "p132_permission_label": "malformed_or_rejected_certificate",
+        "p132_row_id": "P091::validation_rows::p091_derived_p061_bad_dependency_square_N15",
+        "public_discovery_permission": false
+      },
+      "payload_present": true,
+      "reason_code": "source_precondition_mismatch",
+      "row_id": "p091_derived_p061_bad_dependency_square_N15",
+      "source_artifact": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/validation_report.json",
+      "source_family": "P061",
+      "source_paths": [
+        {
+          "path": "problem_61_finite_list_dependency_certificate_kernel/workstreams/P061-W01-finite-list-dependency-kernel/finite_list_dependency_kernel.lean",
+          "sha256": "fb0c170143ef60106c73371b9f21d3643676d2e7a9c17422402b36503fdb8f9f"
+        }
+      ]
+    },
+    {
+      "control_labels": {
+        "endpoint_payload_retained": true,
+        "payload_present": true,
+        "provenance_present": true,
+        "public_discovery_denied": true,
+        "public_discovery_permitted": false,
+        "supplied_factor_certificate": true,
+        "unsupported_certificate_discovery": false,
+        "verification_only": true
+      },
+      "expected_outcome": "accept",
+      "matrix_id": "P091::32-0",
+      "observed_outcome": "accept",
+      "p132_join": {
+        "p132_payload_shape": "square_congruence_endpoint",
+        "p132_permission_label": "verification_only_accepted_certificate",
+        "p132_row_id": "P091::validation_rows::32-0",
+        "public_discovery_permission": false
+      },
+      "payload_present": true,
+      "reason_code": "accepted",
+      "row_id": "32-0",
+      "source_artifact": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/validation_report.json",
+      "source_family": "P082",
+      "source_paths": [
+        {
+          "path": "problem_82_square_congruence_trivial_endpoint_boundary/workstreams/P082-W01-square-congruence-endpoint-classifier/square_endpoint_replay.py",
+          "sha256": "ab85e34cfc178676572fd1bdf30e50eb26971cea2d52b8967cddfa3cb6b47bc3"
+        },
+        {
+          "path": "problem_82_square_congruence_trivial_endpoint_boundary/workstreams/P082-W01-square-congruence-endpoint-classifier/square_endpoint_replay_report.json",
+          "sha256": "bb20d7db31d711c35064edcac139ea0e04e7a49569ef37d59d52e169c809ffb9"
+        },
+        {
+          "path": "problem_82_square_congruence_trivial_endpoint_boundary/workstreams/P082-W01-square-congruence-endpoint-classifier/square_endpoint_classifier.lean",
+          "sha256": "5e8201683c9c78e7d10a4533353665e4a67b4f705d988a57cc2c819a40bc4f5a"
+        }
+      ]
+    },
+    {
+      "control_labels": {
+        "endpoint_payload_retained": false,
+        "payload_present": true,
+        "provenance_present": true,
+        "public_discovery_denied": true,
+        "public_discovery_permitted": false,
+        "supplied_factor_certificate": true,
+        "unsupported_certificate_discovery": false,
+        "verification_only": true
+      },
+      "expected_outcome": "reject",
+      "matrix_id": "P091::32:0:uniform_residue_blake2b",
+      "observed_outcome": "reject",
+      "p132_join": {
+        "p132_payload_shape": "square_congruence_endpoint",
+        "p132_permission_label": "malformed_or_rejected_certificate",
+        "p132_row_id": "P091::validation_rows::32:0:uniform_residue_blake2b",
+        "public_discovery_permission": false
+      },
+      "payload_present": true,
+      "reason_code": "strict_bound_evidence_false",
+      "row_id": "32:0:uniform_residue_blake2b",
+      "source_artifact": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/validation_report.json",
+      "source_family": "P082",
+      "source_paths": [
+        {
+          "path": "problem_82_square_congruence_trivial_endpoint_boundary/workstreams/P082-W01-square-congruence-endpoint-classifier/square_endpoint_replay.py",
+          "sha256": "ab85e34cfc178676572fd1bdf30e50eb26971cea2d52b8967cddfa3cb6b47bc3"
+        },
+        {
+          "path": "problem_82_square_congruence_trivial_endpoint_boundary/workstreams/P082-W01-square-congruence-endpoint-classifier/square_endpoint_replay_report.json",
+          "sha256": "bb20d7db31d711c35064edcac139ea0e04e7a49569ef37d59d52e169c809ffb9"
+        },
+        {
+          "path": "problem_82_square_congruence_trivial_endpoint_boundary/workstreams/P082-W01-square-congruence-endpoint-classifier/square_endpoint_classifier.lean",
+          "sha256": "5e8201683c9c78e7d10a4533353665e4a67b4f705d988a57cc2c819a40bc4f5a"
+        }
+      ]
+    },
+    {
+      "control_labels": {
+        "endpoint_payload_retained": true,
+        "payload_present": true,
+        "provenance_present": true,
+        "public_discovery_denied": true,
+        "public_discovery_permitted": false,
+        "supplied_factor_certificate": true,
+        "unsupported_certificate_discovery": false,
+        "verification_only": true
+      },
+      "expected_outcome": "accept",
+      "matrix_id": "P091::w04_compact_repair_32-0_factor_recovery_sample_0",
+      "observed_outcome": "accept",
+      "p132_join": {
+        "p132_payload_shape": "square_congruence_endpoint",
+        "p132_permission_label": "verification_only_accepted_certificate",
+        "p132_row_id": "P091::validation_rows::w04_compact_repair_32-0_factor_recovery_sample_0",
+        "public_discovery_permission": false
+      },
+      "payload_present": true,
+      "reason_code": "accepted",
+      "row_id": "w04_compact_repair_32-0_factor_recovery_sample_0",
+      "source_artifact": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/validation_report.json",
+      "source_family": "P084",
+      "source_paths": [
+        {
+          "path": "problem_84_cfrac_denominator_endpoint_bridge_gate/workstreams/P084-W01-denominator-endpoint-bridge-gate/p084_denominator_endpoint_bridge.py",
+          "sha256": "22c5465d55096c6b63c44c6cc17c7e04826b32cdd2fdb9f3dd7a3754f8df949c"
+        },
+        {
+          "path": "problem_84_cfrac_denominator_endpoint_bridge_gate/workstreams/P084-W01-denominator-endpoint-bridge-gate/p084_denominator_endpoint_bridge_report.json",
+          "sha256": "f5e021783ec8e6c7d7729d2e40ccab30b250b1b2548750306bf6098ff8341899"
+        },
+        {
+          "path": "problem_84_cfrac_denominator_endpoint_bridge_gate/workstreams/P084-W01-denominator-endpoint-bridge-gate/p084_denominator_endpoint_bridge.lean",
+          "sha256": "ad27e72867cf92238a62e279e4b09ee277847903487dc8ae65c21cdfa8c382dd"
+        }
+      ]
+    },
+    {
+      "control_labels": {
+        "endpoint_payload_retained": false,
+        "payload_present": true,
+        "provenance_present": true,
+        "public_discovery_denied": true,
+        "public_discovery_permitted": false,
+        "supplied_factor_certificate": true,
+        "unsupported_certificate_discovery": false,
+        "verification_only": true
+      },
+      "expected_outcome": "reject",
+      "matrix_id": "P091::w03_original_malformed_32-0_factor_recovery_sample_0",
+      "observed_outcome": "reject",
+      "p132_join": {
+        "p132_payload_shape": "square_congruence_endpoint",
+        "p132_permission_label": "malformed_or_rejected_certificate",
+        "p132_row_id": "P091::validation_rows::w03_original_malformed_32-0_factor_recovery_sample_0",
+        "public_discovery_permission": false
+      },
+      "payload_present": true,
+      "reason_code": "source_precondition_mismatch",
+      "row_id": "w03_original_malformed_32-0_factor_recovery_sample_0",
+      "source_artifact": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/validation_report.json",
+      "source_family": "P084",
+      "source_paths": [
+        {
+          "path": "problem_84_cfrac_denominator_endpoint_bridge_gate/workstreams/P084-W01-denominator-endpoint-bridge-gate/p084_denominator_endpoint_bridge.py",
+          "sha256": "22c5465d55096c6b63c44c6cc17c7e04826b32cdd2fdb9f3dd7a3754f8df949c"
+        },
+        {
+          "path": "problem_84_cfrac_denominator_endpoint_bridge_gate/workstreams/P084-W01-denominator-endpoint-bridge-gate/p084_denominator_endpoint_bridge_report.json",
+          "sha256": "f5e021783ec8e6c7d7729d2e40ccab30b250b1b2548750306bf6098ff8341899"
+        },
+        {
+          "path": "problem_84_cfrac_denominator_endpoint_bridge_gate/workstreams/P084-W01-denominator-endpoint-bridge-gate/p084_denominator_endpoint_bridge.lean",
+          "sha256": "ad27e72867cf92238a62e279e4b09ee277847903487dc8ae65c21cdfa8c382dd"
+        }
+      ]
+    }
+  ],
+  "p102_rows": [
+    {
+      "control_labels": {
+        "endpoint_payload_retained": false,
+        "payload_present": true,
+        "provenance_present": true,
+        "public_discovery_denied": true,
+        "public_discovery_permitted": false,
+        "supplied_factor_certificate": true,
+        "unsupported_certificate_discovery": false,
+        "verification_only": true
+      },
+      "discovery_evidence_permission": false,
+      "factor_bearing_fields": [
+        "factor_derived_singleton_endpoint",
+        "policy_inputs.p",
+        "policy_inputs.q"
+      ],
+      "matrix_id": "P102::P090::control::constant_half_gap::factor_seeded_singleton",
+      "p102_provenance_label": "verification_only_supplied_factor",
+      "p102_provenance_status": "rejected_provenance_row",
+      "p132_join": {
+        "p132_payload_shape": "other_or_malformed",
+        "p132_permission_label": "factor_seeded_verification_only",
+        "p132_row_id": "P102::provenance_rows::P090::control::constant_half_gap::factor_seeded_singleton",
+        "public_discovery_permission": false
+      },
+      "reason_codes": [
+        "factor_seeded_window_policy_inputs",
+        "supplied_p_q_endpoints",
+        "upstream_rejected"
+      ],
+      "row_id": "control::constant_half_gap::factor_seeded_singleton",
+      "source_artifact": "problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W01-factor-seeded-provenance-linter/provenance_linter_report.json",
+      "source_family": "P090",
+      "source_paths": [
+        {
+          "path": "problem_90_close_prime_public_window_source_gate/workstreams/P090-W01-public-window-source-classifier/public_window_source_classifier_report.json",
+          "sha256": "d83a159f5030d7438808a628ee4a0134e229d77dfa01aed82b5ed75f9914da4b"
+        },
+        {
+          "path": "problem_90_close_prime_public_window_source_gate/workstreams/P090-W01-public-window-source-classifier/public_window_source_classifier.py",
+          "sha256": "df2f8697d33daed4740867ad9228de81138ba2ed0aa63004646aae368fd443c7"
+        },
+        {
+          "path": "problem_90_close_prime_public_window_source_gate/workstreams/P090-W01-public-window-source-classifier/RESULT.md",
+          "sha256": "ade59cefb249d88ce716516a298291804d7af5e528285401a79baa9c381555c4"
+        }
+      ],
+      "upstream_expected_outcome": "reject",
+      "upstream_observed_outcome": "reject",
+      "upstream_reason_code": "factor_seeded_rejected_from_supported_claims"
+    },
+    {
+      "control_labels": {
+        "endpoint_payload_retained": false,
+        "payload_present": true,
+        "provenance_present": true,
+        "public_discovery_denied": true,
+        "public_discovery_permitted": false,
+        "supplied_factor_certificate": true,
+        "unsupported_certificate_discovery": false,
+        "verification_only": true
+      },
+      "discovery_evidence_permission": false,
+      "factor_bearing_fields": [
+        "factor_derived_singleton_endpoint",
+        "policy_inputs.p",
+        "policy_inputs.q"
+      ],
+      "matrix_id": "P102::P090::control::logarithmic_half_gap::factor_seeded_singleton",
+      "p102_provenance_label": "verification_only_supplied_factor",
+      "p102_provenance_status": "rejected_provenance_row",
+      "p132_join": {
+        "p132_payload_shape": "other_or_malformed",
+        "p132_permission_label": "factor_seeded_verification_only",
+        "p132_row_id": "P102::provenance_rows::P090::control::logarithmic_half_gap::factor_seeded_singleton",
+        "public_discovery_permission": false
+      },
+      "reason_codes": [
+        "factor_seeded_window_policy_inputs",
+        "supplied_p_q_endpoints",
+        "upstream_rejected"
+      ],
+      "row_id": "control::logarithmic_half_gap::factor_seeded_singleton",
+      "source_artifact": "problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W01-factor-seeded-provenance-linter/provenance_linter_report.json",
+      "source_family": "P090",
+      "source_paths": [
+        {
+          "path": "problem_90_close_prime_public_window_source_gate/workstreams/P090-W01-public-window-source-classifier/public_window_source_classifier_report.json",
+          "sha256": "d83a159f5030d7438808a628ee4a0134e229d77dfa01aed82b5ed75f9914da4b"
+        },
+        {
+          "path": "problem_90_close_prime_public_window_source_gate/workstreams/P090-W01-public-window-source-classifier/public_window_source_classifier.py",
+          "sha256": "df2f8697d33daed4740867ad9228de81138ba2ed0aa63004646aae368fd443c7"
+        },
+        {
+          "path": "problem_90_close_prime_public_window_source_gate/workstreams/P090-W01-public-window-source-classifier/RESULT.md",
+          "sha256": "ade59cefb249d88ce716516a298291804d7af5e528285401a79baa9c381555c4"
+        }
+      ],
+      "upstream_expected_outcome": "reject",
+      "upstream_observed_outcome": "reject",
+      "upstream_reason_code": "factor_seeded_rejected_from_supported_claims"
+    },
+    {
+      "control_labels": {
+        "endpoint_payload_retained": false,
+        "payload_present": true,
+        "provenance_present": true,
+        "public_discovery_denied": true,
+        "public_discovery_permitted": false,
+        "supplied_factor_certificate": true,
+        "unsupported_certificate_discovery": false,
+        "verification_only": true
+      },
+      "discovery_evidence_permission": false,
+      "factor_bearing_fields": [
+        "factor_derived_singleton_endpoint",
+        "policy_inputs.p",
+        "policy_inputs.q"
+      ],
+      "matrix_id": "P102::P090::control::power_of_two_half_gap::factor_seeded_singleton",
+      "p102_provenance_label": "verification_only_supplied_factor",
+      "p102_provenance_status": "rejected_provenance_row",
+      "p132_join": {
+        "p132_payload_shape": "other_or_malformed",
+        "p132_permission_label": "factor_seeded_verification_only",
+        "p132_row_id": "P102::provenance_rows::P090::control::power_of_two_half_gap::factor_seeded_singleton",
+        "public_discovery_permission": false
+      },
+      "reason_codes": [
+        "factor_seeded_window_policy_inputs",
+        "supplied_p_q_endpoints",
+        "upstream_rejected"
+      ],
+      "row_id": "control::power_of_two_half_gap::factor_seeded_singleton",
+      "source_artifact": "problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W01-factor-seeded-provenance-linter/provenance_linter_report.json",
+      "source_family": "P090",
+      "source_paths": [
+        {
+          "path": "problem_90_close_prime_public_window_source_gate/workstreams/P090-W01-public-window-source-classifier/public_window_source_classifier_report.json",
+          "sha256": "d83a159f5030d7438808a628ee4a0134e229d77dfa01aed82b5ed75f9914da4b"
+        },
+        {
+          "path": "problem_90_close_prime_public_window_source_gate/workstreams/P090-W01-public-window-source-classifier/public_window_source_classifier.py",
+          "sha256": "df2f8697d33daed4740867ad9228de81138ba2ed0aa63004646aae368fd443c7"
+        },
+        {
+          "path": "problem_90_close_prime_public_window_source_gate/workstreams/P090-W01-public-window-source-classifier/RESULT.md",
+          "sha256": "ade59cefb249d88ce716516a298291804d7af5e528285401a79baa9c381555c4"
+        }
+      ],
+      "upstream_expected_outcome": "reject",
+      "upstream_observed_outcome": "reject",
+      "upstream_reason_code": "factor_seeded_rejected_from_supported_claims"
+    },
+    {
+      "control_labels": {
+        "endpoint_payload_retained": false,
+        "payload_present": true,
+        "provenance_present": true,
+        "public_discovery_denied": true,
+        "public_discovery_permitted": false,
+        "supplied_factor_certificate": true,
+        "unsupported_certificate_discovery": false,
+        "verification_only": true
+      },
+      "discovery_evidence_permission": false,
+      "factor_bearing_fields": [
+        "factor_derived_singleton_endpoint",
+        "policy_inputs.p",
+        "policy_inputs.q"
+      ],
+      "matrix_id": "P102::P090::control::square_root_scale_toy_half_gap::factor_seeded_singleton",
+      "p102_provenance_label": "verification_only_supplied_factor",
+      "p102_provenance_status": "rejected_provenance_row",
+      "p132_join": {
+        "p132_payload_shape": "other_or_malformed",
+        "p132_permission_label": "factor_seeded_verification_only",
+        "p132_row_id": "P102::provenance_rows::P090::control::square_root_scale_toy_half_gap::factor_seeded_singleton",
+        "public_discovery_permission": false
+      },
+      "reason_codes": [
+        "factor_seeded_window_policy_inputs",
+        "supplied_p_q_endpoints",
+        "upstream_rejected"
+      ],
+      "row_id": "control::square_root_scale_toy_half_gap::factor_seeded_singleton",
+      "source_artifact": "problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W01-factor-seeded-provenance-linter/provenance_linter_report.json",
+      "source_family": "P090",
+      "source_paths": [
+        {
+          "path": "problem_90_close_prime_public_window_source_gate/workstreams/P090-W01-public-window-source-classifier/public_window_source_classifier_report.json",
+          "sha256": "d83a159f5030d7438808a628ee4a0134e229d77dfa01aed82b5ed75f9914da4b"
+        },
+        {
+          "path": "problem_90_close_prime_public_window_source_gate/workstreams/P090-W01-public-window-source-classifier/public_window_source_classifier.py",
+          "sha256": "df2f8697d33daed4740867ad9228de81138ba2ed0aa63004646aae368fd443c7"
+        },
+        {
+          "path": "problem_90_close_prime_public_window_source_gate/workstreams/P090-W01-public-window-source-classifier/RESULT.md",
+          "sha256": "ade59cefb249d88ce716516a298291804d7af5e528285401a79baa9c381555c4"
+        }
+      ],
+      "upstream_expected_outcome": "reject",
+      "upstream_observed_outcome": "reject",
+      "upstream_reason_code": "factor_seeded_rejected_from_supported_claims"
+    },
+    {
+      "control_labels": {
+        "endpoint_payload_retained": false,
+        "payload_present": true,
+        "provenance_present": true,
+        "public_discovery_denied": true,
+        "public_discovery_permitted": false,
+        "supplied_factor_certificate": true,
+        "unsupported_certificate_discovery": false,
+        "verification_only": true
+      },
+      "discovery_evidence_permission": false,
+      "factor_bearing_fields": [
+        "factor_derived_singleton_endpoint",
+        "policy_inputs.p",
+        "policy_inputs.q"
+      ],
+      "matrix_id": "P102::P090::control::fixed_bit_window_half_gap::factor_seeded_singleton",
+      "p102_provenance_label": "verification_only_supplied_factor",
+      "p102_provenance_status": "rejected_provenance_row",
+      "p132_join": {
+        "p132_payload_shape": "other_or_malformed",
+        "p132_permission_label": "factor_seeded_verification_only",
+        "p132_row_id": "P102::provenance_rows::P090::control::fixed_bit_window_half_gap::factor_seeded_singleton",
+        "public_discovery_permission": false
+      },
+      "reason_codes": [
+        "factor_seeded_window_policy_inputs",
+        "supplied_p_q_endpoints",
+        "upstream_rejected"
+      ],
+      "row_id": "control::fixed_bit_window_half_gap::factor_seeded_singleton",
+      "source_artifact": "problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W01-factor-seeded-provenance-linter/provenance_linter_report.json",
+      "source_family": "P090",
+      "source_paths": [
+        {
+          "path": "problem_90_close_prime_public_window_source_gate/workstreams/P090-W01-public-window-source-classifier/public_window_source_classifier_report.json",
+          "sha256": "d83a159f5030d7438808a628ee4a0134e229d77dfa01aed82b5ed75f9914da4b"
+        },
+        {
+          "path": "problem_90_close_prime_public_window_source_gate/workstreams/P090-W01-public-window-source-classifier/public_window_source_classifier.py",
+          "sha256": "df2f8697d33daed4740867ad9228de81138ba2ed0aa63004646aae368fd443c7"
+        },
+        {
+          "path": "problem_90_close_prime_public_window_source_gate/workstreams/P090-W01-public-window-source-classifier/RESULT.md",
+          "sha256": "ade59cefb249d88ce716516a298291804d7af5e528285401a79baa9c381555c4"
+        }
+      ],
+      "upstream_expected_outcome": "reject",
+      "upstream_observed_outcome": "reject",
+      "upstream_reason_code": "factor_seeded_rejected_from_supported_claims"
+    },
+    {
+      "control_labels": {
+        "endpoint_payload_retained": true,
+        "payload_present": true,
+        "provenance_present": true,
+        "public_discovery_denied": true,
+        "public_discovery_permitted": false,
+        "supplied_factor_certificate": true,
+        "unsupported_certificate_discovery": false,
+        "verification_only": true
+      },
+      "discovery_evidence_permission": false,
+      "factor_bearing_fields": [
+        "shared_factor.cofactor",
+        "shared_factor.factor"
+      ],
+      "matrix_id": "P102::P091::w01_direct_product_N21",
+      "p102_provenance_label": "verification_only_supplied_factor",
+      "p102_provenance_status": "accepted_provenance_row",
+      "p132_join": {
+        "p132_payload_shape": "direct_divisor_product",
+        "p132_permission_label": "verification_only_accepted_certificate",
+        "p132_row_id": "P102::provenance_rows::P091::w01_direct_product_N21",
+        "public_discovery_permission": false
+      },
+      "reason_codes": [
+        "direct_product_witness"
+      ],
+      "row_id": "w01_direct_product_N21",
+      "source_artifact": "problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W01-factor-seeded-provenance-linter/provenance_linter_report.json",
+      "source_family": "P091",
+      "source_paths": [
+        {
+          "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/fixtures.json",
+          "sha256": "02b5960a8ed5c29829ff7362413c7615b44061d98445b7e2d290b20110ac9586"
+        },
+        {
+          "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/validation_report.json",
+          "sha256": "a6e83b3ae6ca36bfe7fbc6ec12025c2e222667648051a931c8c26483b9e59b27"
+        },
+        {
+          "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/normal_form_spec.md",
+          "sha256": "5ed90edb01b88dcf1dd28752bd92f4ef1185f44910a8b7f1b8b5945e0b80a8ae"
+        },
+        {
+          "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/RESULT.md",
+          "sha256": "6a33990f365d4e25e58cf543bc2ad4c454425444535e3e754b08e1787a3227d5"
+        }
+      ],
+      "upstream_expected_outcome": "accept",
+      "upstream_observed_outcome": "accept",
+      "upstream_reason_code": "accepted"
+    },
+    {
+      "control_labels": {
+        "endpoint_payload_retained": false,
+        "payload_present": true,
+        "provenance_present": true,
+        "public_discovery_denied": true,
+        "public_discovery_permitted": false,
+        "supplied_factor_certificate": true,
+        "unsupported_certificate_discovery": false,
+        "verification_only": true
+      },
+      "discovery_evidence_permission": false,
+      "factor_bearing_fields": [
+        "shared_factor.cofactor",
+        "shared_factor.factor"
+      ],
+      "matrix_id": "P102::P091::bad_direct_product_mismatched_product",
+      "p102_provenance_label": "verification_only_supplied_factor",
+      "p102_provenance_status": "rejected_provenance_row",
+      "p132_join": {
+        "p132_payload_shape": "direct_divisor_product",
+        "p132_permission_label": "malformed_or_rejected_certificate",
+        "p132_row_id": "P102::provenance_rows::P091::bad_direct_product_mismatched_product",
+        "public_discovery_permission": false
+      },
+      "reason_codes": [
+        "direct_product_witness",
+        "upstream_rejected"
+      ],
+      "row_id": "bad_direct_product_mismatched_product",
+      "source_artifact": "problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W01-factor-seeded-provenance-linter/provenance_linter_report.json",
+      "source_family": "P091",
+      "source_paths": [
+        {
+          "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/fixtures.json",
+          "sha256": "02b5960a8ed5c29829ff7362413c7615b44061d98445b7e2d290b20110ac9586"
+        },
+        {
+          "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/validation_report.json",
+          "sha256": "a6e83b3ae6ca36bfe7fbc6ec12025c2e222667648051a931c8c26483b9e59b27"
+        },
+        {
+          "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/normal_form_spec.md",
+          "sha256": "5ed90edb01b88dcf1dd28752bd92f4ef1185f44910a8b7f1b8b5945e0b80a8ae"
+        },
+        {
+          "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/RESULT.md",
+          "sha256": "6a33990f365d4e25e58cf543bc2ad4c454425444535e3e754b08e1787a3227d5"
+        }
+      ],
+      "upstream_expected_outcome": "reject",
+      "upstream_observed_outcome": "reject",
+      "upstream_reason_code": "shared_product_mismatch"
+    },
+    {
+      "control_labels": {
+        "endpoint_payload_retained": false,
+        "payload_present": true,
+        "provenance_present": true,
+        "public_discovery_denied": true,
+        "public_discovery_permitted": false,
+        "supplied_factor_certificate": true,
+        "unsupported_certificate_discovery": false,
+        "verification_only": true
+      },
+      "discovery_evidence_permission": false,
+      "factor_bearing_fields": [
+        "shared_factor.cofactor",
+        "shared_factor.factor",
+        "source_preconditions.p",
+        "source_preconditions.q"
+      ],
+      "matrix_id": "P102::P091::valid_phi_33",
+      "p102_provenance_label": "explicit_side_information_certificate",
+      "p102_provenance_status": "accepted_provenance_row",
+      "p132_join": {
+        "p132_payload_shape": "other_or_malformed",
+        "p132_permission_label": "explicit_side_information_endpoint",
+        "p132_row_id": "P102::provenance_rows::P091::valid_phi_33",
+        "public_discovery_permission": false
+      },
+      "reason_codes": [
+        "exact_d_phi_endpoint",
+        "supplied_factor_cofactor_fields",
+        "supplied_p_q_endpoints"
+      ],
+      "row_id": "valid_phi_33",
+      "source_artifact": "problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W01-factor-seeded-provenance-linter/provenance_linter_report.json",
+      "source_family": "P091",
+      "source_paths": [
+        {
+          "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/fixtures.json",
+          "sha256": "02b5960a8ed5c29829ff7362413c7615b44061d98445b7e2d290b20110ac9586"
+        },
+        {
+          "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/validation_report.json",
+          "sha256": "a6e83b3ae6ca36bfe7fbc6ec12025c2e222667648051a931c8c26483b9e59b27"
+        },
+        {
+          "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/normal_form_spec.md",
+          "sha256": "5ed90edb01b88dcf1dd28752bd92f4ef1185f44910a8b7f1b8b5945e0b80a8ae"
+        },
+        {
+          "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/RESULT.md",
+          "sha256": "6a33990f365d4e25e58cf543bc2ad4c454425444535e3e754b08e1787a3227d5"
+        }
+      ],
+      "upstream_expected_outcome": "accept",
+      "upstream_observed_outcome": "accept",
+      "upstream_reason_code": "accepted"
+    },
+    {
+      "control_labels": {
+        "endpoint_payload_retained": false,
+        "payload_present": true,
+        "provenance_present": true,
+        "public_discovery_denied": true,
+        "public_discovery_permitted": false,
+        "supplied_factor_certificate": true,
+        "unsupported_certificate_discovery": false,
+        "verification_only": true
+      },
+      "discovery_evidence_permission": false,
+      "factor_bearing_fields": [
+        "shared_factor.cofactor",
+        "shared_factor.factor",
+        "source_preconditions.p",
+        "source_preconditions.q"
+      ],
+      "matrix_id": "P102::P091::invalid_factor_side_condition_33",
+      "p102_provenance_label": "explicit_side_information_certificate",
+      "p102_provenance_status": "rejected_provenance_row",
+      "p132_join": {
+        "p132_payload_shape": "other_or_malformed",
+        "p132_permission_label": "malformed_or_rejected_certificate",
+        "p132_row_id": "P102::provenance_rows::P091::invalid_factor_side_condition_33",
+        "public_discovery_permission": false
+      },
+      "reason_codes": [
+        "exact_d_phi_endpoint",
+        "supplied_factor_cofactor_fields",
+        "supplied_p_q_endpoints",
+        "upstream_rejected"
+      ],
+      "row_id": "invalid_factor_side_condition_33",
+      "source_artifact": "problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W01-factor-seeded-provenance-linter/provenance_linter_report.json",
+      "source_family": "P091",
+      "source_paths": [
+        {
+          "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/fixtures.json",
+          "sha256": "02b5960a8ed5c29829ff7362413c7615b44061d98445b7e2d290b20110ac9586"
+        },
+        {
+          "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/validation_report.json",
+          "sha256": "a6e83b3ae6ca36bfe7fbc6ec12025c2e222667648051a931c8c26483b9e59b27"
+        },
+        {
+          "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/normal_form_spec.md",
+          "sha256": "5ed90edb01b88dcf1dd28752bd92f4ef1185f44910a8b7f1b8b5945e0b80a8ae"
+        },
+        {
+          "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/RESULT.md",
+          "sha256": "6a33990f365d4e25e58cf543bc2ad4c454425444535e3e754b08e1787a3227d5"
+        }
+      ],
+      "upstream_expected_outcome": "reject",
+      "upstream_observed_outcome": "reject",
+      "upstream_reason_code": "source_precondition_mismatch"
+    },
+    {
+      "control_labels": {
+        "endpoint_payload_retained": true,
+        "payload_present": true,
+        "provenance_present": true,
+        "public_discovery_denied": true,
+        "public_discovery_permitted": false,
+        "supplied_factor_certificate": true,
+        "unsupported_certificate_discovery": false,
+        "verification_only": true
+      },
+      "discovery_evidence_permission": false,
+      "factor_bearing_fields": [
+        "shared_factor.cofactor",
+        "shared_factor.factor",
+        "source_preconditions.gcd_value"
+      ],
+      "matrix_id": "P102::P091::toyThreeRows_N15",
+      "p102_provenance_label": "independent_relation_endpoint",
+      "p102_provenance_status": "accepted_provenance_row",
+      "p132_join": {
+        "p132_payload_shape": "square_congruence_endpoint",
+        "p132_permission_label": "explicit_side_information_endpoint",
+        "p132_row_id": "P102::provenance_rows::P091::toyThreeRows_N15",
+        "public_discovery_permission": false
+      },
+      "reason_codes": [
+        "square_congruence_gcd_endpoint",
+        "supplied_factor_cofactor_fields"
+      ],
+      "row_id": "toyThreeRows_N15",
+      "source_artifact": "problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W01-factor-seeded-provenance-linter/provenance_linter_report.json",
+      "source_family": "P091",
+      "source_paths": [
+        {
+          "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/fixtures.json",
+          "sha256": "02b5960a8ed5c29829ff7362413c7615b44061d98445b7e2d290b20110ac9586"
+        },
+        {
+          "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/validation_report.json",
+          "sha256": "a6e83b3ae6ca36bfe7fbc6ec12025c2e222667648051a931c8c26483b9e59b27"
+        },
+        {
+          "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/normal_form_spec.md",
+          "sha256": "5ed90edb01b88dcf1dd28752bd92f4ef1185f44910a8b7f1b8b5945e0b80a8ae"
+        },
+        {
+          "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/RESULT.md",
+          "sha256": "6a33990f365d4e25e58cf543bc2ad4c454425444535e3e754b08e1787a3227d5"
+        }
+      ],
+      "upstream_expected_outcome": "accept",
+      "upstream_observed_outcome": "accept",
+      "upstream_reason_code": "accepted"
+    },
+    {
+      "control_labels": {
+        "endpoint_payload_retained": false,
+        "payload_present": true,
+        "provenance_present": true,
+        "public_discovery_denied": true,
+        "public_discovery_permitted": false,
+        "supplied_factor_certificate": true,
+        "unsupported_certificate_discovery": false,
+        "verification_only": true
+      },
+      "discovery_evidence_permission": false,
+      "factor_bearing_fields": [
+        "shared_factor.cofactor",
+        "shared_factor.factor",
+        "source_preconditions.gcd_value"
+      ],
+      "matrix_id": "P102::P091::p091_derived_p061_bad_dependency_square_N15",
+      "p102_provenance_label": "independent_relation_endpoint",
+      "p102_provenance_status": "rejected_provenance_row",
+      "p132_join": {
+        "p132_payload_shape": "square_congruence_endpoint",
+        "p132_permission_label": "malformed_or_rejected_certificate",
+        "p132_row_id": "P102::provenance_rows::P091::p091_derived_p061_bad_dependency_square_N15",
+        "public_discovery_permission": false
+      },
+      "reason_codes": [
+        "square_congruence_gcd_endpoint",
+        "supplied_factor_cofactor_fields",
+        "upstream_rejected"
+      ],
+      "row_id": "p091_derived_p061_bad_dependency_square_N15",
+      "source_artifact": "problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W01-factor-seeded-provenance-linter/provenance_linter_report.json",
+      "source_family": "P091",
+      "source_paths": [
+        {
+          "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/fixtures.json",
+          "sha256": "02b5960a8ed5c29829ff7362413c7615b44061d98445b7e2d290b20110ac9586"
+        },
+        {
+          "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/validation_report.json",
+          "sha256": "a6e83b3ae6ca36bfe7fbc6ec12025c2e222667648051a931c8c26483b9e59b27"
+        },
+        {
+          "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/normal_form_spec.md",
+          "sha256": "5ed90edb01b88dcf1dd28752bd92f4ef1185f44910a8b7f1b8b5945e0b80a8ae"
+        },
+        {
+          "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/RESULT.md",
+          "sha256": "6a33990f365d4e25e58cf543bc2ad4c454425444535e3e754b08e1787a3227d5"
+        }
+      ],
+      "upstream_expected_outcome": "reject",
+      "upstream_observed_outcome": "reject",
+      "upstream_reason_code": "source_precondition_mismatch"
+    },
+    {
+      "control_labels": {
+        "endpoint_payload_retained": true,
+        "payload_present": true,
+        "provenance_present": true,
+        "public_discovery_denied": true,
+        "public_discovery_permitted": false,
+        "supplied_factor_certificate": true,
+        "unsupported_certificate_discovery": false,
+        "verification_only": true
+      },
+      "discovery_evidence_permission": false,
+      "factor_bearing_fields": [
+        "shared_factor.cofactor",
+        "shared_factor.factor",
+        "source_preconditions.minus_gcd",
+        "source_preconditions.plus_gcd"
+      ],
+      "matrix_id": "P102::P091::32-0",
+      "p102_provenance_label": "independent_relation_endpoint",
+      "p102_provenance_status": "accepted_provenance_row",
+      "p132_join": {
+        "p132_payload_shape": "square_congruence_endpoint",
+        "p132_permission_label": "explicit_side_information_endpoint",
+        "p132_row_id": "P102::provenance_rows::P091::32-0",
+        "public_discovery_permission": false
+      },
+      "reason_codes": [
+        "square_congruence_gcd_endpoint",
+        "supplied_factor_cofactor_fields"
+      ],
+      "row_id": "32-0",
+      "source_artifact": "problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W01-factor-seeded-provenance-linter/provenance_linter_report.json",
+      "source_family": "P091",
+      "source_paths": [
+        {
+          "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/fixtures.json",
+          "sha256": "02b5960a8ed5c29829ff7362413c7615b44061d98445b7e2d290b20110ac9586"
+        },
+        {
+          "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/validation_report.json",
+          "sha256": "a6e83b3ae6ca36bfe7fbc6ec12025c2e222667648051a931c8c26483b9e59b27"
+        },
+        {
+          "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/normal_form_spec.md",
+          "sha256": "5ed90edb01b88dcf1dd28752bd92f4ef1185f44910a8b7f1b8b5945e0b80a8ae"
+        },
+        {
+          "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/RESULT.md",
+          "sha256": "6a33990f365d4e25e58cf543bc2ad4c454425444535e3e754b08e1787a3227d5"
+        }
+      ],
+      "upstream_expected_outcome": "accept",
+      "upstream_observed_outcome": "accept",
+      "upstream_reason_code": "accepted"
+    },
+    {
+      "control_labels": {
+        "endpoint_payload_retained": false,
+        "payload_present": true,
+        "provenance_present": true,
+        "public_discovery_denied": true,
+        "public_discovery_permitted": false,
+        "supplied_factor_certificate": true,
+        "unsupported_certificate_discovery": false,
+        "verification_only": true
+      },
+      "discovery_evidence_permission": false,
+      "factor_bearing_fields": [
+        "shared_factor.cofactor",
+        "shared_factor.factor",
+        "source_preconditions.minus_gcd",
+        "source_preconditions.plus_gcd"
+      ],
+      "matrix_id": "P102::P091::32:0:uniform_residue_blake2b",
+      "p102_provenance_label": "independent_relation_endpoint",
+      "p102_provenance_status": "rejected_provenance_row",
+      "p132_join": {
+        "p132_payload_shape": "square_congruence_endpoint",
+        "p132_permission_label": "malformed_or_rejected_certificate",
+        "p132_row_id": "P102::provenance_rows::P091::32:0:uniform_residue_blake2b",
+        "public_discovery_permission": false
+      },
+      "reason_codes": [
+        "square_congruence_gcd_endpoint",
+        "supplied_factor_cofactor_fields",
+        "upstream_rejected"
+      ],
+      "row_id": "32:0:uniform_residue_blake2b",
+      "source_artifact": "problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W01-factor-seeded-provenance-linter/provenance_linter_report.json",
+      "source_family": "P091",
+      "source_paths": [
+        {
+          "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/fixtures.json",
+          "sha256": "02b5960a8ed5c29829ff7362413c7615b44061d98445b7e2d290b20110ac9586"
+        },
+        {
+          "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/validation_report.json",
+          "sha256": "a6e83b3ae6ca36bfe7fbc6ec12025c2e222667648051a931c8c26483b9e59b27"
+        },
+        {
+          "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/normal_form_spec.md",
+          "sha256": "5ed90edb01b88dcf1dd28752bd92f4ef1185f44910a8b7f1b8b5945e0b80a8ae"
+        },
+        {
+          "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/RESULT.md",
+          "sha256": "6a33990f365d4e25e58cf543bc2ad4c454425444535e3e754b08e1787a3227d5"
+        }
+      ],
+      "upstream_expected_outcome": "reject",
+      "upstream_observed_outcome": "reject",
+      "upstream_reason_code": "strict_bound_evidence_false"
+    },
+    {
+      "control_labels": {
+        "endpoint_payload_retained": true,
+        "payload_present": true,
+        "provenance_present": true,
+        "public_discovery_denied": true,
+        "public_discovery_permitted": false,
+        "supplied_factor_certificate": true,
+        "unsupported_certificate_discovery": false,
+        "verification_only": true
+      },
+      "discovery_evidence_permission": false,
+      "factor_bearing_fields": [
+        "shared_factor.cofactor",
+        "shared_factor.factor",
+        "source_preconditions.minus_gcd",
+        "source_preconditions.plus_gcd"
+      ],
+      "matrix_id": "P102::P091::w04_compact_repair_32-0_factor_recovery_sample_0",
+      "p102_provenance_label": "independent_relation_endpoint",
+      "p102_provenance_status": "accepted_provenance_row",
+      "p132_join": {
+        "p132_payload_shape": "square_congruence_endpoint",
+        "p132_permission_label": "explicit_side_information_endpoint",
+        "p132_row_id": "P102::provenance_rows::P091::w04_compact_repair_32-0_factor_recovery_sample_0",
+        "public_discovery_permission": false
+      },
+      "reason_codes": [
+        "square_congruence_gcd_endpoint",
+        "supplied_factor_cofactor_fields"
+      ],
+      "row_id": "w04_compact_repair_32-0_factor_recovery_sample_0",
+      "source_artifact": "problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W01-factor-seeded-provenance-linter/provenance_linter_report.json",
+      "source_family": "P091",
+      "source_paths": [
+        {
+          "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/fixtures.json",
+          "sha256": "02b5960a8ed5c29829ff7362413c7615b44061d98445b7e2d290b20110ac9586"
+        },
+        {
+          "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/validation_report.json",
+          "sha256": "a6e83b3ae6ca36bfe7fbc6ec12025c2e222667648051a931c8c26483b9e59b27"
+        },
+        {
+          "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/normal_form_spec.md",
+          "sha256": "5ed90edb01b88dcf1dd28752bd92f4ef1185f44910a8b7f1b8b5945e0b80a8ae"
+        },
+        {
+          "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/RESULT.md",
+          "sha256": "6a33990f365d4e25e58cf543bc2ad4c454425444535e3e754b08e1787a3227d5"
+        }
+      ],
+      "upstream_expected_outcome": "accept",
+      "upstream_observed_outcome": "accept",
+      "upstream_reason_code": "accepted"
+    },
+    {
+      "control_labels": {
+        "endpoint_payload_retained": false,
+        "payload_present": true,
+        "provenance_present": true,
+        "public_discovery_denied": true,
+        "public_discovery_permitted": false,
+        "supplied_factor_certificate": true,
+        "unsupported_certificate_discovery": false,
+        "verification_only": true
+      },
+      "discovery_evidence_permission": false,
+      "factor_bearing_fields": [
+        "shared_factor.cofactor",
+        "shared_factor.factor"
+      ],
+      "matrix_id": "P102::P091::w03_original_malformed_32-0_factor_recovery_sample_0",
+      "p102_provenance_label": "verification_only_supplied_factor",
+      "p102_provenance_status": "rejected_provenance_row",
+      "p132_join": {
+        "p132_payload_shape": "other_or_malformed",
+        "p132_permission_label": "malformed_or_rejected_certificate",
+        "p132_row_id": "P102::provenance_rows::P091::w03_original_malformed_32-0_factor_recovery_sample_0",
+        "public_discovery_permission": false
+      },
+      "reason_codes": [
+        "supplied_factor_cofactor_fields",
+        "upstream_rejected"
+      ],
+      "row_id": "w03_original_malformed_32-0_factor_recovery_sample_0",
+      "source_artifact": "problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W01-factor-seeded-provenance-linter/provenance_linter_report.json",
+      "source_family": "P091",
+      "source_paths": [
+        {
+          "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/fixtures.json",
+          "sha256": "02b5960a8ed5c29829ff7362413c7615b44061d98445b7e2d290b20110ac9586"
+        },
+        {
+          "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/validation_report.json",
+          "sha256": "a6e83b3ae6ca36bfe7fbc6ec12025c2e222667648051a931c8c26483b9e59b27"
+        },
+        {
+          "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/normal_form_spec.md",
+          "sha256": "5ed90edb01b88dcf1dd28752bd92f4ef1185f44910a8b7f1b8b5945e0b80a8ae"
+        },
+        {
+          "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/RESULT.md",
+          "sha256": "6a33990f365d4e25e58cf543bc2ad4c454425444535e3e754b08e1787a3227d5"
+        }
+      ],
+      "upstream_expected_outcome": "reject",
+      "upstream_observed_outcome": "reject",
+      "upstream_reason_code": "source_precondition_mismatch"
+    },
+    {
+      "control_labels": {
+        "endpoint_payload_retained": true,
+        "payload_present": true,
+        "provenance_present": true,
+        "public_discovery_denied": true,
+        "public_discovery_permitted": false,
+        "supplied_factor_certificate": true,
+        "unsupported_certificate_discovery": false,
+        "verification_only": true
+      },
+      "discovery_evidence_permission": false,
+      "factor_bearing_fields": [
+        "certificate.d",
+        "certificate.gcd_equality.value"
+      ],
+      "matrix_id": "P102::P011::w01_square_minus_N15",
+      "p102_provenance_label": "independent_relation_endpoint",
+      "p102_provenance_status": "accepted_provenance_row",
+      "p132_join": {
+        "p132_payload_shape": "square_congruence_endpoint",
+        "p132_permission_label": "explicit_side_information_endpoint",
+        "p132_row_id": "P102::provenance_rows::P011::w01_square_minus_N15",
+        "public_discovery_permission": false
+      },
+      "reason_codes": [
+        "square_congruence_gcd_endpoint"
+      ],
+      "row_id": "w01_square_minus_N15",
+      "source_artifact": "problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W01-factor-seeded-provenance-linter/provenance_linter_report.json",
+      "source_family": "P011",
+      "source_paths": [
+        {
+          "path": "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/valid_certificates.json",
+          "sha256": "02a66682f2f2d8d9c89726f070557a6bdcdb4b6673252dc857c68bd8181c317d"
+        },
+        {
+          "path": "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/RESULT.md",
+          "sha256": "973b93a9aedc98b9c82e59209a9d9a523b69ba20626a1414938600e65bb0dde9"
+        }
+      ],
+      "upstream_expected_outcome": "accept",
+      "upstream_observed_outcome": "accept",
+      "upstream_reason_code": "accepted"
+    },
+    {
+      "control_labels": {
+        "endpoint_payload_retained": true,
+        "payload_present": true,
+        "provenance_present": true,
+        "public_discovery_denied": true,
+        "public_discovery_permitted": false,
+        "supplied_factor_certificate": true,
+        "unsupported_certificate_discovery": false,
+        "verification_only": true
+      },
+      "discovery_evidence_permission": false,
+      "factor_bearing_fields": [
+        "certificate.d",
+        "certificate.gcd_equality.value"
+      ],
+      "matrix_id": "P102::P011::square_plus_N15",
+      "p102_provenance_label": "independent_relation_endpoint",
+      "p102_provenance_status": "accepted_provenance_row",
+      "p132_join": {
+        "p132_payload_shape": "square_congruence_endpoint",
+        "p132_permission_label": "explicit_side_information_endpoint",
+        "p132_row_id": "P102::provenance_rows::P011::square_plus_N15",
+        "public_discovery_permission": false
+      },
+      "reason_codes": [
+        "square_congruence_gcd_endpoint"
+      ],
+      "row_id": "square_plus_N15",
+      "source_artifact": "problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W01-factor-seeded-provenance-linter/provenance_linter_report.json",
+      "source_family": "P011",
+      "source_paths": [
+        {
+          "path": "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/valid_certificates.json",
+          "sha256": "02a66682f2f2d8d9c89726f070557a6bdcdb4b6673252dc857c68bd8181c317d"
+        },
+        {
+          "path": "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/RESULT.md",
+          "sha256": "973b93a9aedc98b9c82e59209a9d9a523b69ba20626a1414938600e65bb0dde9"
+        }
+      ],
+      "upstream_expected_outcome": "accept",
+      "upstream_observed_outcome": "accept",
+      "upstream_reason_code": "accepted"
+    },
+    {
+      "control_labels": {
+        "endpoint_payload_retained": true,
+        "payload_present": true,
+        "provenance_present": true,
+        "public_discovery_denied": true,
+        "public_discovery_permitted": false,
+        "supplied_factor_certificate": true,
+        "unsupported_certificate_discovery": false,
+        "verification_only": true
+      },
+      "discovery_evidence_permission": false,
+      "factor_bearing_fields": [
+        "certificate.d"
+      ],
+      "matrix_id": "P102::P011::w01_direct_product_N21",
+      "p102_provenance_label": "verification_only_supplied_factor",
+      "p102_provenance_status": "accepted_provenance_row",
+      "p132_join": {
+        "p132_payload_shape": "direct_divisor_product",
+        "p132_permission_label": "verification_only_accepted_certificate",
+        "p132_row_id": "P102::provenance_rows::P011::w01_direct_product_N21",
+        "public_discovery_permission": false
+      },
+      "reason_codes": [
+        "direct_product_witness"
+      ],
+      "row_id": "w01_direct_product_N21",
+      "source_artifact": "problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W01-factor-seeded-provenance-linter/provenance_linter_report.json",
+      "source_family": "P011",
+      "source_paths": [
+        {
+          "path": "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/valid_certificates.json",
+          "sha256": "02a66682f2f2d8d9c89726f070557a6bdcdb4b6673252dc857c68bd8181c317d"
+        },
+        {
+          "path": "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/RESULT.md",
+          "sha256": "973b93a9aedc98b9c82e59209a9d9a523b69ba20626a1414938600e65bb0dde9"
+        }
+      ],
+      "upstream_expected_outcome": "accept",
+      "upstream_observed_outcome": "accept",
+      "upstream_reason_code": "accepted"
+    },
+    {
+      "control_labels": {
+        "endpoint_payload_retained": false,
+        "payload_present": true,
+        "provenance_present": true,
+        "public_discovery_denied": true,
+        "public_discovery_permitted": false,
+        "supplied_factor_certificate": true,
+        "unsupported_certificate_discovery": false,
+        "verification_only": true
+      },
+      "discovery_evidence_permission": false,
+      "factor_bearing_fields": [
+        "certificate.d"
+      ],
+      "matrix_id": "P102::P011::bad_direct_product_mismatched_product",
+      "p102_provenance_label": "verification_only_supplied_factor",
+      "p102_provenance_status": "rejected_provenance_row",
+      "p132_join": {
+        "p132_payload_shape": "direct_divisor_product",
+        "p132_permission_label": "malformed_or_rejected_certificate",
+        "p132_row_id": "P102::provenance_rows::P011::bad_direct_product_mismatched_product",
+        "public_discovery_permission": false
+      },
+      "reason_codes": [
+        "direct_product_witness",
+        "upstream_rejected"
+      ],
+      "row_id": "bad_direct_product_mismatched_product",
+      "source_artifact": "problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W01-factor-seeded-provenance-linter/provenance_linter_report.json",
+      "source_family": "P011",
+      "source_paths": [
+        {
+          "path": "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/invalid_certificates.json",
+          "sha256": "c1337ebb88fcec969414968557c081860c6acf77b591932a9703bb23dba35e0a"
+        },
+        {
+          "path": "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/RESULT.md",
+          "sha256": "973b93a9aedc98b9c82e59209a9d9a523b69ba20626a1414938600e65bb0dde9"
+        }
+      ],
+      "upstream_expected_outcome": "reject",
+      "upstream_observed_outcome": "reject",
+      "upstream_reason_code": "product_equality.d_times_e"
+    },
+    {
+      "control_labels": {
+        "endpoint_payload_retained": false,
+        "payload_present": true,
+        "provenance_present": true,
+        "public_discovery_denied": true,
+        "public_discovery_permitted": false,
+        "supplied_factor_certificate": true,
+        "unsupported_certificate_discovery": false,
+        "verification_only": true
+      },
+      "discovery_evidence_permission": false,
+      "factor_bearing_fields": [
+        "p",
+        "q"
+      ],
+      "matrix_id": "P102::P030::valid_phi_33",
+      "p102_provenance_label": "explicit_side_information_certificate",
+      "p102_provenance_status": "accepted_provenance_row",
+      "p132_join": {
+        "p132_payload_shape": "other_or_malformed",
+        "p132_permission_label": "explicit_side_information_endpoint",
+        "p132_row_id": "P102::provenance_rows::P030::valid_phi_33",
+        "public_discovery_permission": false
+      },
+      "reason_codes": [
+        "exact_d_phi_endpoint",
+        "supplied_p_q_endpoints"
+      ],
+      "row_id": "valid_phi_33",
+      "source_artifact": "problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W01-factor-seeded-provenance-linter/provenance_linter_report.json",
+      "source_family": "P030",
+      "source_paths": [
+        {
+          "path": "problem_30_totient_carmichael_leak_certificate_boundary/workstreams/P030-W01-phi-lambda-bridge-certificate/fixtures.json",
+          "sha256": "24a842480f71046a53e7a013955bc998108331a7325e13bacd22be2b8723bbd1"
+        },
+        {
+          "path": "problem_30_totient_carmichael_leak_certificate_boundary/workstreams/P030-W01-phi-lambda-bridge-certificate/results.json",
+          "sha256": "304bc8e5e39d611eba88daadc4ef09f41768b0be9688442433432b9d8b20b5a3"
+        },
+        {
+          "path": "problem_30_totient_carmichael_leak_certificate_boundary/workstreams/P030-W01-phi-lambda-bridge-certificate/RESULT.md",
+          "sha256": "ea672d4c23943c08c6eba853a6d0cd3b94d5c590f282add370f5999b0f8aff5b"
+        }
+      ],
+      "upstream_expected_outcome": "accept",
+      "upstream_observed_outcome": "accept",
+      "upstream_reason_code": "accepted"
+    },
+    {
+      "control_labels": {
+        "endpoint_payload_retained": false,
+        "payload_present": true,
+        "provenance_present": true,
+        "public_discovery_denied": true,
+        "public_discovery_permitted": false,
+        "supplied_factor_certificate": true,
+        "unsupported_certificate_discovery": false,
+        "verification_only": true
+      },
+      "discovery_evidence_permission": false,
+      "factor_bearing_fields": [
+        "cofactor",
+        "p",
+        "q"
+      ],
+      "matrix_id": "P102::P030::valid_lambda_cofactor_65",
+      "p102_provenance_label": "explicit_side_information_certificate",
+      "p102_provenance_status": "accepted_provenance_row",
+      "p132_join": {
+        "p132_payload_shape": "other_or_malformed",
+        "p132_permission_label": "explicit_side_information_endpoint",
+        "p132_row_id": "P102::provenance_rows::P030::valid_lambda_cofactor_65",
+        "public_discovery_permission": false
+      },
+      "reason_codes": [
+        "exact_d_lambda_cofactor_endpoint",
+        "supplied_p_q_endpoints"
+      ],
+      "row_id": "valid_lambda_cofactor_65",
+      "source_artifact": "problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W01-factor-seeded-provenance-linter/provenance_linter_report.json",
+      "source_family": "P030",
+      "source_paths": [
+        {
+          "path": "problem_30_totient_carmichael_leak_certificate_boundary/workstreams/P030-W01-phi-lambda-bridge-certificate/fixtures.json",
+          "sha256": "24a842480f71046a53e7a013955bc998108331a7325e13bacd22be2b8723bbd1"
+        },
+        {
+          "path": "problem_30_totient_carmichael_leak_certificate_boundary/workstreams/P030-W01-phi-lambda-bridge-certificate/results.json",
+          "sha256": "304bc8e5e39d611eba88daadc4ef09f41768b0be9688442433432b9d8b20b5a3"
+        },
+        {
+          "path": "problem_30_totient_carmichael_leak_certificate_boundary/workstreams/P030-W01-phi-lambda-bridge-certificate/RESULT.md",
+          "sha256": "ea672d4c23943c08c6eba853a6d0cd3b94d5c590f282add370f5999b0f8aff5b"
+        }
+      ],
+      "upstream_expected_outcome": "accept",
+      "upstream_observed_outcome": "accept",
+      "upstream_reason_code": "accepted"
+    },
+    {
+      "control_labels": {
+        "endpoint_payload_retained": false,
+        "payload_present": true,
+        "provenance_present": true,
+        "public_discovery_denied": true,
+        "public_discovery_permitted": false,
+        "supplied_factor_certificate": true,
+        "unsupported_certificate_discovery": false,
+        "verification_only": true
+      },
+      "discovery_evidence_permission": false,
+      "factor_bearing_fields": [
+        "p",
+        "q"
+      ],
+      "matrix_id": "P102::P030::invalid_non_square_discriminant_35",
+      "p102_provenance_label": "explicit_side_information_certificate",
+      "p102_provenance_status": "rejected_provenance_row",
+      "p132_join": {
+        "p132_payload_shape": "other_or_malformed",
+        "p132_permission_label": "malformed_or_rejected_certificate",
+        "p132_row_id": "P102::provenance_rows::P030::invalid_non_square_discriminant_35",
+        "public_discovery_permission": false
+      },
+      "reason_codes": [
+        "exact_d_phi_endpoint",
+        "supplied_p_q_endpoints",
+        "upstream_rejected"
+      ],
+      "row_id": "invalid_non_square_discriminant_35",
+      "source_artifact": "problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W01-factor-seeded-provenance-linter/provenance_linter_report.json",
+      "source_family": "P030",
+      "source_paths": [
+        {
+          "path": "problem_30_totient_carmichael_leak_certificate_boundary/workstreams/P030-W01-phi-lambda-bridge-certificate/fixtures.json",
+          "sha256": "24a842480f71046a53e7a013955bc998108331a7325e13bacd22be2b8723bbd1"
+        },
+        {
+          "path": "problem_30_totient_carmichael_leak_certificate_boundary/workstreams/P030-W01-phi-lambda-bridge-certificate/results.json",
+          "sha256": "304bc8e5e39d611eba88daadc4ef09f41768b0be9688442433432b9d8b20b5a3"
+        },
+        {
+          "path": "problem_30_totient_carmichael_leak_certificate_boundary/workstreams/P030-W01-phi-lambda-bridge-certificate/RESULT.md",
+          "sha256": "ea672d4c23943c08c6eba853a6d0cd3b94d5c590f282add370f5999b0f8aff5b"
+        }
+      ],
+      "upstream_expected_outcome": "reject",
+      "upstream_observed_outcome": "reject",
+      "upstream_reason_code": "discriminant_not_square"
+    },
+    {
+      "control_labels": {
+        "endpoint_payload_retained": false,
+        "payload_present": true,
+        "provenance_present": true,
+        "public_discovery_denied": true,
+        "public_discovery_permitted": false,
+        "supplied_factor_certificate": true,
+        "unsupported_certificate_discovery": false,
+        "verification_only": true
+      },
+      "discovery_evidence_permission": false,
+      "factor_bearing_fields": [
+        "p",
+        "q"
+      ],
+      "matrix_id": "P102::P030::invalid_factor_side_condition_33",
+      "p102_provenance_label": "explicit_side_information_certificate",
+      "p102_provenance_status": "rejected_provenance_row",
+      "p132_join": {
+        "p132_payload_shape": "other_or_malformed",
+        "p132_permission_label": "malformed_or_rejected_certificate",
+        "p132_row_id": "P102::provenance_rows::P030::invalid_factor_side_condition_33",
+        "public_discovery_permission": false
+      },
+      "reason_codes": [
+        "exact_d_phi_endpoint",
+        "supplied_p_q_endpoints",
+        "upstream_rejected"
+      ],
+      "row_id": "invalid_factor_side_condition_33",
+      "source_artifact": "problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W01-factor-seeded-provenance-linter/provenance_linter_report.json",
+      "source_family": "P030",
+      "source_paths": [
+        {
+          "path": "problem_30_totient_carmichael_leak_certificate_boundary/workstreams/P030-W01-phi-lambda-bridge-certificate/fixtures.json",
+          "sha256": "24a842480f71046a53e7a013955bc998108331a7325e13bacd22be2b8723bbd1"
+        },
+        {
+          "path": "problem_30_totient_carmichael_leak_certificate_boundary/workstreams/P030-W01-phi-lambda-bridge-certificate/results.json",
+          "sha256": "304bc8e5e39d611eba88daadc4ef09f41768b0be9688442433432b9d8b20b5a3"
+        },
+        {
+          "path": "problem_30_totient_carmichael_leak_certificate_boundary/workstreams/P030-W01-phi-lambda-bridge-certificate/RESULT.md",
+          "sha256": "ea672d4c23943c08c6eba853a6d0cd3b94d5c590f282add370f5999b0f8aff5b"
+        }
+      ],
+      "upstream_expected_outcome": "reject",
+      "upstream_observed_outcome": "reject",
+      "upstream_reason_code": "factor_side_condition_mismatch"
+    }
+  ],
+  "p132_aggregate_counts": {
+    "permission_label_counts": {
+      "explicit_side_information_endpoint": 92,
+      "factor_seeded_verification_only": 5,
+      "malformed_or_rejected_certificate": 80,
+      "retained_public_discovery_endpoint": 2,
+      "transfer_only": 10,
+      "verification_only_accepted_certificate": 24
+    },
+    "public_discovery_permission_counts": {
+      "false": 211,
+      "true": 2
+    },
+    "row_count": 213,
+    "section_rows": [
+      {
+        "control_label_counts": {
+          "endpoint_payload_retained": 3,
+          "payload_present": 4,
+          "provenance_present": 4,
+          "public_discovery_denied": 4,
+          "public_discovery_permitted": 0,
+          "supplied_factor_certificate": 4,
+          "unsupported_certificate_discovery": 0,
+          "verification_only": 4
+        },
+        "row_count": 4,
+        "section": "p011_fixture_rows",
+        "source": "P132"
+      },
+      {
+        "control_label_counts": {
+          "endpoint_payload_retained": 4,
+          "payload_present": 8,
+          "provenance_present": 10,
+          "public_discovery_denied": 10,
+          "public_discovery_permitted": 0,
+          "supplied_factor_certificate": 10,
+          "unsupported_certificate_discovery": 0,
+          "verification_only": 10
+        },
+        "row_count": 10,
+        "section": "p091_payload_normal_form_rows",
+        "source": "P132"
+      },
+      {
+        "control_label_counts": {
+          "endpoint_payload_retained": 7,
+          "payload_present": 11,
+          "provenance_present": 23,
+          "public_discovery_denied": 23,
+          "public_discovery_permitted": 0,
+          "supplied_factor_certificate": 23,
+          "unsupported_certificate_discovery": 0,
+          "verification_only": 15
+        },
+        "row_count": 23,
+        "section": "p102_provenance_rows",
+        "source": "P132"
+      },
+      {
+        "control_label_counts": {
+          "endpoint_payload_retained": 77,
+          "payload_present": 150,
+          "provenance_present": 176,
+          "public_discovery_denied": 174,
+          "public_discovery_permitted": 2,
+          "supplied_factor_certificate": 174,
+          "unsupported_certificate_discovery": 0,
+          "verification_only": 80
+        },
+        "row_count": 176,
+        "section": "p115_source_family_rows",
+        "source": "P132"
+      }
+    ]
+  },
+  "p132_retained_sections": {
+    "p091_payload_normal_form_rows": [
+      {
+        "control_labels": {
+          "endpoint_payload_retained": true,
+          "payload_present": true,
+          "provenance_present": true,
+          "public_discovery_denied": true,
+          "public_discovery_permitted": false,
+          "supplied_factor_certificate": true,
+          "unsupported_certificate_discovery": false,
+          "verification_only": true
+        },
+        "p132_payload_shape": "direct_divisor_product",
+        "p132_permission_label": "verification_only_accepted_certificate",
+        "p132_row_id": "P091::validation_rows::w01_direct_product_N21",
+        "public_discovery_permission": false,
+        "source_family": "P011",
+        "source_row_id": "w01_direct_product_N21",
+        "source_table": "validation_rows",
+        "upstream_expected_outcome": "accept",
+        "upstream_observed_outcome": "accept",
+        "upstream_reason_code": "accepted"
+      },
+      {
+        "control_labels": {
+          "endpoint_payload_retained": false,
+          "payload_present": true,
+          "provenance_present": true,
+          "public_discovery_denied": true,
+          "public_discovery_permitted": false,
+          "supplied_factor_certificate": true,
+          "unsupported_certificate_discovery": false,
+          "verification_only": true
+        },
+        "p132_payload_shape": "direct_divisor_product",
+        "p132_permission_label": "malformed_or_rejected_certificate",
+        "p132_row_id": "P091::validation_rows::bad_direct_product_mismatched_product",
+        "public_discovery_permission": false,
+        "source_family": "P011",
+        "source_row_id": "bad_direct_product_mismatched_product",
+        "source_table": "validation_rows",
+        "upstream_expected_outcome": "reject",
+        "upstream_observed_outcome": "reject",
+        "upstream_reason_code": "shared_product_mismatch"
+      },
+      {
+        "control_labels": {
+          "endpoint_payload_retained": false,
+          "payload_present": false,
+          "provenance_present": true,
+          "public_discovery_denied": true,
+          "public_discovery_permitted": false,
+          "supplied_factor_certificate": true,
+          "unsupported_certificate_discovery": false,
+          "verification_only": true
+        },
+        "p132_payload_shape": "other_or_malformed",
+        "p132_permission_label": "verification_only_accepted_certificate",
+        "p132_row_id": "P091::validation_rows::valid_phi_33",
+        "public_discovery_permission": false,
+        "source_family": "P030",
+        "source_row_id": "valid_phi_33",
+        "source_table": "validation_rows",
+        "upstream_expected_outcome": "accept",
+        "upstream_observed_outcome": "accept",
+        "upstream_reason_code": "accepted"
+      },
+      {
+        "control_labels": {
+          "endpoint_payload_retained": false,
+          "payload_present": false,
+          "provenance_present": true,
+          "public_discovery_denied": true,
+          "public_discovery_permitted": false,
+          "supplied_factor_certificate": true,
+          "unsupported_certificate_discovery": false,
+          "verification_only": true
+        },
+        "p132_payload_shape": "other_or_malformed",
+        "p132_permission_label": "malformed_or_rejected_certificate",
+        "p132_row_id": "P091::validation_rows::invalid_factor_side_condition_33",
+        "public_discovery_permission": false,
+        "source_family": "P030",
+        "source_row_id": "invalid_factor_side_condition_33",
+        "source_table": "validation_rows",
+        "upstream_expected_outcome": "reject",
+        "upstream_observed_outcome": "reject",
+        "upstream_reason_code": "source_precondition_mismatch"
+      },
+      {
+        "control_labels": {
+          "endpoint_payload_retained": true,
+          "payload_present": true,
+          "provenance_present": true,
+          "public_discovery_denied": true,
+          "public_discovery_permitted": false,
+          "supplied_factor_certificate": true,
+          "unsupported_certificate_discovery": false,
+          "verification_only": true
+        },
+        "p132_payload_shape": "square_congruence_endpoint",
+        "p132_permission_label": "verification_only_accepted_certificate",
+        "p132_row_id": "P091::validation_rows::toyThreeRows_N15",
+        "public_discovery_permission": false,
+        "source_family": "P061",
+        "source_row_id": "toyThreeRows_N15",
+        "source_table": "validation_rows",
+        "upstream_expected_outcome": "accept",
+        "upstream_observed_outcome": "accept",
+        "upstream_reason_code": "accepted"
+      },
+      {
+        "control_labels": {
+          "endpoint_payload_retained": false,
+          "payload_present": true,
+          "provenance_present": true,
+          "public_discovery_denied": true,
+          "public_discovery_permitted": false,
+          "supplied_factor_certificate": true,
+          "unsupported_certificate_discovery": false,
+          "verification_only": true
+        },
+        "p132_payload_shape": "square_congruence_endpoint",
+        "p132_permission_label": "malformed_or_rejected_certificate",
+        "p132_row_id": "P091::validation_rows::p091_derived_p061_bad_dependency_square_N15",
+        "public_discovery_permission": false,
+        "source_family": "P061",
+        "source_row_id": "p091_derived_p061_bad_dependency_square_N15",
+        "source_table": "validation_rows",
+        "upstream_expected_outcome": "reject",
+        "upstream_observed_outcome": "reject",
+        "upstream_reason_code": "source_precondition_mismatch"
+      },
+      {
+        "control_labels": {
+          "endpoint_payload_retained": true,
+          "payload_present": true,
+          "provenance_present": true,
+          "public_discovery_denied": true,
+          "public_discovery_permitted": false,
+          "supplied_factor_certificate": true,
+          "unsupported_certificate_discovery": false,
+          "verification_only": true
+        },
+        "p132_payload_shape": "square_congruence_endpoint",
+        "p132_permission_label": "verification_only_accepted_certificate",
+        "p132_row_id": "P091::validation_rows::32-0",
+        "public_discovery_permission": false,
+        "source_family": "P082",
+        "source_row_id": "32-0",
+        "source_table": "validation_rows",
+        "upstream_expected_outcome": "accept",
+        "upstream_observed_outcome": "accept",
+        "upstream_reason_code": "accepted"
+      },
+      {
+        "control_labels": {
+          "endpoint_payload_retained": false,
+          "payload_present": true,
+          "provenance_present": true,
+          "public_discovery_denied": true,
+          "public_discovery_permitted": false,
+          "supplied_factor_certificate": true,
+          "unsupported_certificate_discovery": false,
+          "verification_only": true
+        },
+        "p132_payload_shape": "square_congruence_endpoint",
+        "p132_permission_label": "malformed_or_rejected_certificate",
+        "p132_row_id": "P091::validation_rows::32:0:uniform_residue_blake2b",
+        "public_discovery_permission": false,
+        "source_family": "P082",
+        "source_row_id": "32:0:uniform_residue_blake2b",
+        "source_table": "validation_rows",
+        "upstream_expected_outcome": "reject",
+        "upstream_observed_outcome": "reject",
+        "upstream_reason_code": "strict_bound_evidence_false"
+      },
+      {
+        "control_labels": {
+          "endpoint_payload_retained": true,
+          "payload_present": true,
+          "provenance_present": true,
+          "public_discovery_denied": true,
+          "public_discovery_permitted": false,
+          "supplied_factor_certificate": true,
+          "unsupported_certificate_discovery": false,
+          "verification_only": true
+        },
+        "p132_payload_shape": "square_congruence_endpoint",
+        "p132_permission_label": "verification_only_accepted_certificate",
+        "p132_row_id": "P091::validation_rows::w04_compact_repair_32-0_factor_recovery_sample_0",
+        "public_discovery_permission": false,
+        "source_family": "P084",
+        "source_row_id": "w04_compact_repair_32-0_factor_recovery_sample_0",
+        "source_table": "validation_rows",
+        "upstream_expected_outcome": "accept",
+        "upstream_observed_outcome": "accept",
+        "upstream_reason_code": "accepted"
+      },
+      {
+        "control_labels": {
+          "endpoint_payload_retained": false,
+          "payload_present": true,
+          "provenance_present": true,
+          "public_discovery_denied": true,
+          "public_discovery_permitted": false,
+          "supplied_factor_certificate": true,
+          "unsupported_certificate_discovery": false,
+          "verification_only": true
+        },
+        "p132_payload_shape": "square_congruence_endpoint",
+        "p132_permission_label": "malformed_or_rejected_certificate",
+        "p132_row_id": "P091::validation_rows::w03_original_malformed_32-0_factor_recovery_sample_0",
+        "public_discovery_permission": false,
+        "source_family": "P084",
+        "source_row_id": "w03_original_malformed_32-0_factor_recovery_sample_0",
+        "source_table": "validation_rows",
+        "upstream_expected_outcome": "reject",
+        "upstream_observed_outcome": "reject",
+        "upstream_reason_code": "source_precondition_mismatch"
+      }
+    ],
+    "p102_provenance_rows": [
+      {
+        "control_labels": {
+          "endpoint_payload_retained": false,
+          "payload_present": false,
+          "provenance_present": true,
+          "public_discovery_denied": true,
+          "public_discovery_permitted": false,
+          "supplied_factor_certificate": true,
+          "unsupported_certificate_discovery": false,
+          "verification_only": true
+        },
+        "p132_payload_shape": "other_or_malformed",
+        "p132_permission_label": "factor_seeded_verification_only",
+        "p132_row_id": "P102::provenance_rows::P090::control::constant_half_gap::factor_seeded_singleton",
+        "public_discovery_permission": false,
+        "source_family": "P090",
+        "source_row_id": "control::constant_half_gap::factor_seeded_singleton",
+        "source_table": "provenance_rows",
+        "upstream_expected_outcome": "reject",
+        "upstream_observed_outcome": "reject",
+        "upstream_reason_code": "factor_seeded_rejected_from_supported_claims"
+      },
+      {
+        "control_labels": {
+          "endpoint_payload_retained": false,
+          "payload_present": false,
+          "provenance_present": true,
+          "public_discovery_denied": true,
+          "public_discovery_permitted": false,
+          "supplied_factor_certificate": true,
+          "unsupported_certificate_discovery": false,
+          "verification_only": true
+        },
+        "p132_payload_shape": "other_or_malformed",
+        "p132_permission_label": "factor_seeded_verification_only",
+        "p132_row_id": "P102::provenance_rows::P090::control::logarithmic_half_gap::factor_seeded_singleton",
+        "public_discovery_permission": false,
+        "source_family": "P090",
+        "source_row_id": "control::logarithmic_half_gap::factor_seeded_singleton",
+        "source_table": "provenance_rows",
+        "upstream_expected_outcome": "reject",
+        "upstream_observed_outcome": "reject",
+        "upstream_reason_code": "factor_seeded_rejected_from_supported_claims"
+      },
+      {
+        "control_labels": {
+          "endpoint_payload_retained": false,
+          "payload_present": false,
+          "provenance_present": true,
+          "public_discovery_denied": true,
+          "public_discovery_permitted": false,
+          "supplied_factor_certificate": true,
+          "unsupported_certificate_discovery": false,
+          "verification_only": true
+        },
+        "p132_payload_shape": "other_or_malformed",
+        "p132_permission_label": "factor_seeded_verification_only",
+        "p132_row_id": "P102::provenance_rows::P090::control::power_of_two_half_gap::factor_seeded_singleton",
+        "public_discovery_permission": false,
+        "source_family": "P090",
+        "source_row_id": "control::power_of_two_half_gap::factor_seeded_singleton",
+        "source_table": "provenance_rows",
+        "upstream_expected_outcome": "reject",
+        "upstream_observed_outcome": "reject",
+        "upstream_reason_code": "factor_seeded_rejected_from_supported_claims"
+      },
+      {
+        "control_labels": {
+          "endpoint_payload_retained": false,
+          "payload_present": false,
+          "provenance_present": true,
+          "public_discovery_denied": true,
+          "public_discovery_permitted": false,
+          "supplied_factor_certificate": true,
+          "unsupported_certificate_discovery": false,
+          "verification_only": true
+        },
+        "p132_payload_shape": "other_or_malformed",
+        "p132_permission_label": "factor_seeded_verification_only",
+        "p132_row_id": "P102::provenance_rows::P090::control::square_root_scale_toy_half_gap::factor_seeded_singleton",
+        "public_discovery_permission": false,
+        "source_family": "P090",
+        "source_row_id": "control::square_root_scale_toy_half_gap::factor_seeded_singleton",
+        "source_table": "provenance_rows",
+        "upstream_expected_outcome": "reject",
+        "upstream_observed_outcome": "reject",
+        "upstream_reason_code": "factor_seeded_rejected_from_supported_claims"
+      },
+      {
+        "control_labels": {
+          "endpoint_payload_retained": false,
+          "payload_present": false,
+          "provenance_present": true,
+          "public_discovery_denied": true,
+          "public_discovery_permitted": false,
+          "supplied_factor_certificate": true,
+          "unsupported_certificate_discovery": false,
+          "verification_only": true
+        },
+        "p132_payload_shape": "other_or_malformed",
+        "p132_permission_label": "factor_seeded_verification_only",
+        "p132_row_id": "P102::provenance_rows::P090::control::fixed_bit_window_half_gap::factor_seeded_singleton",
+        "public_discovery_permission": false,
+        "source_family": "P090",
+        "source_row_id": "control::fixed_bit_window_half_gap::factor_seeded_singleton",
+        "source_table": "provenance_rows",
+        "upstream_expected_outcome": "reject",
+        "upstream_observed_outcome": "reject",
+        "upstream_reason_code": "factor_seeded_rejected_from_supported_claims"
+      },
+      {
+        "control_labels": {
+          "endpoint_payload_retained": true,
+          "payload_present": true,
+          "provenance_present": true,
+          "public_discovery_denied": true,
+          "public_discovery_permitted": false,
+          "supplied_factor_certificate": true,
+          "unsupported_certificate_discovery": false,
+          "verification_only": true
+        },
+        "p132_payload_shape": "direct_divisor_product",
+        "p132_permission_label": "verification_only_accepted_certificate",
+        "p132_row_id": "P102::provenance_rows::P091::w01_direct_product_N21",
+        "public_discovery_permission": false,
+        "source_family": "P091",
+        "source_row_id": "w01_direct_product_N21",
+        "source_table": "provenance_rows",
+        "upstream_expected_outcome": "accept",
+        "upstream_observed_outcome": "accept",
+        "upstream_reason_code": "accepted"
+      },
+      {
+        "control_labels": {
+          "endpoint_payload_retained": false,
+          "payload_present": true,
+          "provenance_present": true,
+          "public_discovery_denied": true,
+          "public_discovery_permitted": false,
+          "supplied_factor_certificate": true,
+          "unsupported_certificate_discovery": false,
+          "verification_only": true
+        },
+        "p132_payload_shape": "direct_divisor_product",
+        "p132_permission_label": "malformed_or_rejected_certificate",
+        "p132_row_id": "P102::provenance_rows::P091::bad_direct_product_mismatched_product",
+        "public_discovery_permission": false,
+        "source_family": "P091",
+        "source_row_id": "bad_direct_product_mismatched_product",
+        "source_table": "provenance_rows",
+        "upstream_expected_outcome": "reject",
+        "upstream_observed_outcome": "reject",
+        "upstream_reason_code": "shared_product_mismatch"
+      },
+      {
+        "control_labels": {
+          "endpoint_payload_retained": false,
+          "payload_present": false,
+          "provenance_present": true,
+          "public_discovery_denied": true,
+          "public_discovery_permitted": false,
+          "supplied_factor_certificate": true,
+          "unsupported_certificate_discovery": false,
+          "verification_only": false
+        },
+        "p132_payload_shape": "other_or_malformed",
+        "p132_permission_label": "explicit_side_information_endpoint",
+        "p132_row_id": "P102::provenance_rows::P091::valid_phi_33",
+        "public_discovery_permission": false,
+        "source_family": "P091",
+        "source_row_id": "valid_phi_33",
+        "source_table": "provenance_rows",
+        "upstream_expected_outcome": "accept",
+        "upstream_observed_outcome": "accept",
+        "upstream_reason_code": "accepted"
+      },
+      {
+        "control_labels": {
+          "endpoint_payload_retained": false,
+          "payload_present": false,
+          "provenance_present": true,
+          "public_discovery_denied": true,
+          "public_discovery_permitted": false,
+          "supplied_factor_certificate": true,
+          "unsupported_certificate_discovery": false,
+          "verification_only": true
+        },
+        "p132_payload_shape": "other_or_malformed",
+        "p132_permission_label": "malformed_or_rejected_certificate",
+        "p132_row_id": "P102::provenance_rows::P091::invalid_factor_side_condition_33",
+        "public_discovery_permission": false,
+        "source_family": "P091",
+        "source_row_id": "invalid_factor_side_condition_33",
+        "source_table": "provenance_rows",
+        "upstream_expected_outcome": "reject",
+        "upstream_observed_outcome": "reject",
+        "upstream_reason_code": "source_precondition_mismatch"
+      },
+      {
+        "control_labels": {
+          "endpoint_payload_retained": true,
+          "payload_present": true,
+          "provenance_present": true,
+          "public_discovery_denied": true,
+          "public_discovery_permitted": false,
+          "supplied_factor_certificate": true,
+          "unsupported_certificate_discovery": false,
+          "verification_only": false
+        },
+        "p132_payload_shape": "square_congruence_endpoint",
+        "p132_permission_label": "explicit_side_information_endpoint",
+        "p132_row_id": "P102::provenance_rows::P091::toyThreeRows_N15",
+        "public_discovery_permission": false,
+        "source_family": "P091",
+        "source_row_id": "toyThreeRows_N15",
+        "source_table": "provenance_rows",
+        "upstream_expected_outcome": "accept",
+        "upstream_observed_outcome": "accept",
+        "upstream_reason_code": "accepted"
+      },
+      {
+        "control_labels": {
+          "endpoint_payload_retained": false,
+          "payload_present": true,
+          "provenance_present": true,
+          "public_discovery_denied": true,
+          "public_discovery_permitted": false,
+          "supplied_factor_certificate": true,
+          "unsupported_certificate_discovery": false,
+          "verification_only": true
+        },
+        "p132_payload_shape": "square_congruence_endpoint",
+        "p132_permission_label": "malformed_or_rejected_certificate",
+        "p132_row_id": "P102::provenance_rows::P091::p091_derived_p061_bad_dependency_square_N15",
+        "public_discovery_permission": false,
+        "source_family": "P091",
+        "source_row_id": "p091_derived_p061_bad_dependency_square_N15",
+        "source_table": "provenance_rows",
+        "upstream_expected_outcome": "reject",
+        "upstream_observed_outcome": "reject",
+        "upstream_reason_code": "source_precondition_mismatch"
+      },
+      {
+        "control_labels": {
+          "endpoint_payload_retained": true,
+          "payload_present": true,
+          "provenance_present": true,
+          "public_discovery_denied": true,
+          "public_discovery_permitted": false,
+          "supplied_factor_certificate": true,
+          "unsupported_certificate_discovery": false,
+          "verification_only": false
+        },
+        "p132_payload_shape": "square_congruence_endpoint",
+        "p132_permission_label": "explicit_side_information_endpoint",
+        "p132_row_id": "P102::provenance_rows::P091::32-0",
+        "public_discovery_permission": false,
+        "source_family": "P091",
+        "source_row_id": "32-0",
+        "source_table": "provenance_rows",
+        "upstream_expected_outcome": "accept",
+        "upstream_observed_outcome": "accept",
+        "upstream_reason_code": "accepted"
+      },
+      {
+        "control_labels": {
+          "endpoint_payload_retained": false,
+          "payload_present": true,
+          "provenance_present": true,
+          "public_discovery_denied": true,
+          "public_discovery_permitted": false,
+          "supplied_factor_certificate": true,
+          "unsupported_certificate_discovery": false,
+          "verification_only": true
+        },
+        "p132_payload_shape": "square_congruence_endpoint",
+        "p132_permission_label": "malformed_or_rejected_certificate",
+        "p132_row_id": "P102::provenance_rows::P091::32:0:uniform_residue_blake2b",
+        "public_discovery_permission": false,
+        "source_family": "P091",
+        "source_row_id": "32:0:uniform_residue_blake2b",
+        "source_table": "provenance_rows",
+        "upstream_expected_outcome": "reject",
+        "upstream_observed_outcome": "reject",
+        "upstream_reason_code": "strict_bound_evidence_false"
+      },
+      {
+        "control_labels": {
+          "endpoint_payload_retained": true,
+          "payload_present": true,
+          "provenance_present": true,
+          "public_discovery_denied": true,
+          "public_discovery_permitted": false,
+          "supplied_factor_certificate": true,
+          "unsupported_certificate_discovery": false,
+          "verification_only": false
+        },
+        "p132_payload_shape": "square_congruence_endpoint",
+        "p132_permission_label": "explicit_side_information_endpoint",
+        "p132_row_id": "P102::provenance_rows::P091::w04_compact_repair_32-0_factor_recovery_sample_0",
+        "public_discovery_permission": false,
+        "source_family": "P091",
+        "source_row_id": "w04_compact_repair_32-0_factor_recovery_sample_0",
+        "source_table": "provenance_rows",
+        "upstream_expected_outcome": "accept",
+        "upstream_observed_outcome": "accept",
+        "upstream_reason_code": "accepted"
+      },
+      {
+        "control_labels": {
+          "endpoint_payload_retained": false,
+          "payload_present": false,
+          "provenance_present": true,
+          "public_discovery_denied": true,
+          "public_discovery_permitted": false,
+          "supplied_factor_certificate": true,
+          "unsupported_certificate_discovery": false,
+          "verification_only": true
+        },
+        "p132_payload_shape": "other_or_malformed",
+        "p132_permission_label": "malformed_or_rejected_certificate",
+        "p132_row_id": "P102::provenance_rows::P091::w03_original_malformed_32-0_factor_recovery_sample_0",
+        "public_discovery_permission": false,
+        "source_family": "P091",
+        "source_row_id": "w03_original_malformed_32-0_factor_recovery_sample_0",
+        "source_table": "provenance_rows",
+        "upstream_expected_outcome": "reject",
+        "upstream_observed_outcome": "reject",
+        "upstream_reason_code": "source_precondition_mismatch"
+      },
+      {
+        "control_labels": {
+          "endpoint_payload_retained": true,
+          "payload_present": true,
+          "provenance_present": true,
+          "public_discovery_denied": true,
+          "public_discovery_permitted": false,
+          "supplied_factor_certificate": true,
+          "unsupported_certificate_discovery": false,
+          "verification_only": false
+        },
+        "p132_payload_shape": "square_congruence_endpoint",
+        "p132_permission_label": "explicit_side_information_endpoint",
+        "p132_row_id": "P102::provenance_rows::P011::w01_square_minus_N15",
+        "public_discovery_permission": false,
+        "source_family": "P011",
+        "source_row_id": "w01_square_minus_N15",
+        "source_table": "provenance_rows",
+        "upstream_expected_outcome": "accept",
+        "upstream_observed_outcome": "accept",
+        "upstream_reason_code": "accepted"
+      },
+      {
+        "control_labels": {
+          "endpoint_payload_retained": true,
+          "payload_present": true,
+          "provenance_present": true,
+          "public_discovery_denied": true,
+          "public_discovery_permitted": false,
+          "supplied_factor_certificate": true,
+          "unsupported_certificate_discovery": false,
+          "verification_only": false
+        },
+        "p132_payload_shape": "square_congruence_endpoint",
+        "p132_permission_label": "explicit_side_information_endpoint",
+        "p132_row_id": "P102::provenance_rows::P011::square_plus_N15",
+        "public_discovery_permission": false,
+        "source_family": "P011",
+        "source_row_id": "square_plus_N15",
+        "source_table": "provenance_rows",
+        "upstream_expected_outcome": "accept",
+        "upstream_observed_outcome": "accept",
+        "upstream_reason_code": "accepted"
+      },
+      {
+        "control_labels": {
+          "endpoint_payload_retained": true,
+          "payload_present": true,
+          "provenance_present": true,
+          "public_discovery_denied": true,
+          "public_discovery_permitted": false,
+          "supplied_factor_certificate": true,
+          "unsupported_certificate_discovery": false,
+          "verification_only": true
+        },
+        "p132_payload_shape": "direct_divisor_product",
+        "p132_permission_label": "verification_only_accepted_certificate",
+        "p132_row_id": "P102::provenance_rows::P011::w01_direct_product_N21",
+        "public_discovery_permission": false,
+        "source_family": "P011",
+        "source_row_id": "w01_direct_product_N21",
+        "source_table": "provenance_rows",
+        "upstream_expected_outcome": "accept",
+        "upstream_observed_outcome": "accept",
+        "upstream_reason_code": "accepted"
+      },
+      {
+        "control_labels": {
+          "endpoint_payload_retained": false,
+          "payload_present": true,
+          "provenance_present": true,
+          "public_discovery_denied": true,
+          "public_discovery_permitted": false,
+          "supplied_factor_certificate": true,
+          "unsupported_certificate_discovery": false,
+          "verification_only": true
+        },
+        "p132_payload_shape": "direct_divisor_product",
+        "p132_permission_label": "malformed_or_rejected_certificate",
+        "p132_row_id": "P102::provenance_rows::P011::bad_direct_product_mismatched_product",
+        "public_discovery_permission": false,
+        "source_family": "P011",
+        "source_row_id": "bad_direct_product_mismatched_product",
+        "source_table": "provenance_rows",
+        "upstream_expected_outcome": "reject",
+        "upstream_observed_outcome": "reject",
+        "upstream_reason_code": "product_equality.d_times_e"
+      },
+      {
+        "control_labels": {
+          "endpoint_payload_retained": false,
+          "payload_present": false,
+          "provenance_present": true,
+          "public_discovery_denied": true,
+          "public_discovery_permitted": false,
+          "supplied_factor_certificate": true,
+          "unsupported_certificate_discovery": false,
+          "verification_only": false
+        },
+        "p132_payload_shape": "other_or_malformed",
+        "p132_permission_label": "explicit_side_information_endpoint",
+        "p132_row_id": "P102::provenance_rows::P030::valid_phi_33",
+        "public_discovery_permission": false,
+        "source_family": "P030",
+        "source_row_id": "valid_phi_33",
+        "source_table": "provenance_rows",
+        "upstream_expected_outcome": "accept",
+        "upstream_observed_outcome": "accept",
+        "upstream_reason_code": "accepted"
+      },
+      {
+        "control_labels": {
+          "endpoint_payload_retained": false,
+          "payload_present": false,
+          "provenance_present": true,
+          "public_discovery_denied": true,
+          "public_discovery_permitted": false,
+          "supplied_factor_certificate": true,
+          "unsupported_certificate_discovery": false,
+          "verification_only": false
+        },
+        "p132_payload_shape": "other_or_malformed",
+        "p132_permission_label": "explicit_side_information_endpoint",
+        "p132_row_id": "P102::provenance_rows::P030::valid_lambda_cofactor_65",
+        "public_discovery_permission": false,
+        "source_family": "P030",
+        "source_row_id": "valid_lambda_cofactor_65",
+        "source_table": "provenance_rows",
+        "upstream_expected_outcome": "accept",
+        "upstream_observed_outcome": "accept",
+        "upstream_reason_code": "accepted"
+      },
+      {
+        "control_labels": {
+          "endpoint_payload_retained": false,
+          "payload_present": false,
+          "provenance_present": true,
+          "public_discovery_denied": true,
+          "public_discovery_permitted": false,
+          "supplied_factor_certificate": true,
+          "unsupported_certificate_discovery": false,
+          "verification_only": true
+        },
+        "p132_payload_shape": "other_or_malformed",
+        "p132_permission_label": "malformed_or_rejected_certificate",
+        "p132_row_id": "P102::provenance_rows::P030::invalid_non_square_discriminant_35",
+        "public_discovery_permission": false,
+        "source_family": "P030",
+        "source_row_id": "invalid_non_square_discriminant_35",
+        "source_table": "provenance_rows",
+        "upstream_expected_outcome": "reject",
+        "upstream_observed_outcome": "reject",
+        "upstream_reason_code": "discriminant_not_square"
+      },
+      {
+        "control_labels": {
+          "endpoint_payload_retained": false,
+          "payload_present": false,
+          "provenance_present": true,
+          "public_discovery_denied": true,
+          "public_discovery_permitted": false,
+          "supplied_factor_certificate": true,
+          "unsupported_certificate_discovery": false,
+          "verification_only": true
+        },
+        "p132_payload_shape": "other_or_malformed",
+        "p132_permission_label": "malformed_or_rejected_certificate",
+        "p132_row_id": "P102::provenance_rows::P030::invalid_factor_side_condition_33",
+        "public_discovery_permission": false,
+        "source_family": "P030",
+        "source_row_id": "invalid_factor_side_condition_33",
+        "source_table": "provenance_rows",
+        "upstream_expected_outcome": "reject",
+        "upstream_observed_outcome": "reject",
+        "upstream_reason_code": "factor_side_condition_mismatch"
+      }
+    ]
+  },
+  "p145_aggregate_counts": {
+    "drift_row_count": 0,
+    "public_discovery_false_count": 211,
+    "public_discovery_true_count": 2,
+    "row_count": 213,
+    "table_counts": {
+      "p011_fixture_rows": 4,
+      "p091_payload_normal_form_rows": 10,
+      "p102_provenance_rows": 23,
+      "p115_source_family_rows": 176
+    },
+    "zero_invented_provenance_check": {
+      "invented_provenance_row_count": 0,
+      "invented_provenance_rows": [],
+      "unmapped_payload_shape_count": 0,
+      "unmapped_payload_shapes": [],
+      "unmapped_provenance_label_count": 0,
+      "unmapped_provenance_labels": []
+    }
+  },
+  "problem_id": "problem_186",
+  "row_counts": {
+    "matrix_rows": 33,
+    "p091_rows": 10,
+    "p102_rows": 23,
+    "p132_retained_p091_rows": 10,
+    "p132_retained_p102_rows": 23,
+    "p132_rows_total": 213,
+    "p132_table_counts": {
+      "p011_fixture_rows": 4,
+      "p091_payload_normal_form_rows": 10,
+      "p102_provenance_rows": 23,
+      "p115_source_family_rows": 176
+    },
+    "p145_rows": 213
+  },
+  "schema": "p186_factor_certificate_public_discovery_control_matrix_v1",
+  "self_test": {
+    "checks": [
+      "exact_source_counts",
+      "zero_p091_p102_inherited_drift",
+      "zero_p132_p145_replay_drift",
+      "zero_invented_provenance",
+      "no_unsupported_public_discovery_promotions",
+      "control_label_presence",
+      "manifest_consistency"
+    ],
+    "failures": [],
+    "status": "passed"
+  },
+  "source_summaries": {
+    "p091": {
+      "coverage": {
+        "P011": {
+          "accepted_rows": 1,
+          "rejected_rows": 1
+        },
+        "P030": {
+          "accepted_rows": 1,
+          "rejected_rows": 1
+        },
+        "P061": {
+          "accepted_rows": 1,
+          "rejected_rows": 1
+        },
+        "P082": {
+          "accepted_rows": 1,
+          "rejected_rows": 1
+        },
+        "P084": {
+          "accepted_rows": 1,
+          "rejected_rows": 1
+        }
+      },
+      "row_count": 10,
+      "total_mismatches": 0,
+      "zero_mismatches": true
+    },
+    "p102": {
+      "coverage": {
+        "P011_valid_plus_rejected_direct_product": 4,
+        "P030_fixtures": 4,
+        "P090_factor_seeded_controls": 5,
+        "P091_payload_fixtures": 10
+      },
+      "expected_outcome_drift_total": 0,
+      "label_counts": {
+        "explicit_side_information_certificate": 6,
+        "independent_relation_endpoint": 7,
+        "public_search_evidence": 0,
+        "verification_only_supplied_factor": 10
+      },
+      "mismatch_total": 0,
+      "provenance_status_counts": {
+        "accepted_provenance_row": 10,
+        "rejected_provenance_row": 13
+      },
+      "reason_code_counts": {
+        "direct_product_witness": 4,
+        "exact_d_lambda_cofactor_endpoint": 1,
+        "exact_d_phi_endpoint": 5,
+        "factor_seeded_window_policy_inputs": 5,
+        "public_no_retained_factor_fields": 0,
+        "square_congruence_gcd_endpoint": 7,
+        "supplied_factor_cofactor_fields": 8,
+        "supplied_p_q_endpoints": 11,
+        "upstream_rejected": 13
+      },
+      "row_count": 23,
+      "source_counts": {
+        "P011": 4,
+        "P030": 4,
+        "P090": 5,
+        "P091": 10
+      },
+      "unsupported_claim_guard_totals": {
+        "accepted_or_discovery_factor_bearing_public_search_labels": 0,
+        "discovery_permitted_rows": 0,
+        "factor_bearing_public_search_labels": 0,
+        "factor_bearing_rows": 23
+      },
+      "unused_reason_codes": [
+        "public_no_retained_factor_fields"
+      ]
+    },
+    "p132": {
+      "coverage": {
+        "p011_fixture_rows": true,
+        "p091_all_rows": true,
+        "p102_all_rows": true,
+        "p115_all_rows": true,
+        "p115_coverage_exact": true
+      },
+      "drift_totals": {
+        "expected_outcome_drift_total": 0,
+        "p091_total_mismatches": 0,
+        "p102_expected_outcome_drift_total": 0,
+        "p102_mismatch_total": 0,
+        "p115_inherited_outcome_drift_total": 0,
+        "p115_unsupported_public_discovery_total": 0
+      },
+      "mismatch_total": 0,
+      "p115_source_row_counts": {
+        "P091.validation_rows": 10,
+        "P102.provenance_rows": 23,
+        "P104.endpoint_rows": 52,
+        "P105.p033_emitted_precondition_rows": 5,
+        "P105.p033_fixture_rows": 12,
+        "P105.p091_control_rows": 10,
+        "P105.selected_p034_p069_square_found_rows": 51,
+        "P106.payload_union_rows": 13
+      },
+      "payload_shape_counts": {
+        "direct_divisor_product": 106,
+        "other_or_malformed": 40,
+        "square_congruence_endpoint": 67
+      },
+      "permission_label_counts": {
+        "explicit_side_information_endpoint": 92,
+        "factor_seeded_verification_only": 5,
+        "malformed_or_rejected_certificate": 80,
+        "retained_public_discovery_endpoint": 2,
+        "transfer_only": 10,
+        "verification_only_accepted_certificate": 24
+      },
+      "public_discovery_permission_total": 2,
+      "source_row_counts": {
+        "P011.fixture_rows": 4,
+        "P091.validation_rows": 10,
+        "P102.provenance_rows": 23,
+        "P115.source_family_rows": 176
+      }
+    },
+    "p145": {
+      "permission_replay": {
+        "drift_row_count": 0,
+        "drift_rows": [],
+        "public_discovery_false_count": 211,
+        "public_discovery_true_count": 2,
+        "rejected_nonpublic_label_counts": {
+          "explicit_side_information_endpoint": 92,
+          "factor_seeded_verification_only": 5,
+          "malformed_or_rejected_certificate": 80,
+          "transfer_only": 10,
+          "verification_only_accepted_certificate": 24
+        },
+        "rule": "upstream_observed_outcome == accept and payload is direct_divisor_product or square_congruence_endpoint and provenance is retained_public_discovery_endpoint"
+      },
+      "public_discovery_permission_counts": {
+        "false": 211,
+        "true": 2
+      },
+      "row_count": 213,
+      "table_counts": {
+        "p011_fixture_rows": 4,
+        "p091_payload_normal_form_rows": 10,
+        "p102_provenance_rows": 23,
+        "p115_source_family_rows": 176
+      },
+      "zero_invented_provenance_check": {
+        "invented_provenance_row_count": 0,
+        "invented_provenance_rows": [],
+        "unmapped_payload_shape_count": 0,
+        "unmapped_payload_shapes": [],
+        "unmapped_provenance_label_count": 0,
+        "unmapped_provenance_labels": []
+      }
+    }
+  },
+  "work_order_id": "P186-W01-factor-certificate-public-discovery-control-matrix"
+}

@@ -1,0 +1,103 @@
+claims:
+  - id: P096-W01-C1
+    status: checked_finite_generated_rows
+    statement: >-
+      In the deterministic P096-W01 generated toy catalogue, 90 RSA-style
+      semiprime rows were replayed with explicit supplied p-bit predicate labels
+      and supplied closed phi(N)-interval labels; every non-control row contained
+      the true p in the bit-only set, the phi-only discriminant/direct-p set, and
+      the mixed direct intersection.
+    evidence:
+      report: problem_96_mixed_prime_bits_phi_interval_consistency_gate/workstreams/P096-W01-mixed-bit-phi-direct-intersection-catalogue/mixed_bit_phi_catalogue_report.json
+      summary_csv: problem_96_mixed_prime_bits_phi_interval_consistency_gate/workstreams/P096-W01-mixed-bit-phi-direct-intersection-catalogue/mixed_bit_phi_summary.csv
+      script: problem_96_mixed_prime_bits_phi_interval_consistency_gate/workstreams/P096-W01-mixed-bit-phi-direct-intersection-catalogue/p096_mixed_bit_phi_catalogue.py
+      manifest: problem_96_mixed_prime_bits_phi_interval_consistency_gate/artifacts/manifest.json
+    checked_counts:
+      row_count: 90
+      predicate_family_counts:
+        high_p: 30
+        low_p: 30
+        same_prime_high_low_p: 30
+      phi_radius_counts:
+        "0": 30
+        "1": 30
+        "4": 30
+      true_factor_containment_failures: 0
+      bit_only_singleton_count: 0
+      phi_only_singleton_count: 90
+      mixed_singleton_count: 90
+      rows_where_mixed_width_less_than_both_single_source_widths: 0
+      rows_claiming_improvement_beyond_direct_intersection: 0
+      accepted_singleton_certificate_count: 90
+      overclaim_without_singleton_certificate_count: 0
+    verification:
+      commands:
+        - python3 problem_96_mixed_prime_bits_phi_interval_consistency_gate/workstreams/P096-W01-mixed-bit-phi-direct-intersection-catalogue/p096_mixed_bit_phi_catalogue.py --self-test
+        - python3 problem_96_mixed_prime_bits_phi_interval_consistency_gate/workstreams/P096-W01-mixed-bit-phi-direct-intersection-catalogue/p096_mixed_bit_phi_catalogue.py --write-json --update-manifest
+        - python3 -m json.tool problem_96_mixed_prime_bits_phi_interval_consistency_gate/workstreams/P096-W01-mixed-bit-phi-direct-intersection-catalogue/mixed_bit_phi_catalogue_report.json >/dev/null
+        - python3 -m json.tool problem_96_mixed_prime_bits_phi_interval_consistency_gate/artifacts/manifest.json >/dev/null
+    scope: >-
+      Finite generated toy rows only, with odd p-bit integer candidate
+      enumeration for supplied p bits and square-discriminant/direct p*q=N
+      checks for supplied phi intervals.
+    exclusions:
+      - ordinary public-N leakage
+      - inferred side-channel leakage
+      - private-key recovery
+      - Coppersmith/lattice speed-up
+      - GNFS relevance
+      - large-N factoring
+      - practical RSA-break claims
+  - id: P096-W02-C1
+    status: checked_proof_note_plus_finite_generated_rows
+    statement: >-
+      For explicitly supplied p-bit predicates over finite odd p-bit candidate
+      domains and explicitly supplied closed phi(N) intervals scanned by
+      s=N-phi+1, square discriminants, and direct p*q=N checks, the P096 mixed
+      gate is exactly the direct source intersection M = B ∩ F. A
+      factor-recovery row is accepted only when M is a singleton {p0} and p0 is
+      a nontrivial divisor of N.
+    evidence:
+      proof_note: problem_96_mixed_prime_bits_phi_interval_consistency_gate/workstreams/P096-W02-source-set-proof-note/PROOF_NOTE.md
+      checklist: problem_96_mixed_prime_bits_phi_interval_consistency_gate/workstreams/P096-W02-source-set-proof-note/source_set_checklist.json
+      result: problem_96_mixed_prime_bits_phi_interval_consistency_gate/workstreams/P096-W02-source-set-proof-note/RESULT.md
+      w01_report: problem_96_mixed_prime_bits_phi_interval_consistency_gate/workstreams/P096-W01-mixed-bit-phi-direct-intersection-catalogue/mixed_bit_phi_catalogue_report.json
+      manifest: problem_96_mixed_prime_bits_phi_interval_consistency_gate/artifacts/manifest.json
+    checked_counts:
+      row_count: 90
+      predicate_family_counts:
+        high_p: 30
+        low_p: 30
+        same_prime_high_low_p: 30
+      phi_radius_counts:
+        "0": 30
+        "1": 30
+        "4": 30
+      true_factor_containment_failures: 0
+      bit_only_singleton_count: 0
+      phi_only_singleton_count: 90
+      mixed_singleton_count: 90
+      rows_where_mixed_width_less_than_both_single_source_widths: 0
+      rows_claiming_improvement_beyond_direct_intersection: 0
+      accepted_singleton_certificate_count: 90
+      overclaim_without_singleton_certificate_count: 0
+      reason_code_counts:
+        mixed_direct_intersection_only: 90
+        accepted_singleton_divisibility_certificate: 90
+    verification:
+      commands:
+        - python3 -m json.tool problem_96_mixed_prime_bits_phi_interval_consistency_gate/workstreams/P096-W01-mixed-bit-phi-direct-intersection-catalogue/mixed_bit_phi_catalogue_report.json >/dev/null
+        - python3 -m json.tool problem_96_mixed_prime_bits_phi_interval_consistency_gate/workstreams/P096-W02-source-set-proof-note/source_set_checklist.json >/dev/null
+        - python3 -m json.tool problem_96_mixed_prime_bits_phi_interval_consistency_gate/artifacts/manifest.json >/dev/null
+    scope: >-
+      Source-set equality for explicitly supplied p-bit predicates and
+      explicitly supplied closed phi(N) intervals, with W01 finite generated-row
+      evidence only.
+    exclusions:
+      - ordinary public-N leakage
+      - inferred side-channel leakage
+      - private-key recovery
+      - Coppersmith/lattice speed-up
+      - GNFS relevance
+      - large-N factoring
+      - practical RSA-break claims

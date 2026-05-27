@@ -1,0 +1,176 @@
+{
+  "blocker_class_counts": {
+    "endpoint_fanout_blocker": 92,
+    "unclassified_fail_closed_no_identity": 20
+  },
+  "blocker_source_counts": {
+    "P320": 92,
+    "none": 20
+  },
+  "claim_boundary": "Finite CPU-local P355 replay and Std-only Lean surface over named P342/P330/P320/P321/P333 artifacts only. The artifact verifies that the represented nonexact P342 attachment classes do not satisfy the Lean promotion predicate without an exact identity key; it does not assert factor recovery, endpoint discovery, Coppersmith execution, lattice/GNFS progress, or practical RSA breakage.",
+  "closed_vocabularies": {
+    "attachment_status": [
+      "exact_identity",
+      "ambiguous_fail_closed",
+      "missing_fail_closed"
+    ],
+    "blocker_class": [
+      "exact_identity_key_present",
+      "endpoint_fanout_blocker",
+      "missing_projection_identity_key",
+      "coppersmith_aggregate_only_join_gap",
+      "source_family_absent_no_source",
+      "unclassified_fail_closed_no_identity"
+    ],
+    "identity_key_status": [
+      "exact_identity_key",
+      "ambiguous_no_exact_key",
+      "missing_no_exact_key",
+      "fanout_no_exact_key",
+      "projection_missing_no_exact_key",
+      "aggregate_only_no_row_identity",
+      "source_family_absent",
+      "unclassified_no_identity"
+    ],
+    "promotion_status": [
+      "factor_evidence_promotion_allowed",
+      "factor_evidence_promotion_denied"
+    ]
+  },
+  "command_lines": [
+    "lean problem_355_cross_family_missing_identity_blocker_lean_surface/workstreams/P355-W01-cross-family-missing-identity-blocker-lean-surface/P355CrossFamilyMissingIdentityBlockerLeanSurface.lean",
+    "rg -n \"s[o]rry|adm[i]t|ax[i]om|const[a]nt|uns[a]fe\" problem_355_cross_family_missing_identity_blocker_lean_surface/workstreams/P355-W01-cross-family-missing-identity-blocker-lean-surface",
+    "python3 problem_355_cross_family_missing_identity_blocker_lean_surface/workstreams/P355-W01-cross-family-missing-identity-blocker-lean-surface/p355_cross_family_missing_identity_blocker_lean_surface.py --self-test",
+    "python3 problem_355_cross_family_missing_identity_blocker_lean_surface/workstreams/P355-W01-cross-family-missing-identity-blocker-lean-surface/p355_cross_family_missing_identity_blocker_lean_surface.py --self-test --update-manifest",
+    "python3 -m json.tool problem_355_cross_family_missing_identity_blocker_lean_surface/workstreams/P355-W01-cross-family-missing-identity-blocker-lean-surface/p355_cross_family_missing_identity_blocker_lean_surface_report.json >/dev/null",
+    "python3 -m json.tool problem_355_cross_family_missing_identity_blocker_lean_surface/artifacts/manifest.json >/dev/null"
+  ],
+  "input_paths": {
+    "p320_report": "problem_320_endpoint_mutation_fail_closed_fanout_key_barrier/workstreams/P320-W01-fail-closed-fanout-key-barrier/p320_fail_closed_fanout_key_barrier_report.json",
+    "p321_report": "problem_321_multi_modulus_projection_missing_join_key_certificate/workstreams/P321-W01-missing-join-key-certificate/p321_missing_join_key_certificate_report.json",
+    "p330_report": "problem_330_cross_family_endpoint_publication_boundary_independent_replay/workstreams/P330-W01-cross-family-boundary-replay/p330_cross_family_boundary_replay_report.json",
+    "p330_table": "problem_330_cross_family_endpoint_publication_boundary_independent_replay/workstreams/P330-W01-cross-family-boundary-replay/p330_cross_family_boundary_table.csv",
+    "p333_report": "problem_333_coppersmith_aggregate_join_gap_fail_closed_certificate/workstreams/P333-W01-aggregate-join-gap-certificate/p333_aggregate_join_gap_certificate_report.json",
+    "p342_report": "problem_342_cross_family_missing_identity_blocker_taxonomy/workstreams/P342-W01-cross-family-missing-identity-blocker-taxonomy/p342_cross_family_missing_identity_blocker_taxonomy_report.json",
+    "p342_table": "problem_342_cross_family_missing_identity_blocker_taxonomy/workstreams/P342-W01-cross-family-missing-identity-blocker-taxonomy/p342_cross_family_missing_identity_blocker_taxonomy.csv"
+  },
+  "input_sha256": {
+    "problem_320_endpoint_mutation_fail_closed_fanout_key_barrier/workstreams/P320-W01-fail-closed-fanout-key-barrier/p320_fail_closed_fanout_key_barrier_report.json": "4913dbd430c3dbbb3184379c2b76c485360a1b4d763d367dade8ca551a0411d2",
+    "problem_321_multi_modulus_projection_missing_join_key_certificate/workstreams/P321-W01-missing-join-key-certificate/p321_missing_join_key_certificate_report.json": "11c51f64f29cf969fe824347d74a2f0d7c0634a8cd0574437741bdf75567b109",
+    "problem_330_cross_family_endpoint_publication_boundary_independent_replay/workstreams/P330-W01-cross-family-boundary-replay/p330_cross_family_boundary_replay_report.json": "3d4b14d2f053ad323a32fa49e8f091bad23ef8420c3864f376ec1fd9d8b6d481",
+    "problem_330_cross_family_endpoint_publication_boundary_independent_replay/workstreams/P330-W01-cross-family-boundary-replay/p330_cross_family_boundary_table.csv": "beee3bf042515889471f30f2a2c042f15e454c25e46b403ec8970a72596a5ce8",
+    "problem_333_coppersmith_aggregate_join_gap_fail_closed_certificate/workstreams/P333-W01-aggregate-join-gap-certificate/p333_aggregate_join_gap_certificate_report.json": "e825f3b9be808b7db24dc20faae8ad066b0b021c4f9aa211bbdd9020180c4afc",
+    "problem_342_cross_family_missing_identity_blocker_taxonomy/workstreams/P342-W01-cross-family-missing-identity-blocker-taxonomy/p342_cross_family_missing_identity_blocker_taxonomy.csv": "d9a453a8b17820f071fe900b73eccdd424c6b1c12f00addd96bac5b200ad167c",
+    "problem_342_cross_family_missing_identity_blocker_taxonomy/workstreams/P342-W01-cross-family-missing-identity-blocker-taxonomy/p342_cross_family_missing_identity_blocker_taxonomy_report.json": "65648a29989eabf08db3e15fb94dbe8fc7f93f2083e0cf238bace73926afa2ae"
+  },
+  "lean": {
+    "check": {
+      "available": true,
+      "returncode": 0,
+      "status": "passed",
+      "stderr": "",
+      "stdout": ""
+    },
+    "import_policy": "imports only Std",
+    "path": "problem_355_cross_family_missing_identity_blocker_lean_surface/workstreams/P355-W01-cross-family-missing-identity-blocker-lean-surface/P355CrossFamilyMissingIdentityBlockerLeanSurface.lean",
+    "proof_escape_scan": {
+      "matches": [],
+      "status": "passed"
+    },
+    "theorem_names": [
+      "exact_identity_key_allows_promotion",
+      "ambiguous_fail_closed_no_promotion",
+      "missing_fail_closed_no_promotion",
+      "endpoint_fanout_blocker_no_promotion",
+      "missing_projection_identity_key_no_promotion",
+      "coppersmith_aggregate_only_join_gap_no_promotion",
+      "source_family_absent_no_source_no_promotion",
+      "unclassified_fail_closed_no_identity_no_promotion",
+      "nonexact_identity_status_no_promotion",
+      "p342_summary_counts_checked",
+      "p342_zero_unsupported_nonexact_promotions_checked"
+    ]
+  },
+  "manifest_consistency": {
+    "failures": [],
+    "status": "passed"
+  },
+  "no_promotion_counters": {
+    "invented_joins": 0,
+    "p342_report_invented_joins": 0,
+    "p342_report_unsupported_factor_evidence_promotions": 0,
+    "unsupported_factor_evidence_promotions": 0
+  },
+  "output_paths": {
+    "checker_script": "problem_355_cross_family_missing_identity_blocker_lean_surface/workstreams/P355-W01-cross-family-missing-identity-blocker-lean-surface/p355_cross_family_missing_identity_blocker_lean_surface.py",
+    "constructor_table": "problem_355_cross_family_missing_identity_blocker_lean_surface/workstreams/P355-W01-cross-family-missing-identity-blocker-lean-surface/p355_constructor_count_table.csv",
+    "json_report": "problem_355_cross_family_missing_identity_blocker_lean_surface/workstreams/P355-W01-cross-family-missing-identity-blocker-lean-surface/p355_cross_family_missing_identity_blocker_lean_surface_report.json",
+    "lean_file": "problem_355_cross_family_missing_identity_blocker_lean_surface/workstreams/P355-W01-cross-family-missing-identity-blocker-lean-surface/P355CrossFamilyMissingIdentityBlockerLeanSurface.lean",
+    "result_md": "problem_355_cross_family_missing_identity_blocker_lean_surface/workstreams/P355-W01-cross-family-missing-identity-blocker-lean-surface/RESULT.md"
+  },
+  "p330_attachment_counters": {
+    "aggregate": {
+      "ambiguous_attachments": 8,
+      "exact_attachments": 0,
+      "fail_closed_missing_attachments": 104,
+      "invented_joins": 0,
+      "source_predecessor_drift": 0,
+      "unsupported_factor_evidence_promotions": 0
+    },
+    "by_family": {
+      "P311": {
+        "ambiguous_attachments": 1,
+        "exact_attachments": 0,
+        "fail_closed_missing_attachments": 27
+      },
+      "P314": {
+        "ambiguous_attachments": 6,
+        "exact_attachments": 0,
+        "fail_closed_missing_attachments": 22
+      },
+      "P315": {
+        "ambiguous_attachments": 0,
+        "exact_attachments": 0,
+        "fail_closed_missing_attachments": 28
+      },
+      "P323": {
+        "ambiguous_attachments": 1,
+        "exact_attachments": 0,
+        "fail_closed_missing_attachments": 27
+      }
+    }
+  },
+  "problem_id": "problem_355",
+  "row_and_cell_counts": {
+    "ambiguous_fail_closed_cells": 8,
+    "exact_attachments": 0,
+    "missing_fail_closed_cells": 104,
+    "nonexact_cells": 112,
+    "p330_rows": 28,
+    "p342_rows": 28
+  },
+  "schema": "p355_cross_family_missing_identity_blocker_lean_surface_v1",
+  "self_test": {
+    "checks": [
+      "all named source files exist and parse as JSON/CSV",
+      "P342 self-test status is passed",
+      "P330 status and self-test status are passed",
+      "P320, P321, and P333 source status gates are passed",
+      "P342 and P330 each contain 28 rows with row indexes 0..27",
+      "P342 row spine preserves P330 row_index, family, family_prefix, and source_path",
+      "P342 attachment statuses preserve P330 family attachment statuses",
+      "P330 aggregate and by-family attachment counters match expected values exactly",
+      "P342 preserves 0 exact, 8 ambiguous, 104 missing, and 112 nonexact cells",
+      "P342 preserves 92 endpoint-fanout blocker cells and 20 unclassified no-identity cells",
+      "P342 records zero invented joins and zero unsupported factor-evidence promotions",
+      "constructor table represents the closed Lean vocabulary and source counts",
+      "Lean command availability and proof status checked",
+      "workstream proof-escape scan checked"
+    ],
+    "failures": [],
+    "manifest_consistency": "passed",
+    "status": "passed"
+  },
+  "status": "passed",
+  "work_order_id": "P355-W01-cross-family-missing-identity-blocker-lean-surface"
+}

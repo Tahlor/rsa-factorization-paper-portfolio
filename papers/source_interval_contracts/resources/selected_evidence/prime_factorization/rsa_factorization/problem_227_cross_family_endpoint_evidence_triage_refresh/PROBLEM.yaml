@@ -1,0 +1,114 @@
+problem:
+  id: problem_227
+  title: "Cross-Family Endpoint Evidence Triage Refresh"
+  slug: cross_family_endpoint_evidence_triage_refresh
+  created_at: 2026-05-23T06:11:37Z
+  source_candidate: "candidate_cross_family_endpoint_evidence_triage_refresh_20260523T055534Z"
+  contribution_route: "barrier_result"
+  source_type: "self_originated"
+  summary: |-
+    Refresh the endpoint-evidence triage matrix with the latest mutation and endpoint-boundary artifacts.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "empirical_demo"
+  success_metric: |-
+    Replay P208/P214/P216/P217/P219 with zero inherited drift; matrix must include at least five evidence families, exact source row counts from each report, zero unsupported_factor_claim rows, and explicit blocker_reason coverage for every denied family.
+  baseline: |-
+    P208 cross-family endpoint evidence triage matrix plus newer P214 CFRAC, P216 certificate mutation, P217 approximate-phi mutation, and P219 multiplier mutation reports.
+  selection_score: "8"
+  selection_rationale: |-
+    The original cross-family matrix predates several higher-value mutation and endpoint-boundary artifacts. A refresh would give the scheduler a non-specialist evidence map for deciding which closed barriers are paper sections and which are appendix material.
+  first_artifact: |-
+    Emit a refreshed triage matrix with family, source_row_count, denied_row_count, allowed_control_count, endpoint_payload_rule, mutation_guard_totals, blocker_reason, and unsupported_factor_claim labels.
+  claim_boundary: |-
+    Finite retained endpoint-evidence rows from completed local artifacts only; no new factor search, relation generation, interval generation, lattice reduction, GNFS tuning, GPU or remote compute, paid API, private credential, bounty, leaderboard, or practical RSA break.
+  stop_condition: |-
+    Stop if P208 already includes P214/P216/P217/P219-era mutation artifacts, if row counts cannot be reconciled, or if useful progress would require opening new arithmetic searches rather than summarizing retained evidence.
+  paper_potential: |-
+    Section potential: a cross-family endpoint evidence map. A non-specialist abstract can say multiple proposed factoring mechanisms fail for the same checkable reason: they retain source, recurrence, residue, or policy evidence but not the endpoint payload needed to compute a nontrivial factor.
+  next_thread_to_tug: |-
+    Use P208 as the matrix schema, then add the row and guard totals from P214, P216, P217, and P219 without changing their claims.
+  right_problem_rationale: |-
+    Fits precise factorization-barrier publication triage and starts from CPU-local artifact replay.
+  deprecation_check: |-
+    Deprecate before promotion if P208 has already been updated after 2026-05-23T05:49Z to include the same mutation-suite guard totals.
+  source_motivation: |-
+    P208 built the first cross-family endpoint-evidence matrix; P214, P216, P217, and P219 then added CFRAC, certificate, approximate-phi, and multiplier mutation/boundary evidence. A refresh can preserve the latest frontier state without opening permanent folders manually.
+  data_and_compute_plan: |-
+    CPU-local JSON/CSV replay and table emission; no new experiments beyond reading local artifact summaries, no GPUs, paid APIs, private credentials, bounties, leaderboards, remote accelerators, or GNFS tuning.
+  source_paths_or_urls:
+    - problem_208_cross_family_endpoint_evidence_triage_matrix/workstreams/P208-W01-cross-family-endpoint-evidence-triage-matrix/cross_family_endpoint_evidence_triage_matrix.json
+    - problem_214_cfrac_certificate_retention_endpoint_boundary/workstreams/P214-W01-cfrac-endpoint-retention-boundary-table/p214_cfrac_endpoint_boundary_report.json
+    - problem_216_factor_certificate_public_private_control_mutation_suite/workstreams/P216-W01-factor-certificate-control-mutation-suite/mutation_suite_report.json
+    - problem_217_approx_phi_balance_interval_mutation_suite/workstreams/P217-W01-approx-phi-balance-interval-mutation-suite/approx_phi_balance_interval_mutation_report.json
+    - problem_219_multiplier_certificate_transfer_payload_mutation_suite/workstreams/P219-W01-p204-payload-source-mutation-suite/p219_payload_source_mutation_report.json
+  publication_triage:
+    schema_version: publication_triage_v1
+    source: manager_closure_20260523T062402Z
+    abstract: |-
+      P227 completed a deterministic CPU-local refresh of the cross-family
+      endpoint-evidence triage matrix. W01 reads the retained P208, P214, P216,
+      P217, and P219 reports and emits a 28-row compact JSON/CSV matrix. The
+      artifact preserves exact source counts: P208 has 42 matrix rows, P214 has
+      117 CFRAC endpoint-boundary rows, P216 has 42 factor-certificate mutation
+      rows, P217 has 45 approximate-phi mutation rows, and P219 has 160
+      multiplier mutation rows over 20 retained P204 rows. Across the compact
+      rows it records 381 denied rows, 25 allowed control rows, nonempty
+      blocker reasons for every denied source class, and zero unsupported
+      factor-claim promotions. This is section-level endpoint-payload barrier
+      evidence, not a new factorization method or RSA break.
+    what_happened: |-
+      P227-W01 completed the scoped rerunnable matrix-refresh artifact, JSON
+      report, CSV matrix, manifest entry, and RESULT note. Manager verification
+      re-ran the self-test with manifest update and confirmed exact source-count
+      conservation, closed vocabulary, denied blocker coverage, guard total
+      conservation, zero unsupported factor-claim promotions, JSON parseability,
+      and manifest consistency.
+    why_it_matters: |-
+      The refreshed matrix gives a non-specialist evidence map for several
+      completed RSA-style semiprime barrier families. It shows that source,
+      recurrence, residue, policy, transfer, or mutation evidence is retained
+      only as boundary evidence unless the local row keeps the endpoint payload,
+      endpoint certificate, exact-square witness, or positive control required
+      by the source artifact.
+    stopped_because: |-
+      The declared finite refresh goal is complete and manager verification
+      passed. No P227-W02 is opened because remaining useful work would be paper
+      prose/table packaging of the checked artifact rather than a distinct
+      claim-bounded RSA-factorization solver task.
+    stop_category: goal_achieved
+    stop_label: "finite cross-family endpoint refresh complete"
+    recommendation: section_in_publication
+    recommendation_label: "Use as a cross-family endpoint-payload barrier section"
+    meta_review_score_100: 76
+    novelty_usefulness_score_100: 80
+    progress_score_100: 100
+    confidence_score_100: 88
+    evidence_kind: empirical_evaluation
+    evidence_label: "CPU-local 28-row matrix refresh over P208/P214/P216/P217/P219 with zero unsupported promotions"
+    started_at: "2026-05-23T06:11:37Z"
+    stopped_at: "2026-05-23T06:24:02Z"
+    reviewed_at: "2026-05-23T06:24:02Z"
+    evidence_paths:
+      - problem_227_cross_family_endpoint_evidence_triage_refresh/workstreams/P227-W01-cross-family-endpoint-evidence-refresh-matrix/build_cross_family_endpoint_evidence_refresh_matrix.py
+      - problem_227_cross_family_endpoint_evidence_triage_refresh/workstreams/P227-W01-cross-family-endpoint-evidence-refresh-matrix/p227_cross_family_endpoint_evidence_refresh_report.json
+      - problem_227_cross_family_endpoint_evidence_triage_refresh/workstreams/P227-W01-cross-family-endpoint-evidence-refresh-matrix/p227_cross_family_endpoint_evidence_refresh_matrix.csv
+      - problem_227_cross_family_endpoint_evidence_triage_refresh/workstreams/P227-W01-cross-family-endpoint-evidence-refresh-matrix/RESULT.md
+      - problem_227_cross_family_endpoint_evidence_triage_refresh/artifacts/manifest.json
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: "2026-05-23T06:24:02Z"
+  closed_by: "problem_227_manager"
+  close_reason: "success metric met; finite cross-family endpoint-evidence refresh archived as section evidence"
+  close_decision_basis: |-
+    P227-W01 met the finite refresh metric by replaying the named P208, P214,
+    P216, P217, and P219 local reports into a compact 28-row matrix while
+    preserving exact source counts: 42, 117, 42, 45, and 160 mutation rows over
+    20 retained P204 rows. The manager re-run of the self-test verified source
+    counts, closed vocabulary, blocker coverage for denied rows, guard total
+    conservation, zero unsupported factor-claim promotions, JSON parseability,
+    and manifest consistency. No new solver work order is opened because the
+    remaining action would be prose packaging, not a new RSA-factorization
+    artifact.

@@ -1,0 +1,94 @@
+problem:
+  id: problem_187
+  title: "Fermat Rounding-Policy Row-Level Endpoint Audit"
+  slug: fermat_rounding_policy_row_level_endpoint_audit
+  created_at: 2026-05-23T03:32:49Z
+  source_candidate: "candidate_fermat_rounding_policy_row_level_endpoint_audit_20260523T031557Z"
+  contribution_route: "barrier_result"
+  source_type: "self_originated"
+  summary: |-
+    Split the aggregate Fermat rounding-policy evidence into a row-level endpoint audit that preserves the exact first-success boundary and rejects public-window-only reductions.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "empirical_demo"
+  success_metric: |-
+    Emit a row-level or explicitly aggregate-marked table covering all P111 rounding variants retained by P174 and all P179 retained source groups with zero inherited drift; every public-window-only, rounding-policy-only, balance-only, source-only, and residue-density-only row must classify as non-endpoint unless exact first-success or factor payload is retained.
+  baseline: |-
+    P111 Fermat rounding endpoint-policy linter, P174 Fermat endpoint normal-form Lean bridge, and P179 square-gap balance/source endpoint regression.
+  selection_score: "8"
+  selection_rationale: |-
+    Close-prime Fermat methods are real only at the exact first-success endpoint. P174 notes aggregate granularity in the P111 rows; a row-level audit would make the barrier easier to publish and harder to overstate.
+  first_artifact: |-
+    Build a deterministic CPU replay table joining P111 rounding variants, P174 endpoint-normal-form rows, and P179 square-gap balance/source rows into exact_first_success_endpoint, public_window_only, rounding_policy_only, source_only, balance_only, residue_density_only, and unsupported_fermat_endpoint labels.
+  claim_boundary: |-
+    Finite close-prime, public-window, rounding-policy, balance-ratio, source-policy, residue-density, and exact Fermat endpoint rows only; no broad Fermat scan, no public close-prime detector, no hidden balance oracle, no Coppersmith/lattice/GNFS handoff, GPU or remote compute, paid API, private credential, bounty, leaderboard, or practical RSA break.
+  stop_condition: |-
+    Stop if P174 already exposes row-level P111 policy evidence sufficient for publication, if P111 aggregate variants cannot be tied to stable row identities, or if useful progress would require new close-prime enumeration.
+  paper_potential: |-
+    Appendix potential: a Fermat rounding-policy audit. A non-specialist abstract can say endpoint choices and rounding policies can change how a close-prime search is described, but they do not create a factor unless the exact first Fermat square or a retained factor payload is present.
+  next_thread_to_tug: |-
+    Start from P174's aggregate P111 row and rebuild the P111 variant-level classification without new searches, then compare with P179 source-only denials.
+  right_problem_rationale: |-
+    Fits semiprime square-gap and Fermat endpoint-barrier work with a concrete local first artifact.
+  deprecation_check: |-
+    Deprecate before promotion if the P174 report already contains publication-ready row-level P111 classifications or if P111 lacks stable variant identifiers.
+  source_motivation: |-
+    P174 closed the Fermat endpoint normal form but retained P111 as an aggregate row; P179 separately closed square-gap source-only denials. A row-level audit would close the publication gap without opening a new search route.
+  data_and_compute_plan: |-
+    CPU-local JSON/CSV replay only, with optional Std-only Lean blocker note; no broad Fermat scan, GPUs, paid APIs, private credentials, bounties, leaderboards, remote accelerators, or GNFS tuning.
+  source_paths_or_urls:
+    - problem_111_fermat_window_rounding_endpoint_policy_gate/workstreams/P111-W01-rounding-endpoint-policy-linter/rounding_endpoint_linter_report.json
+    - problem_111_fermat_window_rounding_endpoint_policy_gate/workstreams/P111-W01-rounding-endpoint-policy-linter/rounding_endpoint_variant_specs.json
+    - problem_174_fermat_window_endpoint_normal_form_kernel/workstreams/P174-W01-fermat-endpoint-normal-form-lean-bridge/fermat_endpoint_normal_form_report.json
+    - problem_179_square_gap_balance_source_endpoint_regression/workstreams/P179-W01-cross-source-endpoint-regression/p179_w01_endpoint_regression_report.json
+  publication_triage:
+    schema_version: publication_triage_v1
+    source: manager_closure_20260523T035413Z
+    abstract: |-
+      Problem 187 closed as appendix evidence for the Fermat endpoint barrier line. W01 expands P174's aggregate P111 rounding-policy denial into 405 stable P111 variant rows and appends 33 retained P174 rows plus 2,534 retained P179 rows or aggregate-only units. The replay records zero silent drops, zero invented aggregate joins, zero non-endpoint promotions, and zero inherited drift. W02 independently rechecked the W01 JSON report, compact Markdown table, manifest digests, predecessor counts, and endpoint-promotion guards over 2,972 normalized rows with zero verifier failures. The result is a row-level publication audit: endpoint and rounding conventions do not create factor evidence unless exact first-success, exact square-witness, or retained factor-payload evidence is present.
+    what_happened: "W01 completed the row-level endpoint replay over existing P111/P174/P179 artifacts, and W02 independently verified the replay, table, manifest digests, predecessor counts, and endpoint-promotion guards with zero failures."
+    why_it_matters: |-
+      The closed audit makes the close-prime Fermat barrier easier to publish: rounding and endpoint conventions can change how a search interval is described, but across these retained finite rows they do not create endpoint evidence unless the exact first Fermat square, an exact square witness, or a retained factor payload is present.
+    stopped_because: "The declared finite row-level audit and independent verifier are complete; further work would be manuscript packaging or an out-of-scope new Fermat search route."
+    stop_category: goal_achieved
+    stop_label: "row-level audit and independent verifier complete"
+    recommendation: appendix_or_footnote
+    recommendation_label: "Use as appendix evidence for the Fermat endpoint barrier"
+    meta_review_score_100: 78
+    novelty_usefulness_score_100: 82
+    progress_score_100: 100
+    confidence_score_100: 86
+    evidence_kind: empirical_evaluation
+    evidence_label: "CPU-local 2,972-row replay plus independent row/table/digest verifier"
+    started_at: "2026-05-23T03:32:49Z"
+    stopped_at: "2026-05-23T03:54:13Z"
+    evidence_paths:
+      - problem_187_fermat_rounding_policy_row_level_endpoint_audit/workstreams/P187-W01-row-level-endpoint-audit/p187_row_level_endpoint_audit.py
+      - problem_187_fermat_rounding_policy_row_level_endpoint_audit/workstreams/P187-W01-row-level-endpoint-audit/p187_w01_row_level_endpoint_audit_report.json
+      - problem_187_fermat_rounding_policy_row_level_endpoint_audit/workstreams/P187-W01-row-level-endpoint-audit/p187_w01_endpoint_audit_table.md
+      - problem_187_fermat_rounding_policy_row_level_endpoint_audit/workstreams/P187-W01-row-level-endpoint-audit/RESULT.md
+      - problem_187_fermat_rounding_policy_row_level_endpoint_audit/workstreams/P187-W02-row-table-independent-verifier/p187_w02_independent_verifier.py
+      - problem_187_fermat_rounding_policy_row_level_endpoint_audit/workstreams/P187-W02-row-table-independent-verifier/p187_w02_verification_report.json
+      - problem_187_fermat_rounding_policy_row_level_endpoint_audit/workstreams/P187-W02-row-table-independent-verifier/RESULT.md
+      - problem_187_fermat_rounding_policy_row_level_endpoint_audit/artifacts/manifest.json
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: "2026-05-23T03:54:13Z"
+  closed_by: "problem_187_manager"
+  close_reason: "success metric met; row-level Fermat endpoint audit verified and ready as appendix evidence"
+  close_decision_basis: |-
+    W01 covers the named local P111/P174/P179 predecessor artifacts with 405
+    P111 variant rows, 33 retained P174 rows, and 2,534 retained P179 rows or
+    aggregate-only units. It records zero silent drops, zero guessed aggregate
+    row expansions, zero non-endpoint promotions, and zero inherited drift. W02
+    independently parses the W01 report, compact table, manifest, and
+    predecessor JSON artifacts without importing the W01 replay script. The W02
+    self-test passed with zero verifier failures over 2,972 normalized rows, 8
+    W01 hash paths, zero non-endpoint label promotions, zero aggregate-only
+    promotions, and zero unjoined fail-closed policy mismatches. No new solver
+    order is opened because the finite audit is complete and any broader Fermat
+    search, public close-prime detector, Coppersmith/lattice/GNFS handoff,
+    remote/GPU compute, bounty, leaderboard, or practical RSA break claim is
+    outside this problem's boundary.

@@ -1,0 +1,55 @@
+{
+  "artifacts": [
+    {
+      "path": "workstreams/P063-W01-reciprocal-band-composition-kernel/reciprocal_band_composition_kernel.lean",
+      "sha256": "7665ece2b517830dd0a77b7b04ac985a9a03532bbc507fd3879a64f89f96cc0c",
+      "command": "lean problem_63_reciprocal_quotient_interval_composition_kernel/workstreams/P063-W01-reciprocal-band-composition-kernel/reciprocal_band_composition_kernel.lean",
+      "description": "Standalone Lean certificate for reciprocal leak-band plus declared factor-range composition."
+    },
+    {
+      "path": "workstreams/P063-W01-reciprocal-band-composition-kernel/replay_reciprocal_band_p019.py",
+      "sha256": "3760a0196c54f7b24db1322b620d1d7a6e65c864365805cc821c54a21a29a57b",
+      "command": "python3 problem_63_reciprocal_quotient_interval_composition_kernel/workstreams/P063-W01-reciprocal-band-composition-kernel/replay_reciprocal_band_p019.py --write-json",
+      "description": "Deterministic pure-Python exact integer replay for P019 reciprocal_floor_2T_over_p rows."
+    },
+    {
+      "path": "workstreams/P063-W01-reciprocal-band-composition-kernel/reciprocal_band_p019_replay.json",
+      "sha256": "bf0972cfb4cadadd06f854f25c3e712957b6834ae94ee0af09e58e7c24bb1cd5",
+      "command": "python3 -m json.tool problem_63_reciprocal_quotient_interval_composition_kernel/workstreams/P063-W01-reciprocal-band-composition-kernel/reciprocal_band_p019_replay.json >/dev/null",
+      "description": "Compact replay report: 396 reciprocal rows, zero endpoint/width/containment mismatches, source digests, and command lines."
+    },
+    {
+      "path": "workstreams/P063-W01-reciprocal-band-composition-kernel/RESULT.md",
+      "sha256": "69fc1b2136612c81dce84565f2185dd6ccbce95d6325f3a0906b64c89daf4aa9",
+      "command": "rg -n \"s[o]rry|adm[i]t|ax[i]om|uns[a]fe\" problem_63_reciprocal_quotient_interval_composition_kernel/workstreams/P063-W01-reciprocal-band-composition-kernel",
+      "description": "Workstream result note with commands, theorem names, replay summary, claim boundary, and paper effect."
+    },
+    {
+      "path": "workstreams/P063-W02-quotient-band-witness-composition-kernel/quotient_band_witness_composition_kernel.lean",
+      "sha256": "b50bb01c7d1bac6610c1199c9dd703bca8e15f70b201948876e05cc3e75d9d81",
+      "command": "lean problem_63_reciprocal_quotient_interval_composition_kernel/workstreams/P063-W02-quotient-band-witness-composition-kernel/quotient_band_witness_composition_kernel.lean",
+      "description": "Standalone Lean certificate for quotient leak-band, root-witness endpoints, and declared factor-range composition."
+    },
+    {
+      "path": "workstreams/P063-W02-quotient-band-witness-composition-kernel/replay_quotient_band_p019.py",
+      "sha256": "54e018c5bdf82d648bc387e1df8bcc9dc7f1b357c3a8d4cc5c8d579fbbb1ab6a",
+      "command": "python3 problem_63_reciprocal_quotient_interval_composition_kernel/workstreams/P063-W02-quotient-band-witness-composition-kernel/replay_quotient_band_p019.py --write-json",
+      "description": "Deterministic pure-Python exact integer replay for P019 quotient_floor_2U_times_q_over_p rows with RootSpec validation."
+    },
+    {
+      "path": "workstreams/P063-W02-quotient-band-witness-composition-kernel/quotient_band_p019_replay.json",
+      "sha256": "2ae42c147184e54d2a6bda950eca5602598e26f43502ebd68abb7120c40779d2",
+      "command": "python3 -m json.tool problem_63_reciprocal_quotient_interval_composition_kernel/workstreams/P063-W02-quotient-band-witness-composition-kernel/quotient_band_p019_replay.json >/dev/null",
+      "description": "Compact replay report: 396 quotient rows, zero endpoint/width/containment/root-witness mismatches, source digests, and command lines."
+    },
+    {
+      "path": "workstreams/P063-W02-quotient-band-witness-composition-kernel/RESULT.md",
+      "sha256": "de892dbb695d7d4c3d32c3385d65eced309619bf45f2956f94f5b491c5933a90",
+      "command": "rg -n \"s[o]rry|adm[i]t|ax[i]om|uns[a]fe\" problem_63_reciprocal_quotient_interval_composition_kernel/workstreams/P063-W02-quotient-band-witness-composition-kernel",
+      "description": "Workstream result note with commands, theorem names, replay summary, claim boundary, and paper effect."
+    }
+  ],
+  "created_at": "2026-05-22T08:12:11Z",
+  "problem": "problem_63",
+  "updated_at": "2026-05-22T08:39:35Z"
+}

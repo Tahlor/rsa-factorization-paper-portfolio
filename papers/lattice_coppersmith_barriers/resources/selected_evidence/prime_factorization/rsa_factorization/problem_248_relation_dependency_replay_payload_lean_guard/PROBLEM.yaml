@@ -1,0 +1,116 @@
+problem:
+  id: problem_248
+  title: "Relation Dependency Replay Payload Lean Guard"
+  slug: relation_dependency_replay_payload_lean_guard
+  created_at: 2026-05-23T07:53:42Z
+  source_candidate: "candidate_relation_dependency_replay_payload_lean_guard_20260523T071539Z"
+  contribution_route: "unpublished_formalization"
+  source_type: "self_originated"
+  summary: |-
+    Convert the closed relation-dependency replay/payload mutation suite into a Lean endpoint-permission guard.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "lean_proof"
+  success_metric: |-
+    Replay P110/P198/P234/P236 with zero inherited drift and zero unmapped labels; Lean must deny replay_field_missing, payload_join_missing, dependency_mask_only, and unsupported_dependency_claim rows unless endpoint_payload_present or an equivalent nontrivial endpoint constructor is retained.
+  baseline: |-
+    P110 relation payload join gate, P198 public-discovery payload bridge, P234 replay/payload mutation suite, and P236 cross-family endpoint schema core.
+  selection_score: "9"
+  selection_rationale: |-
+    P234 closed with 7,672 deterministic mutations and zero accepted dependency endpoints for missing replay or payload fields. A Lean guard is the narrow next step because it preserves that result as proof-facing endpoint hygiene rather than adding another empirical table.
+  first_artifact: |-
+    Build a Std-only Lean guard with replay_field_retained, replay_field_missing, payload_join_retained, payload_join_missing, dependency_mask_only, public_discovery_present, endpoint_payload_present, and unsupported_dependency_claim constructors.
+  claim_boundary: |-
+    Finite retained relation-dependency, replay-field, payload-join, public-discovery, dependency-mask, endpoint-payload, and nontrivial-endpoint rows only; no relation generation, matrix solving, dependency search, lattice/GNFS handoff, GPU or remote compute, paid API, private credential, bounty, leaderboard, or practical RSA break.
+  stop_condition: |-
+    Stop if P234 labels cannot be mapped exactly into P198/P236 endpoint constructors, if an existing Lean file already proves the replay/payload deletion guard, or if useful progress requires generating relations or solving new dependencies.
+  paper_potential: |-
+    Section potential: a relation-dependency certificate guard. A non-specialist abstract can say a dependency mask or public-discovery label is not enough to support an RSA factor claim; the replay fields and endpoint payload must still join exactly before a relation-derived certificate is evidence.
+  next_thread_to_tug: |-
+    Use P234's mutation report as the row spine, map accepted controls to P198 and P236 constructors, then expose the negative mutation families as denied Lean cases.
+  right_problem_rationale: |-
+    Fits exact-certificate verifier-boundary work, starts from a completed CPU-local mutation suite, and has a Lean-checkable first artifact.
+  deprecation_check: |-
+    Deprecate before promotion if another active problem has already formalized P234 replay/payload deletion semantics in Lean.
+  source_motivation: |-
+    P110 defined the replay/payload join boundary, P198 bridged public discovery with payload, P234 stress-tested replay and payload deletion, and P236 supplies a reusable endpoint-schema vocabulary.
+  data_and_compute_plan: |-
+    CPU-local JSON/CSV replay plus Std-only Lean; no relation generation, linear algebra, GPUs, paid APIs, private credentials, bounties, leaderboards, remote accelerators, or GNFS tuning.
+  source_paths_or_urls:
+    - problem_110_relation_dependency_replay_payload_join_gate/workstreams/P110-W01-relation-payload-join-linter/relation_payload_join_report.json
+    - problem_198_dependency_public_discovery_payload_lean_bridge/workstreams/P198-W01-public-discovery-payload-lean-bridge/p198_public_discovery_payload_bridge_report.json
+    - problem_198_dependency_public_discovery_payload_lean_bridge/workstreams/P198-W01-public-discovery-payload-lean-bridge/public_discovery_payload_bridge.lean
+    - problem_234_relation_dependency_replay_payload_mutation_suite/workstreams/P234-W01-replay-payload-mutation-suite/p234_replay_payload_mutation_report.json
+    - problem_234_relation_dependency_replay_payload_mutation_suite/workstreams/P234-W01-replay-payload-mutation-suite/p234_replay_payload_mutation_table.csv
+    - problem_236_cross_family_endpoint_schema_lean_core/workstreams/P236-W01-cross-family-endpoint-schema-lean-core/p236_endpoint_schema_core.lean
+    - problem_236_cross_family_endpoint_schema_lean_core/workstreams/P236-W01-cross-family-endpoint-schema-lean-core/p236_endpoint_schema_report.json
+  publication_triage:
+    schema_version: publication_triage_v1
+    source: manager_closure_20260523T080540Z
+    abstract: |-
+      Problem 248 closed after converting the P234 replay/payload mutation
+      boundary into a CPU-local checker and a Std-only Lean
+      endpoint-permission guard. W01 validates the named P110/P198/P234/P236
+      predecessor artifacts, preserves all eight P234 mutation families at 959
+      rows each, records 36 accepted retained replay/payload endpoint rows, and
+      records zero inherited drift, zero silent drops, zero invented
+      provenance, zero malformed mutation rows, zero unmapped mutation labels,
+      and zero denied-row endpoint promotions. The Lean predicate supports a
+      row only when it is drift-free and retains endpoint payload evidence or
+      an accepted P236 endpoint constructor, while denying replay-field
+      missing, payload-join missing, dependency-mask-only,
+      public-discovery-only, endpoint-payload-only, unsupported
+      dependency-claim, and malformed/drift rows. This is finite proof-facing
+      RSA relation-certificate hygiene, not relation generation, dependency
+      solving, factor recovery, or a practical RSA break.
+    what_happened: "P248-W01 completed the deterministic replay checker, compact JSON report, CSV summary, manifest entry, RESULT note, and Std-only Lean guard over the named local predecessor artifacts."
+    why_it_matters: |-
+      A relation dependency, dependency mask, or public-discovery label is not
+      by itself RSA factor evidence. The useful publication contribution is a
+      compact formal guard saying that replay fields and endpoint payload must
+      still join exactly, or an equivalent nontrivial endpoint constructor must
+      remain, before relation-derived certificate rows can support a factor
+      claim.
+    stopped_because: "The scoped W01 success metric is met; further solver work would repackage the same finite guard or broaden into new relation generation, dependency solving, factor search, lattice/GNFS/Coppersmith experiments, remote compute, or practical RSA-break claims outside P248's boundary."
+    stop_category: goal_achieved
+    stop_label: "finite replay/payload Lean guard complete"
+    recommendation: section_in_publication
+    recommendation_label: "Use as relation-dependency certificate guard section material"
+    meta_review_score_100: 72
+    novelty_usefulness_score_100: 84
+    progress_score_100: 100
+    confidence_score_100: 83
+    evidence_kind: mixed_evidence
+    evidence_label: "CPU-local replay checker plus Std-only Lean replay/payload guard"
+    started_at: "2026-05-23T07:53:42Z"
+    stopped_at: "2026-05-23T08:05:40Z"
+    reviewed_at: "2026-05-23T08:05:40Z"
+    evidence_paths:
+      - problem_248_relation_dependency_replay_payload_lean_guard/manager_reviews/20260523T075520Z_initial_manager_review.md
+      - problem_248_relation_dependency_replay_payload_lean_guard/manager_reviews/20260523T080540Z_closure_review.md
+      - problem_248_relation_dependency_replay_payload_lean_guard/work_orders/P248-W01-relation-dependency-replay-payload-lean-guard.yaml
+      - problem_248_relation_dependency_replay_payload_lean_guard/workstreams/P248-W01-relation-dependency-replay-payload-lean-guard/RESULT.md
+      - problem_248_relation_dependency_replay_payload_lean_guard/workstreams/P248-W01-relation-dependency-replay-payload-lean-guard/p248_replay_payload_guard_report.json
+      - problem_248_relation_dependency_replay_payload_lean_guard/workstreams/P248-W01-relation-dependency-replay-payload-lean-guard/p248_replay_payload_guard_summary.csv
+      - problem_248_relation_dependency_replay_payload_lean_guard/workstreams/P248-W01-relation-dependency-replay-payload-lean-guard/replay_payload_guard.lean
+      - problem_248_relation_dependency_replay_payload_lean_guard/artifacts/manifest.json
+      - problem_234_relation_dependency_replay_payload_mutation_suite/workstreams/P234-W01-replay-payload-mutation-suite/p234_replay_payload_mutation_report.json
+      - problem_198_dependency_public_discovery_payload_lean_bridge/workstreams/P198-W01-public-discovery-payload-lean-bridge/public_discovery_payload_bridge.lean
+      - problem_236_cross_family_endpoint_schema_lean_core/workstreams/P236-W01-cross-family-endpoint-schema-lean-core/p236_endpoint_schema_core.lean
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: "2026-05-23T08:05:40Z"
+  closed_by: "problem_248_manager"
+  close_reason: "success metric met; finite replay/payload endpoint-permission Lean guard complete"
+  close_decision_basis: |-
+    P248-W01 passes the replay checker self-test, JSON and manifest parse
+    gates, proof-token scan, and local Lean check. The artifact validates exact
+    P110/P198/P234/P236 predecessor expectations, preserves all eight P234
+    mutation families at 959 rows each, records 36 retained replay/payload
+    endpoint acceptances, and records zero inherited drift, zero unmapped
+    labels, zero silent drops, zero invented provenance, zero malformed rows,
+    and zero denied-row endpoint promotions. No second solver work order is
+    opened because the finite formal route is complete and remaining useful
+    work is publication packaging or a broader source-schema problem.

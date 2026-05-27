@@ -1,0 +1,116 @@
+problem:
+  id: problem_723
+  title: "P679 Denial-Reason Minimal Counterexample Corpus"
+  slug: p679_denial_reason_minimal_counterexample_corpus
+  created_at: 2026-05-25T08:03:20Z
+  source_candidate: "candidate_p679_denial_reason_minimal_counterexample_corpus_20260525T075032Z"
+  contribution_route: "barrier_result"
+  source_type: "self_originated"
+  summary: |-
+    Reduce the P679 denied family-boundary rows to a row-local minimal counterexample corpus that shows exactly which missing retained field, witness link, product payload, or source identity blocks promotion to P011 factor-certificate evidence.
+  domain: "cryptanalysis"
+  field: "cryptanalysis"
+  progress_mode: "barrier_note"
+  success_metric: |-
+    Report covers normalized_p679_rows=2761, denied_row_count=2625, denial_reason_classes>=8, family_count>=7, minimal_counterexample_rows<=80, p011_validator_acceptance_count_for_denials=0, invented_field_count=0, inferred_row_identity_count=0, duplicate_predecessor_rows_promoted=0, solver_execution_count=0, unsupported_factor_claims=0, and Lean checks one representative fail-closed theorem per denial class.
+  baseline: |-
+    P679 family-boundary P011 witness checker report/CSV, P643 retained minimal field schema, P011 validator, and the pending P722 accepted-witness replay manifest as the positive-control complement.
+  selection_score: "9"
+  selection_rationale: |-
+    The highest-scoring factor-certificate lane has no active paper-lane follow-up in the generated research directions, while P011/P643/P679 are the most referenced certificate hubs. P722 covers accepted witness replay; the complementary nonduplicate artifact is an exhaustive minimal denial corpus explaining why the remaining 2625 family-boundary rows are not certificate evidence. This gives publication triage a clear negative result rather than another adjacency table: certificate rejection is caused by specific missing retained fields, not by scheduler policy or prose labels.
+  first_artifact: |-
+    CPU-local reducer report/CSV plus Std-only Lean skeleton over minimal P679 denial witnesses and P011 validator rejection controls.
+  claim_boundary: |-
+    Finite replay and reduction of existing toy RSA-semiprime P679 denied rows only; no new factor search, leakage discovery, relation generation, Coppersmith/lattice/GNFS execution, GPU/remote compute, or practical RSA-break claim.
+  stop_condition: |-
+    Stop after one minimal denial corpus and Lean skeleton, or earlier if a refreshed graph already contains an exhaustive P679 denial-reason minimizer; also stop if any row needs invented fields, if a denied row validates as P011 evidence, or if the work merely republishes P679 counters.
+  paper_potential: |-
+    Section potential: a reader-facing negative certificate atlas showing that summary, bridge-only, and mutation rows fail for concrete row-local reasons, paired with P722 accepted-row replay as positive control evidence.
+  next_thread_to_tug: |-
+    Open W01 for P679 Denial-Reason Minimal Counterexample Corpus: group all nonaccepted P679 rows by family, row_role, denial_reason, and missing retained-field status; select one or two minimal representatives per class; run the local P011 validator on reconstructed controls without inventing fields; emit report.json, p679_minimal_denial_rows.csv, and P679DenialReasonMinimalCounterexamples.lean.
+  right_problem_rationale: |-
+    This is a precise RSA-semiprime factor-certificate barrier over the central P011/P679 evidence path, not generic audit work, manuscript polishing, or solver tuning.
+  deprecation_check: |-
+    Not already solved: P679 gives full row counts and verdicts, and P722 is scoped to accepted witness replay, but the graph contains no minimal denial-reason corpus with validator rejection controls. Deprecate if P722 expands to the same exhaustive denial minimizer, if W01 only restates P679 counters, or if row fields must be inferred.
+  source_motivation: |-
+    The current graph names P011, P643, and P679 as the largest certificate hubs and the certificate_multiplier_controls paper lane as the top publishability lane. P679 records 2465 summary/blocker negatives and 160 bridge-only rows, but there is no graph artifact that compresses those denials into minimal, validator-backed counterexamples.
+  data_and_compute_plan: |-
+    Create workstreams/W01-p679-denial-reason-minimal-counterexample-corpus/build_p679_denial_minimizer.py, then run python3 workstreams/W01-p679-denial-reason-minimal-counterexample-corpus/build_p679_denial_minimizer.py --p679-report problem_679_family_boundary_p011_factor_certificate_witness_checker/workstreams/P679-W01-family-boundary-p011-witness-checker/report.json --p679-rows problem_679_family_boundary_p011_factor_certificate_witness_checker/workstreams/P679-W01-family-boundary-p011-witness-checker/p011_witness_rows.csv --p643-report problem_643_retained_certificate_minimal_field_schema/workstreams/P643-W01-retained-certificate-minimal-field-schema/report.json --p011-validator problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/validate_certificates.py --p722-problem problem_722_p679_accepted_witness_validator_replay_manifest/PROBLEM.yaml --out-json workstreams/W01-p679-denial-reason-minimal-counterexample-corpus/report.json --out-csv workstreams/W01-p679-denial-reason-minimal-counterexample-corpus/p679_minimal_denial_rows.csv --out-lean workstreams/W01-p679-denial-reason-minimal-counterexample-corpus/P679DenialReasonMinimalCounterexamples.lean; python3 -m json.tool workstreams/W01-p679-denial-reason-minimal-counterexample-corpus/report.json >/tmp/p679_denial_minimizer.json; lean workstreams/W01-p679-denial-reason-minimal-counterexample-corpus/P679DenialReasonMinimalCounterexamples.lean.
+  graph_family: |-
+    multiplier_factor_certificate
+  predecessor_spine: |-
+    P011, P643, P679, P722
+  graph_duplicate_check: |-
+    not duplicate after manager consolidation review at 2026-05-25T08:44:24Z: the regenerated 2026-05-25T08:41:09+00:00 portfolio graph and duplicate-risk report, 2026-05-25T08:41:10+00:00 watch status, research-direction files, and certificate_multiplier_controls context pack were compared against the P011/P643/P679/P722 predecessor spine and the completed W01 artifact. The graph now indexes P723 as dashboard-active and duplicate-sensitive with retain_independent policy. P679 emits the 2761-row family-boundary classifier, P722 owns accepted-witness replay, and W01 adds the distinct row-local minimal denial-reason report/CSV/Lean corpus for the 2625 nonaccepted P679 rows. No reviewed predecessor emits the same minimized denial corpus or representative P011 fail-closed controls. Close the route as complete; reopen only if a future graph-backed review records a new nonduplicate artifact delta beyond W01 and P722.
+  graph_new_artifact_delta: |-
+    Completed minimal denial-reason report/CSV/Lean skeleton covering all nonaccepted P679 rows and proving representative summary, bridge-only, mutation, and missing-field rows fail closed.
+  paper_lane: certificate_multiplier_controls
+  research_direction_priority: 71
+  main_search_effort: priority
+  manager_decision: consolidate
+  manager_action: close_completed_nonduplicate_artifact
+  manager_decision_at: "2026-05-25T08:44:24Z"
+  manager_decision_basis: |-
+    Consolidate and close the current certificate_multiplier_controls route as goal achieved. P722 occupies the accepted-witness positive-control side of P679; P723 now supplies the complementary negative-control corpus over nonaccepted P679 rows. W01 did not merely republish P679 counters, did not expand into accepted-row replay, required no inferred certificate/product/source/row fields, validated no denied row as P011 evidence, and produced a checked report/CSV/Lean skeleton. No W02 is authorized without a future graph-backed nonduplicate artifact delta.
+  source_paths_or_urls:
+    - agent_system.yaml
+    - agent_scheduler/RESEARCH_AGENT_SYSTEM.md
+    - agent_scheduler/PROBLEM_SELECTION_STANDARDS.md
+    - agent_scheduler/prompts/manager_turn_v2.md
+    - agent_scheduler/prompts/researcher_turn.md
+    - ../reports/portfolio_graph/portfolio_graph.md
+    - ../reports/portfolio_graph/duplicate_risk_report.md
+    - ../reports/portfolio_graph/watch_status.json
+    - ../reports/research_directions/research_directions.md
+    - ../reports/research_directions/archive_index.md
+    - ../reports/research_directions/research_directions.json
+    - ../reports/research_directions/papers/certificate_multiplier_controls.md
+    - problem_679_family_boundary_p011_factor_certificate_witness_checker/workstreams/P679-W01-family-boundary-p011-witness-checker/report.json
+    - problem_679_family_boundary_p011_factor_certificate_witness_checker/workstreams/P679-W01-family-boundary-p011-witness-checker/p011_witness_rows.csv
+    - problem_643_retained_certificate_minimal_field_schema/workstreams/P643-W01-retained-certificate-minimal-field-schema/report.json
+    - problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/validate_certificates.py
+    - problem_722_p679_accepted_witness_validator_replay_manifest/PROBLEM.yaml
+  publication_triage:
+    schema_version: publication_triage_v1
+    source: manager_consolidation_20260525T084424Z
+    abstract: |-
+      P723-W01 produced a CPU-local denial minimizer for the nonaccepted P679 family-boundary rows, and manager review consolidated it into the certificate_multiplier_controls paper lane. The checked report classifies all 2625 rows whose verdict is not accepted_retained_positive_p011_witness, emits an 80-row representative CSV, records 12 coarse denial classes and 1711 full row-local denial groups, and checks a Std-only Lean skeleton for the fail-closed boundary. P722 remains the accepted-witness positive-control complement. No factor search, new leakage discovery, or practical RSA break is claimed.
+    what_happened: "Worker completed P723-W01 with report.json, p679_minimal_denial_rows.csv, P679DenialReasonMinimalCounterexamples.lean, RESULT.md, manifest evidence, and durable claim/state updates; manager review then closed the one-artifact route as a completed nonduplicate paper-lane contribution."
+    why_it_matters: |-
+      Section potential: a reader-facing negative certificate atlas showing that summary, bridge-only, and mutation rows fail for concrete row-local reasons, paired with P722 accepted-row replay as positive control evidence.
+    stopped_because: "The single manager-authorized denial-minimizer artifact is complete and remains nonduplicate against the refreshed graph; further immediate solver work would be paper assembly, repeated P679 counters, or P722 accepted-row replay unless a future graph-backed review records a new artifact delta."
+    stop_category: goal_achieved
+    stop_label: "W01 denial-minimizer artifact complete and consolidated"
+    recommendation: section_in_publication
+    recommendation_label: "Use as a certificate-multiplier negative-control section beside P722"
+    meta_review_score_100: 80
+    novelty_usefulness_score_100: 80
+    progress_score_100: 100
+    confidence_score_100: 82
+    evidence_kind: mixed_evidence
+    evidence_label: "CPU-local denial reducer report plus Std-only Lean skeleton"
+    started_at: "2026-05-25T08:03:20Z"
+    stopped_at: "2026-05-25T08:44:24Z"
+    paper_lane: certificate_multiplier_controls
+    manager_decision: consolidate
+    manager_action: close_completed_nonduplicate_artifact
+    manager_decision_at: "2026-05-25T08:44:24Z"
+    evidence_paths:
+      - problem_723_p679_denial_reason_minimal_counterexample_corpus/manager_reviews/20260525T080543Z_initial_manager_review.md
+      - problem_723_p679_denial_reason_minimal_counterexample_corpus/work_orders/P723-W01-p679-denial-reason-minimal-counterexample-corpus.yaml
+      - problem_723_p679_denial_reason_minimal_counterexample_corpus/workstreams/P723-W01-p679-denial-reason-minimal-counterexample-corpus/build_p679_denial_minimizer.py
+      - problem_723_p679_denial_reason_minimal_counterexample_corpus/workstreams/P723-W01-p679-denial-reason-minimal-counterexample-corpus/report.json
+      - problem_723_p679_denial_reason_minimal_counterexample_corpus/workstreams/P723-W01-p679-denial-reason-minimal-counterexample-corpus/p679_minimal_denial_rows.csv
+      - problem_723_p679_denial_reason_minimal_counterexample_corpus/workstreams/P723-W01-p679-denial-reason-minimal-counterexample-corpus/P679DenialReasonMinimalCounterexamples.lean
+      - problem_723_p679_denial_reason_minimal_counterexample_corpus/workstreams/P723-W01-p679-denial-reason-minimal-counterexample-corpus/RESULT.md
+      - problem_723_p679_denial_reason_minimal_counterexample_corpus/manager_reviews/20260525T084424Z_consolidation_review.md
+      - problem_679_family_boundary_p011_factor_certificate_witness_checker/workstreams/P679-W01-family-boundary-p011-witness-checker/report.json
+      - problem_679_family_boundary_p011_factor_certificate_witness_checker/workstreams/P679-W01-family-boundary-p011-witness-checker/p011_witness_rows.csv
+      - problem_722_p679_accepted_witness_validator_replay_manifest/work_orders/P722-W01-p679-accepted-witness-validator-replay.yaml
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  active_work_order: ""
+  last_completed_work_order: P723-W01-p679-denial-reason-minimal-counterexample-corpus
+  last_manager_review_at: "2026-05-25T08:44:24Z"

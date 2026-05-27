@@ -1,0 +1,586 @@
+{
+  "ambiguity_audit": {
+    "max_additional_inferred_bit_fraction": 0.0,
+    "outcome": "fixed_windows_failed_threshold_with_ambiguity_witnesses",
+    "threshold": 0.25,
+    "witnesses": [
+      {
+        "bit_size": 16,
+        "compatible_completion_count": 2,
+        "completion_a": {
+          "carry_sequence": [
+            0,
+            0
+          ],
+          "local_bits": {
+            "p0": 1,
+            "p1": 0,
+            "q0": 1,
+            "q1": 0
+          }
+        },
+        "completion_b": {
+          "carry_sequence": [
+            0,
+            1
+          ],
+          "local_bits": {
+            "p0": 1,
+            "p1": 1,
+            "q0": 1,
+            "q1": 1
+          }
+        },
+        "iteration": 1,
+        "sample_id": 0,
+        "window_end": 1,
+        "window_start": 1,
+        "window_width": 1
+      },
+      {
+        "bit_size": 16,
+        "compatible_completion_count": 16,
+        "completion_a": {
+          "carry_sequence": [
+            0,
+            0
+          ],
+          "local_bits": {
+            "p0": 1,
+            "p1": 1,
+            "p2": 0,
+            "q0": 1,
+            "q1": 1,
+            "q2": 0
+          }
+        },
+        "completion_b": {
+          "carry_sequence": [
+            0,
+            0
+          ],
+          "local_bits": {
+            "p0": 1,
+            "p1": 0,
+            "p2": 1,
+            "q0": 1,
+            "q1": 0,
+            "q2": 0
+          }
+        },
+        "iteration": 1,
+        "sample_id": 0,
+        "window_end": 2,
+        "window_start": 2,
+        "window_width": 1
+      },
+      {
+        "bit_size": 16,
+        "compatible_completion_count": 2,
+        "completion_a": {
+          "carry_sequence": [
+            0,
+            0,
+            0
+          ],
+          "local_bits": {
+            "p0": 1,
+            "p1": 0,
+            "q0": 1,
+            "q1": 0
+          }
+        },
+        "completion_b": {
+          "carry_sequence": [
+            0,
+            0,
+            1
+          ],
+          "local_bits": {
+            "p0": 1,
+            "p1": 1,
+            "q0": 1,
+            "q1": 1
+          }
+        },
+        "iteration": 1,
+        "sample_id": 0,
+        "window_end": 1,
+        "window_start": 0,
+        "window_width": 2
+      },
+      {
+        "bit_size": 16,
+        "compatible_completion_count": 4,
+        "completion_a": {
+          "carry_sequence": [
+            0,
+            0,
+            0
+          ],
+          "local_bits": {
+            "p0": 1,
+            "p1": 0,
+            "p2": 1,
+            "q0": 1,
+            "q1": 0,
+            "q2": 0
+          }
+        },
+        "completion_b": {
+          "carry_sequence": [
+            0,
+            1,
+            1
+          ],
+          "local_bits": {
+            "p0": 1,
+            "p1": 1,
+            "p2": 1,
+            "q0": 1,
+            "q1": 1,
+            "q2": 0
+          }
+        },
+        "iteration": 1,
+        "sample_id": 0,
+        "window_end": 2,
+        "window_start": 1,
+        "window_width": 2
+      },
+      {
+        "bit_size": 16,
+        "compatible_completion_count": 4,
+        "completion_a": {
+          "carry_sequence": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "local_bits": {
+            "p0": 1,
+            "p1": 0,
+            "p2": 1,
+            "q0": 1,
+            "q1": 0,
+            "q2": 0
+          }
+        },
+        "completion_b": {
+          "carry_sequence": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "local_bits": {
+            "p0": 1,
+            "p1": 1,
+            "p2": 1,
+            "q0": 1,
+            "q1": 1,
+            "q2": 0
+          }
+        },
+        "iteration": 1,
+        "sample_id": 0,
+        "window_end": 2,
+        "window_start": 0,
+        "window_width": 3
+      },
+      {
+        "bit_size": 16,
+        "compatible_completion_count": 8,
+        "completion_a": {
+          "carry_sequence": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "local_bits": {
+            "p0": 1,
+            "p1": 0,
+            "p2": 1,
+            "p3": 0,
+            "q0": 1,
+            "q1": 0,
+            "q2": 0,
+            "q3": 0
+          }
+        },
+        "completion_b": {
+          "carry_sequence": [
+            0,
+            1,
+            1,
+            1
+          ],
+          "local_bits": {
+            "p0": 1,
+            "p1": 1,
+            "p2": 1,
+            "p3": 0,
+            "q0": 1,
+            "q1": 1,
+            "q2": 0,
+            "q3": 0
+          }
+        },
+        "iteration": 1,
+        "sample_id": 0,
+        "window_end": 3,
+        "window_start": 1,
+        "window_width": 3
+      },
+      {
+        "bit_size": 16,
+        "compatible_completion_count": 8,
+        "completion_a": {
+          "carry_sequence": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "local_bits": {
+            "p0": 1,
+            "p1": 0,
+            "p2": 1,
+            "p3": 0,
+            "q0": 1,
+            "q1": 0,
+            "q2": 0,
+            "q3": 0
+          }
+        },
+        "completion_b": {
+          "carry_sequence": [
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          "local_bits": {
+            "p0": 1,
+            "p1": 1,
+            "p2": 1,
+            "p3": 0,
+            "q0": 1,
+            "q1": 1,
+            "q2": 0,
+            "q3": 0
+          }
+        },
+        "iteration": 1,
+        "sample_id": 0,
+        "window_end": 3,
+        "window_start": 0,
+        "window_width": 4
+      },
+      {
+        "bit_size": 16,
+        "compatible_completion_count": 16,
+        "completion_a": {
+          "carry_sequence": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "local_bits": {
+            "p0": 1,
+            "p1": 0,
+            "p2": 1,
+            "p3": 0,
+            "p4": 0,
+            "q0": 1,
+            "q1": 0,
+            "q2": 0,
+            "q3": 0,
+            "q4": 0
+          }
+        },
+        "completion_b": {
+          "carry_sequence": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "local_bits": {
+            "p0": 1,
+            "p1": 0,
+            "p2": 0,
+            "p3": 0,
+            "p4": 0,
+            "q0": 1,
+            "q1": 0,
+            "q2": 1,
+            "q3": 0,
+            "q4": 0
+          }
+        },
+        "iteration": 1,
+        "sample_id": 0,
+        "window_end": 4,
+        "window_start": 1,
+        "window_width": 4
+      }
+    ]
+  },
+  "metadata": {
+    "bit_sizes": [
+      16,
+      17,
+      18
+    ],
+    "max_iterations": 8,
+    "rule": "WECP-w",
+    "rule_description": "Windowed Exact Carry Projection: for each contiguous multiplication-column window of width w, enumerate all assignments to factor bits appearing in that window and all compatible carry values under the current domains; project the allowed values back to factor-bit and carry domains and iterate to a fixpoint.",
+    "samples_per_size": 1,
+    "seed": 20260521,
+    "uses_external_solver": false,
+    "uses_gpu_or_remote_accelerator": false,
+    "windows": [
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "rows": [
+    {
+      "additional_inferred_bit_fraction": 0.0,
+      "additional_inferred_bits": 0,
+      "all_inferred_singletons_agree": true,
+      "baseline_inferred_factor_bits": 4,
+      "bit_size": 16,
+      "contradiction_count": 0,
+      "factor_bits": 8,
+      "iterations": 3,
+      "rule": "WECP-w",
+      "runtime_seconds": 0.735149,
+      "sample_id": 0,
+      "unresolved_entropy_proxy": 12.0,
+      "window_inferred_factor_bits": 4,
+      "window_width": 1
+    },
+    {
+      "additional_inferred_bit_fraction": 0.0,
+      "additional_inferred_bits": 0,
+      "all_inferred_singletons_agree": true,
+      "baseline_inferred_factor_bits": 4,
+      "bit_size": 16,
+      "contradiction_count": 0,
+      "factor_bits": 8,
+      "iterations": 3,
+      "rule": "WECP-w",
+      "runtime_seconds": 1.09031,
+      "sample_id": 0,
+      "unresolved_entropy_proxy": 12.0,
+      "window_inferred_factor_bits": 4,
+      "window_width": 2
+    },
+    {
+      "additional_inferred_bit_fraction": 0.0,
+      "additional_inferred_bits": 0,
+      "all_inferred_singletons_agree": true,
+      "baseline_inferred_factor_bits": 4,
+      "bit_size": 16,
+      "contradiction_count": 0,
+      "factor_bits": 8,
+      "iterations": 2,
+      "rule": "WECP-w",
+      "runtime_seconds": 0.779213,
+      "sample_id": 0,
+      "unresolved_entropy_proxy": 12.0,
+      "window_inferred_factor_bits": 4,
+      "window_width": 3
+    },
+    {
+      "additional_inferred_bit_fraction": 0.0,
+      "additional_inferred_bits": 0,
+      "all_inferred_singletons_agree": true,
+      "baseline_inferred_factor_bits": 4,
+      "bit_size": 16,
+      "contradiction_count": 0,
+      "factor_bits": 8,
+      "iterations": 2,
+      "rule": "WECP-w",
+      "runtime_seconds": 0.863079,
+      "sample_id": 0,
+      "unresolved_entropy_proxy": 12.0,
+      "window_inferred_factor_bits": 4,
+      "window_width": 4
+    },
+    {
+      "additional_inferred_bit_fraction": 0.0,
+      "additional_inferred_bits": 0,
+      "all_inferred_singletons_agree": true,
+      "baseline_inferred_factor_bits": 4,
+      "bit_size": 17,
+      "contradiction_count": 0,
+      "factor_bits": 9,
+      "iterations": 5,
+      "rule": "WECP-w",
+      "runtime_seconds": 6.447575,
+      "sample_id": 0,
+      "unresolved_entropy_proxy": 14.0,
+      "window_inferred_factor_bits": 4,
+      "window_width": 1
+    },
+    {
+      "additional_inferred_bit_fraction": 0.0,
+      "additional_inferred_bits": 0,
+      "all_inferred_singletons_agree": true,
+      "baseline_inferred_factor_bits": 4,
+      "bit_size": 17,
+      "contradiction_count": 0,
+      "factor_bits": 9,
+      "iterations": 4,
+      "rule": "WECP-w",
+      "runtime_seconds": 8.547292,
+      "sample_id": 0,
+      "unresolved_entropy_proxy": 14.0,
+      "window_inferred_factor_bits": 4,
+      "window_width": 2
+    },
+    {
+      "additional_inferred_bit_fraction": 0.0,
+      "additional_inferred_bits": 0,
+      "all_inferred_singletons_agree": true,
+      "baseline_inferred_factor_bits": 4,
+      "bit_size": 17,
+      "contradiction_count": 0,
+      "factor_bits": 9,
+      "iterations": 4,
+      "rule": "WECP-w",
+      "runtime_seconds": 9.23933,
+      "sample_id": 0,
+      "unresolved_entropy_proxy": 14.0,
+      "window_inferred_factor_bits": 4,
+      "window_width": 3
+    },
+    {
+      "additional_inferred_bit_fraction": 0.0,
+      "additional_inferred_bits": 0,
+      "all_inferred_singletons_agree": true,
+      "baseline_inferred_factor_bits": 4,
+      "bit_size": 17,
+      "contradiction_count": 0,
+      "factor_bits": 9,
+      "iterations": 5,
+      "rule": "WECP-w",
+      "runtime_seconds": 12.68593,
+      "sample_id": 0,
+      "unresolved_entropy_proxy": 14.0,
+      "window_inferred_factor_bits": 4,
+      "window_width": 4
+    },
+    {
+      "additional_inferred_bit_fraction": 0.0,
+      "additional_inferred_bits": 0,
+      "all_inferred_singletons_agree": true,
+      "baseline_inferred_factor_bits": 4,
+      "bit_size": 18,
+      "contradiction_count": 0,
+      "factor_bits": 9,
+      "iterations": 3,
+      "rule": "WECP-w",
+      "runtime_seconds": 3.898228,
+      "sample_id": 0,
+      "unresolved_entropy_proxy": 14.0,
+      "window_inferred_factor_bits": 4,
+      "window_width": 1
+    },
+    {
+      "additional_inferred_bit_fraction": 0.0,
+      "additional_inferred_bits": 0,
+      "all_inferred_singletons_agree": true,
+      "baseline_inferred_factor_bits": 4,
+      "bit_size": 18,
+      "contradiction_count": 0,
+      "factor_bits": 9,
+      "iterations": 4,
+      "rule": "WECP-w",
+      "runtime_seconds": 7.516413,
+      "sample_id": 0,
+      "unresolved_entropy_proxy": 14.0,
+      "window_inferred_factor_bits": 4,
+      "window_width": 2
+    },
+    {
+      "additional_inferred_bit_fraction": 0.0,
+      "additional_inferred_bits": 0,
+      "all_inferred_singletons_agree": true,
+      "baseline_inferred_factor_bits": 4,
+      "bit_size": 18,
+      "contradiction_count": 0,
+      "factor_bits": 9,
+      "iterations": 3,
+      "rule": "WECP-w",
+      "runtime_seconds": 6.525341,
+      "sample_id": 0,
+      "unresolved_entropy_proxy": 14.0,
+      "window_inferred_factor_bits": 4,
+      "window_width": 3
+    },
+    {
+      "additional_inferred_bit_fraction": 0.0,
+      "additional_inferred_bits": 0,
+      "all_inferred_singletons_agree": true,
+      "baseline_inferred_factor_bits": 4,
+      "bit_size": 18,
+      "contradiction_count": 0,
+      "factor_bits": 9,
+      "iterations": 3,
+      "rule": "WECP-w",
+      "runtime_seconds": 7.141975,
+      "sample_id": 0,
+      "unresolved_entropy_proxy": 14.0,
+      "window_inferred_factor_bits": 4,
+      "window_width": 4
+    }
+  ],
+  "samples": [
+    {
+      "N": "36581",
+      "bit_size": 16,
+      "factor_bits": 8,
+      "generated_truth_for_validation_not_used_by_propagation": {
+        "p": "233",
+        "q": "157"
+      },
+      "sample_id": 0,
+      "seed": 20260521
+    },
+    {
+      "N": "110633",
+      "bit_size": 17,
+      "factor_bits": 9,
+      "generated_truth_for_validation_not_used_by_propagation": {
+        "p": "317",
+        "q": "349"
+      },
+      "sample_id": 0,
+      "seed": 20260521
+    },
+    {
+      "N": "181451",
+      "bit_size": 18,
+      "factor_bits": 9,
+      "generated_truth_for_validation_not_used_by_propagation": {
+        "p": "431",
+        "q": "421"
+      },
+      "sample_id": 0,
+      "seed": 20260521
+    }
+  ]
+}

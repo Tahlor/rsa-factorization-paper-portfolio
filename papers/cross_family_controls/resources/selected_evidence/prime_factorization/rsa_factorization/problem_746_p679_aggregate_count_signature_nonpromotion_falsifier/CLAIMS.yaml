@@ -1,0 +1,29 @@
+claims:
+  - id: P746-C1
+    status: checked
+    statement: >-
+      Over the fixed local P742/P744/P745/P732 artifact universe, the P746 W01
+      aggregate/count-signature report verifies 240 positive P742 packages, six
+      row-local guards, 12280 P745 digest-alias rows, seven aggregate signature
+      kinds, 74 generated aggregate/count signature rows, 61 count-signature
+      collision classes, zero count-signature admissions, zero row-order or
+      aggregate-only identity inference, zero invented fields, zero P744 subset
+      counter drift, zero predecessor rows promoted as new factor evidence,
+      zero solver/search/remote/GPU executions, and zero unsupported factor
+      claims. The checked artifact supports only the finite nonpromotion claim
+      that cardinality summaries, guard-count vectors, admission-class
+      histograms, row-order-free family/source bags, omitted-guard subset
+      counts, package-class bags, and digest-alias bucket counts do not replace
+      row-local P679 package-integrity guards.
+    evidence:
+      - problem_746_p679_aggregate_count_signature_nonpromotion_falsifier/workstreams/P746-W01-p679-aggregate-count-signature-nonpromotion-falsifier/report.json
+      - problem_746_p679_aggregate_count_signature_nonpromotion_falsifier/workstreams/P746-W01-p679-aggregate-count-signature-nonpromotion-falsifier/aggregate_count_signature_rows.csv
+      - problem_746_p679_aggregate_count_signature_nonpromotion_falsifier/workstreams/P746-W01-p679-aggregate-count-signature-nonpromotion-falsifier/P679AggregateCountSignatureNonpromotion.lean
+      - problem_746_p679_aggregate_count_signature_nonpromotion_falsifier/workstreams/P746-W01-p679-aggregate-count-signature-nonpromotion-falsifier/RESULT.md
+    claim_boundary: >-
+      Finite aggregate/count-signature nonpromotion test over completed toy
+      RSA-semiprime P679/P011/P732/P742-P745 local artifacts only; no
+      statistical cryptanalysis claim, certificate discovery, factor search,
+      leakage discovery, relation generation, Coppersmith/lattice/GNFS
+      execution, GPU/remote compute, paid APIs, private credentials, bounties,
+      leaderboards, or practical RSA-break claim.

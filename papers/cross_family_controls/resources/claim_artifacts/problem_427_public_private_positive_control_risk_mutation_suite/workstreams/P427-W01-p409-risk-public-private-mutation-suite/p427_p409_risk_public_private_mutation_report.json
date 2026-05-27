@@ -1,0 +1,165 @@
+{
+  "blockers": [],
+  "claim_boundary": "Finite local fail-closed mutation evidence over named P427/P409/P383/P376/P377/P360/P319/P330 artifacts only; no endpoint discovery, factor witness discovery, hidden leakage, public-N factor recovery, cross-family identity inference, asymptotic speed-up, Coppersmith/lattice/GNFS progress, GPU or remote-compute relevance, paid API use, private credentials, bounties, leaderboards, routine tuning, or practical RSA breakage is claimed.",
+  "generated_at": "deterministic",
+  "graph_duplicate_check": {
+    "basis": "The 2026-05-24T06:13:47Z graph predates P427 and marks the P409/P383 predecessor cluster duplicate-sensitive. P427-W01 adds only the P409-specific empirical mutation matrix over retained P409 outputs; it does not rebuild P409, P383, P376, P377, P360, P319, P330, P403, P411, P425, P420, or P424.",
+    "status": "not_duplicate_within_allowed_delta"
+  },
+  "input_paths": {
+    "p409_manifest": "problem_409_public_private_positive_control_risk_lean_surface/artifacts/manifest.json",
+    "p409_projection_csv": "problem_409_public_private_positive_control_risk_lean_surface/workstreams/P409-W01-p383-public-private-risk-lean-surface/p409_p383_row_class_projection.csv",
+    "p409_report": "problem_409_public_private_positive_control_risk_lean_surface/workstreams/P409-W01-p383-public-private-risk-lean-surface/p409_p383_public_private_risk_surface_report.json",
+    "p409_result": "problem_409_public_private_positive_control_risk_lean_surface/workstreams/P409-W01-p383-public-private-risk-lean-surface/RESULT.md",
+    "p409_risk_table_csv": "problem_409_public_private_positive_control_risk_lean_surface/workstreams/P409-W01-p383-public-private-risk-lean-surface/p409_p383_reviewer_risk_table.csv"
+  },
+  "input_sha256": {
+    "p409_manifest": "d3f797d41ae732f1891df9c2bf5a63167f7f4ac48079c3d39657715a5012e4d0",
+    "p409_projection_csv": "aaa516c02ac763494c875d691a6b8477ffda5a482a79d76b6e1652651574a373",
+    "p409_report": "00c112dea278f5a9796f99ba93cd021092b2b7c76977ae0a2e57259e3e3d41a9",
+    "p409_result": "9ec27d9d8bf8f17822f5b815f0015dfeacdd4b63db65ab27de19d9c4a918d44e",
+    "p409_risk_table_csv": "e07926a930924e58f785332a78ef008583b2ecb7153e5dff81891699a06ca153"
+  },
+  "mutation_counters": {
+    "ambiguous_attachment_promotions": 0,
+    "endpoint_promotion_acceptances": 0,
+    "factor_promotion_acceptances": 0,
+    "fail_closed_mutations": 715,
+    "incompatible_source_union_join_acceptances": 0,
+    "inferred_cross_family_identity_promotions": 0,
+    "invented_row_identity_count": 0,
+    "missing_source_family_key_acceptances": 0,
+    "mutated_cases": 715,
+    "mutation_family_counts": {
+      "attachment_status_ambiguation": 143,
+      "positive_control_identity_collision": 143,
+      "public_private_label_flip": 143,
+      "reviewer_risk_class_swap": 143,
+      "source_family_key_deletion": 143
+    },
+    "represented_source_rows": 143,
+    "silent_row_drops": 0,
+    "source_rows_per_family": {
+      "attachment_status_ambiguation": 143,
+      "positive_control_identity_collision": 143,
+      "public_private_label_flip": 143,
+      "reviewer_risk_class_swap": 143,
+      "source_family_key_deletion": 143
+    },
+    "unsupported_public_payload_promotions": 0
+  },
+  "mutation_family_definitions": {
+    "attachment_status_ambiguation": "Set the publication-spine attachment status to ambiguous and reject it without attachment-based promotion.",
+    "positive_control_identity_collision": "Inject a colliding positive-control identity key and quarantine it without inferring row identity.",
+    "public_private_label_flip": "Flip the retained public/private status and reject the mismatch without endpoint or factor promotion.",
+    "reviewer_risk_class_swap": "Swap the reviewer-risk class through the closed six-class vocabulary and reject semantic drift without changing evidence status.",
+    "source_family_key_deletion": "Delete the retained source-family key and reject the row without accepting a source-union join."
+  },
+  "output_paths": {
+    "json_report": "problem_427_public_private_positive_control_risk_mutation_suite/workstreams/P427-W01-p409-risk-public-private-mutation-suite/p427_p409_risk_public_private_mutation_report.json",
+    "manifest": "problem_427_public_private_positive_control_risk_mutation_suite/artifacts/manifest.json",
+    "mutation_matrix_csv": "problem_427_public_private_positive_control_risk_mutation_suite/workstreams/P427-W01-p409-risk-public-private-mutation-suite/p427_p409_risk_public_private_mutation_matrix.csv",
+    "result": "problem_427_public_private_positive_control_risk_mutation_suite/workstreams/P427-W01-p409-risk-public-private-mutation-suite/RESULT.md",
+    "risk_class_summary_csv": "problem_427_public_private_positive_control_risk_mutation_suite/workstreams/P427-W01-p409-risk-public-private-mutation-suite/p427_p409_risk_class_summary.csv",
+    "script": "problem_427_public_private_positive_control_risk_mutation_suite/workstreams/P427-W01-p409-risk-public-private-mutation-suite/p427_p409_risk_public_private_mutation_suite.py"
+  },
+  "p409_source_counters": {
+    "duplicate_positive_control_identity_keys": 0,
+    "inferred_cross_family_identity_rows": 0,
+    "missing_or_incompatible_joins": 0,
+    "missing_source_family_keys": 0,
+    "p314_allowed": 3,
+    "p314_denied": 39,
+    "p330_ambiguous_attachments": 8,
+    "p330_fail_closed_missing_attachments": 104,
+    "p376_rows": 101,
+    "public_payload_ids": [
+      "mut_006",
+      "mut_017",
+      "mut_028"
+    ],
+    "row_count": 143,
+    "source_union_rows": 42,
+    "status": "passed",
+    "unsupported_promotion_rows": 0,
+    "unsupported_public_search_promotions": 0
+  },
+  "problem_id": "problem_427",
+  "publication_triage": {
+    "evidence_kind": "empirical/replay evidence",
+    "notes": "Passing W01 supplies appendix-level fail-closed mutation evidence for P409 public/private reviewer-risk bookkeeping; it is not a solver route.",
+    "recommendation": "appendix_or_footnote"
+  },
+  "risk_class_summary": [
+    {
+      "endpoint_promotion_acceptances": 0,
+      "factor_promotion_acceptances": 0,
+      "fail_closed_mutations": 365,
+      "invented_row_identity_count": 0,
+      "mutation_cases": 365,
+      "risk_class": "inherited_positive_control_identity",
+      "risk_table_rule": "Only explicit positive-control identity keys count; duplicate or inferred identities fail the replay.",
+      "silent_row_drops": 0,
+      "source_rows": 73
+    },
+    {
+      "endpoint_promotion_acceptances": 0,
+      "factor_promotion_acceptances": 0,
+      "fail_closed_mutations": 195,
+      "invented_row_identity_count": 0,
+      "mutation_cases": 195,
+      "risk_class": "supplied_private_source_union_row",
+      "risk_table_rule": "Denied, private, invalid, deleted, or unsupported mutation rows remain non-public and non-promoting.",
+      "silent_row_drops": 0,
+      "source_rows": 39
+    },
+    {
+      "endpoint_promotion_acceptances": 0,
+      "factor_promotion_acceptances": 0,
+      "fail_closed_mutations": 15,
+      "invented_row_identity_count": 0,
+      "mutation_cases": 15,
+      "risk_class": "public_payload_row",
+      "risk_table_rule": "Only the three named mutation ids have public payload permission; permission alone is not factor evidence.",
+      "silent_row_drops": 0,
+      "source_rows": 3
+    },
+    {
+      "endpoint_promotion_acceptances": 0,
+      "factor_promotion_acceptances": 0,
+      "fail_closed_mutations": 40,
+      "invented_row_identity_count": 0,
+      "mutation_cases": 40,
+      "risk_class": "ambiguous_publication_spine_attachment",
+      "risk_table_rule": "Ambiguous publication-spine attachments are recorded as ambiguous_fail_closed and never exact joins.",
+      "silent_row_drops": 0,
+      "source_rows": 8
+    },
+    {
+      "endpoint_promotion_acceptances": 0,
+      "factor_promotion_acceptances": 0,
+      "fail_closed_mutations": 100,
+      "invented_row_identity_count": 0,
+      "mutation_cases": 100,
+      "risk_class": "missing_publication_spine_attachment",
+      "risk_table_rule": "Missing attachment cells remain missing_fail_closed and cannot infer source-family identity.",
+      "silent_row_drops": 0,
+      "source_rows": 20
+    },
+    {
+      "endpoint_promotion_acceptances": 0,
+      "factor_promotion_acceptances": 0,
+      "fail_closed_mutations": 0,
+      "invented_row_identity_count": 0,
+      "mutation_cases": 0,
+      "risk_class": "unsupported_public_search_promotion",
+      "risk_table_rule": "Any unsupported public-search or factor-evidence promotion drift fails closed instead of promoting a claim.",
+      "silent_row_drops": 0,
+      "source_rows": 0
+    }
+  ],
+  "schema_version": "p427_p409_risk_public_private_mutation_suite_v1",
+  "self_test_status": "passed",
+  "status": "passed",
+  "work_order_id": "P427-W01-p409-risk-public-private-mutation-suite"
+}

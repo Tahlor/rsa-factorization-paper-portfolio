@@ -1,0 +1,491 @@
+{
+  "claim_boundary": "Finite P058/P015 fixture evidence only: explicitly supplied p+q mod M side information induces D = s^2 - 4N mod M rows, with no ordinary-RSA leakage, public-N-only derivation, Coppersmith handoff, GNFS relevance, or practical factorization claim.",
+  "generated_at": "2026-05-22T08:58:52Z",
+  "grouped_by_modulus": [
+    {
+      "M": 3,
+      "capped_discriminant_audit_rows": 15,
+      "congruence_mismatches": 0,
+      "direct_crt_p_candidate_count_in_factor_interval": {
+        "max": 93824992236885,
+        "median": 715827883,
+        "min": 10923
+      },
+      "discriminant_candidate_count": {
+        "max": 6602346876188600974469758977,
+        "median": 1537228671377473537,
+        "min": 357892097
+      },
+      "distinct_induced_D_mod_M_class_count": 2,
+      "highlighted": false,
+      "lower_bound_verdict": "finite_lower_bound_no_P058_positive_rows; direct_CRT_p_candidates_10923_to_93824992236885; discriminant_candidates_357892097_to_6602346876188600974469758977",
+      "positive_rows_by_P058_metric": 0,
+      "recomputation_mismatch_fields": 0,
+      "recomputation_mismatch_rows": 0,
+      "row_count": 15
+    },
+    {
+      "M": 5,
+      "capped_discriminant_audit_rows": 15,
+      "congruence_mismatches": 0,
+      "direct_crt_p_candidate_count_in_factor_interval": {
+        "max": 56294995342132,
+        "median": 858993459,
+        "min": 13106
+      },
+      "discriminant_candidate_count": {
+        "max": 3961408125713160584681855386,
+        "median": 922337202826484122,
+        "min": 214735258
+      },
+      "distinct_induced_D_mod_M_class_count": 3,
+      "highlighted": false,
+      "lower_bound_verdict": "finite_lower_bound_no_P058_positive_rows; direct_CRT_p_candidates_13106_to_56294995342132; discriminant_candidates_214735258_to_3961408125713160584681855386",
+      "positive_rows_by_P058_metric": 0,
+      "recomputation_mismatch_fields": 0,
+      "recomputation_mismatch_rows": 0,
+      "row_count": 15
+    },
+    {
+      "M": 7,
+      "capped_discriminant_audit_rows": 15,
+      "congruence_mismatches": 0,
+      "direct_crt_p_candidate_count_in_factor_interval": {
+        "max": 40210710958665,
+        "median": 613566756,
+        "min": 9362
+      },
+      "discriminant_candidate_count": {
+        "max": 2829577232652257560487039562,
+        "median": 658812287733202944,
+        "min": 153382327
+      },
+      "distinct_induced_D_mod_M_class_count": 4,
+      "highlighted": false,
+      "lower_bound_verdict": "finite_lower_bound_no_P058_positive_rows; direct_CRT_p_candidates_9362_to_40210710958665; discriminant_candidates_153382327_to_2829577232652257560487039562",
+      "positive_rows_by_P058_metric": 0,
+      "recomputation_mismatch_fields": 0,
+      "recomputation_mismatch_rows": 0,
+      "row_count": 15
+    },
+    {
+      "M": 11,
+      "capped_discriminant_audit_rows": 15,
+      "congruence_mismatches": 0,
+      "direct_crt_p_candidate_count_in_factor_interval": {
+        "max": 25588634246424,
+        "median": 390451572,
+        "min": 2979
+      },
+      "discriminant_candidate_count": {
+        "max": 1800640057142345720309934267,
+        "median": 419244183102947328,
+        "min": 97606935
+      },
+      "distinct_induced_D_mod_M_class_count": 5,
+      "highlighted": false,
+      "lower_bound_verdict": "finite_lower_bound_no_P058_positive_rows; direct_CRT_p_candidates_2979_to_25588634246424; discriminant_candidates_97606935_to_1800640057142345720309934267",
+      "positive_rows_by_P058_metric": 0,
+      "recomputation_mismatch_fields": 0,
+      "recomputation_mismatch_rows": 0,
+      "row_count": 15
+    },
+    {
+      "M": 13,
+      "capped_discriminant_audit_rows": 15,
+      "congruence_mismatches": 0,
+      "direct_crt_p_candidate_count_in_factor_interval": {
+        "max": 21651921285436,
+        "median": 330382100,
+        "min": 5041
+      },
+      "discriminant_candidate_count": {
+        "max": 1523618509889677147954559764,
+        "median": 354745078010186200,
+        "min": 82590483
+      },
+      "distinct_induced_D_mod_M_class_count": 6,
+      "highlighted": false,
+      "lower_bound_verdict": "finite_lower_bound_no_P058_positive_rows; direct_CRT_p_candidates_5041_to_21651921285436; discriminant_candidates_82590483_to_1523618509889677147954559764",
+      "positive_rows_by_P058_metric": 0,
+      "recomputation_mismatch_fields": 0,
+      "recomputation_mismatch_rows": 0,
+      "row_count": 15
+    },
+    {
+      "M": 16,
+      "capped_discriminant_audit_rows": 15,
+      "congruence_mismatches": 0,
+      "direct_crt_p_candidate_count_in_factor_interval": {
+        "max": 35184372088832,
+        "median": 536870912,
+        "min": 8192
+      },
+      "discriminant_candidate_count": {
+        "max": 1237940039285362682713079809,
+        "median": 288230375883276289,
+        "min": 67104768
+      },
+      "distinct_induced_D_mod_M_class_count": 2,
+      "highlighted": false,
+      "lower_bound_verdict": "finite_lower_bound_no_P058_positive_rows; direct_CRT_p_candidates_8192_to_35184372088832; discriminant_candidates_67104768_to_1237940039285362682713079809",
+      "positive_rows_by_P058_metric": 0,
+      "recomputation_mismatch_fields": 0,
+      "recomputation_mismatch_rows": 0,
+      "row_count": 15
+    },
+    {
+      "M": 17,
+      "capped_discriminant_audit_rows": 15,
+      "congruence_mismatches": 0,
+      "direct_crt_p_candidate_count_in_factor_interval": {
+        "max": 16557351571215,
+        "median": 252645135,
+        "min": 3855
+      },
+      "discriminant_candidate_count": {
+        "max": 1165120036974458995494663349,
+        "median": 271275647890142389,
+        "min": 63157428
+      },
+      "distinct_induced_D_mod_M_class_count": 7,
+      "highlighted": false,
+      "lower_bound_verdict": "finite_lower_bound_no_P058_positive_rows; direct_CRT_p_candidates_3855_to_16557351571215; discriminant_candidates_63157428_to_1165120036974458995494663349",
+      "positive_rows_by_P058_metric": 0,
+      "recomputation_mismatch_fields": 0,
+      "recomputation_mismatch_rows": 0,
+      "row_count": 15
+    },
+    {
+      "M": 64,
+      "capped_discriminant_audit_rows": 15,
+      "congruence_mismatches": 0,
+      "direct_crt_p_candidate_count_in_factor_interval": {
+        "max": 17592186044416,
+        "median": 268435456,
+        "min": 2048
+      },
+      "discriminant_candidate_count": {
+        "max": 309485009821340670678269953,
+        "median": 72057593970819072,
+        "min": 16776192
+      },
+      "distinct_induced_D_mod_M_class_count": 4,
+      "highlighted": false,
+      "lower_bound_verdict": "finite_lower_bound_no_P058_positive_rows; direct_CRT_p_candidates_2048_to_17592186044416; discriminant_candidates_16776192_to_309485009821340670678269953",
+      "positive_rows_by_P058_metric": 0,
+      "recomputation_mismatch_fields": 0,
+      "recomputation_mismatch_rows": 0,
+      "row_count": 15
+    },
+    {
+      "M": 105,
+      "capped_discriminant_audit_rows": 15,
+      "congruence_mismatches": 0,
+      "direct_crt_p_candidate_count_in_factor_interval": {
+        "max": 10722856255644,
+        "median": 81808901,
+        "min": 1249
+      },
+      "discriminant_candidate_count": {
+        "max": 188638482176817170699135971,
+        "median": 43920819182213530,
+        "min": 10225488
+      },
+      "distinct_induced_D_mod_M_class_count": 10,
+      "highlighted": true,
+      "lower_bound_verdict": "finite_lower_bound_no_P058_positive_rows; direct_CRT_p_candidates_1249_to_10722856255644; discriminant_candidates_10225488_to_188638482176817170699135971",
+      "positive_rows_by_P058_metric": 0,
+      "recomputation_mismatch_fields": 0,
+      "recomputation_mismatch_rows": 0,
+      "row_count": 15
+    },
+    {
+      "M": 256,
+      "capped_discriminant_audit_rows": 15,
+      "congruence_mismatches": 0,
+      "direct_crt_p_candidate_count_in_factor_interval": {
+        "max": 8796093022208,
+        "median": 67108864,
+        "min": 512
+      },
+      "discriminant_candidate_count": {
+        "max": 77371252455335167669567488,
+        "median": 18014398492704768,
+        "min": 4194048
+      },
+      "distinct_induced_D_mod_M_class_count": 8,
+      "highlighted": true,
+      "lower_bound_verdict": "finite_lower_bound_no_P058_positive_rows; direct_CRT_p_candidates_512_to_8796093022208; discriminant_candidates_4194048_to_77371252455335167669567488",
+      "positive_rows_by_P058_metric": 0,
+      "recomputation_mismatch_fields": 0,
+      "recomputation_mismatch_rows": 0,
+      "row_count": 15
+    },
+    {
+      "M": 1155,
+      "capped_discriminant_audit_rows": 15,
+      "congruence_mismatches": 0,
+      "direct_crt_p_candidate_count_in_factor_interval": {
+        "max": 1949610228299,
+        "median": 7437174,
+        "min": 115
+      },
+      "discriminant_candidate_count": {
+        "max": 17148952925165197336285089,
+        "median": 3992801743837594,
+        "min": 929590
+      },
+      "distinct_induced_D_mod_M_class_count": 13,
+      "highlighted": true,
+      "lower_bound_verdict": "finite_lower_bound_no_P058_positive_rows; direct_CRT_p_candidates_115_to_1949610228299; discriminant_candidates_929590_to_17148952925165197336285089",
+      "positive_rows_by_P058_metric": 0,
+      "recomputation_mismatch_fields": 0,
+      "recomputation_mismatch_rows": 0,
+      "row_count": 15
+    }
+  ],
+  "highlighted_moduli": [
+    {
+      "M": 105,
+      "capped_discriminant_audit_rows": 15,
+      "congruence_mismatches": 0,
+      "direct_crt_p_candidate_count_in_factor_interval": {
+        "max": 10722856255644,
+        "median": 81808901,
+        "min": 1249
+      },
+      "discriminant_candidate_count": {
+        "max": 188638482176817170699135971,
+        "median": 43920819182213530,
+        "min": 10225488
+      },
+      "distinct_induced_D_mod_M_class_count": 10,
+      "highlighted": true,
+      "lower_bound_verdict": "finite_lower_bound_no_P058_positive_rows; direct_CRT_p_candidates_1249_to_10722856255644; discriminant_candidates_10225488_to_188638482176817170699135971",
+      "positive_rows_by_P058_metric": 0,
+      "recomputation_mismatch_fields": 0,
+      "recomputation_mismatch_rows": 0,
+      "row_count": 15
+    },
+    {
+      "M": 256,
+      "capped_discriminant_audit_rows": 15,
+      "congruence_mismatches": 0,
+      "direct_crt_p_candidate_count_in_factor_interval": {
+        "max": 8796093022208,
+        "median": 67108864,
+        "min": 512
+      },
+      "discriminant_candidate_count": {
+        "max": 77371252455335167669567488,
+        "median": 18014398492704768,
+        "min": 4194048
+      },
+      "distinct_induced_D_mod_M_class_count": 8,
+      "highlighted": true,
+      "lower_bound_verdict": "finite_lower_bound_no_P058_positive_rows; direct_CRT_p_candidates_512_to_8796093022208; discriminant_candidates_4194048_to_77371252455335167669567488",
+      "positive_rows_by_P058_metric": 0,
+      "recomputation_mismatch_fields": 0,
+      "recomputation_mismatch_rows": 0,
+      "row_count": 15
+    },
+    {
+      "M": 1155,
+      "capped_discriminant_audit_rows": 15,
+      "congruence_mismatches": 0,
+      "direct_crt_p_candidate_count_in_factor_interval": {
+        "max": 1949610228299,
+        "median": 7437174,
+        "min": 115
+      },
+      "discriminant_candidate_count": {
+        "max": 17148952925165197336285089,
+        "median": 3992801743837594,
+        "min": 929590
+      },
+      "distinct_induced_D_mod_M_class_count": 13,
+      "highlighted": true,
+      "lower_bound_verdict": "finite_lower_bound_no_P058_positive_rows; direct_CRT_p_candidates_115_to_1949610228299; discriminant_candidates_929590_to_17148952925165197336285089",
+      "positive_rows_by_P058_metric": 0,
+      "recomputation_mismatch_fields": 0,
+      "recomputation_mismatch_rows": 0,
+      "row_count": 15
+    }
+  ],
+  "parameters": {
+    "candidate_count_formula": "count d in candidate_d_bounds with d == (s_mod_M^2 - 4*N) mod M",
+    "direct_crt_formula": "unit roots r of r^2 - s_mod_M*r + N == 0 mod M, counted over the factor_bits interval",
+    "highlight_moduli": [
+      105,
+      256,
+      1155
+    ],
+    "required_min_rows": 100,
+    "row_generation": "no new rows; fixed P058 rows only"
+  },
+  "problem_id": "problem_64",
+  "row_recomputation_sample": [
+    {
+      "M": 3,
+      "actual_D_mod_M": 0,
+      "actual_D_satisfies_induced_congruence": true,
+      "beats_direct_crt_by_predeclared_metric": false,
+      "bit_size": 32,
+      "candidate_reduction_10x_vs_direct_crt_p_interval": false,
+      "capped_discriminant_audit": true,
+      "direct_crt_p_candidate_count_in_factor_interval": 10923,
+      "direct_crt_residue_class_count": 1,
+      "direct_crt_unit_roots_mod_M": [
+        2
+      ],
+      "discriminant_candidate_count": 357892097,
+      "exact_transfer_factor_recovery": false,
+      "factor_bits": 16,
+      "induced_D_mod_M": 0,
+      "recomputation_mismatches": [],
+      "row_index": 0,
+      "s_mod_M": 1,
+      "sample_id": "b32_s1"
+    },
+    {
+      "M": 5,
+      "actual_D_mod_M": 1,
+      "actual_D_satisfies_induced_congruence": true,
+      "beats_direct_crt_by_predeclared_metric": false,
+      "bit_size": 32,
+      "candidate_reduction_10x_vs_direct_crt_p_interval": false,
+      "capped_discriminant_audit": true,
+      "direct_crt_p_candidate_count_in_factor_interval": 13106,
+      "direct_crt_residue_class_count": 2,
+      "direct_crt_unit_roots_mod_M": [
+        1,
+        2
+      ],
+      "discriminant_candidate_count": 214735258,
+      "exact_transfer_factor_recovery": false,
+      "factor_bits": 16,
+      "induced_D_mod_M": 1,
+      "recomputation_mismatches": [],
+      "row_index": 1,
+      "s_mod_M": 3,
+      "sample_id": "b32_s1"
+    },
+    {
+      "M": 7,
+      "actual_D_mod_M": 2,
+      "actual_D_satisfies_induced_congruence": true,
+      "beats_direct_crt_by_predeclared_metric": false,
+      "bit_size": 32,
+      "candidate_reduction_10x_vs_direct_crt_p_interval": false,
+      "capped_discriminant_audit": true,
+      "direct_crt_p_candidate_count_in_factor_interval": 9363,
+      "direct_crt_residue_class_count": 2,
+      "direct_crt_unit_roots_mod_M": [
+        1,
+        4
+      ],
+      "discriminant_candidate_count": 153382327,
+      "exact_transfer_factor_recovery": false,
+      "factor_bits": 16,
+      "induced_D_mod_M": 2,
+      "recomputation_mismatches": [],
+      "row_index": 2,
+      "s_mod_M": 5,
+      "sample_id": "b32_s1"
+    },
+    {
+      "M": 11,
+      "actual_D_mod_M": 0,
+      "actual_D_satisfies_induced_congruence": true,
+      "beats_direct_crt_by_predeclared_metric": false,
+      "bit_size": 32,
+      "candidate_reduction_10x_vs_direct_crt_p_interval": false,
+      "capped_discriminant_audit": true,
+      "direct_crt_p_candidate_count_in_factor_interval": 2979,
+      "direct_crt_residue_class_count": 1,
+      "direct_crt_unit_roots_mod_M": [
+        7
+      ],
+      "discriminant_candidate_count": 97606936,
+      "exact_transfer_factor_recovery": false,
+      "factor_bits": 16,
+      "induced_D_mod_M": 0,
+      "recomputation_mismatches": [],
+      "row_index": 3,
+      "s_mod_M": 3,
+      "sample_id": "b32_s1"
+    },
+    {
+      "M": 13,
+      "actual_D_mod_M": 3,
+      "actual_D_satisfies_induced_congruence": true,
+      "beats_direct_crt_by_predeclared_metric": false,
+      "bit_size": 32,
+      "candidate_reduction_10x_vs_direct_crt_p_interval": false,
+      "capped_discriminant_audit": true,
+      "direct_crt_p_candidate_count_in_factor_interval": 5041,
+      "direct_crt_residue_class_count": 2,
+      "direct_crt_unit_roots_mod_M": [
+        2,
+        6
+      ],
+      "discriminant_candidate_count": 82590484,
+      "exact_transfer_factor_recovery": false,
+      "factor_bits": 16,
+      "induced_D_mod_M": 3,
+      "recomputation_mismatches": [],
+      "row_index": 4,
+      "s_mod_M": 8,
+      "sample_id": "b32_s1"
+    }
+  ],
+  "source": {
+    "moduli": [
+      3,
+      5,
+      7,
+      11,
+      13,
+      16,
+      17,
+      64,
+      105,
+      256,
+      1155
+    ],
+    "path": "problem_58_discriminant_sum_residue_transfer_gate/workstreams/P058-W01-sum-residue-discriminant-transfer-catalogue/sum_residue_discriminant_transfer_catalogue_results.json",
+    "row_count": 165,
+    "sha256": "d8e7a7cba7ece5947b9f1e3343c43efe61fd65efad89465474993dce544c7e6a",
+    "work_order_id": "P058-W01-sum-residue-discriminant-transfer-catalogue"
+  },
+  "summary": {
+    "candidate_reduction_10x_rows": 0,
+    "capped_discriminant_audit_rows": 165,
+    "congruence_mismatches": 0,
+    "covers_current_expected_11_moduli": true,
+    "covers_current_expected_165_rows": true,
+    "exact_transfer_factor_recovery_rows": 0,
+    "highlight_moduli_present": true,
+    "lower_bound_verdict": "finite_lower_bound_gate_passed_no_P058_positive_rows",
+    "moduli": [
+      3,
+      5,
+      7,
+      11,
+      13,
+      16,
+      17,
+      64,
+      105,
+      256,
+      1155
+    ],
+    "modulus_count": 11,
+    "positive_rows_by_P058_metric": 0,
+    "recomputation_mismatch_fields": 0,
+    "recomputation_mismatch_rows": 0,
+    "row_count": 165
+  },
+  "work_order_id": "P064-W01-sum-residue-discriminant-lower-bound-table"
+}

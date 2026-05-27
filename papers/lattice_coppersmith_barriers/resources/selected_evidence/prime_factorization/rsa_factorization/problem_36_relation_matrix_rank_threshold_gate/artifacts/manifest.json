@@ -1,0 +1,145 @@
+{
+  "artifacts": [
+    {
+      "command": null,
+      "parameters": null,
+      "path": "problem_36_relation_matrix_rank_threshold_gate/workstreams/P036-W01-relation-rank-threshold-replay/relation_rank_threshold_replay.py",
+      "sha256": "6dcfd176fccf196687da390f5333b3a3728cda137f04e2acc97db9a6c27bd38c",
+      "source_paths": null,
+      "work_order_id": "P036-W01-relation-rank-threshold-replay"
+    },
+    {
+      "command": "python3 problem_36_relation_matrix_rank_threshold_gate/workstreams/P036-W01-relation-rank-threshold-replay/relation_rank_threshold_replay.py --update-manifest",
+      "parameters": {
+        "p014": {
+          "convergent_cap": 100000,
+          "factor_base_bound": 97,
+          "sample_id": "32-0"
+        },
+        "p018": {
+          "candidate_budget": 20000,
+          "factor_base_bound": 257,
+          "rows": [
+            {
+              "bits": 32,
+              "distribution": "uniform_residue_blake2b",
+              "sample_id": 0
+            },
+            {
+              "bits": 56,
+              "distribution": "fermat_midpoint_offsets",
+              "sample_id": 0
+            }
+          ],
+          "seed": 1801
+        }
+      },
+      "path": "problem_36_relation_matrix_rank_threshold_gate/workstreams/P036-W01-relation-rank-threshold-replay/relation_rank_threshold_report.json",
+      "sha256": "6f460cf89ed218bc9293328bcce60af67c35d2c31bf52fb93dfa83d2d18af670",
+      "source_paths": [
+        "problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W02-optimized-cfrac-benchmark/optimized_cfrac_results.json",
+        "problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W04-cfrac-y-construction-correction/cfrac_y_correction.py",
+        "problem_18_public_relation_yield_null_model/workstreams/P018-W01-public-relation-yield-null-model/public_relation_yield_null_model.py",
+        "problem_18_public_relation_yield_null_model/workstreams/P018-W01-public-relation-yield-null-model/public_relation_yield_null_model_results.json",
+        "problem_18_public_relation_yield_null_model/workstreams/P018-W02-finite-gate-spec-and-verifier/FINITE_GATE_SPEC.json"
+      ],
+      "work_order_id": "P036-W01-relation-rank-threshold-replay"
+    },
+    {
+      "command": null,
+      "parameters": null,
+      "path": "problem_36_relation_matrix_rank_threshold_gate/workstreams/P036-W01-relation-rank-threshold-replay/RESULT.md",
+      "sha256": "1fbcd5168a25ca050a6cb5234d2ac2862532cd07b00d65bd16bf14467b154662",
+      "source_paths": null,
+      "work_order_id": "P036-W01-relation-rank-threshold-replay"
+    },
+    {
+      "command": "python3 problem_36_relation_matrix_rank_threshold_gate/workstreams/P036-W02-rank-threshold-appendix-note/build_rank_threshold_appendix.py --update-manifest",
+      "parameters": {
+        "coverage_decision": "close_p036_after_w02_packaging",
+        "p018_aggregate_public_rows": 24,
+        "w01_rows": 3
+      },
+      "path": "problem_36_relation_matrix_rank_threshold_gate/workstreams/P036-W02-rank-threshold-appendix-note/APPENDIX_NOTE.md",
+      "sha256": "03fd8e6797790d57f0bae6879cd7410879b102a829ad48a24cae743e180de5f6",
+      "source_paths": [
+        "problem_36_relation_matrix_rank_threshold_gate/workstreams/P036-W01-relation-rank-threshold-replay/relation_rank_threshold_report.json",
+        "problem_18_public_relation_yield_null_model/workstreams/P018-W02-finite-gate-spec-and-verifier/FINITE_GATE_SPEC.json",
+        "problem_23_multi_relation_dependency_certificate_kernel/STATUS.md",
+        "problem_23_multi_relation_dependency_certificate_kernel/workstreams/P023-W01-lean-two-relation-dependency-kernel/RESULT.md"
+      ],
+      "work_order_id": "P036-W02-rank-threshold-appendix-note"
+    },
+    {
+      "command": "python3 problem_36_relation_matrix_rank_threshold_gate/workstreams/P036-W02-rank-threshold-appendix-note/build_rank_threshold_appendix.py --update-manifest",
+      "parameters": {
+        "coverage_decision": "close_p036_after_w02_packaging",
+        "p018_aggregate_public_rows": 24,
+        "w01_rows": 3
+      },
+      "path": "problem_36_relation_matrix_rank_threshold_gate/workstreams/P036-W02-rank-threshold-appendix-note/RESULT.md",
+      "sha256": "3d0e98fdb6214e2f8d0317908d0fe7284c742b7887db9258b83b1c48bc4ae719",
+      "source_paths": [
+        "problem_36_relation_matrix_rank_threshold_gate/workstreams/P036-W01-relation-rank-threshold-replay/relation_rank_threshold_report.json",
+        "problem_18_public_relation_yield_null_model/workstreams/P018-W02-finite-gate-spec-and-verifier/FINITE_GATE_SPEC.json",
+        "problem_23_multi_relation_dependency_certificate_kernel/STATUS.md",
+        "problem_23_multi_relation_dependency_certificate_kernel/workstreams/P023-W01-lean-two-relation-dependency-kernel/RESULT.md"
+      ],
+      "work_order_id": "P036-W02-rank-threshold-appendix-note"
+    },
+    {
+      "command": null,
+      "parameters": {
+        "coverage_decision": "close_p036_after_w02_packaging",
+        "p018_aggregate_public_rows": 24,
+        "w01_rows": 3
+      },
+      "path": "problem_36_relation_matrix_rank_threshold_gate/workstreams/P036-W02-rank-threshold-appendix-note/build_rank_threshold_appendix.py",
+      "sha256": "c3503b266c7a8cbd7d446033391379de756f1842f07965cf8d3c734f0df10912",
+      "source_paths": [
+        "problem_36_relation_matrix_rank_threshold_gate/workstreams/P036-W01-relation-rank-threshold-replay/relation_rank_threshold_report.json",
+        "problem_18_public_relation_yield_null_model/workstreams/P018-W02-finite-gate-spec-and-verifier/FINITE_GATE_SPEC.json",
+        "problem_23_multi_relation_dependency_certificate_kernel/STATUS.md",
+        "problem_23_multi_relation_dependency_certificate_kernel/workstreams/P023-W01-lean-two-relation-dependency-kernel/RESULT.md"
+      ],
+      "work_order_id": "P036-W02-rank-threshold-appendix-note"
+    },
+    {
+      "command": "python3 problem_36_relation_matrix_rank_threshold_gate/workstreams/P036-W02-rank-threshold-appendix-note/build_rank_threshold_appendix.py --update-manifest",
+      "parameters": {
+        "coverage_decision": "close_p036_after_w02_packaging",
+        "p018_aggregate_public_rows": 24,
+        "w01_rows": 3
+      },
+      "path": "problem_36_relation_matrix_rank_threshold_gate/workstreams/P036-W02-rank-threshold-appendix-note/coverage_decision.json",
+      "sha256": "6d77481975759a6d619fb3da228faa22780ea3a2c17c3a181a3ab561769c96d7",
+      "source_paths": [
+        "problem_36_relation_matrix_rank_threshold_gate/workstreams/P036-W01-relation-rank-threshold-replay/relation_rank_threshold_report.json",
+        "problem_18_public_relation_yield_null_model/workstreams/P018-W02-finite-gate-spec-and-verifier/FINITE_GATE_SPEC.json",
+        "problem_23_multi_relation_dependency_certificate_kernel/STATUS.md",
+        "problem_23_multi_relation_dependency_certificate_kernel/workstreams/P023-W01-lean-two-relation-dependency-kernel/RESULT.md"
+      ],
+      "work_order_id": "P036-W02-rank-threshold-appendix-note"
+    },
+    {
+      "command": "python3 problem_36_relation_matrix_rank_threshold_gate/workstreams/P036-W02-rank-threshold-appendix-note/build_rank_threshold_appendix.py --update-manifest",
+      "parameters": {
+        "coverage_decision": "close_p036_after_w02_packaging",
+        "p018_aggregate_public_rows": 24,
+        "w01_rows": 3
+      },
+      "path": "problem_36_relation_matrix_rank_threshold_gate/workstreams/P036-W02-rank-threshold-appendix-note/rank_threshold_appendix_table.csv",
+      "sha256": "0252e55d8dd4a960cf31dd8654c3c3ce3b2aad55a4865dfd7c634cd5bfee1c53",
+      "source_paths": [
+        "problem_36_relation_matrix_rank_threshold_gate/workstreams/P036-W01-relation-rank-threshold-replay/relation_rank_threshold_report.json",
+        "problem_18_public_relation_yield_null_model/workstreams/P018-W02-finite-gate-spec-and-verifier/FINITE_GATE_SPEC.json",
+        "problem_23_multi_relation_dependency_certificate_kernel/STATUS.md",
+        "problem_23_multi_relation_dependency_certificate_kernel/workstreams/P023-W01-lean-two-relation-dependency-kernel/RESULT.md"
+      ],
+      "work_order_id": "P036-W02-rank-threshold-appendix-note"
+    }
+  ],
+  "created_at": "2026-05-22T05:53:30Z",
+  "problem": "problem_36",
+  "updated_at": "2026-05-22T06:10:30+00:00"
+}

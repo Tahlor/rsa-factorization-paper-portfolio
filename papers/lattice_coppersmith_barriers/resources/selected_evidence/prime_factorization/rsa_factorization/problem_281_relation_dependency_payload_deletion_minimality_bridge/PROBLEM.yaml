@@ -1,0 +1,103 @@
+problem:
+  id: problem_281
+  title: "Relation Dependency Payload Deletion Minimality Bridge"
+  slug: relation_dependency_payload_deletion_minimality_bridge
+  created_at: 2026-05-23T20:55:08Z
+  source_candidate: "candidate_relation_dependency_payload_deletion_minimality_bridge_20260523T202632Z"
+  contribution_route: "unpublished_formalization"
+  source_type: "self_originated"
+  summary: |-
+    Formalize relation-dependency replay/payload deletion minimality as a Lean bridge.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "lean_proof"
+  success_metric: |-
+    Replay P234/P248/P268 with zero inherited drift, zero silent drops, zero unmapped labels, and zero denied-row endpoint promotions; Lean must deny dependency_mask_only and replay_payload_deleted unless retained payload evidence is present.
+  baseline: |-
+    P234 relation dependency replay/payload mutation suite, P248 relation-dependency replay/payload Lean guard, and P268 independent verifier.
+  selection_score: "8"
+  selection_rationale: |-
+    P234/P248/P268 complete the mutation, guard, and independent-verifier path for dependency payloads. A minimality bridge would make the boundary reusable and clear for future relation-based candidates.
+  first_artifact: |-
+    Build a Lean minimality skeleton with dependency_mask_only, replay_payload_deleted, retained_replay_payload, retained_endpoint_payload, unsupported_dependency_claim, and endpoint_permission_denied constructors.
+  claim_boundary: |-
+    Finite relation-dependency mask, replay-payload, endpoint-payload, mutation-family, Lean-guard, and verifier rows only; no relation generation, dependency solving, factor search, matrix-rank tuning, GNFS tuning, GPU or remote compute, paid API, private credential, bounty, leaderboard, or practical RSA break.
+  stop_condition: |-
+    Stop if P234/P248/P268 labels cannot be joined exactly, if an equivalent Lean theorem exists, or if progress requires generating new relations or solving dependencies.
+  paper_potential: |-
+    Appendix potential: relation-dependency payload deletion minimality. A non-specialist abstract can say dependency-mask or replay metadata is not a factor relation after payload deletion unless retained endpoint or replay payload evidence remains, and the finite cases are proof-checked.
+  next_thread_to_tug: |-
+    Use P268 reconciliation rows to map P234 mutation families into P248 constructors and state the minimality theorem.
+  right_problem_rationale: |-
+    Fits exact relation-certificate verifier boundaries without generating relations or solving dependencies.
+  deprecation_check: |-
+    Deprecate before promotion if P248 or P268 already proves replay/payload deletion minimality rather than guard denial and independent verification.
+  source_motivation: |-
+    The local artifacts show that replay/payload deletion rows fail closed, but the result remains spread across mutation, guard, and verifier files. A Lean bridge would consolidate the barrier.
+  data_and_compute_plan: |-
+    CPU-local replay of P234/P248/P268 rows plus Std-only Lean; no relation generation, matrix solving, GPUs, paid APIs, private credentials, bounties, leaderboards, remote accelerators, or GNFS tuning.
+  source_paths_or_urls:
+    - problem_234_relation_dependency_replay_payload_mutation_suite/workstreams/P234-W01-replay-payload-mutation-suite/p234_replay_payload_mutation_report.json
+    - problem_234_relation_dependency_replay_payload_mutation_suite/workstreams/P234-W01-replay-payload-mutation-suite/p234_replay_payload_mutation_table.csv
+    - problem_248_relation_dependency_replay_payload_lean_guard/workstreams/P248-W01-relation-dependency-replay-payload-lean-guard/p248_replay_payload_guard_report.json
+    - problem_248_relation_dependency_replay_payload_lean_guard/workstreams/P248-W01-relation-dependency-replay-payload-lean-guard/p248_replay_payload_guard_summary.csv
+    - problem_248_relation_dependency_replay_payload_lean_guard/workstreams/P248-W01-relation-dependency-replay-payload-lean-guard/replay_payload_guard.lean
+    - problem_268_relation_dependency_payload_guard_independent_verifier/workstreams/P268-W01-independent-replay-payload-guard-verifier/p268_independent_replay_payload_guard_report.json
+    - problem_268_relation_dependency_payload_guard_independent_verifier/workstreams/P268-W01-independent-replay-payload-guard-verifier/p268_reconciliation_table.csv
+  publication_triage:
+    schema_version: publication_triage_v1
+    source: manager_closure_20260523T210719Z
+    abstract: |-
+      Problem 281 closed as a completed formal bridge for relation-dependency replay/payload deletion minimality. P281-W01 built a deterministic CPU-local mapping script, compact CSV table, JSON report, manifest entry, RESULT note, and Std-only Lean bridge over the named P234/P248/P268 artifacts. The replay represents all eight P234 mutation families at 959 rows each, preserves 36 retained replay/payload acceptances, records zero endpoint acceptances for the negative controls, and preserves zero inherited drift, silent drops, invented provenance rows, malformed mutation rows, unmapped labels, and denied-row endpoint promotions. The checked Lean theorem surface says support is available exactly when retained replay payload or retained endpoint payload evidence is present and no denial-forcing constructor is present. This is finite verifier/formalization evidence for an RSA-style relation-certificate boundary, not relation generation, dependency solving, factor recovery, or a practical RSA break.
+    what_happened: "P281-W01 completed the intended CPU-local replay, compact mapping table, JSON report, manifest update, RESULT note, and Std-only Lean deletion-minimality bridge."
+    why_it_matters: |-
+      The result packages three predecessor artifacts into one proof-facing boundary: dependency-mask metadata, deleted replay/payload metadata, unsupported dependency claims, and endpoint-permission-denied rows are not endpoint evidence unless retained replay or endpoint payload evidence remains in the checked finite rows.
+    stopped_because: "The declared finite mapping/replay and Lean bridge are complete; further useful work is manuscript integration or a new source-artifact problem, not another solver step in this bounded route."
+    stop_category: goal_achieved
+    stop_label: "finite relation payload deletion minimality bridge complete"
+    recommendation: appendix_or_footnote
+    recommendation_label: "Use as appendix relation-dependency boundary note"
+    meta_review_score_100: 70
+    novelty_usefulness_score_100: 76
+    progress_score_100: 100
+    confidence_score_100: 88
+    evidence_kind: formal_verification
+    evidence_label: "CPU-local replay plus checked Std-only Lean deletion-minimality bridge"
+    started_at: "2026-05-23T20:55:08Z"
+    stopped_at: "2026-05-23T21:07:19Z"
+    reviewed_at: "2026-05-23T21:07:19Z"
+    evidence_paths:
+      - problem_281_relation_dependency_payload_deletion_minimality_bridge/manager_reviews/20260523T205616Z_initial_manager_review.md
+      - problem_281_relation_dependency_payload_deletion_minimality_bridge/manager_reviews/20260523T210719Z_closure_review.md
+      - problem_281_relation_dependency_payload_deletion_minimality_bridge/work_orders/P281-W01-relation-payload-deletion-minimality-bridge.yaml
+      - problem_281_relation_dependency_payload_deletion_minimality_bridge/workstreams/P281-W01-relation-payload-deletion-minimality-bridge/RESULT.md
+      - problem_281_relation_dependency_payload_deletion_minimality_bridge/workstreams/P281-W01-relation-payload-deletion-minimality-bridge/p281_relation_payload_deletion_minimality_report.json
+      - problem_281_relation_dependency_payload_deletion_minimality_bridge/workstreams/P281-W01-relation-payload-deletion-minimality-bridge/p281_relation_payload_deletion_mapping.csv
+      - problem_281_relation_dependency_payload_deletion_minimality_bridge/workstreams/P281-W01-relation-payload-deletion-minimality-bridge/P281RelationPayloadDeletionMinimality.lean
+      - problem_281_relation_dependency_payload_deletion_minimality_bridge/artifacts/manifest.json
+      - problem_234_relation_dependency_replay_payload_mutation_suite/workstreams/P234-W01-replay-payload-mutation-suite/p234_replay_payload_mutation_report.json
+      - problem_248_relation_dependency_replay_payload_lean_guard/workstreams/P248-W01-relation-dependency-replay-payload-lean-guard/p248_replay_payload_guard_report.json
+      - problem_268_relation_dependency_payload_guard_independent_verifier/workstreams/P268-W01-independent-replay-payload-guard-verifier/p268_independent_replay_payload_guard_report.json
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: "2026-05-23T21:07:19Z"
+  closed_by: "problem_281_manager"
+  close_reason: "success metric met; finite relation-dependency payload deletion minimality bridge complete"
+  close_decision_basis: |-
+    P281-W01 passes the deterministic CPU-local replay self-test and checked
+    Lean bridge over the named P234/P248/P268 artifacts. It represents all
+    eight P234 mutation families at 959 rows each, preserves 36 retained
+    replay/payload acceptances and zero negative-control endpoint acceptances,
+    and records zero inherited drift, silent drops, invented provenance rows,
+    malformed mutation rows, unmapped labels, and denied-row endpoint
+    promotions. The Std-only Lean file checks without proof-placeholder or
+    unsafe tokens and states the finite support iff theorem plus positive and
+    denial controls needed for claim
+    P281-W01-C01-relation-payload-deletion-minimality-bridge. No second solver
+    work order is opened because remaining useful work is manuscript
+    integration; relation generation, dependency solving, factor recovery,
+    Coppersmith/lattice/GNFS work, GPU or remote compute, paid/private
+    workflows, bounties, leaderboards, or practical RSA-break claims are
+    outside this problem's bounded route.

@@ -1,0 +1,110 @@
+problem:
+  id: problem_383
+  title: "Cross-Family Public/Private Positive-Control Join Audit"
+  slug: cross_family_public_private_positive_control_join_audit
+  created_at: 2026-05-24T03:21:43Z
+  source_candidate: "candidate_cross_family_public_private_positive_control_join_audit_20260524T031036Z"
+  contribution_route: "barrier_result"
+  source_type: "self_originated"
+  summary: |-
+    Audit cross-family positive controls against public/private source-union and publication-spine keys.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "empirical_demo"
+  success_metric: |-
+    Produce a join audit with duplicate positive-control identity keys=0, unsupported promotion rows=0, inferred cross-family identities=0, P377 unique source-union rows=42, public payload ids exactly mut_006/mut_017/mut_028, P314 allowed=3 denied=39, missing source-family keys=0, and unsupported public-search promotions=0.
+  baseline: |-
+    P376 positive-control ledger, P377 held-out source-union replay, P360 source-union Lean surface, P319 publication spine, and P330 independent boundary replay.
+  selection_score: "8"
+  selection_rationale: |-
+    Useful publication-facing barrier. Non-specialist triage: source tags and positive-control identities prevent finite examples from being mistaken for a general public RSA factoring route.
+  first_artifact: |-
+    A cross-family CSV/JSON join audit that checks positive-control rows against public/private source tags and publication-spine family keys.
+  claim_boundary: |-
+    Finite cross-family positive-control, public/private source-union, source-family identity, unsupported-promotion, and publication-spine rows only. No new endpoint discovery, factor witness creation, relation generation, Coppersmith/lattice/GNFS execution, GPU or remote compute, paid API, private credentials, bounty, leaderboard, or practical RSA-break claim is in scope.
+  stop_condition: |-
+    Stop if rows cannot be joined without inventing source-family identities, if public/private tags drift, if unsupported public-search promotions become nonzero, or if the route becomes generic publication cataloguing.
+  paper_potential: |-
+    Appendix potential: cross-family public/private positive-control join audit. It would state which finite controls are inherited examples, which factor-certificate rows are public/private/supplied, and why no unsupported public factoring method is inferred across families.
+  next_thread_to_tug: |-
+    Route closed as appendix-ready bounded barrier material after W01 and W02 both passed; do not widen beyond the public/private positive-control join audit.
+  right_problem_rationale: |-
+    Fits the four-slot frontier as a precise barrier around cross-family endpoint evidence and starts from bounded local ledgers.
+  deprecation_check: |-
+    Deprecate if P376/P377 are jointly extended with public/private source-family join auditing before promotion.
+  source_motivation: |-
+    P376 reports zero duplicate positive-control keys, zero unsupported promotions, and zero inferred cross-family identities; P377 reports 42 source-union rows, public payload ids limited to mut_006/mut_017/mut_028, P314 allowed=3 denied=39, and zero unsupported public-search promotions.
+  data_and_compute_plan: |-
+    CPU-local join audit over existing CSV/JSON ledgers; no factor search or external compute.
+  source_paths_or_urls:
+    - problem_376_cross_family_endpoint_positive_control_ledger/workstreams/P376-W01-cross-family-positive-control-ledger/p376_cross_family_positive_control_ledger_report.json
+    - problem_376_cross_family_endpoint_positive_control_ledger/workstreams/P376-W01-cross-family-positive-control-ledger/p376_cross_family_positive_control_ledger.csv
+    - problem_377_factor_certificate_source_union_held_out_replay/workstreams/P377-W01-held-out-source-union-replay/p377_held_out_source_union_replay_report.json
+    - problem_377_factor_certificate_source_union_held_out_replay/workstreams/P377-W01-held-out-source-union-replay/p377_held_out_source_union_replay.csv
+    - problem_360_factor_certificate_public_private_source_union_lean_surface/workstreams/P360-W01-lean-source-union-surface/p360_source_union_surface.csv
+    - problem_319_cross_family_endpoint_evidence_publication_spine/workstreams/P319-W01-publication-spine-index/p319_publication_spine_table.csv
+    - problem_330_cross_family_endpoint_publication_boundary_independent_replay/workstreams/P330-W01-cross-family-boundary-replay/p330_cross_family_boundary_table.csv
+  publication_triage:
+    schema_version: publication_triage_v1
+    source: manager_closure_20260524T035032Z
+    abstract: |-
+      P383 is closed after a completed deterministic CPU-local W01 join audit
+      and W02 independent replay/reviewer-risk check over named local
+      P376/P377/P360/P319/P330 artifacts. The manager reran both self-tests and
+      JSON parse checks. W02 recomputed W01 rows=143, P376 rows=101,
+      source-union rows=42, public payload ids exactly mut_006/mut_017/mut_028,
+      P314 allowed=3 and denied=39, duplicate positive-control identity keys=0,
+      unsupported promotion rows=0, inferred cross-family identities=0, missing
+      source-family keys=0, missing/incompatible source-union joins=0, P330
+      ambiguous attachments=8, and P330 fail-closed missing attachments=104.
+      The result is appendix/footnote evidence for a bounded public/private
+      positive-control promotion barrier, not a public RSA factoring route.
+    what_happened: "W01 built and self-tested the P383 CSV/JSON join audit; W02 independently replayed W01 CSV/report/manifest counters against named predecessor artifacts and produced a reviewer-risk table; manager review reran both self-tests and JSON validations."
+    why_it_matters: |-
+      The audit can support an appendix barrier: finite factor-certificate controls and supplied/private payload rows should not be mistaken for a public RSA factoring route unless explicit source-family and public/private keys justify the promotion.
+    stopped_because: "The finite join-audit and independent replay success metrics were achieved with zero drift, zero unsupported promotion, and no remaining narrow CPU-local solver gap; further work would be manuscript packaging."
+    stop_category: goal_achieved
+    stop_label: "finite public/private positive-control join audit complete"
+    recommendation: appendix_or_footnote
+    recommendation_label: "Use as appendix/footnote public-private positive-control promotion barrier"
+    meta_review_score_100: 74
+    novelty_usefulness_score_100: 80
+    progress_score_100: 100
+    confidence_score_100: 88
+    evidence_kind: empirical_evaluation
+    evidence_label: "P383 W01 deterministic CSV/JSON join audit plus W02 independent replay and reviewer-risk table"
+    started_at: "2026-05-24T03:21:43Z"
+    stopped_at: "2026-05-24T03:50:32Z"
+    last_reviewed_at: "2026-05-24T03:50:32Z"
+    evidence_paths:
+      - problem_383_cross_family_public_private_positive_control_join_audit/work_orders/P383-W01-public-private-positive-control-join-audit.yaml
+      - problem_383_cross_family_public_private_positive_control_join_audit/workstreams/P383-W01-public-private-positive-control-join-audit/p383_public_private_positive_control_join_audit.py
+      - problem_383_cross_family_public_private_positive_control_join_audit/workstreams/P383-W01-public-private-positive-control-join-audit/p383_public_private_positive_control_join_audit_report.json
+      - problem_383_cross_family_public_private_positive_control_join_audit/workstreams/P383-W01-public-private-positive-control-join-audit/p383_public_private_positive_control_join_audit.csv
+      - problem_383_cross_family_public_private_positive_control_join_audit/workstreams/P383-W01-public-private-positive-control-join-audit/RESULT.md
+      - problem_383_cross_family_public_private_positive_control_join_audit/work_orders/P383-W02-independent-join-replay-review.yaml
+      - problem_383_cross_family_public_private_positive_control_join_audit/workstreams/P383-W02-independent-join-replay-review/p383_w02_independent_join_replay_review.py
+      - problem_383_cross_family_public_private_positive_control_join_audit/workstreams/P383-W02-independent-join-replay-review/p383_w02_independent_join_replay_review_summary.json
+      - problem_383_cross_family_public_private_positive_control_join_audit/workstreams/P383-W02-independent-join-replay-review/p383_w02_reviewer_risk_table.md
+      - problem_383_cross_family_public_private_positive_control_join_audit/workstreams/P383-W02-independent-join-replay-review/RESULT.md
+      - problem_383_cross_family_public_private_positive_control_join_audit/artifacts/manifest.json
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: "2026-05-24T03:50:32Z"
+  closed_by: "problem_383_manager"
+  close_reason: "success metric met; public/private positive-control join audit and independent replay complete"
+  close_decision_basis: |-
+    P383-W01 satisfied the declared finite join-audit metric over named local
+    P376/P377/P360/P319/P330 artifacts, and P383-W02 independently replayed
+    W01 CSV/report/manifest counters without importing the W01 verifier. The
+    manager reran both self-tests and JSON parse checks successfully. The final
+    evidence preserves W01 rows=143, P376 rows=101, source-union rows=42,
+    public payload ids exactly mut_006/mut_017/mut_028, P314 allowed=3 and
+    denied=39, duplicate positive-control identity keys=0, unsupported
+    promotion rows=0, inferred cross-family identities=0, missing source-family
+    keys=0, missing/incompatible source-union joins=0, P330 ambiguous
+    attachments=8, and P330 fail-closed missing attachments=104. No new solver
+    order is opened because remaining work would be paper packaging, not a new
+    CPU-local RSA-factorization artifact.

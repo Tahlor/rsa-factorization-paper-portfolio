@@ -1,0 +1,67 @@
+problem:
+  id: problem_88
+  title: "Phi-Lambda Dual-Source Consistency Gate"
+  slug: phi_lambda_dual_source_consistency_gate
+  created_at: 2026-05-22T13:02:02Z
+  source_candidate: "candidate_phi_lambda_dual_source_consistency_gate_20260522T113946Z"
+  contribution_route: "unpublished_formalization"
+  source_type: "self_originated"
+  summary: |-
+    Formalize the boundary between supplied phi/lambda consistency and bare-lambda ambiguity.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "lean_proof"
+  success_metric: |-
+    Lean checks one supplied dual-source consistency lemma or records the exact missing lemma, and CPU replay reports zero mismatches on selected P030/P074/P045 rows.
+  baseline: |-
+    P030 supplied phi/lambda bridge certificate, P074 lambda cofactor divisor-set gate, and P045 bare-lambda cofactor ambiguity catalogue.
+  selection_score: "8"
+  selection_rationale: |-
+    The candidate prevents dual phi/lambda source claims from being promoted without explicit consistency and certificate boundaries.
+  first_artifact: |-
+    Define a finite supplied phi/lambda/cofactor consistency predicate and replay one accepted certificate row plus one ambiguous lambda-only row.
+  claim_boundary: |-
+    Claims are limited to explicitly supplied phi(N), lambda(N), and cofactor consistency records for toy RSA semiprimes. No bare lambda recovery, public-N-only recovery, private-key recovery, or practical RSA break is claimed.
+  stop_condition: |-
+    Stop if the theorem is fully subsumed by P030 or P074, if no lambda-only ambiguous row can be replayed, or if the predicate cannot separate supplied dual-source certificates from bare-lambda ambiguity.
+  paper_potential: |-
+    Publishable as a formal source-boundary appendix for totient/Carmichael leakage claims.
+  next_thread_to_tug: |-
+    Extract P030 and P074 fixture rows and state the exact divisibility/lcm conditions that separate supplied dual-source certificates from bare-lambda ambiguity.
+  right_problem_rationale: |-
+    Fits the frontier as an exact supplied-leakage certificate/barrier candidate.
+  deprecation_check: |-
+    Deprecate before promotion if an active or closed problem already covers this exact gate, if the first artifact cannot remain CPU-local or Lean-checkable, or if the claim would require bounties, leaderboards, routine GNFS tuning, GPU/remote acceleration, paid APIs, private credentials, or a practical RSA-break assertion beyond the stated boundary.
+  source_motivation: |-
+    P030 factors only under explicitly supplied phi/lambda certificate conditions, while P074 and P045 record lambda/cofactor ambiguity boundaries. Future mixed phi/lambda proposals need a finite consistency gate before claiming factor recovery.
+  data_and_compute_plan: |-
+    Lean arithmetic skeleton plus compact CPU replay over existing fixture JSON; no remote compute, GPU work, paid APIs, private credentials, or GNFS/lattice tuning.
+  source_paths_or_urls:
+    - problem_30_totient_carmichael_leak_certificate_boundary/workstreams/P030-W01-phi-lambda-bridge-certificate/PhiLambdaBridge.lean
+    - problem_30_totient_carmichael_leak_certificate_boundary/workstreams/P030-W01-phi-lambda-bridge-certificate/results.json
+    - problem_74_lambda_cofactor_divisor_set_formal_gate/workstreams/P074-W01-lambda-cofactor-divisor-set-formal-gate/LambdaCofactorGate.lean
+    - problem_74_lambda_cofactor_divisor_set_formal_gate/workstreams/P074-W01-lambda-cofactor-divisor-set-formal-gate/replay_report.json
+    - problem_45_bare_lambda_cofactor_ambiguity_gate/STATUS.md
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  last_manager_review_at: "2026-05-22T13:18:42Z"
+  closed_at: "2026-05-22T13:18:42Z"
+  closed_by: "problem_88_manager"
+  close_reason: "success metric met; finite phi/lambda/cofactor dual-source consistency gate complete"
+  close_decision_basis: |-
+    P088-W01 produced the intended CPU-local and Lean-checked finite source-boundary
+    artifact. Manager verification on 2026-05-22T13:18:42Z re-ran the replay
+    self-test, Lean check, proof-placeholder scan, JSON validation, and manifest
+    SHA256 audit. The replay covers six selected P030/P074/P045 toy RSA-style
+    semiprime rows, including two accepted supplied phi/lambda/cofactor rows and
+    four rejected controls for missing cofactor, phi/lambda/cofactor mismatch,
+    non-square discriminant, and factor side-condition mismatch. Baseline
+    accepted/rejected outcome mismatches are zero, expected P088 reason-code
+    mismatches are zero, and Lean checks the finite predicate examples with no
+    forbidden proof-placeholder matches. No narrow successor remains without
+    restating the same finite appendix gate or widening into unsupported
+    bare-lambda recovery, public-N recovery, inferred leakage, private-key
+    recovery, Coppersmith/lattice/GNFS relevance, large-N behavior, GPU or
+    remote compute, paid APIs, private credentials, or practical RSA-break scope.

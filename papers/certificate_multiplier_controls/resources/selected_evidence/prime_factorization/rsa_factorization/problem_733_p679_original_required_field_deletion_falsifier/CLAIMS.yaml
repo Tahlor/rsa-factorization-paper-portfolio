@@ -1,0 +1,19 @@
+claims:
+  - id: P733-C1
+    status: checked
+    statement: >-
+      Over the 136 original accepted P679 rows selected by explicit P732/P729/P722
+      row-local keys, deleting any one of the 14 required original admission
+      fields yields a denied mutation and zero accepted mutated certificate
+      evidence rows.
+    evidence:
+      - problem_733_p679_original_required_field_deletion_falsifier/workstreams/P733-W01-p679-original-required-field-deletion-falsifier/report.json
+      - problem_733_p679_original_required_field_deletion_falsifier/workstreams/P733-W01-p679-original-required-field-deletion-falsifier/original_required_field_mutation_rows.csv
+      - problem_733_p679_original_required_field_deletion_falsifier/workstreams/P733-W01-p679-original-required-field-deletion-falsifier/P679OriginalDeletionFalsifier.lean
+    work_order_id: P733-W01-p679-original-required-field-deletion-falsifier
+    claim_boundary: >-
+      Finite fail-closed mutation test over completed toy RSA-semiprime original
+      P679 accepted rows only; no certificate discovery, factor search, leakage
+      discovery, Coppersmith/lattice/GNFS execution, GPU/remote compute, paid
+      APIs, private credentials, bounties, leaderboards, or practical RSA-break
+      claim.

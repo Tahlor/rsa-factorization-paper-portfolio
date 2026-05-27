@@ -1,0 +1,1545 @@
+{
+  "claim_boundary": "Finite replay bridge over named local P012/P146/P172/P190 artifacts only; no public-N leakage, hidden bit discovery, root recovery, factor search, asymptotic claim, or RSA break.",
+  "closed_bridge_constructor_vocabulary": [
+    "mixed_radix_source",
+    "supplied_prime_bits",
+    "public_source_only",
+    "independent_source_denied",
+    "singleton_direct_divisibility",
+    "endpoint_payload_present",
+    "unsupported_supplied_bit_endpoint"
+  ],
+  "constructor_counts": {
+    "endpoint_payload_present": 90,
+    "independent_source_denied": 4816,
+    "mixed_radix_source": 4520,
+    "public_source_only": 46,
+    "singleton_direct_divisibility": 90,
+    "supplied_prime_bits": 79,
+    "unsupported_supplied_bit_endpoint": 6
+  },
+  "endpoint_verdict_counts": {
+    "endpoint_allowed_singleton_direct_divisibility": 90,
+    "endpoint_denied_missing_payload": 34,
+    "endpoint_denied_positive_width": 184,
+    "endpoint_denied_source_only": 4705,
+    "endpoint_denied_unsupported": 6
+  },
+  "endpoint_verdict_vocabulary": [
+    "endpoint_allowed_singleton_direct_divisibility",
+    "endpoint_denied_missing_payload",
+    "endpoint_denied_positive_width",
+    "endpoint_denied_source_only",
+    "endpoint_denied_unsupported"
+  ],
+  "generated_at": "2026-05-23T06:08:55Z",
+  "guard_counters": {
+    "endpoint_allowed_rows": 90,
+    "endpoint_allowed_without_payload_or_witness": 0,
+    "endpoint_allowed_without_singleton": 0,
+    "fail_closed_blocker_groups": 2,
+    "fail_closed_blocker_rows": 184,
+    "independent_source_denied_rows_promoted": 0,
+    "p190_inherited_drift": 0,
+    "p190_silent_drops": 0,
+    "public_source_only_rows_promoted": 0,
+    "unsupported_rows_promoted": 0
+  },
+  "inherited_coverage": {
+    "p012_semantics_mismatch_count": 0,
+    "p012_semantics_rows": 1125,
+    "p012_source_type_coverage": {
+      "gap_mod_m": 375,
+      "p_mod_m_control": 375,
+      "sum_mod_m": 375
+    },
+    "p146_rows": 1253,
+    "p172_expected_predecessor_row_counts": {
+      "P037": 14,
+      "P038": 14,
+      "P043": 12,
+      "P071": 3,
+      "P096": 90,
+      "P123": 1253,
+      "P146": 1253
+    },
+    "p172_observed_predecessor_row_counts": {
+      "P037": 14,
+      "P038": 14,
+      "P043": 12,
+      "P071": 3,
+      "P096": 90,
+      "P123": 1253,
+      "P146": 1253
+    },
+    "p172_rows": 2641,
+    "p190_group_count": 42,
+    "p190_represented_source_rows": 2641
+  },
+  "input_paths": {
+    "p012_semantics": "problem_12_independent_mixed_radix_leakage_thresholds/workstreams/P012-W02-mixed-radix-residue-semantics-barrier/mixed_radix_semantics_check.json",
+    "p012_threshold": "problem_12_independent_mixed_radix_leakage_thresholds/workstreams/P012-W01-independent-mixed-radix-threshold-catalogue/mixed_radix_threshold_results.json",
+    "p146_lean": "problem_146_mixed_radix_public_source_formal_permission_gate/workstreams/P146-W01-mixed-radix-public-source-formal-permission-gate/mixed_radix_permission_gate.lean",
+    "p146_report": "problem_146_mixed_radix_public_source_formal_permission_gate/workstreams/P146-W01-mixed-radix-public-source-formal-permission-gate/mixed_radix_permission_report.json",
+    "p172_appendix": "problem_172_supplied_prime_bit_source_permission_matrix/workstreams/P172-W02-reviewer-facing-appendix-table/reviewer_appendix_derivation_summary.json",
+    "p172_matrix": "problem_172_supplied_prime_bit_source_permission_matrix/workstreams/P172-W01-supplied-source-permission-matrix/supplied_source_permission_matrix.json",
+    "p190_report": "problem_190_supplied_prime_bit_endpoint_permission_compaction/workstreams/P190-W01-supplied-source-endpoint-compaction/endpoint_permission_compaction_report.json"
+  },
+  "input_sha256": {
+    "p012_semantics": "65b4c69ff4eda91ba18ba873ec5c3509cfb6dab7210b8fff5747d76ede220aeb",
+    "p012_threshold": "37f4ef898829e1dbcaf79b5bca539d69d0f19907b6af8e3565460977d4b7d7ae",
+    "p146_lean": "3f09a293848ef29aa39bac5b185371583879b552c5a008f196cecf9c98c24d12",
+    "p146_report": "b233f5fee06d127f12b3a30ddc446fbdc88550661f557e885ee5d8d73085a5c2",
+    "p172_appendix": "fd6662112b1735ea9797d59e93008c8e3928cd0df5745cd7b5eb389851ff6654",
+    "p172_matrix": "00dff9e4571758194a74e9480635fe36b9988ff817d75a4cd674d1554524c6bc",
+    "p190_report": "d644b82a461d79674828683e0c63d1e63de518d807baadc9525546624c48ab92"
+  },
+  "lean": {
+    "command": "lean problem_222_supplied_bit_mixed_radix_permission_compaction/workstreams/P222-W01-supplied-bit-mixed-radix-permission-lean-bridge/p222_permission_bridge.lean",
+    "forbidden_token_count": 0,
+    "returncode": 0,
+    "status": "checked",
+    "stderr": "",
+    "stdout": "",
+    "theorem_names": [
+      "endpoint_permission_requires_singleton_and_payload",
+      "public_source_only_denied",
+      "independent_source_denied_denied",
+      "mixed_radix_source_without_endpoint_payload_denied",
+      "supplied_prime_bits_without_endpoint_payload_denied",
+      "unsupported_supplied_bit_endpoint_denied"
+    ]
+  },
+  "rows": [
+    {
+      "bridge_constructors": [
+        "mixed_radix_source",
+        "independent_source_denied"
+      ],
+      "bridge_group_id": "p012_semantics:gap_mod_m",
+      "denial_reason": "mixed_radix_semantics_is_source_context_only",
+      "endpoint_allowed": false,
+      "endpoint_payload_or_predecessor_witness": false,
+      "endpoint_verdict": "endpoint_denied_source_only",
+      "evidence_paths": [
+        "problem_12_independent_mixed_radix_leakage_thresholds/workstreams/P012-W01-independent-mixed-radix-threshold-catalogue/mixed_radix_threshold_results.json",
+        "problem_12_independent_mixed_radix_leakage_thresholds/workstreams/P012-W02-mixed-radix-residue-semantics-barrier/mixed_radix_semantics_check.json"
+      ],
+      "fail_closed_blocker": false,
+      "origin_artifact": "P012-W02",
+      "origin_problem": "P012",
+      "permission_or_verdict_label": "mixed_radix_semantics_zero_mismatch",
+      "representative_row_ids": [
+        "p012_source_type:gap_mod_m"
+      ],
+      "row_count": 375,
+      "singleton_direct_divisibility_evidence": false,
+      "source_or_constructor_label": "gap_mod_m"
+    },
+    {
+      "bridge_constructors": [
+        "mixed_radix_source",
+        "independent_source_denied"
+      ],
+      "bridge_group_id": "p012_semantics:p_mod_m_control",
+      "denial_reason": "mixed_radix_semantics_is_source_context_only",
+      "endpoint_allowed": false,
+      "endpoint_payload_or_predecessor_witness": false,
+      "endpoint_verdict": "endpoint_denied_source_only",
+      "evidence_paths": [
+        "problem_12_independent_mixed_radix_leakage_thresholds/workstreams/P012-W01-independent-mixed-radix-threshold-catalogue/mixed_radix_threshold_results.json",
+        "problem_12_independent_mixed_radix_leakage_thresholds/workstreams/P012-W02-mixed-radix-residue-semantics-barrier/mixed_radix_semantics_check.json"
+      ],
+      "fail_closed_blocker": false,
+      "origin_artifact": "P012-W02",
+      "origin_problem": "P012",
+      "permission_or_verdict_label": "mixed_radix_semantics_zero_mismatch",
+      "representative_row_ids": [
+        "p012_source_type:p_mod_m_control"
+      ],
+      "row_count": 375,
+      "singleton_direct_divisibility_evidence": false,
+      "source_or_constructor_label": "p_mod_m_control"
+    },
+    {
+      "bridge_constructors": [
+        "mixed_radix_source",
+        "independent_source_denied"
+      ],
+      "bridge_group_id": "p012_semantics:sum_mod_m",
+      "denial_reason": "mixed_radix_semantics_is_source_context_only",
+      "endpoint_allowed": false,
+      "endpoint_payload_or_predecessor_witness": false,
+      "endpoint_verdict": "endpoint_denied_source_only",
+      "evidence_paths": [
+        "problem_12_independent_mixed_radix_leakage_thresholds/workstreams/P012-W01-independent-mixed-radix-threshold-catalogue/mixed_radix_threshold_results.json",
+        "problem_12_independent_mixed_radix_leakage_thresholds/workstreams/P012-W02-mixed-radix-residue-semantics-barrier/mixed_radix_semantics_check.json"
+      ],
+      "fail_closed_blocker": false,
+      "origin_artifact": "P012-W02",
+      "origin_problem": "P012",
+      "permission_or_verdict_label": "mixed_radix_semantics_zero_mismatch",
+      "representative_row_ids": [
+        "p012_source_type:sum_mod_m"
+      ],
+      "row_count": 375,
+      "singleton_direct_divisibility_evidence": false,
+      "source_or_constructor_label": "sum_mod_m"
+    },
+    {
+      "bridge_constructors": [
+        "public_source_only"
+      ],
+      "bridge_group_id": "p146_replay:permitted_independent_public_hint",
+      "denial_reason": "p146_source_permission_does_not_supply_endpoint_payload",
+      "endpoint_allowed": false,
+      "endpoint_payload_or_predecessor_witness": false,
+      "endpoint_verdict": "endpoint_denied_source_only",
+      "evidence_paths": [
+        "problem_146_mixed_radix_public_source_formal_permission_gate/workstreams/P146-W01-mixed-radix-public-source-formal-permission-gate/mixed_radix_permission_report.json",
+        "problem_146_mixed_radix_public_source_formal_permission_gate/workstreams/P146-W01-mixed-radix-public-source-formal-permission-gate/mixed_radix_permission_gate.lean"
+      ],
+      "fail_closed_blocker": false,
+      "origin_artifact": "P146-W01",
+      "origin_problem": "P146",
+      "permission_or_verdict_label": "permitted_independent_public_hint",
+      "representative_row_ids": [
+        "p020_w01_gap_mod_257_external_source",
+        "p020_w01_nonce_correlation_tau_control",
+        "p020_w01_residue_lifted_fermat_with_external_rho",
+        "p020_w01_symbolic_oracle_linear_leak_control"
+      ],
+      "row_count": 4,
+      "singleton_direct_divisibility_evidence": false,
+      "source_or_constructor_label": "permitted_independent_public_hint"
+    },
+    {
+      "bridge_constructors": [
+        "independent_source_denied"
+      ],
+      "bridge_group_id": "p146_replay:rejected_phi_interval_side_information",
+      "denial_reason": "p146_source_permission_does_not_supply_endpoint_payload",
+      "endpoint_allowed": false,
+      "endpoint_payload_or_predecessor_witness": false,
+      "endpoint_verdict": "endpoint_denied_source_only",
+      "evidence_paths": [
+        "problem_146_mixed_radix_public_source_formal_permission_gate/workstreams/P146-W01-mixed-radix-public-source-formal-permission-gate/mixed_radix_permission_report.json",
+        "problem_146_mixed_radix_public_source_formal_permission_gate/workstreams/P146-W01-mixed-radix-public-source-formal-permission-gate/mixed_radix_permission_gate.lean"
+      ],
+      "fail_closed_blocker": false,
+      "origin_artifact": "P146-W01",
+      "origin_problem": "P146",
+      "permission_or_verdict_label": "rejected_phi_interval_side_information",
+      "representative_row_ids": [
+        "p020_w01_exact_phi_leak",
+        "p020_w01_high_bits_phi_leak",
+        "p096_r000_high_p_radius0",
+        "p096_r001_high_p_radius1",
+        "p096_r002_high_p_radius4",
+        "p096_r003_low_p_radius0",
+        "p096_r004_low_p_radius1",
+        "p096_r005_low_p_radius4"
+      ],
+      "row_count": 92,
+      "singleton_direct_divisibility_evidence": false,
+      "source_or_constructor_label": "rejected_phi_interval_side_information"
+    },
+    {
+      "bridge_constructors": [
+        "mixed_radix_source",
+        "independent_source_denied"
+      ],
+      "bridge_group_id": "p146_replay:rejected_supplied_mixed_radix_source",
+      "denial_reason": "p146_source_permission_does_not_supply_endpoint_payload",
+      "endpoint_allowed": false,
+      "endpoint_payload_or_predecessor_witness": false,
+      "endpoint_verdict": "endpoint_denied_source_only",
+      "evidence_paths": [
+        "problem_146_mixed_radix_public_source_formal_permission_gate/workstreams/P146-W01-mixed-radix-public-source-formal-permission-gate/mixed_radix_permission_report.json",
+        "problem_146_mixed_radix_public_source_formal_permission_gate/workstreams/P146-W01-mixed-radix-public-source-formal-permission-gate/mixed_radix_permission_gate.lean"
+      ],
+      "fail_closed_blocker": false,
+      "origin_artifact": "P146-W01",
+      "origin_problem": "P146",
+      "permission_or_verdict_label": "rejected_supplied_mixed_radix_source",
+      "representative_row_ids": [
+        "p012_w01_r0000_s0_b32_k0_m3_gap_mod_m",
+        "p012_w01_r0001_s0_b32_k0_m3_sum_mod_m",
+        "p012_w01_r0002_s0_b32_k0_m3_p_mod_m_control",
+        "p012_w01_r0003_s0_b32_k0_m5_gap_mod_m",
+        "p012_w01_r0004_s0_b32_k0_m5_sum_mod_m",
+        "p012_w01_r0005_s0_b32_k0_m5_p_mod_m_control",
+        "p012_w01_r0006_s0_b32_k0_m17_gap_mod_m",
+        "p012_w01_r0007_s0_b32_k0_m17_sum_mod_m"
+      ],
+      "row_count": 1129,
+      "singleton_direct_divisibility_evidence": false,
+      "source_or_constructor_label": "rejected_supplied_mixed_radix_source"
+    },
+    {
+      "bridge_constructors": [
+        "supplied_prime_bits",
+        "independent_source_denied"
+      ],
+      "bridge_group_id": "p146_replay:rejected_supplied_prime_bit_source",
+      "denial_reason": "p146_source_permission_does_not_supply_endpoint_payload",
+      "endpoint_allowed": false,
+      "endpoint_payload_or_predecessor_witness": false,
+      "endpoint_verdict": "endpoint_denied_source_only",
+      "evidence_paths": [
+        "problem_146_mixed_radix_public_source_formal_permission_gate/workstreams/P146-W01-mixed-radix-public-source-formal-permission-gate/mixed_radix_permission_report.json",
+        "problem_146_mixed_radix_public_source_formal_permission_gate/workstreams/P146-W01-mixed-radix-public-source-formal-permission-gate/mixed_radix_permission_gate.lean"
+      ],
+      "fail_closed_blocker": false,
+      "origin_artifact": "P146-W01",
+      "origin_problem": "P146",
+      "permission_or_verdict_label": "rejected_supplied_prime_bit_source",
+      "representative_row_ids": [
+        "p020_w01_gap_interval_leak",
+        "p020_w01_known_low_bits_p_univariate",
+        "p020_w01_known_low_bits_pq_bivariate",
+        "p020_w01_low_bits_sum_leak",
+        "p020_w01_low_p_bits_plus_gap_lift_xd",
+        "p020_w01_low_p_bits_plus_gap_mod_2_16_overlap",
+        "p020_w01_low_p_bits_plus_gap_mod_2_8_overlap",
+        "p020_w01_midpoint_interval_leak"
+      ],
+      "row_count": 18,
+      "singleton_direct_divisibility_evidence": false,
+      "source_or_constructor_label": "rejected_supplied_prime_bit_source"
+    },
+    {
+      "bridge_constructors": [
+        "independent_source_denied"
+      ],
+      "bridge_group_id": "p146_replay:rejected_unsupported_public_handoff",
+      "denial_reason": "p146_source_permission_does_not_supply_endpoint_payload",
+      "endpoint_allowed": false,
+      "endpoint_payload_or_predecessor_witness": false,
+      "endpoint_verdict": "endpoint_denied_source_only",
+      "evidence_paths": [
+        "problem_146_mixed_radix_public_source_formal_permission_gate/workstreams/P146-W01-mixed-radix-public-source-formal-permission-gate/mixed_radix_permission_report.json",
+        "problem_146_mixed_radix_public_source_formal_permission_gate/workstreams/P146-W01-mixed-radix-public-source-formal-permission-gate/mixed_radix_permission_gate.lean"
+      ],
+      "fail_closed_blocker": false,
+      "origin_artifact": "P146-W01",
+      "origin_problem": "P146",
+      "permission_or_verdict_label": "rejected_unsupported_public_handoff",
+      "representative_row_ids": [
+        "p020_w01_centered_fermat_gap_uv",
+        "p020_w01_public_phi_sum_identity",
+        "p020_w01_public_sum_gap_identity",
+        "p020_w01_residue_lifted_fermat_zv",
+        "p020_w01_sqrt_factor_offsets_rs",
+        "p043_w01_public_control_centered_fermat_gap_uv",
+        "p043_w01_public_control_public_sum_gap_identity",
+        "p043_w01_public_control_residue_lifted_fermat_zv"
+      ],
+      "row_count": 10,
+      "singleton_direct_divisibility_evidence": false,
+      "source_or_constructor_label": "rejected_unsupported_public_handoff"
+    },
+    {
+      "bridge_constructors": [
+        "supplied_prime_bits"
+      ],
+      "bridge_group_id": "p190_group:00:P037:mixed_prime_bits:accepted_supplied_bits",
+      "denial_reason": "endpoint_denied_source_only",
+      "endpoint_allowed": false,
+      "endpoint_payload_or_predecessor_witness": false,
+      "endpoint_verdict": "endpoint_denied_source_only",
+      "evidence_paths": [
+        "problem_37_supplied_prime_bits_coppersmith_boundary/PROBLEM.yaml",
+        "problem_37_supplied_prime_bits_coppersmith_boundary/work_orders/P037-W01-supplied-prime-bit-boundary-audit.yaml",
+        "problem_190_supplied_prime_bit_endpoint_permission_compaction/workstreams/P190-W01-supplied-source-endpoint-compaction/endpoint_permission_compaction_report.json"
+      ],
+      "fail_closed_blocker": false,
+      "origin_artifact": "P190-W01",
+      "origin_problem": "P037",
+      "permission_or_verdict_label": "accepted_supplied_bits",
+      "representative_row_ids": [
+        "P037-W01:synthetic_supplied_p_top_and_bottom_bits",
+        "P037-W01:synthetic_supplied_p_top_q_bottom_bits"
+      ],
+      "row_count": 2,
+      "singleton_direct_divisibility_evidence": false,
+      "source_or_constructor_label": "mixed_prime_bits"
+    },
+    {
+      "bridge_constructors": [
+        "public_source_only"
+      ],
+      "bridge_group_id": "p190_group:01:P037:source_only_context:denied_public_rewrite_only",
+      "denial_reason": "endpoint_denied_missing_payload",
+      "endpoint_allowed": false,
+      "endpoint_payload_or_predecessor_witness": false,
+      "endpoint_verdict": "endpoint_denied_missing_payload",
+      "evidence_paths": [
+        "problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json",
+        "problem_27_leakage_source_taxonomy_gate/workstreams/P027-W01-leakage-source-taxonomy-json/leakage_source_taxonomy_report.json",
+        "problem_190_supplied_prime_bit_endpoint_permission_compaction/workstreams/P190-W01-supplied-source-endpoint-compaction/endpoint_permission_compaction_report.json"
+      ],
+      "fail_closed_blocker": false,
+      "origin_artifact": "P190-W01",
+      "origin_problem": "P037",
+      "permission_or_verdict_label": "denied_public_rewrite_only",
+      "representative_row_ids": [
+        "P037-W01:centered_fermat_gap_uv",
+        "P037-W01:public_phi_sum_identity",
+        "P037-W01:public_sum_gap_identity",
+        "P037-W01:sqrt_factor_offsets_rs"
+      ],
+      "row_count": 4,
+      "singleton_direct_divisibility_evidence": false,
+      "source_or_constructor_label": "source_only_context"
+    },
+    {
+      "bridge_constructors": [
+        "supplied_prime_bits"
+      ],
+      "bridge_group_id": "p190_group:02:P037:supplied_high_bits:accepted_supplied_bits",
+      "denial_reason": "endpoint_denied_source_only",
+      "endpoint_allowed": false,
+      "endpoint_payload_or_predecessor_witness": false,
+      "endpoint_verdict": "endpoint_denied_source_only",
+      "evidence_paths": [
+        "problem_37_supplied_prime_bits_coppersmith_boundary/PROBLEM.yaml",
+        "problem_37_supplied_prime_bits_coppersmith_boundary/work_orders/P037-W01-supplied-prime-bit-boundary-audit.yaml",
+        "problem_190_supplied_prime_bit_endpoint_permission_compaction/workstreams/P190-W01-supplied-source-endpoint-compaction/endpoint_permission_compaction_report.json"
+      ],
+      "fail_closed_blocker": false,
+      "origin_artifact": "P190-W01",
+      "origin_problem": "P037",
+      "permission_or_verdict_label": "accepted_supplied_bits",
+      "representative_row_ids": [
+        "P037-W01:synthetic_supplied_top_bits_p_interval",
+        "P037-W01:synthetic_supplied_top_bits_q_interval"
+      ],
+      "row_count": 2,
+      "singleton_direct_divisibility_evidence": false,
+      "source_or_constructor_label": "supplied_high_bits"
+    },
+    {
+      "bridge_constructors": [
+        "supplied_prime_bits"
+      ],
+      "bridge_group_id": "p190_group:03:P037:supplied_low_bits:accepted_supplied_bits",
+      "denial_reason": "endpoint_denied_source_only",
+      "endpoint_allowed": false,
+      "endpoint_payload_or_predecessor_witness": false,
+      "endpoint_verdict": "endpoint_denied_source_only",
+      "evidence_paths": [
+        "problem_1_coppersmith_shift_synthesis/artifacts/coppersmith_system_manifest.json",
+        "problem_1_coppersmith_shift_synthesis/artifacts/coppersmith_system_summary.md",
+        "problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json",
+        "problem_24_coppersmith_template_source_audit/workstreams/P024-W01-template-source-audit-table/template_source_audit_report.json",
+        "problem_27_leakage_source_taxonomy_gate/workstreams/P027-W01-leakage-source-taxonomy-json/leakage_source_taxonomy_report.json",
+        "problem_190_supplied_prime_bit_endpoint_permission_compaction/workstreams/P190-W01-supplied-source-endpoint-compaction/endpoint_permission_compaction_report.json"
+      ],
+      "fail_closed_blocker": false,
+      "origin_artifact": "P190-W01",
+      "origin_problem": "P037",
+      "permission_or_verdict_label": "accepted_supplied_bits",
+      "representative_row_ids": [
+        "P037-W01:known_low_bits_p_univariate"
+      ],
+      "row_count": 1,
+      "singleton_direct_divisibility_evidence": false,
+      "source_or_constructor_label": "supplied_low_bits"
+    },
+    {
+      "bridge_constructors": [
+        "supplied_prime_bits"
+      ],
+      "bridge_group_id": "p190_group:04:P037:supplied_low_bits:denied_unsupported_handoff",
+      "denial_reason": "endpoint_denied_source_only",
+      "endpoint_allowed": false,
+      "endpoint_payload_or_predecessor_witness": false,
+      "endpoint_verdict": "endpoint_denied_source_only",
+      "evidence_paths": [
+        "problem_1_coppersmith_shift_synthesis/artifacts/coppersmith_system_manifest.json",
+        "problem_1_coppersmith_shift_synthesis/artifacts/coppersmith_system_summary.md",
+        "problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json",
+        "problem_24_coppersmith_template_source_audit/workstreams/P024-W01-template-source-audit-table/template_source_audit_report.json",
+        "problem_27_leakage_source_taxonomy_gate/workstreams/P027-W01-leakage-source-taxonomy-json/leakage_source_taxonomy_report.json",
+        "problem_190_supplied_prime_bit_endpoint_permission_compaction/workstreams/P190-W01-supplied-source-endpoint-compaction/endpoint_permission_compaction_report.json"
+      ],
+      "fail_closed_blocker": false,
+      "origin_artifact": "P190-W01",
+      "origin_problem": "P037",
+      "permission_or_verdict_label": "denied_unsupported_handoff",
+      "representative_row_ids": [
+        "P037-W01:known_low_bits_pq_bivariate",
+        "P037-W01:low_p_bits_plus_gap_lift_xd",
+        "P037-W01:low_p_bits_plus_gap_mod_2_16_overlap",
+        "P037-W01:low_p_bits_plus_gap_mod_2_8_overlap"
+      ],
+      "row_count": 4,
+      "singleton_direct_divisibility_evidence": false,
+      "source_or_constructor_label": "supplied_low_bits"
+    },
+    {
+      "bridge_constructors": [
+        "unsupported_supplied_bit_endpoint"
+      ],
+      "bridge_group_id": "p190_group:05:P037:unsupported_supplied_bit_endpoint:denied_unsupported_bit_endpoint",
+      "denial_reason": "endpoint_denied_unsupported",
+      "endpoint_allowed": false,
+      "endpoint_payload_or_predecessor_witness": false,
+      "endpoint_verdict": "endpoint_denied_unsupported",
+      "evidence_paths": [
+        "problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json",
+        "problem_27_leakage_source_taxonomy_gate/workstreams/P027-W01-leakage-source-taxonomy-json/leakage_source_taxonomy_report.json",
+        "problem_190_supplied_prime_bit_endpoint_permission_compaction/workstreams/P190-W01-supplied-source-endpoint-compaction/endpoint_permission_compaction_report.json"
+      ],
+      "fail_closed_blocker": false,
+      "origin_artifact": "P190-W01",
+      "origin_problem": "P037",
+      "permission_or_verdict_label": "denied_unsupported_bit_endpoint",
+      "representative_row_ids": [
+        "P037-W01:residue_lifted_fermat_with_external_rho"
+      ],
+      "row_count": 1,
+      "singleton_direct_divisibility_evidence": false,
+      "source_or_constructor_label": "unsupported_supplied_bit_endpoint"
+    },
+    {
+      "bridge_constructors": [
+        "supplied_prime_bits"
+      ],
+      "bridge_group_id": "p190_group:06:P038:mixed_prime_bits:accepted_supplied_bits",
+      "denial_reason": "endpoint_denied_source_only",
+      "endpoint_allowed": false,
+      "endpoint_payload_or_predecessor_witness": false,
+      "endpoint_verdict": "endpoint_denied_source_only",
+      "evidence_paths": [
+        "problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json",
+        "problem_24_coppersmith_template_source_audit/workstreams/P024-W01-template-source-audit-table/template_source_audit_report.json",
+        "problem_27_leakage_source_taxonomy_gate/workstreams/P027-W01-leakage-source-taxonomy-json/leakage_source_taxonomy_report.json",
+        "problem_190_supplied_prime_bit_endpoint_permission_compaction/workstreams/P190-W01-supplied-source-endpoint-compaction/endpoint_permission_compaction_report.json"
+      ],
+      "fail_closed_blocker": false,
+      "origin_artifact": "P190-W01",
+      "origin_problem": "P038",
+      "permission_or_verdict_label": "accepted_supplied_bits",
+      "representative_row_ids": [
+        "P038-W01:supplied_p_high_256_low_256_mixed_bits",
+        "P038-W01:supplied_p_high_384_low_384_mixed_bits"
+      ],
+      "row_count": 2,
+      "singleton_direct_divisibility_evidence": false,
+      "source_or_constructor_label": "mixed_prime_bits"
+    },
+    {
+      "bridge_constructors": [
+        "public_source_only"
+      ],
+      "bridge_group_id": "p190_group:07:P038:source_only_context:denied_public_rewrite_only",
+      "denial_reason": "endpoint_denied_missing_payload",
+      "endpoint_allowed": false,
+      "endpoint_payload_or_predecessor_witness": false,
+      "endpoint_verdict": "endpoint_denied_missing_payload",
+      "evidence_paths": [
+        "problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json",
+        "problem_24_coppersmith_template_source_audit/STATUS.md",
+        "problem_24_coppersmith_template_source_audit/workstreams/P024-W01-template-source-audit-table/template_source_audit_report.json",
+        "problem_27_leakage_source_taxonomy_gate/workstreams/P027-W01-leakage-source-taxonomy-json/leakage_source_taxonomy_report.json",
+        "problem_190_supplied_prime_bit_endpoint_permission_compaction/workstreams/P190-W01-supplied-source-endpoint-compaction/endpoint_permission_compaction_report.json"
+      ],
+      "fail_closed_blocker": false,
+      "origin_artifact": "P190-W01",
+      "origin_problem": "P038",
+      "permission_or_verdict_label": "denied_public_rewrite_only",
+      "representative_row_ids": [
+        "P038-W01:P020_centered_fermat_gap_uv",
+        "P038-W01:P020_public_sum_gap_identity",
+        "P038-W01:P020_residue_lifted_fermat_zv",
+        "P038-W01:P020_sqrt_factor_offsets_rs"
+      ],
+      "row_count": 4,
+      "singleton_direct_divisibility_evidence": false,
+      "source_or_constructor_label": "source_only_context"
+    },
+    {
+      "bridge_constructors": [
+        "supplied_prime_bits"
+      ],
+      "bridge_group_id": "p190_group:08:P038:supplied_high_bits:accepted_supplied_bits",
+      "denial_reason": "endpoint_denied_source_only",
+      "endpoint_allowed": false,
+      "endpoint_payload_or_predecessor_witness": false,
+      "endpoint_verdict": "endpoint_denied_source_only",
+      "evidence_paths": [
+        "problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json",
+        "problem_24_coppersmith_template_source_audit/workstreams/P024-W01-template-source-audit-table/template_source_audit_report.json",
+        "problem_27_leakage_source_taxonomy_gate/workstreams/P027-W01-leakage-source-taxonomy-json/leakage_source_taxonomy_report.json",
+        "problem_190_supplied_prime_bit_endpoint_permission_compaction/workstreams/P190-W01-supplied-source-endpoint-compaction/endpoint_permission_compaction_report.json"
+      ],
+      "fail_closed_blocker": false,
+      "origin_artifact": "P190-W01",
+      "origin_problem": "P038",
+      "permission_or_verdict_label": "accepted_supplied_bits",
+      "representative_row_ids": [
+        "P038-W01:supplied_p_high_256_bits",
+        "P038-W01:supplied_p_high_384_bits",
+        "P038-W01:supplied_p_high_512_bits"
+      ],
+      "row_count": 3,
+      "singleton_direct_divisibility_evidence": false,
+      "source_or_constructor_label": "supplied_high_bits"
+    },
+    {
+      "bridge_constructors": [
+        "supplied_prime_bits"
+      ],
+      "bridge_group_id": "p190_group:09:P038:supplied_low_bits:accepted_supplied_bits",
+      "denial_reason": "endpoint_denied_source_only",
+      "endpoint_allowed": false,
+      "endpoint_payload_or_predecessor_witness": false,
+      "endpoint_verdict": "endpoint_denied_source_only",
+      "evidence_paths": [
+        "problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json",
+        "problem_24_coppersmith_template_source_audit/workstreams/P024-W01-template-source-audit-table/template_source_audit_report.json",
+        "problem_27_leakage_source_taxonomy_gate/workstreams/P027-W01-leakage-source-taxonomy-json/leakage_source_taxonomy_report.json",
+        "problem_190_supplied_prime_bit_endpoint_permission_compaction/workstreams/P190-W01-supplied-source-endpoint-compaction/endpoint_permission_compaction_report.json"
+      ],
+      "fail_closed_blocker": false,
+      "origin_artifact": "P190-W01",
+      "origin_problem": "P038",
+      "permission_or_verdict_label": "accepted_supplied_bits",
+      "representative_row_ids": [
+        "P038-W01:supplied_p_low_256_bits",
+        "P038-W01:supplied_p_low_512_bits",
+        "P038-W01:supplied_p_low_768_bits"
+      ],
+      "row_count": 3,
+      "singleton_direct_divisibility_evidence": false,
+      "source_or_constructor_label": "supplied_low_bits"
+    },
+    {
+      "bridge_constructors": [
+        "supplied_prime_bits"
+      ],
+      "bridge_group_id": "p190_group:10:P038:supplied_low_bits:denied_unsupported_handoff",
+      "denial_reason": "endpoint_denied_source_only",
+      "endpoint_allowed": false,
+      "endpoint_payload_or_predecessor_witness": false,
+      "endpoint_verdict": "endpoint_denied_source_only",
+      "evidence_paths": [
+        "problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json",
+        "problem_24_coppersmith_template_source_audit/workstreams/P024-W01-template-source-audit-table/template_source_audit_report.json",
+        "problem_27_leakage_source_taxonomy_gate/workstreams/P027-W01-leakage-source-taxonomy-json/leakage_source_taxonomy_report.json",
+        "problem_190_supplied_prime_bit_endpoint_permission_compaction/workstreams/P190-W01-supplied-source-endpoint-compaction/endpoint_permission_compaction_report.json"
+      ],
+      "fail_closed_blocker": false,
+      "origin_artifact": "P190-W01",
+      "origin_problem": "P038",
+      "permission_or_verdict_label": "denied_unsupported_handoff",
+      "representative_row_ids": [
+        "P038-W01:supplied_pq_low_256_bits_redundancy_check",
+        "P038-W01:supplied_pq_low_384_bits_redundancy_check"
+      ],
+      "row_count": 2,
+      "singleton_direct_divisibility_evidence": false,
+      "source_or_constructor_label": "supplied_low_bits"
+    },
+    {
+      "bridge_constructors": [
+        "supplied_prime_bits"
+      ],
+      "bridge_group_id": "p190_group:11:P043:mixed_prime_bits:accepted_supplied_bits",
+      "denial_reason": "endpoint_denied_source_only",
+      "endpoint_allowed": false,
+      "endpoint_payload_or_predecessor_witness": false,
+      "endpoint_verdict": "endpoint_denied_source_only",
+      "evidence_paths": [
+        "problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json",
+        "problem_24_coppersmith_template_source_audit/workstreams/P024-W01-template-source-audit-table/template_source_audit_report.json",
+        "problem_27_leakage_source_taxonomy_gate/workstreams/P027-W01-leakage-source-taxonomy-json/leakage_source_taxonomy_report.json",
+        "problem_190_supplied_prime_bit_endpoint_permission_compaction/workstreams/P190-W01-supplied-source-endpoint-compaction/endpoint_permission_compaction_report.json"
+      ],
+      "fail_closed_blocker": false,
+      "origin_artifact": "P190-W01",
+      "origin_problem": "P043",
+      "permission_or_verdict_label": "accepted_supplied_bits",
+      "representative_row_ids": [
+        "P043-W01:supplied_high_p_low_q_mixed_bivariate",
+        "P043-W01:supplied_low_p_high_q_mixed_bivariate"
+      ],
+      "row_count": 2,
+      "singleton_direct_divisibility_evidence": false,
+      "source_or_constructor_label": "mixed_prime_bits"
+    },
+    {
+      "bridge_constructors": [
+        "public_source_only"
+      ],
+      "bridge_group_id": "p190_group:12:P043:source_only_context:denied_public_rewrite_only",
+      "denial_reason": "endpoint_denied_missing_payload",
+      "endpoint_allowed": false,
+      "endpoint_payload_or_predecessor_witness": false,
+      "endpoint_verdict": "endpoint_denied_missing_payload",
+      "evidence_paths": [
+        "problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json",
+        "problem_24_coppersmith_template_source_audit/workstreams/P024-W01-template-source-audit-table/template_source_audit_report.json",
+        "problem_27_leakage_source_taxonomy_gate/workstreams/P027-W01-leakage-source-taxonomy-json/leakage_source_taxonomy_report.json",
+        "problem_190_supplied_prime_bit_endpoint_permission_compaction/workstreams/P190-W01-supplied-source-endpoint-compaction/endpoint_permission_compaction_report.json"
+      ],
+      "fail_closed_blocker": false,
+      "origin_artifact": "P190-W01",
+      "origin_problem": "P043",
+      "permission_or_verdict_label": "denied_public_rewrite_only",
+      "representative_row_ids": [
+        "P043-W01:public_control_centered_fermat_gap_uv",
+        "P043-W01:public_control_public_sum_gap_identity",
+        "P043-W01:public_control_residue_lifted_fermat_zv",
+        "P043-W01:public_control_sqrt_factor_offsets_rs",
+        "P043-W01:public_control_synthetic_auto_shift_public_rewrite_control"
+      ],
+      "row_count": 5,
+      "singleton_direct_divisibility_evidence": false,
+      "source_or_constructor_label": "source_only_context"
+    },
+    {
+      "bridge_constructors": [
+        "supplied_prime_bits"
+      ],
+      "bridge_group_id": "p190_group:13:P043:supplied_high_bits:accepted_supplied_bits",
+      "denial_reason": "endpoint_denied_source_only",
+      "endpoint_allowed": false,
+      "endpoint_payload_or_predecessor_witness": false,
+      "endpoint_verdict": "endpoint_denied_source_only",
+      "evidence_paths": [
+        "problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json",
+        "problem_24_coppersmith_template_source_audit/workstreams/P024-W01-template-source-audit-table/template_source_audit_report.json",
+        "problem_27_leakage_source_taxonomy_gate/workstreams/P027-W01-leakage-source-taxonomy-json/leakage_source_taxonomy_report.json",
+        "problem_190_supplied_prime_bit_endpoint_permission_compaction/workstreams/P190-W01-supplied-source-endpoint-compaction/endpoint_permission_compaction_report.json"
+      ],
+      "fail_closed_blocker": false,
+      "origin_artifact": "P190-W01",
+      "origin_problem": "P043",
+      "permission_or_verdict_label": "accepted_supplied_bits",
+      "representative_row_ids": [
+        "P043-W01:supplied_high_bits_both_primes_bivariate",
+        "P043-W01:supplied_high_bits_p_univariate"
+      ],
+      "row_count": 2,
+      "singleton_direct_divisibility_evidence": false,
+      "source_or_constructor_label": "supplied_high_bits"
+    },
+    {
+      "bridge_constructors": [
+        "supplied_prime_bits"
+      ],
+      "bridge_group_id": "p190_group:14:P043:supplied_low_bits:accepted_supplied_bits",
+      "denial_reason": "endpoint_denied_source_only",
+      "endpoint_allowed": false,
+      "endpoint_payload_or_predecessor_witness": false,
+      "endpoint_verdict": "endpoint_denied_source_only",
+      "evidence_paths": [
+        "problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json",
+        "problem_24_coppersmith_template_source_audit/workstreams/P024-W01-template-source-audit-table/template_source_audit_report.json",
+        "problem_27_leakage_source_taxonomy_gate/workstreams/P027-W01-leakage-source-taxonomy-json/leakage_source_taxonomy_report.json",
+        "problem_190_supplied_prime_bit_endpoint_permission_compaction/workstreams/P190-W01-supplied-source-endpoint-compaction/endpoint_permission_compaction_report.json"
+      ],
+      "fail_closed_blocker": false,
+      "origin_artifact": "P190-W01",
+      "origin_problem": "P043",
+      "permission_or_verdict_label": "accepted_supplied_bits",
+      "representative_row_ids": [
+        "P043-W01:supplied_low_bits_p_univariate"
+      ],
+      "row_count": 1,
+      "singleton_direct_divisibility_evidence": false,
+      "source_or_constructor_label": "supplied_low_bits"
+    },
+    {
+      "bridge_constructors": [
+        "supplied_prime_bits"
+      ],
+      "bridge_group_id": "p190_group:15:P043:supplied_low_bits:denied_unsupported_handoff",
+      "denial_reason": "endpoint_denied_source_only",
+      "endpoint_allowed": false,
+      "endpoint_payload_or_predecessor_witness": false,
+      "endpoint_verdict": "endpoint_denied_source_only",
+      "evidence_paths": [
+        "problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json",
+        "problem_24_coppersmith_template_source_audit/workstreams/P024-W01-template-source-audit-table/template_source_audit_report.json",
+        "problem_27_leakage_source_taxonomy_gate/workstreams/P027-W01-leakage-source-taxonomy-json/leakage_source_taxonomy_report.json",
+        "problem_190_supplied_prime_bit_endpoint_permission_compaction/workstreams/P190-W01-supplied-source-endpoint-compaction/endpoint_permission_compaction_report.json"
+      ],
+      "fail_closed_blocker": false,
+      "origin_artifact": "P190-W01",
+      "origin_problem": "P043",
+      "permission_or_verdict_label": "denied_unsupported_handoff",
+      "representative_row_ids": [
+        "P043-W01:redundant_low_p_bits_plus_gap_mod_256_overlap",
+        "P043-W01:supplied_low_bits_both_primes_redundant_overlap"
+      ],
+      "row_count": 2,
+      "singleton_direct_divisibility_evidence": false,
+      "source_or_constructor_label": "supplied_low_bits"
+    },
+    {
+      "bridge_constructors": [
+        "supplied_prime_bits"
+      ],
+      "bridge_group_id": "p190_group:16:P071:mixed_prime_bits:accepted_supplied_bits",
+      "denial_reason": "endpoint_denied_source_only",
+      "endpoint_allowed": false,
+      "endpoint_payload_or_predecessor_witness": false,
+      "endpoint_verdict": "endpoint_denied_source_only",
+      "evidence_paths": [
+        "problem_38_supplied_prime_bits_coppersmith_boundary/workstreams/P038-W01-supplied-prime-bit-boundary-audit/supplied_prime_bit_boundary_audit_report.json",
+        "problem_190_supplied_prime_bit_endpoint_permission_compaction/workstreams/P190-W01-supplied-source-endpoint-compaction/endpoint_permission_compaction_report.json"
+      ],
+      "fail_closed_blocker": false,
+      "origin_artifact": "P190-W01",
+      "origin_problem": "P071",
+      "permission_or_verdict_label": "accepted_supplied_bits",
+      "representative_row_ids": [
+        "P071-W01:supplied_p_high_256_low_256_mixed_bits"
+      ],
+      "row_count": 1,
+      "singleton_direct_divisibility_evidence": false,
+      "source_or_constructor_label": "mixed_prime_bits"
+    },
+    {
+      "bridge_constructors": [
+        "supplied_prime_bits"
+      ],
+      "bridge_group_id": "p190_group:17:P071:supplied_high_bits:accepted_supplied_bits",
+      "denial_reason": "endpoint_denied_source_only",
+      "endpoint_allowed": false,
+      "endpoint_payload_or_predecessor_witness": false,
+      "endpoint_verdict": "endpoint_denied_source_only",
+      "evidence_paths": [
+        "problem_38_supplied_prime_bits_coppersmith_boundary/workstreams/P038-W01-supplied-prime-bit-boundary-audit/supplied_prime_bit_boundary_audit_report.json",
+        "problem_190_supplied_prime_bit_endpoint_permission_compaction/workstreams/P190-W01-supplied-source-endpoint-compaction/endpoint_permission_compaction_report.json"
+      ],
+      "fail_closed_blocker": false,
+      "origin_artifact": "P190-W01",
+      "origin_problem": "P071",
+      "permission_or_verdict_label": "accepted_supplied_bits",
+      "representative_row_ids": [
+        "P071-W01:supplied_p_high_256_bits"
+      ],
+      "row_count": 1,
+      "singleton_direct_divisibility_evidence": false,
+      "source_or_constructor_label": "supplied_high_bits"
+    },
+    {
+      "bridge_constructors": [
+        "supplied_prime_bits"
+      ],
+      "bridge_group_id": "p190_group:18:P071:supplied_low_bits:accepted_supplied_bits",
+      "denial_reason": "endpoint_denied_source_only",
+      "endpoint_allowed": false,
+      "endpoint_payload_or_predecessor_witness": false,
+      "endpoint_verdict": "endpoint_denied_source_only",
+      "evidence_paths": [
+        "problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json",
+        "problem_24_coppersmith_template_source_audit/workstreams/P024-W01-template-source-audit-table/template_source_audit_report.json",
+        "problem_27_leakage_source_taxonomy_gate/workstreams/P027-W01-leakage-source-taxonomy-json/leakage_source_taxonomy_report.json",
+        "problem_43_supplied_prime_bits_coppersmith_boundary/workstreams/P043-W01-supplied-prime-bit-boundary-audit/supplied_prime_bit_boundary_audit_report.json",
+        "problem_190_supplied_prime_bit_endpoint_permission_compaction/workstreams/P190-W01-supplied-source-endpoint-compaction/endpoint_permission_compaction_report.json"
+      ],
+      "fail_closed_blocker": false,
+      "origin_artifact": "P190-W01",
+      "origin_problem": "P071",
+      "permission_or_verdict_label": "accepted_supplied_bits",
+      "representative_row_ids": [
+        "P071-W01:supplied_low_bits_p_univariate"
+      ],
+      "row_count": 1,
+      "singleton_direct_divisibility_evidence": false,
+      "source_or_constructor_label": "supplied_low_bits"
+    },
+    {
+      "bridge_constructors": [
+        "singleton_direct_divisibility",
+        "endpoint_payload_present"
+      ],
+      "bridge_group_id": "p190_group:19:P096:singleton_direct_divisibility:accepted_supplied_phi_interval",
+      "denial_reason": "",
+      "endpoint_allowed": true,
+      "endpoint_payload_or_predecessor_witness": true,
+      "endpoint_verdict": "endpoint_allowed_singleton_direct_divisibility",
+      "evidence_paths": [
+        "problem_96_mixed_prime_bits_phi_interval_consistency_gate/workstreams/P096-W01-mixed-bit-phi-direct-intersection-catalogue/mixed_bit_phi_catalogue_report.json",
+        "problem_190_supplied_prime_bit_endpoint_permission_compaction/workstreams/P190-W01-supplied-source-endpoint-compaction/endpoint_permission_compaction_report.json"
+      ],
+      "fail_closed_blocker": false,
+      "origin_artifact": "P190-W01",
+      "origin_problem": "P096",
+      "permission_or_verdict_label": "accepted_supplied_phi_interval",
+      "representative_row_ids": [
+        "P096-W01:p096_r000_high_p_radius0",
+        "P096-W01:p096_r001_high_p_radius1",
+        "P096-W01:p096_r002_high_p_radius4",
+        "P096-W01:p096_r003_low_p_radius0",
+        "P096-W01:p096_r004_low_p_radius1",
+        "P096-W01:p096_r005_low_p_radius4",
+        "P096-W01:p096_r006_same_prime_high_low_p_radius0",
+        "P096-W01:p096_r007_same_prime_high_low_p_radius1"
+      ],
+      "row_count": 90,
+      "singleton_direct_divisibility_evidence": true,
+      "source_or_constructor_label": "singleton_direct_divisibility"
+    },
+    {
+      "bridge_constructors": [
+        "supplied_prime_bits"
+      ],
+      "bridge_group_id": "p190_group:20:P123:mixed_prime_bits:accepted_supplied_bits",
+      "denial_reason": "endpoint_denied_source_only",
+      "endpoint_allowed": false,
+      "endpoint_payload_or_predecessor_witness": false,
+      "endpoint_verdict": "endpoint_denied_source_only",
+      "evidence_paths": [
+        "problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json",
+        "problem_24_coppersmith_template_source_audit/workstreams/P024-W01-template-source-audit-table/template_source_audit_report.json",
+        "problem_27_leakage_source_taxonomy_gate/workstreams/P027-W01-leakage-source-taxonomy-json/leakage_source_taxonomy_report.json",
+        "problem_38_supplied_prime_bits_coppersmith_boundary/workstreams/P038-W01-supplied-prime-bit-boundary-audit/supplied_prime_bit_boundary_audit_report.json",
+        "problem_43_supplied_prime_bits_coppersmith_boundary/workstreams/P043-W01-supplied-prime-bit-boundary-audit/supplied_prime_bit_boundary_audit_report.json",
+        "problem_71_supplied_prime_bits_interval_formal_gate/workstreams/P071-W01-supplied-bit-interval-formal-gate/supplied_bit_replay_report.json",
+        "problem_190_supplied_prime_bit_endpoint_permission_compaction/workstreams/P190-W01-supplied-source-endpoint-compaction/endpoint_permission_compaction_report.json"
+      ],
+      "fail_closed_blocker": false,
+      "origin_artifact": "P190-W01",
+      "origin_problem": "P123",
+      "permission_or_verdict_label": "accepted_supplied_bits",
+      "representative_row_ids": [
+        "P123-W01:p043_w01_supplied_high_p_low_q_mixed_bivariate",
+        "P123-W01:p043_w01_supplied_low_p_high_q_mixed_bivariate",
+        "P123-W01:p071_w01_mixed_same_prime_high_low_p_supplied_p_high_256_low_256_mixed_bits"
+      ],
+      "row_count": 3,
+      "singleton_direct_divisibility_evidence": false,
+      "source_or_constructor_label": "mixed_prime_bits"
+    },
+    {
+      "bridge_constructors": [
+        "mixed_radix_source",
+        "public_source_only"
+      ],
+      "bridge_group_id": "p190_group:21:P123:mixed_radix_source:accepted_explicit_public_source",
+      "denial_reason": "endpoint_denied_source_only",
+      "endpoint_allowed": false,
+      "endpoint_payload_or_predecessor_witness": false,
+      "endpoint_verdict": "endpoint_denied_source_only",
+      "evidence_paths": [
+        "problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json",
+        "problem_190_supplied_prime_bit_endpoint_permission_compaction/workstreams/P190-W01-supplied-source-endpoint-compaction/endpoint_permission_compaction_report.json"
+      ],
+      "fail_closed_blocker": false,
+      "origin_artifact": "P190-W01",
+      "origin_problem": "P123",
+      "permission_or_verdict_label": "accepted_explicit_public_source",
+      "representative_row_ids": [
+        "P123-W01:p020_w01_gap_mod_257_external_source",
+        "P123-W01:p020_w01_nonce_correlation_tau_control",
+        "P123-W01:p020_w01_residue_lifted_fermat_with_external_rho",
+        "P123-W01:p020_w01_symbolic_oracle_linear_leak_control"
+      ],
+      "row_count": 4,
+      "singleton_direct_divisibility_evidence": false,
+      "source_or_constructor_label": "mixed_radix_source"
+    },
+    {
+      "bridge_constructors": [
+        "mixed_radix_source",
+        "independent_source_denied"
+      ],
+      "bridge_group_id": "p190_group:22:P123:mixed_radix_source:denied_unsupported_handoff",
+      "denial_reason": "endpoint_denied_source_only",
+      "endpoint_allowed": false,
+      "endpoint_payload_or_predecessor_witness": false,
+      "endpoint_verdict": "endpoint_denied_source_only",
+      "evidence_paths": [
+        "problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json",
+        "problem_190_supplied_prime_bit_endpoint_permission_compaction/workstreams/P190-W01-supplied-source-endpoint-compaction/endpoint_permission_compaction_report.json"
+      ],
+      "fail_closed_blocker": false,
+      "origin_artifact": "P190-W01",
+      "origin_problem": "P123",
+      "permission_or_verdict_label": "denied_unsupported_handoff",
+      "representative_row_ids": [
+        "P123-W01:p020_w01_explicit_discriminant_root_leak"
+      ],
+      "row_count": 1,
+      "singleton_direct_divisibility_evidence": false,
+      "source_or_constructor_label": "mixed_radix_source"
+    },
+    {
+      "bridge_constructors": [
+        "mixed_radix_source",
+        "independent_source_denied"
+      ],
+      "bridge_group_id": "p190_group:23:P123:mixed_radix_source:unclassified_permission_blocker",
+      "denial_reason": "endpoint_denied_source_only",
+      "endpoint_allowed": false,
+      "endpoint_payload_or_predecessor_witness": false,
+      "endpoint_verdict": "endpoint_denied_source_only",
+      "evidence_paths": [
+        "problem_12_independent_mixed_radix_leakage_thresholds/workstreams/P012-W01-independent-mixed-radix-threshold-catalogue/mixed_radix_threshold_results.json",
+        "problem_12_independent_mixed_radix_leakage_thresholds/workstreams/P012-W02-mixed-radix-residue-semantics-barrier/mixed_radix_semantics_check.json",
+        "problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json",
+        "problem_190_supplied_prime_bit_endpoint_permission_compaction/workstreams/P190-W01-supplied-source-endpoint-compaction/endpoint_permission_compaction_report.json"
+      ],
+      "fail_closed_blocker": false,
+      "origin_artifact": "P190-W01",
+      "origin_problem": "P123",
+      "permission_or_verdict_label": "unclassified_permission_blocker",
+      "representative_row_ids": [
+        "P123-W01:p012_w01_r0000_s0_b32_k0_m3_gap_mod_m",
+        "P123-W01:p012_w01_r0001_s0_b32_k0_m3_sum_mod_m",
+        "P123-W01:p012_w01_r0002_s0_b32_k0_m3_p_mod_m_control",
+        "P123-W01:p012_w01_r0003_s0_b32_k0_m5_gap_mod_m",
+        "P123-W01:p012_w01_r0004_s0_b32_k0_m5_sum_mod_m",
+        "P123-W01:p012_w01_r0005_s0_b32_k0_m5_p_mod_m_control",
+        "P123-W01:p012_w01_r0006_s0_b32_k0_m17_gap_mod_m",
+        "P123-W01:p012_w01_r0007_s0_b32_k0_m17_sum_mod_m"
+      ],
+      "row_count": 1128,
+      "singleton_direct_divisibility_evidence": false,
+      "source_or_constructor_label": "mixed_radix_source"
+    },
+    {
+      "bridge_constructors": [
+        "public_source_only"
+      ],
+      "bridge_group_id": "p190_group:24:P123:source_only_context:denied_public_rewrite_only",
+      "denial_reason": "endpoint_denied_missing_payload",
+      "endpoint_allowed": false,
+      "endpoint_payload_or_predecessor_witness": false,
+      "endpoint_verdict": "endpoint_denied_missing_payload",
+      "evidence_paths": [
+        "problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json",
+        "problem_24_coppersmith_template_source_audit/workstreams/P024-W01-template-source-audit-table/template_source_audit_report.json",
+        "problem_27_leakage_source_taxonomy_gate/workstreams/P027-W01-leakage-source-taxonomy-json/leakage_source_taxonomy_report.json",
+        "problem_43_supplied_prime_bits_coppersmith_boundary/workstreams/P043-W01-supplied-prime-bit-boundary-audit/supplied_prime_bit_boundary_audit_report.json",
+        "problem_190_supplied_prime_bit_endpoint_permission_compaction/workstreams/P190-W01-supplied-source-endpoint-compaction/endpoint_permission_compaction_report.json"
+      ],
+      "fail_closed_blocker": false,
+      "origin_artifact": "P190-W01",
+      "origin_problem": "P123",
+      "permission_or_verdict_label": "denied_public_rewrite_only",
+      "representative_row_ids": [
+        "P123-W01:p020_w01_centered_fermat_gap_uv",
+        "P123-W01:p020_w01_public_phi_sum_identity",
+        "P123-W01:p020_w01_public_sum_gap_identity",
+        "P123-W01:p020_w01_residue_lifted_fermat_zv",
+        "P123-W01:p020_w01_sqrt_factor_offsets_rs",
+        "P123-W01:p043_w01_public_control_centered_fermat_gap_uv",
+        "P123-W01:p043_w01_public_control_public_sum_gap_identity",
+        "P123-W01:p043_w01_public_control_residue_lifted_fermat_zv"
+      ],
+      "row_count": 10,
+      "singleton_direct_divisibility_evidence": false,
+      "source_or_constructor_label": "source_only_context"
+    },
+    {
+      "bridge_constructors": [
+        "supplied_prime_bits"
+      ],
+      "bridge_group_id": "p190_group:25:P123:supplied_high_bits:accepted_supplied_bits",
+      "denial_reason": "endpoint_denied_source_only",
+      "endpoint_allowed": false,
+      "endpoint_payload_or_predecessor_witness": false,
+      "endpoint_verdict": "endpoint_denied_source_only",
+      "evidence_paths": [
+        "problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json",
+        "problem_24_coppersmith_template_source_audit/workstreams/P024-W01-template-source-audit-table/template_source_audit_report.json",
+        "problem_27_leakage_source_taxonomy_gate/workstreams/P027-W01-leakage-source-taxonomy-json/leakage_source_taxonomy_report.json",
+        "problem_38_supplied_prime_bits_coppersmith_boundary/workstreams/P038-W01-supplied-prime-bit-boundary-audit/supplied_prime_bit_boundary_audit_report.json",
+        "problem_43_supplied_prime_bits_coppersmith_boundary/workstreams/P043-W01-supplied-prime-bit-boundary-audit/supplied_prime_bit_boundary_audit_report.json",
+        "problem_71_supplied_prime_bits_interval_formal_gate/workstreams/P071-W01-supplied-bit-interval-formal-gate/supplied_bit_replay_report.json",
+        "problem_190_supplied_prime_bit_endpoint_permission_compaction/workstreams/P190-W01-supplied-source-endpoint-compaction/endpoint_permission_compaction_report.json"
+      ],
+      "fail_closed_blocker": false,
+      "origin_artifact": "P190-W01",
+      "origin_problem": "P123",
+      "permission_or_verdict_label": "accepted_supplied_bits",
+      "representative_row_ids": [
+        "P123-W01:p043_w01_supplied_high_bits_both_primes_bivariate",
+        "P123-W01:p043_w01_supplied_high_bits_p_univariate",
+        "P123-W01:p071_w01_high_p_supplied_p_high_256_bits"
+      ],
+      "row_count": 3,
+      "singleton_direct_divisibility_evidence": false,
+      "source_or_constructor_label": "supplied_high_bits"
+    },
+    {
+      "bridge_constructors": [
+        "supplied_prime_bits"
+      ],
+      "bridge_group_id": "p190_group:26:P123:supplied_low_bits:accepted_supplied_bits",
+      "denial_reason": "endpoint_denied_source_only",
+      "endpoint_allowed": false,
+      "endpoint_payload_or_predecessor_witness": false,
+      "endpoint_verdict": "endpoint_denied_source_only",
+      "evidence_paths": [
+        "problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json",
+        "problem_24_coppersmith_template_source_audit/workstreams/P024-W01-template-source-audit-table/template_source_audit_report.json",
+        "problem_27_leakage_source_taxonomy_gate/workstreams/P027-W01-leakage-source-taxonomy-json/leakage_source_taxonomy_report.json",
+        "problem_43_supplied_prime_bits_coppersmith_boundary/workstreams/P043-W01-supplied-prime-bit-boundary-audit/supplied_prime_bit_boundary_audit_report.json",
+        "problem_71_supplied_prime_bits_interval_formal_gate/workstreams/P071-W01-supplied-bit-interval-formal-gate/supplied_bit_replay_report.json",
+        "problem_190_supplied_prime_bit_endpoint_permission_compaction/workstreams/P190-W01-supplied-source-endpoint-compaction/endpoint_permission_compaction_report.json"
+      ],
+      "fail_closed_blocker": false,
+      "origin_artifact": "P190-W01",
+      "origin_problem": "P123",
+      "permission_or_verdict_label": "accepted_supplied_bits",
+      "representative_row_ids": [
+        "P123-W01:p020_w01_known_low_bits_p_univariate",
+        "P123-W01:p020_w01_low_bits_sum_leak",
+        "P123-W01:p043_w01_redundant_low_p_bits_plus_gap_mod_256_overlap",
+        "P123-W01:p043_w01_supplied_low_bits_both_primes_redundant_overlap",
+        "P123-W01:p043_w01_supplied_low_bits_p_univariate",
+        "P123-W01:p071_w01_low_p_supplied_low_bits_p_univariate"
+      ],
+      "row_count": 6,
+      "singleton_direct_divisibility_evidence": false,
+      "source_or_constructor_label": "supplied_low_bits"
+    },
+    {
+      "bridge_constructors": [
+        "supplied_prime_bits"
+      ],
+      "bridge_group_id": "p190_group:27:P123:supplied_low_bits:denied_unsupported_handoff",
+      "denial_reason": "endpoint_denied_source_only",
+      "endpoint_allowed": false,
+      "endpoint_payload_or_predecessor_witness": false,
+      "endpoint_verdict": "endpoint_denied_source_only",
+      "evidence_paths": [
+        "problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json",
+        "problem_190_supplied_prime_bit_endpoint_permission_compaction/workstreams/P190-W01-supplied-source-endpoint-compaction/endpoint_permission_compaction_report.json"
+      ],
+      "fail_closed_blocker": false,
+      "origin_artifact": "P190-W01",
+      "origin_problem": "P123",
+      "permission_or_verdict_label": "denied_unsupported_handoff",
+      "representative_row_ids": [
+        "P123-W01:p020_w01_known_low_bits_pq_bivariate",
+        "P123-W01:p020_w01_low_p_bits_plus_gap_lift_xd",
+        "P123-W01:p020_w01_low_p_bits_plus_gap_mod_2_16_overlap",
+        "P123-W01:p020_w01_low_p_bits_plus_gap_mod_2_8_overlap"
+      ],
+      "row_count": 4,
+      "singleton_direct_divisibility_evidence": false,
+      "source_or_constructor_label": "supplied_low_bits"
+    },
+    {
+      "bridge_constructors": [
+        "independent_source_denied"
+      ],
+      "bridge_group_id": "p190_group:28:P123:positive_width_interval:accepted_supplied_phi_interval",
+      "denial_reason": "fail_closed_unmapped_positive_width_interval",
+      "endpoint_allowed": false,
+      "endpoint_payload_or_predecessor_witness": false,
+      "endpoint_verdict": "endpoint_denied_positive_width",
+      "evidence_paths": [
+        "problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json",
+        "problem_96_mixed_prime_bits_phi_interval_consistency_gate/workstreams/P096-W01-mixed-bit-phi-direct-intersection-catalogue/mixed_bit_phi_catalogue_report.json",
+        "problem_190_supplied_prime_bit_endpoint_permission_compaction/workstreams/P190-W01-supplied-source-endpoint-compaction/endpoint_permission_compaction_report.json"
+      ],
+      "fail_closed_blocker": true,
+      "origin_artifact": "P190-W01",
+      "origin_problem": "P123",
+      "permission_or_verdict_label": "accepted_supplied_phi_interval",
+      "representative_row_ids": [
+        "P123-W01:p020_w01_exact_phi_leak",
+        "P123-W01:p020_w01_high_bits_phi_leak",
+        "P123-W01:p096_r000_high_p_radius0",
+        "P123-W01:p096_r001_high_p_radius1",
+        "P123-W01:p096_r002_high_p_radius4",
+        "P123-W01:p096_r003_low_p_radius0",
+        "P123-W01:p096_r004_low_p_radius1",
+        "P123-W01:p096_r005_low_p_radius4"
+      ],
+      "row_count": 92,
+      "singleton_direct_divisibility_evidence": false,
+      "source_or_constructor_label": "positive_width_interval"
+    },
+    {
+      "bridge_constructors": [
+        "unsupported_supplied_bit_endpoint"
+      ],
+      "bridge_group_id": "p190_group:29:P123:unsupported_supplied_bit_endpoint:denied_unsupported_bit_endpoint",
+      "denial_reason": "endpoint_denied_unsupported",
+      "endpoint_allowed": false,
+      "endpoint_payload_or_predecessor_witness": false,
+      "endpoint_verdict": "endpoint_denied_unsupported",
+      "evidence_paths": [
+        "problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json",
+        "problem_190_supplied_prime_bit_endpoint_permission_compaction/workstreams/P190-W01-supplied-source-endpoint-compaction/endpoint_permission_compaction_report.json"
+      ],
+      "fail_closed_blocker": false,
+      "origin_artifact": "P190-W01",
+      "origin_problem": "P123",
+      "permission_or_verdict_label": "denied_unsupported_bit_endpoint",
+      "representative_row_ids": [
+        "P123-W01:p020_w01_gap_interval_leak",
+        "P123-W01:p020_w01_midpoint_interval_leak"
+      ],
+      "row_count": 2,
+      "singleton_direct_divisibility_evidence": false,
+      "source_or_constructor_label": "unsupported_supplied_bit_endpoint"
+    },
+    {
+      "bridge_constructors": [
+        "supplied_prime_bits"
+      ],
+      "bridge_group_id": "p190_group:30:P146:mixed_prime_bits:accepted_supplied_bits",
+      "denial_reason": "endpoint_denied_source_only",
+      "endpoint_allowed": false,
+      "endpoint_payload_or_predecessor_witness": false,
+      "endpoint_verdict": "endpoint_denied_source_only",
+      "evidence_paths": [
+        "problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json",
+        "problem_24_coppersmith_template_source_audit/workstreams/P024-W01-template-source-audit-table/template_source_audit_report.json",
+        "problem_27_leakage_source_taxonomy_gate/workstreams/P027-W01-leakage-source-taxonomy-json/leakage_source_taxonomy_report.json",
+        "problem_38_supplied_prime_bits_coppersmith_boundary/workstreams/P038-W01-supplied-prime-bit-boundary-audit/supplied_prime_bit_boundary_audit_report.json",
+        "problem_43_supplied_prime_bits_coppersmith_boundary/workstreams/P043-W01-supplied-prime-bit-boundary-audit/supplied_prime_bit_boundary_audit_report.json",
+        "problem_71_supplied_prime_bits_interval_formal_gate/workstreams/P071-W01-supplied-bit-interval-formal-gate/supplied_bit_replay_report.json",
+        "problem_190_supplied_prime_bit_endpoint_permission_compaction/workstreams/P190-W01-supplied-source-endpoint-compaction/endpoint_permission_compaction_report.json"
+      ],
+      "fail_closed_blocker": false,
+      "origin_artifact": "P190-W01",
+      "origin_problem": "P146",
+      "permission_or_verdict_label": "accepted_supplied_bits",
+      "representative_row_ids": [
+        "P146-W01:p043_w01_supplied_high_p_low_q_mixed_bivariate",
+        "P146-W01:p043_w01_supplied_low_p_high_q_mixed_bivariate",
+        "P146-W01:p071_w01_mixed_same_prime_high_low_p_supplied_p_high_256_low_256_mixed_bits"
+      ],
+      "row_count": 3,
+      "singleton_direct_divisibility_evidence": false,
+      "source_or_constructor_label": "mixed_prime_bits"
+    },
+    {
+      "bridge_constructors": [
+        "mixed_radix_source",
+        "public_source_only"
+      ],
+      "bridge_group_id": "p190_group:31:P146:mixed_radix_source:accepted_explicit_public_source",
+      "denial_reason": "endpoint_denied_source_only",
+      "endpoint_allowed": false,
+      "endpoint_payload_or_predecessor_witness": false,
+      "endpoint_verdict": "endpoint_denied_source_only",
+      "evidence_paths": [
+        "problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json",
+        "problem_190_supplied_prime_bit_endpoint_permission_compaction/workstreams/P190-W01-supplied-source-endpoint-compaction/endpoint_permission_compaction_report.json"
+      ],
+      "fail_closed_blocker": false,
+      "origin_artifact": "P190-W01",
+      "origin_problem": "P146",
+      "permission_or_verdict_label": "accepted_explicit_public_source",
+      "representative_row_ids": [
+        "P146-W01:p020_w01_gap_mod_257_external_source",
+        "P146-W01:p020_w01_nonce_correlation_tau_control",
+        "P146-W01:p020_w01_residue_lifted_fermat_with_external_rho",
+        "P146-W01:p020_w01_symbolic_oracle_linear_leak_control"
+      ],
+      "row_count": 4,
+      "singleton_direct_divisibility_evidence": false,
+      "source_or_constructor_label": "mixed_radix_source"
+    },
+    {
+      "bridge_constructors": [
+        "mixed_radix_source",
+        "independent_source_denied"
+      ],
+      "bridge_group_id": "p190_group:32:P146:mixed_radix_source:denied_unsupported_handoff",
+      "denial_reason": "endpoint_denied_source_only",
+      "endpoint_allowed": false,
+      "endpoint_payload_or_predecessor_witness": false,
+      "endpoint_verdict": "endpoint_denied_source_only",
+      "evidence_paths": [
+        "problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json",
+        "problem_190_supplied_prime_bit_endpoint_permission_compaction/workstreams/P190-W01-supplied-source-endpoint-compaction/endpoint_permission_compaction_report.json"
+      ],
+      "fail_closed_blocker": false,
+      "origin_artifact": "P190-W01",
+      "origin_problem": "P146",
+      "permission_or_verdict_label": "denied_unsupported_handoff",
+      "representative_row_ids": [
+        "P146-W01:p020_w01_explicit_discriminant_root_leak"
+      ],
+      "row_count": 1,
+      "singleton_direct_divisibility_evidence": false,
+      "source_or_constructor_label": "mixed_radix_source"
+    },
+    {
+      "bridge_constructors": [
+        "mixed_radix_source",
+        "independent_source_denied"
+      ],
+      "bridge_group_id": "p190_group:33:P146:mixed_radix_source:unclassified_permission_blocker",
+      "denial_reason": "endpoint_denied_source_only",
+      "endpoint_allowed": false,
+      "endpoint_payload_or_predecessor_witness": false,
+      "endpoint_verdict": "endpoint_denied_source_only",
+      "evidence_paths": [
+        "problem_12_independent_mixed_radix_leakage_thresholds/workstreams/P012-W01-independent-mixed-radix-threshold-catalogue/mixed_radix_threshold_results.json",
+        "problem_12_independent_mixed_radix_leakage_thresholds/workstreams/P012-W02-mixed-radix-residue-semantics-barrier/mixed_radix_semantics_check.json",
+        "problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json",
+        "problem_190_supplied_prime_bit_endpoint_permission_compaction/workstreams/P190-W01-supplied-source-endpoint-compaction/endpoint_permission_compaction_report.json"
+      ],
+      "fail_closed_blocker": false,
+      "origin_artifact": "P190-W01",
+      "origin_problem": "P146",
+      "permission_or_verdict_label": "unclassified_permission_blocker",
+      "representative_row_ids": [
+        "P146-W01:p012_w01_r0000_s0_b32_k0_m3_gap_mod_m",
+        "P146-W01:p012_w01_r0001_s0_b32_k0_m3_sum_mod_m",
+        "P146-W01:p012_w01_r0002_s0_b32_k0_m3_p_mod_m_control",
+        "P146-W01:p012_w01_r0003_s0_b32_k0_m5_gap_mod_m",
+        "P146-W01:p012_w01_r0004_s0_b32_k0_m5_sum_mod_m",
+        "P146-W01:p012_w01_r0005_s0_b32_k0_m5_p_mod_m_control",
+        "P146-W01:p012_w01_r0006_s0_b32_k0_m17_gap_mod_m",
+        "P146-W01:p012_w01_r0007_s0_b32_k0_m17_sum_mod_m"
+      ],
+      "row_count": 1128,
+      "singleton_direct_divisibility_evidence": false,
+      "source_or_constructor_label": "mixed_radix_source"
+    },
+    {
+      "bridge_constructors": [
+        "public_source_only"
+      ],
+      "bridge_group_id": "p190_group:34:P146:source_only_context:denied_public_rewrite_only",
+      "denial_reason": "endpoint_denied_missing_payload",
+      "endpoint_allowed": false,
+      "endpoint_payload_or_predecessor_witness": false,
+      "endpoint_verdict": "endpoint_denied_missing_payload",
+      "evidence_paths": [
+        "problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json",
+        "problem_24_coppersmith_template_source_audit/workstreams/P024-W01-template-source-audit-table/template_source_audit_report.json",
+        "problem_27_leakage_source_taxonomy_gate/workstreams/P027-W01-leakage-source-taxonomy-json/leakage_source_taxonomy_report.json",
+        "problem_43_supplied_prime_bits_coppersmith_boundary/workstreams/P043-W01-supplied-prime-bit-boundary-audit/supplied_prime_bit_boundary_audit_report.json",
+        "problem_190_supplied_prime_bit_endpoint_permission_compaction/workstreams/P190-W01-supplied-source-endpoint-compaction/endpoint_permission_compaction_report.json"
+      ],
+      "fail_closed_blocker": false,
+      "origin_artifact": "P190-W01",
+      "origin_problem": "P146",
+      "permission_or_verdict_label": "denied_public_rewrite_only",
+      "representative_row_ids": [
+        "P146-W01:p020_w01_centered_fermat_gap_uv",
+        "P146-W01:p020_w01_public_phi_sum_identity",
+        "P146-W01:p020_w01_public_sum_gap_identity",
+        "P146-W01:p020_w01_residue_lifted_fermat_zv",
+        "P146-W01:p020_w01_sqrt_factor_offsets_rs",
+        "P146-W01:p043_w01_public_control_centered_fermat_gap_uv",
+        "P146-W01:p043_w01_public_control_public_sum_gap_identity",
+        "P146-W01:p043_w01_public_control_residue_lifted_fermat_zv"
+      ],
+      "row_count": 10,
+      "singleton_direct_divisibility_evidence": false,
+      "source_or_constructor_label": "source_only_context"
+    },
+    {
+      "bridge_constructors": [
+        "supplied_prime_bits"
+      ],
+      "bridge_group_id": "p190_group:35:P146:supplied_high_bits:accepted_supplied_bits",
+      "denial_reason": "endpoint_denied_source_only",
+      "endpoint_allowed": false,
+      "endpoint_payload_or_predecessor_witness": false,
+      "endpoint_verdict": "endpoint_denied_source_only",
+      "evidence_paths": [
+        "problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json",
+        "problem_24_coppersmith_template_source_audit/workstreams/P024-W01-template-source-audit-table/template_source_audit_report.json",
+        "problem_27_leakage_source_taxonomy_gate/workstreams/P027-W01-leakage-source-taxonomy-json/leakage_source_taxonomy_report.json",
+        "problem_38_supplied_prime_bits_coppersmith_boundary/workstreams/P038-W01-supplied-prime-bit-boundary-audit/supplied_prime_bit_boundary_audit_report.json",
+        "problem_43_supplied_prime_bits_coppersmith_boundary/workstreams/P043-W01-supplied-prime-bit-boundary-audit/supplied_prime_bit_boundary_audit_report.json",
+        "problem_71_supplied_prime_bits_interval_formal_gate/workstreams/P071-W01-supplied-bit-interval-formal-gate/supplied_bit_replay_report.json",
+        "problem_190_supplied_prime_bit_endpoint_permission_compaction/workstreams/P190-W01-supplied-source-endpoint-compaction/endpoint_permission_compaction_report.json"
+      ],
+      "fail_closed_blocker": false,
+      "origin_artifact": "P190-W01",
+      "origin_problem": "P146",
+      "permission_or_verdict_label": "accepted_supplied_bits",
+      "representative_row_ids": [
+        "P146-W01:p043_w01_supplied_high_bits_both_primes_bivariate",
+        "P146-W01:p043_w01_supplied_high_bits_p_univariate",
+        "P146-W01:p071_w01_high_p_supplied_p_high_256_bits"
+      ],
+      "row_count": 3,
+      "singleton_direct_divisibility_evidence": false,
+      "source_or_constructor_label": "supplied_high_bits"
+    },
+    {
+      "bridge_constructors": [
+        "supplied_prime_bits"
+      ],
+      "bridge_group_id": "p190_group:36:P146:supplied_low_bits:accepted_supplied_bits",
+      "denial_reason": "endpoint_denied_source_only",
+      "endpoint_allowed": false,
+      "endpoint_payload_or_predecessor_witness": false,
+      "endpoint_verdict": "endpoint_denied_source_only",
+      "evidence_paths": [
+        "problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json",
+        "problem_24_coppersmith_template_source_audit/workstreams/P024-W01-template-source-audit-table/template_source_audit_report.json",
+        "problem_27_leakage_source_taxonomy_gate/workstreams/P027-W01-leakage-source-taxonomy-json/leakage_source_taxonomy_report.json",
+        "problem_43_supplied_prime_bits_coppersmith_boundary/workstreams/P043-W01-supplied-prime-bit-boundary-audit/supplied_prime_bit_boundary_audit_report.json",
+        "problem_71_supplied_prime_bits_interval_formal_gate/workstreams/P071-W01-supplied-bit-interval-formal-gate/supplied_bit_replay_report.json",
+        "problem_190_supplied_prime_bit_endpoint_permission_compaction/workstreams/P190-W01-supplied-source-endpoint-compaction/endpoint_permission_compaction_report.json"
+      ],
+      "fail_closed_blocker": false,
+      "origin_artifact": "P190-W01",
+      "origin_problem": "P146",
+      "permission_or_verdict_label": "accepted_supplied_bits",
+      "representative_row_ids": [
+        "P146-W01:p020_w01_known_low_bits_p_univariate",
+        "P146-W01:p020_w01_low_bits_sum_leak",
+        "P146-W01:p043_w01_redundant_low_p_bits_plus_gap_mod_256_overlap",
+        "P146-W01:p043_w01_supplied_low_bits_both_primes_redundant_overlap",
+        "P146-W01:p043_w01_supplied_low_bits_p_univariate",
+        "P146-W01:p071_w01_low_p_supplied_low_bits_p_univariate"
+      ],
+      "row_count": 6,
+      "singleton_direct_divisibility_evidence": false,
+      "source_or_constructor_label": "supplied_low_bits"
+    },
+    {
+      "bridge_constructors": [
+        "supplied_prime_bits"
+      ],
+      "bridge_group_id": "p190_group:37:P146:supplied_low_bits:denied_unsupported_handoff",
+      "denial_reason": "endpoint_denied_source_only",
+      "endpoint_allowed": false,
+      "endpoint_payload_or_predecessor_witness": false,
+      "endpoint_verdict": "endpoint_denied_source_only",
+      "evidence_paths": [
+        "problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json",
+        "problem_190_supplied_prime_bit_endpoint_permission_compaction/workstreams/P190-W01-supplied-source-endpoint-compaction/endpoint_permission_compaction_report.json"
+      ],
+      "fail_closed_blocker": false,
+      "origin_artifact": "P190-W01",
+      "origin_problem": "P146",
+      "permission_or_verdict_label": "denied_unsupported_handoff",
+      "representative_row_ids": [
+        "P146-W01:p020_w01_known_low_bits_pq_bivariate",
+        "P146-W01:p020_w01_low_p_bits_plus_gap_lift_xd",
+        "P146-W01:p020_w01_low_p_bits_plus_gap_mod_2_16_overlap",
+        "P146-W01:p020_w01_low_p_bits_plus_gap_mod_2_8_overlap"
+      ],
+      "row_count": 4,
+      "singleton_direct_divisibility_evidence": false,
+      "source_or_constructor_label": "supplied_low_bits"
+    },
+    {
+      "bridge_constructors": [
+        "independent_source_denied"
+      ],
+      "bridge_group_id": "p190_group:38:P146:positive_width_interval:accepted_supplied_phi_interval",
+      "denial_reason": "fail_closed_unmapped_positive_width_interval",
+      "endpoint_allowed": false,
+      "endpoint_payload_or_predecessor_witness": false,
+      "endpoint_verdict": "endpoint_denied_positive_width",
+      "evidence_paths": [
+        "problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json",
+        "problem_96_mixed_prime_bits_phi_interval_consistency_gate/workstreams/P096-W01-mixed-bit-phi-direct-intersection-catalogue/mixed_bit_phi_catalogue_report.json",
+        "problem_190_supplied_prime_bit_endpoint_permission_compaction/workstreams/P190-W01-supplied-source-endpoint-compaction/endpoint_permission_compaction_report.json"
+      ],
+      "fail_closed_blocker": true,
+      "origin_artifact": "P190-W01",
+      "origin_problem": "P146",
+      "permission_or_verdict_label": "accepted_supplied_phi_interval",
+      "representative_row_ids": [
+        "P146-W01:p020_w01_exact_phi_leak",
+        "P146-W01:p020_w01_high_bits_phi_leak",
+        "P146-W01:p096_r000_high_p_radius0",
+        "P146-W01:p096_r001_high_p_radius1",
+        "P146-W01:p096_r002_high_p_radius4",
+        "P146-W01:p096_r003_low_p_radius0",
+        "P146-W01:p096_r004_low_p_radius1",
+        "P146-W01:p096_r005_low_p_radius4"
+      ],
+      "row_count": 92,
+      "singleton_direct_divisibility_evidence": false,
+      "source_or_constructor_label": "positive_width_interval"
+    },
+    {
+      "bridge_constructors": [
+        "unsupported_supplied_bit_endpoint"
+      ],
+      "bridge_group_id": "p190_group:39:P146:unsupported_supplied_bit_endpoint:denied_unsupported_bit_endpoint",
+      "denial_reason": "endpoint_denied_unsupported",
+      "endpoint_allowed": false,
+      "endpoint_payload_or_predecessor_witness": false,
+      "endpoint_verdict": "endpoint_denied_unsupported",
+      "evidence_paths": [
+        "problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json",
+        "problem_190_supplied_prime_bit_endpoint_permission_compaction/workstreams/P190-W01-supplied-source-endpoint-compaction/endpoint_permission_compaction_report.json"
+      ],
+      "fail_closed_blocker": false,
+      "origin_artifact": "P190-W01",
+      "origin_problem": "P146",
+      "permission_or_verdict_label": "denied_unsupported_bit_endpoint",
+      "representative_row_ids": [
+        "P146-W01:p020_w01_gap_interval_leak",
+        "P146-W01:p020_w01_midpoint_interval_leak"
+      ],
+      "row_count": 2,
+      "singleton_direct_divisibility_evidence": false,
+      "source_or_constructor_label": "unsupported_supplied_bit_endpoint"
+    },
+    {
+      "bridge_constructors": [
+        "public_source_only"
+      ],
+      "bridge_group_id": "p190_group:40:P172-negative-control:source_only_context:denied_missing_source_payload",
+      "denial_reason": "endpoint_denied_missing_payload",
+      "endpoint_allowed": false,
+      "endpoint_payload_or_predecessor_witness": false,
+      "endpoint_verdict": "endpoint_denied_missing_payload",
+      "evidence_paths": [
+        "problem_172_supplied_prime_bit_source_permission_matrix/work_orders/P172-W01-supplied-source-permission-matrix.yaml",
+        "problem_190_supplied_prime_bit_endpoint_permission_compaction/workstreams/P190-W01-supplied-source-endpoint-compaction/endpoint_permission_compaction_report.json"
+      ],
+      "fail_closed_blocker": false,
+      "origin_artifact": "P190-W01",
+      "origin_problem": "P172-negative-control",
+      "permission_or_verdict_label": "denied_missing_source_payload",
+      "representative_row_ids": [
+        "P172-W01:negative_missing_source_payload"
+      ],
+      "row_count": 1,
+      "singleton_direct_divisibility_evidence": false,
+      "source_or_constructor_label": "source_only_context"
+    },
+    {
+      "bridge_constructors": [
+        "unsupported_supplied_bit_endpoint"
+      ],
+      "bridge_group_id": "p190_group:41:P172-negative-control:unsupported_supplied_bit_endpoint:denied_unsupported_bit_endpoint",
+      "denial_reason": "endpoint_denied_unsupported",
+      "endpoint_allowed": false,
+      "endpoint_payload_or_predecessor_witness": false,
+      "endpoint_verdict": "endpoint_denied_unsupported",
+      "evidence_paths": [
+        "problem_172_supplied_prime_bit_source_permission_matrix/work_orders/P172-W01-supplied-source-permission-matrix.yaml",
+        "problem_190_supplied_prime_bit_endpoint_permission_compaction/workstreams/P190-W01-supplied-source-endpoint-compaction/endpoint_permission_compaction_report.json"
+      ],
+      "fail_closed_blocker": false,
+      "origin_artifact": "P190-W01",
+      "origin_problem": "P172-negative-control",
+      "permission_or_verdict_label": "denied_unsupported_bit_endpoint",
+      "representative_row_ids": [
+        "P172-W01:negative_unsupported_bit_endpoint"
+      ],
+      "row_count": 1,
+      "singleton_direct_divisibility_evidence": false,
+      "source_or_constructor_label": "unsupported_supplied_bit_endpoint"
+    }
+  ],
+  "schema_version": "p222_bridge_report_v1",
+  "self_test": {
+    "errors": [],
+    "status": "passed"
+  },
+  "work_order_id": "P222-W01-supplied-bit-mixed-radix-permission-lean-bridge"
+}

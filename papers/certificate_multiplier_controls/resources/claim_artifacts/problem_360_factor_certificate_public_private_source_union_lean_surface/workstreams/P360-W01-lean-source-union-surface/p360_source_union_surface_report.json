@@ -1,0 +1,100 @@
+{
+  "claim_boundary": "Finite CPU-local replay and Lean proof over the named local P343/P314/P328/P232/P262 factor-certificate mutation artifacts only; no certificate generation, factor recovery, hidden-source discovery, relation generation, public-N factor recovery, asymptotic speed-up, Coppersmith/lattice/GNFS progress, GPU or remote compute relevance, paid API use, private credentials, bounties, leaderboards, or practical RSA breakage is claimed.",
+  "failures": [],
+  "generated_at": "deterministic_no_runtime_timestamp",
+  "input_paths": {
+    "p343_csv": {
+      "path": "problem_343_factor_certificate_public_private_source_union_crosswalk/workstreams/P343-W01-public-private-source-union-crosswalk/p343_public_private_source_union_crosswalk.csv",
+      "sha256": "48facad2f3b104fd01c3d2ac0174ee8f9903cf93804c7c77304694c016e50fc0"
+    },
+    "p343_report": {
+      "path": "problem_343_factor_certificate_public_private_source_union_crosswalk/workstreams/P343-W01-public-private-source-union-crosswalk/p343_public_private_source_union_crosswalk_report.json",
+      "sha256": "a129d43c8cc14756505bbe9fe1921b6cb69a0b144b592937d7e599adcec33dac"
+    }
+  },
+  "lean_surface": {
+    "forbidden_token_scan": {
+      "hit_count": 0,
+      "hits": [],
+      "path": "problem_360_factor_certificate_public_private_source_union_lean_surface/workstreams/P360-W01-lean-source-union-surface/P360SourceUnionSurface.lean"
+    },
+    "path": "problem_360_factor_certificate_public_private_source_union_lean_surface/workstreams/P360-W01-lean-source-union-surface/P360SourceUnionSurface.lean",
+    "row_class_counts": {
+      "deniedInvalidCertificateMutation": 27,
+      "deniedPrivateControlOnly": 6,
+      "deniedUnsupportedCertificateClaim": 3,
+      "failClosedPayloadDeleted": 3,
+      "publicPayload": 3
+    },
+    "theorem_names": [
+      "public_payload_permission_only",
+      "named_public_payloads_permitted",
+      "denied_or_fail_closed_not_public"
+    ]
+  },
+  "output_paths": {
+    "lean_surface": {
+      "path": "problem_360_factor_certificate_public_private_source_union_lean_surface/workstreams/P360-W01-lean-source-union-surface/P360SourceUnionSurface.lean"
+    },
+    "replay_csv": {
+      "path": "problem_360_factor_certificate_public_private_source_union_lean_surface/workstreams/P360-W01-lean-source-union-surface/p360_source_union_surface.csv"
+    },
+    "report": {
+      "path": "problem_360_factor_certificate_public_private_source_union_lean_surface/workstreams/P360-W01-lean-source-union-surface/p360_source_union_surface_report.json"
+    },
+    "result": {
+      "path": "problem_360_factor_certificate_public_private_source_union_lean_surface/workstreams/P360-W01-lean-source-union-surface/RESULT.md"
+    },
+    "summary": {
+      "path": "problem_360_factor_certificate_public_private_source_union_lean_surface/workstreams/P360-W01-lean-source-union-surface/p360_source_union_surface_summary.md"
+    },
+    "verifier": {
+      "path": "problem_360_factor_certificate_public_private_source_union_lean_surface/workstreams/P360-W01-lean-source-union-surface/p360_source_union_surface_replay.py"
+    }
+  },
+  "p314_counts": {
+    "allowed": 3,
+    "denied": 39
+  },
+  "problem_id": "problem_360",
+  "public_payload": {
+    "expected_ids": [
+      "mut_006",
+      "mut_017",
+      "mut_028"
+    ],
+    "final_denied_or_fail_closed_count": 39,
+    "final_public_payload_count": 3,
+    "final_public_payload_ids": [
+      "mut_006",
+      "mut_017",
+      "mut_028"
+    ],
+    "forbidden_public_promotions": []
+  },
+  "row_counts": {
+    "p343_crosswalk_rows": 42,
+    "p360_replay_rows": 42,
+    "unique_mutation_ids": 42
+  },
+  "schema": "p360_source_union_surface_report_v1",
+  "self_test": {
+    "checks": {
+      "deterministic_output": true,
+      "expected_p314_allowed_denied_counts": true,
+      "expected_public_payload_ids": true,
+      "expected_row_counts": true,
+      "forbidden_lean_token_scan": true,
+      "json_csv_parseability": true,
+      "lean_check": true,
+      "manifest_consistency": "not_run_without_update_manifest",
+      "zero_forbidden_public_promotions": true
+    },
+    "deterministic_output": "checked_by_self_test_mode",
+    "json_csv_parseability": "checked_by_self_test_mode",
+    "manifest_consistency": "checked_when_update_manifest_is_used",
+    "status": "passed"
+  },
+  "status": "passed",
+  "work_order_id": "P360-W01-lean-source-union-surface"
+}

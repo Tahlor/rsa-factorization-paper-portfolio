@@ -1,0 +1,59 @@
+problem:
+  id: problem_69
+  title: "Multiplier Same-Parity Minimum Offset Gate"
+  slug: multiplier_same_parity_minimum_offset_gate
+  created_at: 2026-05-22T09:07:17Z
+  source_candidate: "candidate_multiplier_same_parity_minimum_offset_gate_20260522T083854Z"
+  contribution_route: "unpublished_formalization"
+  source_type: "self_originated"
+  summary: |-
+    Formalize the same-parity minimum-offset boundary for supplied public multiplier Fermat scans.
+  domain: "formal_methods"
+  field: "formal_methods"
+  progress_mode: "lean_proof"
+  success_metric: |-
+    Lean checks one minimum-offset theorem or records the exact missing lemma, and CPU replay reports zero mismatch for all stored P034 square-found rows.
+  baseline: |-
+    P034 supplied-multiplier Fermat offset transfer, P017 public near-square multiplier benchmark, and P025 balanced-gap Fermat lower bound.
+  selection_score: "9"
+  selection_rationale: |-
+    P034 completed the explicit-pair transfer but noted the all-same-parity minimum variant was not needed; that variant is the reusable intake gate for future multiplier proposals.
+  first_artifact: |-
+    Prove or block a Lean lemma relating Fermat first success on kN to the minimum midpoint offset over same-parity factor pairs, then replay P034 rows for finite witnesses.
+  claim_boundary: |-
+    Claims are limited to supplied public multipliers k and same-parity factor pairs of kN in bounded toy rows. No search for useful k, no multiplier-generation speed-up, and no practical RSA break is claimed.
+  stop_condition: |-
+    Stop if stored P034 rows lack enough factor-pair data for replay or if the theorem reduces to P034's existing no-earlier-square assumption without a minimum formulation.
+  paper_potential: |-
+    A theorem-backed barrier explaining exactly what supplied multipliers can certify about Fermat offsets and what remains hidden-factor-dependent.
+  next_thread_to_tug: |-
+    Start from one P034 square-found row and one no-square-skip row, define the same-parity pair predicate, and compare the minimum offset to stored first-offset fields.
+  right_problem_rationale: |-
+    Fits the frontier as a precise multiplier/Fermat barrier with a Lean-checkable start and CPU fixture replay.
+  deprecation_check: |-
+    Deprecate if the minimum-over-same-parity-pairs statement is either false on the stored rows or adds no boundary beyond P034's explicit no-earlier-square premise.
+  source_motivation: |-
+    P017 found no public multiplier improvement and P034 tied supplied kN rows to exact factor-pair offsets under a no-earlier-square premise. A minimum-pair theorem would close the remaining overclaim path.
+  data_and_compute_plan: |-
+    Lean theorem skeleton plus CPU replay over retained P017/P034 rows. No new multiplier search, remote compute, GPU work, paid APIs, private credentials, lattice sweeps, or GNFS tuning.
+  source_paths_or_urls:
+    - problem_34_multiplier_fermat_offset_transfer_barrier/STATUS.md
+    - problem_34_multiplier_fermat_offset_transfer_barrier/workstreams/P034-W01-factor-pair-offset-transfer/factor_pair_offset_transfer.lean
+    - problem_34_multiplier_fermat_offset_transfer_barrier/workstreams/P034-W01-factor-pair-offset-transfer/p017_multiplier_offset_replay.json
+    - problem_25_balanced_gap_fermat_offset_lower_bound/workstreams/P025-W01-balanced-gap-offset-lower-bound/balanced_gap_offset_lower_bound.lean
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: 2026-05-22T09:29:00Z
+  closed_by: "problem_69_manager"
+  close_reason: "minimum same-parity Fermat offset theorem and retained fixture replay complete"
+  close_decision_basis: |-
+    P069-W01 completed the intended Lean/CPU bridge. The Std-only Lean
+    certificate checks the minimum same-parity midpoint first-success theorem,
+    replacing P034's explicit no-earlier-square premise with a quantified
+    minimum-over-same-parity-factor-pair premise. The CPU replay joins all 240
+    retained P034/P017 rows and reports zero minimum-offset, pair-explanation,
+    mod-4, and scan-cap classification mismatches. The result is a reusable
+    certificate/barrier adjacent to P034, not a public multiplier search or
+    practical RSA factoring route, so no successor solver work order is opened.

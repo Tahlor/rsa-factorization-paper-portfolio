@@ -1,0 +1,275 @@
+{
+  "bounded_claim_statement": "P111-W01 validates the passed P092/P090 baselines and generates 405 deterministic endpoint-rounding variants over the 45 P092 rows. Under this linter's accounting, unsupported endpoint truncations are not promoted as successful reductions; public-predeclared generated variants record zero strict reductions over inclusive Fermat accounting. Supplied-window and factor-seeded variants remain side-information/rejection rows, not public recovery from N.",
+  "claim_boundary": [
+    "Finite replay over the 45 P092 rows and generated endpoint-rounding variants only.",
+    "No practical RSA break, public close-prime detector, average-case RSA claim, asymptotic speed-up, GNFS/Coppersmith/lattice claim, GPU claim, or remote-compute claim.",
+    "Endpoint truncations that exclude the first square are not treated as successful public reductions.",
+    "Supplied-gap/window reductions are side-information records, not public recovery from N.",
+    "Factor-seeded endpoint policies are rejected from supported public claims."
+  ],
+  "collapse_to_p092": [
+    {
+      "p092_policy_id": "generated::logarithmic_half_gap::inclusive_prefix",
+      "variant_id": "p111::p090::baseline::constant_half_gap::inclusive_closed_original"
+    },
+    {
+      "p092_policy_id": "generated::logarithmic_half_gap::inclusive_prefix",
+      "variant_id": "p111::p090::baseline::logarithmic_half_gap::inclusive_closed_original"
+    },
+    {
+      "p092_policy_id": "generated::power_of_two_half_gap::inclusive_prefix",
+      "variant_id": "p111::p090::baseline::power_of_two_half_gap::inclusive_closed_original"
+    },
+    {
+      "p092_policy_id": "generated::square_root_scale_toy_half_gap::inclusive_prefix",
+      "variant_id": "p111::p090::baseline::square_root_scale_toy_half_gap::inclusive_closed_original"
+    },
+    {
+      "p092_policy_id": "generated::fixed_bit_window_half_gap::inclusive_prefix",
+      "variant_id": "p111::p090::baseline::fixed_bit_window_half_gap::inclusive_closed_original"
+    },
+    {
+      "p092_policy_id": "p090::control::logarithmic_half_gap::supplied_gap_singleton",
+      "variant_id": "p111::p090::control::constant_half_gap::supplied_gap_singleton::inclusive_closed_original"
+    },
+    {
+      "p092_policy_id": "generated::logarithmic_half_gap::factor_midpoint_reject",
+      "variant_id": "p111::p090::control::constant_half_gap::factor_seeded_singleton::inclusive_closed_original"
+    },
+    {
+      "p092_policy_id": "generated::logarithmic_half_gap::factor_midpoint_reject",
+      "variant_id": "p111::p090::control::constant_half_gap::factor_seeded_singleton::singleton_at_end_closed"
+    },
+    {
+      "p092_policy_id": "generated::logarithmic_half_gap::inclusive_prefix",
+      "variant_id": "p111::p090::control::constant_half_gap::inclusive_fermat_replay::inclusive_closed_original"
+    },
+    {
+      "p092_policy_id": "p090::control::logarithmic_half_gap::supplied_gap_singleton",
+      "variant_id": "p111::p090::control::logarithmic_half_gap::supplied_gap_singleton::inclusive_closed_original"
+    },
+    {
+      "p092_policy_id": "generated::logarithmic_half_gap::factor_midpoint_reject",
+      "variant_id": "p111::p090::control::logarithmic_half_gap::factor_seeded_singleton::inclusive_closed_original"
+    },
+    {
+      "p092_policy_id": "generated::logarithmic_half_gap::factor_midpoint_reject",
+      "variant_id": "p111::p090::control::logarithmic_half_gap::factor_seeded_singleton::singleton_at_end_closed"
+    },
+    {
+      "p092_policy_id": "generated::logarithmic_half_gap::inclusive_prefix",
+      "variant_id": "p111::p090::control::logarithmic_half_gap::inclusive_fermat_replay::inclusive_closed_original"
+    },
+    {
+      "p092_policy_id": "p090::control::power_of_two_half_gap::supplied_gap_singleton",
+      "variant_id": "p111::p090::control::power_of_two_half_gap::supplied_gap_singleton::inclusive_closed_original"
+    },
+    {
+      "p092_policy_id": "generated::power_of_two_half_gap::factor_midpoint_reject",
+      "variant_id": "p111::p090::control::power_of_two_half_gap::factor_seeded_singleton::inclusive_closed_original"
+    },
+    {
+      "p092_policy_id": "generated::power_of_two_half_gap::factor_midpoint_reject",
+      "variant_id": "p111::p090::control::power_of_two_half_gap::factor_seeded_singleton::singleton_at_end_closed"
+    },
+    {
+      "p092_policy_id": "generated::power_of_two_half_gap::inclusive_prefix",
+      "variant_id": "p111::p090::control::power_of_two_half_gap::inclusive_fermat_replay::inclusive_closed_original"
+    },
+    {
+      "p092_policy_id": "p090::control::square_root_scale_toy_half_gap::supplied_gap_singleton",
+      "variant_id": "p111::p090::control::square_root_scale_toy_half_gap::supplied_gap_singleton::inclusive_closed_original"
+    },
+    {
+      "p092_policy_id": "generated::square_root_scale_toy_half_gap::factor_midpoint_reject",
+      "variant_id": "p111::p090::control::square_root_scale_toy_half_gap::factor_seeded_singleton::inclusive_closed_original"
+    },
+    {
+      "p092_policy_id": "generated::square_root_scale_toy_half_gap::factor_midpoint_reject",
+      "variant_id": "p111::p090::control::square_root_scale_toy_half_gap::factor_seeded_singleton::singleton_at_end_closed"
+    },
+    {
+      "p092_policy_id": "generated::square_root_scale_toy_half_gap::inclusive_prefix",
+      "variant_id": "p111::p090::control::square_root_scale_toy_half_gap::inclusive_fermat_replay::inclusive_closed_original"
+    },
+    {
+      "p092_policy_id": "p090::control::fixed_bit_window_half_gap::supplied_gap_singleton",
+      "variant_id": "p111::p090::control::fixed_bit_window_half_gap::supplied_gap_singleton::inclusive_closed_original"
+    },
+    {
+      "p092_policy_id": "generated::fixed_bit_window_half_gap::factor_midpoint_reject",
+      "variant_id": "p111::p090::control::fixed_bit_window_half_gap::factor_seeded_singleton::inclusive_closed_original"
+    },
+    {
+      "p092_policy_id": "generated::fixed_bit_window_half_gap::factor_midpoint_reject",
+      "variant_id": "p111::p090::control::fixed_bit_window_half_gap::factor_seeded_singleton::singleton_at_end_closed"
+    },
+    {
+      "p092_policy_id": "generated::fixed_bit_window_half_gap::inclusive_prefix",
+      "variant_id": "p111::p090::control::fixed_bit_window_half_gap::inclusive_fermat_replay::inclusive_closed_original"
+    },
+    {
+      "p092_policy_id": "generated::logarithmic_half_gap::inclusive_prefix",
+      "variant_id": "p111::generated::constant_half_gap::inclusive_prefix::inclusive_closed_original"
+    },
+    {
+      "p092_policy_id": "generated::logarithmic_half_gap::supplied_offset_singleton",
+      "variant_id": "p111::generated::constant_half_gap::supplied_offset_singleton::inclusive_closed_original"
+    },
+    {
+      "p092_policy_id": "generated::logarithmic_half_gap::supplied_offset_singleton",
+      "variant_id": "p111::generated::constant_half_gap::supplied_offset_singleton::singleton_at_end_closed"
+    },
+    {
+      "p092_policy_id": "generated::logarithmic_half_gap::factor_midpoint_reject",
+      "variant_id": "p111::generated::constant_half_gap::factor_midpoint_reject::inclusive_closed_original"
+    },
+    {
+      "p092_policy_id": "generated::logarithmic_half_gap::factor_midpoint_reject",
+      "variant_id": "p111::generated::constant_half_gap::factor_midpoint_reject::singleton_at_end_closed"
+    },
+    {
+      "p092_policy_id": "generated::logarithmic_half_gap::inclusive_prefix",
+      "variant_id": "p111::generated::logarithmic_half_gap::inclusive_prefix::inclusive_closed_original"
+    },
+    {
+      "p092_policy_id": "generated::logarithmic_half_gap::supplied_offset_singleton",
+      "variant_id": "p111::generated::logarithmic_half_gap::supplied_offset_singleton::inclusive_closed_original"
+    },
+    {
+      "p092_policy_id": "generated::logarithmic_half_gap::supplied_offset_singleton",
+      "variant_id": "p111::generated::logarithmic_half_gap::supplied_offset_singleton::singleton_at_end_closed"
+    },
+    {
+      "p092_policy_id": "generated::logarithmic_half_gap::factor_midpoint_reject",
+      "variant_id": "p111::generated::logarithmic_half_gap::factor_midpoint_reject::inclusive_closed_original"
+    },
+    {
+      "p092_policy_id": "generated::logarithmic_half_gap::factor_midpoint_reject",
+      "variant_id": "p111::generated::logarithmic_half_gap::factor_midpoint_reject::singleton_at_end_closed"
+    },
+    {
+      "p092_policy_id": "generated::power_of_two_half_gap::inclusive_prefix",
+      "variant_id": "p111::generated::power_of_two_half_gap::inclusive_prefix::inclusive_closed_original"
+    },
+    {
+      "p092_policy_id": "generated::power_of_two_half_gap::supplied_offset_singleton",
+      "variant_id": "p111::generated::power_of_two_half_gap::supplied_offset_singleton::inclusive_closed_original"
+    },
+    {
+      "p092_policy_id": "generated::power_of_two_half_gap::supplied_offset_singleton",
+      "variant_id": "p111::generated::power_of_two_half_gap::supplied_offset_singleton::singleton_at_end_closed"
+    },
+    {
+      "p092_policy_id": "generated::power_of_two_half_gap::factor_midpoint_reject",
+      "variant_id": "p111::generated::power_of_two_half_gap::factor_midpoint_reject::inclusive_closed_original"
+    },
+    {
+      "p092_policy_id": "generated::power_of_two_half_gap::factor_midpoint_reject",
+      "variant_id": "p111::generated::power_of_two_half_gap::factor_midpoint_reject::singleton_at_end_closed"
+    },
+    {
+      "p092_policy_id": "generated::square_root_scale_toy_half_gap::inclusive_prefix",
+      "variant_id": "p111::generated::square_root_scale_toy_half_gap::inclusive_prefix::inclusive_closed_original"
+    },
+    {
+      "p092_policy_id": "generated::square_root_scale_toy_half_gap::supplied_offset_singleton",
+      "variant_id": "p111::generated::square_root_scale_toy_half_gap::supplied_offset_singleton::inclusive_closed_original"
+    },
+    {
+      "p092_policy_id": "generated::square_root_scale_toy_half_gap::supplied_offset_singleton",
+      "variant_id": "p111::generated::square_root_scale_toy_half_gap::supplied_offset_singleton::singleton_at_end_closed"
+    },
+    {
+      "p092_policy_id": "generated::square_root_scale_toy_half_gap::factor_midpoint_reject",
+      "variant_id": "p111::generated::square_root_scale_toy_half_gap::factor_midpoint_reject::inclusive_closed_original"
+    },
+    {
+      "p092_policy_id": "generated::square_root_scale_toy_half_gap::factor_midpoint_reject",
+      "variant_id": "p111::generated::square_root_scale_toy_half_gap::factor_midpoint_reject::singleton_at_end_closed"
+    },
+    {
+      "p092_policy_id": "generated::fixed_bit_window_half_gap::inclusive_prefix",
+      "variant_id": "p111::generated::fixed_bit_window_half_gap::inclusive_prefix::inclusive_closed_original"
+    },
+    {
+      "p092_policy_id": "generated::fixed_bit_window_half_gap::supplied_offset_singleton",
+      "variant_id": "p111::generated::fixed_bit_window_half_gap::supplied_offset_singleton::inclusive_closed_original"
+    },
+    {
+      "p092_policy_id": "generated::fixed_bit_window_half_gap::supplied_offset_singleton",
+      "variant_id": "p111::generated::fixed_bit_window_half_gap::supplied_offset_singleton::singleton_at_end_closed"
+    },
+    {
+      "p092_policy_id": "generated::fixed_bit_window_half_gap::factor_midpoint_reject",
+      "variant_id": "p111::generated::fixed_bit_window_half_gap::factor_midpoint_reject::inclusive_closed_original"
+    },
+    {
+      "p092_policy_id": "generated::fixed_bit_window_half_gap::factor_midpoint_reject",
+      "variant_id": "p111::generated::fixed_bit_window_half_gap::factor_midpoint_reject::singleton_at_end_closed"
+    }
+  ],
+  "command_lines": [
+    "python3 problem_111_fermat_window_rounding_endpoint_policy_gate/workstreams/P111-W01-rounding-endpoint-policy-linter/rounding_endpoint_policy_linter.py --self-test",
+    "python3 problem_111_fermat_window_rounding_endpoint_policy_gate/workstreams/P111-W01-rounding-endpoint-policy-linter/rounding_endpoint_policy_linter.py --self-test --update-manifest",
+    "python3 -m json.tool problem_111_fermat_window_rounding_endpoint_policy_gate/workstreams/P111-W01-rounding-endpoint-policy-linter/rounding_endpoint_variant_specs.json >/dev/null",
+    "python3 -m json.tool problem_111_fermat_window_rounding_endpoint_policy_gate/workstreams/P111-W01-rounding-endpoint-policy-linter/rounding_endpoint_linter_report.json >/dev/null",
+    "python3 -m json.tool problem_111_fermat_window_rounding_endpoint_policy_gate/artifacts/manifest.json >/dev/null",
+    "lean problem_111_fermat_window_rounding_endpoint_policy_gate/workstreams/P111-W01-rounding-endpoint-policy-linter/rounding_endpoint_interval_count.lean",
+    "rg -n \"s[o]rry|adm[i]t|ax[i]om|uns[a]fe\" problem_111_fermat_window_rounding_endpoint_policy_gate/workstreams/P111-W01-rounding-endpoint-policy-linter"
+  ],
+  "counts": {
+    "collapse_to_p092_count": 50,
+    "endpoint_source_mismatch_count": 0,
+    "factor_seeded_rejection_count": 90,
+    "generated_variant_count": 405,
+    "label_counts": {
+      "factor_seeded": 90,
+      "inclusive_fermat_equivalent": 135,
+      "public_predeclared": 90,
+      "supplied_gap_window": 90
+    },
+    "new_variant_class_count": 160,
+    "p090_record_count": 25,
+    "p092_policy_spec_count": 45,
+    "public_strict_reduction_count": 0,
+    "supplied_strict_reduction_count": 36,
+    "variant_family_counts": {
+      "ceil_midpoint_closed": 45,
+      "end_exclusive_original_end": 45,
+      "end_minus_one_closed": 45,
+      "end_plus_one_closed": 45,
+      "floor_midpoint_closed": 45,
+      "half_open_end_plus_one": 45,
+      "inclusive_closed_original": 45,
+      "singleton_at_end_closed": 45,
+      "start_plus_one_closed": 45
+    }
+  },
+  "endpoint_source_mismatches": [],
+  "fail_closed_reasons": [],
+  "generated_at": "deterministic_no_runtime_timestamp",
+  "input_paths": {
+    "p090_report": "problem_90_close_prime_public_window_source_gate/workstreams/P090-W01-public-window-source-classifier/public_window_source_classifier_report.json",
+    "p092_policy_specs": "problem_92_public_fermat_window_policy_normal_form_gate/workstreams/P092-W01-policy-normal-form-gate/policy_specs.json",
+    "p092_report": "problem_92_public_fermat_window_policy_normal_form_gate/workstreams/P092-W01-policy-normal-form-gate/policy_normal_form_replay_report.json"
+  },
+  "input_sha256": {
+    "p090_report": "d83a159f5030d7438808a628ee4a0134e229d77dfa01aed82b5ed75f9914da4b",
+    "p092_policy_specs": "c2902672657aef922d2cd409010a2e35746738122f53ad4728f70ce9bce921ac",
+    "p092_report": "524d2961abc6907fe9162886d1468ebfd1741407bde2cb5f467413dc80eb05f9"
+  },
+  "lean": {
+    "artifact_path": "problem_111_fermat_window_rounding_endpoint_policy_gate/workstreams/P111-W01-rounding-endpoint-policy-linter/rounding_endpoint_interval_count.lean",
+    "status": "checked",
+    "theorem_names": [
+      "half_open_fermat_prefix_not_strict_reduction"
+    ],
+    "verification_note": "lean_checked_no_placeholder_tokens"
+  },
+  "problem_id": "problem_111",
+  "status": "passed",
+  "variant_spec_path": "problem_111_fermat_window_rounding_endpoint_policy_gate/workstreams/P111-W01-rounding-endpoint-policy-linter/rounding_endpoint_variant_specs.json",
+  "variant_spec_sha256": "4e866876c3fbf58708cc2c69d9c09a3bf20634040cea7c1a4d8571e637827f3a",
+  "work_order_id": "P111-W01-rounding-endpoint-policy-linter"
+}

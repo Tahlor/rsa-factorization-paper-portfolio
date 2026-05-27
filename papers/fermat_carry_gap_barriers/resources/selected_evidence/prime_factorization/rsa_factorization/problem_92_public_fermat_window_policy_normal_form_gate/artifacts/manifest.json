@@ -1,0 +1,226 @@
+{
+  "artifacts": [
+    {
+      "commands": [],
+      "description": "P092-W01 result note with commands, counts, claim boundary, and paper effect.",
+      "inputs": [
+        {
+          "path": "problem_90_close_prime_public_window_source_gate/workstreams/P090-W01-public-window-source-classifier/public_window_source_classifier_report.json",
+          "role": "P090 baseline report",
+          "sha256": "d83a159f5030d7438808a628ee4a0134e229d77dfa01aed82b5ed75f9914da4b"
+        },
+        {
+          "path": "problem_55_close_prime_square_method_fermat_gate/workstreams/P055-W01-close-prime-square-method-fermat-gate/close_prime_square_gate_report.json",
+          "role": "P055 source report",
+          "sha256": "12e4495cfe37e256d0ad8fba492f97b78f77e940320ae806e6591aab483f2d46"
+        },
+        {
+          "path": "problem_78_close_prime_square_method_first_success_lean_gate/workstreams/P078-W01-close-prime-first-success-lean-replay/p055_replay_report.json",
+          "role": "P078 replay report",
+          "sha256": "dabf9c5887f2781f12cc218b202a14c44446f04f7e5c563712315a06941193f6"
+        }
+      ],
+      "parameters": {
+        "generated_policy_specs": 20,
+        "lean_theorem": "inclusive_fermat_prefix_not_strict_reduction",
+        "p090_records": 25,
+        "source_classes": [
+          "factor_seeded",
+          "inclusive_fermat_equivalent",
+          "public_predeclared",
+          "supplied_gap_window"
+        ]
+      },
+      "path": "problem_92_public_fermat_window_policy_normal_form_gate/workstreams/P092-W01-policy-normal-form-gate/RESULT.md",
+      "sha256": "0618d1b9cb5b5b7427d416920260b8cdd767a496513ab1c8babd30cc3a6b95da",
+      "type": "result_note"
+    },
+    {
+      "commands": [
+        "lean problem_92_public_fermat_window_policy_normal_form_gate/workstreams/P092-W01-policy-normal-form-gate/policy_normal_form.lean",
+        "rg -n \"s[o]rry|adm[i]t|ax[i]om|uns[a]fe\" problem_92_public_fermat_window_policy_normal_form_gate/workstreams/P092-W01-policy-normal-form-gate"
+      ],
+      "description": "Standalone local interval-count normal-form lemma for inclusive Fermat prefixes.",
+      "inputs": [
+        {
+          "path": "problem_90_close_prime_public_window_source_gate/workstreams/P090-W01-public-window-source-classifier/public_window_source_classifier_report.json",
+          "role": "P090 baseline report",
+          "sha256": "d83a159f5030d7438808a628ee4a0134e229d77dfa01aed82b5ed75f9914da4b"
+        },
+        {
+          "path": "problem_55_close_prime_square_method_fermat_gate/workstreams/P055-W01-close-prime-square-method-fermat-gate/close_prime_square_gate_report.json",
+          "role": "P055 source report",
+          "sha256": "12e4495cfe37e256d0ad8fba492f97b78f77e940320ae806e6591aab483f2d46"
+        },
+        {
+          "path": "problem_78_close_prime_square_method_first_success_lean_gate/workstreams/P078-W01-close-prime-first-success-lean-replay/p055_replay_report.json",
+          "role": "P078 replay report",
+          "sha256": "dabf9c5887f2781f12cc218b202a14c44446f04f7e5c563712315a06941193f6"
+        }
+      ],
+      "parameters": {
+        "generated_policy_specs": 20,
+        "lean_theorem": "inclusive_fermat_prefix_not_strict_reduction",
+        "p090_records": 25,
+        "source_classes": [
+          "factor_seeded",
+          "inclusive_fermat_equivalent",
+          "public_predeclared",
+          "supplied_gap_window"
+        ]
+      },
+      "path": "problem_92_public_fermat_window_policy_normal_form_gate/workstreams/P092-W01-policy-normal-form-gate/policy_normal_form.lean",
+      "sha256": "da0b63831877c7f21ceef8ac8d3665d1b015aa6a541dd05d0d09ce546bf296e1",
+      "type": "lean_proof"
+    },
+    {
+      "commands": [
+        "python3 problem_92_public_fermat_window_policy_normal_form_gate/workstreams/P092-W01-policy-normal-form-gate/policy_normal_form_gate.py --self-test"
+      ],
+      "description": "Deterministic CPU-local endpoint-policy normal-form replay script.",
+      "inputs": [
+        {
+          "path": "problem_90_close_prime_public_window_source_gate/workstreams/P090-W01-public-window-source-classifier/public_window_source_classifier_report.json",
+          "role": "P090 baseline report",
+          "sha256": "d83a159f5030d7438808a628ee4a0134e229d77dfa01aed82b5ed75f9914da4b"
+        },
+        {
+          "path": "problem_55_close_prime_square_method_fermat_gate/workstreams/P055-W01-close-prime-square-method-fermat-gate/close_prime_square_gate_report.json",
+          "role": "P055 source report",
+          "sha256": "12e4495cfe37e256d0ad8fba492f97b78f77e940320ae806e6591aab483f2d46"
+        },
+        {
+          "path": "problem_78_close_prime_square_method_first_success_lean_gate/workstreams/P078-W01-close-prime-first-success-lean-replay/p055_replay_report.json",
+          "role": "P078 replay report",
+          "sha256": "dabf9c5887f2781f12cc218b202a14c44446f04f7e5c563712315a06941193f6"
+        }
+      ],
+      "parameters": {
+        "generated_policy_specs": 20,
+        "lean_theorem": "inclusive_fermat_prefix_not_strict_reduction",
+        "p090_records": 25,
+        "source_classes": [
+          "factor_seeded",
+          "inclusive_fermat_equivalent",
+          "public_predeclared",
+          "supplied_gap_window"
+        ]
+      },
+      "path": "problem_92_public_fermat_window_policy_normal_form_gate/workstreams/P092-W01-policy-normal-form-gate/policy_normal_form_gate.py",
+      "sha256": "571cc0e1f493281d764faebef4add016667abf69909f7f5779e29d3b0b08a26e",
+      "type": "policy_replay_script"
+    },
+    {
+      "commands": [
+        "python3 problem_92_public_fermat_window_policy_normal_form_gate/workstreams/P092-W01-policy-normal-form-gate/policy_normal_form_gate.py --self-test",
+        "python3 -m json.tool problem_92_public_fermat_window_policy_normal_form_gate/workstreams/P092-W01-policy-normal-form-gate/policy_normal_form_replay_report.json >/dev/null"
+      ],
+      "description": "Compact P092 replay report with coverage, label, mismatch, and strict-reduction counts.",
+      "inputs": [
+        {
+          "path": "problem_90_close_prime_public_window_source_gate/workstreams/P090-W01-public-window-source-classifier/public_window_source_classifier_report.json",
+          "role": "P090 baseline report",
+          "sha256": "d83a159f5030d7438808a628ee4a0134e229d77dfa01aed82b5ed75f9914da4b"
+        },
+        {
+          "path": "problem_55_close_prime_square_method_fermat_gate/workstreams/P055-W01-close-prime-square-method-fermat-gate/close_prime_square_gate_report.json",
+          "role": "P055 source report",
+          "sha256": "12e4495cfe37e256d0ad8fba492f97b78f77e940320ae806e6591aab483f2d46"
+        },
+        {
+          "path": "problem_78_close_prime_square_method_first_success_lean_gate/workstreams/P078-W01-close-prime-first-success-lean-replay/p055_replay_report.json",
+          "role": "P078 replay report",
+          "sha256": "dabf9c5887f2781f12cc218b202a14c44446f04f7e5c563712315a06941193f6"
+        }
+      ],
+      "parameters": {
+        "generated_policy_specs": 20,
+        "lean_theorem": "inclusive_fermat_prefix_not_strict_reduction",
+        "p090_records": 25,
+        "source_classes": [
+          "factor_seeded",
+          "inclusive_fermat_equivalent",
+          "public_predeclared",
+          "supplied_gap_window"
+        ]
+      },
+      "path": "problem_92_public_fermat_window_policy_normal_form_gate/workstreams/P092-W01-policy-normal-form-gate/policy_normal_form_replay_report.json",
+      "sha256": "524d2961abc6907fe9162886d1468ebfd1741407bde2cb5f467413dc80eb05f9",
+      "type": "json_report"
+    },
+    {
+      "commands": [
+        "python3 problem_92_public_fermat_window_policy_normal_form_gate/workstreams/P092-W01-policy-normal-form-gate/policy_normal_form_gate.py --self-test",
+        "python3 -m json.tool problem_92_public_fermat_window_policy_normal_form_gate/workstreams/P092-W01-policy-normal-form-gate/policy_specs.json >/dev/null"
+      ],
+      "description": "Endpoint-policy normal-form specs for P090 replay records and generated controls.",
+      "inputs": [
+        {
+          "path": "problem_90_close_prime_public_window_source_gate/workstreams/P090-W01-public-window-source-classifier/public_window_source_classifier_report.json",
+          "role": "P090 baseline report",
+          "sha256": "d83a159f5030d7438808a628ee4a0134e229d77dfa01aed82b5ed75f9914da4b"
+        },
+        {
+          "path": "problem_55_close_prime_square_method_fermat_gate/workstreams/P055-W01-close-prime-square-method-fermat-gate/close_prime_square_gate_report.json",
+          "role": "P055 source report",
+          "sha256": "12e4495cfe37e256d0ad8fba492f97b78f77e940320ae806e6591aab483f2d46"
+        },
+        {
+          "path": "problem_78_close_prime_square_method_first_success_lean_gate/workstreams/P078-W01-close-prime-first-success-lean-replay/p055_replay_report.json",
+          "role": "P078 replay report",
+          "sha256": "dabf9c5887f2781f12cc218b202a14c44446f04f7e5c563712315a06941193f6"
+        }
+      ],
+      "parameters": {
+        "generated_policy_specs": 20,
+        "lean_theorem": "inclusive_fermat_prefix_not_strict_reduction",
+        "p090_records": 25,
+        "source_classes": [
+          "factor_seeded",
+          "inclusive_fermat_equivalent",
+          "public_predeclared",
+          "supplied_gap_window"
+        ]
+      },
+      "path": "problem_92_public_fermat_window_policy_normal_form_gate/workstreams/P092-W01-policy-normal-form-gate/policy_specs.json",
+      "sha256": "c2902672657aef922d2cd409010a2e35746738122f53ad4728f70ce9bce921ac",
+      "type": "policy_spec_json"
+    }
+  ],
+  "created_at": "2026-05-22T16:49:28Z",
+  "last_report_counts": {
+    "endpoint_source_mismatch_count": 0,
+    "factor_seeded_policy_count": 10,
+    "factor_seeded_rejection_count": 10,
+    "factor_seeded_supported_public_claim_count": 0,
+    "generated_label_counts": {
+      "factor_seeded": 5,
+      "inclusive_fermat_equivalent": 5,
+      "public_predeclared": 5,
+      "supplied_gap_window": 5
+    },
+    "generated_policy_spec_count": 20,
+    "p090_baseline_record_count": 5,
+    "p090_control_record_count": 20,
+    "p090_label_counts": {
+      "factor_seeded": 5,
+      "inclusive_fermat_equivalent": 10,
+      "public_predeclared": 5,
+      "supplied_gap_window": 5
+    },
+    "p090_record_count": 25,
+    "public_strict_reduction_count": 0,
+    "supplied_public_recovery_count": 0,
+    "supplied_strict_reduction_count": 6,
+    "total_label_counts": {
+      "factor_seeded": 10,
+      "inclusive_fermat_equivalent": 15,
+      "public_predeclared": 10,
+      "supplied_gap_window": 10
+    },
+    "total_policy_spec_count": 45
+  },
+  "last_report_status": "passed",
+  "problem": "problem_92",
+  "updated_at": "2026-05-22T16:51:29Z"
+}

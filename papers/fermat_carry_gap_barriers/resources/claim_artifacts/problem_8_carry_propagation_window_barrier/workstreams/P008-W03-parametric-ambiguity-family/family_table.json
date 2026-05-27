@@ -1,0 +1,2597 @@
+{
+  "work_order_id": "P008-W03-parametric-ambiguity-family",
+  "rule": "WECP-w local schoolbook window",
+  "scope": "Exact local schoolbook multiplication windows only. This verifies two compatible local completions per listed width and does not claim global factor recovery, global non-uniqueness, SAT/SMT behavior, Coppersmith side information, GNFS behavior, or a practical RSA break.",
+  "family_summary": "For every checked width w>=2, use the lower w product bits of 21. Completion A is the truncated local bit pattern p=1+4+16, q=1. Completion B is p=1+2+4, q=1+2. The products are congruent modulo 2^w, so the same public columns admit both local completions.",
+  "widths": [
+    {
+      "width": 2,
+      "window_start": 0,
+      "window_end": 1,
+      "product_bits": [
+        1,
+        0
+      ],
+      "product_value_mod_2w": 1,
+      "product_columns": [
+        {
+          "k": 0,
+          "N_bit": 1,
+          "terms": [
+            "p0*q0"
+          ]
+        },
+        {
+          "k": 1,
+          "N_bit": 0,
+          "terms": [
+            "p0*q1",
+            "p1*q0"
+          ]
+        }
+      ],
+      "compatible_completion_count_certified": 2,
+      "completion_a": {
+        "p_bits": [
+          1,
+          0
+        ],
+        "q_bits": [
+          1,
+          0
+        ],
+        "local_bits": {
+          "p0": 1,
+          "p1": 0,
+          "q0": 1,
+          "q1": 0
+        },
+        "carry_sequence": [
+          0,
+          0,
+          0
+        ],
+        "boundary_carries": {
+          "left": 0,
+          "right": 0
+        },
+        "column_checks": [
+          {
+            "k": 0,
+            "carry_in": 0,
+            "convolution_sum": 1,
+            "total": 1,
+            "N_bit": 1,
+            "carry_out": 0
+          },
+          {
+            "k": 1,
+            "carry_in": 0,
+            "convolution_sum": 0,
+            "total": 0,
+            "N_bit": 0,
+            "carry_out": 0
+          }
+        ]
+      },
+      "completion_b": {
+        "p_bits": [
+          1,
+          1
+        ],
+        "q_bits": [
+          1,
+          1
+        ],
+        "local_bits": {
+          "p0": 1,
+          "p1": 1,
+          "q0": 1,
+          "q1": 1
+        },
+        "carry_sequence": [
+          0,
+          0,
+          1
+        ],
+        "boundary_carries": {
+          "left": 0,
+          "right": 1
+        },
+        "column_checks": [
+          {
+            "k": 0,
+            "carry_in": 0,
+            "convolution_sum": 1,
+            "total": 1,
+            "N_bit": 1,
+            "carry_out": 0
+          },
+          {
+            "k": 1,
+            "carry_in": 0,
+            "convolution_sum": 2,
+            "total": 2,
+            "N_bit": 0,
+            "carry_out": 1
+          }
+        ]
+      },
+      "differing_factor_bits": [
+        {
+          "bit": "p1",
+          "completion_a": 0,
+          "completion_b": 1
+        },
+        {
+          "bit": "q1",
+          "completion_a": 0,
+          "completion_b": 1
+        }
+      ],
+      "family_formula": {
+        "completion_a": "p_i=1 for i in {0,2,4} within the window; q_0=1; all other local bits 0",
+        "completion_b": "p_i=1 for i in {0,1,2} within the window; q_i=1 for i in {0,1}; all other local bits 0",
+        "public_product_bits": "N_k is the kth low bit of 21"
+      }
+    },
+    {
+      "width": 3,
+      "window_start": 0,
+      "window_end": 2,
+      "product_bits": [
+        1,
+        0,
+        1
+      ],
+      "product_value_mod_2w": 5,
+      "product_columns": [
+        {
+          "k": 0,
+          "N_bit": 1,
+          "terms": [
+            "p0*q0"
+          ]
+        },
+        {
+          "k": 1,
+          "N_bit": 0,
+          "terms": [
+            "p0*q1",
+            "p1*q0"
+          ]
+        },
+        {
+          "k": 2,
+          "N_bit": 1,
+          "terms": [
+            "p0*q2",
+            "p1*q1",
+            "p2*q0"
+          ]
+        }
+      ],
+      "compatible_completion_count_certified": 2,
+      "completion_a": {
+        "p_bits": [
+          1,
+          0,
+          1
+        ],
+        "q_bits": [
+          1,
+          0,
+          0
+        ],
+        "local_bits": {
+          "p0": 1,
+          "p1": 0,
+          "p2": 1,
+          "q0": 1,
+          "q1": 0,
+          "q2": 0
+        },
+        "carry_sequence": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "boundary_carries": {
+          "left": 0,
+          "right": 0
+        },
+        "column_checks": [
+          {
+            "k": 0,
+            "carry_in": 0,
+            "convolution_sum": 1,
+            "total": 1,
+            "N_bit": 1,
+            "carry_out": 0
+          },
+          {
+            "k": 1,
+            "carry_in": 0,
+            "convolution_sum": 0,
+            "total": 0,
+            "N_bit": 0,
+            "carry_out": 0
+          },
+          {
+            "k": 2,
+            "carry_in": 0,
+            "convolution_sum": 1,
+            "total": 1,
+            "N_bit": 1,
+            "carry_out": 0
+          }
+        ]
+      },
+      "completion_b": {
+        "p_bits": [
+          1,
+          1,
+          1
+        ],
+        "q_bits": [
+          1,
+          1,
+          0
+        ],
+        "local_bits": {
+          "p0": 1,
+          "p1": 1,
+          "p2": 1,
+          "q0": 1,
+          "q1": 1,
+          "q2": 0
+        },
+        "carry_sequence": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "boundary_carries": {
+          "left": 0,
+          "right": 1
+        },
+        "column_checks": [
+          {
+            "k": 0,
+            "carry_in": 0,
+            "convolution_sum": 1,
+            "total": 1,
+            "N_bit": 1,
+            "carry_out": 0
+          },
+          {
+            "k": 1,
+            "carry_in": 0,
+            "convolution_sum": 2,
+            "total": 2,
+            "N_bit": 0,
+            "carry_out": 1
+          },
+          {
+            "k": 2,
+            "carry_in": 1,
+            "convolution_sum": 2,
+            "total": 3,
+            "N_bit": 1,
+            "carry_out": 1
+          }
+        ]
+      },
+      "differing_factor_bits": [
+        {
+          "bit": "p1",
+          "completion_a": 0,
+          "completion_b": 1
+        },
+        {
+          "bit": "q1",
+          "completion_a": 0,
+          "completion_b": 1
+        }
+      ],
+      "family_formula": {
+        "completion_a": "p_i=1 for i in {0,2,4} within the window; q_0=1; all other local bits 0",
+        "completion_b": "p_i=1 for i in {0,1,2} within the window; q_i=1 for i in {0,1}; all other local bits 0",
+        "public_product_bits": "N_k is the kth low bit of 21"
+      }
+    },
+    {
+      "width": 4,
+      "window_start": 0,
+      "window_end": 3,
+      "product_bits": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "product_value_mod_2w": 5,
+      "product_columns": [
+        {
+          "k": 0,
+          "N_bit": 1,
+          "terms": [
+            "p0*q0"
+          ]
+        },
+        {
+          "k": 1,
+          "N_bit": 0,
+          "terms": [
+            "p0*q1",
+            "p1*q0"
+          ]
+        },
+        {
+          "k": 2,
+          "N_bit": 1,
+          "terms": [
+            "p0*q2",
+            "p1*q1",
+            "p2*q0"
+          ]
+        },
+        {
+          "k": 3,
+          "N_bit": 0,
+          "terms": [
+            "p0*q3",
+            "p1*q2",
+            "p2*q1",
+            "p3*q0"
+          ]
+        }
+      ],
+      "compatible_completion_count_certified": 2,
+      "completion_a": {
+        "p_bits": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "q_bits": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "local_bits": {
+          "p0": 1,
+          "p1": 0,
+          "p2": 1,
+          "p3": 0,
+          "q0": 1,
+          "q1": 0,
+          "q2": 0,
+          "q3": 0
+        },
+        "carry_sequence": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "boundary_carries": {
+          "left": 0,
+          "right": 0
+        },
+        "column_checks": [
+          {
+            "k": 0,
+            "carry_in": 0,
+            "convolution_sum": 1,
+            "total": 1,
+            "N_bit": 1,
+            "carry_out": 0
+          },
+          {
+            "k": 1,
+            "carry_in": 0,
+            "convolution_sum": 0,
+            "total": 0,
+            "N_bit": 0,
+            "carry_out": 0
+          },
+          {
+            "k": 2,
+            "carry_in": 0,
+            "convolution_sum": 1,
+            "total": 1,
+            "N_bit": 1,
+            "carry_out": 0
+          },
+          {
+            "k": 3,
+            "carry_in": 0,
+            "convolution_sum": 0,
+            "total": 0,
+            "N_bit": 0,
+            "carry_out": 0
+          }
+        ]
+      },
+      "completion_b": {
+        "p_bits": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "q_bits": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "local_bits": {
+          "p0": 1,
+          "p1": 1,
+          "p2": 1,
+          "p3": 0,
+          "q0": 1,
+          "q1": 1,
+          "q2": 0,
+          "q3": 0
+        },
+        "carry_sequence": [
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "boundary_carries": {
+          "left": 0,
+          "right": 1
+        },
+        "column_checks": [
+          {
+            "k": 0,
+            "carry_in": 0,
+            "convolution_sum": 1,
+            "total": 1,
+            "N_bit": 1,
+            "carry_out": 0
+          },
+          {
+            "k": 1,
+            "carry_in": 0,
+            "convolution_sum": 2,
+            "total": 2,
+            "N_bit": 0,
+            "carry_out": 1
+          },
+          {
+            "k": 2,
+            "carry_in": 1,
+            "convolution_sum": 2,
+            "total": 3,
+            "N_bit": 1,
+            "carry_out": 1
+          },
+          {
+            "k": 3,
+            "carry_in": 1,
+            "convolution_sum": 1,
+            "total": 2,
+            "N_bit": 0,
+            "carry_out": 1
+          }
+        ]
+      },
+      "differing_factor_bits": [
+        {
+          "bit": "p1",
+          "completion_a": 0,
+          "completion_b": 1
+        },
+        {
+          "bit": "q1",
+          "completion_a": 0,
+          "completion_b": 1
+        }
+      ],
+      "family_formula": {
+        "completion_a": "p_i=1 for i in {0,2,4} within the window; q_0=1; all other local bits 0",
+        "completion_b": "p_i=1 for i in {0,1,2} within the window; q_i=1 for i in {0,1}; all other local bits 0",
+        "public_product_bits": "N_k is the kth low bit of 21"
+      }
+    },
+    {
+      "width": 5,
+      "window_start": 0,
+      "window_end": 4,
+      "product_bits": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "product_value_mod_2w": 21,
+      "product_columns": [
+        {
+          "k": 0,
+          "N_bit": 1,
+          "terms": [
+            "p0*q0"
+          ]
+        },
+        {
+          "k": 1,
+          "N_bit": 0,
+          "terms": [
+            "p0*q1",
+            "p1*q0"
+          ]
+        },
+        {
+          "k": 2,
+          "N_bit": 1,
+          "terms": [
+            "p0*q2",
+            "p1*q1",
+            "p2*q0"
+          ]
+        },
+        {
+          "k": 3,
+          "N_bit": 0,
+          "terms": [
+            "p0*q3",
+            "p1*q2",
+            "p2*q1",
+            "p3*q0"
+          ]
+        },
+        {
+          "k": 4,
+          "N_bit": 1,
+          "terms": [
+            "p0*q4",
+            "p1*q3",
+            "p2*q2",
+            "p3*q1",
+            "p4*q0"
+          ]
+        }
+      ],
+      "compatible_completion_count_certified": 2,
+      "completion_a": {
+        "p_bits": [
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "q_bits": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "local_bits": {
+          "p0": 1,
+          "p1": 0,
+          "p2": 1,
+          "p3": 0,
+          "p4": 1,
+          "q0": 1,
+          "q1": 0,
+          "q2": 0,
+          "q3": 0,
+          "q4": 0
+        },
+        "carry_sequence": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "boundary_carries": {
+          "left": 0,
+          "right": 0
+        },
+        "column_checks": [
+          {
+            "k": 0,
+            "carry_in": 0,
+            "convolution_sum": 1,
+            "total": 1,
+            "N_bit": 1,
+            "carry_out": 0
+          },
+          {
+            "k": 1,
+            "carry_in": 0,
+            "convolution_sum": 0,
+            "total": 0,
+            "N_bit": 0,
+            "carry_out": 0
+          },
+          {
+            "k": 2,
+            "carry_in": 0,
+            "convolution_sum": 1,
+            "total": 1,
+            "N_bit": 1,
+            "carry_out": 0
+          },
+          {
+            "k": 3,
+            "carry_in": 0,
+            "convolution_sum": 0,
+            "total": 0,
+            "N_bit": 0,
+            "carry_out": 0
+          },
+          {
+            "k": 4,
+            "carry_in": 0,
+            "convolution_sum": 1,
+            "total": 1,
+            "N_bit": 1,
+            "carry_out": 0
+          }
+        ]
+      },
+      "completion_b": {
+        "p_bits": [
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "q_bits": [
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "local_bits": {
+          "p0": 1,
+          "p1": 1,
+          "p2": 1,
+          "p3": 0,
+          "p4": 0,
+          "q0": 1,
+          "q1": 1,
+          "q2": 0,
+          "q3": 0,
+          "q4": 0
+        },
+        "carry_sequence": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "boundary_carries": {
+          "left": 0,
+          "right": 0
+        },
+        "column_checks": [
+          {
+            "k": 0,
+            "carry_in": 0,
+            "convolution_sum": 1,
+            "total": 1,
+            "N_bit": 1,
+            "carry_out": 0
+          },
+          {
+            "k": 1,
+            "carry_in": 0,
+            "convolution_sum": 2,
+            "total": 2,
+            "N_bit": 0,
+            "carry_out": 1
+          },
+          {
+            "k": 2,
+            "carry_in": 1,
+            "convolution_sum": 2,
+            "total": 3,
+            "N_bit": 1,
+            "carry_out": 1
+          },
+          {
+            "k": 3,
+            "carry_in": 1,
+            "convolution_sum": 1,
+            "total": 2,
+            "N_bit": 0,
+            "carry_out": 1
+          },
+          {
+            "k": 4,
+            "carry_in": 1,
+            "convolution_sum": 0,
+            "total": 1,
+            "N_bit": 1,
+            "carry_out": 0
+          }
+        ]
+      },
+      "differing_factor_bits": [
+        {
+          "bit": "p1",
+          "completion_a": 0,
+          "completion_b": 1
+        },
+        {
+          "bit": "p4",
+          "completion_a": 1,
+          "completion_b": 0
+        },
+        {
+          "bit": "q1",
+          "completion_a": 0,
+          "completion_b": 1
+        }
+      ],
+      "family_formula": {
+        "completion_a": "p_i=1 for i in {0,2,4} within the window; q_0=1; all other local bits 0",
+        "completion_b": "p_i=1 for i in {0,1,2} within the window; q_i=1 for i in {0,1}; all other local bits 0",
+        "public_product_bits": "N_k is the kth low bit of 21"
+      }
+    },
+    {
+      "width": 6,
+      "window_start": 0,
+      "window_end": 5,
+      "product_bits": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "product_value_mod_2w": 21,
+      "product_columns": [
+        {
+          "k": 0,
+          "N_bit": 1,
+          "terms": [
+            "p0*q0"
+          ]
+        },
+        {
+          "k": 1,
+          "N_bit": 0,
+          "terms": [
+            "p0*q1",
+            "p1*q0"
+          ]
+        },
+        {
+          "k": 2,
+          "N_bit": 1,
+          "terms": [
+            "p0*q2",
+            "p1*q1",
+            "p2*q0"
+          ]
+        },
+        {
+          "k": 3,
+          "N_bit": 0,
+          "terms": [
+            "p0*q3",
+            "p1*q2",
+            "p2*q1",
+            "p3*q0"
+          ]
+        },
+        {
+          "k": 4,
+          "N_bit": 1,
+          "terms": [
+            "p0*q4",
+            "p1*q3",
+            "p2*q2",
+            "p3*q1",
+            "p4*q0"
+          ]
+        },
+        {
+          "k": 5,
+          "N_bit": 0,
+          "terms": [
+            "p0*q5",
+            "p1*q4",
+            "p2*q3",
+            "p3*q2",
+            "p4*q1",
+            "p5*q0"
+          ]
+        }
+      ],
+      "compatible_completion_count_certified": 2,
+      "completion_a": {
+        "p_bits": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "q_bits": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "local_bits": {
+          "p0": 1,
+          "p1": 0,
+          "p2": 1,
+          "p3": 0,
+          "p4": 1,
+          "p5": 0,
+          "q0": 1,
+          "q1": 0,
+          "q2": 0,
+          "q3": 0,
+          "q4": 0,
+          "q5": 0
+        },
+        "carry_sequence": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "boundary_carries": {
+          "left": 0,
+          "right": 0
+        },
+        "column_checks": [
+          {
+            "k": 0,
+            "carry_in": 0,
+            "convolution_sum": 1,
+            "total": 1,
+            "N_bit": 1,
+            "carry_out": 0
+          },
+          {
+            "k": 1,
+            "carry_in": 0,
+            "convolution_sum": 0,
+            "total": 0,
+            "N_bit": 0,
+            "carry_out": 0
+          },
+          {
+            "k": 2,
+            "carry_in": 0,
+            "convolution_sum": 1,
+            "total": 1,
+            "N_bit": 1,
+            "carry_out": 0
+          },
+          {
+            "k": 3,
+            "carry_in": 0,
+            "convolution_sum": 0,
+            "total": 0,
+            "N_bit": 0,
+            "carry_out": 0
+          },
+          {
+            "k": 4,
+            "carry_in": 0,
+            "convolution_sum": 1,
+            "total": 1,
+            "N_bit": 1,
+            "carry_out": 0
+          },
+          {
+            "k": 5,
+            "carry_in": 0,
+            "convolution_sum": 0,
+            "total": 0,
+            "N_bit": 0,
+            "carry_out": 0
+          }
+        ]
+      },
+      "completion_b": {
+        "p_bits": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "q_bits": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "local_bits": {
+          "p0": 1,
+          "p1": 1,
+          "p2": 1,
+          "p3": 0,
+          "p4": 0,
+          "p5": 0,
+          "q0": 1,
+          "q1": 1,
+          "q2": 0,
+          "q3": 0,
+          "q4": 0,
+          "q5": 0
+        },
+        "carry_sequence": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "boundary_carries": {
+          "left": 0,
+          "right": 0
+        },
+        "column_checks": [
+          {
+            "k": 0,
+            "carry_in": 0,
+            "convolution_sum": 1,
+            "total": 1,
+            "N_bit": 1,
+            "carry_out": 0
+          },
+          {
+            "k": 1,
+            "carry_in": 0,
+            "convolution_sum": 2,
+            "total": 2,
+            "N_bit": 0,
+            "carry_out": 1
+          },
+          {
+            "k": 2,
+            "carry_in": 1,
+            "convolution_sum": 2,
+            "total": 3,
+            "N_bit": 1,
+            "carry_out": 1
+          },
+          {
+            "k": 3,
+            "carry_in": 1,
+            "convolution_sum": 1,
+            "total": 2,
+            "N_bit": 0,
+            "carry_out": 1
+          },
+          {
+            "k": 4,
+            "carry_in": 1,
+            "convolution_sum": 0,
+            "total": 1,
+            "N_bit": 1,
+            "carry_out": 0
+          },
+          {
+            "k": 5,
+            "carry_in": 0,
+            "convolution_sum": 0,
+            "total": 0,
+            "N_bit": 0,
+            "carry_out": 0
+          }
+        ]
+      },
+      "differing_factor_bits": [
+        {
+          "bit": "p1",
+          "completion_a": 0,
+          "completion_b": 1
+        },
+        {
+          "bit": "p4",
+          "completion_a": 1,
+          "completion_b": 0
+        },
+        {
+          "bit": "q1",
+          "completion_a": 0,
+          "completion_b": 1
+        }
+      ],
+      "family_formula": {
+        "completion_a": "p_i=1 for i in {0,2,4} within the window; q_0=1; all other local bits 0",
+        "completion_b": "p_i=1 for i in {0,1,2} within the window; q_i=1 for i in {0,1}; all other local bits 0",
+        "public_product_bits": "N_k is the kth low bit of 21"
+      }
+    },
+    {
+      "width": 7,
+      "window_start": 0,
+      "window_end": 6,
+      "product_bits": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "product_value_mod_2w": 21,
+      "product_columns": [
+        {
+          "k": 0,
+          "N_bit": 1,
+          "terms": [
+            "p0*q0"
+          ]
+        },
+        {
+          "k": 1,
+          "N_bit": 0,
+          "terms": [
+            "p0*q1",
+            "p1*q0"
+          ]
+        },
+        {
+          "k": 2,
+          "N_bit": 1,
+          "terms": [
+            "p0*q2",
+            "p1*q1",
+            "p2*q0"
+          ]
+        },
+        {
+          "k": 3,
+          "N_bit": 0,
+          "terms": [
+            "p0*q3",
+            "p1*q2",
+            "p2*q1",
+            "p3*q0"
+          ]
+        },
+        {
+          "k": 4,
+          "N_bit": 1,
+          "terms": [
+            "p0*q4",
+            "p1*q3",
+            "p2*q2",
+            "p3*q1",
+            "p4*q0"
+          ]
+        },
+        {
+          "k": 5,
+          "N_bit": 0,
+          "terms": [
+            "p0*q5",
+            "p1*q4",
+            "p2*q3",
+            "p3*q2",
+            "p4*q1",
+            "p5*q0"
+          ]
+        },
+        {
+          "k": 6,
+          "N_bit": 0,
+          "terms": [
+            "p0*q6",
+            "p1*q5",
+            "p2*q4",
+            "p3*q3",
+            "p4*q2",
+            "p5*q1",
+            "p6*q0"
+          ]
+        }
+      ],
+      "compatible_completion_count_certified": 2,
+      "completion_a": {
+        "p_bits": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "q_bits": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "local_bits": {
+          "p0": 1,
+          "p1": 0,
+          "p2": 1,
+          "p3": 0,
+          "p4": 1,
+          "p5": 0,
+          "p6": 0,
+          "q0": 1,
+          "q1": 0,
+          "q2": 0,
+          "q3": 0,
+          "q4": 0,
+          "q5": 0,
+          "q6": 0
+        },
+        "carry_sequence": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "boundary_carries": {
+          "left": 0,
+          "right": 0
+        },
+        "column_checks": [
+          {
+            "k": 0,
+            "carry_in": 0,
+            "convolution_sum": 1,
+            "total": 1,
+            "N_bit": 1,
+            "carry_out": 0
+          },
+          {
+            "k": 1,
+            "carry_in": 0,
+            "convolution_sum": 0,
+            "total": 0,
+            "N_bit": 0,
+            "carry_out": 0
+          },
+          {
+            "k": 2,
+            "carry_in": 0,
+            "convolution_sum": 1,
+            "total": 1,
+            "N_bit": 1,
+            "carry_out": 0
+          },
+          {
+            "k": 3,
+            "carry_in": 0,
+            "convolution_sum": 0,
+            "total": 0,
+            "N_bit": 0,
+            "carry_out": 0
+          },
+          {
+            "k": 4,
+            "carry_in": 0,
+            "convolution_sum": 1,
+            "total": 1,
+            "N_bit": 1,
+            "carry_out": 0
+          },
+          {
+            "k": 5,
+            "carry_in": 0,
+            "convolution_sum": 0,
+            "total": 0,
+            "N_bit": 0,
+            "carry_out": 0
+          },
+          {
+            "k": 6,
+            "carry_in": 0,
+            "convolution_sum": 0,
+            "total": 0,
+            "N_bit": 0,
+            "carry_out": 0
+          }
+        ]
+      },
+      "completion_b": {
+        "p_bits": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "q_bits": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "local_bits": {
+          "p0": 1,
+          "p1": 1,
+          "p2": 1,
+          "p3": 0,
+          "p4": 0,
+          "p5": 0,
+          "p6": 0,
+          "q0": 1,
+          "q1": 1,
+          "q2": 0,
+          "q3": 0,
+          "q4": 0,
+          "q5": 0,
+          "q6": 0
+        },
+        "carry_sequence": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "boundary_carries": {
+          "left": 0,
+          "right": 0
+        },
+        "column_checks": [
+          {
+            "k": 0,
+            "carry_in": 0,
+            "convolution_sum": 1,
+            "total": 1,
+            "N_bit": 1,
+            "carry_out": 0
+          },
+          {
+            "k": 1,
+            "carry_in": 0,
+            "convolution_sum": 2,
+            "total": 2,
+            "N_bit": 0,
+            "carry_out": 1
+          },
+          {
+            "k": 2,
+            "carry_in": 1,
+            "convolution_sum": 2,
+            "total": 3,
+            "N_bit": 1,
+            "carry_out": 1
+          },
+          {
+            "k": 3,
+            "carry_in": 1,
+            "convolution_sum": 1,
+            "total": 2,
+            "N_bit": 0,
+            "carry_out": 1
+          },
+          {
+            "k": 4,
+            "carry_in": 1,
+            "convolution_sum": 0,
+            "total": 1,
+            "N_bit": 1,
+            "carry_out": 0
+          },
+          {
+            "k": 5,
+            "carry_in": 0,
+            "convolution_sum": 0,
+            "total": 0,
+            "N_bit": 0,
+            "carry_out": 0
+          },
+          {
+            "k": 6,
+            "carry_in": 0,
+            "convolution_sum": 0,
+            "total": 0,
+            "N_bit": 0,
+            "carry_out": 0
+          }
+        ]
+      },
+      "differing_factor_bits": [
+        {
+          "bit": "p1",
+          "completion_a": 0,
+          "completion_b": 1
+        },
+        {
+          "bit": "p4",
+          "completion_a": 1,
+          "completion_b": 0
+        },
+        {
+          "bit": "q1",
+          "completion_a": 0,
+          "completion_b": 1
+        }
+      ],
+      "family_formula": {
+        "completion_a": "p_i=1 for i in {0,2,4} within the window; q_0=1; all other local bits 0",
+        "completion_b": "p_i=1 for i in {0,1,2} within the window; q_i=1 for i in {0,1}; all other local bits 0",
+        "public_product_bits": "N_k is the kth low bit of 21"
+      }
+    },
+    {
+      "width": 8,
+      "window_start": 0,
+      "window_end": 7,
+      "product_bits": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "product_value_mod_2w": 21,
+      "product_columns": [
+        {
+          "k": 0,
+          "N_bit": 1,
+          "terms": [
+            "p0*q0"
+          ]
+        },
+        {
+          "k": 1,
+          "N_bit": 0,
+          "terms": [
+            "p0*q1",
+            "p1*q0"
+          ]
+        },
+        {
+          "k": 2,
+          "N_bit": 1,
+          "terms": [
+            "p0*q2",
+            "p1*q1",
+            "p2*q0"
+          ]
+        },
+        {
+          "k": 3,
+          "N_bit": 0,
+          "terms": [
+            "p0*q3",
+            "p1*q2",
+            "p2*q1",
+            "p3*q0"
+          ]
+        },
+        {
+          "k": 4,
+          "N_bit": 1,
+          "terms": [
+            "p0*q4",
+            "p1*q3",
+            "p2*q2",
+            "p3*q1",
+            "p4*q0"
+          ]
+        },
+        {
+          "k": 5,
+          "N_bit": 0,
+          "terms": [
+            "p0*q5",
+            "p1*q4",
+            "p2*q3",
+            "p3*q2",
+            "p4*q1",
+            "p5*q0"
+          ]
+        },
+        {
+          "k": 6,
+          "N_bit": 0,
+          "terms": [
+            "p0*q6",
+            "p1*q5",
+            "p2*q4",
+            "p3*q3",
+            "p4*q2",
+            "p5*q1",
+            "p6*q0"
+          ]
+        },
+        {
+          "k": 7,
+          "N_bit": 0,
+          "terms": [
+            "p0*q7",
+            "p1*q6",
+            "p2*q5",
+            "p3*q4",
+            "p4*q3",
+            "p5*q2",
+            "p6*q1",
+            "p7*q0"
+          ]
+        }
+      ],
+      "compatible_completion_count_certified": 2,
+      "completion_a": {
+        "p_bits": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "q_bits": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "local_bits": {
+          "p0": 1,
+          "p1": 0,
+          "p2": 1,
+          "p3": 0,
+          "p4": 1,
+          "p5": 0,
+          "p6": 0,
+          "p7": 0,
+          "q0": 1,
+          "q1": 0,
+          "q2": 0,
+          "q3": 0,
+          "q4": 0,
+          "q5": 0,
+          "q6": 0,
+          "q7": 0
+        },
+        "carry_sequence": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "boundary_carries": {
+          "left": 0,
+          "right": 0
+        },
+        "column_checks": [
+          {
+            "k": 0,
+            "carry_in": 0,
+            "convolution_sum": 1,
+            "total": 1,
+            "N_bit": 1,
+            "carry_out": 0
+          },
+          {
+            "k": 1,
+            "carry_in": 0,
+            "convolution_sum": 0,
+            "total": 0,
+            "N_bit": 0,
+            "carry_out": 0
+          },
+          {
+            "k": 2,
+            "carry_in": 0,
+            "convolution_sum": 1,
+            "total": 1,
+            "N_bit": 1,
+            "carry_out": 0
+          },
+          {
+            "k": 3,
+            "carry_in": 0,
+            "convolution_sum": 0,
+            "total": 0,
+            "N_bit": 0,
+            "carry_out": 0
+          },
+          {
+            "k": 4,
+            "carry_in": 0,
+            "convolution_sum": 1,
+            "total": 1,
+            "N_bit": 1,
+            "carry_out": 0
+          },
+          {
+            "k": 5,
+            "carry_in": 0,
+            "convolution_sum": 0,
+            "total": 0,
+            "N_bit": 0,
+            "carry_out": 0
+          },
+          {
+            "k": 6,
+            "carry_in": 0,
+            "convolution_sum": 0,
+            "total": 0,
+            "N_bit": 0,
+            "carry_out": 0
+          },
+          {
+            "k": 7,
+            "carry_in": 0,
+            "convolution_sum": 0,
+            "total": 0,
+            "N_bit": 0,
+            "carry_out": 0
+          }
+        ]
+      },
+      "completion_b": {
+        "p_bits": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "q_bits": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "local_bits": {
+          "p0": 1,
+          "p1": 1,
+          "p2": 1,
+          "p3": 0,
+          "p4": 0,
+          "p5": 0,
+          "p6": 0,
+          "p7": 0,
+          "q0": 1,
+          "q1": 1,
+          "q2": 0,
+          "q3": 0,
+          "q4": 0,
+          "q5": 0,
+          "q6": 0,
+          "q7": 0
+        },
+        "carry_sequence": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "boundary_carries": {
+          "left": 0,
+          "right": 0
+        },
+        "column_checks": [
+          {
+            "k": 0,
+            "carry_in": 0,
+            "convolution_sum": 1,
+            "total": 1,
+            "N_bit": 1,
+            "carry_out": 0
+          },
+          {
+            "k": 1,
+            "carry_in": 0,
+            "convolution_sum": 2,
+            "total": 2,
+            "N_bit": 0,
+            "carry_out": 1
+          },
+          {
+            "k": 2,
+            "carry_in": 1,
+            "convolution_sum": 2,
+            "total": 3,
+            "N_bit": 1,
+            "carry_out": 1
+          },
+          {
+            "k": 3,
+            "carry_in": 1,
+            "convolution_sum": 1,
+            "total": 2,
+            "N_bit": 0,
+            "carry_out": 1
+          },
+          {
+            "k": 4,
+            "carry_in": 1,
+            "convolution_sum": 0,
+            "total": 1,
+            "N_bit": 1,
+            "carry_out": 0
+          },
+          {
+            "k": 5,
+            "carry_in": 0,
+            "convolution_sum": 0,
+            "total": 0,
+            "N_bit": 0,
+            "carry_out": 0
+          },
+          {
+            "k": 6,
+            "carry_in": 0,
+            "convolution_sum": 0,
+            "total": 0,
+            "N_bit": 0,
+            "carry_out": 0
+          },
+          {
+            "k": 7,
+            "carry_in": 0,
+            "convolution_sum": 0,
+            "total": 0,
+            "N_bit": 0,
+            "carry_out": 0
+          }
+        ]
+      },
+      "differing_factor_bits": [
+        {
+          "bit": "p1",
+          "completion_a": 0,
+          "completion_b": 1
+        },
+        {
+          "bit": "p4",
+          "completion_a": 1,
+          "completion_b": 0
+        },
+        {
+          "bit": "q1",
+          "completion_a": 0,
+          "completion_b": 1
+        }
+      ],
+      "family_formula": {
+        "completion_a": "p_i=1 for i in {0,2,4} within the window; q_0=1; all other local bits 0",
+        "completion_b": "p_i=1 for i in {0,1,2} within the window; q_i=1 for i in {0,1}; all other local bits 0",
+        "public_product_bits": "N_k is the kth low bit of 21"
+      }
+    },
+    {
+      "width": 9,
+      "window_start": 0,
+      "window_end": 8,
+      "product_bits": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "product_value_mod_2w": 21,
+      "product_columns": [
+        {
+          "k": 0,
+          "N_bit": 1,
+          "terms": [
+            "p0*q0"
+          ]
+        },
+        {
+          "k": 1,
+          "N_bit": 0,
+          "terms": [
+            "p0*q1",
+            "p1*q0"
+          ]
+        },
+        {
+          "k": 2,
+          "N_bit": 1,
+          "terms": [
+            "p0*q2",
+            "p1*q1",
+            "p2*q0"
+          ]
+        },
+        {
+          "k": 3,
+          "N_bit": 0,
+          "terms": [
+            "p0*q3",
+            "p1*q2",
+            "p2*q1",
+            "p3*q0"
+          ]
+        },
+        {
+          "k": 4,
+          "N_bit": 1,
+          "terms": [
+            "p0*q4",
+            "p1*q3",
+            "p2*q2",
+            "p3*q1",
+            "p4*q0"
+          ]
+        },
+        {
+          "k": 5,
+          "N_bit": 0,
+          "terms": [
+            "p0*q5",
+            "p1*q4",
+            "p2*q3",
+            "p3*q2",
+            "p4*q1",
+            "p5*q0"
+          ]
+        },
+        {
+          "k": 6,
+          "N_bit": 0,
+          "terms": [
+            "p0*q6",
+            "p1*q5",
+            "p2*q4",
+            "p3*q3",
+            "p4*q2",
+            "p5*q1",
+            "p6*q0"
+          ]
+        },
+        {
+          "k": 7,
+          "N_bit": 0,
+          "terms": [
+            "p0*q7",
+            "p1*q6",
+            "p2*q5",
+            "p3*q4",
+            "p4*q3",
+            "p5*q2",
+            "p6*q1",
+            "p7*q0"
+          ]
+        },
+        {
+          "k": 8,
+          "N_bit": 0,
+          "terms": [
+            "p0*q8",
+            "p1*q7",
+            "p2*q6",
+            "p3*q5",
+            "p4*q4",
+            "p5*q3",
+            "p6*q2",
+            "p7*q1",
+            "p8*q0"
+          ]
+        }
+      ],
+      "compatible_completion_count_certified": 2,
+      "completion_a": {
+        "p_bits": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "q_bits": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "local_bits": {
+          "p0": 1,
+          "p1": 0,
+          "p2": 1,
+          "p3": 0,
+          "p4": 1,
+          "p5": 0,
+          "p6": 0,
+          "p7": 0,
+          "p8": 0,
+          "q0": 1,
+          "q1": 0,
+          "q2": 0,
+          "q3": 0,
+          "q4": 0,
+          "q5": 0,
+          "q6": 0,
+          "q7": 0,
+          "q8": 0
+        },
+        "carry_sequence": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "boundary_carries": {
+          "left": 0,
+          "right": 0
+        },
+        "column_checks": [
+          {
+            "k": 0,
+            "carry_in": 0,
+            "convolution_sum": 1,
+            "total": 1,
+            "N_bit": 1,
+            "carry_out": 0
+          },
+          {
+            "k": 1,
+            "carry_in": 0,
+            "convolution_sum": 0,
+            "total": 0,
+            "N_bit": 0,
+            "carry_out": 0
+          },
+          {
+            "k": 2,
+            "carry_in": 0,
+            "convolution_sum": 1,
+            "total": 1,
+            "N_bit": 1,
+            "carry_out": 0
+          },
+          {
+            "k": 3,
+            "carry_in": 0,
+            "convolution_sum": 0,
+            "total": 0,
+            "N_bit": 0,
+            "carry_out": 0
+          },
+          {
+            "k": 4,
+            "carry_in": 0,
+            "convolution_sum": 1,
+            "total": 1,
+            "N_bit": 1,
+            "carry_out": 0
+          },
+          {
+            "k": 5,
+            "carry_in": 0,
+            "convolution_sum": 0,
+            "total": 0,
+            "N_bit": 0,
+            "carry_out": 0
+          },
+          {
+            "k": 6,
+            "carry_in": 0,
+            "convolution_sum": 0,
+            "total": 0,
+            "N_bit": 0,
+            "carry_out": 0
+          },
+          {
+            "k": 7,
+            "carry_in": 0,
+            "convolution_sum": 0,
+            "total": 0,
+            "N_bit": 0,
+            "carry_out": 0
+          },
+          {
+            "k": 8,
+            "carry_in": 0,
+            "convolution_sum": 0,
+            "total": 0,
+            "N_bit": 0,
+            "carry_out": 0
+          }
+        ]
+      },
+      "completion_b": {
+        "p_bits": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "q_bits": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "local_bits": {
+          "p0": 1,
+          "p1": 1,
+          "p2": 1,
+          "p3": 0,
+          "p4": 0,
+          "p5": 0,
+          "p6": 0,
+          "p7": 0,
+          "p8": 0,
+          "q0": 1,
+          "q1": 1,
+          "q2": 0,
+          "q3": 0,
+          "q4": 0,
+          "q5": 0,
+          "q6": 0,
+          "q7": 0,
+          "q8": 0
+        },
+        "carry_sequence": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "boundary_carries": {
+          "left": 0,
+          "right": 0
+        },
+        "column_checks": [
+          {
+            "k": 0,
+            "carry_in": 0,
+            "convolution_sum": 1,
+            "total": 1,
+            "N_bit": 1,
+            "carry_out": 0
+          },
+          {
+            "k": 1,
+            "carry_in": 0,
+            "convolution_sum": 2,
+            "total": 2,
+            "N_bit": 0,
+            "carry_out": 1
+          },
+          {
+            "k": 2,
+            "carry_in": 1,
+            "convolution_sum": 2,
+            "total": 3,
+            "N_bit": 1,
+            "carry_out": 1
+          },
+          {
+            "k": 3,
+            "carry_in": 1,
+            "convolution_sum": 1,
+            "total": 2,
+            "N_bit": 0,
+            "carry_out": 1
+          },
+          {
+            "k": 4,
+            "carry_in": 1,
+            "convolution_sum": 0,
+            "total": 1,
+            "N_bit": 1,
+            "carry_out": 0
+          },
+          {
+            "k": 5,
+            "carry_in": 0,
+            "convolution_sum": 0,
+            "total": 0,
+            "N_bit": 0,
+            "carry_out": 0
+          },
+          {
+            "k": 6,
+            "carry_in": 0,
+            "convolution_sum": 0,
+            "total": 0,
+            "N_bit": 0,
+            "carry_out": 0
+          },
+          {
+            "k": 7,
+            "carry_in": 0,
+            "convolution_sum": 0,
+            "total": 0,
+            "N_bit": 0,
+            "carry_out": 0
+          },
+          {
+            "k": 8,
+            "carry_in": 0,
+            "convolution_sum": 0,
+            "total": 0,
+            "N_bit": 0,
+            "carry_out": 0
+          }
+        ]
+      },
+      "differing_factor_bits": [
+        {
+          "bit": "p1",
+          "completion_a": 0,
+          "completion_b": 1
+        },
+        {
+          "bit": "p4",
+          "completion_a": 1,
+          "completion_b": 0
+        },
+        {
+          "bit": "q1",
+          "completion_a": 0,
+          "completion_b": 1
+        }
+      ],
+      "family_formula": {
+        "completion_a": "p_i=1 for i in {0,2,4} within the window; q_0=1; all other local bits 0",
+        "completion_b": "p_i=1 for i in {0,1,2} within the window; q_i=1 for i in {0,1}; all other local bits 0",
+        "public_product_bits": "N_k is the kth low bit of 21"
+      }
+    },
+    {
+      "width": 10,
+      "window_start": 0,
+      "window_end": 9,
+      "product_bits": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "product_value_mod_2w": 21,
+      "product_columns": [
+        {
+          "k": 0,
+          "N_bit": 1,
+          "terms": [
+            "p0*q0"
+          ]
+        },
+        {
+          "k": 1,
+          "N_bit": 0,
+          "terms": [
+            "p0*q1",
+            "p1*q0"
+          ]
+        },
+        {
+          "k": 2,
+          "N_bit": 1,
+          "terms": [
+            "p0*q2",
+            "p1*q1",
+            "p2*q0"
+          ]
+        },
+        {
+          "k": 3,
+          "N_bit": 0,
+          "terms": [
+            "p0*q3",
+            "p1*q2",
+            "p2*q1",
+            "p3*q0"
+          ]
+        },
+        {
+          "k": 4,
+          "N_bit": 1,
+          "terms": [
+            "p0*q4",
+            "p1*q3",
+            "p2*q2",
+            "p3*q1",
+            "p4*q0"
+          ]
+        },
+        {
+          "k": 5,
+          "N_bit": 0,
+          "terms": [
+            "p0*q5",
+            "p1*q4",
+            "p2*q3",
+            "p3*q2",
+            "p4*q1",
+            "p5*q0"
+          ]
+        },
+        {
+          "k": 6,
+          "N_bit": 0,
+          "terms": [
+            "p0*q6",
+            "p1*q5",
+            "p2*q4",
+            "p3*q3",
+            "p4*q2",
+            "p5*q1",
+            "p6*q0"
+          ]
+        },
+        {
+          "k": 7,
+          "N_bit": 0,
+          "terms": [
+            "p0*q7",
+            "p1*q6",
+            "p2*q5",
+            "p3*q4",
+            "p4*q3",
+            "p5*q2",
+            "p6*q1",
+            "p7*q0"
+          ]
+        },
+        {
+          "k": 8,
+          "N_bit": 0,
+          "terms": [
+            "p0*q8",
+            "p1*q7",
+            "p2*q6",
+            "p3*q5",
+            "p4*q4",
+            "p5*q3",
+            "p6*q2",
+            "p7*q1",
+            "p8*q0"
+          ]
+        },
+        {
+          "k": 9,
+          "N_bit": 0,
+          "terms": [
+            "p0*q9",
+            "p1*q8",
+            "p2*q7",
+            "p3*q6",
+            "p4*q5",
+            "p5*q4",
+            "p6*q3",
+            "p7*q2",
+            "p8*q1",
+            "p9*q0"
+          ]
+        }
+      ],
+      "compatible_completion_count_certified": 2,
+      "completion_a": {
+        "p_bits": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "q_bits": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "local_bits": {
+          "p0": 1,
+          "p1": 0,
+          "p2": 1,
+          "p3": 0,
+          "p4": 1,
+          "p5": 0,
+          "p6": 0,
+          "p7": 0,
+          "p8": 0,
+          "p9": 0,
+          "q0": 1,
+          "q1": 0,
+          "q2": 0,
+          "q3": 0,
+          "q4": 0,
+          "q5": 0,
+          "q6": 0,
+          "q7": 0,
+          "q8": 0,
+          "q9": 0
+        },
+        "carry_sequence": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "boundary_carries": {
+          "left": 0,
+          "right": 0
+        },
+        "column_checks": [
+          {
+            "k": 0,
+            "carry_in": 0,
+            "convolution_sum": 1,
+            "total": 1,
+            "N_bit": 1,
+            "carry_out": 0
+          },
+          {
+            "k": 1,
+            "carry_in": 0,
+            "convolution_sum": 0,
+            "total": 0,
+            "N_bit": 0,
+            "carry_out": 0
+          },
+          {
+            "k": 2,
+            "carry_in": 0,
+            "convolution_sum": 1,
+            "total": 1,
+            "N_bit": 1,
+            "carry_out": 0
+          },
+          {
+            "k": 3,
+            "carry_in": 0,
+            "convolution_sum": 0,
+            "total": 0,
+            "N_bit": 0,
+            "carry_out": 0
+          },
+          {
+            "k": 4,
+            "carry_in": 0,
+            "convolution_sum": 1,
+            "total": 1,
+            "N_bit": 1,
+            "carry_out": 0
+          },
+          {
+            "k": 5,
+            "carry_in": 0,
+            "convolution_sum": 0,
+            "total": 0,
+            "N_bit": 0,
+            "carry_out": 0
+          },
+          {
+            "k": 6,
+            "carry_in": 0,
+            "convolution_sum": 0,
+            "total": 0,
+            "N_bit": 0,
+            "carry_out": 0
+          },
+          {
+            "k": 7,
+            "carry_in": 0,
+            "convolution_sum": 0,
+            "total": 0,
+            "N_bit": 0,
+            "carry_out": 0
+          },
+          {
+            "k": 8,
+            "carry_in": 0,
+            "convolution_sum": 0,
+            "total": 0,
+            "N_bit": 0,
+            "carry_out": 0
+          },
+          {
+            "k": 9,
+            "carry_in": 0,
+            "convolution_sum": 0,
+            "total": 0,
+            "N_bit": 0,
+            "carry_out": 0
+          }
+        ]
+      },
+      "completion_b": {
+        "p_bits": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "q_bits": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "local_bits": {
+          "p0": 1,
+          "p1": 1,
+          "p2": 1,
+          "p3": 0,
+          "p4": 0,
+          "p5": 0,
+          "p6": 0,
+          "p7": 0,
+          "p8": 0,
+          "p9": 0,
+          "q0": 1,
+          "q1": 1,
+          "q2": 0,
+          "q3": 0,
+          "q4": 0,
+          "q5": 0,
+          "q6": 0,
+          "q7": 0,
+          "q8": 0,
+          "q9": 0
+        },
+        "carry_sequence": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "boundary_carries": {
+          "left": 0,
+          "right": 0
+        },
+        "column_checks": [
+          {
+            "k": 0,
+            "carry_in": 0,
+            "convolution_sum": 1,
+            "total": 1,
+            "N_bit": 1,
+            "carry_out": 0
+          },
+          {
+            "k": 1,
+            "carry_in": 0,
+            "convolution_sum": 2,
+            "total": 2,
+            "N_bit": 0,
+            "carry_out": 1
+          },
+          {
+            "k": 2,
+            "carry_in": 1,
+            "convolution_sum": 2,
+            "total": 3,
+            "N_bit": 1,
+            "carry_out": 1
+          },
+          {
+            "k": 3,
+            "carry_in": 1,
+            "convolution_sum": 1,
+            "total": 2,
+            "N_bit": 0,
+            "carry_out": 1
+          },
+          {
+            "k": 4,
+            "carry_in": 1,
+            "convolution_sum": 0,
+            "total": 1,
+            "N_bit": 1,
+            "carry_out": 0
+          },
+          {
+            "k": 5,
+            "carry_in": 0,
+            "convolution_sum": 0,
+            "total": 0,
+            "N_bit": 0,
+            "carry_out": 0
+          },
+          {
+            "k": 6,
+            "carry_in": 0,
+            "convolution_sum": 0,
+            "total": 0,
+            "N_bit": 0,
+            "carry_out": 0
+          },
+          {
+            "k": 7,
+            "carry_in": 0,
+            "convolution_sum": 0,
+            "total": 0,
+            "N_bit": 0,
+            "carry_out": 0
+          },
+          {
+            "k": 8,
+            "carry_in": 0,
+            "convolution_sum": 0,
+            "total": 0,
+            "N_bit": 0,
+            "carry_out": 0
+          },
+          {
+            "k": 9,
+            "carry_in": 0,
+            "convolution_sum": 0,
+            "total": 0,
+            "N_bit": 0,
+            "carry_out": 0
+          }
+        ]
+      },
+      "differing_factor_bits": [
+        {
+          "bit": "p1",
+          "completion_a": 0,
+          "completion_b": 1
+        },
+        {
+          "bit": "p4",
+          "completion_a": 1,
+          "completion_b": 0
+        },
+        {
+          "bit": "q1",
+          "completion_a": 0,
+          "completion_b": 1
+        }
+      ],
+      "family_formula": {
+        "completion_a": "p_i=1 for i in {0,2,4} within the window; q_0=1; all other local bits 0",
+        "completion_b": "p_i=1 for i in {0,1,2} within the window; q_i=1 for i in {0,1}; all other local bits 0",
+        "public_product_bits": "N_k is the kth low bit of 21"
+      }
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+claims:
+  - id: P187-W01-row-level-endpoint-audit
+    status: supported
+    evidence_kind: empirical_replay
+    statement: >-
+      Over the named local P111, P174, and P179 predecessor artifacts, P187-W01
+      normalizes 405 stable P111 variant rows, 33 retained P174 rows, and 2,534
+      retained P179 rows or aggregate-only units under a closed endpoint-evidence
+      vocabulary. The replay promotes only retained exact first-success, exact
+      square-witness, or retained factor-payload rows as endpoints; public-window-only,
+      rounding-policy-only, balance-only, source-only, residue-density-only,
+      unsupported, and unjoined aggregate rows remain non-endpoint or fail-closed.
+    supported_by:
+      - problem_187_fermat_rounding_policy_row_level_endpoint_audit/workstreams/P187-W01-row-level-endpoint-audit/p187_w01_row_level_endpoint_audit_report.json
+      - problem_187_fermat_rounding_policy_row_level_endpoint_audit/workstreams/P187-W01-row-level-endpoint-audit/p187_w01_endpoint_audit_table.md
+      - problem_187_fermat_rounding_policy_row_level_endpoint_audit/artifacts/manifest.json
+      - problem_111_fermat_window_rounding_endpoint_policy_gate/workstreams/P111-W01-rounding-endpoint-policy-linter/rounding_endpoint_variant_specs.json
+      - problem_111_fermat_window_rounding_endpoint_policy_gate/workstreams/P111-W01-rounding-endpoint-policy-linter/rounding_endpoint_linter_report.json
+      - problem_174_fermat_window_endpoint_normal_form_kernel/workstreams/P174-W01-fermat-endpoint-normal-form-lean-bridge/fermat_endpoint_normal_form_report.json
+      - problem_179_square_gap_balance_source_endpoint_regression/workstreams/P179-W01-cross-source-endpoint-regression/p179_w01_endpoint_regression_report.json
+    replay_counts:
+      p111_variant_rows: 405
+      p174_retained_rows: 33
+      p174_p111_aggregate_multiplicity: 405
+      p179_retained_rows_or_aggregate_units: 2534
+      p179_aggregate_only_units: 11
+      endpoint_rows: 228
+      nonendpoint_rows: 2741
+      fail_closed_rows: 3
+    guard_counters:
+      p111_variants_silently_dropped: 0
+      p174_rows_silently_dropped: 0
+      p179_rows_silently_dropped: 0
+      aggregate_units_row_expanded_by_guess: 0
+      public_window_only_rows_promoted: 0
+      rounding_policy_only_rows_promoted: 0
+      balance_only_rows_promoted: 0
+      source_only_rows_promoted: 0
+      residue_density_only_rows_promoted: 0
+      unsupported_fermat_endpoint_rows_promoted: 0
+      inherited_drift: 0
+    boundary:
+      - Finite replay over named local predecessor artifacts only.
+      - P174's aggregate P111 row is an aggregate cross-check, not a substitute for P111 variant rows.
+      - P179 aggregate-only units remain aggregate-only; no row ids are invented for joins.
+      - No practical RSA break, public-N factor recovery, public close-prime detector, asymptotic speed-up, Coppersmith/lattice/GNFS improvement, GPU or remote compute claim, paid API use, private credential use, bounty claim, leaderboard claim, or routine parameter tuning claim.
+  - id: P187-W02-row-table-independent-verifier
+    status: supported
+    evidence_kind: verifier
+    statement: >-
+      P187-W02 independently verifies that W01's normalized row report, compact
+      Markdown table, W01 manifest digests, and named predecessor count/digest
+      assumptions agree exactly for the finite local P111/P174/P179/P187-W01
+      artifacts. The verifier recomputes row counters and confirms that no
+      public-window-only, rounding-policy-only, balance-only, source-only,
+      residue-density-only, unsupported, aggregate-only, or unjoined row is
+      promoted as endpoint evidence.
+    supported_by:
+      - problem_187_fermat_rounding_policy_row_level_endpoint_audit/workstreams/P187-W02-row-table-independent-verifier/p187_w02_independent_verifier.py
+      - problem_187_fermat_rounding_policy_row_level_endpoint_audit/workstreams/P187-W02-row-table-independent-verifier/p187_w02_verification_report.json
+      - problem_187_fermat_rounding_policy_row_level_endpoint_audit/workstreams/P187-W02-row-table-independent-verifier/RESULT.md
+      - problem_187_fermat_rounding_policy_row_level_endpoint_audit/artifacts/manifest.json
+    verifier_counts:
+      normalized_rows_checked: 2972
+      w01_hash_paths_checked: 8
+      verifier_failures: 0
+      non_endpoint_label_promotions: 0
+      aggregate_only_promotions: 0
+      unjoined_fail_closed_policy_mismatches: 0
+    boundary:
+      - Verifier-only evidence over named local artifacts.
+      - No new close-prime scan, broad Fermat search, semiprime sampling, Coppersmith/lattice/GNFS experiment, GPU work, remote accelerator, paid API, private credential, external factor database, leaderboard, or bounty workflow.
+      - No practical RSA break, public-N factor recovery, public close-prime detector, average-case RSA behavior, asymptotic speed-up, or validity beyond the named finite local predecessor artifacts.

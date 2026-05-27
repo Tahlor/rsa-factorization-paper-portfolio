@@ -1,0 +1,145 @@
+{
+  "claim_boundary": "Finite retained interval/supplied-source endpoint-provenance compaction over named local RSA-style semiprime artifacts only; no hidden leakage, prime enumeration, interval search, Coppersmith/lattice/GNFS progress, factor recovery, practical RSA breakage, GPU or remote compute, paid API use, private credential, bounty, leaderboard, routine tuning, or broader asymptotic claim.",
+  "command_lines": [
+    "lean problem_203_interval_endpoint_provenance_lean_compaction/workstreams/P203-W01-interval-endpoint-provenance-lean-compaction/IntervalEndpointProvenanceCompaction.lean",
+    "rg -n \"s[o]rry|adm[i]t|ax[i]om|uns[a]fe|const[a]nt\" problem_203_interval_endpoint_provenance_lean_compaction/workstreams/P203-W01-interval-endpoint-provenance-lean-compaction",
+    "python3 problem_203_interval_endpoint_provenance_lean_compaction/workstreams/P203-W01-interval-endpoint-provenance-lean-compaction/build_interval_endpoint_provenance_compaction.py --self-test",
+    "python3 problem_203_interval_endpoint_provenance_lean_compaction/workstreams/P203-W01-interval-endpoint-provenance-lean-compaction/build_interval_endpoint_provenance_compaction.py --self-test --update-manifest",
+    "python3 -m json.tool problem_203_interval_endpoint_provenance_lean_compaction/workstreams/P203-W01-interval-endpoint-provenance-lean-compaction/interval_endpoint_provenance_compaction_report.json >/dev/null",
+    "python3 -m json.tool problem_203_interval_endpoint_provenance_lean_compaction/artifacts/manifest.json >/dev/null"
+  ],
+  "constructor_counts": {
+    "endpoint_payload_present": 0,
+    "finite_candidate_set": 0,
+    "positive_width_denied": 2920,
+    "singleton_direct_divisibility": 427,
+    "source_only_denied": 2541,
+    "source_provenance_present": 15,
+    "supplied_closed_interval": 0,
+    "unjoined_fail_closed": 0,
+    "unsupported_interval_endpoint": 26
+  },
+  "guard_counters": {
+    "accepted_endpoint_rows_without_direct_singleton_evidence_or_endpoint_payload_provenance": 0,
+    "inherited_drift": 0,
+    "missing_payload_rows_promoted": 0,
+    "positive_width_rows_promoted": 0,
+    "silent_drops": 0,
+    "source_only_rows_promoted": 0,
+    "total_endpoint_allowed_rows": 442,
+    "unjoined_rows_promoted": 0,
+    "unsupported_rows_promoted": 0
+  },
+  "inputs": {
+    "P112_lean": {
+      "path": "problem_112_interval_source_family_union_normal_form_gate/workstreams/P112-W02-lean-union-boundary-proof/SourceFamilyUnionBoundary.lean",
+      "sha256": "3b6531caa837a9e8f986d141225b0c78d2f733f4e5619408b2985c031f1870fd"
+    },
+    "P134_lean": {
+      "path": "problem_134_interval_singleton_endpoint_formal_bridge/workstreams/P134-W01-formal-singleton-endpoint-bridge/SingletonEndpointBridge.lean",
+      "sha256": "ebbbcb37406d3dfde2523bc64ece742a61b218cd5b7cb26b4f3f76ba85862efa"
+    },
+    "P163_lean": {
+      "path": "problem_163_interval_source_endpoint_normal_form_kernel/workstreams/P163-W01-endpoint-normal-form-kernel/EndpointNormalFormKernel.lean",
+      "sha256": "333d661961b11cb11808ce38aed7e5b53283e9265ed1269d04b0690805703ec6"
+    },
+    "P163_report": {
+      "path": "problem_163_interval_source_endpoint_normal_form_kernel/workstreams/P163-W01-endpoint-normal-form-kernel/endpoint_normal_form_report.json",
+      "sha256": "7a3a5a44aabedeeb3d9449c09891d153a87ad7ba9a60d6e8145f80b0b122f144"
+    },
+    "P169_report": {
+      "path": "problem_169_interval_width_endpoint_provenance_regression/workstreams/P169-W01-interval-width-endpoint-provenance-regression/p169_interval_width_endpoint_provenance_report.json",
+      "sha256": "6be441f6202e54f2e00fa4ea0a80dcddda9fd1be7e6651606246dfdefa8a42eb"
+    },
+    "P190_report": {
+      "path": "problem_190_supplied_prime_bit_endpoint_permission_compaction/workstreams/P190-W01-supplied-source-endpoint-compaction/endpoint_permission_compaction_report.json",
+      "sha256": "d644b82a461d79674828683e0c63d1e63de518d807baadc9525546624c48ab92"
+    }
+  },
+  "lean_check": {
+    "command": "lean problem_203_interval_endpoint_provenance_lean_compaction/workstreams/P203-W01-interval-endpoint-provenance-lean-compaction/IntervalEndpointProvenanceCompaction.lean",
+    "returncode": 0,
+    "status": "passed",
+    "stderr": "",
+    "stdout": ""
+  },
+  "lean_theorem_names": [
+    "P203.acceptedEvidence_implies_permission",
+    "P203.permission_requires_allowed_constructor",
+    "P203.positiveWidthDenied_rejects_endpoint_permission",
+    "P203.sourceOnlyDenied_rejects_endpoint_permission",
+    "P203.suppliedClosedInterval_rejects_endpoint_permission",
+    "P203.finiteCandidateSet_rejects_endpoint_permission",
+    "P203.missingPayload_rejects_endpoint_permission",
+    "P203.unsupportedIntervalEndpoint_rejects_endpoint_permission",
+    "P203.unjoinedFailClosed_rejects_endpoint_permission",
+    "P203.singletonDirectDivisibility_accepts_endpoint_permission",
+    "P203.endpointPayloadPresent_accepts_endpoint_permission",
+    "P203.sourceProvenancePresent_accepts_endpoint_permission",
+    "P203.singletonDirectEvidence_accepts",
+    "P203.endpointPayloadEvidence_accepts",
+    "P203.sourceProvenanceEvidence_accepts"
+  ],
+  "outputs": {
+    "constructor_table_markdown": {
+      "path": "problem_203_interval_endpoint_provenance_lean_compaction/workstreams/P203-W01-interval-endpoint-provenance-lean-compaction/interval_endpoint_constructor_table.md",
+      "sha256": "17c5e8261025cc802de17df9e6f549982e3314fbae1df3dfdb5637ded1b1c0b2"
+    },
+    "lean_file": {
+      "path": "problem_203_interval_endpoint_provenance_lean_compaction/workstreams/P203-W01-interval-endpoint-provenance-lean-compaction/IntervalEndpointProvenanceCompaction.lean",
+      "sha256": "83c262fd3b80f723a75e1916d25780200cc8382ebd09846508bd31deb8688995"
+    },
+    "report_json": {
+      "path": "problem_203_interval_endpoint_provenance_lean_compaction/workstreams/P203-W01-interval-endpoint-provenance-lean-compaction/interval_endpoint_provenance_compaction_report.json",
+      "sha256": "7b0b5677ba9368da045a9a7f73c4fbbe74c31025a7918c1966d41ef98bb1e853"
+    },
+    "result_md": {
+      "path": "problem_203_interval_endpoint_provenance_lean_compaction/workstreams/P203-W01-interval-endpoint-provenance-lean-compaction/RESULT.md",
+      "sha256": "acd1b646636667f012dd526bd4a832d047f278d8ac6834ee243ca44564ea9037"
+    },
+    "script": {
+      "path": "problem_203_interval_endpoint_provenance_lean_compaction/workstreams/P203-W01-interval-endpoint-provenance-lean-compaction/build_interval_endpoint_provenance_compaction.py",
+      "sha256": "a18f01566a9e6ccc24858079c0b5955151f7971bf00eda212578f147a6abdb87"
+    }
+  },
+  "predecessor_coverage_counts": {
+    "P112": 0,
+    "P112/P134": 0,
+    "P163": 7,
+    "P169": 3281,
+    "P190": 2641
+  },
+  "problem": "problem_203",
+  "proof_token_scan": {
+    "hits": [],
+    "status": "passed"
+  },
+  "report_self_test": {
+    "checks": [
+      "expected P169 counts",
+      "expected P190 counts",
+      "closed P203 constructor vocabulary",
+      "closed P203 verdict vocabulary",
+      "zero silent drops",
+      "zero inherited drift",
+      "zero denied-constructor promotions",
+      "JSON parseability",
+      "Lean command availability and proof status",
+      "forbidden proof-token scan"
+    ],
+    "errors": [],
+    "status": "passed"
+  },
+  "updated_at": "2026-05-23T04:48:46Z",
+  "verdict_counts": {
+    "endpoint_allowed_endpoint_payload_present": 0,
+    "endpoint_allowed_singleton_direct_divisibility": 427,
+    "endpoint_allowed_source_provenance_present": 15,
+    "endpoint_denied_missing_payload": 213,
+    "endpoint_denied_positive_width": 2920,
+    "endpoint_denied_source_only": 2328,
+    "endpoint_denied_unjoined": 0,
+    "endpoint_denied_unsupported": 26
+  },
+  "work_order_id": "P203-W01-interval-endpoint-provenance-lean-compaction"
+}

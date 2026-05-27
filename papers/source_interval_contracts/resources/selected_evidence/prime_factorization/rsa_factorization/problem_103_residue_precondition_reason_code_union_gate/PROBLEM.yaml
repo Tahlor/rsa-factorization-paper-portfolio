@@ -1,0 +1,91 @@
+problem:
+  id: problem_103
+  title: "Residue Precondition Reason-Code Union Gate"
+  slug: residue_precondition_reason_code_union_gate
+  created_at: 2026-05-22T21:17:35Z
+  source_candidate: "candidate_residue_precondition_reason_code_union_gate_20260522T184317Z"
+  contribution_route: "barrier_result"
+  source_type: "self_originated"
+  summary: |-
+    Unify residue and CRT predicate precondition rows so direct gcd baselines, lcm overlap, and coprime ambiguity are never counted as independent leakage.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "empirical_demo"
+  success_metric: |-
+    Classify all 26 P076 rows, all 216 counted P083 rows plus W02 aggregate summary fields, and all 44 P086 rows with zero inherited mismatch drift; success requires zero nonunit rows labelled as residue leakage and a machine-readable normalized reason-code table.
+  baseline: |-
+    P076 nonunit product-residue gcd precondition gate, P083 lcm-overlap residue gate, P086 modular-sqrt nonunit CRT precondition gate, and P022/P070 unit product-residue baselines.
+  selection_score: "8"
+  selection_rationale: |-
+    Novelty: unifies three completed residue/precondition barriers into one fail-closed source contract. Importance: semiprime residue proposals can accidentally mix coprime ambiguity, lcm overlap accounting, and nonunit gcd factors as if they were independent leakage. Tractability: all inputs are finite local JSON reports with small Std-only Lean theorem fragments already available.
+  first_artifact: |-
+    Build a CPU-local reason-code linter over P076, P083, and P086 reports that emits one normalized table with unit_public_product_ambiguity, nonunit_direct_gcd, coprime_crt_sqrt_branch_ambiguity, lcm_overlap_no_double_counting, skipped_nonunit_baseline, and unsupported_source labels.
+  claim_boundary: |-
+    Claims are limited to finite source/precondition reason codes for residue and square-root predicates on toy RSA-style semiprimes. No public residue factoring method, hidden leakage detector, Coppersmith/lattice handoff, GNFS tuning, remote/GPU compute, paid API use, private credentials, or practical RSA break is claimed.
+  stop_condition: |-
+    Stop if the selected reports cannot be joined without inventing source fields, if the linter merely restates one predecessor table, or if any row requires new broad residue search rather than classification of stored finite artifacts.
+  paper_potential: |-
+    Short note potential: Give future residue-based RSA factoring proposals a single intake table that separates ordinary coprime ambiguity, lcm-normalized source overlap, and direct gcd preconditions. The non-specialist triage point is simple: if the modulus used by a residue test already shares a factor with N, the factor came from gcd(N, M), not from a new residue-filtering mechanism.
+  next_thread_to_tug: |-
+    Define the shared reason-code schema, join P076/P083/P086 report rows, and check that nonunit rows are never counted as residue leakage while coprime rows preserve the named ambiguity baselines.
+  right_problem_rationale: |-
+    Fits the frontier as a precise factorization-barrier candidate around residue and CRT predicates, with a CPU-local first artifact and optional Lean-checkable precondition skeleton.
+  deprecation_check: |-
+    Deprecate before promotion if an active or closed problem already covers this exact gate, if the first artifact cannot remain CPU-local or Lean-checkable, or if the claim would require bounties, leaderboards, routine GNFS tuning, GPU/remote acceleration, paid APIs, private credentials, or a practical RSA-break assertion beyond the stated boundary.
+  source_motivation: |-
+    P076 and P086 each closed a nonunit-modulus direct-gcd precondition gate, while P083 closed an lcm-overlap no-double-counting gate for supplied residue predicates. A union reason-code gate would stop future residue or square-root candidates from combining those rows into unsupported leakage claims.
+  data_and_compute_plan: |-
+    CPU-local JSON fixture join plus optional small Lean predicate over gcd preconditions and lcm-normalized source labels; no broad sweeps, remote compute, GPU work, paid APIs, private credentials, Coppersmith/lattice/GNFS tuning, bounties, or leaderboard work.
+  source_paths_or_urls:
+    - problem_76_nonunit_product_residue_gcd_precondition_gate/workstreams/P076-W01-nonunit-product-residue-gcd-precondition-gate/nonunit_product_residue_gcd_gate_report.json
+    - problem_76_nonunit_product_residue_gcd_precondition_gate/workstreams/P076-W01-nonunit-product-residue-gcd-precondition-gate/NonunitProductResidueGcdGate.lean
+    - problem_83_noncoprime_residue_modulus_overlap_gate/workstreams/P083-W01-lcm-overlap-residue-gate/lcm_overlap_residue_report.json
+    - problem_83_noncoprime_residue_modulus_overlap_gate/workstreams/P083-W02-manuscript-table-boundary-note/p083_w02_summary.json
+    - problem_86_modular_sqrt_nonunit_crt_precondition_gate/workstreams/P086-W01-sqrt-nonunit-crt-precondition-replay/sqrt_nonunit_crt_precondition_replay.json
+    - problem_86_modular_sqrt_nonunit_crt_precondition_gate/workstreams/P086-W01-sqrt-nonunit-crt-precondition-replay/SqrtNonunitCrtPreconditionGate.lean
+  publication_triage:
+    schema_version: publication_triage_v1
+    source: manager_closure_20260522T213746Z
+    abstract: |-
+      P103 produced a completed CPU-local reason-code union gate over three prior RSA residue-precondition barriers: P076 direct-gcd rows, P083 lcm-overlap residue rows, and P086 modular-square-root CRT rows. W01 joined the retained JSON reports into 286 normalized source rows with zero inherited mismatch drift, zero source-field blockers, and zero classification-exclusivity failures. W02 then mechanically grouped that W01 report into a compact paper-table boundary package and reviewer-risk matrix. The evidence supports only a finite source-contract claim: nonunit gcd preconditions, coprime CRT ambiguity, and lcm overlap are kept as separate explanations and are not counted as new residue leakage.
+    what_happened: "W01 completed a deterministic retained-field linter over 286 retained rows, and W02 packaged the W01 report into a compact source-by-reason table with reviewer-risk notes; all drift, source-blocker, and exclusivity counters are zero."
+    why_it_matters: |-
+      Future residue-based RSA factoring proposals can accidentally count ordinary coprime ambiguity, lcm-normalized overlap, and direct gcd preconditions as independent leakage. A single fail-closed reason-code table would make the boundary easy to audit: if the modulus used by a residue test already shares a factor with N, that information belongs to gcd(N, M), not to a new residue-filtering mechanism.
+    stopped_because: "The declared finite route is complete: W01 met the normalized reason-code success metric and W02 produced the short manuscript boundary package. A further proof-note or schema stress-test would broaden the route rather than resolve a blocker."
+    stop_category: goal_achieved
+    stop_label: "finite reason-code union gate complete"
+    recommendation: section_in_publication
+    recommendation_label: "Use as a bounded short-note section or appendix table"
+    meta_review_score_100: 74
+    novelty_usefulness_score_100: 78
+    progress_score_100: 100
+    confidence_score_100: 84
+    evidence_kind: empirical_evaluation
+    evidence_label: "W01 retained-field linter plus W02 paper-table package over 286 named P076/P083/P086 rows"
+    started_at: "2026-05-22T21:17:35Z"
+    stopped_at: "2026-05-22T21:37:46Z"
+    evidence_paths:
+      - problem_103_residue_precondition_reason_code_union_gate/workstreams/P103-W01-residue-precondition-reason-code-union-linter/residue_reason_code_union_linter.py
+      - problem_103_residue_precondition_reason_code_union_gate/workstreams/P103-W01-residue-precondition-reason-code-union-linter/residue_precondition_reason_code_union_report.json
+      - problem_103_residue_precondition_reason_code_union_gate/workstreams/P103-W02-paper-table-boundary-note/build_paper_table_boundary_note.py
+      - problem_103_residue_precondition_reason_code_union_gate/workstreams/P103-W02-paper-table-boundary-note/p103_w02_paper_table_boundary_package.json
+      - problem_103_residue_precondition_reason_code_union_gate/workstreams/P103-W02-paper-table-boundary-note/PAPER_TABLE_BOUNDARY_NOTE.md
+      - problem_103_residue_precondition_reason_code_union_gate/artifacts/manifest.json
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: "2026-05-22T21:37:46Z"
+  closed_by: "problem_103_manager"
+  close_reason: "bounded reason-code union linter and paper table package completed"
+  decision_basis: >-
+    Closed by manager review 2026-05-22T21:37:46Z: P103-W01 joined the retained
+    P076, P083, and P086 JSON reports into 286 normalized source rows with zero
+    inherited mismatch drift, zero source-field blockers, and zero
+    classification-exclusivity failures. P103-W02 mechanically packaged that
+    W01 report into a compact source-by-reason table and reviewer-risk matrix
+    while preserving the checked totals: 10 unit-public-product ambiguity rows,
+    36 nonunit direct-gcd rows, 24 coprime CRT square-root branch ambiguity
+    rows, and 216 lcm-overlap/no-double-counting rows. No W03 is opened because
+    proof-note or schema-stress work would be optional broadening rather than a
+    blocker in the finite RSA residue-precondition source-contract route.

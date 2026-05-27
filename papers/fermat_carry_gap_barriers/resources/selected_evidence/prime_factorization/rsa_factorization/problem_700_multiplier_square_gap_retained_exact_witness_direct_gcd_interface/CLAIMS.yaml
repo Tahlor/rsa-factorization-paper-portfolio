@@ -1,0 +1,37 @@
+claims:
+  - id: P700-C1
+    status: supported
+    statement: >-
+      Over the named local P673/P676/P643/P679 toy RSA-semiprime artifacts, the
+      P700 common retained-interface predicate accepts retained multiplier
+      direct-GCD and square-gap exact-witness positives only when retained
+      payload status, product or certificate payload status, source provenance,
+      row identity, no-inference guard, P643 retained-field guard, and P679/P011
+      witness linkage are present. The checked run records 24 accepted
+      multiplier positives and 24 accepted square-gap positives.
+    evidence:
+      - problem_700_multiplier_square_gap_retained_exact_witness_direct_gcd_interface/workstreams/P700-W01-multiplier-square-gap-retained-exact-witness-direct-gcd-interface/report.json
+      - problem_700_multiplier_square_gap_retained_exact_witness_direct_gcd_interface/workstreams/P700-W01-multiplier-square-gap-retained-exact-witness-direct-gcd-interface/multiplier_square_gap_common_witness_rows.csv
+      - problem_700_multiplier_square_gap_retained_exact_witness_direct_gcd_interface/workstreams/P700-W01-multiplier-square-gap-retained-exact-witness-direct-gcd-interface/MultiplierSquareGapRetainedInterface.lean
+    boundaries: >-
+      Finite local interface only. P673/P676 rows are predecessor inputs, P643 is
+      a guard, and P679 rows are witness-link guards, not new factor evidence.
+      No multiplier search, square-gap search, Fermat scan, factor search,
+      Coppersmith/lattice/GNFS execution, GPU/remote compute, paid APIs, private
+      credentials, or practical RSA-break claim.
+  - id: P700-C2
+    status: supported
+    statement: >-
+      In the checked P700 run, branch summaries, offset-count summaries,
+      source-union summaries, gap summaries, public gap/residue labels, mutation
+      summaries, theorem labels, graph adjacency, aggregate counts, filenames,
+      hashes, row order, schema labels, adjacent-interface proximity, and prose
+      are not accepted as common retained-interface evidence; all corresponding
+      acceptance counters are zero across 240 denied controls.
+    evidence:
+      - problem_700_multiplier_square_gap_retained_exact_witness_direct_gcd_interface/workstreams/P700-W01-multiplier-square-gap-retained-exact-witness-direct-gcd-interface/report.json
+      - problem_700_multiplier_square_gap_retained_exact_witness_direct_gcd_interface/workstreams/P700-W01-multiplier-square-gap-retained-exact-witness-direct-gcd-interface/RESULT.md
+    boundaries: >-
+      The denial claim is limited to the named local predecessor rows and the
+      generated finite counters. It does not claim anything about unseen
+      multiplier or square-gap instances.

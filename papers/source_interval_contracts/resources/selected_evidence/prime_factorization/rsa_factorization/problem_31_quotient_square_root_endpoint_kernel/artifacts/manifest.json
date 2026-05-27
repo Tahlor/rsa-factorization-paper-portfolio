@@ -1,0 +1,39 @@
+{
+  "artifacts": [
+    {
+      "path": "problem_31_quotient_square_root_endpoint_kernel/workstreams/P031-W01-sqrt-free-endpoint-kernel/sqrt_free_endpoint_kernel.lean",
+      "kind": "lean_certificate",
+      "sha256": "07105fd3a76480474dd3de12873069b467400e725ce3e85e70ca85fc7356c3ec",
+      "command": "lean problem_31_quotient_square_root_endpoint_kernel/workstreams/P031-W01-sqrt-free-endpoint-kernel/sqrt_free_endpoint_kernel.lean",
+      "parameters": {
+        "imports": "Std",
+        "lean_version": "4.29.1",
+        "theorems": [
+          "P031.lower_endpoint_exact",
+          "P031.upper_endpoint_exact",
+          "P031.square_product_interval_endpoint_exact",
+          "P031.quotient_square_floor_product_interval_exact",
+          "P031.quotient_square_floor_witness_endpoint_exact",
+          "P031.quotient_square_floor_zero_lower_range_product_exact",
+          "P031.quotient_square_floor_zero_lower_range_witness_exact"
+        ],
+        "root_spec": "P031.RootSpec",
+        "claim_boundary": "quotient-square product bounds already reduced to p*p intervals"
+      },
+      "description": "Standalone Lean certificate for a witness-based sqrt-free endpoint kernel and P029 quotient-square theorem-shape composition."
+    },
+    {
+      "path": "problem_31_quotient_square_root_endpoint_kernel/workstreams/P031-W01-sqrt-free-endpoint-kernel/RESULT.md",
+      "kind": "structured_worker_result",
+      "sha256": "f7efed4b664a92b4685171a7ba99d4c1a827e526961dcd16015380efb5f3e2b2",
+      "command": "sed -n '1,260p' problem_31_quotient_square_root_endpoint_kernel/workstreams/P031-W01-sqrt-free-endpoint-kernel/RESULT.md",
+      "parameters": {
+        "work_order": "P031-W01-sqrt-free-endpoint-kernel"
+      },
+      "description": "Structured result with commands, pass/fail criteria, theorem boundaries, and paper effect."
+    }
+  ],
+  "created_at": "2026-05-22T04:40:52Z",
+  "updated_at": "2026-05-22T04:46:36Z",
+  "problem": "problem_31"
+}

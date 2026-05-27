@@ -1,0 +1,29 @@
+claims:
+  - id: P055-C01
+    status: supported_closed
+    claim: >-
+      On the five deterministic close-prime toy-family prime semiprime rows in
+      P055-W01, the tested square-method recurrence
+      D_k = (ceil_sqrt(N) + k)^2 - N first succeeds exactly at
+      k = A - ceil_sqrt(N), matching inclusive Fermat replay.
+    evidence:
+      - problem_55_close_prime_square_method_fermat_gate/workstreams/P055-W01-close-prime-square-method-fermat-gate/close_prime_square_gate.py
+      - problem_55_close_prime_square_method_fermat_gate/workstreams/P055-W01-close-prime-square-method-fermat-gate/close_prime_square_gate_report.json
+      - problem_55_close_prime_square_method_fermat_gate/workstreams/P055-W01-close-prime-square-method-fermat-gate/RESULT.md
+    limits:
+      - deterministic close-prime toy-family rows only
+      - exact Fermat offset and candidate-count comparison only
+      - no practical RSA, RSA challenge, average-case, or prime-distribution claim
+  - id: P055-C02
+    status: supported_closed
+    claim: >-
+      On the same five rows, the predeclared public predictive x-scans are
+      finite, do not seed from p, q, h, factor intervals, or recovered factors,
+      and produce zero strict candidate-count reductions over inclusive Fermat
+      replay.
+    evidence:
+      - problem_55_close_prime_square_method_fermat_gate/workstreams/P055-W01-close-prime-square-method-fermat-gate/close_prime_square_gate_report.json
+    limits:
+      - does not rule out other independently specified x-scan policies
+      - no hidden-factor-dependent mode is promoted
+      - no practical RSA, GNFS, Coppersmith, lattice, GPU, or remote-compute claim

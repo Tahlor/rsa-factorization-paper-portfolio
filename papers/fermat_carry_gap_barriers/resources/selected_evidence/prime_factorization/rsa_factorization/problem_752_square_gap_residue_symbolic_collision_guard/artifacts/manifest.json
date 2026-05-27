@@ -1,0 +1,139 @@
+{
+  "artifacts": [
+    {
+      "blockers": [],
+      "command_lines": [
+        "python3 problem_752_square_gap_residue_symbolic_collision_guard/workstreams/P752-W01-square-gap-residue-symbolic-collision-guard/build_symbolic_collision_guard.py --p724-report problem_724_square_gap_residue_parametric_collision_lean_theorem/workstreams/P724-W01-square-gap-residue-parametric-collision-lean-theorem/report.json --p724-rows problem_724_square_gap_residue_parametric_collision_lean_theorem/workstreams/P724-W01-square-gap-residue-parametric-collision-lean-theorem/parametric_theorem_check_rows.csv --p724-lean problem_724_square_gap_residue_parametric_collision_lean_theorem/workstreams/P724-W01-square-gap-residue-parametric-collision-lean-theorem/SquareGapResidueParametricCollisionTheorem.lean --p717-report problem_717_square_gap_residue_parametric_collision_construction/workstreams/P717-W01-square-gap-residue-parametric-collision-construction/report.json --p717-rows problem_717_square_gap_residue_parametric_collision_construction/workstreams/P717-W01-square-gap-residue-parametric-collision-construction/parametric_collision_rows.csv --p677-report problem_677_residue_square_gap_summary_collision_corpus/workstreams/P677-W01-residue-square-gap-summary-collision-corpus/report.json --p681-report problem_681_residue_square_gap_p011_collision_nonpromotion_theorem/workstreams/P681-W01-residue-square-gap-p011-collision-nonpromotion-theorem/report.json --p676-rows problem_676_square_gap_retained_exact_witness_boundary_theorem/workstreams/P676-W01-square-gap-retained-exact-witness-boundary-theorem/square_gap_exact_witness_boundary_rows.csv --bound 100000 --out-json problem_752_square_gap_residue_symbolic_collision_guard/workstreams/P752-W01-square-gap-residue-symbolic-collision-guard/report.json --out-csv problem_752_square_gap_residue_symbolic_collision_guard/workstreams/P752-W01-square-gap-residue-symbolic-collision-guard/symbolic_collision_guard_rows.csv --out-lean problem_752_square_gap_residue_symbolic_collision_guard/workstreams/P752-W01-square-gap-residue-symbolic-collision-guard/SquareGapResidueSymbolicCollisionGuard.lean",
+        "python3 -m json.tool problem_752_square_gap_residue_symbolic_collision_guard/workstreams/P752-W01-square-gap-residue-symbolic-collision-guard/report.json >/tmp/p752_symbolic_collision_guard_report_check.json",
+        "python3 -c \"import csv; path='problem_752_square_gap_residue_symbolic_collision_guard/workstreams/P752-W01-square-gap-residue-symbolic-collision-guard/symbolic_collision_guard_rows.csv'; f=open(path, newline=''); reader=csv.DictReader(f); rows=list(reader); f.close(); assert reader.fieldnames, f'{path}: missing header'; assert rows, f'{path}: empty CSV'; assert len(rows)>=16\"",
+        "lean problem_752_square_gap_residue_symbolic_collision_guard/workstreams/P752-W01-square-gap-residue-symbolic-collision-guard/SquareGapResidueSymbolicCollisionGuard.lean",
+        "python3 -m json.tool problem_752_square_gap_residue_symbolic_collision_guard/artifacts/manifest.json >/tmp/p752_manifest_check.json",
+        "rg -n \"s[o]rry|adm[i]t|ax[i]om|uns[a]fe\" problem_752_square_gap_residue_symbolic_collision_guard/workstreams/P752-W01-square-gap-residue-symbolic-collision-guard || true"
+      ],
+      "counters": {
+        "aggregate_count_acceptance_count": 0,
+        "coppersmith_execution_count": 0,
+        "exact_square_gap_witness_inference_count": 0,
+        "factor_search_count": 0,
+        "fermat_search_count": 0,
+        "field_inference_count": 0,
+        "filename_hash_or_row_order_acceptance_count": 0,
+        "fresh_witness_rows": 16,
+        "gnfs_execution_count": 0,
+        "graph_adjacency_acceptance_count": 0,
+        "invented_exact_square_gap_witness_count": 0,
+        "invented_retained_crt_payload_count": 0,
+        "invented_row_identity_count": 0,
+        "invented_source_identity_count": 0,
+        "lattice_reduction_execution_count": 0,
+        "missing_input_count": 0,
+        "modular_sqrt_search_count": 0,
+        "p011_promotion_count": 0,
+        "p717_or_p724_row_identity_replay_count": 0,
+        "predecessor_rows_promoted_as_new_factor_evidence": 0,
+        "remote_or_gpu_execution_count": 0,
+        "residue_search_count": 0,
+        "retained_crt_inference_count": 0,
+        "schema_label_acceptance_count": 0,
+        "solver_execution_count": 0,
+        "square_gap_search_count": 0,
+        "summary_token_predicate_count": 2,
+        "symbolic_guard_theorem_count": 3,
+        "theorem_label_acceptance_count": 0,
+        "unparsable_input_count": 0,
+        "unsupported_factor_claims": 0
+      },
+      "duplicate_boundary": {
+        "nonduplicate_delta": "P752 emits symbolic public-summary token predicates plus fresh bounded witness rows that exclude exact P717/P724 row identities.",
+        "p717_or_p724_row_identity_replay_count": 0,
+        "predecessor_rows_promoted_as_new_factor_evidence": 0,
+        "predecessor_spine": [
+          "P676",
+          "P677",
+          "P681",
+          "P717",
+          "P724"
+        ]
+      },
+      "id": "P752-W01-square-gap-residue-symbolic-collision-guard",
+      "input_digests": {
+        "problem_676_square_gap_retained_exact_witness_boundary_theorem/workstreams/P676-W01-square-gap-retained-exact-witness-boundary-theorem/square_gap_exact_witness_boundary_rows.csv": "a0eb9c1391fd4064d71ae6886c78cbda1738cfb32897262a796b097e72fca2fa",
+        "problem_677_residue_square_gap_summary_collision_corpus/workstreams/P677-W01-residue-square-gap-summary-collision-corpus/report.json": "62b93d34b980ad00e3fb99c29b468046b7bf90ee50d06a94a6982602ee11afd7",
+        "problem_681_residue_square_gap_p011_collision_nonpromotion_theorem/workstreams/P681-W01-residue-square-gap-p011-collision-nonpromotion-theorem/report.json": "791a593daf37713de848016257dae3653e86dfc71109f83fd9a2336f9abcd428",
+        "problem_717_square_gap_residue_parametric_collision_construction/workstreams/P717-W01-square-gap-residue-parametric-collision-construction/parametric_collision_rows.csv": "d23c729ac2a0e9501de84cb9590fc0963b79a08def5cb0e947b7a07e7922e2a3",
+        "problem_717_square_gap_residue_parametric_collision_construction/workstreams/P717-W01-square-gap-residue-parametric-collision-construction/report.json": "80ecf768037f6d721307c3b1ae4fb25f82171457c8522a8576ba1682d6102723",
+        "problem_724_square_gap_residue_parametric_collision_lean_theorem/workstreams/P724-W01-square-gap-residue-parametric-collision-lean-theorem/SquareGapResidueParametricCollisionTheorem.lean": "7dfadaee8815fe43f53cee711fd4d24ccdfd75f5c17496512f2d49da65f1ca2c",
+        "problem_724_square_gap_residue_parametric_collision_lean_theorem/workstreams/P724-W01-square-gap-residue-parametric-collision-lean-theorem/parametric_theorem_check_rows.csv": "29c7fed736ed05de8f87aad0767bf782f9f6a5e01cdbc5edd630be38c4472620",
+        "problem_724_square_gap_residue_parametric_collision_lean_theorem/workstreams/P724-W01-square-gap-residue-parametric-collision-lean-theorem/report.json": "b393a2467636d46a7ef6f19990e95cdac19ec29abaa5dd44f1027f7bc020f3d4"
+      },
+      "input_paths": [
+        "problem_724_square_gap_residue_parametric_collision_lean_theorem/workstreams/P724-W01-square-gap-residue-parametric-collision-lean-theorem/report.json",
+        "problem_724_square_gap_residue_parametric_collision_lean_theorem/workstreams/P724-W01-square-gap-residue-parametric-collision-lean-theorem/parametric_theorem_check_rows.csv",
+        "problem_724_square_gap_residue_parametric_collision_lean_theorem/workstreams/P724-W01-square-gap-residue-parametric-collision-lean-theorem/SquareGapResidueParametricCollisionTheorem.lean",
+        "problem_717_square_gap_residue_parametric_collision_construction/workstreams/P717-W01-square-gap-residue-parametric-collision-construction/report.json",
+        "problem_717_square_gap_residue_parametric_collision_construction/workstreams/P717-W01-square-gap-residue-parametric-collision-construction/parametric_collision_rows.csv",
+        "problem_677_residue_square_gap_summary_collision_corpus/workstreams/P677-W01-residue-square-gap-summary-collision-corpus/report.json",
+        "problem_681_residue_square_gap_p011_collision_nonpromotion_theorem/workstreams/P681-W01-residue-square-gap-p011-collision-nonpromotion-theorem/report.json",
+        "problem_676_square_gap_retained_exact_witness_boundary_theorem/workstreams/P676-W01-square-gap-retained-exact-witness-boundary-theorem/square_gap_exact_witness_boundary_rows.csv"
+      ],
+      "manifest_consistency_status": "complete",
+      "output_digests": {
+        "problem_752_square_gap_residue_symbolic_collision_guard/workstreams/P752-W01-square-gap-residue-symbolic-collision-guard/RESULT.md": "f161b67dd3408c9a8b85d4aa03bee47ff208f63a1167288ab27562f85256646e",
+        "problem_752_square_gap_residue_symbolic_collision_guard/workstreams/P752-W01-square-gap-residue-symbolic-collision-guard/SquareGapResidueSymbolicCollisionGuard.lean": "71df9c99fc70d736a56eabc6f2b419336b81186e8868270ea8c242a96fcd81e4",
+        "problem_752_square_gap_residue_symbolic_collision_guard/workstreams/P752-W01-square-gap-residue-symbolic-collision-guard/build_symbolic_collision_guard.py": "c1a8f99314f7c63a310fe32d5e0b1245b8475fbc7f7309081d2ddfc8972ab3d9",
+        "problem_752_square_gap_residue_symbolic_collision_guard/workstreams/P752-W01-square-gap-residue-symbolic-collision-guard/report.json": "12350189b78da8509a7adfd79e61d5911d1ef8f7a8634bf7eb6668dcb57c4a75",
+        "problem_752_square_gap_residue_symbolic_collision_guard/workstreams/P752-W01-square-gap-residue-symbolic-collision-guard/symbolic_collision_guard_rows.csv": "5be75a9eb6532c13b80200760048f40d057fb3f01dede6fc9b6e505df95b5ab5"
+      },
+      "output_paths": [
+        "problem_752_square_gap_residue_symbolic_collision_guard/workstreams/P752-W01-square-gap-residue-symbolic-collision-guard/build_symbolic_collision_guard.py",
+        "problem_752_square_gap_residue_symbolic_collision_guard/workstreams/P752-W01-square-gap-residue-symbolic-collision-guard/report.json",
+        "problem_752_square_gap_residue_symbolic_collision_guard/workstreams/P752-W01-square-gap-residue-symbolic-collision-guard/symbolic_collision_guard_rows.csv",
+        "problem_752_square_gap_residue_symbolic_collision_guard/workstreams/P752-W01-square-gap-residue-symbolic-collision-guard/SquareGapResidueSymbolicCollisionGuard.lean",
+        "problem_752_square_gap_residue_symbolic_collision_guard/workstreams/P752-W01-square-gap-residue-symbolic-collision-guard/RESULT.md"
+      ],
+      "publication_effect": "symbolic_guard_section_for_fermat_carry_gap_barriers",
+      "schema_version": "p752_manifest_entry_v1",
+      "state_digests": {
+        "problem_752_square_gap_residue_symbolic_collision_guard/BACKLOG.md": "4e03c07fb94810f4c03af1a74c69053683b65bdce6317ababb580bc3bf02d42c",
+        "problem_752_square_gap_residue_symbolic_collision_guard/CLAIMS.yaml": "f12783832a5e1b4362c75d5c1bbc2a8aab90dfbf5b319c8436ca58a3b982d252",
+        "problem_752_square_gap_residue_symbolic_collision_guard/DEAD_END_LEDGER.md": "db752720c7668b0a2d35da8c6dbeff2cb054f0134a8e6b4072afad05016f7675",
+        "problem_752_square_gap_residue_symbolic_collision_guard/HANDOFF.md": "b21661346641f13c506d700f05b9e45a751cfbd92e7df1d1713796a98714327b",
+        "problem_752_square_gap_residue_symbolic_collision_guard/PAPER_PLAN.md": "bb9a61cc99bf5ab46e6b40ec68e8bd33e8a33f1e09bfcecd806a6cf11347d513",
+        "problem_752_square_gap_residue_symbolic_collision_guard/PROBLEM.yaml": "8232234e50a388737dc6242eeceea5c57c343eeb72021bf2a0116e2074426b85",
+        "problem_752_square_gap_residue_symbolic_collision_guard/STATUS.md": "f3ce14b57a751e4c0b8618c52053238323258dc0237e8fa677218097fce87db6",
+        "problem_752_square_gap_residue_symbolic_collision_guard/WORKING_PAPER.md": "917f68295c9b73efcd7de42bd3eab65ff2207e46b59abd01f518b863bc082c26",
+        "problem_752_square_gap_residue_symbolic_collision_guard/manager_reviews/20260526T021459Z_manager_review.md": "48d7eefee0b370bfca43035effd028876edf304bbecfd8b3272237b66f1205ee",
+        "problem_752_square_gap_residue_symbolic_collision_guard/manager_reviews/20260526T034809Z_manager_review.md": "eadb88e7a3531003d4aad54b5f3da850b4943520cdb31b1be93a57e3beba1183",
+        "problem_752_square_gap_residue_symbolic_collision_guard/manager_reviews/20260526T041958Z_manager_review.md": "944af6e6b1a32a73608c9ebb36e347f955762e60f63972cd3c0c1f50e1e72b25",
+        "problem_752_square_gap_residue_symbolic_collision_guard/manager_reviews/20260526T043300Z_manager_review.md": "c0818b1d24c5a2b9bca7a5af63f8b55e22e5b76203ee9306238f92730fb646f8",
+        "problem_752_square_gap_residue_symbolic_collision_guard/manager_reviews/20260526T044746Z_manager_review.md": "c2c1838de7e7e7f7c3d2bb404f766c815323b32aa4541a3a683e47266be92f8b",
+        "problem_752_square_gap_residue_symbolic_collision_guard/manager_reviews/20260526T052204Z_manager_review.md": "45aebd786b7c88a7d52c7c8ec1ffec0b2904d275f576f717ff1ce4961bfb66a9",
+        "problem_752_square_gap_residue_symbolic_collision_guard/manager_reviews/20260526T055229Z_manager_review.md": "a263751e17455e534a8d262843b6d7ec32b5340cd5db021705176aaca88bf07b",
+        "problem_752_square_gap_residue_symbolic_collision_guard/work_orders/P752-W01-square-gap-residue-symbolic-collision-guard.yaml": "753840535505b4bb61754cf5f2bb21b2601f5fa09cb6e23975ed77f907205577"
+      },
+      "state_paths": [
+        "problem_752_square_gap_residue_symbolic_collision_guard/PROBLEM.yaml",
+        "problem_752_square_gap_residue_symbolic_collision_guard/STATUS.md",
+        "problem_752_square_gap_residue_symbolic_collision_guard/HANDOFF.md",
+        "problem_752_square_gap_residue_symbolic_collision_guard/CLAIMS.yaml",
+        "problem_752_square_gap_residue_symbolic_collision_guard/PAPER_PLAN.md",
+        "problem_752_square_gap_residue_symbolic_collision_guard/WORKING_PAPER.md",
+        "problem_752_square_gap_residue_symbolic_collision_guard/DEAD_END_LEDGER.md",
+        "problem_752_square_gap_residue_symbolic_collision_guard/BACKLOG.md",
+        "problem_752_square_gap_residue_symbolic_collision_guard/work_orders/P752-W01-square-gap-residue-symbolic-collision-guard.yaml",
+        "problem_752_square_gap_residue_symbolic_collision_guard/manager_reviews/20260526T021459Z_manager_review.md",
+        "problem_752_square_gap_residue_symbolic_collision_guard/manager_reviews/20260526T034809Z_manager_review.md",
+        "problem_752_square_gap_residue_symbolic_collision_guard/manager_reviews/20260526T041958Z_manager_review.md",
+        "problem_752_square_gap_residue_symbolic_collision_guard/manager_reviews/20260526T043300Z_manager_review.md",
+        "problem_752_square_gap_residue_symbolic_collision_guard/manager_reviews/20260526T044746Z_manager_review.md",
+        "problem_752_square_gap_residue_symbolic_collision_guard/manager_reviews/20260526T052204Z_manager_review.md",
+        "problem_752_square_gap_residue_symbolic_collision_guard/manager_reviews/20260526T055229Z_manager_review.md"
+      ],
+      "status": "pass",
+      "type": "square_gap_residue_symbolic_collision_guard"
+    }
+  ],
+  "created_at": "2026-05-26T01:56:22Z",
+  "problem": "problem_752",
+  "updated_at": "2026-05-26T05:52:29Z"
+}

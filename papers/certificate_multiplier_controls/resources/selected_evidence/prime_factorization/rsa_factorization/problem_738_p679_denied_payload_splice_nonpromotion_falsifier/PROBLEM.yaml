@@ -1,0 +1,100 @@
+problem:
+  id: problem_738
+  title: "P679 Denied Payload-Splice Nonpromotion Falsifier"
+  slug: p679_denied_payload_splice_nonpromotion_falsifier
+  created_at: 2026-05-25T14:33:52Z
+  source_candidate: "candidate_p679_denied_payload_splice_nonpromotion_falsifier_20260525T142915Z"
+  contribution_route: "barrier_result"
+  source_type: "self_originated"
+  summary: |-
+    Splice accepted witness/payload packages onto P723 minimal denied P679 rows and verify that no denied-row payload splice becomes admissible certificate evidence.
+  domain: "cryptanalysis"
+  field: "cryptanalysis"
+  progress_mode: "empirical_demo"
+  success_metric: |-
+    Report records p723_minimal_denial_rows=80, accepted_original_payload_packages=136, accepted_extension_payload_packages=104, generated_denied_payload_splice_mutations=19200, payload_splice_admission_count=0, p011_validator_acceptance_after_payload_splice_count=0, denied_class_misclassification_count=0, invented_payload_field_count=0, inferred_row_identity_count=0, predecessor_rows_promoted_as_new_factor_evidence=0, solver_execution_count=0, remote_or_gpu_execution_count=0, unsupported_factor_claims=0, and Lean checks representative payload-splice-implies-denial lemmas.
+  baseline: |-
+    P723 minimal denial corpus, P722 accepted witness validator replay, P729 original partition, P730 extension partition, P732 original-extension admission surface, P735 denied source-splice nonpromotion falsifier, and P737 accepted payload-swap nonpromotion falsifier.
+  selection_score: "8"
+  selection_rationale: |-
+    The active frontier has one dashboard-active slot and the backlog has no scheduler-eligible candidate rows because P733-P737 are already promoted. The refreshed graph keeps certificate_multiplier_controls as the highest-scoring active paper lane and records concrete coverage for deletion, key collision, denied-source splicing, accepted-source swapping, and accepted-payload swapping, but not denied-row accepted-payload splicing. This candidate adds a bounded falsifiable negative result, not prose packaging or an import-denial matrix: it asks whether a denied row can be promoted by borrowing accepted witness/payload evidence and records a machine-checkable no-promotion corpus if it cannot.
+  first_artifact: |-
+    CPU-local denied-row witness/payload-splice mutation report/CSV plus Std-only Lean skeleton over 80 P723 minimal denial representatives and the 240 P732 accepted original/extension witness packages.
+  claim_boundary: |-
+    Finite denied-row witness/payload splice test over completed toy RSA-semiprime P723, P722, P730, P732, P735, and P737 artifacts only; no new witness construction, certificate discovery, factor search, relation generation, Coppersmith/lattice/GNFS execution, GPU/remote compute, paid API, private credential, bounty, leaderboard, or practical RSA-break claim.
+  stop_condition: |-
+    Stop after one denied-payload-splice report/CSV/Lean skeleton, or earlier if a refreshed graph already contains this denied-row accepted witness/payload nonpromotion corpus; also stop if any splice requires invented payload fields or inferred row identities, if any spliced denied row becomes admissible, or if the task reduces to restating P723/P735/P737 prose.
+  paper_potential: |-
+    Appendix-scale negative result for the certificate_multiplier_controls lane: denied P679 rows cannot become factor-certificate evidence by borrowing a valid witness/payload package from another row. A non-specialist reader can see the barrier: both source provenance and payload agreement must be row-local, so certificate snippets are not transferable RSA-breaking evidence.
+  next_thread_to_tug: |-
+    Open W01 for P679 Denied Payload-Splice Nonpromotion Falsifier: load the 80 P723 minimal denial rows, collect 136 original accepted witness/payload packages from P722/P732 and 104 extension accepted witness/payload packages from P730/P732, splice each accepted payload package onto each denied representative without changing row-local source identity, re-evaluate the P732 admission predicate and P011/source agreement, and emit report.json, denied_payload_splice_rows.csv, and P679DeniedPayloadSplice.lean.
+  right_problem_rationale: |-
+    This is a precise RSA-semiprime factor-certificate barrier around a plausible shortcut: using a valid accepted row's witness/payload package to rehabilitate a different denied row without row-local certificate agreement.
+  deprecation_check: |-
+    Not already solved: P735 splices accepted source packages onto P723 denied rows, and P737 swaps accepted witness/payload packages only among accepted rows. The 2026-05-25T14:34 graph lists no P679 denied-row accepted witness/payload splice corpus. Deprecate if W01 only reprints P723 denial classes, only cites P735/P737 counters, requires invented witness or payload fields, accepts any spliced denied row, or a refreshed graph already contains this denied-payload transfer falsifier.
+  source_motivation: |-
+    P723 minimizes P679 denial reasons, P732 admits certificate evidence only when row-local source, identity, witness/payload, validator/source acceptance, and no-inference conditions agree, P735 shows accepted source packages cannot rehabilitate denied rows, and P737 shows accepted payloads cannot be swapped among accepted rows. The generated 2026-05-25T14:34 graph does not contain the denied-row accepted witness/payload splice case.
+  data_and_compute_plan: |-
+    Create workstreams/W01-p679-denied-payload-splice-nonpromotion-falsifier/build_p679_denied_payload_splice.py, then run python3 workstreams/W01-p679-denied-payload-splice-nonpromotion-falsifier/build_p679_denied_payload_splice.py --p723-report problem_723_p679_denial_reason_minimal_counterexample_corpus/workstreams/P723-W01-p679-denial-reason-minimal-counterexample-corpus/report.json --p723-rows problem_723_p679_denial_reason_minimal_counterexample_corpus/workstreams/P723-W01-p679-denial-reason-minimal-counterexample-corpus/p679_minimal_denial_rows.csv --p722-report problem_722_p679_accepted_witness_validator_replay_manifest/workstreams/P722-W01-p679-accepted-witness-validator-replay/report.json --p722-rows problem_722_p679_accepted_witness_validator_replay_manifest/workstreams/P722-W01-p679-accepted-witness-validator-replay/p679_validator_replay_rows.csv --p730-rows problem_730_p679_family_adapter_extension_partition/workstreams/P730-W01-p679-family-adapter-extension-partition/extension_partition_rows.csv --p732-report problem_732_p679_original_extension_certificate_admission_surface/workstreams/P732-W01-p679-original-extension-certificate-admission-surface/report.json --p732-rows problem_732_p679_original_extension_certificate_admission_surface/workstreams/P732-W01-p679-original-extension-certificate-admission-surface/p679_admission_surface_rows.csv --p735-report problem_735_p679_denied_source_splice_nonpromotion_falsifier/workstreams/P735-W01-p679-denied-source-splice-nonpromotion-falsifier/report.json --p737-report problem_737_p679_accepted_payload_swap_nonpromotion_falsifier/workstreams/P737-W01-p679-accepted-payload-swap-nonpromotion-falsifier/report.json --out-json workstreams/W01-p679-denied-payload-splice-nonpromotion-falsifier/report.json --out-csv workstreams/W01-p679-denied-payload-splice-nonpromotion-falsifier/denied_payload_splice_rows.csv --out-lean workstreams/W01-p679-denied-payload-splice-nonpromotion-falsifier/P679DeniedPayloadSplice.lean; python3 -m json.tool workstreams/W01-p679-denied-payload-splice-nonpromotion-falsifier/report.json >/tmp/p679_denied_payload_splice.json; lean workstreams/W01-p679-denied-payload-splice-nonpromotion-falsifier/P679DeniedPayloadSplice.lean.
+  paper_lane: certificate_multiplier_controls
+  manager_decision: continue_current_paper_lane
+  manager_action: retain_independent
+  main_search_effort: priority
+  manager_decision_at: "2026-05-25T14:34:13Z"
+  graph_family: |-
+    multiplier_factor_certificate
+  predecessor_spine: |-
+    P011, P643, P679, P722, P723, P729, P730, P732, P735, P737
+  graph_duplicate_check: |-
+    not duplicate: the 2026-05-25T14:34 graph includes P735 denied-source splices and P737 accepted-to-accepted payload swaps, but no denied-row accepted witness/payload splice corpus or Lean no-promotion theorem.
+  graph_new_artifact_delta: |-
+    New denied-row payload-splice mutation corpus showing accepted original and extension witness/payload packages cannot promote P723 minimal denial representatives into P732 admissible certificate evidence.
+  source_paths_or_urls:
+    - agent_system.yaml
+    - agent_scheduler/RESEARCH_AGENT_SYSTEM.md
+    - agent_scheduler/PROBLEM_SELECTION_STANDARDS.md
+    - agent_scheduler/prompts/researcher_turn.md
+    - ../reports/portfolio_graph/portfolio_graph.md
+    - ../reports/portfolio_graph/duplicate_risk_report.md
+    - ../reports/portfolio_graph/watch_status.json
+    - ../reports/research_directions/research_directions.md
+    - ../reports/research_directions/archive_index.md
+    - ../reports/research_directions/research_directions.json
+    - ../reports/research_directions/papers/certificate_multiplier_controls.md
+    - problem_722_p679_accepted_witness_validator_replay_manifest/workstreams/P722-W01-p679-accepted-witness-validator-replay/report.json
+    - problem_722_p679_accepted_witness_validator_replay_manifest/workstreams/P722-W01-p679-accepted-witness-validator-replay/p679_validator_replay_rows.csv
+    - problem_723_p679_denial_reason_minimal_counterexample_corpus/workstreams/P723-W01-p679-denial-reason-minimal-counterexample-corpus/report.json
+    - problem_723_p679_denial_reason_minimal_counterexample_corpus/workstreams/P723-W01-p679-denial-reason-minimal-counterexample-corpus/p679_minimal_denial_rows.csv
+    - problem_730_p679_family_adapter_extension_partition/workstreams/P730-W01-p679-family-adapter-extension-partition/extension_partition_rows.csv
+    - problem_732_p679_original_extension_certificate_admission_surface/workstreams/P732-W01-p679-original-extension-certificate-admission-surface/report.json
+    - problem_732_p679_original_extension_certificate_admission_surface/workstreams/P732-W01-p679-original-extension-certificate-admission-surface/p679_admission_surface_rows.csv
+    - problem_735_p679_denied_source_splice_nonpromotion_falsifier/workstreams/P735-W01-p679-denied-source-splice-nonpromotion-falsifier/report.json
+    - problem_737_p679_accepted_payload_swap_nonpromotion_falsifier/workstreams/P737-W01-p679-accepted-payload-swap-nonpromotion-falsifier/report.json
+  publication_triage:
+    schema_version: publication_triage_v1
+    source: worker_result
+    abstract: |-
+      W01 completed a denied-row accepted witness/payload splice falsifier in the certificate_multiplier_controls lane. The artifact tests whether a P723 minimal denied P679 row can be promoted by borrowing an accepted witness/payload package from the P722 original accepted rows or P730 extension accepted rows, cross-checked through the P732 admission surface. Across 19,200 splices over 80 denied rows and 240 accepted payload packages, no mutation becomes admissible certificate evidence and no P011 validator acceptance is promoted after splice. The route is RSA-factorization specific and negative-result bounded; it does not claim factor recovery, new witness construction, or practical RSA breakage.
+    what_happened: |-
+      The worker built `workstreams/P738-W01-p679-denied-payload-splice-nonpromotion-falsifier/` with `build_p679_denied_payload_splice.py`, `report.json`, `denied_payload_splice_rows.csv`, `P679DeniedPayloadSplice.lean`, and `RESULT.md`. The builder parsed the named P723, P722, P730, and P732 inputs, checked P735/P737 reports as duplicate-sensitive controls, selected exactly 80 P723 minimal denied representatives, 136 original accepted witness/payload packages, and 104 extension accepted witness/payload packages, and generated all 80*240 denied-row payload splices. The report records zero payload-splice admissions, zero P011 validator acceptances after splice, zero denied-class misclassifications, zero invented payload fields, zero inferred row identities, zero predecessor-row promotions, zero solver/search executions, and zero unsupported factor claims.
+    why_it_matters: |-
+      Appendix-scale negative result for the certificate_multiplier_controls lane: even valid P679 witness/payload packages remain row-local evidence. A non-specialist reader can see that an accepted payload cannot be moved to a denied row to manufacture RSA factor evidence; the result supports the paper's no-private-inference and fail-closed source-control thesis.
+    stopped_because: "The bounded W01 denied payload-splice mutation corpus completed with no admissions or unsupported promotions; further solver work would require a future graph-backed nonduplicate delta."
+    stop_category: goal_achieved
+    stop_label: "denied payload-splice nonpromotion corpus complete"
+    recommendation: appendix_or_footnote
+    recommendation_label: "Use W01 as certificate-control appendix evidence"
+    meta_review_score_100: 78
+    novelty_usefulness_score_100: 80
+    progress_score_100: 100
+    confidence_score_100: 82
+    evidence_kind: mixed_evidence
+    evidence_label: "CPU-local mutation corpus plus Std-only Lean skeleton"
+    started_at: "2026-05-25T14:33:52Z"
+    stopped_at: "2026-05-25T14:50:15Z"
+
+status:
+  lifecycle: complete
+  manager_review_required: false
+  active_work_order: ""
+  last_completed_work_order: P738-W01-p679-denied-payload-splice-nonpromotion-falsifier

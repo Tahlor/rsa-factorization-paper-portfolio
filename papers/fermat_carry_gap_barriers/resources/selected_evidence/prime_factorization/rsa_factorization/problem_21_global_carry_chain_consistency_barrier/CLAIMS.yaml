@@ -1,0 +1,50 @@
+claims:
+  - id: P021-W01-C1
+    status: supported_by_artifact
+    updated_at: "2026-05-21T23:34:35Z"
+    statement: >-
+      The P021-W01 public-N global schoolbook carry-prefix counter completes
+      exactly on two deterministic generated balanced semiprime samples at
+      24 and 32 total bits, with at least 40 percent nonpublic forced-bit
+      fraction and no singleton mismatches. This meets the W01 positive
+      continuation metric only for those two adjacent small sizes. At 40 and
+      48 total bits both deterministic samples hit the 250,000 live-state
+      CPU-local cutoff after 19 processed columns with 262,144 live states and
+      zero nonpublic forced-bit fraction, so no larger-size positive claim is
+      supported.
+    evidence:
+      - problem_21_global_carry_chain_consistency_barrier/workstreams/P021-W01-global-carry-branch-counter/global_carry_branch_counter.py
+      - problem_21_global_carry_chain_consistency_barrier/workstreams/P021-W01-global-carry-branch-counter/results.json
+      - problem_21_global_carry_chain_consistency_barrier/workstreams/P021-W01-global-carry-branch-counter/RESULT.md
+    scope: >-
+      Limited to the implemented labeled carry-prefix state space, deterministic
+      generated balanced semiprime samples at 24, 32, 40, and 48 total bits,
+      and the recorded CPU-local cutoff. The positive continuation claim is
+      limited to the 24-bit and 32-bit W01 metric. The claim does not assert a
+      practical RSA break, does not use private factor bits for pruning, does
+      not settle all global carry-propagation rules, and does not make SAT/SMT,
+      GNFS, or Coppersmith claims.
+  - id: P021-W02-C1
+    status: supported_by_artifact
+    updated_at: "2026-05-21T23:55:00Z"
+    statement: >-
+      In the P021-W01 labeled public-N schoolbook carry-prefix state space, the
+      early live-state doubling is explained by the public column recurrence:
+      after the odd low-bit column and before the balanced top-bit column, the
+      new factor bits enter the column parity equation only as p_k + q_k, so
+      each live prefix has exactly two parity-compatible successors. W01's
+      24-bit and 32-bit exact rows first stop this simple doubling at their
+      top-bit columns, while the 40-bit and 48-bit rows hit the 250,000
+      live-state cutoff at column 18 with zero nonpublic forced-bit fraction
+      before the top-bit constraint can reduce the prefix branching.
+    evidence:
+      - problem_21_global_carry_chain_consistency_barrier/workstreams/P021-W02-carry-prefix-growth-note/RESULT.md
+      - problem_21_global_carry_chain_consistency_barrier/workstreams/P021-W01-global-carry-branch-counter/results.json
+      - problem_21_global_carry_chain_consistency_barrier/workstreams/P021-W01-global-carry-branch-counter/global_carry_branch_counter.py
+    scope: >-
+      Limited to the public recurrence argument and W01 deterministic generated
+      balanced semiprime rows at 24, 32, 40, and 48 total bits. The claim is a
+      branch-growth barrier for this implemented carry-successor route, not a
+      practical RSA break, not a general factoring theorem, not a SAT/SMT,
+      GNFS, or Coppersmith claim, and not a theorem for all possible global
+      carry-propagation mechanisms.

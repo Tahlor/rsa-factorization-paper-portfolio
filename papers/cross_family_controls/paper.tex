@@ -1,0 +1,134 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+
+\newtheorem{definition}{Definition}
+\newtheorem{proposition}{Proposition}
+
+\title{Cross-Family Controls and Research-Context Hygiene}
+\author{Prime Factorization Research Portfolio}
+\date{May 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+This paper is a methodology paper for a local RSA-semiprime research
+portfolio.  It collects cross-family positive controls, duplicate-risk gates,
+guard cutsets, mutation suites, and context-packing rules.  The purpose is not
+to announce a cryptanalytic result.  The purpose is to explain how the
+portfolio keeps future work focused without mistaking organization, aggregate
+counts, or dashboard summaries for new factor evidence.
+\end{abstract}
+
+\section{Why a Methodology Paper Is Needed}
+
+Large exploratory projects accumulate many artifacts.  Some are proofs, some
+are scripts, some are dead ends, and some are indexes that make other work
+easier to find.  Without careful labels, a reader can confuse these categories.
+For RSA-semiprime work, that confusion is dangerous because the words
+``certificate'', ``witness'', and ``positive control'' sound close to
+``factorization''.  This paper records the controls that prevent that mistake.
+
+The mathematical background remains ordinary RSA and elementary number theory
+\cite{rsa1978,hac1996,shoup2008}.  The formal background is proof checking and
+replay: a theorem prover such as Lean can check exact statements, while replay
+scripts can check finite tables and mutation rows \cite{lean2015}.  Neither
+one turns a dashboard into a factorization.
+
+\section{Definitions}
+
+\begin{definition}[Positive control]
+A positive control is a deliberately small case where the expected endpoint is
+known and the checker should accept.  It tests the checker, not the difficulty
+of RSA.
+\end{definition}
+
+\begin{definition}[Negative control]
+A negative control is a deliberately damaged or incomplete row that should be
+rejected.  It shows that the checker fails closed when required evidence is
+missing.
+\end{definition}
+
+\begin{definition}[Context hygiene]
+Context hygiene is the practice of recording what an artifact is allowed to
+prove, what it is not allowed to prove, and which future tasks should not be
+reopened without new evidence.
+\end{definition}
+
+\section{Guard Cutsets and Nonpromotion}
+
+P751 maps composite non-evidence closure states to guard cutsets.  Intuitively,
+a guard cutset is a small set of missing requirements that blocks promotion.
+If a row lacks row-local package evidence, a theorem label, or a source
+contract, then adding aggregate counts should not repair it.  P746 reinforces
+that rule by constructing aggregate/count-only signatures and verifying that
+they do not substitute for row-local package evidence.
+
+\begin{proposition}[Aggregate summaries are not evidence]
+Within this portfolio, a count, digest, admission-class summary, or row-order
+free bag is not factor evidence unless it points to row-local payloads that
+already satisfy the relevant endpoint contract.
+\end{proposition}
+
+\begin{proof}
+The proposition is a methodology rule backed by the copied P746 and P751
+artifacts.  A summary can describe evidence but cannot replace the fields used
+by the verifier.  Mutation rows that remove those fields are expected to fail,
+and the retained reports record that behavior.
+\end{proof}
+
+\section{Cross-Family Positive Controls}
+
+P078 supplies a close-prime square-method first-success gate.  It is useful as
+a positive control because the first-success behavior is mathematically
+transparent.  P403, P411, and P412 package cross-family theorem labels and
+mutation suites.  P409, P427, and P435 handle public/private positive-control
+risk rows.  P642 checks retained bridge manifest soundness for completed
+bridges.
+
+These artifacts do not form a cryptanalytic chain.  They form a quality
+control chain.  Their value is that future papers can cite them when they need
+to show that a checker accepts true toy endpoints and rejects malformed
+packages.
+
+\section{Duplicate-Risk and Missing-Identity Controls}
+
+P355 records missing-identity blocker classes.  The simple idea is that two
+rows can look related without having the same theorem surface, source labels,
+or endpoint payload.  A duplicate-risk gate prevents the portfolio from
+counting such rows as independent confirmations.  It also prevents a later
+paper from reopening closed work merely because the same idea reappears under
+a slightly different name.
+
+\section{Novelty and Limits}
+
+The novelty here is organizational and local.  The paper packages guard
+cutsets, positive controls, mutation suites, duplicate-risk gates, and context
+handoffs into a reusable research hygiene layer.  It does not claim a new
+property of RSA.  It does not claim that graph organization, dashboard state,
+or context compression gives factor evidence.  Those are tools for managing
+research, not tools for factoring $N$.
+
+\section{Reproducibility}
+
+The folder contains 88 selected evidence files and 61 resolved claim artifacts.
+The demo \path{demos/package_guard_demo.py} checks a tiny package row and
+rejects rows with missing local payload fields.  It is a miniature model of
+the nonpromotion rule; the real evidence is in the copied P751, P746, P403,
+P411, P427, P409, P435, and P642 artifacts.
+
+\section{Conclusion}
+
+Cross-family controls make the other papers safer to read.  They state which
+small examples are positive controls, which damaged examples are negative
+controls, and which summaries are only summaries.  That discipline prevents
+the portfolio from mistaking packaging for proof or proof management for a new
+RSA attack.
+
+\bibliographystyle{plain}
+\bibliography{references}
+
+\end{document}

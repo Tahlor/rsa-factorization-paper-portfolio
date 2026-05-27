@@ -1,0 +1,85 @@
+problem:
+  id: problem_132
+  title: "Factor-Certificate Public-Discovery Permission Lean Gate"
+  slug: factor_certificate_public_discovery_permission_lean_gate
+  created_at: 2026-05-22T23:29:32Z
+  source_candidate: "candidate_factor_certificate_public_discovery_permission_lean_gate_20260522T230536Z"
+  contribution_route: "unpublished_formalization"
+  source_type: "self_originated"
+  summary: |-
+    Formalize when a retained factor certificate is verification-only, factor-seeded, or public-discovery evidence.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "lean_proof"
+  success_metric: |-
+    Classify P011 valid/invalid certificate fixtures, all P091 payload-normal-form rows, P102 23 provenance rows, and all P115 source-family rows with zero expected-outcome drift; Lean must reject factor_seeded_verification_only and malformed_certificate labels from public-discovery status.
+  baseline: |-
+    P011 proof-carrying certificate kernel, P091 payload normal form, P102 factor-seeded provenance linter, and P115 certificate source-family public-discovery contract.
+  selection_score: "9"
+  selection_rationale: |-
+    The candidate gives the frontier a reusable certificate gate: a verified factor certificate is useful evidence, but it must not be advertised as public RSA factorization unless the provenance label permits discovery rather than verification.
+  first_artifact: |-
+    Build a CPU table that joins P011/P091/P102/P115 certificate labels and a Lean skeleton whose permission predicate accepts only direct divisor-product or square-congruence endpoint payloads with public-discovery provenance.
+  claim_boundary: |-
+    Finite certificate payload and provenance labels only; no new factor discovery, hidden leakage detection, relation search, Coppersmith/lattice/GNFS improvement, remote compute, GPU use, or practical RSA break.
+  stop_condition: |-
+    Stop if P115 already encodes the same Lean permission predicate, if certificate rows cannot be joined without invented provenance, or if the task becomes table packaging only.
+  paper_potential: |-
+    Section potential: a plain-English certificate ladder showing that a certificate can prove a supplied factor is correct without proving how it was found. This is useful for publication triage because it keeps proof-carrying artifacts valuable while preventing overclaims.
+  next_thread_to_tug: |-
+    Normalize the P115 source-family labels against P091 payload fields, then state the smallest Lean predicate that grants public-discovery permission.
+  right_problem_rationale: |-
+    Fits the active frontier as an exact certificate boundary around RSA semiprime factor evidence, starting from local rows and a Lean-checkable skeleton.
+  deprecation_check: |-
+    Deprecate before promotion if the exact permission predicate is already present in P115, if P102/P115 row labels cannot be joined deterministically, or if no new formal claim remains beyond prose.
+  source_motivation: |-
+    P011 and P091 provide checkable certificate payloads, P102 separates factor-seeded provenance from public search evidence, and P115 classifies certificate source families. A formal permission layer would make that distinction durable.
+  data_and_compute_plan: |-
+    CPU-local JSON replay and Std-only Lean finite predicate; no external downloads, GPUs, paid APIs, private credentials, bounties, leaderboards, or remote accelerators.
+  source_paths_or_urls:
+    - problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W01-factor-certificate-kernel/factor_certificate_kernel.lean
+    - problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/valid_certificates.json
+    - problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/validation_report.json
+    - problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/SharedFactorPayload.lean
+    - problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W01-factor-seeded-provenance-linter/provenance_linter_report.json
+    - problem_115_certificate_source_family_public_discovery_contract_gate/workstreams/P115-W01-certificate-source-family-public-discovery-linter/certificate_source_family_public_discovery_report.json
+  publication_triage:
+    schema_version: publication_triage_v1
+    source: manager_closure_20260522T234307Z
+    abstract: |-
+      Problem 132 produced a checked public-discovery permission gate for retained RSA-style factor-certificate rows. W01 joined 4 P011 certificate fixtures, all 10 P091 payload-normal-form rows, all 23 P102 provenance rows, and all 176 P115 source-family rows with zero expected-outcome drift, zero joined-row mismatches, and zero unsupported public-discovery rows inherited from P115. The Lean predicate grants public-discovery permission only when an accepted row has a public-candidate payload shape and an explicit retained public-discovery provenance label; checked fixture theorems reject factor-seeded verification-only, verification-only accepted, malformed/rejected, explicit side-information, and transfer-only labels. This is a finite permission boundary, not a new factor-discovery method or RSA break.
+    what_happened: "W01 completed the CPU join table and Lean permission predicate: 213 retained rows covered, two retained public-discovery endpoint rows permitted, zero drift/mismatches, and 11 Lean theorem names checked without sorry/admit/axiom/unsafe."
+    why_it_matters: |-
+      The result makes a reusable publication boundary precise: proof-carrying certificates can verify supplied factor material, while public-discovery language requires retained provenance permission and fails closed for supplied, malformed, transfer-only, or side-information rows.
+    stopped_because: "The declared finite Lean gate is complete; further work would be paper packaging or a stronger row-encoding bridge, not another necessary RSA-factorization solver step inside P132."
+    stop_category: goal_achieved
+    stop_label: "finite public-discovery permission Lean gate complete"
+    recommendation: section_in_publication
+    recommendation_label: "Use as certificate-permission section or appendix gate"
+    meta_review_score_100: 73
+    novelty_usefulness_score_100: 79
+    progress_score_100: 92
+    confidence_score_100: 82
+    evidence_kind: mixed_evidence
+    evidence_label: "CPU-local retained-row join plus checked Lean permission predicate"
+    started_at: "2026-05-22T23:29:32Z"
+    stopped_at: "2026-05-22T23:43:07Z"
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: "2026-05-22T23:43:07Z"
+  closed_by: "problem_132_manager"
+  close_reason: "success metric met; public-discovery permission Lean gate complete"
+  close_decision_basis: |-
+    P132-W01 covers 213 retained finite rows: 4 P011 fixture rows, 10 P091
+    payload-normal-form rows, 23 P102 provenance rows, and 176 P115
+    source-family rows. The self-test reports zero expected-outcome drift,
+    zero joined-row mismatches, zero inherited unsupported public-discovery
+    rows, and exactly two retained public-discovery endpoint rows. Lean checks
+    the finite permission predicate and fixture theorems rejecting
+    factor-seeded verification-only, verification-only accepted,
+    malformed/rejected, explicit side-information endpoint, and transfer-only
+    labels. No further narrow solver work order is opened because the remaining
+    useful activity is paper packaging or an optional stronger row-encoding
+    bridge, not required evidence for this problem's success metric.

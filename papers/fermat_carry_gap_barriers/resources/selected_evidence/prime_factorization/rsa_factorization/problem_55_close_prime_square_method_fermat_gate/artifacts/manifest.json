@@ -1,0 +1,58 @@
+{
+  "artifacts": [
+    {
+      "commands": [],
+      "created_at": "2026-05-22T07:27:07Z",
+      "description": "W01 result summary with commands, pass/fail criteria, decisions, and claim boundaries.",
+      "parameters": {
+        "durable_state_recommendation": "close_as_fermat_equivalent"
+      },
+      "path": "problem_55_close_prime_square_method_fermat_gate/workstreams/P055-W01-close-prime-square-method-fermat-gate/RESULT.md",
+      "sha256": "89c2f82da54ec2dc86f5762ee1e427331c38e4e4f7a205aa40934e7647691d7a",
+      "type": "result_note"
+    },
+    {
+      "commands": [
+        "python3 problem_55_close_prime_square_method_fermat_gate/workstreams/P055-W01-close-prime-square-method-fermat-gate/close_prime_square_gate.py --self-test",
+        "python3 problem_55_close_prime_square_method_fermat_gate/workstreams/P055-W01-close-prime-square-method-fermat-gate/close_prime_square_gate.py --update-manifest"
+      ],
+      "created_at": "2026-05-22T07:27:07Z",
+      "description": "Pure-Python deterministic generator/checker for the P055 close-prime square-method Fermat gate.",
+      "parameters": {
+        "families": [
+          "constant_half_gap",
+          "logarithmic_half_gap",
+          "power_of_two_half_gap",
+          "square_root_scale_toy_half_gap",
+          "fixed_bit_window_half_gap"
+        ],
+        "row_count": 5,
+        "seed": "P055-W01-deterministic-close-prime-square-gate-v1"
+      },
+      "path": "problem_55_close_prime_square_method_fermat_gate/workstreams/P055-W01-close-prime-square-method-fermat-gate/close_prime_square_gate.py",
+      "sha256": "3b4556e2c98874e0cd6c17defa1bffb2fd663c82089cb7d4c3618c29b0d1dee1",
+      "type": "checker_script"
+    },
+    {
+      "commands": [
+        "python3 problem_55_close_prime_square_method_fermat_gate/workstreams/P055-W01-close-prime-square-method-fermat-gate/close_prime_square_gate.py --self-test",
+        "python3 problem_55_close_prime_square_method_fermat_gate/workstreams/P055-W01-close-prime-square-method-fermat-gate/close_prime_square_gate.py --update-manifest",
+        "python3 -m json.tool problem_55_close_prime_square_method_fermat_gate/workstreams/P055-W01-close-prime-square-method-fermat-gate/close_prime_square_gate_report.json >/dev/null",
+        "python3 -m json.tool problem_55_close_prime_square_method_fermat_gate/artifacts/manifest.json >/dev/null"
+      ],
+      "created_at": "2026-05-22T07:27:07Z",
+      "description": "Compact JSON report comparing recurrence and predictive x-scan candidates against exact Fermat offsets.",
+      "parameters": {
+        "certificate_failures": 0,
+        "family_count": 5,
+        "strict_reductions_over_fermat": 0
+      },
+      "path": "problem_55_close_prime_square_method_fermat_gate/workstreams/P055-W01-close-prime-square-method-fermat-gate/close_prime_square_gate_report.json",
+      "sha256": "12e4495cfe37e256d0ad8fba492f97b78f77e940320ae806e6591aab483f2d46",
+      "type": "json_report"
+    }
+  ],
+  "created_at": "2026-05-22T07:23:55Z",
+  "problem": "problem_55",
+  "updated_at": "2026-05-22T07:27:07Z"
+}

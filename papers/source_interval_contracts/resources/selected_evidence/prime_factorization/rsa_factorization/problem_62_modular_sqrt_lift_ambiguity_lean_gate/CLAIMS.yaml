@@ -1,0 +1,64 @@
+claims:
+  - id: P062-manager-scope-20260522
+    status: superseded_by_checked_w01
+    statement: >-
+      P062 was scoped to a finite Lean/CPU source gate for P016-W02's modular
+      square-root lift ambiguity certificate: the public predicate
+      `r^2 - N is a square modulo M` should be shown non-singleton for at
+      least one named final row, and preferably for the compact 30-row
+      certificate, without starting a new lift search. W01 achieved this scope;
+      the checked W01 claims below are the durable evidence-bearing claims.
+    evidence:
+      - problem_16_modular_square_root_lift_gate/STATUS.md
+      - problem_16_modular_square_root_lift_gate/workstreams/P016-W02-final-row-ambiguity-certificate/RESULT.md
+      - problem_16_modular_square_root_lift_gate/workstreams/P016-W02-final-row-ambiguity-certificate/FINITE_AMBIGUITY_THEOREM_TARGET.md
+      - problem_16_modular_square_root_lift_gate/workstreams/P016-W02-final-row-ambiguity-certificate/final_row_ambiguity_certificate.json
+      - problem_62_modular_sqrt_lift_ambiguity_lean_gate/manager_reviews/20260522T081341Z_manager_review.md
+      - problem_62_modular_sqrt_lift_ambiguity_lean_gate/manager_reviews/20260522T082301Z_manager_closure.md
+    limitations:
+      - The inherited certificate is finite and covers only the named P016-W02 rows.
+      - No factor recovery, practical RSA break, asymptotic speedup, Coppersmith
+        handoff, GNFS relevance, hidden leakage, GPU result, or remote-compute
+        result is claimed.
+  - id: P062-W01-checked-public-predicate-nonunique
+    status: checked
+    statement: >-
+      Lean 4.29.1 checks the finite public-predicate non-singleton witness theorem
+      `P062W01.row_00_pow2_to_2_pow_8_bits32_sample0_public_predicate_nonunique`
+      for the smallest P016-W02 row, proving
+      `PublicPredicate 3803090353 256 57`,
+      `PublicPredicate 3803090353 256 31`, and
+      `57 % 256 != 31 % 256` under the W01 natural-number public predicate.
+      The same generated Lean file checks theorem-shaped true-residue,
+      witness-residue, and nonunique declarations for all 30 named P016-W02 rows;
+      the theorem names are listed in `replay_summary.json`.
+    evidence:
+      - problem_62_modular_sqrt_lift_ambiguity_lean_gate/workstreams/P062-W01-final-row-ambiguity-lean-gate/final_row_public_predicate_witnesses.lean
+      - problem_62_modular_sqrt_lift_ambiguity_lean_gate/workstreams/P062-W01-final-row-ambiguity-lean-gate/replay_summary.json
+      - problem_62_modular_sqrt_lift_ambiguity_lean_gate/workstreams/P062-W01-final-row-ambiguity-lean-gate/RESULT.md
+    commands:
+      - lean problem_62_modular_sqrt_lift_ambiguity_lean_gate/workstreams/P062-W01-final-row-ambiguity-lean-gate/final_row_public_predicate_witnesses.lean
+      - rg -n "s[o]rry|adm[i]t|ax[i]om|uns[a]fe" problem_62_modular_sqrt_lift_ambiguity_lean_gate/workstreams/P062-W01-final-row-ambiguity-lean-gate
+    limitations:
+      - Finite claim over the named P016-W02 rows only.
+      - The public Lean theorem uses `N`, `M`, residue values, and explicit square
+        witnesses; it does not prove factor recovery or uniqueness of Fermat data.
+      - No practical RSA break, asymptotic speedup, Coppersmith handoff, hidden
+        leakage, GNFS relevance, GPU result, remote-compute result, or new modulus
+        family is claimed.
+  - id: P062-W01-cpu-replay-zero-mismatches
+    status: checked
+    statement: >-
+      The W01 CPU-local replay of the P016-W02 certificate covers 30 final rows,
+      five modulus families, and the six-row bit-size/sample grid, with every
+      recorded verification flag true and zero fixture mismatches.
+    evidence:
+      - problem_62_modular_sqrt_lift_ambiguity_lean_gate/workstreams/P062-W01-final-row-ambiguity-lean-gate/replay_emit_final_row_ambiguity.py
+      - problem_62_modular_sqrt_lift_ambiguity_lean_gate/workstreams/P062-W01-final-row-ambiguity-lean-gate/replay_summary.json
+      - problem_62_modular_sqrt_lift_ambiguity_lean_gate/workstreams/P062-W01-final-row-ambiguity-lean-gate/coverage_table.md
+    commands:
+      - python3 problem_62_modular_sqrt_lift_ambiguity_lean_gate/workstreams/P062-W01-final-row-ambiguity-lean-gate/replay_emit_final_row_ambiguity.py --self-test
+    limitations:
+      - Replay uses only the existing P016-W02 certificate and does not create new
+        semiprimes, modulus families, or search rows.
+      - Coverage is finite and limited to the named P016-W02 rows.

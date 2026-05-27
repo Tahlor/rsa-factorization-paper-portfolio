@@ -1,0 +1,75 @@
+{
+  "fixture_set": "valid_certificates",
+  "cases": [
+    {
+      "name": "w01_square_minus_N15",
+      "expected": "accept",
+      "certificate": {
+        "format": "p011-factor-certificate-v1",
+        "variant": "square_congruence_gcd_minus",
+        "N": 15,
+        "x": 4,
+        "y": 1,
+        "branch": "minus",
+        "d": 3,
+        "congruence_mod_N": {
+          "x_squared_mod_N": 1,
+          "y_squared_mod_N": 1
+        },
+        "gcd_equality": {
+          "branch": "minus",
+          "value": 3
+        },
+        "strict_bounds": {
+          "one_lt_d": true,
+          "d_lt_N": true
+        }
+      }
+    },
+    {
+      "name": "square_plus_N15",
+      "expected": "accept",
+      "certificate": {
+        "format": "p011-factor-certificate-v1",
+        "variant": "square_congruence_gcd_plus",
+        "N": 15,
+        "x": 4,
+        "y": 1,
+        "branch": "plus",
+        "d": 5,
+        "congruence_mod_N": {
+          "x_squared_mod_N": 1,
+          "y_squared_mod_N": 1
+        },
+        "gcd_equality": {
+          "branch": "plus",
+          "value": 5
+        },
+        "strict_bounds": {
+          "one_lt_d": true,
+          "d_lt_N": true
+        }
+      }
+    },
+    {
+      "name": "w01_direct_product_N21",
+      "expected": "accept",
+      "certificate": {
+        "format": "p011-factor-certificate-v1",
+        "variant": "direct_product",
+        "N": 21,
+        "d": 3,
+        "e": 7,
+        "product_equality": {
+          "d_times_e": 21,
+          "N": 21
+        },
+        "strict_bounds": {
+          "one_lt_d": true,
+          "d_lt_N": true
+        }
+      }
+    }
+  ]
+}
+

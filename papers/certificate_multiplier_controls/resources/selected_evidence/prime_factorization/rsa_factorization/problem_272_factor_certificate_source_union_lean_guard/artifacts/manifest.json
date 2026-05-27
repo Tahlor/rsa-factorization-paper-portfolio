@@ -1,0 +1,166 @@
+{
+  "artifacts": [
+    {
+      "commands": [
+        "lean problem_272_factor_certificate_source_union_lean_guard/workstreams/P272-W01-factor-certificate-source-union-lean-guard/P272SourceUnionGuard.lean",
+        "python3 problem_272_factor_certificate_source_union_lean_guard/workstreams/P272-W01-factor-certificate-source-union-lean-guard/p272_source_union_guard_replay.py --self-test",
+        "python3 problem_272_factor_certificate_source_union_lean_guard/workstreams/P272-W01-factor-certificate-source-union-lean-guard/p272_source_union_guard_replay.py --self-test --update-manifest"
+      ],
+      "constructor_counts": {
+        "invalid_certificate_mutation": 27,
+        "payload_deleted": 3,
+        "positive_local_control": 3,
+        "private_control_only": 6,
+        "public_discovery_without_payload": 3,
+        "retained_endpoint_payload": 1,
+        "schema_denied": 4,
+        "unsupported_certificate_claim": 3
+      },
+      "duplicate_or_supersession_check": {
+        "finding": "not a duplicate; W01 adds a P272-specific finite replay and Lean theorem file",
+        "p232": "related P232 mutation guard exists, but it does not model P246 source-union row labels plus P236 schema buckets as the P272 closed constructor vocabulary",
+        "p236": "related P236 schema core exists, but it is endpoint-schema context rather than a P246/P262 factor-certificate source-union guard",
+        "p246": "P246 supplies the source-union audit table without a new P272 Lean guard",
+        "p262": "P262 independently verifies P216/P232/P246 reconciliation without adding a P272 source-union Lean guard"
+      },
+      "inputs": [
+        {
+          "key": "p216_report",
+          "path": "problem_216_factor_certificate_public_private_control_mutation_suite/workstreams/P216-W01-factor-certificate-control-mutation-suite/mutation_suite_report.json",
+          "sha256": "4dcde64a4face1d48efc92fd64e5f71edaec8a3c8e0526954305664616e255cf"
+        },
+        {
+          "key": "p216_table",
+          "path": "problem_216_factor_certificate_public_private_control_mutation_suite/workstreams/P216-W01-factor-certificate-control-mutation-suite/mutation_table.csv",
+          "sha256": "dbd73ab72b51668a5a63d125de49b5e947b88e25029c530c4dc4d1338ea26467"
+        },
+        {
+          "key": "p224_report",
+          "path": "problem_224_endpoint_payload_deletion_monotonicity_formal_barrier/workstreams/P224-W01-endpoint-payload-deletion-monotonicity/p224_endpoint_payload_deletion_monotonicity_report.json",
+          "sha256": "157ea283ae75feebc125d7c052347f1955ad90da0d7ede04dddec58867d80774"
+        },
+        {
+          "key": "p224_table",
+          "path": "problem_224_endpoint_payload_deletion_monotonicity_formal_barrier/workstreams/P224-W01-endpoint-payload-deletion-monotonicity/p224_endpoint_payload_deletion_monotonicity_table.csv",
+          "sha256": "14544c9f8553129d9aa25a01b07b51cfea9a14fd68bada911c3d29de0710ad9a"
+        },
+        {
+          "key": "p232_report",
+          "path": "problem_232_factor_certificate_mutation_lean_guard/workstreams/P232-W01-factor-certificate-mutation-lean-guard/mutation_guard_report.json",
+          "sha256": "f5bf3b50d685491abd89ce30452733278b43550d0cdfc0c1cdfa1340c0add9fa"
+        },
+        {
+          "key": "p232_table",
+          "path": "problem_232_factor_certificate_mutation_lean_guard/workstreams/P232-W01-factor-certificate-mutation-lean-guard/mutation_verdict_table.csv",
+          "sha256": "a2d5742d4b9a1502f9645d65040d4a85c8d8b421fbae2a0b0fcd512838b005c2"
+        },
+        {
+          "key": "p232_lean",
+          "path": "problem_232_factor_certificate_mutation_lean_guard/workstreams/P232-W01-factor-certificate-mutation-lean-guard/FactorCertificateMutationGuard.lean",
+          "sha256": "20dc7855442fb95eab6c6a08d8753930150a725315b9c449c5347937415220d4"
+        },
+        {
+          "key": "p236_report",
+          "path": "problem_236_cross_family_endpoint_schema_lean_core/workstreams/P236-W01-cross-family-endpoint-schema-lean-core/p236_endpoint_schema_report.json",
+          "sha256": "f59c29c7d08cb0a3f2abd5c4755730da17000091a33a4417bcca0aef2df927c5"
+        },
+        {
+          "key": "p236_table",
+          "path": "problem_236_cross_family_endpoint_schema_lean_core/workstreams/P236-W01-cross-family-endpoint-schema-lean-core/p236_constructor_table.csv",
+          "sha256": "d2d038c5253a8c2cf99e9e137aa4431a99cef67190d9d71d1ab9a15ae8b61bc5"
+        },
+        {
+          "key": "p236_lean",
+          "path": "problem_236_cross_family_endpoint_schema_lean_core/workstreams/P236-W01-cross-family-endpoint-schema-lean-core/p236_endpoint_schema_core.lean",
+          "sha256": "235d580f84c0c854907bed9103ed1a91943a5b615ac8a73508d2b2dd49fbea08"
+        },
+        {
+          "key": "p246_report",
+          "path": "problem_246_factor_certificate_mutation_source_union_audit/workstreams/P246-W01-factor-certificate-source-union-audit/p246_factor_certificate_source_union_audit_report.json",
+          "sha256": "1f89ea4082a2d583434fa28ad66599007bd64f62f60da86753106212ae1586e0"
+        },
+        {
+          "key": "p246_table",
+          "path": "problem_246_factor_certificate_mutation_source_union_audit/workstreams/P246-W01-factor-certificate-source-union-audit/p246_factor_certificate_source_union_audit_table.csv",
+          "sha256": "3e9752c68e6d594ba9d0eb8e0bc8f538a1ffa5c316390e4964901b21375d9c44"
+        },
+        {
+          "key": "p262_report",
+          "path": "problem_262_factor_certificate_mutation_guard_independent_verifier/workstreams/P262-W01-factor-certificate-mutation-guard-independent-verifier/p262_factor_certificate_mutation_guard_independent_verifier_report.json",
+          "sha256": "89425a0df3749ccc596c6c5f0fc19b156d9f006aba78685256ceb6d8be53678a"
+        },
+        {
+          "key": "p262_table",
+          "path": "problem_262_factor_certificate_mutation_guard_independent_verifier/workstreams/P262-W01-factor-certificate-mutation-guard-independent-verifier/p262_factor_certificate_mutation_guard_independent_verifier_table.csv",
+          "sha256": "fc54f0a204206d06ae5db6b17618fa4192537abe271e590d1c9fca427b16eefa"
+        }
+      ],
+      "lean_blocker": null,
+      "lean_theorem_names": [
+        "private_control_only_rows_denied",
+        "public_discovery_without_payload_rows_denied",
+        "payload_deleted_rows_denied",
+        "invalid_certificate_mutation_rows_denied",
+        "schema_denied_rows_denied",
+        "unsupported_certificate_claim_rows_denied",
+        "positive_local_control_rows_supported",
+        "retained_endpoint_payload_rows_supported",
+        "private_control_constructor_denied",
+        "public_discovery_without_payload_constructor_denied",
+        "payload_deleted_constructor_denied",
+        "invalid_certificate_mutation_constructor_denied",
+        "schema_denied_constructor_denied",
+        "unsupported_certificate_claim_constructor_denied",
+        "positive_local_control_constructor_supported",
+        "retained_endpoint_payload_constructor_supported"
+      ],
+      "outputs": {
+        "lean_guard": {
+          "path": "problem_272_factor_certificate_source_union_lean_guard/workstreams/P272-W01-factor-certificate-source-union-lean-guard/P272SourceUnionGuard.lean",
+          "sha256": "cbd4dbab7654aebdec34cf4ef62e68d995387aa7564a6b0c851dea86d0f7be8a"
+        },
+        "mapping_table": {
+          "path": "problem_272_factor_certificate_source_union_lean_guard/workstreams/P272-W01-factor-certificate-source-union-lean-guard/p272_source_union_guard_table.csv",
+          "sha256": "b6b8e7a11ead24f13f57ff1ced5138698da439f24883fdff5bc6cf205b80c732"
+        },
+        "replay_script": {
+          "path": "problem_272_factor_certificate_source_union_lean_guard/workstreams/P272-W01-factor-certificate-source-union-lean-guard/p272_source_union_guard_replay.py",
+          "sha256": "eaa393c34dc022fc104f17486827758970eff498c27f8beb204713279a992f7e"
+        },
+        "report": {
+          "path": "problem_272_factor_certificate_source_union_lean_guard/workstreams/P272-W01-factor-certificate-source-union-lean-guard/p272_source_union_guard_report.json",
+          "sha256": "a2d7f4008a3892c03d4fbc2e3f58e0103429376ea26bb648302dcd119295a4ff"
+        },
+        "result": {
+          "path": "problem_272_factor_certificate_source_union_lean_guard/workstreams/P272-W01-factor-certificate-source-union-lean-guard/RESULT.md",
+          "sha256": "46668c65a3fc13789c1754998f6d6c67a761da321e6b389dc6c9b72c9800fb2c"
+        }
+      },
+      "row_counts": {
+        "mapping_records": 47,
+        "p246_bucket_level_records": 5,
+        "p246_row_level_records": 42
+      },
+      "schema": "p272_manifest_artifact_v1",
+      "self_test_status": "passed",
+      "status": "passed",
+      "verdict_counts": {
+        "allowed": 4,
+        "denied": 43
+      },
+      "work_order_id": "P272-W01-factor-certificate-source-union-lean-guard",
+      "zero_drift_counters": {
+        "guard_verdict_mismatches": 0,
+        "invented_endpoint_payload_fields": 0,
+        "invented_row_joins": 0,
+        "invented_source_paths": 0,
+        "schema_supported_denied_records": 0,
+        "silent_drops": 0,
+        "unmapped_certificate_labels": 0,
+        "unsupported_endpoint_promotions": 0
+      }
+    }
+  ],
+  "created_at": "2026-05-23T20:25:34Z",
+  "problem": "problem_272"
+}

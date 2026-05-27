@@ -1,0 +1,95 @@
+problem:
+  id: problem_403
+  title: "Cross-Family Positive-Control Theorem Index"
+  slug: cross_family_positive_control_theorem_index
+  created_at: 2026-05-24T04:53:24Z
+  source_candidate: "candidate_cross_family_positive_control_theorem_index_20260524T041426Z"
+  contribution_route: "unpublished_formalization"
+  source_type: "self_originated"
+  summary: |-
+    Turn the cross-family positive-control ledger into a compact theorem/citation index.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "lean_proof"
+  success_metric: |-
+    Represent all P376 ledger families, preserve duplicate_positive_control_identity_keys=0, unsupported_promotion_rows=0, inferred_cross_family_identities=0, P371 allowed rows=90, P372 positive controls=7, and prove no positive-control constructor implies a new public factorization route.
+  baseline: |-
+    P376 positive-control ledger, P319 publication spine, P330 independent boundary replay, P360 source-union Lean surface, P364 deletion rollup, P371 mixed-radix Lean surface, and P372 prime-lattice Lean surface.
+  selection_score: "8"
+  selection_rationale: |-
+    Good publication-triage candidate. Non-specialist triage: positive controls are retained examples used to test the boundary, not new RSA breaks or inferred public factorization routes.
+  first_artifact: |-
+    A theorem/citation index and Lean-checkable finite constructor surface separating inherited positive controls from denied cross-family endpoint claims.
+  claim_boundary: |-
+    Finite cross-family endpoint-positive-control, source-family, theorem-name, and unsupported-promotion rows only. No endpoint discovery, relation generation, factor witness creation, Coppersmith/lattice/GNFS work, remote/GPU compute, paid/private resource, bounty, leaderboard, or practical RSA-break claim is in scope.
+  stop_condition: |-
+    Stop if theorem labels cannot be mapped without inventing cross-family identities, if P376 duplicate or unsupported-promotion counters drift, or if work becomes a generic catalogue rather than endpoint-evidence boundary checking.
+  paper_potential: |-
+    Appendix potential: cross-family positive-control theorem index. It would help readers distinguish finite inherited controls from unsupported endpoint claims across factor certificates, supplied bits, prime-lattice labels, and mutation families.
+  next_thread_to_tug: |-
+    Use P376 ledger rows as the family spine and attach theorem/citation labels from P319/P330/P360/P364/P371/P372.
+  right_problem_rationale: |-
+    Fits the four-slot RSA frontier as a source-backed semiprime factorization barrier with a CPU-local first artifact or Lean-checkable proof skeleton.
+  deprecation_check: |-
+    Deprecate if P376 is extended with the same theorem/citation index before promotion.
+  source_motivation: |-
+    P376 reports P371 allowed supplied-bit rows=90, P372 finite prime-lattice positive controls=7, duplicate positive-control identity keys=0, unsupported promotion rows=0, and P376-inferred cross-family identities=0.
+  data_and_compute_plan: |-
+    CPU-local CSV/JSON/Lean-source reconciliation only; no GPU, remote accelerator, paid API, private credential, bounty, leaderboard, routine GNFS tuning, or practical RSA-break claim.
+  graph_family: |-
+    interval_endpoint_schema
+  predecessor_spine: |-
+    P376 cross-family endpoint positive-control ledger, P319 publication spine, P330 independent boundary replay, P360 source-union Lean surface, P364 deletion rollup, P371 supplied-bit mixed-radix Lean surface, P372 prime-lattice forbidden-label Lean surface
+  graph_duplicate_check: |-
+    Manager graph check 2026-05-24T05:07:56Z: the 2026-05-24T04:59:51Z portfolio graph still flags P403 for duplicate/supersession attention because P376 already supplies the 101-row positive-control ledger and P383 already supplies a public/private positive-control join audit. W01 stayed inside the allowed nonduplicate delta by validating P376 first, attaching explicit P319/P330/P360/P364/P371/P372 theorem or Lean-source labels, and adding a P403-owned finite no-unsupported-promotion Lean surface without inventing cross-family identities. No further solver route remains without becoming duplicate appendix packaging.
+  graph_new_artifact_delta: |-
+    New artifact is a Lean-checkable theorem index over P376 ledger rows and predecessor theorem labels, not a duplicate cross-family narrative.
+  source_paths_or_urls:
+    - problem_376_cross_family_endpoint_positive_control_ledger/workstreams/P376-W01-cross-family-positive-control-ledger/p376_cross_family_positive_control_ledger_report.json
+    - problem_376_cross_family_endpoint_positive_control_ledger/workstreams/P376-W01-cross-family-positive-control-ledger/p376_cross_family_positive_control_ledger.csv
+    - problem_319_cross_family_endpoint_evidence_publication_spine/workstreams/P319-W01-publication-spine-index/p319_publication_spine_report.json
+    - problem_330_cross_family_endpoint_publication_boundary_independent_replay/workstreams/P330-W01-cross-family-boundary-replay/p330_cross_family_boundary_replay_report.json
+    - problem_360_factor_certificate_public_private_source_union_lean_surface/workstreams/P360-W01-lean-source-union-surface/P360SourceUnionSurface.lean
+    - problem_364_endpoint_positive_constructor_deletion_rollup_lean_surface/workstreams/P364-W01-endpoint-positive-constructor-deletion-rollup-lean-surface/p364_endpoint_positive_constructor_deletion_rollup_report.json
+    - problem_371_supplied_bit_mixed_radix_source_boundary_lean_surface/workstreams/P371-W01-supplied-bit-mixed-radix-denial-surface/p371_denial_surface.lean
+    - problem_372_prime_lattice_forbidden_label_independent_lean_surface/workstreams/P372-W01-forbidden-label-independent-lean-surface/p372_forbidden_label_independent_surface.lean
+  publication_triage:
+    schema_version: publication_triage_v1
+    source: manager_review_20260524T050756Z
+    abstract: |-
+      P403-W01 completed the narrow theorem/citation bridge allowed by the graph duplicate boundary. The worker artifact validates the P376 101-row positive-control ledger before attaching labels, emits one P403 theorem-index row per P376 ledger row, preserves P319/P330/P360/P364/P371/P372 family totals, records fail-closed missing or structural attachments, and checks a Std-only Lean no-promotion surface. The report records zero row drops, silent additions, duplicate citation keys, source-path drift, unsupported endpoint/factor promotions, and inferred cross-family identities. This is finite appendix-scale boundary evidence, not an RSA break.
+    what_happened: "W01 built and self-tested the theorem/citation CSV, compact JSON report, manifest entry, result note, and checked Std-only Lean no-promotion surface."
+    why_it_matters: |-
+      Appendix potential: cross-family positive-control theorem index. It would help readers distinguish finite inherited controls from unsupported endpoint claims across factor certificates, supplied bits, prime-lattice labels, and mutation families.
+    stopped_because: "W01 met the narrow nonduplicate artifact delta. Additional solver work would only repackage the P376 ledger, the P383 join audit, or the completed P403 theorem/citation bridge, so the route is closed as appendix/footnote material."
+    stop_category: goal_achieved
+    stop_label: "closed after W01 theorem/citation bridge"
+    recommendation: appendix_or_footnote
+    recommendation_label: "Use as appendix/footnote theorem-index evidence"
+    meta_review_score_100: 62
+    novelty_usefulness_score_100: 80
+    progress_score_100: 100
+    confidence_score_100: 82
+    evidence_kind: mixed_evidence
+    evidence_label: "Deterministic theorem/citation bridge plus checked Std-only Lean no-promotion surface"
+    started_at: "2026-05-24T04:53:24Z"
+    stopped_at: "2026-05-24T05:07:56Z"
+    last_reviewed_at: "2026-05-24T05:07:56Z"
+    active_work_order: ""
+    evidence_paths:
+      - problem_403_cross_family_positive_control_theorem_index/manager_reviews/20260524T045432Z_initial_manager_review.md
+      - problem_403_cross_family_positive_control_theorem_index/manager_reviews/20260524T050756Z_route_closure.md
+      - problem_403_cross_family_positive_control_theorem_index/work_orders/P403-W01-positive-control-theorem-index.yaml
+      - problem_403_cross_family_positive_control_theorem_index/workstreams/P403-W01-positive-control-theorem-index/p403_positive_control_theorem_index_report.json
+      - problem_403_cross_family_positive_control_theorem_index/workstreams/P403-W01-positive-control-theorem-index/p403_positive_control_theorem_index.csv
+      - problem_403_cross_family_positive_control_theorem_index/workstreams/P403-W01-positive-control-theorem-index/P403PositiveControlTheoremIndex.lean
+      - problem_403_cross_family_positive_control_theorem_index/workstreams/P403-W01-positive-control-theorem-index/RESULT.md
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  active_work_order: null
+  closed_at: "2026-05-24T05:07:56Z"
+  last_completed_work_order: P403-W01-positive-control-theorem-index
+  close_decision_basis: |-
+    W01 completed the only nonduplicate solver delta identified by the graph and duplicate-risk review: a P403-owned theorem/citation bridge and checked Std-only no-promotion surface over the fixed P376 ledger. The report and manifest record zero row drops, silent additions, duplicate citation keys, source-path drift, unsupported endpoint/factor promotions, and inferred cross-family identities. Keeping the route active would duplicate P376/P383/P403 packaging rather than create new RSA-factorization evidence.

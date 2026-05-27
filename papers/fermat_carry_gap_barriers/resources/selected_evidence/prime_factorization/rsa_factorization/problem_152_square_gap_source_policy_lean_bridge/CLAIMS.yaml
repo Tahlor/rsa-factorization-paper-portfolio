@@ -1,0 +1,24 @@
+claims:
+  - id: P152-W01-finite-source-policy-lean-bridge
+    status: verified
+    statement: >-
+      The retained P126 720-row source-policy report and P129 469-row
+      endpoint-boundary report can be replayed into a common closed constructor
+      vocabulary with 1189 conserved rows, zero checked inherited-drift or
+      unsupported-public-shortcut guard failures, and public shortcut permission
+      true only for the 15 retained close_prime_first_success constructors.
+    evidence:
+      - problem_152_square_gap_source_policy_lean_bridge/workstreams/P152-W01-source-policy-lean-bridge/source_policy_lean_bridge_report.json
+      - problem_152_square_gap_source_policy_lean_bridge/workstreams/P152-W01-source-policy-lean-bridge/source_policy_permission_theorem.lean
+      - problem_152_square_gap_source_policy_lean_bridge/artifacts/manifest.json
+    verification:
+      - python3 problem_152_square_gap_source_policy_lean_bridge/workstreams/P152-W01-source-policy-lean-bridge/source_policy_lean_bridge_fixture.py --self-test
+      - python3 problem_152_square_gap_source_policy_lean_bridge/workstreams/P152-W01-source-policy-lean-bridge/source_policy_lean_bridge_fixture.py --self-test --update-manifest
+      - lean problem_152_square_gap_source_policy_lean_bridge/workstreams/P152-W01-source-policy-lean-bridge/source_policy_permission_theorem.lean
+    boundaries:
+      - finite retained P126/P129 RSA-style semiprime source-policy rows only
+      - no factor recovery claim
+      - no public-N Fermat shortcut claim
+      - no close-prime detector claim
+      - no supplied balance or phi leakage claim
+      - no asymptotic speedup, Coppersmith/lattice/GNFS progress, GPU/remote compute, or practical RSA-break claim

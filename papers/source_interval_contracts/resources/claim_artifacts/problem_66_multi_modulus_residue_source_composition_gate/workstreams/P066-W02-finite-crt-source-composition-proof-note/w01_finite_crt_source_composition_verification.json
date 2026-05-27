@@ -1,0 +1,48 @@
+{
+  "aggregate_mismatches": [],
+  "claim_boundary": "Finite CRT/direct-enumeration audit for explicitly supplied residue predicates only; public product compatibility is only the phi(M) baseline when gcd(N, M) = 1.",
+  "metrics": {
+    "configuration_count": 4,
+    "family_coverage": {
+      "families": [
+        "one_source_gap_component_1",
+        "one_source_p_component_0",
+        "one_source_sum_component_0",
+        "product_only",
+        "three_source_sum_gap_p_components_0_1_2",
+        "two_source_p_gap_components_0_1",
+        "two_source_sum_gap_components_0_1",
+        "two_source_sum_p_components_0_1"
+      ],
+      "one_source": true,
+      "product_only": true,
+      "three_source": true,
+      "two_source": true
+    },
+    "mismatch_count": 0,
+    "mismatch_row_count": 0,
+    "product_only_phi_mismatch_count": 0,
+    "row_count": 180,
+    "singleton_high_shrinkage_source_label_violations": 0,
+    "three_component_configuration_count": 2,
+    "true_pair_exclusion_rows": 0
+  },
+  "row_failure_count": 0,
+  "row_failures": [],
+  "status": "passed",
+  "w01_inputs": {
+    "problem_66_multi_modulus_residue_source_composition_gate/workstreams/P066-W01-multi-modulus-residue-source-composition-gate/RESULT.md": {
+      "bytes": 3806,
+      "sha256": "dfe46b6e141b10a25efc1c8b692e5cc916e567981a474221c1c4e075e30b614a"
+    },
+    "problem_66_multi_modulus_residue_source_composition_gate/workstreams/P066-W01-multi-modulus-residue-source-composition-gate/multi_modulus_source_composition_gate.py": {
+      "bytes": 24568,
+      "sha256": "d86baee66e9d6c149f55e232fac462b2019bf42596f6979e3223736e73e6d74b"
+    },
+    "problem_66_multi_modulus_residue_source_composition_gate/workstreams/P066-W01-multi-modulus-residue-source-composition-gate/multi_modulus_source_composition_report.json": {
+      "bytes": 648613,
+      "sha256": "518ea29f165650161781543cdf00dc3825e0a3f5cadf6b98ac8f8176aa016722"
+    }
+  },
+  "work_order_id": "P066-W02-finite-crt-source-composition-proof-note"
+}

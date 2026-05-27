@@ -1,0 +1,11 @@
+lean_constructor,vocabulary_kind,source_count,source_evidence,promotion_allowed_by_lean
+ExactIdentity,identity_key_status,0,P342 exact attachment count,True
+AmbiguousFailClosed,attachment_status,8,P342 attachment status cells,False
+MissingFailClosed,attachment_status,104,P342 attachment status cells,False
+EndpointFanoutBlocker,blocker_class,92,P342 cells with explicit P320 row-accounting links,False
+MissingProjectionIdentityKey,blocker_class,0,P342 blocker vocabulary; no explicit P342 row-level P321 links,False
+CoppersmithAggregateOnlyJoinGap,blocker_class,0,P342 blocker vocabulary; no explicit P342 row-level P333 links,False
+SourceFamilyAbsentNoSource,blocker_class,0,P342 blocker vocabulary; not observed in W01 source cells,False
+UnclassifiedFailClosedNoIdentity,blocker_class,20,P342 cells with no explicit P320/P321/P333 row-level identity link,False
+P320Source,blocker_source,92,P342 blocker source cells,False
+NoLinkedSource,blocker_source,20,P342 blocker source cells,False

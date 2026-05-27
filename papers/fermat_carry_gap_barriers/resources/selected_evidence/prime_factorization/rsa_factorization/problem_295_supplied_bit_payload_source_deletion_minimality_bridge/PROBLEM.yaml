@@ -1,0 +1,110 @@
+problem:
+  id: problem_295
+  title: "Supplied-Bit Payload Source Deletion Minimality Bridge"
+  slug: supplied_bit_payload_source_deletion_minimality_bridge
+  created_at: 2026-05-23T21:47:06Z
+  source_candidate: "candidate_supplied_bit_payload_source_deletion_minimality_bridge_20260523T212454Z"
+  contribution_route: "unpublished_formalization"
+  source_type: "self_originated"
+  summary: |-
+    Formalize supplied-bit payload/source deletion minimality as a Lean bridge for finite RSA supplied-bit rows.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "lean_proof"
+  success_metric: |-
+    Replay all 51 P235/P270 data rows with zero drift and zero unmapped labels; Lean must deny supplied_bits_only, mixed_radix_source_only, and endpoint_payload_deleted unless retained endpoint payload evidence is present.
+  baseline: |-
+    P235 supplied-bit payload/source mutation suite, P249 supplied-bit payload-source Lean guard, and P270 independent verifier.
+  selection_score: "9"
+  selection_rationale: |-
+    This is the strongest backlog item because it starts from a complete mutation, guard, and independent-verifier chain and turns a fragile supplied-bit boundary into proof-facing evidence.
+  first_artifact: |-
+    Build a Std-only Lean minimality skeleton with supplied_bits_only, mixed_radix_source_only, endpoint_payload_deleted, retained_endpoint_payload, explicit_prime_bit_source, and unsupported_supplied_bit_endpoint constructors.
+  claim_boundary: |-
+    Finite supplied-prime-bit, mixed-radix, endpoint-payload, source-only, payload-deleted, mutation, Lean-guard, and verifier rows only; no factor search, no hidden leakage discovery, no Coppersmith/lattice/GNFS execution or tuning, no GPU or remote compute, no paid API, no private credential, no bounty, no leaderboard, and no practical RSA-break claim.
+  stop_condition: |-
+    Stop if P235/P249 labels cannot be mapped through P270 exactly, if an equivalent Lean theorem already exists, or if progress requires Coppersmith execution or finding new leaked bits.
+  paper_potential: |-
+    Appendix potential: supplied-bit payload-source deletion minimality. A non-specialist abstract can say supplied prime-bit labels are not RSA factor evidence unless the explicit endpoint payload survives, and a Lean skeleton checks the finite mutation cases.
+  next_thread_to_tug: |-
+    Use P270 reconciliation rows as the spine and map each P235/P249 label into a Lean constructor that distinguishes retained endpoint payload from source-only metadata.
+  right_problem_rationale: |-
+    Fits the RSA supplied-bit barrier frontier and can start from a Lean-checkable proof skeleton over completed local artifacts.
+  deprecation_check: |-
+    Deprecate before promotion if P270 or a successor already proves deletion minimality rather than only independent label reconciliation.
+  source_motivation: |-
+    P235 mutates supplied-bit payload/source evidence, P249 supplies the Lean guard, and P270 independently reconciles the labels. The remaining publishable barrier is a minimality theorem that says source-only or payload-deleted supplied-bit metadata is not endpoint factor evidence.
+  data_and_compute_plan: |-
+    CPU-local replay of existing CSV/JSON rows plus Std-only Lean; no lattice execution, hidden leakage search, GPUs, remote accelerators, paid APIs, private credentials, bounties, leaderboards, or GNFS tuning.
+  source_paths_or_urls:
+    - problem_235_supplied_bit_payload_source_mutation_suite/workstreams/P235-W01-supplied-bit-payload-source-mutation-suite/supplied_bit_payload_source_mutation_report.json
+    - problem_235_supplied_bit_payload_source_mutation_suite/workstreams/P235-W01-supplied-bit-payload-source-mutation-suite/supplied_bit_payload_source_mutation_table.csv
+    - problem_249_supplied_bit_payload_source_lean_guard/workstreams/P249-W01-supplied-bit-payload-source-lean-guard/p249_endpoint_guard.lean
+    - problem_249_supplied_bit_payload_source_lean_guard/workstreams/P249-W01-supplied-bit-payload-source-lean-guard/p249_payload_source_endpoint_mapping.csv
+    - problem_249_supplied_bit_payload_source_lean_guard/workstreams/P249-W01-supplied-bit-payload-source-lean-guard/p249_supplied_bit_payload_source_guard_report.json
+    - problem_270_supplied_bit_payload_source_independent_verifier/workstreams/P270-W01-supplied-bit-payload-source-independent-verifier/p270_supplied_bit_payload_source_independent_verifier_report.json
+    - problem_270_supplied_bit_payload_source_independent_verifier/workstreams/P270-W01-supplied-bit-payload-source-independent-verifier/p270_supplied_bit_payload_source_reconciliation_table.csv
+  publication_triage:
+    schema_version: publication_triage_v1
+    source: manager_closure_20260523T220800Z
+    abstract: |-
+      P295 closed after turning the P235/P249/P270 supplied-bit payload/source
+      chain into a compact deletion-minimality bridge. W01 replays all 51 P270
+      reconciliation rows exactly once, records `deny=50` and `support=1`, and
+      reports zero row drift, zero unmapped labels, zero negative-control
+      endpoint support, zero theorem-name drift, and zero permission
+      mismatches. The Std-only Lean bridge checks the closed P295 constructor
+      vocabulary and proves that supplied-bits-only, mixed-radix-source-only,
+      endpoint-payload-deleted, and unsupported supplied-bit endpoint rows are
+      denied without retained endpoint payload or singleton direct-divisibility
+      evidence. This is finite proof-facing RSA endpoint-evidence hygiene, not
+      public-N factor recovery, leaked-bit discovery, Coppersmith/lattice/GNFS
+      progress, or practical RSA breakage.
+    what_happened: "P295-W01 completed the deterministic CPU-local replay, compact bridge table, JSON report, manifest entry, RESULT note, and Std-only Lean deletion-minimality bridge over the named local P235/P249/P270 artifacts."
+    why_it_matters: |-
+      The result makes the supplied-bit barrier easier to cite: a label saying
+      prime bits were supplied, source metadata is present, or an endpoint
+      payload once existed is not endpoint factor evidence after the endpoint
+      payload is absent or deleted. Support remains only for retained endpoint
+      payload or singleton direct-divisibility evidence inside the named finite
+      artifact set.
+    stopped_because: "The scoped W01 success metric is met. Further solver work would repackage the same finite bridge or broaden into new supplied-bit predicates, new leaked-bit discovery, factor search, Coppersmith/lattice/GNFS work, remote compute, or practical RSA-break claims outside P295's boundary."
+    stop_category: goal_achieved
+    stop_label: "supplied-bit payload-source deletion minimality bridge complete"
+    recommendation: appendix_or_footnote
+    recommendation_label: "Use as supplied-bit barrier appendix material"
+    meta_review_score_100: 70
+    novelty_usefulness_score_100: 78
+    progress_score_100: 100
+    confidence_score_100: 86
+    evidence_kind: formal_verification
+    evidence_label: "CPU-local 51-row replay plus Std-only Lean deletion-minimality bridge"
+    started_at: "2026-05-23T21:47:06Z"
+    stopped_at: "2026-05-23T22:08:00Z"
+    reviewed_at: "2026-05-23T22:08:00Z"
+    evidence_paths:
+      - problem_295_supplied_bit_payload_source_deletion_minimality_bridge/manager_reviews/20260523T214820Z_initial_manager_review.md
+      - problem_295_supplied_bit_payload_source_deletion_minimality_bridge/manager_reviews/20260523T220800Z_closure_review.md
+      - problem_295_supplied_bit_payload_source_deletion_minimality_bridge/work_orders/P295-W01-deletion-minimality-lean-bridge.yaml
+      - problem_295_supplied_bit_payload_source_deletion_minimality_bridge/workstreams/P295-W01-deletion-minimality-lean-bridge/RESULT.md
+      - problem_295_supplied_bit_payload_source_deletion_minimality_bridge/workstreams/P295-W01-deletion-minimality-lean-bridge/p295_deletion_minimality_bridge_report.json
+      - problem_295_supplied_bit_payload_source_deletion_minimality_bridge/workstreams/P295-W01-deletion-minimality-lean-bridge/p295_deletion_minimality_bridge_table.csv
+      - problem_295_supplied_bit_payload_source_deletion_minimality_bridge/workstreams/P295-W01-deletion-minimality-lean-bridge/p295_deletion_minimality_bridge.lean
+      - problem_295_supplied_bit_payload_source_deletion_minimality_bridge/artifacts/manifest.json
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: "2026-05-23T22:08:00Z"
+  closed_by: "problem_295_manager"
+  close_reason: "success metric met; finite supplied-bit payload-source deletion minimality Lean bridge complete"
+  close_decision_basis: |-
+    P295-W01 passes the replay self-test, local Lean check, proof-token scan,
+    JSON parse gate, and manifest parse gate. The artifact validates the named
+    P235/P249/P270 predecessor expectations, represents all 51 P270 rows
+    exactly once, records `deny=50` and `support=1`, reports zero row drift,
+    zero unmapped labels, zero negative-control endpoint support, zero
+    theorem-name drift, and zero permission mismatches, and proves the P295
+    deletion-minimality theorem surface in Std-only Lean. No W02 is opened
+    because the finite formal route is complete and remaining useful work is
+    appendix prose or broader cross-problem supplied-bit barrier integration.

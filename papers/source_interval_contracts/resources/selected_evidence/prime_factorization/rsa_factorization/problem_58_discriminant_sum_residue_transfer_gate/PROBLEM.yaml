@@ -1,0 +1,47 @@
+problem:
+  id: problem_58
+  title: "Discriminant-Sum Residue Transfer Gate"
+  slug: discriminant_sum_residue_transfer_gate
+  created_at: 2026-05-22T07:40:57Z
+  source_candidate: "candidate_discriminant_sum_residue_transfer_gate_20260522T063837Z"
+  contribution_route: "barrier_result"
+  source_type: "self_originated"
+  summary: |-
+    Test whether residue information about p+q transfers to discriminant candidates beyond direct CRT enumeration, or proves a finite ambiguity barrier.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "empirical_demo"
+  success_metric: |-
+    A reproducible benchmark report covers at least 10 moduli and 100 toy rows with zero congruence mismatches, reporting whether any sum-residue row beats direct CRT enumeration by a predeclared 10x metric.
+  baseline: |-
+    P015 discriminant ambiguity catalogue, P026 residue ambiguity lower bound, and P012 sum_mod_m semantics.
+  selection_score: "8"
+  selection_rationale: |-
+    It connects two closed leakage-barrier tracks while preserving exact source and baseline discipline.
+  first_artifact: |-
+    Generate a catalogue that joins toy semiprimes, supplied s=p+q mod M rows, induced D congruences, candidate D counts, factor recovery rows, and direct CRT enumeration baselines.
+  claim_boundary: |-
+    Claims are limited to explicitly supplied sum-residue side information and induced finite discriminant candidate counts. No public-N-only leakage, Coppersmith handoff, or practical RSA break is claimed.
+  stop_condition: |-
+    Stop if all reductions are equivalent to P012 direct CRT enumeration or if no non-singleton ambiguity theorem target remains.
+  paper_potential: |-
+    A finite transfer table for p+q residue leaks, showing exactly when they do or do not resolve discriminant ambiguity.
+  next_thread_to_tug: |-
+    Start with P012 sum_mod_m rows and compute the induced D congruence classes for a small P015-style semiprime fixture set.
+  right_problem_rationale: |-
+    Fits the frontier as a precise semiprime leakage-barrier candidate with a CPU-local first artifact.
+  deprecation_check: |-
+    Deprecate if the transfer is just a change of notation for existing P012/P015 rows or if it requires unsupported ordinary-RSA leakage.
+  source_motivation: |-
+    P015 and P026 isolate discriminant-side ambiguity, while P012 gives exact semantics for sum_mod_m leakage. A transfer gate can decide whether sum residues meaningfully shrink discriminant candidates or remain direct enumeration.
+  data_and_compute_plan: |-
+    CPU-local CRT enumeration, discriminant-square checks, and optional Lean theorem target over finite candidates. No remote compute, accelerators, paid APIs, private credentials, broad leakage intake, GNFS tuning, or lattice sweeps.
+  source_paths_or_urls:
+    - problem_15_discriminant_residue_ambiguity_barrier/workstreams/P015-W01-discriminant-residue-catalogue/discriminant_residue_catalogue_results.json
+    - problem_26_discriminant_residue_ambiguity_lower_bound/STATUS.md
+    - problem_12_independent_mixed_radix_leakage_thresholds/workstreams/P012-W02-mixed-radix-residue-semantics-barrier/mixed_radix_semantics_check.json
+    - problem_27_leakage_source_taxonomy_gate/workstreams/P027-W01-leakage-source-taxonomy-json/leakage_source_taxonomy_report.json
+
+status:
+  lifecycle: closed
+  manager_review_required: false

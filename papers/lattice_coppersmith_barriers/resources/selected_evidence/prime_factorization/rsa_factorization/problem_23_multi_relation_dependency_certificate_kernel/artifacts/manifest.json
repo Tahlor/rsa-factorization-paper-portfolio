@@ -1,0 +1,57 @@
+{
+  "artifacts": [
+    {
+      "path": "problem_23_multi_relation_dependency_certificate_kernel/workstreams/P023-W01-lean-two-relation-dependency-kernel/two_relation_dependency_kernel.lean",
+      "kind": "lean_kernel",
+      "sha256": "7411ad667279b8fcf8b9d0a4978f1f6aa91f1c88378b6e890a898e06a2a6256e",
+      "commands": [
+        "lean problem_23_multi_relation_dependency_certificate_kernel/workstreams/P023-W01-lean-two-relation-dependency-kernel/two_relation_dependency_kernel.lean",
+        "rg -n \"s[o]rry|adm[i]t|ax[i]om|uns[a]fe\" problem_23_multi_relation_dependency_certificate_kernel/workstreams/P023-W01-lean-two-relation-dependency-kernel"
+      ],
+      "parameters": {
+        "lean_version": "4.29.1",
+        "dependency_shape": "exactly_two_relation_rows"
+      }
+    },
+    {
+      "path": "problem_23_multi_relation_dependency_certificate_kernel/workstreams/P023-W01-lean-two-relation-dependency-kernel/two_relation_fixtures.json",
+      "kind": "fixture_set",
+      "sha256": "f8bb30e71713d716715c85f85a96de352742c4e9bf98e352962f6617c4edde81",
+      "commands": [
+        "python3 -m json.tool problem_23_multi_relation_dependency_certificate_kernel/workstreams/P023-W01-lean-two-relation-dependency-kernel/two_relation_fixtures.json >/dev/null"
+      ],
+      "parameters": {
+        "case_count": 3,
+        "cases": [
+          "accepted_nontrivial_gcd",
+          "accepted_trivial_gcd",
+          "rejected_invalid_dependency"
+        ]
+      }
+    },
+    {
+      "path": "problem_23_multi_relation_dependency_certificate_kernel/workstreams/P023-W01-lean-two-relation-dependency-kernel/validate_two_relation_fixtures.py",
+      "kind": "cpu_validator",
+      "sha256": "6fc88f685d96a4c2f9ca7b708879094ffc59ac12f8bbc87f2d8bb29aefc24e5b",
+      "commands": [
+        "python3 problem_23_multi_relation_dependency_certificate_kernel/workstreams/P023-W01-lean-two-relation-dependency-kernel/validate_two_relation_fixtures.py --self-test"
+      ],
+      "parameters": {
+        "python": "python3",
+        "mode": "self-test"
+      }
+    },
+    {
+      "path": "problem_23_multi_relation_dependency_certificate_kernel/workstreams/P023-W01-lean-two-relation-dependency-kernel/RESULT.md",
+      "kind": "workstream_result",
+      "sha256": "ba1b35c95132f78063bbcb128a0ed4f36692d26133d02aed37baef492d12fd98",
+      "commands": [],
+      "parameters": {
+        "work_order": "P023-W01-lean-two-relation-dependency-kernel"
+      }
+    }
+  ],
+  "created_at": "2026-05-22T03:40:55Z",
+  "updated_at": "2026-05-22T03:47:38Z",
+  "problem": "problem_23"
+}

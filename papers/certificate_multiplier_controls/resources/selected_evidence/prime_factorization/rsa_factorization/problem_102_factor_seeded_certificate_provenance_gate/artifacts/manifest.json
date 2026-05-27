@@ -1,0 +1,197 @@
+{
+  "artifacts": [
+    {
+      "command_lines": [
+        "python3 problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W01-factor-seeded-provenance-linter/factor_seeded_provenance_linter.py --self-test",
+        "python3 problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W01-factor-seeded-provenance-linter/factor_seeded_provenance_linter.py --self-test --update-manifest",
+        "python3 -m json.tool problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W01-factor-seeded-provenance-linter/provenance_linter_report.json >/dev/null",
+        "python3 -m json.tool problem_102_factor_seeded_certificate_provenance_gate/artifacts/manifest.json >/dev/null"
+      ],
+      "expected_outcome_drift_total": 0,
+      "input_paths": [
+        {
+          "path": "problem_90_close_prime_public_window_source_gate/workstreams/P090-W01-public-window-source-classifier/public_window_source_classifier_report.json",
+          "sha256": "d83a159f5030d7438808a628ee4a0134e229d77dfa01aed82b5ed75f9914da4b"
+        },
+        {
+          "path": "problem_90_close_prime_public_window_source_gate/workstreams/P090-W01-public-window-source-classifier/public_window_source_classifier.py",
+          "sha256": "df2f8697d33daed4740867ad9228de81138ba2ed0aa63004646aae368fd443c7"
+        },
+        {
+          "path": "problem_90_close_prime_public_window_source_gate/workstreams/P090-W01-public-window-source-classifier/RESULT.md",
+          "sha256": "ade59cefb249d88ce716516a298291804d7af5e528285401a79baa9c381555c4"
+        },
+        {
+          "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/fixtures.json",
+          "sha256": "02b5960a8ed5c29829ff7362413c7615b44061d98445b7e2d290b20110ac9586"
+        },
+        {
+          "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/validation_report.json",
+          "sha256": "a6e83b3ae6ca36bfe7fbc6ec12025c2e222667648051a931c8c26483b9e59b27"
+        },
+        {
+          "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/normal_form_spec.md",
+          "sha256": "5ed90edb01b88dcf1dd28752bd92f4ef1185f44910a8b7f1b8b5945e0b80a8ae"
+        },
+        {
+          "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/RESULT.md",
+          "sha256": "6a33990f365d4e25e58cf543bc2ad4c454425444535e3e754b08e1787a3227d5"
+        },
+        {
+          "path": "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/valid_certificates.json",
+          "sha256": "02a66682f2f2d8d9c89726f070557a6bdcdb4b6673252dc857c68bd8181c317d"
+        },
+        {
+          "path": "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/invalid_certificates.json",
+          "sha256": "c1337ebb88fcec969414968557c081860c6acf77b591932a9703bb23dba35e0a"
+        },
+        {
+          "path": "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/RESULT.md",
+          "sha256": "973b93a9aedc98b9c82e59209a9d9a523b69ba20626a1414938600e65bb0dde9"
+        },
+        {
+          "path": "problem_30_totient_carmichael_leak_certificate_boundary/workstreams/P030-W01-phi-lambda-bridge-certificate/fixtures.json",
+          "sha256": "24a842480f71046a53e7a013955bc998108331a7325e13bacd22be2b8723bbd1"
+        },
+        {
+          "path": "problem_30_totient_carmichael_leak_certificate_boundary/workstreams/P030-W01-phi-lambda-bridge-certificate/results.json",
+          "sha256": "304bc8e5e39d611eba88daadc4ef09f41768b0be9688442433432b9d8b20b5a3"
+        },
+        {
+          "path": "problem_30_totient_carmichael_leak_certificate_boundary/workstreams/P030-W01-phi-lambda-bridge-certificate/RESULT.md",
+          "sha256": "ea672d4c23943c08c6eba853a6d0cd3b94d5c590f282add370f5999b0f8aff5b"
+        }
+      ],
+      "kind": "finite_provenance_linter",
+      "label_counts": {
+        "explicit_side_information_certificate": 6,
+        "independent_relation_endpoint": 7,
+        "public_search_evidence": 0,
+        "verification_only_supplied_factor": 10
+      },
+      "mismatch_total": 0,
+      "output_paths": [
+        {
+          "path": "problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W01-factor-seeded-provenance-linter/factor_seeded_provenance_linter.py",
+          "sha256": "5ae5b3fc19b63c7a7e2ee85caac1ebc1b110a432d0aee0f071d3eba2d08f4510"
+        },
+        {
+          "path": "problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W01-factor-seeded-provenance-linter/provenance_labels.md",
+          "sha256": "b4a93d6e1b38b138389f364ae9ade880d6352404add7dc68c3a9cfe564d10c55"
+        },
+        {
+          "path": "problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W01-factor-seeded-provenance-linter/provenance_linter_report.json",
+          "sha256": "e5b842a9f9976853561bd1d2ef17b1b530299fd22e9eb8691ef3cd9449c6e650"
+        },
+        {
+          "path": "problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W01-factor-seeded-provenance-linter/RESULT.md",
+          "sha256": "c0ba23565bc6b3d7755e5a60551c26ed0f38e6f8ead826f1dcabb0e374e23781"
+        }
+      ],
+      "reason_code_counts": {
+        "direct_product_witness": 4,
+        "exact_d_lambda_cofactor_endpoint": 1,
+        "exact_d_phi_endpoint": 5,
+        "factor_seeded_window_policy_inputs": 5,
+        "public_no_retained_factor_fields": 0,
+        "square_congruence_gcd_endpoint": 7,
+        "supplied_factor_cofactor_fields": 8,
+        "supplied_p_q_endpoints": 11,
+        "upstream_rejected": 13
+      },
+      "row_counts": {
+        "P011_valid_plus_rejected_direct_product": 4,
+        "P030_fixtures": 4,
+        "P090_factor_seeded_controls": 5,
+        "P091_payload_fixtures": 10
+      },
+      "status": "passed",
+      "unsupported_claim_guard_totals": {
+        "accepted_or_discovery_factor_bearing_public_search_labels": 0,
+        "discovery_permitted_rows": 0,
+        "factor_bearing_public_search_labels": 0,
+        "factor_bearing_rows": 23
+      },
+      "work_order_id": "P102-W01-factor-seeded-provenance-linter"
+    },
+    {
+      "command_lines": [
+        "python3 problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W02-paper-provenance-table-packaging/package_provenance_table.py --self-test",
+        "python3 -m py_compile problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W02-paper-provenance-table-packaging/package_provenance_table.py",
+        "python3 -m json.tool problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W02-paper-provenance-table-packaging/provenance_summary.json >/dev/null",
+        "python3 problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W02-paper-provenance-table-packaging/package_provenance_table.py --self-test --update-manifest",
+        "python3 -m json.tool problem_102_factor_seeded_certificate_provenance_gate/artifacts/manifest.json >/dev/null"
+      ],
+      "guard_totals": {
+        "accepted_or_discovery_factor_bearing_public_search_labels": 0,
+        "discovery_permitted_rows": 0,
+        "expected_outcome_drift_total": 0,
+        "factor_bearing_public_search_label_total": 0,
+        "factor_bearing_row_total": 23,
+        "provenance_mismatch_total": 0
+      },
+      "input_paths": [
+        {
+          "path": "problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W01-factor-seeded-provenance-linter/provenance_linter_report.json",
+          "sha256": "e5b842a9f9976853561bd1d2ef17b1b530299fd22e9eb8691ef3cd9449c6e650"
+        }
+      ],
+      "kind": "paper_provenance_table_packaging",
+      "label_counts": {
+        "explicit_side_information_certificate": 6,
+        "independent_relation_endpoint": 7,
+        "public_search_evidence": 0,
+        "verification_only_supplied_factor": 10
+      },
+      "output_paths": [
+        {
+          "path": "problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W02-paper-provenance-table-packaging/package_provenance_table.py",
+          "sha256": "4580a84a4d3d386c26986872a8169911845948df7f01b3034afa87d474b2a872"
+        },
+        {
+          "path": "problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W02-paper-provenance-table-packaging/provenance_table.md",
+          "sha256": "37f138cc6a6486416f35085e9fd6e21b7ff8208578c0f9a7b7c6aeddbacbcfd2"
+        },
+        {
+          "path": "problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W02-paper-provenance-table-packaging/provenance_summary.json",
+          "sha256": "8a5949a627b022c3cbf1442a8e18bc8593d0e9899cc21ad216103c6eb97788af"
+        },
+        {
+          "path": "problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W02-paper-provenance-table-packaging/RESULT.md",
+          "sha256": "63cc3b6ce95fc70897fe51764d0ef9952f329e0943317a317a71d45e7a840539"
+        }
+      ],
+      "paper_use_boundary": "Finite provenance accounting for named W01 rows only; no factor discovery, relation discovery, leakage detection, asymptotic speed-up, or practical RSA break is claimed.",
+      "reason_code_counts": {
+        "direct_product_witness": 4,
+        "exact_d_lambda_cofactor_endpoint": 1,
+        "exact_d_phi_endpoint": 5,
+        "factor_seeded_window_policy_inputs": 5,
+        "public_no_retained_factor_fields": 0,
+        "square_congruence_gcd_endpoint": 7,
+        "supplied_factor_cofactor_fields": 8,
+        "supplied_p_q_endpoints": 11,
+        "upstream_rejected": 13
+      },
+      "row_counts": {
+        "coverage_row_counts": {
+          "P011_valid_plus_rejected_direct_product": 4,
+          "P030_fixtures": 4,
+          "P090_factor_seeded_controls": 5,
+          "P091_payload_fixtures": 10
+        },
+        "row_count": 23,
+        "source_row_counts": {
+          "P011": 4,
+          "P030": 4,
+          "P090": 5,
+          "P091": 10
+        }
+      },
+      "status": "passed",
+      "work_order_id": "P102-W02-paper-provenance-table-packaging"
+    }
+  ],
+  "created_at": "2026-05-22T21:14:46Z",
+  "problem": "problem_102"
+}

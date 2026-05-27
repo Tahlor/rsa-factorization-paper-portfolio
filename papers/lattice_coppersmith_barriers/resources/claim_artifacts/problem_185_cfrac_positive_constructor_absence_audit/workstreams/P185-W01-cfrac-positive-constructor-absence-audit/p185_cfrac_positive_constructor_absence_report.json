@@ -1,0 +1,2902 @@
+{
+  "claim_boundary": "Finite retained-row absence audit over named local P120/P136/P143/P155 CFRAC predecessor artifacts only; no relation generation, dependency discovery, factor recovery, asymptotic speed-up, GNFS/lattice/Coppersmith improvement, GPU/remote compute, paid API, private credential, bounty, leaderboard, or practical RSA-break claim.",
+  "closed_prerequisite_vocabulary": [
+    "supplied_square_congruence_certificate",
+    "denominator_free_aggregate",
+    "recurrence_field_ready",
+    "endpoint_payload_retained",
+    "source_obligations_retained",
+    "clean_provenance",
+    "certificate_boundary",
+    "synthetic_positive_constructor",
+    "positive_constructor_instantiated",
+    "unsupported_cfrac_endpoint",
+    "unjoined_fail_closed"
+  ],
+  "closed_verdict_vocabulary": [
+    "positive_constructor_instantiated",
+    "unsupported_cfrac_endpoint",
+    "unjoined_fail_closed",
+    "synthetic_positive_constructor"
+  ],
+  "generated_at": "2026-05-23T03:36:08.715861Z",
+  "guard_counters": {
+    "denominator_free_only_rows_promoted": 0,
+    "drifted_rows_promoted": 0,
+    "endpoint_bridge_only_rows_promoted": 0,
+    "inherited_drift_rows_promoted": 0,
+    "malformed_or_rejected_rows_promoted": 0,
+    "missing_obligation_rows_promoted": 0,
+    "missing_payload_rows_promoted": 0,
+    "recurrence_not_ready_rows_promoted": 0,
+    "silent_drops": 0,
+    "supplied_certificate_only_rows_promoted": 0,
+    "synthetic_positives_misreported_as_retained": 0,
+    "total_retained_positive_constructor_rows": 0,
+    "unjoined_rows_promoted": 0
+  },
+  "input_paths": {
+    "P120": "problem_120_cfrac_certificate_endpoint_source_contract_gate/workstreams/P120-W01-cfrac-certificate-endpoint-source-contract-linter/cfrac_source_contract_report.json",
+    "P136": "problem_136_cfrac_source_contract_lean_permission_gate/workstreams/P136-W01-cfrac-source-contract-lean-permission-gate/p136_cfrac_permission_report.json",
+    "P143": "problem_143_cfrac_recurrence_field_formal_permission_gate/workstreams/P143-W01-recurrence-field-permission-lean-gate/p143_recurrence_field_permission_report.json",
+    "P155": "problem_155_cfrac_certificate_source_kernel/workstreams/P155-W01-cfrac-certificate-source-kernel/p155_cfrac_public_endpoint_report.json"
+  },
+  "input_sha256": {
+    "P120": "1e79aa7a76979623611b0cc3eb9706e571fdcddfe6999586caf46e8a3ffcc1d4",
+    "P136": "41525a2dcae982f5cc5e03bd51b6eb765fdb8119e84d80b74293e01c9028ad5a",
+    "P143": "3aedc5d50af23cc444b4426b996b0ff8222eadffb7f25780599f74edfc41b240",
+    "P155": "5b0226ceafc89c14fdb27b269a6229791ad19bb72ffa94e7c8c8872eb29b9ff4"
+  },
+  "join_accounting": {
+    "explicit_unjoined_fail_closed_rows": 3,
+    "joined_p120_p136_p143_row_ids": 71,
+    "matrix_rows": 74,
+    "p155_retained_rows_matched": 6,
+    "p155_retained_rows_unmatched": 0,
+    "p155_synthetic_contract_rows": 2,
+    "p155_synthetic_positive_contract_rows": 1,
+    "silent_drops": 0
+  },
+  "output_paths": [
+    "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_absence_report.json",
+    "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_prerequisite_matrix.csv",
+    "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_positive_constructor_absence_proof_note.md",
+    "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_absence_audit.py",
+    "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/RESULT.md"
+  ],
+  "output_sha256": {
+    "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/RESULT.md": "3bebf4b33d70a83258d95e09614d4d8eb5db289747a270bd6f5301dd0d3a3092",
+    "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_absence_audit.py": "d461d7c6d65b64e340637763eb151f011100d2574b2436988221fad6bf81ef51",
+    "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_prerequisite_matrix.csv": "2d9ab2587548d1a695c3ab61d7cd6acd6e4edf5f16eb8a2687b1b30d65b4c606",
+    "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_positive_constructor_absence_proof_note.md": "4333b01a74841fcbac2dc9ec71857657cb2a3f7ebabdb78f80385b35fd9949c3"
+  },
+  "predecessor_coverage": {
+    "P120_label_counts": {
+      "denominator_free_aggregate_only": 2,
+      "endpoint_bridge_factor": 2,
+      "malformed_certificate": 25,
+      "recurrence_replay_missing_fields": 28,
+      "supplied_certificate_endpoint": 14
+    },
+    "P120_rows": 71,
+    "P136_explicit_endpoint_payload_allowed_rows": 4,
+    "P136_permission_counts": {
+      "aggregate_only_denied": 2,
+      "bridge_only_denied": 2,
+      "endpoint_certificate_allowed": 4,
+      "malformed_denied": 35,
+      "recurrence_missing_denied": 28
+    },
+    "P136_rows": 71,
+    "P143_layer_counts": {
+      "P108-W01": 43,
+      "P120-W01": 71
+    },
+    "P143_ready_rows": 0,
+    "P143_rows": 114,
+    "P155_retained_predecessor_rows_accepted": 0,
+    "P155_rows": 8,
+    "P155_synthetic_positive_contracts": 1,
+    "P155_verdict_counts": {
+      "denominator_aggregate_not_endpoint": 1,
+      "endpoint_bridge_needs_certificate_boundary": 1,
+      "malformed_or_rejected_certificate": 1,
+      "recurrence_fields_missing": 1,
+      "supplied_certificate_missing_public_source": 3,
+      "valid_public_factor_endpoint": 1
+    }
+  },
+  "prerequisite_counts": {
+    "certificate_boundary": 4,
+    "clean_provenance": 36,
+    "denominator_free_aggregate": 3,
+    "endpoint_payload_retained": 4,
+    "positive_constructor_instantiated": 0,
+    "recurrence_field_ready": 0,
+    "source_obligations_retained": 0,
+    "supplied_square_congruence_certificate": 14,
+    "synthetic_positive_constructor": 0,
+    "unjoined_fail_closed": 3,
+    "unsupported_cfrac_endpoint": 74
+  },
+  "problem_id": "problem_185",
+  "rows": [
+    {
+      "has_drift_or_mismatch": true,
+      "normalized_row_id": "P014-W02:compact:32-0:factor_recovery_sample[0]",
+      "p120_label": "malformed_certificate",
+      "p136_endpoint_permission_verdict": "malformed_denied",
+      "p143_recurrence_permission_verdicts": {
+        "malformed_certificate": 2
+      },
+      "p155_public_endpoint_permission_verdicts": {
+        "malformed_or_rejected_certificate": 1
+      },
+      "prerequisites": {
+        "certificate_boundary": false,
+        "clean_provenance": false,
+        "denominator_free_aggregate": false,
+        "endpoint_payload_retained": false,
+        "positive_constructor_instantiated": false,
+        "recurrence_field_ready": false,
+        "source_obligations_retained": false,
+        "supplied_square_congruence_certificate": false,
+        "synthetic_positive_constructor": false,
+        "unjoined_fail_closed": false,
+        "unsupported_cfrac_endpoint": true
+      },
+      "source_presence": {
+        "P120": true,
+        "P136": true,
+        "P143_records": 2,
+        "P155_retained_records": 1
+      },
+      "source_record_counts": {
+        "P120": 1,
+        "P136": 1,
+        "P143": 2,
+        "P155_retained": 1
+      },
+      "unjoined_sources": [],
+      "verdict": "unsupported_cfrac_endpoint"
+    },
+    {
+      "has_drift_or_mismatch": true,
+      "normalized_row_id": "P014-W02:compact:32-0:factor_recovery_sample[1]",
+      "p120_label": "malformed_certificate",
+      "p136_endpoint_permission_verdict": "malformed_denied",
+      "p143_recurrence_permission_verdicts": {
+        "malformed_certificate": 2
+      },
+      "p155_public_endpoint_permission_verdicts": {},
+      "prerequisites": {
+        "certificate_boundary": false,
+        "clean_provenance": false,
+        "denominator_free_aggregate": false,
+        "endpoint_payload_retained": false,
+        "positive_constructor_instantiated": false,
+        "recurrence_field_ready": false,
+        "source_obligations_retained": false,
+        "supplied_square_congruence_certificate": false,
+        "synthetic_positive_constructor": false,
+        "unjoined_fail_closed": false,
+        "unsupported_cfrac_endpoint": true
+      },
+      "source_presence": {
+        "P120": true,
+        "P136": true,
+        "P143_records": 2,
+        "P155_retained_records": 0
+      },
+      "source_record_counts": {
+        "P120": 1,
+        "P136": 1,
+        "P143": 2,
+        "P155_retained": 0
+      },
+      "unjoined_sources": [],
+      "verdict": "unsupported_cfrac_endpoint"
+    },
+    {
+      "has_drift_or_mismatch": true,
+      "normalized_row_id": "P014-W02:compact:32-0:factor_recovery_sample[2]",
+      "p120_label": "malformed_certificate",
+      "p136_endpoint_permission_verdict": "malformed_denied",
+      "p143_recurrence_permission_verdicts": {
+        "malformed_certificate": 2
+      },
+      "p155_public_endpoint_permission_verdicts": {},
+      "prerequisites": {
+        "certificate_boundary": false,
+        "clean_provenance": false,
+        "denominator_free_aggregate": false,
+        "endpoint_payload_retained": false,
+        "positive_constructor_instantiated": false,
+        "recurrence_field_ready": false,
+        "source_obligations_retained": false,
+        "supplied_square_congruence_certificate": false,
+        "synthetic_positive_constructor": false,
+        "unjoined_fail_closed": false,
+        "unsupported_cfrac_endpoint": true
+      },
+      "source_presence": {
+        "P120": true,
+        "P136": true,
+        "P143_records": 2,
+        "P155_retained_records": 0
+      },
+      "source_record_counts": {
+        "P120": 1,
+        "P136": 1,
+        "P143": 2,
+        "P155_retained": 0
+      },
+      "unjoined_sources": [],
+      "verdict": "unsupported_cfrac_endpoint"
+    },
+    {
+      "has_drift_or_mismatch": true,
+      "normalized_row_id": "P014-W02:compact:32-1:factor_recovery_sample[0]",
+      "p120_label": "malformed_certificate",
+      "p136_endpoint_permission_verdict": "malformed_denied",
+      "p143_recurrence_permission_verdicts": {
+        "malformed_certificate": 2
+      },
+      "p155_public_endpoint_permission_verdicts": {},
+      "prerequisites": {
+        "certificate_boundary": false,
+        "clean_provenance": false,
+        "denominator_free_aggregate": false,
+        "endpoint_payload_retained": false,
+        "positive_constructor_instantiated": false,
+        "recurrence_field_ready": false,
+        "source_obligations_retained": false,
+        "supplied_square_congruence_certificate": false,
+        "synthetic_positive_constructor": false,
+        "unjoined_fail_closed": false,
+        "unsupported_cfrac_endpoint": true
+      },
+      "source_presence": {
+        "P120": true,
+        "P136": true,
+        "P143_records": 2,
+        "P155_retained_records": 0
+      },
+      "source_record_counts": {
+        "P120": 1,
+        "P136": 1,
+        "P143": 2,
+        "P155_retained": 0
+      },
+      "unjoined_sources": [],
+      "verdict": "unsupported_cfrac_endpoint"
+    },
+    {
+      "has_drift_or_mismatch": false,
+      "normalized_row_id": "P014-W02:summary:32-0",
+      "p120_label": "recurrence_replay_missing_fields",
+      "p136_endpoint_permission_verdict": "recurrence_missing_denied",
+      "p143_recurrence_permission_verdicts": {
+        "recurrence_replay_missing_fields": 2
+      },
+      "p155_public_endpoint_permission_verdicts": {
+        "recurrence_fields_missing": 1
+      },
+      "prerequisites": {
+        "certificate_boundary": false,
+        "clean_provenance": true,
+        "denominator_free_aggregate": false,
+        "endpoint_payload_retained": false,
+        "positive_constructor_instantiated": false,
+        "recurrence_field_ready": false,
+        "source_obligations_retained": false,
+        "supplied_square_congruence_certificate": false,
+        "synthetic_positive_constructor": false,
+        "unjoined_fail_closed": false,
+        "unsupported_cfrac_endpoint": true
+      },
+      "source_presence": {
+        "P120": true,
+        "P136": true,
+        "P143_records": 2,
+        "P155_retained_records": 1
+      },
+      "source_record_counts": {
+        "P120": 1,
+        "P136": 1,
+        "P143": 2,
+        "P155_retained": 1
+      },
+      "unjoined_sources": [],
+      "verdict": "unsupported_cfrac_endpoint"
+    },
+    {
+      "has_drift_or_mismatch": false,
+      "normalized_row_id": "P014-W02:summary:32-1",
+      "p120_label": "recurrence_replay_missing_fields",
+      "p136_endpoint_permission_verdict": "recurrence_missing_denied",
+      "p143_recurrence_permission_verdicts": {
+        "recurrence_replay_missing_fields": 2
+      },
+      "p155_public_endpoint_permission_verdicts": {},
+      "prerequisites": {
+        "certificate_boundary": false,
+        "clean_provenance": true,
+        "denominator_free_aggregate": false,
+        "endpoint_payload_retained": false,
+        "positive_constructor_instantiated": false,
+        "recurrence_field_ready": false,
+        "source_obligations_retained": false,
+        "supplied_square_congruence_certificate": false,
+        "synthetic_positive_constructor": false,
+        "unjoined_fail_closed": false,
+        "unsupported_cfrac_endpoint": true
+      },
+      "source_presence": {
+        "P120": true,
+        "P136": true,
+        "P143_records": 2,
+        "P155_retained_records": 0
+      },
+      "source_record_counts": {
+        "P120": 1,
+        "P136": 1,
+        "P143": 2,
+        "P155_retained": 0
+      },
+      "unjoined_sources": [],
+      "verdict": "unsupported_cfrac_endpoint"
+    },
+    {
+      "has_drift_or_mismatch": false,
+      "normalized_row_id": "P014-W02:summary:40-0",
+      "p120_label": "recurrence_replay_missing_fields",
+      "p136_endpoint_permission_verdict": "recurrence_missing_denied",
+      "p143_recurrence_permission_verdicts": {
+        "recurrence_replay_missing_fields": 2
+      },
+      "p155_public_endpoint_permission_verdicts": {},
+      "prerequisites": {
+        "certificate_boundary": false,
+        "clean_provenance": true,
+        "denominator_free_aggregate": false,
+        "endpoint_payload_retained": false,
+        "positive_constructor_instantiated": false,
+        "recurrence_field_ready": false,
+        "source_obligations_retained": false,
+        "supplied_square_congruence_certificate": false,
+        "synthetic_positive_constructor": false,
+        "unjoined_fail_closed": false,
+        "unsupported_cfrac_endpoint": true
+      },
+      "source_presence": {
+        "P120": true,
+        "P136": true,
+        "P143_records": 2,
+        "P155_retained_records": 0
+      },
+      "source_record_counts": {
+        "P120": 1,
+        "P136": 1,
+        "P143": 2,
+        "P155_retained": 0
+      },
+      "unjoined_sources": [],
+      "verdict": "unsupported_cfrac_endpoint"
+    },
+    {
+      "has_drift_or_mismatch": false,
+      "normalized_row_id": "P014-W02:summary:40-1",
+      "p120_label": "recurrence_replay_missing_fields",
+      "p136_endpoint_permission_verdict": "recurrence_missing_denied",
+      "p143_recurrence_permission_verdicts": {
+        "recurrence_replay_missing_fields": 2
+      },
+      "p155_public_endpoint_permission_verdicts": {},
+      "prerequisites": {
+        "certificate_boundary": false,
+        "clean_provenance": true,
+        "denominator_free_aggregate": false,
+        "endpoint_payload_retained": false,
+        "positive_constructor_instantiated": false,
+        "recurrence_field_ready": false,
+        "source_obligations_retained": false,
+        "supplied_square_congruence_certificate": false,
+        "synthetic_positive_constructor": false,
+        "unjoined_fail_closed": false,
+        "unsupported_cfrac_endpoint": true
+      },
+      "source_presence": {
+        "P120": true,
+        "P136": true,
+        "P143_records": 2,
+        "P155_retained_records": 0
+      },
+      "source_record_counts": {
+        "P120": 1,
+        "P136": 1,
+        "P143": 2,
+        "P155_retained": 0
+      },
+      "unjoined_sources": [],
+      "verdict": "unsupported_cfrac_endpoint"
+    },
+    {
+      "has_drift_or_mismatch": false,
+      "normalized_row_id": "P014-W02:summary:48-0",
+      "p120_label": "recurrence_replay_missing_fields",
+      "p136_endpoint_permission_verdict": "recurrence_missing_denied",
+      "p143_recurrence_permission_verdicts": {
+        "recurrence_replay_missing_fields": 2
+      },
+      "p155_public_endpoint_permission_verdicts": {},
+      "prerequisites": {
+        "certificate_boundary": false,
+        "clean_provenance": true,
+        "denominator_free_aggregate": false,
+        "endpoint_payload_retained": false,
+        "positive_constructor_instantiated": false,
+        "recurrence_field_ready": false,
+        "source_obligations_retained": false,
+        "supplied_square_congruence_certificate": false,
+        "synthetic_positive_constructor": false,
+        "unjoined_fail_closed": false,
+        "unsupported_cfrac_endpoint": true
+      },
+      "source_presence": {
+        "P120": true,
+        "P136": true,
+        "P143_records": 2,
+        "P155_retained_records": 0
+      },
+      "source_record_counts": {
+        "P120": 1,
+        "P136": 1,
+        "P143": 2,
+        "P155_retained": 0
+      },
+      "unjoined_sources": [],
+      "verdict": "unsupported_cfrac_endpoint"
+    },
+    {
+      "has_drift_or_mismatch": false,
+      "normalized_row_id": "P014-W02:summary:48-1",
+      "p120_label": "recurrence_replay_missing_fields",
+      "p136_endpoint_permission_verdict": "recurrence_missing_denied",
+      "p143_recurrence_permission_verdicts": {
+        "recurrence_replay_missing_fields": 2
+      },
+      "p155_public_endpoint_permission_verdicts": {},
+      "prerequisites": {
+        "certificate_boundary": false,
+        "clean_provenance": true,
+        "denominator_free_aggregate": false,
+        "endpoint_payload_retained": false,
+        "positive_constructor_instantiated": false,
+        "recurrence_field_ready": false,
+        "source_obligations_retained": false,
+        "supplied_square_congruence_certificate": false,
+        "synthetic_positive_constructor": false,
+        "unjoined_fail_closed": false,
+        "unsupported_cfrac_endpoint": true
+      },
+      "source_presence": {
+        "P120": true,
+        "P136": true,
+        "P143_records": 2,
+        "P155_retained_records": 0
+      },
+      "source_record_counts": {
+        "P120": 1,
+        "P136": 1,
+        "P143": 2,
+        "P155_retained": 0
+      },
+      "unjoined_sources": [],
+      "verdict": "unsupported_cfrac_endpoint"
+    },
+    {
+      "has_drift_or_mismatch": false,
+      "normalized_row_id": "P014-W02:summary:56-0",
+      "p120_label": "recurrence_replay_missing_fields",
+      "p136_endpoint_permission_verdict": "recurrence_missing_denied",
+      "p143_recurrence_permission_verdicts": {
+        "recurrence_replay_missing_fields": 2
+      },
+      "p155_public_endpoint_permission_verdicts": {},
+      "prerequisites": {
+        "certificate_boundary": false,
+        "clean_provenance": true,
+        "denominator_free_aggregate": false,
+        "endpoint_payload_retained": false,
+        "positive_constructor_instantiated": false,
+        "recurrence_field_ready": false,
+        "source_obligations_retained": false,
+        "supplied_square_congruence_certificate": false,
+        "synthetic_positive_constructor": false,
+        "unjoined_fail_closed": false,
+        "unsupported_cfrac_endpoint": true
+      },
+      "source_presence": {
+        "P120": true,
+        "P136": true,
+        "P143_records": 2,
+        "P155_retained_records": 0
+      },
+      "source_record_counts": {
+        "P120": 1,
+        "P136": 1,
+        "P143": 2,
+        "P155_retained": 0
+      },
+      "unjoined_sources": [],
+      "verdict": "unsupported_cfrac_endpoint"
+    },
+    {
+      "has_drift_or_mismatch": false,
+      "normalized_row_id": "P014-W02:summary:56-1",
+      "p120_label": "recurrence_replay_missing_fields",
+      "p136_endpoint_permission_verdict": "recurrence_missing_denied",
+      "p143_recurrence_permission_verdicts": {
+        "recurrence_replay_missing_fields": 2
+      },
+      "p155_public_endpoint_permission_verdicts": {},
+      "prerequisites": {
+        "certificate_boundary": false,
+        "clean_provenance": true,
+        "denominator_free_aggregate": false,
+        "endpoint_payload_retained": false,
+        "positive_constructor_instantiated": false,
+        "recurrence_field_ready": false,
+        "source_obligations_retained": false,
+        "supplied_square_congruence_certificate": false,
+        "synthetic_positive_constructor": false,
+        "unjoined_fail_closed": false,
+        "unsupported_cfrac_endpoint": true
+      },
+      "source_presence": {
+        "P120": true,
+        "P136": true,
+        "P143_records": 2,
+        "P155_retained_records": 0
+      },
+      "source_record_counts": {
+        "P120": 1,
+        "P136": 1,
+        "P143": 2,
+        "P155_retained": 0
+      },
+      "unjoined_sources": [],
+      "verdict": "unsupported_cfrac_endpoint"
+    },
+    {
+      "has_drift_or_mismatch": true,
+      "normalized_row_id": "P014-W03:mismatch:32-0:factor_recovery_sample[0]",
+      "p120_label": "malformed_certificate",
+      "p136_endpoint_permission_verdict": "malformed_denied",
+      "p143_recurrence_permission_verdicts": {
+        "malformed_certificate": 1
+      },
+      "p155_public_endpoint_permission_verdicts": {},
+      "prerequisites": {
+        "certificate_boundary": false,
+        "clean_provenance": false,
+        "denominator_free_aggregate": false,
+        "endpoint_payload_retained": false,
+        "positive_constructor_instantiated": false,
+        "recurrence_field_ready": false,
+        "source_obligations_retained": false,
+        "supplied_square_congruence_certificate": false,
+        "synthetic_positive_constructor": false,
+        "unjoined_fail_closed": false,
+        "unsupported_cfrac_endpoint": true
+      },
+      "source_presence": {
+        "P120": true,
+        "P136": true,
+        "P143_records": 1,
+        "P155_retained_records": 0
+      },
+      "source_record_counts": {
+        "P120": 1,
+        "P136": 1,
+        "P143": 1,
+        "P155_retained": 0
+      },
+      "unjoined_sources": [],
+      "verdict": "unsupported_cfrac_endpoint"
+    },
+    {
+      "has_drift_or_mismatch": true,
+      "normalized_row_id": "P014-W03:mismatch:32-0:factor_recovery_sample[1]",
+      "p120_label": "malformed_certificate",
+      "p136_endpoint_permission_verdict": "malformed_denied",
+      "p143_recurrence_permission_verdicts": {
+        "malformed_certificate": 1
+      },
+      "p155_public_endpoint_permission_verdicts": {},
+      "prerequisites": {
+        "certificate_boundary": false,
+        "clean_provenance": false,
+        "denominator_free_aggregate": false,
+        "endpoint_payload_retained": false,
+        "positive_constructor_instantiated": false,
+        "recurrence_field_ready": false,
+        "source_obligations_retained": false,
+        "supplied_square_congruence_certificate": false,
+        "synthetic_positive_constructor": false,
+        "unjoined_fail_closed": false,
+        "unsupported_cfrac_endpoint": true
+      },
+      "source_presence": {
+        "P120": true,
+        "P136": true,
+        "P143_records": 1,
+        "P155_retained_records": 0
+      },
+      "source_record_counts": {
+        "P120": 1,
+        "P136": 1,
+        "P143": 1,
+        "P155_retained": 0
+      },
+      "unjoined_sources": [],
+      "verdict": "unsupported_cfrac_endpoint"
+    },
+    {
+      "has_drift_or_mismatch": true,
+      "normalized_row_id": "P014-W03:mismatch:32-0:factor_recovery_sample[2]",
+      "p120_label": "malformed_certificate",
+      "p136_endpoint_permission_verdict": "malformed_denied",
+      "p143_recurrence_permission_verdicts": {
+        "malformed_certificate": 1
+      },
+      "p155_public_endpoint_permission_verdicts": {},
+      "prerequisites": {
+        "certificate_boundary": false,
+        "clean_provenance": false,
+        "denominator_free_aggregate": false,
+        "endpoint_payload_retained": false,
+        "positive_constructor_instantiated": false,
+        "recurrence_field_ready": false,
+        "source_obligations_retained": false,
+        "supplied_square_congruence_certificate": false,
+        "synthetic_positive_constructor": false,
+        "unjoined_fail_closed": false,
+        "unsupported_cfrac_endpoint": true
+      },
+      "source_presence": {
+        "P120": true,
+        "P136": true,
+        "P143_records": 1,
+        "P155_retained_records": 0
+      },
+      "source_record_counts": {
+        "P120": 1,
+        "P136": 1,
+        "P143": 1,
+        "P155_retained": 0
+      },
+      "unjoined_sources": [],
+      "verdict": "unsupported_cfrac_endpoint"
+    },
+    {
+      "has_drift_or_mismatch": true,
+      "normalized_row_id": "P014-W03:mismatch:32-1:factor_recovery_sample[0]",
+      "p120_label": "malformed_certificate",
+      "p136_endpoint_permission_verdict": "malformed_denied",
+      "p143_recurrence_permission_verdicts": {
+        "malformed_certificate": 1
+      },
+      "p155_public_endpoint_permission_verdicts": {},
+      "prerequisites": {
+        "certificate_boundary": false,
+        "clean_provenance": false,
+        "denominator_free_aggregate": false,
+        "endpoint_payload_retained": false,
+        "positive_constructor_instantiated": false,
+        "recurrence_field_ready": false,
+        "source_obligations_retained": false,
+        "supplied_square_congruence_certificate": false,
+        "synthetic_positive_constructor": false,
+        "unjoined_fail_closed": false,
+        "unsupported_cfrac_endpoint": true
+      },
+      "source_presence": {
+        "P120": true,
+        "P136": true,
+        "P143_records": 1,
+        "P155_retained_records": 0
+      },
+      "source_record_counts": {
+        "P120": 1,
+        "P136": 1,
+        "P143": 1,
+        "P155_retained": 0
+      },
+      "unjoined_sources": [],
+      "verdict": "unsupported_cfrac_endpoint"
+    },
+    {
+      "has_drift_or_mismatch": true,
+      "normalized_row_id": "P014-W03:summary:32-0",
+      "p120_label": "recurrence_replay_missing_fields",
+      "p136_endpoint_permission_verdict": "recurrence_missing_denied",
+      "p143_recurrence_permission_verdicts": {
+        "recurrence_replay_missing_fields": 1
+      },
+      "p155_public_endpoint_permission_verdicts": {},
+      "prerequisites": {
+        "certificate_boundary": false,
+        "clean_provenance": false,
+        "denominator_free_aggregate": false,
+        "endpoint_payload_retained": false,
+        "positive_constructor_instantiated": false,
+        "recurrence_field_ready": false,
+        "source_obligations_retained": false,
+        "supplied_square_congruence_certificate": false,
+        "synthetic_positive_constructor": false,
+        "unjoined_fail_closed": false,
+        "unsupported_cfrac_endpoint": true
+      },
+      "source_presence": {
+        "P120": true,
+        "P136": true,
+        "P143_records": 1,
+        "P155_retained_records": 0
+      },
+      "source_record_counts": {
+        "P120": 1,
+        "P136": 1,
+        "P143": 1,
+        "P155_retained": 0
+      },
+      "unjoined_sources": [],
+      "verdict": "unsupported_cfrac_endpoint"
+    },
+    {
+      "has_drift_or_mismatch": true,
+      "normalized_row_id": "P014-W03:summary:32-1",
+      "p120_label": "recurrence_replay_missing_fields",
+      "p136_endpoint_permission_verdict": "recurrence_missing_denied",
+      "p143_recurrence_permission_verdicts": {
+        "recurrence_replay_missing_fields": 1
+      },
+      "p155_public_endpoint_permission_verdicts": {},
+      "prerequisites": {
+        "certificate_boundary": false,
+        "clean_provenance": false,
+        "denominator_free_aggregate": false,
+        "endpoint_payload_retained": false,
+        "positive_constructor_instantiated": false,
+        "recurrence_field_ready": false,
+        "source_obligations_retained": false,
+        "supplied_square_congruence_certificate": false,
+        "synthetic_positive_constructor": false,
+        "unjoined_fail_closed": false,
+        "unsupported_cfrac_endpoint": true
+      },
+      "source_presence": {
+        "P120": true,
+        "P136": true,
+        "P143_records": 1,
+        "P155_retained_records": 0
+      },
+      "source_record_counts": {
+        "P120": 1,
+        "P136": 1,
+        "P143": 1,
+        "P155_retained": 0
+      },
+      "unjoined_sources": [],
+      "verdict": "unsupported_cfrac_endpoint"
+    },
+    {
+      "has_drift_or_mismatch": true,
+      "normalized_row_id": "P014-W03:summary:40-0",
+      "p120_label": "recurrence_replay_missing_fields",
+      "p136_endpoint_permission_verdict": "recurrence_missing_denied",
+      "p143_recurrence_permission_verdicts": {
+        "recurrence_replay_missing_fields": 1
+      },
+      "p155_public_endpoint_permission_verdicts": {},
+      "prerequisites": {
+        "certificate_boundary": false,
+        "clean_provenance": false,
+        "denominator_free_aggregate": false,
+        "endpoint_payload_retained": false,
+        "positive_constructor_instantiated": false,
+        "recurrence_field_ready": false,
+        "source_obligations_retained": false,
+        "supplied_square_congruence_certificate": false,
+        "synthetic_positive_constructor": false,
+        "unjoined_fail_closed": false,
+        "unsupported_cfrac_endpoint": true
+      },
+      "source_presence": {
+        "P120": true,
+        "P136": true,
+        "P143_records": 1,
+        "P155_retained_records": 0
+      },
+      "source_record_counts": {
+        "P120": 1,
+        "P136": 1,
+        "P143": 1,
+        "P155_retained": 0
+      },
+      "unjoined_sources": [],
+      "verdict": "unsupported_cfrac_endpoint"
+    },
+    {
+      "has_drift_or_mismatch": true,
+      "normalized_row_id": "P014-W03:summary:40-1",
+      "p120_label": "recurrence_replay_missing_fields",
+      "p136_endpoint_permission_verdict": "recurrence_missing_denied",
+      "p143_recurrence_permission_verdicts": {
+        "recurrence_replay_missing_fields": 1
+      },
+      "p155_public_endpoint_permission_verdicts": {},
+      "prerequisites": {
+        "certificate_boundary": false,
+        "clean_provenance": false,
+        "denominator_free_aggregate": false,
+        "endpoint_payload_retained": false,
+        "positive_constructor_instantiated": false,
+        "recurrence_field_ready": false,
+        "source_obligations_retained": false,
+        "supplied_square_congruence_certificate": false,
+        "synthetic_positive_constructor": false,
+        "unjoined_fail_closed": false,
+        "unsupported_cfrac_endpoint": true
+      },
+      "source_presence": {
+        "P120": true,
+        "P136": true,
+        "P143_records": 1,
+        "P155_retained_records": 0
+      },
+      "source_record_counts": {
+        "P120": 1,
+        "P136": 1,
+        "P143": 1,
+        "P155_retained": 0
+      },
+      "unjoined_sources": [],
+      "verdict": "unsupported_cfrac_endpoint"
+    },
+    {
+      "has_drift_or_mismatch": true,
+      "normalized_row_id": "P014-W03:summary:48-0",
+      "p120_label": "recurrence_replay_missing_fields",
+      "p136_endpoint_permission_verdict": "recurrence_missing_denied",
+      "p143_recurrence_permission_verdicts": {
+        "recurrence_replay_missing_fields": 1
+      },
+      "p155_public_endpoint_permission_verdicts": {},
+      "prerequisites": {
+        "certificate_boundary": false,
+        "clean_provenance": false,
+        "denominator_free_aggregate": false,
+        "endpoint_payload_retained": false,
+        "positive_constructor_instantiated": false,
+        "recurrence_field_ready": false,
+        "source_obligations_retained": false,
+        "supplied_square_congruence_certificate": false,
+        "synthetic_positive_constructor": false,
+        "unjoined_fail_closed": false,
+        "unsupported_cfrac_endpoint": true
+      },
+      "source_presence": {
+        "P120": true,
+        "P136": true,
+        "P143_records": 1,
+        "P155_retained_records": 0
+      },
+      "source_record_counts": {
+        "P120": 1,
+        "P136": 1,
+        "P143": 1,
+        "P155_retained": 0
+      },
+      "unjoined_sources": [],
+      "verdict": "unsupported_cfrac_endpoint"
+    },
+    {
+      "has_drift_or_mismatch": true,
+      "normalized_row_id": "P014-W03:summary:48-1",
+      "p120_label": "recurrence_replay_missing_fields",
+      "p136_endpoint_permission_verdict": "recurrence_missing_denied",
+      "p143_recurrence_permission_verdicts": {
+        "recurrence_replay_missing_fields": 1
+      },
+      "p155_public_endpoint_permission_verdicts": {},
+      "prerequisites": {
+        "certificate_boundary": false,
+        "clean_provenance": false,
+        "denominator_free_aggregate": false,
+        "endpoint_payload_retained": false,
+        "positive_constructor_instantiated": false,
+        "recurrence_field_ready": false,
+        "source_obligations_retained": false,
+        "supplied_square_congruence_certificate": false,
+        "synthetic_positive_constructor": false,
+        "unjoined_fail_closed": false,
+        "unsupported_cfrac_endpoint": true
+      },
+      "source_presence": {
+        "P120": true,
+        "P136": true,
+        "P143_records": 1,
+        "P155_retained_records": 0
+      },
+      "source_record_counts": {
+        "P120": 1,
+        "P136": 1,
+        "P143": 1,
+        "P155_retained": 0
+      },
+      "unjoined_sources": [],
+      "verdict": "unsupported_cfrac_endpoint"
+    },
+    {
+      "has_drift_or_mismatch": true,
+      "normalized_row_id": "P014-W03:summary:56-0",
+      "p120_label": "recurrence_replay_missing_fields",
+      "p136_endpoint_permission_verdict": "recurrence_missing_denied",
+      "p143_recurrence_permission_verdicts": {
+        "recurrence_replay_missing_fields": 1
+      },
+      "p155_public_endpoint_permission_verdicts": {},
+      "prerequisites": {
+        "certificate_boundary": false,
+        "clean_provenance": false,
+        "denominator_free_aggregate": false,
+        "endpoint_payload_retained": false,
+        "positive_constructor_instantiated": false,
+        "recurrence_field_ready": false,
+        "source_obligations_retained": false,
+        "supplied_square_congruence_certificate": false,
+        "synthetic_positive_constructor": false,
+        "unjoined_fail_closed": false,
+        "unsupported_cfrac_endpoint": true
+      },
+      "source_presence": {
+        "P120": true,
+        "P136": true,
+        "P143_records": 1,
+        "P155_retained_records": 0
+      },
+      "source_record_counts": {
+        "P120": 1,
+        "P136": 1,
+        "P143": 1,
+        "P155_retained": 0
+      },
+      "unjoined_sources": [],
+      "verdict": "unsupported_cfrac_endpoint"
+    },
+    {
+      "has_drift_or_mismatch": true,
+      "normalized_row_id": "P014-W03:summary:56-1",
+      "p120_label": "recurrence_replay_missing_fields",
+      "p136_endpoint_permission_verdict": "recurrence_missing_denied",
+      "p143_recurrence_permission_verdicts": {
+        "recurrence_replay_missing_fields": 1
+      },
+      "p155_public_endpoint_permission_verdicts": {},
+      "prerequisites": {
+        "certificate_boundary": false,
+        "clean_provenance": false,
+        "denominator_free_aggregate": false,
+        "endpoint_payload_retained": false,
+        "positive_constructor_instantiated": false,
+        "recurrence_field_ready": false,
+        "source_obligations_retained": false,
+        "supplied_square_congruence_certificate": false,
+        "synthetic_positive_constructor": false,
+        "unjoined_fail_closed": false,
+        "unsupported_cfrac_endpoint": true
+      },
+      "source_presence": {
+        "P120": true,
+        "P136": true,
+        "P143_records": 1,
+        "P155_retained_records": 0
+      },
+      "source_record_counts": {
+        "P120": 1,
+        "P136": 1,
+        "P143": 1,
+        "P155_retained": 0
+      },
+      "unjoined_sources": [],
+      "verdict": "unsupported_cfrac_endpoint"
+    },
+    {
+      "has_drift_or_mismatch": false,
+      "normalized_row_id": "P014-W04:compact-comparison:32-0:factor_recovery_sample[0]",
+      "p120_label": "supplied_certificate_endpoint",
+      "p136_endpoint_permission_verdict": "malformed_denied",
+      "p143_recurrence_permission_verdicts": {
+        "supplied_certificate_endpoint": 2
+      },
+      "p155_public_endpoint_permission_verdicts": {},
+      "prerequisites": {
+        "certificate_boundary": false,
+        "clean_provenance": true,
+        "denominator_free_aggregate": false,
+        "endpoint_payload_retained": false,
+        "positive_constructor_instantiated": false,
+        "recurrence_field_ready": false,
+        "source_obligations_retained": false,
+        "supplied_square_congruence_certificate": true,
+        "synthetic_positive_constructor": false,
+        "unjoined_fail_closed": false,
+        "unsupported_cfrac_endpoint": true
+      },
+      "source_presence": {
+        "P120": true,
+        "P136": true,
+        "P143_records": 2,
+        "P155_retained_records": 0
+      },
+      "source_record_counts": {
+        "P120": 1,
+        "P136": 1,
+        "P143": 2,
+        "P155_retained": 0
+      },
+      "unjoined_sources": [],
+      "verdict": "unsupported_cfrac_endpoint"
+    },
+    {
+      "has_drift_or_mismatch": true,
+      "normalized_row_id": "P014-W04:compact-comparison:32-0:factor_recovery_sample[1]",
+      "p120_label": "malformed_certificate",
+      "p136_endpoint_permission_verdict": "malformed_denied",
+      "p143_recurrence_permission_verdicts": {
+        "malformed_certificate": 2
+      },
+      "p155_public_endpoint_permission_verdicts": {},
+      "prerequisites": {
+        "certificate_boundary": false,
+        "clean_provenance": false,
+        "denominator_free_aggregate": false,
+        "endpoint_payload_retained": false,
+        "positive_constructor_instantiated": false,
+        "recurrence_field_ready": false,
+        "source_obligations_retained": false,
+        "supplied_square_congruence_certificate": false,
+        "synthetic_positive_constructor": false,
+        "unjoined_fail_closed": false,
+        "unsupported_cfrac_endpoint": true
+      },
+      "source_presence": {
+        "P120": true,
+        "P136": true,
+        "P143_records": 2,
+        "P155_retained_records": 0
+      },
+      "source_record_counts": {
+        "P120": 1,
+        "P136": 1,
+        "P143": 2,
+        "P155_retained": 0
+      },
+      "unjoined_sources": [],
+      "verdict": "unsupported_cfrac_endpoint"
+    },
+    {
+      "has_drift_or_mismatch": false,
+      "normalized_row_id": "P014-W04:compact-comparison:32-0:factor_recovery_sample[2]",
+      "p120_label": "supplied_certificate_endpoint",
+      "p136_endpoint_permission_verdict": "malformed_denied",
+      "p143_recurrence_permission_verdicts": {
+        "supplied_certificate_endpoint": 2
+      },
+      "p155_public_endpoint_permission_verdicts": {},
+      "prerequisites": {
+        "certificate_boundary": false,
+        "clean_provenance": true,
+        "denominator_free_aggregate": false,
+        "endpoint_payload_retained": false,
+        "positive_constructor_instantiated": false,
+        "recurrence_field_ready": false,
+        "source_obligations_retained": false,
+        "supplied_square_congruence_certificate": true,
+        "synthetic_positive_constructor": false,
+        "unjoined_fail_closed": false,
+        "unsupported_cfrac_endpoint": true
+      },
+      "source_presence": {
+        "P120": true,
+        "P136": true,
+        "P143_records": 2,
+        "P155_retained_records": 0
+      },
+      "source_record_counts": {
+        "P120": 1,
+        "P136": 1,
+        "P143": 2,
+        "P155_retained": 0
+      },
+      "unjoined_sources": [],
+      "verdict": "unsupported_cfrac_endpoint"
+    },
+    {
+      "has_drift_or_mismatch": true,
+      "normalized_row_id": "P014-W04:compact-comparison:32-1:factor_recovery_sample[0]",
+      "p120_label": "malformed_certificate",
+      "p136_endpoint_permission_verdict": "malformed_denied",
+      "p143_recurrence_permission_verdicts": {
+        "malformed_certificate": 2
+      },
+      "p155_public_endpoint_permission_verdicts": {},
+      "prerequisites": {
+        "certificate_boundary": false,
+        "clean_provenance": false,
+        "denominator_free_aggregate": false,
+        "endpoint_payload_retained": false,
+        "positive_constructor_instantiated": false,
+        "recurrence_field_ready": false,
+        "source_obligations_retained": false,
+        "supplied_square_congruence_certificate": false,
+        "synthetic_positive_constructor": false,
+        "unjoined_fail_closed": false,
+        "unsupported_cfrac_endpoint": true
+      },
+      "source_presence": {
+        "P120": true,
+        "P136": true,
+        "P143_records": 2,
+        "P155_retained_records": 0
+      },
+      "source_record_counts": {
+        "P120": 1,
+        "P136": 1,
+        "P143": 2,
+        "P155_retained": 0
+      },
+      "unjoined_sources": [],
+      "verdict": "unsupported_cfrac_endpoint"
+    },
+    {
+      "has_drift_or_mismatch": false,
+      "normalized_row_id": "P014-W04:summary:32-0",
+      "p120_label": "recurrence_replay_missing_fields",
+      "p136_endpoint_permission_verdict": "recurrence_missing_denied",
+      "p143_recurrence_permission_verdicts": {
+        "recurrence_replay_missing_fields": 2
+      },
+      "p155_public_endpoint_permission_verdicts": {},
+      "prerequisites": {
+        "certificate_boundary": false,
+        "clean_provenance": true,
+        "denominator_free_aggregate": false,
+        "endpoint_payload_retained": false,
+        "positive_constructor_instantiated": false,
+        "recurrence_field_ready": false,
+        "source_obligations_retained": false,
+        "supplied_square_congruence_certificate": false,
+        "synthetic_positive_constructor": false,
+        "unjoined_fail_closed": false,
+        "unsupported_cfrac_endpoint": true
+      },
+      "source_presence": {
+        "P120": true,
+        "P136": true,
+        "P143_records": 2,
+        "P155_retained_records": 0
+      },
+      "source_record_counts": {
+        "P120": 1,
+        "P136": 1,
+        "P143": 2,
+        "P155_retained": 0
+      },
+      "unjoined_sources": [],
+      "verdict": "unsupported_cfrac_endpoint"
+    },
+    {
+      "has_drift_or_mismatch": false,
+      "normalized_row_id": "P014-W04:summary:32-1",
+      "p120_label": "recurrence_replay_missing_fields",
+      "p136_endpoint_permission_verdict": "recurrence_missing_denied",
+      "p143_recurrence_permission_verdicts": {
+        "recurrence_replay_missing_fields": 2
+      },
+      "p155_public_endpoint_permission_verdicts": {},
+      "prerequisites": {
+        "certificate_boundary": false,
+        "clean_provenance": true,
+        "denominator_free_aggregate": false,
+        "endpoint_payload_retained": false,
+        "positive_constructor_instantiated": false,
+        "recurrence_field_ready": false,
+        "source_obligations_retained": false,
+        "supplied_square_congruence_certificate": false,
+        "synthetic_positive_constructor": false,
+        "unjoined_fail_closed": false,
+        "unsupported_cfrac_endpoint": true
+      },
+      "source_presence": {
+        "P120": true,
+        "P136": true,
+        "P143_records": 2,
+        "P155_retained_records": 0
+      },
+      "source_record_counts": {
+        "P120": 1,
+        "P136": 1,
+        "P143": 2,
+        "P155_retained": 0
+      },
+      "unjoined_sources": [],
+      "verdict": "unsupported_cfrac_endpoint"
+    },
+    {
+      "has_drift_or_mismatch": false,
+      "normalized_row_id": "P014-W04:summary:40-0",
+      "p120_label": "recurrence_replay_missing_fields",
+      "p136_endpoint_permission_verdict": "recurrence_missing_denied",
+      "p143_recurrence_permission_verdicts": {
+        "recurrence_replay_missing_fields": 2
+      },
+      "p155_public_endpoint_permission_verdicts": {},
+      "prerequisites": {
+        "certificate_boundary": false,
+        "clean_provenance": true,
+        "denominator_free_aggregate": false,
+        "endpoint_payload_retained": false,
+        "positive_constructor_instantiated": false,
+        "recurrence_field_ready": false,
+        "source_obligations_retained": false,
+        "supplied_square_congruence_certificate": false,
+        "synthetic_positive_constructor": false,
+        "unjoined_fail_closed": false,
+        "unsupported_cfrac_endpoint": true
+      },
+      "source_presence": {
+        "P120": true,
+        "P136": true,
+        "P143_records": 2,
+        "P155_retained_records": 0
+      },
+      "source_record_counts": {
+        "P120": 1,
+        "P136": 1,
+        "P143": 2,
+        "P155_retained": 0
+      },
+      "unjoined_sources": [],
+      "verdict": "unsupported_cfrac_endpoint"
+    },
+    {
+      "has_drift_or_mismatch": false,
+      "normalized_row_id": "P014-W04:summary:40-1",
+      "p120_label": "recurrence_replay_missing_fields",
+      "p136_endpoint_permission_verdict": "recurrence_missing_denied",
+      "p143_recurrence_permission_verdicts": {
+        "recurrence_replay_missing_fields": 2
+      },
+      "p155_public_endpoint_permission_verdicts": {},
+      "prerequisites": {
+        "certificate_boundary": false,
+        "clean_provenance": true,
+        "denominator_free_aggregate": false,
+        "endpoint_payload_retained": false,
+        "positive_constructor_instantiated": false,
+        "recurrence_field_ready": false,
+        "source_obligations_retained": false,
+        "supplied_square_congruence_certificate": false,
+        "synthetic_positive_constructor": false,
+        "unjoined_fail_closed": false,
+        "unsupported_cfrac_endpoint": true
+      },
+      "source_presence": {
+        "P120": true,
+        "P136": true,
+        "P143_records": 2,
+        "P155_retained_records": 0
+      },
+      "source_record_counts": {
+        "P120": 1,
+        "P136": 1,
+        "P143": 2,
+        "P155_retained": 0
+      },
+      "unjoined_sources": [],
+      "verdict": "unsupported_cfrac_endpoint"
+    },
+    {
+      "has_drift_or_mismatch": false,
+      "normalized_row_id": "P014-W04:summary:48-0",
+      "p120_label": "recurrence_replay_missing_fields",
+      "p136_endpoint_permission_verdict": "recurrence_missing_denied",
+      "p143_recurrence_permission_verdicts": {
+        "recurrence_replay_missing_fields": 2
+      },
+      "p155_public_endpoint_permission_verdicts": {},
+      "prerequisites": {
+        "certificate_boundary": false,
+        "clean_provenance": true,
+        "denominator_free_aggregate": false,
+        "endpoint_payload_retained": false,
+        "positive_constructor_instantiated": false,
+        "recurrence_field_ready": false,
+        "source_obligations_retained": false,
+        "supplied_square_congruence_certificate": false,
+        "synthetic_positive_constructor": false,
+        "unjoined_fail_closed": false,
+        "unsupported_cfrac_endpoint": true
+      },
+      "source_presence": {
+        "P120": true,
+        "P136": true,
+        "P143_records": 2,
+        "P155_retained_records": 0
+      },
+      "source_record_counts": {
+        "P120": 1,
+        "P136": 1,
+        "P143": 2,
+        "P155_retained": 0
+      },
+      "unjoined_sources": [],
+      "verdict": "unsupported_cfrac_endpoint"
+    },
+    {
+      "has_drift_or_mismatch": false,
+      "normalized_row_id": "P014-W04:summary:48-1",
+      "p120_label": "recurrence_replay_missing_fields",
+      "p136_endpoint_permission_verdict": "recurrence_missing_denied",
+      "p143_recurrence_permission_verdicts": {
+        "recurrence_replay_missing_fields": 2
+      },
+      "p155_public_endpoint_permission_verdicts": {},
+      "prerequisites": {
+        "certificate_boundary": false,
+        "clean_provenance": true,
+        "denominator_free_aggregate": false,
+        "endpoint_payload_retained": false,
+        "positive_constructor_instantiated": false,
+        "recurrence_field_ready": false,
+        "source_obligations_retained": false,
+        "supplied_square_congruence_certificate": false,
+        "synthetic_positive_constructor": false,
+        "unjoined_fail_closed": false,
+        "unsupported_cfrac_endpoint": true
+      },
+      "source_presence": {
+        "P120": true,
+        "P136": true,
+        "P143_records": 2,
+        "P155_retained_records": 0
+      },
+      "source_record_counts": {
+        "P120": 1,
+        "P136": 1,
+        "P143": 2,
+        "P155_retained": 0
+      },
+      "unjoined_sources": [],
+      "verdict": "unsupported_cfrac_endpoint"
+    },
+    {
+      "has_drift_or_mismatch": false,
+      "normalized_row_id": "P014-W04:summary:56-0",
+      "p120_label": "recurrence_replay_missing_fields",
+      "p136_endpoint_permission_verdict": "recurrence_missing_denied",
+      "p143_recurrence_permission_verdicts": {
+        "recurrence_replay_missing_fields": 2
+      },
+      "p155_public_endpoint_permission_verdicts": {},
+      "prerequisites": {
+        "certificate_boundary": false,
+        "clean_provenance": true,
+        "denominator_free_aggregate": false,
+        "endpoint_payload_retained": false,
+        "positive_constructor_instantiated": false,
+        "recurrence_field_ready": false,
+        "source_obligations_retained": false,
+        "supplied_square_congruence_certificate": false,
+        "synthetic_positive_constructor": false,
+        "unjoined_fail_closed": false,
+        "unsupported_cfrac_endpoint": true
+      },
+      "source_presence": {
+        "P120": true,
+        "P136": true,
+        "P143_records": 2,
+        "P155_retained_records": 0
+      },
+      "source_record_counts": {
+        "P120": 1,
+        "P136": 1,
+        "P143": 2,
+        "P155_retained": 0
+      },
+      "unjoined_sources": [],
+      "verdict": "unsupported_cfrac_endpoint"
+    },
+    {
+      "has_drift_or_mismatch": false,
+      "normalized_row_id": "P014-W04:summary:56-1",
+      "p120_label": "recurrence_replay_missing_fields",
+      "p136_endpoint_permission_verdict": "recurrence_missing_denied",
+      "p143_recurrence_permission_verdicts": {
+        "recurrence_replay_missing_fields": 2
+      },
+      "p155_public_endpoint_permission_verdicts": {},
+      "prerequisites": {
+        "certificate_boundary": false,
+        "clean_provenance": true,
+        "denominator_free_aggregate": false,
+        "endpoint_payload_retained": false,
+        "positive_constructor_instantiated": false,
+        "recurrence_field_ready": false,
+        "source_obligations_retained": false,
+        "supplied_square_congruence_certificate": false,
+        "synthetic_positive_constructor": false,
+        "unjoined_fail_closed": false,
+        "unsupported_cfrac_endpoint": true
+      },
+      "source_presence": {
+        "P120": true,
+        "P136": true,
+        "P143_records": 2,
+        "P155_retained_records": 0
+      },
+      "source_record_counts": {
+        "P120": 1,
+        "P136": 1,
+        "P143": 2,
+        "P155_retained": 0
+      },
+      "unjoined_sources": [],
+      "verdict": "unsupported_cfrac_endpoint"
+    },
+    {
+      "has_drift_or_mismatch": false,
+      "normalized_row_id": "P014-W05:appendix-summary:bit_size_32",
+      "p120_label": "recurrence_replay_missing_fields",
+      "p136_endpoint_permission_verdict": "recurrence_missing_denied",
+      "p143_recurrence_permission_verdicts": {
+        "recurrence_replay_missing_fields": 2
+      },
+      "p155_public_endpoint_permission_verdicts": {},
+      "prerequisites": {
+        "certificate_boundary": false,
+        "clean_provenance": true,
+        "denominator_free_aggregate": false,
+        "endpoint_payload_retained": false,
+        "positive_constructor_instantiated": false,
+        "recurrence_field_ready": false,
+        "source_obligations_retained": false,
+        "supplied_square_congruence_certificate": false,
+        "synthetic_positive_constructor": false,
+        "unjoined_fail_closed": false,
+        "unsupported_cfrac_endpoint": true
+      },
+      "source_presence": {
+        "P120": true,
+        "P136": true,
+        "P143_records": 2,
+        "P155_retained_records": 0
+      },
+      "source_record_counts": {
+        "P120": 1,
+        "P136": 1,
+        "P143": 2,
+        "P155_retained": 0
+      },
+      "unjoined_sources": [],
+      "verdict": "unsupported_cfrac_endpoint"
+    },
+    {
+      "has_drift_or_mismatch": false,
+      "normalized_row_id": "P014-W05:appendix-summary:bit_size_40",
+      "p120_label": "recurrence_replay_missing_fields",
+      "p136_endpoint_permission_verdict": "recurrence_missing_denied",
+      "p143_recurrence_permission_verdicts": {
+        "recurrence_replay_missing_fields": 2
+      },
+      "p155_public_endpoint_permission_verdicts": {},
+      "prerequisites": {
+        "certificate_boundary": false,
+        "clean_provenance": true,
+        "denominator_free_aggregate": false,
+        "endpoint_payload_retained": false,
+        "positive_constructor_instantiated": false,
+        "recurrence_field_ready": false,
+        "source_obligations_retained": false,
+        "supplied_square_congruence_certificate": false,
+        "synthetic_positive_constructor": false,
+        "unjoined_fail_closed": false,
+        "unsupported_cfrac_endpoint": true
+      },
+      "source_presence": {
+        "P120": true,
+        "P136": true,
+        "P143_records": 2,
+        "P155_retained_records": 0
+      },
+      "source_record_counts": {
+        "P120": 1,
+        "P136": 1,
+        "P143": 2,
+        "P155_retained": 0
+      },
+      "unjoined_sources": [],
+      "verdict": "unsupported_cfrac_endpoint"
+    },
+    {
+      "has_drift_or_mismatch": false,
+      "normalized_row_id": "P014-W05:appendix-summary:bit_size_48",
+      "p120_label": "recurrence_replay_missing_fields",
+      "p136_endpoint_permission_verdict": "recurrence_missing_denied",
+      "p143_recurrence_permission_verdicts": {
+        "recurrence_replay_missing_fields": 2
+      },
+      "p155_public_endpoint_permission_verdicts": {},
+      "prerequisites": {
+        "certificate_boundary": false,
+        "clean_provenance": true,
+        "denominator_free_aggregate": false,
+        "endpoint_payload_retained": false,
+        "positive_constructor_instantiated": false,
+        "recurrence_field_ready": false,
+        "source_obligations_retained": false,
+        "supplied_square_congruence_certificate": false,
+        "synthetic_positive_constructor": false,
+        "unjoined_fail_closed": false,
+        "unsupported_cfrac_endpoint": true
+      },
+      "source_presence": {
+        "P120": true,
+        "P136": true,
+        "P143_records": 2,
+        "P155_retained_records": 0
+      },
+      "source_record_counts": {
+        "P120": 1,
+        "P136": 1,
+        "P143": 2,
+        "P155_retained": 0
+      },
+      "unjoined_sources": [],
+      "verdict": "unsupported_cfrac_endpoint"
+    },
+    {
+      "has_drift_or_mismatch": false,
+      "normalized_row_id": "P014-W05:appendix-summary:bit_size_56",
+      "p120_label": "recurrence_replay_missing_fields",
+      "p136_endpoint_permission_verdict": "recurrence_missing_denied",
+      "p143_recurrence_permission_verdicts": {
+        "recurrence_replay_missing_fields": 2
+      },
+      "p155_public_endpoint_permission_verdicts": {},
+      "prerequisites": {
+        "certificate_boundary": false,
+        "clean_provenance": true,
+        "denominator_free_aggregate": false,
+        "endpoint_payload_retained": false,
+        "positive_constructor_instantiated": false,
+        "recurrence_field_ready": false,
+        "source_obligations_retained": false,
+        "supplied_square_congruence_certificate": false,
+        "synthetic_positive_constructor": false,
+        "unjoined_fail_closed": false,
+        "unsupported_cfrac_endpoint": true
+      },
+      "source_presence": {
+        "P120": true,
+        "P136": true,
+        "P143_records": 2,
+        "P155_retained_records": 0
+      },
+      "source_record_counts": {
+        "P120": 1,
+        "P136": 1,
+        "P143": 2,
+        "P155_retained": 0
+      },
+      "unjoined_sources": [],
+      "verdict": "unsupported_cfrac_endpoint"
+    },
+    {
+      "has_drift_or_mismatch": false,
+      "normalized_row_id": "P014-W05:compact-disposition:32-0:factor_recovery_sample[0]",
+      "p120_label": "supplied_certificate_endpoint",
+      "p136_endpoint_permission_verdict": "malformed_denied",
+      "p143_recurrence_permission_verdicts": {
+        "malformed_certificate": 1,
+        "supplied_certificate_endpoint": 1
+      },
+      "p155_public_endpoint_permission_verdicts": {},
+      "prerequisites": {
+        "certificate_boundary": false,
+        "clean_provenance": true,
+        "denominator_free_aggregate": false,
+        "endpoint_payload_retained": false,
+        "positive_constructor_instantiated": false,
+        "recurrence_field_ready": false,
+        "source_obligations_retained": false,
+        "supplied_square_congruence_certificate": true,
+        "synthetic_positive_constructor": false,
+        "unjoined_fail_closed": false,
+        "unsupported_cfrac_endpoint": true
+      },
+      "source_presence": {
+        "P120": true,
+        "P136": true,
+        "P143_records": 2,
+        "P155_retained_records": 0
+      },
+      "source_record_counts": {
+        "P120": 1,
+        "P136": 1,
+        "P143": 2,
+        "P155_retained": 0
+      },
+      "unjoined_sources": [],
+      "verdict": "unsupported_cfrac_endpoint"
+    },
+    {
+      "has_drift_or_mismatch": true,
+      "normalized_row_id": "P014-W05:compact-disposition:32-0:factor_recovery_sample[1]",
+      "p120_label": "malformed_certificate",
+      "p136_endpoint_permission_verdict": "malformed_denied",
+      "p143_recurrence_permission_verdicts": {
+        "malformed_certificate": 2
+      },
+      "p155_public_endpoint_permission_verdicts": {},
+      "prerequisites": {
+        "certificate_boundary": false,
+        "clean_provenance": false,
+        "denominator_free_aggregate": false,
+        "endpoint_payload_retained": false,
+        "positive_constructor_instantiated": false,
+        "recurrence_field_ready": false,
+        "source_obligations_retained": false,
+        "supplied_square_congruence_certificate": false,
+        "synthetic_positive_constructor": false,
+        "unjoined_fail_closed": false,
+        "unsupported_cfrac_endpoint": true
+      },
+      "source_presence": {
+        "P120": true,
+        "P136": true,
+        "P143_records": 2,
+        "P155_retained_records": 0
+      },
+      "source_record_counts": {
+        "P120": 1,
+        "P136": 1,
+        "P143": 2,
+        "P155_retained": 0
+      },
+      "unjoined_sources": [],
+      "verdict": "unsupported_cfrac_endpoint"
+    },
+    {
+      "has_drift_or_mismatch": false,
+      "normalized_row_id": "P014-W05:compact-disposition:32-0:factor_recovery_sample[2]",
+      "p120_label": "supplied_certificate_endpoint",
+      "p136_endpoint_permission_verdict": "malformed_denied",
+      "p143_recurrence_permission_verdicts": {
+        "malformed_certificate": 1,
+        "supplied_certificate_endpoint": 1
+      },
+      "p155_public_endpoint_permission_verdicts": {},
+      "prerequisites": {
+        "certificate_boundary": false,
+        "clean_provenance": true,
+        "denominator_free_aggregate": false,
+        "endpoint_payload_retained": false,
+        "positive_constructor_instantiated": false,
+        "recurrence_field_ready": false,
+        "source_obligations_retained": false,
+        "supplied_square_congruence_certificate": true,
+        "synthetic_positive_constructor": false,
+        "unjoined_fail_closed": false,
+        "unsupported_cfrac_endpoint": true
+      },
+      "source_presence": {
+        "P120": true,
+        "P136": true,
+        "P143_records": 2,
+        "P155_retained_records": 0
+      },
+      "source_record_counts": {
+        "P120": 1,
+        "P136": 1,
+        "P143": 2,
+        "P155_retained": 0
+      },
+      "unjoined_sources": [],
+      "verdict": "unsupported_cfrac_endpoint"
+    },
+    {
+      "has_drift_or_mismatch": true,
+      "normalized_row_id": "P014-W05:compact-disposition:32-1:factor_recovery_sample[0]",
+      "p120_label": "malformed_certificate",
+      "p136_endpoint_permission_verdict": "malformed_denied",
+      "p143_recurrence_permission_verdicts": {
+        "malformed_certificate": 2
+      },
+      "p155_public_endpoint_permission_verdicts": {},
+      "prerequisites": {
+        "certificate_boundary": false,
+        "clean_provenance": false,
+        "denominator_free_aggregate": false,
+        "endpoint_payload_retained": false,
+        "positive_constructor_instantiated": false,
+        "recurrence_field_ready": false,
+        "source_obligations_retained": false,
+        "supplied_square_congruence_certificate": false,
+        "synthetic_positive_constructor": false,
+        "unjoined_fail_closed": false,
+        "unsupported_cfrac_endpoint": true
+      },
+      "source_presence": {
+        "P120": true,
+        "P136": true,
+        "P143_records": 2,
+        "P155_retained_records": 0
+      },
+      "source_record_counts": {
+        "P120": 1,
+        "P136": 1,
+        "P143": 2,
+        "P155_retained": 0
+      },
+      "unjoined_sources": [],
+      "verdict": "unsupported_cfrac_endpoint"
+    },
+    {
+      "has_drift_or_mismatch": false,
+      "normalized_row_id": "P014-W05:selected-certificate:32-0:7-59",
+      "p120_label": "supplied_certificate_endpoint",
+      "p136_endpoint_permission_verdict": "endpoint_certificate_allowed",
+      "p143_recurrence_permission_verdicts": {
+        "supplied_certificate_endpoint": 2
+      },
+      "p155_public_endpoint_permission_verdicts": {
+        "supplied_certificate_missing_public_source": 1
+      },
+      "prerequisites": {
+        "certificate_boundary": true,
+        "clean_provenance": true,
+        "denominator_free_aggregate": false,
+        "endpoint_payload_retained": true,
+        "positive_constructor_instantiated": false,
+        "recurrence_field_ready": false,
+        "source_obligations_retained": false,
+        "supplied_square_congruence_certificate": true,
+        "synthetic_positive_constructor": false,
+        "unjoined_fail_closed": false,
+        "unsupported_cfrac_endpoint": true
+      },
+      "source_presence": {
+        "P120": true,
+        "P136": true,
+        "P143_records": 2,
+        "P155_retained_records": 1
+      },
+      "source_record_counts": {
+        "P120": 1,
+        "P136": 1,
+        "P143": 2,
+        "P155_retained": 1
+      },
+      "unjoined_sources": [],
+      "verdict": "unsupported_cfrac_endpoint"
+    },
+    {
+      "has_drift_or_mismatch": false,
+      "normalized_row_id": "P014-W05:selected-certificate:40-0:0-412",
+      "p120_label": "supplied_certificate_endpoint",
+      "p136_endpoint_permission_verdict": "endpoint_certificate_allowed",
+      "p143_recurrence_permission_verdicts": {
+        "supplied_certificate_endpoint": 2
+      },
+      "p155_public_endpoint_permission_verdicts": {},
+      "prerequisites": {
+        "certificate_boundary": true,
+        "clean_provenance": true,
+        "denominator_free_aggregate": false,
+        "endpoint_payload_retained": true,
+        "positive_constructor_instantiated": false,
+        "recurrence_field_ready": false,
+        "source_obligations_retained": false,
+        "supplied_square_congruence_certificate": true,
+        "synthetic_positive_constructor": false,
+        "unjoined_fail_closed": false,
+        "unsupported_cfrac_endpoint": true
+      },
+      "source_presence": {
+        "P120": true,
+        "P136": true,
+        "P143_records": 2,
+        "P155_retained_records": 0
+      },
+      "source_record_counts": {
+        "P120": 1,
+        "P136": 1,
+        "P143": 2,
+        "P155_retained": 0
+      },
+      "unjoined_sources": [],
+      "verdict": "unsupported_cfrac_endpoint"
+    },
+    {
+      "has_drift_or_mismatch": false,
+      "normalized_row_id": "P014-W05:selected-certificate:48-0:227-2342",
+      "p120_label": "supplied_certificate_endpoint",
+      "p136_endpoint_permission_verdict": "endpoint_certificate_allowed",
+      "p143_recurrence_permission_verdicts": {
+        "supplied_certificate_endpoint": 2
+      },
+      "p155_public_endpoint_permission_verdicts": {},
+      "prerequisites": {
+        "certificate_boundary": true,
+        "clean_provenance": true,
+        "denominator_free_aggregate": false,
+        "endpoint_payload_retained": true,
+        "positive_constructor_instantiated": false,
+        "recurrence_field_ready": false,
+        "source_obligations_retained": false,
+        "supplied_square_congruence_certificate": true,
+        "synthetic_positive_constructor": false,
+        "unjoined_fail_closed": false,
+        "unsupported_cfrac_endpoint": true
+      },
+      "source_presence": {
+        "P120": true,
+        "P136": true,
+        "P143_records": 2,
+        "P155_retained_records": 0
+      },
+      "source_record_counts": {
+        "P120": 1,
+        "P136": 1,
+        "P143": 2,
+        "P155_retained": 0
+      },
+      "unjoined_sources": [],
+      "verdict": "unsupported_cfrac_endpoint"
+    },
+    {
+      "has_drift_or_mismatch": false,
+      "normalized_row_id": "P014-W05:selected-certificate:56-0:892-33822",
+      "p120_label": "supplied_certificate_endpoint",
+      "p136_endpoint_permission_verdict": "endpoint_certificate_allowed",
+      "p143_recurrence_permission_verdicts": {
+        "supplied_certificate_endpoint": 2
+      },
+      "p155_public_endpoint_permission_verdicts": {},
+      "prerequisites": {
+        "certificate_boundary": true,
+        "clean_provenance": true,
+        "denominator_free_aggregate": false,
+        "endpoint_payload_retained": true,
+        "positive_constructor_instantiated": false,
+        "recurrence_field_ready": false,
+        "source_obligations_retained": false,
+        "supplied_square_congruence_certificate": true,
+        "synthetic_positive_constructor": false,
+        "unjoined_fail_closed": false,
+        "unsupported_cfrac_endpoint": true
+      },
+      "source_presence": {
+        "P120": true,
+        "P136": true,
+        "P143_records": 2,
+        "P155_retained_records": 0
+      },
+      "source_record_counts": {
+        "P120": 1,
+        "P136": 1,
+        "P143": 2,
+        "P155_retained": 0
+      },
+      "unjoined_sources": [],
+      "verdict": "unsupported_cfrac_endpoint"
+    },
+    {
+      "has_drift_or_mismatch": true,
+      "normalized_row_id": "P059-W01:fixture:deliberate_failed_strict_nontrivial_bounds",
+      "p120_label": "malformed_certificate",
+      "p136_endpoint_permission_verdict": "malformed_denied",
+      "p143_recurrence_permission_verdicts": {
+        "malformed_certificate": 1
+      },
+      "p155_public_endpoint_permission_verdicts": {},
+      "prerequisites": {
+        "certificate_boundary": false,
+        "clean_provenance": false,
+        "denominator_free_aggregate": false,
+        "endpoint_payload_retained": false,
+        "positive_constructor_instantiated": false,
+        "recurrence_field_ready": false,
+        "source_obligations_retained": false,
+        "supplied_square_congruence_certificate": false,
+        "synthetic_positive_constructor": false,
+        "unjoined_fail_closed": false,
+        "unsupported_cfrac_endpoint": true
+      },
+      "source_presence": {
+        "P120": true,
+        "P136": true,
+        "P143_records": 1,
+        "P155_retained_records": 0
+      },
+      "source_record_counts": {
+        "P120": 1,
+        "P136": 1,
+        "P143": 1,
+        "P155_retained": 0
+      },
+      "unjoined_sources": [],
+      "verdict": "unsupported_cfrac_endpoint"
+    },
+    {
+      "has_drift_or_mismatch": true,
+      "normalized_row_id": "P059-W01:fixture:deliberate_mismatched_declared_gcd",
+      "p120_label": "malformed_certificate",
+      "p136_endpoint_permission_verdict": "malformed_denied",
+      "p143_recurrence_permission_verdicts": {
+        "malformed_certificate": 1
+      },
+      "p155_public_endpoint_permission_verdicts": {},
+      "prerequisites": {
+        "certificate_boundary": false,
+        "clean_provenance": false,
+        "denominator_free_aggregate": false,
+        "endpoint_payload_retained": false,
+        "positive_constructor_instantiated": false,
+        "recurrence_field_ready": false,
+        "source_obligations_retained": false,
+        "supplied_square_congruence_certificate": false,
+        "synthetic_positive_constructor": false,
+        "unjoined_fail_closed": false,
+        "unsupported_cfrac_endpoint": true
+      },
+      "source_presence": {
+        "P120": true,
+        "P136": true,
+        "P143_records": 1,
+        "P155_retained_records": 0
+      },
+      "source_record_counts": {
+        "P120": 1,
+        "P136": 1,
+        "P143": 1,
+        "P155_retained": 0
+      },
+      "unjoined_sources": [],
+      "verdict": "unsupported_cfrac_endpoint"
+    },
+    {
+      "has_drift_or_mismatch": true,
+      "normalized_row_id": "P059-W01:fixture:deliberate_missing_y_field",
+      "p120_label": "malformed_certificate",
+      "p136_endpoint_permission_verdict": "malformed_denied",
+      "p143_recurrence_permission_verdicts": {
+        "malformed_certificate": 1
+      },
+      "p155_public_endpoint_permission_verdicts": {},
+      "prerequisites": {
+        "certificate_boundary": false,
+        "clean_provenance": false,
+        "denominator_free_aggregate": false,
+        "endpoint_payload_retained": false,
+        "positive_constructor_instantiated": false,
+        "recurrence_field_ready": false,
+        "source_obligations_retained": false,
+        "supplied_square_congruence_certificate": false,
+        "synthetic_positive_constructor": false,
+        "unjoined_fail_closed": false,
+        "unsupported_cfrac_endpoint": true
+      },
+      "source_presence": {
+        "P120": true,
+        "P136": true,
+        "P143_records": 1,
+        "P155_retained_records": 0
+      },
+      "source_record_counts": {
+        "P120": 1,
+        "P136": 1,
+        "P143": 1,
+        "P155_retained": 0
+      },
+      "unjoined_sources": [],
+      "verdict": "unsupported_cfrac_endpoint"
+    },
+    {
+      "has_drift_or_mismatch": true,
+      "normalized_row_id": "P059-W01:fixture:deliberate_wrong_branch",
+      "p120_label": "malformed_certificate",
+      "p136_endpoint_permission_verdict": "malformed_denied",
+      "p143_recurrence_permission_verdicts": {
+        "malformed_certificate": 1
+      },
+      "p155_public_endpoint_permission_verdicts": {},
+      "prerequisites": {
+        "certificate_boundary": false,
+        "clean_provenance": false,
+        "denominator_free_aggregate": false,
+        "endpoint_payload_retained": false,
+        "positive_constructor_instantiated": false,
+        "recurrence_field_ready": false,
+        "source_obligations_retained": false,
+        "supplied_square_congruence_certificate": false,
+        "synthetic_positive_constructor": false,
+        "unjoined_fail_closed": false,
+        "unsupported_cfrac_endpoint": true
+      },
+      "source_presence": {
+        "P120": true,
+        "P136": true,
+        "P143_records": 1,
+        "P155_retained_records": 0
+      },
+      "source_record_counts": {
+        "P120": 1,
+        "P136": 1,
+        "P143": 1,
+        "P155_retained": 0
+      },
+      "unjoined_sources": [],
+      "verdict": "unsupported_cfrac_endpoint"
+    },
+    {
+      "has_drift_or_mismatch": true,
+      "normalized_row_id": "P059-W01:fixture:w03_original_malformed_32-0_factor_recovery_sample_0",
+      "p120_label": "malformed_certificate",
+      "p136_endpoint_permission_verdict": "malformed_denied",
+      "p143_recurrence_permission_verdicts": {
+        "malformed_certificate": 1
+      },
+      "p155_public_endpoint_permission_verdicts": {},
+      "prerequisites": {
+        "certificate_boundary": false,
+        "clean_provenance": false,
+        "denominator_free_aggregate": false,
+        "endpoint_payload_retained": false,
+        "positive_constructor_instantiated": false,
+        "recurrence_field_ready": false,
+        "source_obligations_retained": false,
+        "supplied_square_congruence_certificate": false,
+        "synthetic_positive_constructor": false,
+        "unjoined_fail_closed": false,
+        "unsupported_cfrac_endpoint": true
+      },
+      "source_presence": {
+        "P120": true,
+        "P136": true,
+        "P143_records": 1,
+        "P155_retained_records": 0
+      },
+      "source_record_counts": {
+        "P120": 1,
+        "P136": 1,
+        "P143": 1,
+        "P155_retained": 0
+      },
+      "unjoined_sources": [],
+      "verdict": "unsupported_cfrac_endpoint"
+    },
+    {
+      "has_drift_or_mismatch": true,
+      "normalized_row_id": "P059-W01:fixture:w03_original_malformed_32-0_factor_recovery_sample_1",
+      "p120_label": "malformed_certificate",
+      "p136_endpoint_permission_verdict": "malformed_denied",
+      "p143_recurrence_permission_verdicts": {
+        "malformed_certificate": 1
+      },
+      "p155_public_endpoint_permission_verdicts": {},
+      "prerequisites": {
+        "certificate_boundary": false,
+        "clean_provenance": false,
+        "denominator_free_aggregate": false,
+        "endpoint_payload_retained": false,
+        "positive_constructor_instantiated": false,
+        "recurrence_field_ready": false,
+        "source_obligations_retained": false,
+        "supplied_square_congruence_certificate": false,
+        "synthetic_positive_constructor": false,
+        "unjoined_fail_closed": false,
+        "unsupported_cfrac_endpoint": true
+      },
+      "source_presence": {
+        "P120": true,
+        "P136": true,
+        "P143_records": 1,
+        "P155_retained_records": 0
+      },
+      "source_record_counts": {
+        "P120": 1,
+        "P136": 1,
+        "P143": 1,
+        "P155_retained": 0
+      },
+      "unjoined_sources": [],
+      "verdict": "unsupported_cfrac_endpoint"
+    },
+    {
+      "has_drift_or_mismatch": true,
+      "normalized_row_id": "P059-W01:fixture:w03_original_malformed_32-0_factor_recovery_sample_2",
+      "p120_label": "malformed_certificate",
+      "p136_endpoint_permission_verdict": "malformed_denied",
+      "p143_recurrence_permission_verdicts": {
+        "malformed_certificate": 1
+      },
+      "p155_public_endpoint_permission_verdicts": {},
+      "prerequisites": {
+        "certificate_boundary": false,
+        "clean_provenance": false,
+        "denominator_free_aggregate": false,
+        "endpoint_payload_retained": false,
+        "positive_constructor_instantiated": false,
+        "recurrence_field_ready": false,
+        "source_obligations_retained": false,
+        "supplied_square_congruence_certificate": false,
+        "synthetic_positive_constructor": false,
+        "unjoined_fail_closed": false,
+        "unsupported_cfrac_endpoint": true
+      },
+      "source_presence": {
+        "P120": true,
+        "P136": true,
+        "P143_records": 1,
+        "P155_retained_records": 0
+      },
+      "source_record_counts": {
+        "P120": 1,
+        "P136": 1,
+        "P143": 1,
+        "P155_retained": 0
+      },
+      "unjoined_sources": [],
+      "verdict": "unsupported_cfrac_endpoint"
+    },
+    {
+      "has_drift_or_mismatch": true,
+      "normalized_row_id": "P059-W01:fixture:w03_original_malformed_32-1_factor_recovery_sample_0",
+      "p120_label": "malformed_certificate",
+      "p136_endpoint_permission_verdict": "malformed_denied",
+      "p143_recurrence_permission_verdicts": {
+        "malformed_certificate": 1
+      },
+      "p155_public_endpoint_permission_verdicts": {},
+      "prerequisites": {
+        "certificate_boundary": false,
+        "clean_provenance": false,
+        "denominator_free_aggregate": false,
+        "endpoint_payload_retained": false,
+        "positive_constructor_instantiated": false,
+        "recurrence_field_ready": false,
+        "source_obligations_retained": false,
+        "supplied_square_congruence_certificate": false,
+        "synthetic_positive_constructor": false,
+        "unjoined_fail_closed": false,
+        "unsupported_cfrac_endpoint": true
+      },
+      "source_presence": {
+        "P120": true,
+        "P136": true,
+        "P143_records": 1,
+        "P155_retained_records": 0
+      },
+      "source_record_counts": {
+        "P120": 1,
+        "P136": 1,
+        "P143": 1,
+        "P155_retained": 0
+      },
+      "unjoined_sources": [],
+      "verdict": "unsupported_cfrac_endpoint"
+    },
+    {
+      "has_drift_or_mismatch": false,
+      "normalized_row_id": "P059-W01:fixture:w04_compact_repair_32-0_factor_recovery_sample_0",
+      "p120_label": "supplied_certificate_endpoint",
+      "p136_endpoint_permission_verdict": "malformed_denied",
+      "p143_recurrence_permission_verdicts": {
+        "supplied_certificate_endpoint": 1
+      },
+      "p155_public_endpoint_permission_verdicts": {
+        "supplied_certificate_missing_public_source": 1
+      },
+      "prerequisites": {
+        "certificate_boundary": false,
+        "clean_provenance": true,
+        "denominator_free_aggregate": false,
+        "endpoint_payload_retained": false,
+        "positive_constructor_instantiated": false,
+        "recurrence_field_ready": false,
+        "source_obligations_retained": false,
+        "supplied_square_congruence_certificate": true,
+        "synthetic_positive_constructor": false,
+        "unjoined_fail_closed": false,
+        "unsupported_cfrac_endpoint": true
+      },
+      "source_presence": {
+        "P120": true,
+        "P136": true,
+        "P143_records": 1,
+        "P155_retained_records": 1
+      },
+      "source_record_counts": {
+        "P120": 1,
+        "P136": 1,
+        "P143": 1,
+        "P155_retained": 1
+      },
+      "unjoined_sources": [],
+      "verdict": "unsupported_cfrac_endpoint"
+    },
+    {
+      "has_drift_or_mismatch": false,
+      "normalized_row_id": "P059-W01:fixture:w04_compact_repair_32-0_factor_recovery_sample_2",
+      "p120_label": "supplied_certificate_endpoint",
+      "p136_endpoint_permission_verdict": "malformed_denied",
+      "p143_recurrence_permission_verdicts": {
+        "supplied_certificate_endpoint": 1
+      },
+      "p155_public_endpoint_permission_verdicts": {},
+      "prerequisites": {
+        "certificate_boundary": false,
+        "clean_provenance": true,
+        "denominator_free_aggregate": false,
+        "endpoint_payload_retained": false,
+        "positive_constructor_instantiated": false,
+        "recurrence_field_ready": false,
+        "source_obligations_retained": false,
+        "supplied_square_congruence_certificate": true,
+        "synthetic_positive_constructor": false,
+        "unjoined_fail_closed": false,
+        "unsupported_cfrac_endpoint": true
+      },
+      "source_presence": {
+        "P120": true,
+        "P136": true,
+        "P143_records": 1,
+        "P155_retained_records": 0
+      },
+      "source_record_counts": {
+        "P120": 1,
+        "P136": 1,
+        "P143": 1,
+        "P155_retained": 0
+      },
+      "unjoined_sources": [],
+      "verdict": "unsupported_cfrac_endpoint"
+    },
+    {
+      "has_drift_or_mismatch": true,
+      "normalized_row_id": "P059-W01:fixture:w04_compact_trivial_32-0_factor_recovery_sample_1",
+      "p120_label": "malformed_certificate",
+      "p136_endpoint_permission_verdict": "malformed_denied",
+      "p143_recurrence_permission_verdicts": {
+        "malformed_certificate": 1
+      },
+      "p155_public_endpoint_permission_verdicts": {},
+      "prerequisites": {
+        "certificate_boundary": false,
+        "clean_provenance": false,
+        "denominator_free_aggregate": false,
+        "endpoint_payload_retained": false,
+        "positive_constructor_instantiated": false,
+        "recurrence_field_ready": false,
+        "source_obligations_retained": false,
+        "supplied_square_congruence_certificate": false,
+        "synthetic_positive_constructor": false,
+        "unjoined_fail_closed": false,
+        "unsupported_cfrac_endpoint": true
+      },
+      "source_presence": {
+        "P120": true,
+        "P136": true,
+        "P143_records": 1,
+        "P155_retained_records": 0
+      },
+      "source_record_counts": {
+        "P120": 1,
+        "P136": 1,
+        "P143": 1,
+        "P155_retained": 0
+      },
+      "unjoined_sources": [],
+      "verdict": "unsupported_cfrac_endpoint"
+    },
+    {
+      "has_drift_or_mismatch": true,
+      "normalized_row_id": "P059-W01:fixture:w04_compact_trivial_32-1_factor_recovery_sample_0",
+      "p120_label": "malformed_certificate",
+      "p136_endpoint_permission_verdict": "malformed_denied",
+      "p143_recurrence_permission_verdicts": {
+        "malformed_certificate": 1
+      },
+      "p155_public_endpoint_permission_verdicts": {},
+      "prerequisites": {
+        "certificate_boundary": false,
+        "clean_provenance": false,
+        "denominator_free_aggregate": false,
+        "endpoint_payload_retained": false,
+        "positive_constructor_instantiated": false,
+        "recurrence_field_ready": false,
+        "source_obligations_retained": false,
+        "supplied_square_congruence_certificate": false,
+        "synthetic_positive_constructor": false,
+        "unjoined_fail_closed": false,
+        "unsupported_cfrac_endpoint": true
+      },
+      "source_presence": {
+        "P120": true,
+        "P136": true,
+        "P143_records": 1,
+        "P155_retained_records": 0
+      },
+      "source_record_counts": {
+        "P120": 1,
+        "P136": 1,
+        "P143": 1,
+        "P155_retained": 0
+      },
+      "unjoined_sources": [],
+      "verdict": "unsupported_cfrac_endpoint"
+    },
+    {
+      "has_drift_or_mismatch": false,
+      "normalized_row_id": "P059-W01:fixture:w04_corrected_certificate_0_32-0",
+      "p120_label": "supplied_certificate_endpoint",
+      "p136_endpoint_permission_verdict": "malformed_denied",
+      "p143_recurrence_permission_verdicts": {
+        "supplied_certificate_endpoint": 1
+      },
+      "p155_public_endpoint_permission_verdicts": {},
+      "prerequisites": {
+        "certificate_boundary": false,
+        "clean_provenance": true,
+        "denominator_free_aggregate": false,
+        "endpoint_payload_retained": false,
+        "positive_constructor_instantiated": false,
+        "recurrence_field_ready": false,
+        "source_obligations_retained": false,
+        "supplied_square_congruence_certificate": true,
+        "synthetic_positive_constructor": false,
+        "unjoined_fail_closed": false,
+        "unsupported_cfrac_endpoint": true
+      },
+      "source_presence": {
+        "P120": true,
+        "P136": true,
+        "P143_records": 1,
+        "P155_retained_records": 0
+      },
+      "source_record_counts": {
+        "P120": 1,
+        "P136": 1,
+        "P143": 1,
+        "P155_retained": 0
+      },
+      "unjoined_sources": [],
+      "verdict": "unsupported_cfrac_endpoint"
+    },
+    {
+      "has_drift_or_mismatch": false,
+      "normalized_row_id": "P059-W01:fixture:w04_corrected_certificate_16334_40-0",
+      "p120_label": "supplied_certificate_endpoint",
+      "p136_endpoint_permission_verdict": "malformed_denied",
+      "p143_recurrence_permission_verdicts": {
+        "supplied_certificate_endpoint": 1
+      },
+      "p155_public_endpoint_permission_verdicts": {},
+      "prerequisites": {
+        "certificate_boundary": false,
+        "clean_provenance": true,
+        "denominator_free_aggregate": false,
+        "endpoint_payload_retained": false,
+        "positive_constructor_instantiated": false,
+        "recurrence_field_ready": false,
+        "source_obligations_retained": false,
+        "supplied_square_congruence_certificate": true,
+        "synthetic_positive_constructor": false,
+        "unjoined_fail_closed": false,
+        "unsupported_cfrac_endpoint": true
+      },
+      "source_presence": {
+        "P120": true,
+        "P136": true,
+        "P143_records": 1,
+        "P155_retained_records": 0
+      },
+      "source_record_counts": {
+        "P120": 1,
+        "P136": 1,
+        "P143": 1,
+        "P155_retained": 0
+      },
+      "unjoined_sources": [],
+      "verdict": "unsupported_cfrac_endpoint"
+    },
+    {
+      "has_drift_or_mismatch": false,
+      "normalized_row_id": "P059-W01:fixture:w04_corrected_certificate_19051_48-0",
+      "p120_label": "supplied_certificate_endpoint",
+      "p136_endpoint_permission_verdict": "malformed_denied",
+      "p143_recurrence_permission_verdicts": {
+        "supplied_certificate_endpoint": 1
+      },
+      "p155_public_endpoint_permission_verdicts": {},
+      "prerequisites": {
+        "certificate_boundary": false,
+        "clean_provenance": true,
+        "denominator_free_aggregate": false,
+        "endpoint_payload_retained": false,
+        "positive_constructor_instantiated": false,
+        "recurrence_field_ready": false,
+        "source_obligations_retained": false,
+        "supplied_square_congruence_certificate": true,
+        "synthetic_positive_constructor": false,
+        "unjoined_fail_closed": false,
+        "unsupported_cfrac_endpoint": true
+      },
+      "source_presence": {
+        "P120": true,
+        "P136": true,
+        "P143_records": 1,
+        "P155_retained_records": 0
+      },
+      "source_record_counts": {
+        "P120": 1,
+        "P136": 1,
+        "P143": 1,
+        "P155_retained": 0
+      },
+      "unjoined_sources": [],
+      "verdict": "unsupported_cfrac_endpoint"
+    },
+    {
+      "has_drift_or_mismatch": false,
+      "normalized_row_id": "P059-W01:fixture:w04_corrected_certificate_19570_56-0",
+      "p120_label": "supplied_certificate_endpoint",
+      "p136_endpoint_permission_verdict": "malformed_denied",
+      "p143_recurrence_permission_verdicts": {
+        "supplied_certificate_endpoint": 1
+      },
+      "p155_public_endpoint_permission_verdicts": {},
+      "prerequisites": {
+        "certificate_boundary": false,
+        "clean_provenance": true,
+        "denominator_free_aggregate": false,
+        "endpoint_payload_retained": false,
+        "positive_constructor_instantiated": false,
+        "recurrence_field_ready": false,
+        "source_obligations_retained": false,
+        "supplied_square_congruence_certificate": true,
+        "synthetic_positive_constructor": false,
+        "unjoined_fail_closed": false,
+        "unsupported_cfrac_endpoint": true
+      },
+      "source_presence": {
+        "P120": true,
+        "P136": true,
+        "P143_records": 1,
+        "P155_retained_records": 0
+      },
+      "source_record_counts": {
+        "P120": 1,
+        "P136": 1,
+        "P143": 1,
+        "P155_retained": 0
+      },
+      "unjoined_sources": [],
+      "verdict": "unsupported_cfrac_endpoint"
+    },
+    {
+      "has_drift_or_mismatch": true,
+      "normalized_row_id": "P072-W01:fixture:w03_original_malformed_32-0_factor_recovery_sample_0",
+      "p120_label": "malformed_certificate",
+      "p136_endpoint_permission_verdict": "malformed_denied",
+      "p143_recurrence_permission_verdicts": {
+        "malformed_certificate": 2
+      },
+      "p155_public_endpoint_permission_verdicts": {},
+      "prerequisites": {
+        "certificate_boundary": false,
+        "clean_provenance": false,
+        "denominator_free_aggregate": false,
+        "endpoint_payload_retained": false,
+        "positive_constructor_instantiated": false,
+        "recurrence_field_ready": false,
+        "source_obligations_retained": false,
+        "supplied_square_congruence_certificate": false,
+        "synthetic_positive_constructor": false,
+        "unjoined_fail_closed": false,
+        "unsupported_cfrac_endpoint": true
+      },
+      "source_presence": {
+        "P120": true,
+        "P136": true,
+        "P143_records": 2,
+        "P155_retained_records": 0
+      },
+      "source_record_counts": {
+        "P120": 1,
+        "P136": 1,
+        "P143": 2,
+        "P155_retained": 0
+      },
+      "unjoined_sources": [],
+      "verdict": "unsupported_cfrac_endpoint"
+    },
+    {
+      "has_drift_or_mismatch": false,
+      "normalized_row_id": "P072-W01:fixture:w04_compact_repair_32-0_factor_recovery_sample_0",
+      "p120_label": "denominator_free_aggregate_only",
+      "p136_endpoint_permission_verdict": "aggregate_only_denied",
+      "p143_recurrence_permission_verdicts": {
+        "denominator_free_aggregate_only": 2
+      },
+      "p155_public_endpoint_permission_verdicts": {
+        "denominator_aggregate_not_endpoint": 1
+      },
+      "prerequisites": {
+        "certificate_boundary": false,
+        "clean_provenance": true,
+        "denominator_free_aggregate": true,
+        "endpoint_payload_retained": false,
+        "positive_constructor_instantiated": false,
+        "recurrence_field_ready": false,
+        "source_obligations_retained": false,
+        "supplied_square_congruence_certificate": false,
+        "synthetic_positive_constructor": false,
+        "unjoined_fail_closed": false,
+        "unsupported_cfrac_endpoint": true
+      },
+      "source_presence": {
+        "P120": true,
+        "P136": true,
+        "P143_records": 2,
+        "P155_retained_records": 1
+      },
+      "source_record_counts": {
+        "P120": 1,
+        "P136": 1,
+        "P143": 2,
+        "P155_retained": 1
+      },
+      "unjoined_sources": [],
+      "verdict": "unsupported_cfrac_endpoint"
+    },
+    {
+      "has_drift_or_mismatch": false,
+      "normalized_row_id": "P072-W02:theorem-evidence:aggregate-rule",
+      "p120_label": null,
+      "p136_endpoint_permission_verdict": null,
+      "p143_recurrence_permission_verdicts": {
+        "denominator_free_aggregate_only": 1
+      },
+      "p155_public_endpoint_permission_verdicts": {},
+      "prerequisites": {
+        "certificate_boundary": false,
+        "clean_provenance": false,
+        "denominator_free_aggregate": true,
+        "endpoint_payload_retained": false,
+        "positive_constructor_instantiated": false,
+        "recurrence_field_ready": false,
+        "source_obligations_retained": false,
+        "supplied_square_congruence_certificate": false,
+        "synthetic_positive_constructor": false,
+        "unjoined_fail_closed": true,
+        "unsupported_cfrac_endpoint": true
+      },
+      "source_presence": {
+        "P120": false,
+        "P136": false,
+        "P143_records": 1,
+        "P155_retained_records": 0
+      },
+      "source_record_counts": {
+        "P120": 0,
+        "P136": 0,
+        "P143": 1,
+        "P155_retained": 0
+      },
+      "unjoined_sources": [
+        "P120",
+        "P136"
+      ],
+      "verdict": "unjoined_fail_closed"
+    },
+    {
+      "has_drift_or_mismatch": false,
+      "normalized_row_id": "P072-W02:theorem-support:product-congruence",
+      "p120_label": "denominator_free_aggregate_only",
+      "p136_endpoint_permission_verdict": "aggregate_only_denied",
+      "p143_recurrence_permission_verdicts": {
+        "denominator_free_aggregate_only": 1
+      },
+      "p155_public_endpoint_permission_verdicts": {},
+      "prerequisites": {
+        "certificate_boundary": false,
+        "clean_provenance": true,
+        "denominator_free_aggregate": true,
+        "endpoint_payload_retained": false,
+        "positive_constructor_instantiated": false,
+        "recurrence_field_ready": false,
+        "source_obligations_retained": false,
+        "supplied_square_congruence_certificate": false,
+        "synthetic_positive_constructor": false,
+        "unjoined_fail_closed": false,
+        "unsupported_cfrac_endpoint": true
+      },
+      "source_presence": {
+        "P120": true,
+        "P136": true,
+        "P143_records": 1,
+        "P155_retained_records": 0
+      },
+      "source_record_counts": {
+        "P120": 1,
+        "P136": 1,
+        "P143": 1,
+        "P155_retained": 0
+      },
+      "unjoined_sources": [],
+      "verdict": "unsupported_cfrac_endpoint"
+    },
+    {
+      "has_drift_or_mismatch": true,
+      "normalized_row_id": "P084-W01:endpoint-row:w03_original_malformed_32-0_factor_recovery_sample_0",
+      "p120_label": null,
+      "p136_endpoint_permission_verdict": null,
+      "p143_recurrence_permission_verdicts": {
+        "malformed_certificate": 1
+      },
+      "p155_public_endpoint_permission_verdicts": {},
+      "prerequisites": {
+        "certificate_boundary": false,
+        "clean_provenance": false,
+        "denominator_free_aggregate": false,
+        "endpoint_payload_retained": false,
+        "positive_constructor_instantiated": false,
+        "recurrence_field_ready": false,
+        "source_obligations_retained": false,
+        "supplied_square_congruence_certificate": false,
+        "synthetic_positive_constructor": false,
+        "unjoined_fail_closed": true,
+        "unsupported_cfrac_endpoint": true
+      },
+      "source_presence": {
+        "P120": false,
+        "P136": false,
+        "P143_records": 1,
+        "P155_retained_records": 0
+      },
+      "source_record_counts": {
+        "P120": 0,
+        "P136": 0,
+        "P143": 1,
+        "P155_retained": 0
+      },
+      "unjoined_sources": [
+        "P120",
+        "P136"
+      ],
+      "verdict": "unjoined_fail_closed"
+    },
+    {
+      "has_drift_or_mismatch": true,
+      "normalized_row_id": "P084-W01:endpoint-row:w04_compact_repair_32-0_factor_recovery_sample_0",
+      "p120_label": null,
+      "p136_endpoint_permission_verdict": null,
+      "p143_recurrence_permission_verdicts": {
+        "endpoint_bridge_factor": 1
+      },
+      "p155_public_endpoint_permission_verdicts": {},
+      "prerequisites": {
+        "certificate_boundary": false,
+        "clean_provenance": false,
+        "denominator_free_aggregate": false,
+        "endpoint_payload_retained": false,
+        "positive_constructor_instantiated": false,
+        "recurrence_field_ready": false,
+        "source_obligations_retained": false,
+        "supplied_square_congruence_certificate": false,
+        "synthetic_positive_constructor": false,
+        "unjoined_fail_closed": true,
+        "unsupported_cfrac_endpoint": true
+      },
+      "source_presence": {
+        "P120": false,
+        "P136": false,
+        "P143_records": 1,
+        "P155_retained_records": 0
+      },
+      "source_record_counts": {
+        "P120": 0,
+        "P136": 0,
+        "P143": 1,
+        "P155_retained": 0
+      },
+      "unjoined_sources": [
+        "P120",
+        "P136"
+      ],
+      "verdict": "unjoined_fail_closed"
+    },
+    {
+      "has_drift_or_mismatch": true,
+      "normalized_row_id": "P084-W01:endpoint:w03_original_malformed_32-0_factor_recovery_sample_0",
+      "p120_label": "malformed_certificate",
+      "p136_endpoint_permission_verdict": "malformed_denied",
+      "p143_recurrence_permission_verdicts": {
+        "malformed_certificate": 1
+      },
+      "p155_public_endpoint_permission_verdicts": {},
+      "prerequisites": {
+        "certificate_boundary": false,
+        "clean_provenance": false,
+        "denominator_free_aggregate": false,
+        "endpoint_payload_retained": false,
+        "positive_constructor_instantiated": false,
+        "recurrence_field_ready": false,
+        "source_obligations_retained": false,
+        "supplied_square_congruence_certificate": false,
+        "synthetic_positive_constructor": false,
+        "unjoined_fail_closed": false,
+        "unsupported_cfrac_endpoint": true
+      },
+      "source_presence": {
+        "P120": true,
+        "P136": true,
+        "P143_records": 1,
+        "P155_retained_records": 0
+      },
+      "source_record_counts": {
+        "P120": 1,
+        "P136": 1,
+        "P143": 1,
+        "P155_retained": 0
+      },
+      "unjoined_sources": [],
+      "verdict": "unsupported_cfrac_endpoint"
+    },
+    {
+      "has_drift_or_mismatch": true,
+      "normalized_row_id": "P084-W01:endpoint:w04_compact_repair_32-0_factor_recovery_sample_0",
+      "p120_label": "endpoint_bridge_factor",
+      "p136_endpoint_permission_verdict": "bridge_only_denied",
+      "p143_recurrence_permission_verdicts": {
+        "endpoint_bridge_factor": 1
+      },
+      "p155_public_endpoint_permission_verdicts": {
+        "endpoint_bridge_needs_certificate_boundary": 1
+      },
+      "prerequisites": {
+        "certificate_boundary": false,
+        "clean_provenance": false,
+        "denominator_free_aggregate": false,
+        "endpoint_payload_retained": false,
+        "positive_constructor_instantiated": false,
+        "recurrence_field_ready": false,
+        "source_obligations_retained": false,
+        "supplied_square_congruence_certificate": false,
+        "synthetic_positive_constructor": false,
+        "unjoined_fail_closed": false,
+        "unsupported_cfrac_endpoint": true
+      },
+      "source_presence": {
+        "P120": true,
+        "P136": true,
+        "P143_records": 1,
+        "P155_retained_records": 1
+      },
+      "source_record_counts": {
+        "P120": 1,
+        "P136": 1,
+        "P143": 1,
+        "P155_retained": 1
+      },
+      "unjoined_sources": [],
+      "verdict": "unsupported_cfrac_endpoint"
+    },
+    {
+      "has_drift_or_mismatch": true,
+      "normalized_row_id": "P084-W02:appendix-endpoint:w03_original_malformed_32-0_factor_recovery_sample_0",
+      "p120_label": "malformed_certificate",
+      "p136_endpoint_permission_verdict": "malformed_denied",
+      "p143_recurrence_permission_verdicts": {
+        "malformed_certificate": 2
+      },
+      "p155_public_endpoint_permission_verdicts": {},
+      "prerequisites": {
+        "certificate_boundary": false,
+        "clean_provenance": false,
+        "denominator_free_aggregate": false,
+        "endpoint_payload_retained": false,
+        "positive_constructor_instantiated": false,
+        "recurrence_field_ready": false,
+        "source_obligations_retained": false,
+        "supplied_square_congruence_certificate": false,
+        "synthetic_positive_constructor": false,
+        "unjoined_fail_closed": false,
+        "unsupported_cfrac_endpoint": true
+      },
+      "source_presence": {
+        "P120": true,
+        "P136": true,
+        "P143_records": 2,
+        "P155_retained_records": 0
+      },
+      "source_record_counts": {
+        "P120": 1,
+        "P136": 1,
+        "P143": 2,
+        "P155_retained": 0
+      },
+      "unjoined_sources": [],
+      "verdict": "unsupported_cfrac_endpoint"
+    },
+    {
+      "has_drift_or_mismatch": true,
+      "normalized_row_id": "P084-W02:appendix-endpoint:w04_compact_repair_32-0_factor_recovery_sample_0",
+      "p120_label": "endpoint_bridge_factor",
+      "p136_endpoint_permission_verdict": "bridge_only_denied",
+      "p143_recurrence_permission_verdicts": {
+        "endpoint_bridge_factor": 2
+      },
+      "p155_public_endpoint_permission_verdicts": {},
+      "prerequisites": {
+        "certificate_boundary": false,
+        "clean_provenance": false,
+        "denominator_free_aggregate": false,
+        "endpoint_payload_retained": false,
+        "positive_constructor_instantiated": false,
+        "recurrence_field_ready": false,
+        "source_obligations_retained": false,
+        "supplied_square_congruence_certificate": false,
+        "synthetic_positive_constructor": false,
+        "unjoined_fail_closed": false,
+        "unsupported_cfrac_endpoint": true
+      },
+      "source_presence": {
+        "P120": true,
+        "P136": true,
+        "P143_records": 2,
+        "P155_retained_records": 0
+      },
+      "source_record_counts": {
+        "P120": 1,
+        "P136": 1,
+        "P143": 2,
+        "P155_retained": 0
+      },
+      "unjoined_sources": [],
+      "verdict": "unsupported_cfrac_endpoint"
+    }
+  ],
+  "schema_version": 1,
+  "self_test_status": "passed",
+  "synthetic_positive_contracts": [
+    {
+      "p155_public_endpoint_permission_verdict": "valid_public_factor_endpoint",
+      "retained_row_positive": false,
+      "source_row_id_or_theorem_name": "validCfracFactorEndpoint_allowed"
+    }
+  ],
+  "verdict_counts": {
+    "positive_constructor_instantiated": 0,
+    "synthetic_positive_constructor": 0,
+    "unjoined_fail_closed": 3,
+    "unsupported_cfrac_endpoint": 71
+  },
+  "work_order_id": "P185-W01-cfrac-positive-constructor-absence-audit"
+}

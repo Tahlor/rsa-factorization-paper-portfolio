@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "problem_id": "problem_18",
+  "work_order_id": "P018-W02-finite-gate-spec-and-verifier",
+  "source_work_order_id": "P018-W01-public-relation-yield-null-model",
+  "finite_parameters": {
+    "bits": [32, 40, 48, 56],
+    "samples_per_bits": 2,
+    "candidate_budget": 20000,
+    "factor_base_bound": 257,
+    "seed": 1801,
+    "public_candidate_distributions": [
+      {
+        "name": "uniform_residue_blake2b",
+        "public_rule": "BLAKE2b-derived integer from (seed, N, index), reduced modulo public N."
+      },
+      {
+        "name": "fermat_midpoint_offsets",
+        "public_rule": "ceil(sqrt(N)) plus deterministic offsets 0, -1, 1, -2, 2, ... modulo public N."
+      },
+      {
+        "name": "public_lcg_residue",
+        "public_rule": "Fixed public linear congruential recurrence modulo public N with constants and seed material derived from (seed, N)."
+      }
+    ]
+  },
+  "relation_predicate": {
+    "name": "Relation_B",
+    "definition": "For candidate x and public N, compute r = least_absolute_residue(x^2 mod N). Count a relation exactly when r != 0 and abs(r) factors completely over the ordered prime factor base <= factor_base_bound.",
+    "sign_bit": "Negative residuals include a sign bit in the GF(2) parity vector.",
+    "residual_one": "Residual 1 is allowed as a smooth residual with the all-zero factor exponent vector."
+  },
+  "aggregate_relation_yield_per_100k": {
+    "32": 1324.166667,
+    "40": 125.833333,
+    "48": 125.0,
+    "56": 21.666667
+  },
+  "aggregate_rows": {
+    "32": {
+      "rows": 6,
+      "candidates": 120000,
+      "relations": 1589,
+      "dependencies": 1317,
+      "nontrivial_gcds": 642
+    },
+    "40": {
+      "rows": 6,
+      "candidates": 120000,
+      "relations": 151,
+      "dependencies": 8,
+      "nontrivial_gcds": 5
+    },
+    "48": {
+      "rows": 6,
+      "candidates": 120000,
+      "relations": 150,
+      "dependencies": 83,
+      "nontrivial_gcds": 45
+    },
+    "56": {
+      "rows": 6,
+      "candidates": 120000,
+      "relations": 26,
+      "dependencies": 0,
+      "nontrivial_gcds": 0
+    }
+  },
+  "promotion_rule": {
+    "relation_yield_multiplier": 3.0,
+    "requires_matching_bit_size": true,
+    "requires_matching_candidate_budget": true,
+    "requires_matching_factor_base_bound": true,
+    "requires_public_candidate_rule": true,
+    "requires_at_least_one_public_gcd_certificate": true,
+    "statement": "Promote a future public relation generator only if it is evaluated at a matching W01 bit size, factor-base bound, and candidate budget; uses a public candidate rule; obtains at least 3x the matching W01 aggregate relation yield; and has at least one independently checked nontrivial gcd certificate."
+  },
+  "w01_manifest_artifacts": [
+    "problem_18_public_relation_yield_null_model/workstreams/P018-W01-public-relation-yield-null-model/public_relation_yield_null_model.py",
+    "problem_18_public_relation_yield_null_model/workstreams/P018-W01-public-relation-yield-null-model/public_relation_yield_null_model_results.json",
+    "problem_18_public_relation_yield_null_model/workstreams/P018-W01-public-relation-yield-null-model/NULL_MODEL_PROOF_NOTE.md",
+    "problem_18_public_relation_yield_null_model/workstreams/P018-W01-public-relation-yield-null-model/RESULT.md"
+  ]
+}

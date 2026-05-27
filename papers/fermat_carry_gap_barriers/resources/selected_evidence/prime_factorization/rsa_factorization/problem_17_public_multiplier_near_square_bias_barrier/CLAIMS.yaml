@@ -1,0 +1,28 @@
+claims:
+  - id: P017-C01-public-near-square-no-improvement
+    status: supported_bounded_empirical
+    statement: >-
+      Under the P017-W01 deterministic CPU-local harness, the tested public
+      near-square multiplier families dense_range, b_smooth, and
+      square_neighborhood did not produce any row with at least 10x fewer
+      checked offsets than direct Fermat plus gcd-verified recovery of a
+      nontrivial factor of N.
+    scope:
+      bits: [32, 40, 48, 56, 64]
+      samples_per_bits: 2
+      seed: 20260521
+      k_budget: 4096
+      retained_k_per_family_sample: 8
+      multiplier_scan_cap: 50000
+      families:
+        - dense_range
+        - b_smooth
+        - square_neighborhood
+    evidence:
+      - artifacts/public_near_square_multiplier_results.json
+      - artifacts/public_near_square_multiplier_summary.md
+      - workstreams/P017-W01-public-near-square-multiplier-benchmark/RESULT.md
+    boundaries:
+      - Does not claim an RSA break.
+      - Does not prove an asymptotic barrier.
+      - Does not cover factor-derived multipliers, hidden leakage, GNFS tuning, or public families outside the named harness.

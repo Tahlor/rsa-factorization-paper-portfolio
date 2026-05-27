@@ -1,0 +1,158 @@
+{
+  "generated_at_utc": "2026-05-22T06:02:46Z",
+  "parameters": {
+    "p014": {
+      "convergent_cap": 100000,
+      "factor_base_bound": 97,
+      "sample_id": "32-0"
+    },
+    "p018": {
+      "candidate_budget": 20000,
+      "factor_base_bound": 257,
+      "rows": [
+        {
+          "bits": 32,
+          "distribution": "uniform_residue_blake2b",
+          "sample_id": 0
+        },
+        {
+          "bits": 56,
+          "distribution": "fermat_midpoint_offsets",
+          "sample_id": 0
+        }
+      ],
+      "seed": 1801
+    }
+  },
+  "rows": [
+    {
+      "N": 2386591561,
+      "bit_size": 32,
+      "certificate": {
+        "cofactor": 50129,
+        "factor": 47609,
+        "factor_times_cofactor_valid": true,
+        "gcd_side": "minus",
+        "minus_gcd": 47609,
+        "plus_gcd": 50129,
+        "square_congruence_valid": true,
+        "x_mod_N": 781904,
+        "x_square_mod_N": 406425600,
+        "y_mod_N": 20160,
+        "y_square_mod_N": 406425600
+      },
+      "cofactor": 50129,
+      "dependency_count_replayed": 22825,
+      "dependency_size": 2,
+      "factor": 47609,
+      "factor_base_bound": 97,
+      "factor_times_cofactor_valid": true,
+      "final_rank": 11,
+      "first_dependency_index": 8,
+      "first_dependency_relation_indices": [
+        6,
+        8
+      ],
+      "first_dependency_source_index": 31,
+      "gcd_side": "minus",
+      "parity_dimension": 26,
+      "recorded_dependencies": 22825,
+      "recorded_relations": 22836,
+      "relations_scanned": 22836,
+      "sample_or_row_id": "32-0",
+      "source_budget": 100000,
+      "source_budget_type": "convergents",
+      "source_id": "P014-W02/W04-CFRAC",
+      "square_congruence_valid": true,
+      "threshold_crossing_without_nontrivial_certificate": false,
+      "threshold_note": "first dependency yielded nontrivial certificate"
+    },
+    {
+      "N": 3297186733,
+      "bit_size": 32,
+      "certificate": {
+        "cofactor": null,
+        "factor": null,
+        "factor_times_cofactor_valid": false,
+        "gcd_side": null,
+        "minus_gcd": 3297186733,
+        "plus_gcd": 1,
+        "square_congruence_valid": true,
+        "x_mod_N": 238837180,
+        "x_square_mod_N": 1861761522,
+        "y_mod_N": 238837180,
+        "y_square_mod_N": 1861761522
+      },
+      "cofactor": null,
+      "dependency_count_replayed": 181,
+      "dependency_size": 4,
+      "distribution": "uniform_residue_blake2b",
+      "factor": null,
+      "factor_base_bound": 257,
+      "factor_times_cofactor_valid": false,
+      "final_rank": 54,
+      "first_dependency_index": 32,
+      "first_dependency_relation_indices": [
+        0,
+        14,
+        23,
+        32
+      ],
+      "first_dependency_source_index": 2269,
+      "gcd_side": null,
+      "parity_dimension": 56,
+      "relations_scanned": 235,
+      "sample_or_row_id": "32:0:uniform_residue_blake2b",
+      "seed": 127568658439408634045928125149209496284,
+      "source_budget": 20000,
+      "source_budget_type": "public_candidates",
+      "source_id": "P018-W01/W02-public-candidate",
+      "square_congruence_valid": true,
+      "threshold_crossing_without_nontrivial_certificate": true,
+      "threshold_note": "first dependency was square-congruent but gcd-trivial"
+    },
+    {
+      "N": 36137928103525411,
+      "bit_size": 56,
+      "cofactor": null,
+      "dependency_count_replayed": 0,
+      "dependency_size": null,
+      "distribution": "fermat_midpoint_offsets",
+      "factor": null,
+      "factor_base_bound": 257,
+      "factor_times_cofactor_valid": null,
+      "final_rank": 11,
+      "first_dependency_index": null,
+      "first_dependency_relation_indices": null,
+      "first_dependency_source_index": null,
+      "gcd_side": null,
+      "parity_dimension": 56,
+      "relations_scanned": 11,
+      "sample_or_row_id": "56:0:fermat_midpoint_offsets",
+      "seed": 247348628967754245064663005411021456612,
+      "source_budget": 20000,
+      "source_budget_type": "public_candidates",
+      "source_id": "P018-W01/W02-public-candidate",
+      "square_congruence_valid": null,
+      "threshold_crossing_without_nontrivial_certificate": false,
+      "threshold_note": "relation stream did not reach a dependency threshold"
+    }
+  ],
+  "schema_version": 1,
+  "source_paths": [
+    "problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W02-optimized-cfrac-benchmark/optimized_cfrac_results.json",
+    "problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W04-cfrac-y-construction-correction/cfrac_y_correction.py",
+    "problem_18_public_relation_yield_null_model/workstreams/P018-W01-public-relation-yield-null-model/public_relation_yield_null_model.py",
+    "problem_18_public_relation_yield_null_model/workstreams/P018-W01-public-relation-yield-null-model/public_relation_yield_null_model_results.json",
+    "problem_18_public_relation_yield_null_model/workstreams/P018-W02-finite-gate-spec-and-verifier/FINITE_GATE_SPEC.json"
+  ],
+  "summary": {
+    "claim_boundary": "Finite CPU-local replay of named toy rows only; no practical RSA break, new relation generator, asymptotic speed-up, GNFS/lattice claim, or Lean finite-list generality.",
+    "limit_or_negative_row_count": 1,
+    "nontrivial_certificate_count": 1,
+    "p014_row_count": 1,
+    "p018_row_count": 2,
+    "row_count": 3
+  },
+  "work_order_id": "P036-W01-relation-rank-threshold-replay"
+}

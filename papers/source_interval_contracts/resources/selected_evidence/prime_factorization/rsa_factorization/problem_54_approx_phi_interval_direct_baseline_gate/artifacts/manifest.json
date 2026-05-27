@@ -1,0 +1,144 @@
+{
+  "artifacts": [
+    {
+      "command_line": "python3 problem_54_approx_phi_interval_direct_baseline_gate/workstreams/P054-W01-approx-phi-interval-baseline-catalogue/approx_phi_interval_catalogue.py --update-manifest",
+      "parameters": {
+        "bit_sizes": [
+          32,
+          48,
+          64,
+          80,
+          96
+        ],
+        "enumeration_cap": 2000000,
+        "error_radii": [
+          0,
+          1,
+          2,
+          4,
+          8,
+          16,
+          32,
+          64,
+          128
+        ],
+        "samples_per_bits": 3,
+        "seed": 20260522,
+        "ten_x_threshold": 10
+      },
+      "path": "problem_54_approx_phi_interval_direct_baseline_gate/workstreams/P054-W01-approx-phi-interval-baseline-catalogue/approx_phi_interval_catalogue.py",
+      "sha256": "465abc99a2ce62eda62826d85d0b8d7f3c9725a153819a7294beb34df9097e5b",
+      "work_order_id": "P054-W01-approx-phi-interval-baseline-catalogue"
+    },
+    {
+      "command_line": "python3 problem_54_approx_phi_interval_direct_baseline_gate/workstreams/P054-W01-approx-phi-interval-baseline-catalogue/approx_phi_interval_catalogue.py --update-manifest",
+      "parameters": {
+        "bit_sizes": [
+          32,
+          48,
+          64,
+          80,
+          96
+        ],
+        "enumeration_cap": 2000000,
+        "error_radii": [
+          0,
+          1,
+          2,
+          4,
+          8,
+          16,
+          32,
+          64,
+          128
+        ],
+        "samples_per_bits": 3,
+        "seed": 20260522,
+        "ten_x_threshold": 10
+      },
+      "path": "problem_54_approx_phi_interval_direct_baseline_gate/workstreams/P054-W01-approx-phi-interval-baseline-catalogue/approx_phi_interval_catalogue.json",
+      "sha256": "84653ec2e30ce543d1404de5e8cfeea3518534d093718e84396f97c6deedf397",
+      "work_order_id": "P054-W01-approx-phi-interval-baseline-catalogue"
+    },
+    {
+      "command_line": "python3 problem_54_approx_phi_interval_direct_baseline_gate/workstreams/P054-W01-approx-phi-interval-baseline-catalogue/approx_phi_interval_catalogue.py --update-manifest",
+      "parameters": {
+        "bit_sizes": [
+          32,
+          48,
+          64,
+          80,
+          96
+        ],
+        "enumeration_cap": 2000000,
+        "error_radii": [
+          0,
+          1,
+          2,
+          4,
+          8,
+          16,
+          32,
+          64,
+          128
+        ],
+        "samples_per_bits": 3,
+        "seed": 20260522,
+        "ten_x_threshold": 10
+      },
+      "path": "problem_54_approx_phi_interval_direct_baseline_gate/workstreams/P054-W01-approx-phi-interval-baseline-catalogue/RESULT.md",
+      "sha256": "516cb69e7b0e62c4e3129bb033d7029b92ad834c9b691876af3264fcf5a11d04",
+      "work_order_id": "P054-W01-approx-phi-interval-baseline-catalogue"
+    },
+    {
+      "command_line": "python3 problem_54_approx_phi_interval_direct_baseline_gate/workstreams/P054-W02-supplied-interval-accounting-proof-note/supplied_interval_accounting_checker.py --update-manifest",
+      "parameters": {
+        "audit_mode": "exact_integer_w01_row_format",
+        "exact_control_row_count": 4,
+        "generated_row_count": 135,
+        "source_catalogue": "problem_54_approx_phi_interval_direct_baseline_gate/workstreams/P054-W01-approx-phi-interval-baseline-catalogue/approx_phi_interval_catalogue.json"
+      },
+      "path": "problem_54_approx_phi_interval_direct_baseline_gate/workstreams/P054-W02-supplied-interval-accounting-proof-note/supplied_interval_accounting_checker.py",
+      "sha256": "abcd11e67e870e36200e2c3df6ebda586c3b982b3fca3cd007afac2c47917d7f",
+      "work_order_id": "P054-W02-supplied-interval-accounting-proof-note"
+    },
+    {
+      "command_line": "python3 problem_54_approx_phi_interval_direct_baseline_gate/workstreams/P054-W02-supplied-interval-accounting-proof-note/supplied_interval_accounting_checker.py --update-manifest",
+      "parameters": {
+        "audit_mode": "exact_integer_w01_row_format",
+        "exact_control_row_count": 4,
+        "generated_row_count": 135,
+        "source_catalogue": "problem_54_approx_phi_interval_direct_baseline_gate/workstreams/P054-W01-approx-phi-interval-baseline-catalogue/approx_phi_interval_catalogue.json"
+      },
+      "path": "problem_54_approx_phi_interval_direct_baseline_gate/workstreams/P054-W02-supplied-interval-accounting-proof-note/supplied_interval_accounting_audit.json",
+      "sha256": "fc4e3588201eb9fd48f913713bd2f25d203d58cf830f67a79e0d68dc740d8b2b",
+      "work_order_id": "P054-W02-supplied-interval-accounting-proof-note"
+    },
+    {
+      "command_line": "python3 problem_54_approx_phi_interval_direct_baseline_gate/workstreams/P054-W02-supplied-interval-accounting-proof-note/supplied_interval_accounting_checker.py --update-manifest",
+      "parameters": {
+        "audit_mode": "exact_integer_w01_row_format",
+        "exact_control_row_count": 4,
+        "generated_row_count": 135,
+        "source_catalogue": "problem_54_approx_phi_interval_direct_baseline_gate/workstreams/P054-W01-approx-phi-interval-baseline-catalogue/approx_phi_interval_catalogue.json"
+      },
+      "path": "problem_54_approx_phi_interval_direct_baseline_gate/workstreams/P054-W02-supplied-interval-accounting-proof-note/SUPPLIED_INTERVAL_ACCOUNTING_PROOF_NOTE.md",
+      "sha256": "fcf91e4af12984f5317b10c337834bbdb0cf14435d732887314b5e06908faa43",
+      "work_order_id": "P054-W02-supplied-interval-accounting-proof-note"
+    },
+    {
+      "command_line": "python3 problem_54_approx_phi_interval_direct_baseline_gate/workstreams/P054-W02-supplied-interval-accounting-proof-note/supplied_interval_accounting_checker.py --update-manifest",
+      "parameters": {
+        "audit_mode": "exact_integer_w01_row_format",
+        "exact_control_row_count": 4,
+        "generated_row_count": 135,
+        "source_catalogue": "problem_54_approx_phi_interval_direct_baseline_gate/workstreams/P054-W01-approx-phi-interval-baseline-catalogue/approx_phi_interval_catalogue.json"
+      },
+      "path": "problem_54_approx_phi_interval_direct_baseline_gate/workstreams/P054-W02-supplied-interval-accounting-proof-note/RESULT.md",
+      "sha256": "2c0e150711d0fb24c1f693d0be65121e1b5391ee33cd50298a7d1ea9e39684c9",
+      "work_order_id": "P054-W02-supplied-interval-accounting-proof-note"
+    }
+  ],
+  "created_at": "2026-05-22T07:11:08Z",
+  "problem": "problem_54"
+}

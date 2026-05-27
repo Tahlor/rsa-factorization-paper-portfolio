@@ -1,0 +1,1003 @@
+{
+  "aggregate_example_checks": [
+    {
+      "drift": false,
+      "expected_verdict": "reject_no_same_parity_no_square_kN_2_mod_4",
+      "missing_required_fields": [],
+      "observed_verdict": "reject_no_same_parity_no_square_kN_2_mod_4",
+      "predicate_failures": [],
+      "row_id": "32-0:32:dense_range:k1094:rank2"
+    },
+    {
+      "drift": false,
+      "expected_verdict": "reject_no_same_parity_no_square_kN_2_mod_4",
+      "missing_required_fields": [],
+      "observed_verdict": "reject_no_same_parity_no_square_kN_2_mod_4",
+      "predicate_failures": [],
+      "row_id": "32-0:32:b_smooth:k990:rank3"
+    },
+    {
+      "drift": false,
+      "expected_verdict": "reject_no_same_parity_no_square_kN_2_mod_4",
+      "missing_required_fields": [],
+      "observed_verdict": "reject_no_same_parity_no_square_kN_2_mod_4",
+      "predicate_failures": [],
+      "row_id": "32-0:32:b_smooth:k42:rank4"
+    },
+    {
+      "drift": false,
+      "expected_verdict": "non_normal_form_scan_cap_exhausted_minimum_offset_recorded",
+      "missing_required_fields": [],
+      "observed_verdict": "non_normal_form_scan_cap_exhausted_minimum_offset_recorded",
+      "predicate_failures": [],
+      "row_id": "32-0:32:dense_range:k3643:rank1"
+    },
+    {
+      "drift": false,
+      "expected_verdict": "non_normal_form_scan_cap_exhausted_minimum_offset_recorded",
+      "missing_required_fields": [],
+      "observed_verdict": "non_normal_form_scan_cap_exhausted_minimum_offset_recorded",
+      "predicate_failures": [],
+      "row_id": "32-0:32:dense_range:k1751:rank3"
+    },
+    {
+      "drift": false,
+      "expected_verdict": "non_normal_form_scan_cap_exhausted_minimum_offset_recorded",
+      "missing_required_fields": [],
+      "observed_verdict": "non_normal_form_scan_cap_exhausted_minimum_offset_recorded",
+      "predicate_failures": [],
+      "row_id": "32-0:32:dense_range:k83:rank4"
+    }
+  ],
+  "aggregate_only_note": "P087 retains full detail for selected square-found P034/P069 rows. The 70 kN==2 mod 4 rows and 119 scan-cap-exhausted rows are checked by P087 aggregate count and retained examples, not by invented per-row payloads.",
+  "checked_verdict_classes": {
+    "accept_offset_fixture_from_p034_p069": 51,
+    "accept_transfer_only_non_fermat": 10,
+    "non_normal_form_scan_cap_exhausted_minimum_offset_recorded": 3,
+    "reject_no_same_parity_no_square_kN_2_mod_4": 3,
+    "reject_source_or_transfer_gate": 7
+  },
+  "claim_boundary": "Finite supplied multiplier-certificate payload completeness over retained P087/P091 toy RSA-style rows only; no multiplier search or practical RSA-break claim.",
+  "commands": [
+    "python3 problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/multiplier_payload_completeness_linter.py --self-test",
+    "python3 problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/multiplier_payload_completeness_linter.py --write-json"
+  ],
+  "expected_outcome_drift_counts": {
+    "p087_aggregate_count_checks": 0,
+    "p087_replay_mismatch_fields": 0,
+    "p091_control_expected_outcome_checks": 0,
+    "p105_per_row_payload_checks": 0,
+    "transfer_only_labeled_exact_violations": 0
+  },
+  "first_mismatch": null,
+  "p033_emitted_precondition_checks": [
+    {
+      "drift": false,
+      "expected_verdict": "accept_transfer_only_non_fermat",
+      "missing_required_fields": [],
+      "observed_verdict": "accept_transfer_only_non_fermat",
+      "predicate_failures": [],
+      "row_id": "p028_accepted_nontrivial_minus_branch"
+    },
+    {
+      "drift": false,
+      "expected_verdict": "accept_transfer_only_non_fermat",
+      "missing_required_fields": [],
+      "observed_verdict": "accept_transfer_only_non_fermat",
+      "predicate_failures": [],
+      "row_id": "p028_accepted_transfer_only_trivial_gcd_branches"
+    },
+    {
+      "drift": false,
+      "expected_verdict": "accept_transfer_only_non_fermat",
+      "missing_required_fields": [],
+      "observed_verdict": "accept_transfer_only_non_fermat",
+      "predicate_failures": [],
+      "row_id": "accepted_selected_minus_branch_trivial_gcd"
+    },
+    {
+      "drift": false,
+      "expected_verdict": "accept_transfer_only_non_fermat",
+      "missing_required_fields": [],
+      "observed_verdict": "accept_transfer_only_non_fermat",
+      "predicate_failures": [],
+      "row_id": "accepted_selected_plus_branch_trivial_gcd"
+    },
+    {
+      "drift": false,
+      "expected_verdict": "accept_transfer_only_non_fermat",
+      "missing_required_fields": [],
+      "observed_verdict": "accept_transfer_only_non_fermat",
+      "predicate_failures": [],
+      "row_id": "accepted_plus_branch_ready_transfer"
+    }
+  ],
+  "p033_fixture_checks": [
+    {
+      "drift": false,
+      "expected_verdict": "accept_transfer_only_non_fermat",
+      "missing_required_fields": [],
+      "observed_verdict": "accept_transfer_only_non_fermat",
+      "predicate_failures": [],
+      "row_id": "p028_accepted_nontrivial_minus_branch"
+    },
+    {
+      "drift": false,
+      "expected_verdict": "accept_transfer_only_non_fermat",
+      "missing_required_fields": [],
+      "observed_verdict": "accept_transfer_only_non_fermat",
+      "predicate_failures": [],
+      "row_id": "p028_accepted_transfer_only_trivial_gcd_branches"
+    },
+    {
+      "drift": false,
+      "expected_verdict": "reject_source_or_transfer_gate",
+      "missing_required_fields": [],
+      "observed_verdict": "reject_source_or_transfer_gate",
+      "predicate_failures": [],
+      "row_id": "p028_rejected_invalid_kN_transfer_mod_N_holds"
+    },
+    {
+      "drift": false,
+      "expected_verdict": "reject_source_or_transfer_gate",
+      "missing_required_fields": [],
+      "observed_verdict": "reject_source_or_transfer_gate",
+      "predicate_failures": [],
+      "row_id": "rejected_hidden_factor_derived_k_source"
+    },
+    {
+      "drift": false,
+      "expected_verdict": "reject_source_or_transfer_gate",
+      "missing_required_fields": [],
+      "observed_verdict": "reject_source_or_transfer_gate",
+      "predicate_failures": [],
+      "row_id": "rejected_search_or_undeclared_k_source"
+    },
+    {
+      "drift": false,
+      "expected_verdict": "reject_source_or_transfer_gate",
+      "missing_required_fields": [],
+      "observed_verdict": "reject_source_or_transfer_gate",
+      "predicate_failures": [],
+      "row_id": "rejected_nonpositive_k"
+    },
+    {
+      "drift": false,
+      "expected_verdict": "reject_source_or_transfer_gate",
+      "missing_required_fields": [],
+      "observed_verdict": "reject_source_or_transfer_gate",
+      "predicate_failures": [],
+      "row_id": "rejected_invalid_N"
+    },
+    {
+      "drift": false,
+      "expected_verdict": "accept_transfer_only_non_fermat",
+      "missing_required_fields": [],
+      "observed_verdict": "accept_transfer_only_non_fermat",
+      "predicate_failures": [],
+      "row_id": "accepted_selected_minus_branch_trivial_gcd"
+    },
+    {
+      "drift": false,
+      "expected_verdict": "accept_transfer_only_non_fermat",
+      "missing_required_fields": [],
+      "observed_verdict": "accept_transfer_only_non_fermat",
+      "predicate_failures": [],
+      "row_id": "accepted_selected_plus_branch_trivial_gcd"
+    },
+    {
+      "drift": false,
+      "expected_verdict": "reject_source_or_transfer_gate",
+      "missing_required_fields": [],
+      "observed_verdict": "reject_source_or_transfer_gate",
+      "predicate_failures": [],
+      "row_id": "rejected_mod_N_only_coincidence_mutation"
+    },
+    {
+      "drift": false,
+      "expected_verdict": "reject_source_or_transfer_gate",
+      "missing_required_fields": [],
+      "observed_verdict": "reject_source_or_transfer_gate",
+      "predicate_failures": [],
+      "row_id": "rejected_malformed_missing_source_metadata"
+    },
+    {
+      "drift": false,
+      "expected_verdict": "accept_transfer_only_non_fermat",
+      "missing_required_fields": [],
+      "observed_verdict": "accept_transfer_only_non_fermat",
+      "predicate_failures": [],
+      "row_id": "accepted_plus_branch_ready_transfer"
+    }
+  ],
+  "p087_aggregate_count_checks": [
+    {
+      "drift": false,
+      "expected": 12,
+      "name": "p033_fixture_rows",
+      "observed": 12
+    },
+    {
+      "drift": false,
+      "expected": 5,
+      "name": "p033_emitted_precondition_rows",
+      "observed": 5
+    },
+    {
+      "drift": false,
+      "expected": 240,
+      "name": "p034_p069_joined_rows",
+      "observed": 240
+    },
+    {
+      "drift": false,
+      "expected": 51,
+      "name": "selected_square_found_rows",
+      "observed": 51
+    },
+    {
+      "drift": false,
+      "expected": 7,
+      "name": "verdict_count:reject_source_or_transfer_gate",
+      "observed": 7
+    },
+    {
+      "drift": false,
+      "expected": 5,
+      "name": "verdict_count:accept_transfer_only_non_fermat",
+      "observed": 5
+    },
+    {
+      "drift": false,
+      "expected": 51,
+      "name": "verdict_count:accept_offset_fixture_from_p034_p069",
+      "observed": 51
+    },
+    {
+      "drift": false,
+      "expected": 70,
+      "name": "verdict_count:reject_no_same_parity_no_square_kN_2_mod_4",
+      "observed": 70
+    },
+    {
+      "drift": false,
+      "expected": 119,
+      "name": "verdict_count:non_normal_form_scan_cap_exhausted_minimum_offset_recorded",
+      "observed": 119
+    }
+  ],
+  "p087_mismatch_counts": {
+    "p033_emitted_precondition_mismatches": 0,
+    "p033_fixture_mismatches": 0,
+    "p034_p069_join_mismatches": 0,
+    "selected_square_offset_mismatches": 0,
+    "selected_square_pair_mismatches": 0
+  },
+  "p087_verdict_counts": {
+    "combined": {
+      "accept_offset_fixture_from_p034_p069": 51,
+      "accept_transfer_only_non_fermat": 5,
+      "non_normal_form_scan_cap_exhausted_minimum_offset_recorded": 119,
+      "reject_no_same_parity_no_square_kN_2_mod_4": 70,
+      "reject_source_or_transfer_gate": 7
+    },
+    "p033": {
+      "accept_transfer_only_non_fermat": 5,
+      "reject_source_or_transfer_gate": 7
+    },
+    "p034_p069": {
+      "accept_offset_fixture_from_p034_p069": 51,
+      "non_normal_form_scan_cap_exhausted_minimum_offset_recorded": 119,
+      "reject_no_same_parity_no_square_kN_2_mod_4": 70
+    }
+  },
+  "p091_control": {
+    "coverage": {
+      "P011": {
+        "accepted_rows": 1,
+        "rejected_rows": 1
+      },
+      "P030": {
+        "accepted_rows": 1,
+        "rejected_rows": 1
+      },
+      "P061": {
+        "accepted_rows": 1,
+        "rejected_rows": 1
+      },
+      "P082": {
+        "accepted_rows": 1,
+        "rejected_rows": 1
+      },
+      "P084": {
+        "accepted_rows": 1,
+        "rejected_rows": 1
+      }
+    },
+    "drift_count": 0,
+    "first_mismatch": null,
+    "row_count": 10,
+    "rows": [
+      {
+        "drift": false,
+        "expected_outcome": "accept",
+        "observed_outcome": "accept",
+        "reason_code": "accepted",
+        "row_id": "w01_direct_product_N21",
+        "source_family": "P011",
+        "source_paths": [
+          "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/valid_certificates.json",
+          "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/validate_certificates.py"
+        ]
+      },
+      {
+        "drift": false,
+        "expected_outcome": "reject",
+        "observed_outcome": "reject",
+        "reason_code": "shared_product_mismatch",
+        "row_id": "bad_direct_product_mismatched_product",
+        "source_family": "P011",
+        "source_paths": [
+          "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/invalid_certificates.json",
+          "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/validate_certificates.py"
+        ]
+      },
+      {
+        "drift": false,
+        "expected_outcome": "accept",
+        "observed_outcome": "accept",
+        "reason_code": "accepted",
+        "row_id": "valid_phi_33",
+        "source_family": "P030",
+        "source_paths": [
+          "problem_30_totient_carmichael_leak_certificate_boundary/workstreams/P030-W01-phi-lambda-bridge-certificate/fixtures.json",
+          "problem_30_totient_carmichael_leak_certificate_boundary/workstreams/P030-W01-phi-lambda-bridge-certificate/results.json",
+          "problem_30_totient_carmichael_leak_certificate_boundary/workstreams/P030-W01-phi-lambda-bridge-certificate/phi_lambda_bridge_validator.py"
+        ]
+      },
+      {
+        "drift": false,
+        "expected_outcome": "reject",
+        "observed_outcome": "reject",
+        "reason_code": "source_precondition_mismatch",
+        "row_id": "invalid_factor_side_condition_33",
+        "source_family": "P030",
+        "source_paths": [
+          "problem_30_totient_carmichael_leak_certificate_boundary/workstreams/P030-W01-phi-lambda-bridge-certificate/fixtures.json",
+          "problem_30_totient_carmichael_leak_certificate_boundary/workstreams/P030-W01-phi-lambda-bridge-certificate/results.json",
+          "problem_30_totient_carmichael_leak_certificate_boundary/workstreams/P030-W01-phi-lambda-bridge-certificate/phi_lambda_bridge_validator.py"
+        ]
+      },
+      {
+        "drift": false,
+        "expected_outcome": "accept",
+        "observed_outcome": "accept",
+        "reason_code": "accepted",
+        "row_id": "toyThreeRows_N15",
+        "source_family": "P061",
+        "source_paths": [
+          "problem_61_finite_list_dependency_certificate_kernel/workstreams/P061-W01-finite-list-dependency-kernel/finite_list_dependency_kernel.lean"
+        ]
+      },
+      {
+        "drift": false,
+        "expected_outcome": "reject",
+        "observed_outcome": "reject",
+        "reason_code": "source_precondition_mismatch",
+        "row_id": "p091_derived_p061_bad_dependency_square_N15",
+        "source_family": "P061",
+        "source_paths": [
+          "problem_61_finite_list_dependency_certificate_kernel/workstreams/P061-W01-finite-list-dependency-kernel/finite_list_dependency_kernel.lean"
+        ]
+      },
+      {
+        "drift": false,
+        "expected_outcome": "accept",
+        "observed_outcome": "accept",
+        "reason_code": "accepted",
+        "row_id": "32-0",
+        "source_family": "P082",
+        "source_paths": [
+          "problem_82_square_congruence_trivial_endpoint_boundary/workstreams/P082-W01-square-congruence-endpoint-classifier/square_endpoint_replay.py",
+          "problem_82_square_congruence_trivial_endpoint_boundary/workstreams/P082-W01-square-congruence-endpoint-classifier/square_endpoint_replay_report.json",
+          "problem_82_square_congruence_trivial_endpoint_boundary/workstreams/P082-W01-square-congruence-endpoint-classifier/square_endpoint_classifier.lean"
+        ]
+      },
+      {
+        "drift": false,
+        "expected_outcome": "reject",
+        "observed_outcome": "reject",
+        "reason_code": "strict_bound_evidence_false",
+        "row_id": "32:0:uniform_residue_blake2b",
+        "source_family": "P082",
+        "source_paths": [
+          "problem_82_square_congruence_trivial_endpoint_boundary/workstreams/P082-W01-square-congruence-endpoint-classifier/square_endpoint_replay.py",
+          "problem_82_square_congruence_trivial_endpoint_boundary/workstreams/P082-W01-square-congruence-endpoint-classifier/square_endpoint_replay_report.json",
+          "problem_82_square_congruence_trivial_endpoint_boundary/workstreams/P082-W01-square-congruence-endpoint-classifier/square_endpoint_classifier.lean"
+        ]
+      },
+      {
+        "drift": false,
+        "expected_outcome": "accept",
+        "observed_outcome": "accept",
+        "reason_code": "accepted",
+        "row_id": "w04_compact_repair_32-0_factor_recovery_sample_0",
+        "source_family": "P084",
+        "source_paths": [
+          "problem_84_cfrac_denominator_endpoint_bridge_gate/workstreams/P084-W01-denominator-endpoint-bridge-gate/p084_denominator_endpoint_bridge.py",
+          "problem_84_cfrac_denominator_endpoint_bridge_gate/workstreams/P084-W01-denominator-endpoint-bridge-gate/p084_denominator_endpoint_bridge_report.json",
+          "problem_84_cfrac_denominator_endpoint_bridge_gate/workstreams/P084-W01-denominator-endpoint-bridge-gate/p084_denominator_endpoint_bridge.lean"
+        ]
+      },
+      {
+        "drift": false,
+        "expected_outcome": "reject",
+        "observed_outcome": "reject",
+        "reason_code": "source_precondition_mismatch",
+        "row_id": "w03_original_malformed_32-0_factor_recovery_sample_0",
+        "source_family": "P084",
+        "source_paths": [
+          "problem_84_cfrac_denominator_endpoint_bridge_gate/workstreams/P084-W01-denominator-endpoint-bridge-gate/p084_denominator_endpoint_bridge.py",
+          "problem_84_cfrac_denominator_endpoint_bridge_gate/workstreams/P084-W01-denominator-endpoint-bridge-gate/p084_denominator_endpoint_bridge_report.json",
+          "problem_84_cfrac_denominator_endpoint_bridge_gate/workstreams/P084-W01-denominator-endpoint-bridge-gate/p084_denominator_endpoint_bridge.lean"
+        ]
+      }
+    ],
+    "scope_note": "Schema-pattern control only; P091 rows are not multiplier-certificate evidence.",
+    "total_mismatches": 0,
+    "zero_mismatches": true
+  },
+  "problem_id": "problem_105",
+  "required_field_table": {
+    "accept_offset_fixture_from_p034_p069": {
+      "class_boundary": "exact Fermat-offset fixture with retained target equivalent and endpoint evidence",
+      "required_paths": [
+        "sample_id",
+        "bits",
+        "family",
+        "retained_k",
+        "retained_rank",
+        "target_mod4",
+        "square_found",
+        "ceil_sqrt_kN",
+        "p034_first_square_offset",
+        "p069_minimum_offset",
+        "minimum_offset_exceeds_or_equals_scan_cap",
+        "same_parity_pair_count",
+        "pair_explanation.A",
+        "pair_explanation.B",
+        "pair_explanation.offset",
+        "pair_explanation.u",
+        "pair_explanation.v",
+        "pair_explanation.same_parity",
+        "pair_explanation.square_gap_identity",
+        "pair_explanation.midpoint_equals_a",
+        "pair_explanation.gap_equals_b",
+        "pair_explanation.offset_equals_A_minus_ceil_sqrt",
+        "pair_explanation.u_times_v_equals_kN",
+        "pair_explanation.gcd_a_minus_b_N",
+        "pair_explanation.gcd_a_plus_b_N",
+        "minimum_pair.A",
+        "minimum_pair.B",
+        "minimum_pair.offset",
+        "minimum_pair.u",
+        "minimum_pair.v",
+        "offset_mismatch",
+        "pair_mismatch",
+        "p034_source.nontrivial_factors"
+      ],
+      "scope": "per selected P034/P069 square-found row retained by P087"
+    },
+    "accept_transfer_only_non_fermat": {
+      "class_boundary": "transfer-only square-congruence evidence; must not be labeled exact offset",
+      "required_paths": [
+        "case",
+        "normal_form_verdict",
+        "gate_disposition",
+        "source_admissible",
+        "transfer_premise_status",
+        "mod_N_congruence",
+        "N",
+        "k",
+        "T",
+        "x",
+        "y",
+        "ceil_sqrt_T",
+        "exact_fermat_row",
+        "offset",
+        "factor_branch_ready",
+        "branches"
+      ],
+      "scope": "per retained P033 fixture row plus emitted-row alignment"
+    },
+    "non_normal_form_scan_cap_exhausted_minimum_offset_recorded": {
+      "class_boundary": "minimum offset retained outside P017 scan cap; no exact scanned row claimed",
+      "required_paths": [
+        "square_found",
+        "skipped_reason",
+        "p069_minimum_offset",
+        "minimum_offset_exceeds_or_equals_scan_cap",
+        "minimum_pair.offset",
+        "minimum_pair.u",
+        "minimum_pair.v"
+      ],
+      "scope": "aggregate P087 count plus retained examples"
+    },
+    "reject_no_same_parity_no_square_kN_2_mod_4": {
+      "class_boundary": "mod-4 obstruction; not an exact offset or transfer acceptance",
+      "required_paths": [
+        "target_mod4",
+        "square_found",
+        "same_parity_pair_count",
+        "mod4_no_difference_of_squares_verified",
+        "mod4_no_same_parity_pair_verified"
+      ],
+      "scope": "aggregate P087 count plus retained examples"
+    },
+    "reject_source_or_transfer_gate": {
+      "class_boundary": "source or transfer gate rejection, not exact Fermat-offset evidence",
+      "required_paths": [
+        "case",
+        "normal_form_verdict",
+        "gate_disposition",
+        "source_admissible",
+        "transfer_premise_status",
+        "mod_N_congruence",
+        "N",
+        "k",
+        "T",
+        "x",
+        "y",
+        "exact_fermat_row",
+        "offset"
+      ],
+      "scope": "per retained P033 fixture row"
+    }
+  },
+  "row_counts": {
+    "p033_emitted_rows_checked": 5,
+    "p033_fixture_rows_checked": 12,
+    "p034_p069_joined_rows_aggregate_checked": 240,
+    "p091_control_rows_checked": 10,
+    "selected_square_found_rows_checked": 51
+  },
+  "schema": "p105_multiplier_payload_completeness_report_v1",
+  "selected_p034_p069_checks": [
+    {
+      "drift": false,
+      "expected_verdict": "accept_offset_fixture_from_p034_p069",
+      "missing_required_fields": [],
+      "observed_verdict": "accept_offset_fixture_from_p034_p069",
+      "predicate_failures": [],
+      "row_id": "32-0:32:dense_range:k3:rank5"
+    },
+    {
+      "drift": false,
+      "expected_verdict": "accept_offset_fixture_from_p034_p069",
+      "missing_required_fields": [],
+      "observed_verdict": "accept_offset_fixture_from_p034_p069",
+      "predicate_failures": [],
+      "row_id": "32-0:32:dense_range:k1292:rank6"
+    },
+    {
+      "drift": false,
+      "expected_verdict": "accept_offset_fixture_from_p034_p069",
+      "missing_required_fields": [],
+      "observed_verdict": "accept_offset_fixture_from_p034_p069",
+      "predicate_failures": [],
+      "row_id": "32-0:32:b_smooth:k3:rank1"
+    },
+    {
+      "drift": false,
+      "expected_verdict": "accept_offset_fixture_from_p034_p069",
+      "missing_required_fields": [],
+      "observed_verdict": "accept_offset_fixture_from_p034_p069",
+      "predicate_failures": [],
+      "row_id": "32-0:32:b_smooth:k1:rank2"
+    },
+    {
+      "drift": false,
+      "expected_verdict": "accept_offset_fixture_from_p034_p069",
+      "missing_required_fields": [],
+      "observed_verdict": "accept_offset_fixture_from_p034_p069",
+      "predicate_failures": [],
+      "row_id": "32-0:32:b_smooth:k12:rank6"
+    },
+    {
+      "drift": false,
+      "expected_verdict": "accept_offset_fixture_from_p034_p069",
+      "missing_required_fields": [],
+      "observed_verdict": "accept_offset_fixture_from_p034_p069",
+      "predicate_failures": [],
+      "row_id": "32-0:32:b_smooth:k484:rank7"
+    },
+    {
+      "drift": false,
+      "expected_verdict": "accept_offset_fixture_from_p034_p069",
+      "missing_required_fields": [],
+      "observed_verdict": "accept_offset_fixture_from_p034_p069",
+      "predicate_failures": [],
+      "row_id": "32-0:32:square_neighborhood:k3:rank1"
+    },
+    {
+      "drift": false,
+      "expected_verdict": "accept_offset_fixture_from_p034_p069",
+      "missing_required_fields": [],
+      "observed_verdict": "accept_offset_fixture_from_p034_p069",
+      "predicate_failures": [],
+      "row_id": "32-0:32:square_neighborhood:k1:rank2"
+    },
+    {
+      "drift": false,
+      "expected_verdict": "accept_offset_fixture_from_p034_p069",
+      "missing_required_fields": [],
+      "observed_verdict": "accept_offset_fixture_from_p034_p069",
+      "predicate_failures": [],
+      "row_id": "32-0:32:square_neighborhood:k1023:rank4"
+    },
+    {
+      "drift": false,
+      "expected_verdict": "accept_offset_fixture_from_p034_p069",
+      "missing_required_fields": [],
+      "observed_verdict": "accept_offset_fixture_from_p034_p069",
+      "predicate_failures": [],
+      "row_id": "32-0:32:square_neighborhood:k12:rank6"
+    },
+    {
+      "drift": false,
+      "expected_verdict": "accept_offset_fixture_from_p034_p069",
+      "missing_required_fields": [],
+      "observed_verdict": "accept_offset_fixture_from_p034_p069",
+      "predicate_failures": [],
+      "row_id": "32-0:32:square_neighborhood:k484:rank7"
+    },
+    {
+      "drift": false,
+      "expected_verdict": "accept_offset_fixture_from_p034_p069",
+      "missing_required_fields": [],
+      "observed_verdict": "accept_offset_fixture_from_p034_p069",
+      "predicate_failures": [],
+      "row_id": "32-1:32:b_smooth:k121:rank2"
+    },
+    {
+      "drift": false,
+      "expected_verdict": "accept_offset_fixture_from_p034_p069",
+      "missing_required_fields": [],
+      "observed_verdict": "accept_offset_fixture_from_p034_p069",
+      "predicate_failures": [],
+      "row_id": "32-1:32:b_smooth:k528:rank4"
+    },
+    {
+      "drift": false,
+      "expected_verdict": "accept_offset_fixture_from_p034_p069",
+      "missing_required_fields": [],
+      "observed_verdict": "accept_offset_fixture_from_p034_p069",
+      "predicate_failures": [],
+      "row_id": "32-1:32:b_smooth:k1:rank5"
+    },
+    {
+      "drift": false,
+      "expected_verdict": "accept_offset_fixture_from_p034_p069",
+      "missing_required_fields": [],
+      "observed_verdict": "accept_offset_fixture_from_p034_p069",
+      "predicate_failures": [],
+      "row_id": "32-1:32:b_smooth:k280:rank7"
+    },
+    {
+      "drift": false,
+      "expected_verdict": "accept_offset_fixture_from_p034_p069",
+      "missing_required_fields": [],
+      "observed_verdict": "accept_offset_fixture_from_p034_p069",
+      "predicate_failures": [],
+      "row_id": "32-1:32:square_neighborhood:k121:rank3"
+    },
+    {
+      "drift": false,
+      "expected_verdict": "accept_offset_fixture_from_p034_p069",
+      "missing_required_fields": [],
+      "observed_verdict": "accept_offset_fixture_from_p034_p069",
+      "predicate_failures": [],
+      "row_id": "32-1:32:square_neighborhood:k528:rank4"
+    },
+    {
+      "drift": false,
+      "expected_verdict": "accept_offset_fixture_from_p034_p069",
+      "missing_required_fields": [],
+      "observed_verdict": "accept_offset_fixture_from_p034_p069",
+      "predicate_failures": [],
+      "row_id": "32-1:32:square_neighborhood:k1:rank5"
+    },
+    {
+      "drift": false,
+      "expected_verdict": "accept_offset_fixture_from_p034_p069",
+      "missing_required_fields": [],
+      "observed_verdict": "accept_offset_fixture_from_p034_p069",
+      "predicate_failures": [],
+      "row_id": "32-1:32:square_neighborhood:k484:rank8"
+    },
+    {
+      "drift": false,
+      "expected_verdict": "accept_offset_fixture_from_p034_p069",
+      "missing_required_fields": [],
+      "observed_verdict": "accept_offset_fixture_from_p034_p069",
+      "predicate_failures": [],
+      "row_id": "40-0:40:b_smooth:k49:rank7"
+    },
+    {
+      "drift": false,
+      "expected_verdict": "accept_offset_fixture_from_p034_p069",
+      "missing_required_fields": [],
+      "observed_verdict": "accept_offset_fixture_from_p034_p069",
+      "predicate_failures": [],
+      "row_id": "40-0:40:square_neighborhood:k1369:rank3"
+    },
+    {
+      "drift": false,
+      "expected_verdict": "accept_offset_fixture_from_p034_p069",
+      "missing_required_fields": [],
+      "observed_verdict": "accept_offset_fixture_from_p034_p069",
+      "predicate_failures": [],
+      "row_id": "40-0:40:square_neighborhood:k49:rank4"
+    },
+    {
+      "drift": false,
+      "expected_verdict": "accept_offset_fixture_from_p034_p069",
+      "missing_required_fields": [],
+      "observed_verdict": "accept_offset_fixture_from_p034_p069",
+      "predicate_failures": [],
+      "row_id": "40-0:40:square_neighborhood:k484:rank6"
+    },
+    {
+      "drift": false,
+      "expected_verdict": "accept_offset_fixture_from_p034_p069",
+      "missing_required_fields": [],
+      "observed_verdict": "accept_offset_fixture_from_p034_p069",
+      "predicate_failures": [],
+      "row_id": "40-0:40:square_neighborhood:k80:rank7"
+    },
+    {
+      "drift": false,
+      "expected_verdict": "accept_offset_fixture_from_p034_p069",
+      "missing_required_fields": [],
+      "observed_verdict": "accept_offset_fixture_from_p034_p069",
+      "predicate_failures": [],
+      "row_id": "40-1:40:dense_range:k25:rank2"
+    },
+    {
+      "drift": false,
+      "expected_verdict": "accept_offset_fixture_from_p034_p069",
+      "missing_required_fields": [],
+      "observed_verdict": "accept_offset_fixture_from_p034_p069",
+      "predicate_failures": [],
+      "row_id": "40-1:40:b_smooth:k25:rank1"
+    },
+    {
+      "drift": false,
+      "expected_verdict": "accept_offset_fixture_from_p034_p069",
+      "missing_required_fields": [],
+      "observed_verdict": "accept_offset_fixture_from_p034_p069",
+      "predicate_failures": [],
+      "row_id": "40-1:40:b_smooth:k100:rank3"
+    },
+    {
+      "drift": false,
+      "expected_verdict": "accept_offset_fixture_from_p034_p069",
+      "missing_required_fields": [],
+      "observed_verdict": "accept_offset_fixture_from_p034_p069",
+      "predicate_failures": [],
+      "row_id": "40-1:40:b_smooth:k1155:rank5"
+    },
+    {
+      "drift": false,
+      "expected_verdict": "accept_offset_fixture_from_p034_p069",
+      "missing_required_fields": [],
+      "observed_verdict": "accept_offset_fixture_from_p034_p069",
+      "predicate_failures": [],
+      "row_id": "40-1:40:b_smooth:k225:rank6"
+    },
+    {
+      "drift": false,
+      "expected_verdict": "accept_offset_fixture_from_p034_p069",
+      "missing_required_fields": [],
+      "observed_verdict": "accept_offset_fixture_from_p034_p069",
+      "predicate_failures": [],
+      "row_id": "40-1:40:b_smooth:k400:rank8"
+    },
+    {
+      "drift": false,
+      "expected_verdict": "accept_offset_fixture_from_p034_p069",
+      "missing_required_fields": [],
+      "observed_verdict": "accept_offset_fixture_from_p034_p069",
+      "predicate_failures": [],
+      "row_id": "40-1:40:square_neighborhood:k25:rank1"
+    },
+    {
+      "drift": false,
+      "expected_verdict": "accept_offset_fixture_from_p034_p069",
+      "missing_required_fields": [],
+      "observed_verdict": "accept_offset_fixture_from_p034_p069",
+      "predicate_failures": [],
+      "row_id": "40-1:40:square_neighborhood:k100:rank2"
+    },
+    {
+      "drift": false,
+      "expected_verdict": "accept_offset_fixture_from_p034_p069",
+      "missing_required_fields": [],
+      "observed_verdict": "accept_offset_fixture_from_p034_p069",
+      "predicate_failures": [],
+      "row_id": "40-1:40:square_neighborhood:k1155:rank3"
+    },
+    {
+      "drift": false,
+      "expected_verdict": "accept_offset_fixture_from_p034_p069",
+      "missing_required_fields": [],
+      "observed_verdict": "accept_offset_fixture_from_p034_p069",
+      "predicate_failures": [],
+      "row_id": "40-1:40:square_neighborhood:k225:rank4"
+    },
+    {
+      "drift": false,
+      "expected_verdict": "accept_offset_fixture_from_p034_p069",
+      "missing_required_fields": [],
+      "observed_verdict": "accept_offset_fixture_from_p034_p069",
+      "predicate_failures": [],
+      "row_id": "40-1:40:square_neighborhood:k400:rank5"
+    },
+    {
+      "drift": false,
+      "expected_verdict": "accept_offset_fixture_from_p034_p069",
+      "missing_required_fields": [],
+      "observed_verdict": "accept_offset_fixture_from_p034_p069",
+      "predicate_failures": [],
+      "row_id": "40-1:40:square_neighborhood:k625:rank8"
+    },
+    {
+      "drift": false,
+      "expected_verdict": "accept_offset_fixture_from_p034_p069",
+      "missing_required_fields": [],
+      "observed_verdict": "accept_offset_fixture_from_p034_p069",
+      "predicate_failures": [],
+      "row_id": "48-0:48:b_smooth:k1:rank5"
+    },
+    {
+      "drift": false,
+      "expected_verdict": "accept_offset_fixture_from_p034_p069",
+      "missing_required_fields": [],
+      "observed_verdict": "accept_offset_fixture_from_p034_p069",
+      "predicate_failures": [],
+      "row_id": "48-0:48:square_neighborhood:k1:rank2"
+    },
+    {
+      "drift": false,
+      "expected_verdict": "accept_offset_fixture_from_p034_p069",
+      "missing_required_fields": [],
+      "observed_verdict": "accept_offset_fixture_from_p034_p069",
+      "predicate_failures": [],
+      "row_id": "48-0:48:square_neighborhood:k4:rank6"
+    },
+    {
+      "drift": false,
+      "expected_verdict": "accept_offset_fixture_from_p034_p069",
+      "missing_required_fields": [],
+      "observed_verdict": "accept_offset_fixture_from_p034_p069",
+      "predicate_failures": [],
+      "row_id": "48-1:48:b_smooth:k1:rank8"
+    },
+    {
+      "drift": false,
+      "expected_verdict": "accept_offset_fixture_from_p034_p069",
+      "missing_required_fields": [],
+      "observed_verdict": "accept_offset_fixture_from_p034_p069",
+      "predicate_failures": [],
+      "row_id": "48-1:48:square_neighborhood:k1:rank5"
+    },
+    {
+      "drift": false,
+      "expected_verdict": "accept_offset_fixture_from_p034_p069",
+      "missing_required_fields": [],
+      "observed_verdict": "accept_offset_fixture_from_p034_p069",
+      "predicate_failures": [],
+      "row_id": "56-0:56:b_smooth:k100:rank1"
+    },
+    {
+      "drift": false,
+      "expected_verdict": "accept_offset_fixture_from_p034_p069",
+      "missing_required_fields": [],
+      "observed_verdict": "accept_offset_fixture_from_p034_p069",
+      "predicate_failures": [],
+      "row_id": "56-0:56:square_neighborhood:k100:rank1"
+    },
+    {
+      "drift": false,
+      "expected_verdict": "accept_offset_fixture_from_p034_p069",
+      "missing_required_fields": [],
+      "observed_verdict": "accept_offset_fixture_from_p034_p069",
+      "predicate_failures": [],
+      "row_id": "56-1:56:dense_range:k25:rank6"
+    },
+    {
+      "drift": false,
+      "expected_verdict": "accept_offset_fixture_from_p034_p069",
+      "missing_required_fields": [],
+      "observed_verdict": "accept_offset_fixture_from_p034_p069",
+      "predicate_failures": [],
+      "row_id": "56-1:56:b_smooth:k25:rank3"
+    },
+    {
+      "drift": false,
+      "expected_verdict": "accept_offset_fixture_from_p034_p069",
+      "missing_required_fields": [],
+      "observed_verdict": "accept_offset_fixture_from_p034_p069",
+      "predicate_failures": [],
+      "row_id": "56-1:56:square_neighborhood:k25:rank1"
+    },
+    {
+      "drift": false,
+      "expected_verdict": "accept_offset_fixture_from_p034_p069",
+      "missing_required_fields": [],
+      "observed_verdict": "accept_offset_fixture_from_p034_p069",
+      "predicate_failures": [],
+      "row_id": "56-1:56:square_neighborhood:k1:rank7"
+    },
+    {
+      "drift": false,
+      "expected_verdict": "accept_offset_fixture_from_p034_p069",
+      "missing_required_fields": [],
+      "observed_verdict": "accept_offset_fixture_from_p034_p069",
+      "predicate_failures": [],
+      "row_id": "64-0:64:square_neighborhood:k4:rank7"
+    },
+    {
+      "drift": false,
+      "expected_verdict": "accept_offset_fixture_from_p034_p069",
+      "missing_required_fields": [],
+      "observed_verdict": "accept_offset_fixture_from_p034_p069",
+      "predicate_failures": [],
+      "row_id": "64-1:64:b_smooth:k1:rank8"
+    },
+    {
+      "drift": false,
+      "expected_verdict": "accept_offset_fixture_from_p034_p069",
+      "missing_required_fields": [],
+      "observed_verdict": "accept_offset_fixture_from_p034_p069",
+      "predicate_failures": [],
+      "row_id": "64-1:64:square_neighborhood:k1:rank1"
+    },
+    {
+      "drift": false,
+      "expected_verdict": "accept_offset_fixture_from_p034_p069",
+      "missing_required_fields": [],
+      "observed_verdict": "accept_offset_fixture_from_p034_p069",
+      "predicate_failures": [],
+      "row_id": "64-1:64:square_neighborhood:k4:rank8"
+    }
+  ],
+  "source_digests": {
+    "p034_compact_replay_for_nontrivial_factors": "8fc928c6c502683b18f5a0610b93b25c8f2039d20edaf35c1f55cdbe31d0920f",
+    "p087_classifier": "0dc433b80edf8d48e586fd157c6c32cee8480d70bb17e64845618d40742f5ce7",
+    "p087_report": "9980c607cfd600998498c29c8d5de8b87401c1e9bd582989efb174762ee9e47d",
+    "p087_result": "737861761fdb47b6b262c3c1dc7d7c63d3288e5693f1420b7b70c210385da13d",
+    "p091_fixtures": "02b5960a8ed5c29829ff7362413c7615b44061d98445b7e2d290b20110ac9586",
+    "p091_report": "a6e83b3ae6ca36bfe7fbc6ec12025c2e222667648051a931c8c26483b9e59b27",
+    "p091_result": "6a33990f365d4e25e58cf543bc2ad4c454425444535e3e754b08e1787a3227d5",
+    "p091_spec": "5ed90edb01b88dcf1dd28752bd92f4ef1185f44910a8b7f1b8b5945e0b80a8ae",
+    "p091_validator": "ba628eba12cb692722be8a4070882c3668c4b401caffd964599a38826ea8f560"
+  },
+  "source_paths": {
+    "p034_compact_replay_for_nontrivial_factors": "problem_34_multiplier_fermat_offset_transfer_barrier/workstreams/P034-W01-factor-pair-offset-transfer/p017_multiplier_offset_replay.json",
+    "p087_classifier": "problem_87_multiplier_certificate_offset_normal_form_gate/workstreams/P087-W01-certificate-offset-normal-form-gate/classify_certificate_offset_normal_form.py",
+    "p087_report": "problem_87_multiplier_certificate_offset_normal_form_gate/workstreams/P087-W01-certificate-offset-normal-form-gate/certificate_offset_normal_form_report.json",
+    "p087_result": "problem_87_multiplier_certificate_offset_normal_form_gate/workstreams/P087-W01-certificate-offset-normal-form-gate/RESULT.md",
+    "p091_fixtures": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/fixtures.json",
+    "p091_report": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/validation_report.json",
+    "p091_result": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/RESULT.md",
+    "p091_spec": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/normal_form_spec.md",
+    "p091_validator": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/payload_normal_form_validator.py"
+  },
+  "transfer_only_exact_label_guard": {
+    "violation_count": 0,
+    "violations": []
+  },
+  "work_order_id": "P105-W01-multiplier-payload-completeness-linter",
+  "zero_expected_outcome_drift": true
+}

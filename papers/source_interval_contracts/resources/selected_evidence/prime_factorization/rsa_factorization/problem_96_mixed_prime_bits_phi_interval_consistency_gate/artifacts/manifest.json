@@ -1,0 +1,140 @@
+{
+  "artifacts": [
+    {
+      "artifact_type": "deterministic_cpu_local_catalogue_replay",
+      "command_lines": [
+        "python3 problem_96_mixed_prime_bits_phi_interval_consistency_gate/workstreams/P096-W01-mixed-bit-phi-direct-intersection-catalogue/p096_mixed_bit_phi_catalogue.py --self-test",
+        "python3 problem_96_mixed_prime_bits_phi_interval_consistency_gate/workstreams/P096-W01-mixed-bit-phi-direct-intersection-catalogue/p096_mixed_bit_phi_catalogue.py --write-json --update-manifest"
+      ],
+      "created_by": "problem_96_worker_1",
+      "input_context_paths": [
+        "problem_54_approx_phi_interval_direct_baseline_gate/workstreams/P054-W01-approx-phi-interval-baseline-catalogue/approx_phi_interval_catalogue.json",
+        "problem_68_approx_phi_interval_lean_boundary/workstreams/P068-W01-approx-phi-interval-lean-boundary/ApproxPhiIntervalBoundary.lean",
+        "problem_68_approx_phi_interval_lean_boundary/workstreams/P068-W01-approx-phi-interval-lean-boundary/selected_p054_row_replay.json",
+        "problem_71_supplied_prime_bits_interval_formal_gate/workstreams/P071-W01-supplied-bit-interval-formal-gate/supplied_bit_replay_report.json"
+      ],
+      "outputs": [
+        {
+          "bytes": 20625,
+          "path": "problem_96_mixed_prime_bits_phi_interval_consistency_gate/workstreams/P096-W01-mixed-bit-phi-direct-intersection-catalogue/p096_mixed_bit_phi_catalogue.py",
+          "sha256": "e9853910fcae02b85eca6dac3de6acc63230b286de85ebfbc381855a0ac8d4f4"
+        },
+        {
+          "bytes": 144447,
+          "path": "problem_96_mixed_prime_bits_phi_interval_consistency_gate/workstreams/P096-W01-mixed-bit-phi-direct-intersection-catalogue/mixed_bit_phi_catalogue_report.json",
+          "sha256": "6d0d8701cb3069dfe2d5009a301d1cc6fb68fc65360aada3aa0d73117e9de32b"
+        },
+        {
+          "bytes": 14748,
+          "path": "problem_96_mixed_prime_bits_phi_interval_consistency_gate/workstreams/P096-W01-mixed-bit-phi-direct-intersection-catalogue/mixed_bit_phi_summary.csv",
+          "sha256": "538934613be2a0a6cf356e933405d8598430bddf69f5c81a3443d6c503a30e92"
+        },
+        {
+          "bytes": 3280,
+          "path": "problem_96_mixed_prime_bits_phi_interval_consistency_gate/workstreams/P096-W01-mixed-bit-phi-direct-intersection-catalogue/RESULT.md",
+          "sha256": "48ba71d0377ec67a63260849b58c7c4e4a83a003cdf27c5e20834f6b4d61ab3a"
+        }
+      ],
+      "parameters": {
+        "phi_radii": [
+          0,
+          1,
+          4
+        ],
+        "predicate_families": [
+          "high_p",
+          "low_p",
+          "same_prime_high_low_p"
+        ],
+        "prime_pair_specs": [
+          {
+            "offset": 0,
+            "p_bits": 8
+          },
+          {
+            "offset": 30,
+            "p_bits": 8
+          },
+          {
+            "offset": 0,
+            "p_bits": 9
+          },
+          {
+            "offset": 80,
+            "p_bits": 9
+          },
+          {
+            "offset": 0,
+            "p_bits": 10
+          },
+          {
+            "offset": 140,
+            "p_bits": 10
+          },
+          {
+            "offset": 0,
+            "p_bits": 11
+          },
+          {
+            "offset": 300,
+            "p_bits": 11
+          },
+          {
+            "offset": 0,
+            "p_bits": 12
+          },
+          {
+            "offset": 700,
+            "p_bits": 12
+          }
+        ],
+        "row_count": 90
+      },
+      "work_order_id": "P096-W01-mixed-bit-phi-direct-intersection-catalogue"
+    },
+    {
+      "artifact_type": "source_set_proof_note",
+      "command_lines": [
+        "python3 -m json.tool problem_96_mixed_prime_bits_phi_interval_consistency_gate/workstreams/P096-W01-mixed-bit-phi-direct-intersection-catalogue/mixed_bit_phi_catalogue_report.json >/dev/null",
+        "python3 -m json.tool problem_96_mixed_prime_bits_phi_interval_consistency_gate/workstreams/P096-W02-source-set-proof-note/source_set_checklist.json >/dev/null",
+        "python3 -m json.tool problem_96_mixed_prime_bits_phi_interval_consistency_gate/artifacts/manifest.json >/dev/null"
+      ],
+      "created_by": "problem_96_worker_1",
+      "input_context_paths": [
+        "problem_96_mixed_prime_bits_phi_interval_consistency_gate/PROBLEM.yaml",
+        "problem_96_mixed_prime_bits_phi_interval_consistency_gate/STATUS.md",
+        "problem_96_mixed_prime_bits_phi_interval_consistency_gate/HANDOFF.md",
+        "problem_96_mixed_prime_bits_phi_interval_consistency_gate/CLAIMS.yaml",
+        "problem_96_mixed_prime_bits_phi_interval_consistency_gate/PAPER_PLAN.md",
+        "problem_96_mixed_prime_bits_phi_interval_consistency_gate/WORKING_PAPER.md",
+        "problem_96_mixed_prime_bits_phi_interval_consistency_gate/DEAD_END_LEDGER.md",
+        "problem_96_mixed_prime_bits_phi_interval_consistency_gate/workstreams/P096-W01-mixed-bit-phi-direct-intersection-catalogue/RESULT.md",
+        "problem_96_mixed_prime_bits_phi_interval_consistency_gate/workstreams/P096-W01-mixed-bit-phi-direct-intersection-catalogue/mixed_bit_phi_catalogue_report.json"
+      ],
+      "outputs": [
+        {
+          "bytes": 4528,
+          "path": "problem_96_mixed_prime_bits_phi_interval_consistency_gate/workstreams/P096-W02-source-set-proof-note/PROOF_NOTE.md",
+          "sha256": "fcaf31fec6ad8cf11bb0f70139dd8f5c25229f9aba31c07d560639d3cd2a2172"
+        },
+        {
+          "bytes": 2439,
+          "path": "problem_96_mixed_prime_bits_phi_interval_consistency_gate/workstreams/P096-W02-source-set-proof-note/source_set_checklist.json",
+          "sha256": "cf0c9e0e0944882992b2d9381548f1c31c6f283da0e6c3786717b70ec2762e52"
+        },
+        {
+          "bytes": 3525,
+          "path": "problem_96_mixed_prime_bits_phi_interval_consistency_gate/workstreams/P096-W02-source-set-proof-note/RESULT.md",
+          "sha256": "960da1f6e77043b7fe01210a19f2dfbf6c7a73dc988eee7bf8146f9aa96aed29"
+        }
+      ],
+      "parameters": {
+        "claim_boundary": "source-set equality plus W01 finite generated-row evidence only",
+        "w01_row_count": 90
+      },
+      "work_order_id": "P096-W02-source-set-proof-note"
+    }
+  ],
+  "created_at": "2026-05-22T20:43:14Z",
+  "problem": "problem_96"
+}

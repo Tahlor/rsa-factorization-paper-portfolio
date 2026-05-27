@@ -1,0 +1,120 @@
+problem:
+  id: problem_96
+  title: "Mixed Prime-Bits and Phi-Interval Consistency Gate"
+  slug: mixed_prime_bits_phi_interval_consistency_gate
+  created_at: 2026-05-22T20:43:14Z
+  source_candidate: "candidate_mixed_prime_bits_phi_interval_consistency_gate_20260522T134034Z"
+  contribution_route: "barrier_result"
+  source_type: "self_originated"
+  summary: |-
+    Audit mixed supplied prime-bit and supplied-phi intervals as direct source intersections.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "empirical_demo"
+  success_metric: |-
+    Replay or generate at least 80 mixed rows, record true-factor containment and candidate widths, and show zero rows claiming improvement beyond direct source intersection without an explicit singleton certificate.
+  baseline: |-
+    P068 supplied approximate-phi interval boundary and P071/P038/P043 supplied-prime-bit interval audits.
+  selection_score: "9"
+  selection_rationale: |-
+    Novelty: composes two explicit source classes while preserving source labels. Importance: mixed leakage proposals often blur supplied bits, supplied phi intervals, and public N. Tractability: all constraints reduce to finite p-candidate enumeration and one interval-to-sum proof skeleton.
+  first_artifact: |-
+    Generate a compact CPU-local toy catalogue with explicitly supplied high/low p-bit predicates and supplied phi intervals, then compare direct intersection enumeration against each single-source baseline.
+  claim_boundary: |-
+    Claims are limited to explicitly supplied p-bit predicates and explicitly supplied phi(N) intervals for toy RSA-style semiprimes. No ordinary public-N leakage, Coppersmith success, side-channel discovery, private-key recovery, or practical RSA break is claimed.
+  stop_condition: |-
+    Stop if selected audit rows lack enough bit-width/source metadata, if generated mixed rows cannot keep sources explicit, or if every result is exactly direct enumeration with no reusable consistency statement.
+  paper_potential: |-
+    Short note potential: Audit mixed supplied prime-bit and supplied-phi intervals as direct source intersections. A non-specialist abstract can say the work tests whether stacking two explicit hints creates a new factoring mechanism or only narrows a finite p-interval by ordinary enumeration.
+  next_thread_to_tug: |-
+    Package the W01 finite-row catalogue into a narrow source-set proof note: supplied p-bit predicates define a finite p-candidate set, supplied phi intervals define a finite discriminant/direct-divisibility p-candidate set, and the mixed gate is exactly their direct intersection unless an explicit singleton divisibility certificate is present.
+  right_problem_rationale: |-
+    Fits the frontier as a mixed explicit-leakage barrier adjacent to completed formalization tracks.
+  deprecation_check: |-
+    Deprecate before promotion if an active or closed problem already covers this exact gate, if the first artifact cannot remain CPU-local or Lean-checkable, or if the claim would require bounties, leaderboards, routine GNFS tuning, GPU/remote acceleration, paid APIs, private credentials, or a practical RSA-break assertion beyond the stated boundary.
+  source_motivation: |-
+    Supplied-prime-bit and supplied-phi tracks have separate interval baselines. A mixed candidate should first show whether their composition is anything more than direct finite enumeration of explicitly supplied constraints.
+  data_and_compute_plan: |-
+    CPU-local catalogue plus optional Lean skeleton; no broad sampling, remote compute, GPU work, paid APIs, private credentials, lattice sweeps, or GNFS tuning.
+  source_paths_or_urls:
+    - problem_68_approx_phi_interval_lean_boundary/STATUS.md
+    - problem_68_approx_phi_interval_lean_boundary/workstreams/P068-W01-approx-phi-interval-lean-boundary/ApproxPhiIntervalBoundary.lean
+    - problem_71_supplied_prime_bits_interval_formal_gate/STATUS.md
+    - problem_71_supplied_prime_bits_interval_formal_gate/workstreams/P071-W01-supplied-bit-interval-formal-gate/supplied_bit_replay_report.json
+    - problem_54_approx_phi_interval_direct_baseline_gate/workstreams/P054-W01-approx-phi-interval-baseline-catalogue/approx_phi_interval_catalogue.json
+  publication_triage:
+    schema_version: publication_triage_v1
+    source: manager_closure_review
+    abstract: |-
+      P096 tested whether combining two explicit hints about an RSA-style
+      semiprime -- supplied bits of p and a supplied interval for phi(N) --
+      creates any mechanism beyond direct finite enumeration of those same
+      supplied constraints. W01 replayed 90 deterministic toy rows with
+      explicit source labels, single-source baselines, direct-intersection
+      widths, and true-factor containment checks. W02 packaged the reusable
+      source-set statement: the mixed gate is exactly the direct intersection
+      of the supplied p-bit candidate set and the supplied phi-interval
+      candidate set, with factor recovery only under an explicit singleton
+      divisibility certificate. The route is complete as an appendix/footnote
+      barrier, not as a new factoring method.
+    what_happened: |-
+      W01 completed a deterministic CPU-local mixed-source catalogue: 90
+      generated toy RSA-style semiprime rows, three p-bit predicate families,
+      three phi radii, zero true-factor containment failures, zero overclaim
+      rows, and 90 accepted singleton divisibility certificates. W02 added a
+      proof note and checklist showing that, for the stated supplied-source
+      sets, the mixed gate is exactly direct intersection and not an additional
+      RSA factorization mechanism.
+    why_it_matters: |-
+      Mixed leakage proposals can blur what was supplied externally with what
+      follows from public N. P096 makes the source boundary explicit: stacking
+      supplied p-bit predicates with supplied phi intervals gives direct
+      source-intersection accounting, not ordinary public-N leakage,
+      side-channel discovery, Coppersmith/lattice speed-up, GNFS relevance, or
+      practical RSA breakage.
+    stopped_because: |-
+      The finite success metric and proof-note packaging pass are complete. No
+      narrower P096 successor remains without restating the definitional
+      source-set equality, adding optional Lean checking for a low-risk prose
+      statement, or widening outside the explicit supplied-source claim
+      boundary.
+    stop_category: goal_achieved
+    stop_label: "bounded mixed-source barrier complete"
+    recommendation: appendix_or_footnote
+    recommendation_label: "Preserve as appendix/source-intersection evidence"
+    meta_review_score_100: 72
+    novelty_usefulness_score_100: 74
+    progress_score_100: 100
+    confidence_score_100: 86
+    evidence_kind: mixed_evidence
+    evidence_label: "90-row CPU catalogue plus source-set proof note"
+    started_at: "2026-05-22T20:43:14Z"
+    stopped_at: "2026-05-22T21:01:53Z"
+    evidence_paths:
+      - problem_96_mixed_prime_bits_phi_interval_consistency_gate/workstreams/P096-W01-mixed-bit-phi-direct-intersection-catalogue/p096_mixed_bit_phi_catalogue.py
+      - problem_96_mixed_prime_bits_phi_interval_consistency_gate/workstreams/P096-W01-mixed-bit-phi-direct-intersection-catalogue/mixed_bit_phi_catalogue_report.json
+      - problem_96_mixed_prime_bits_phi_interval_consistency_gate/workstreams/P096-W02-source-set-proof-note/PROOF_NOTE.md
+      - problem_96_mixed_prime_bits_phi_interval_consistency_gate/workstreams/P096-W02-source-set-proof-note/source_set_checklist.json
+      - problem_96_mixed_prime_bits_phi_interval_consistency_gate/artifacts/manifest.json
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: "2026-05-22T21:01:53Z"
+  closed_by: "problem_96_manager"
+  close_reason: "success metric met; mixed supplied p-bit and supplied phi-interval source-intersection barrier complete"
+  close_decision_basis: |-
+    P096-W01 met the finite catalogue success metric with 90 deterministic
+    CPU-local rows across high-p, low-p, and same-prime high+low p-bit
+    predicate families and phi radii 0, 1, and 4. Manager verification on
+    2026-05-22T21:01:53Z re-ran the W01 self-test, validated W01/W02 JSON
+    files, and checked all seven manifest SHA256 digests. W01 reported zero
+    true-factor containment failures, zero rows claiming improvement beyond
+    direct source intersection, and 90 accepted singleton divisibility
+    certificates. P096-W02 then packaged the reusable source-set statement:
+    the mixed gate is exactly the direct intersection of the supplied p-bit
+    candidate set and supplied phi-interval candidate set, and factor recovery
+    is accepted only with a singleton nontrivial-divisor certificate. No narrow
+    successor remains without restating that source-set accounting, doing
+    optional Lean checking of a low-risk definitional proof note, or widening
+    beyond the explicit supplied-source claim boundary.

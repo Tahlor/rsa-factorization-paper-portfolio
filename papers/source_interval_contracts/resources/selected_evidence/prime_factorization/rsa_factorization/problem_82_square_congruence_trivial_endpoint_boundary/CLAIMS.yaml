@@ -1,0 +1,74 @@
+claims:
+  - id: P082-W01-lean-endpoint-classifier
+    status: checked
+    scope: "Supplied squareCongruence N x y endpoints with selected minus/plus gcd branches only."
+    artifact: "workstreams/P082-W01-square-congruence-endpoint-classifier/square_endpoint_classifier.lean"
+    command: "lean problem_82_square_congruence_trivial_endpoint_boundary/workstreams/P082-W01-square-congruence-endpoint-classifier/square_endpoint_classifier.lean"
+    theorem_names:
+      - squareEndpointMinusNontrivialFactor
+      - squareEndpointPlusNontrivialFactor
+      - toy_minus_nontrivial_endpoint
+      - toy_plus_nontrivial_endpoint
+      - toy_minus_trivial_N_endpoint
+      - toy_plus_trivial_one_endpoint
+      - toy_minus_nontrivial_factor
+      - p073_p014_32_0_minus_nontrivial_endpoint
+      - p073_p014_32_0_plus_nontrivial_endpoint
+      - p073_p014_32_0_minus_nontrivial_factor
+      - p073_p018_32_0_uniform_minus_trivial_N_endpoint
+      - p073_p018_32_0_uniform_plus_trivial_one_endpoint
+    boundary: "Does not generate square congruences or dependencies; does not claim rows beyond the checked theorem fragments."
+  - id: P082-W01-two-row-replay-zero-mismatch
+    status: checked
+    scope: "Named finite P073/P036/P014 and P073/P036/P018 fixture rows only."
+    artifact: "workstreams/P082-W01-square-congruence-endpoint-classifier/square_endpoint_replay_report.json"
+    command: "python3 problem_82_square_congruence_trivial_endpoint_boundary/workstreams/P082-W01-square-congruence-endpoint-classifier/square_endpoint_replay.py --self-test"
+    rows:
+      - row_id: "32-0"
+        source: "P073/P036/P014"
+        observed_endpoint_classes:
+          minus: nontrivial
+          plus: nontrivial
+        reason_code: selected_branch_nontrivial_factor
+        mismatches: 0
+      - row_id: "32:0:uniform_residue_blake2b"
+        source: "P073/P036/P018"
+        observed_endpoint_classes:
+          minus: trivial_N
+          plus: trivial_one
+        reason_code: both_branches_gcd_trivial
+        mismatches: 0
+    boundary: "No relation generation, dependency discovery, smoothness-yield, asymptotic, or practical RSA-break claim."
+  - id: P082-W02-appendix-boundary-table
+    status: checked
+    scope: "Paper-facing appendix table packaging W01 checked theorem evidence and the two named finite replay rows."
+    artifacts:
+      - "workstreams/P082-W02-endpoint-boundary-appendix-package/appendix_endpoint_boundary_note.md"
+      - "workstreams/P082-W02-endpoint-boundary-appendix-package/appendix_boundary_table.json"
+      - "workstreams/P082-W02-endpoint-boundary-appendix-package/verify_appendix_table.py"
+      - "workstreams/P082-W02-endpoint-boundary-appendix-package/LEAN_BRIDGE_BLOCKER.md"
+    command: "python3 problem_82_square_congruence_trivial_endpoint_boundary/workstreams/P082-W02-endpoint-boundary-appendix-package/verify_appendix_table.py"
+    rows:
+      - row_id: "32-0"
+        source: "P073/P036/P014"
+        theorem_evidence:
+          - p073_p014_32_0_minus_nontrivial_endpoint
+          - p073_p014_32_0_plus_nontrivial_endpoint
+          - p073_p014_32_0_minus_nontrivial_factor
+        observed_endpoint_classes:
+          minus: nontrivial
+          plus: nontrivial
+        reason_code: selected_branch_nontrivial_factor
+        mismatches: 0
+      - row_id: "32:0:uniform_residue_blake2b"
+        source: "P073/P036/P018"
+        theorem_evidence:
+          - p073_p018_32_0_uniform_minus_trivial_N_endpoint
+          - p073_p018_32_0_uniform_plus_trivial_one_endpoint
+        observed_endpoint_classes:
+          minus: trivial_N
+          plus: trivial_one
+        reason_code: both_branches_gcd_trivial
+        mismatches: 0
+    lean_bridge_status: "No new W02 Lean bridge was opened; W01 already checks the theorem-shaped classifier and named fixture fragments, so a W02 Lean file would duplicate W01 or promote no distinct theorem."
+    boundary: "Appendix packaging only; no broader retained-row coverage, relation generation, dependency discovery, smoothness-yield, asymptotic, or practical RSA-break claim."

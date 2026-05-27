@@ -1,0 +1,29 @@
+claims:
+  - id: P067-C01-finite-supplied-band-catalogue
+    status: supported_finite_catalogue
+    evidence:
+      - workstreams/P067-W01-supplied-balance-ratio-fermat-table/supplied_balance_ratio_fermat_table.json
+      - workstreams/P067-W01-supplied-balance-ratio-fermat-table/RESULT.md
+      - artifacts/manifest.json
+    statement: >-
+      For the 90 generated P067 rows derived from deterministic P005 toy
+      semiprimes, explicitly supplied q/p ratio bands or direct p intervals
+      induce checked p intervals and Fermat midpoint intervals containing the
+      true factors and success midpoint; every row records exact first offset,
+      certified lower-bound accounting, direct supplied-interval enumeration
+      runtime/count, and zero arithmetic mismatches.
+    scope: >-
+      Finite CPU-local catalogue evidence only, with supplied side information
+      included in each row.
+    limitations:
+      - Does not imply public-N-only leakage or ordinary RSA side-channel-free factoring.
+      - Does not claim a practical RSA break, Coppersmith/lattice recovery, GNFS improvement, or GPU/remote-compute result.
+      - Direct enumeration of the induced supplied p interval recovers every row, so the lower-bound table is accounting/barrier evidence rather than a speed-up.
+    verification:
+      command: >-
+        python3 problem_67_supplied_balance_ratio_fermat_lower_bound/workstreams/P067-W01-supplied-balance-ratio-fermat-table/generate_supplied_balance_table.py --self-test
+      row_count: 90
+      family_counts:
+        ratio_band_q_over_p: 45
+        p_interval_band: 45
+      arithmetic_mismatch_total: 0

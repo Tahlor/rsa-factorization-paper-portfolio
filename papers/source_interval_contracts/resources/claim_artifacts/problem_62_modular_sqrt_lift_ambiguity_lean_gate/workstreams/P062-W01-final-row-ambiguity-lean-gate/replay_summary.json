@@ -1,0 +1,78 @@
+{
+  "all_verification_flags_true": true,
+  "checked_theorem_count": 90,
+  "claim_boundary": "finite public-predicate non-singleton witnesses for the named P016-W02 rows only",
+  "coverage_output": "problem_62_modular_sqrt_lift_ambiguity_lean_gate/workstreams/P062-W01-final-row-ambiguity-lean-gate/coverage_table.md",
+  "fixture_mismatch_count": 0,
+  "fixture_mismatches": [],
+  "lean_output": "problem_62_modular_sqrt_lift_ambiguity_lean_gate/workstreams/P062-W01-final-row-ambiguity-lean-gate/final_row_public_predicate_witnesses.lean",
+  "metadata_row_count": 30,
+  "modulus_families": [
+    "mixed_3^3_5^2",
+    "pow2_to_2^10",
+    "pow2_to_2^8",
+    "pow3_to_3^5",
+    "pow5_to_5^4"
+  ],
+  "nonunique_theorems": [
+    "row_00_pow2_to_2_pow_8_bits32_sample0_public_predicate_nonunique",
+    "row_01_pow2_to_2_pow_10_bits32_sample0_public_predicate_nonunique",
+    "row_02_pow3_to_3_pow_5_bits32_sample0_public_predicate_nonunique",
+    "row_03_pow5_to_5_pow_4_bits32_sample0_public_predicate_nonunique",
+    "row_04_mixed_3_pow_3_5_pow_2_bits32_sample0_public_predicate_nonunique",
+    "row_05_pow2_to_2_pow_8_bits32_sample1_public_predicate_nonunique",
+    "row_06_pow2_to_2_pow_10_bits32_sample1_public_predicate_nonunique",
+    "row_07_pow3_to_3_pow_5_bits32_sample1_public_predicate_nonunique",
+    "row_08_pow5_to_5_pow_4_bits32_sample1_public_predicate_nonunique",
+    "row_09_mixed_3_pow_3_5_pow_2_bits32_sample1_public_predicate_nonunique",
+    "row_10_pow2_to_2_pow_8_bits48_sample0_public_predicate_nonunique",
+    "row_11_pow2_to_2_pow_10_bits48_sample0_public_predicate_nonunique",
+    "row_12_pow3_to_3_pow_5_bits48_sample0_public_predicate_nonunique",
+    "row_13_pow5_to_5_pow_4_bits48_sample0_public_predicate_nonunique",
+    "row_14_mixed_3_pow_3_5_pow_2_bits48_sample0_public_predicate_nonunique",
+    "row_15_pow2_to_2_pow_8_bits48_sample1_public_predicate_nonunique",
+    "row_16_pow2_to_2_pow_10_bits48_sample1_public_predicate_nonunique",
+    "row_17_pow3_to_3_pow_5_bits48_sample1_public_predicate_nonunique",
+    "row_18_pow5_to_5_pow_4_bits48_sample1_public_predicate_nonunique",
+    "row_19_mixed_3_pow_3_5_pow_2_bits48_sample1_public_predicate_nonunique",
+    "row_20_pow2_to_2_pow_8_bits64_sample0_public_predicate_nonunique",
+    "row_21_pow2_to_2_pow_10_bits64_sample0_public_predicate_nonunique",
+    "row_22_pow3_to_3_pow_5_bits64_sample0_public_predicate_nonunique",
+    "row_23_pow5_to_5_pow_4_bits64_sample0_public_predicate_nonunique",
+    "row_24_mixed_3_pow_3_5_pow_2_bits64_sample0_public_predicate_nonunique",
+    "row_25_pow2_to_2_pow_8_bits64_sample1_public_predicate_nonunique",
+    "row_26_pow2_to_2_pow_10_bits64_sample1_public_predicate_nonunique",
+    "row_27_pow3_to_3_pow_5_bits64_sample1_public_predicate_nonunique",
+    "row_28_pow5_to_5_pow_4_bits64_sample1_public_predicate_nonunique",
+    "row_29_mixed_3_pow_3_5_pow_2_bits64_sample1_public_predicate_nonunique"
+  ],
+  "row_count": 30,
+  "sample_grid": [
+    {
+      "bit_size": 32,
+      "sample_id": 0
+    },
+    {
+      "bit_size": 32,
+      "sample_id": 1
+    },
+    {
+      "bit_size": 48,
+      "sample_id": 0
+    },
+    {
+      "bit_size": 48,
+      "sample_id": 1
+    },
+    {
+      "bit_size": 64,
+      "sample_id": 0
+    },
+    {
+      "bit_size": 64,
+      "sample_id": 1
+    }
+  ],
+  "smallest_row_theorem": "row_00_pow2_to_2_pow_8_bits32_sample0_public_predicate_nonunique",
+  "source_certificate": "problem_16_modular_square_root_lift_gate/workstreams/P016-W02-final-row-ambiguity-certificate/final_row_ambiguity_certificate.json"
+}

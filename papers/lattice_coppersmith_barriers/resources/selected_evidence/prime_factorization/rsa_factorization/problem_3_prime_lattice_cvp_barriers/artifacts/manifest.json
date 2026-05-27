@@ -1,0 +1,51 @@
+{
+  "problem_id": "problem_3",
+  "artifact_status": "p003_w04_complete",
+  "created_at": "2026-05-21T05:09:23Z",
+  "updated_at": "2026-05-21T07:24:48Z",
+  "artifacts": [
+    {
+      "path": "rsa_factorization/problem_3_prime_lattice_cvp_barriers/artifacts/prime_lattice_relation_harness.py",
+      "kind": "relation_harness",
+      "verification": "python3 rsa_factorization/problem_3_prime_lattice_cvp_barriers/artifacts/prime_lattice_relation_harness.py --self-test"
+    },
+    {
+      "path": "rsa_factorization/problem_3_prime_lattice_cvp_barriers/artifacts/prime_lattice_relation_results.json",
+      "kind": "benchmark_results",
+      "rows": 12
+    },
+    {
+      "path": "rsa_factorization/problem_3_prime_lattice_cvp_barriers/artifacts/prime_lattice_relation_summary.md",
+      "kind": "summary"
+    },
+    {
+      "path": "rsa_factorization/problem_3_prime_lattice_cvp_barriers/artifacts/prime_lattice_parameter_sweep.py",
+      "kind": "parameter_sweep_script",
+      "verification": "python3 rsa_factorization/problem_3_prime_lattice_cvp_barriers/artifacts/prime_lattice_parameter_sweep.py --self-test"
+    },
+    {
+      "path": "rsa_factorization/problem_3_prime_lattice_cvp_barriers/artifacts/prime_lattice_parameter_sweep_results.json",
+      "kind": "parameter_sweep_results",
+      "rows": 40
+    },
+    {
+      "path": "rsa_factorization/problem_3_prime_lattice_cvp_barriers/artifacts/prime_lattice_parameter_sweep_summary.md",
+      "kind": "parameter_sweep_summary"
+    },
+    {
+      "path": "rsa_factorization/problem_3_prime_lattice_cvp_barriers/artifacts/square_congruence_certificate.lean",
+      "kind": "lean_certificate",
+      "verification": "lean rsa_factorization/problem_3_prime_lattice_cvp_barriers/artifacts/square_congruence_certificate.lean"
+    },
+    {
+      "path": "rsa_factorization/problem_3_prime_lattice_cvp_barriers/workstreams/P003-W04-smoothness-bottleneck-barrier-note/BARRIER_NOTE.md",
+      "kind": "barrier_note",
+      "evidence": [
+        "rsa_factorization/problem_3_prime_lattice_cvp_barriers/artifacts/prime_lattice_parameter_sweep_results.json",
+        "rsa_factorization/problem_3_prime_lattice_cvp_barriers/artifacts/prime_lattice_parameter_sweep_summary.md",
+        "rsa_factorization/problem_3_prime_lattice_cvp_barriers/artifacts/square_congruence_certificate.lean"
+      ]
+    }
+  ],
+  "shared_scratch": "/home/ubuntu/Projects/shared_resources/scratch/rsa_prime_lattice_cvp_barriers"
+}

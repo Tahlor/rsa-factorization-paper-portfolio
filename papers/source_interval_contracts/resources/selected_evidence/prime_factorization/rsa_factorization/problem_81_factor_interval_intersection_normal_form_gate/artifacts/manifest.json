@@ -1,0 +1,55 @@
+{
+  "artifacts": [
+    {
+      "command": "python3 problem_81_factor_interval_intersection_normal_form_gate/workstreams/P081-W01-factor-interval-intersection-normal-form-gate/replay_factor_interval_normal_form.py --self-test",
+      "description": "Normalizes retained supplied rows into closed p-interval intersections.",
+      "kind": "deterministic_python_replay_script",
+      "path": "problem_81_factor_interval_intersection_normal_form_gate/workstreams/P081-W01-factor-interval-intersection-normal-form-gate/replay_factor_interval_normal_form.py",
+      "sha256": "6babd089a8bd3f06dd8bc3858f84ae56b4a7574734ca75099b1f105f2956d259"
+    },
+    {
+      "command": "python3 problem_81_factor_interval_intersection_normal_form_gate/workstreams/P081-W01-factor-interval-intersection-normal-form-gate/replay_factor_interval_normal_form.py --update-manifest",
+      "description": "Replay report over retained supplied interval rows with endpoint, candidate-count, direct-recovery, and containment mismatch counts.",
+      "kind": "compact_json_report",
+      "path": "problem_81_factor_interval_intersection_normal_form_gate/workstreams/P081-W01-factor-interval-intersection-normal-form-gate/factor_interval_normal_form_replay.json",
+      "row_count": 91,
+      "sha256": "091fc2dff2ee4850187acc7f04c4a8c17ba276d48f7c69124999a4362f6e4c9a",
+      "summary": {
+        "all_expected_factors_contained": true,
+        "all_intersections_nonempty": true,
+        "candidate_count_mismatch_count": 0,
+        "direct_recovery_mismatch_count": 0,
+        "endpoint_mismatch_count": 0,
+        "expected_factor_containment_mismatch_count": 0,
+        "first_mismatch": null,
+        "mismatch_count": 0,
+        "row_gate_met": true,
+        "success_metric_met": true
+      }
+    },
+    {
+      "command": "lean problem_81_factor_interval_intersection_normal_form_gate/workstreams/P081-W01-factor-interval-intersection-normal-form-gate/FactorIntervalIntersectionNormalForm.lean",
+      "description": "Closed Nat interval intersection containment theorem.",
+      "kind": "lean_theorem",
+      "path": "problem_81_factor_interval_intersection_normal_form_gate/workstreams/P081-W01-factor-interval-intersection-normal-form-gate/FactorIntervalIntersectionNormalForm.lean",
+      "sha256": "ac7849b556fecd111259036c756cfaed9e3529ee473d205fed4ee74ce9a39c57"
+    },
+    {
+      "description": "Concise W01 result note with commands, assumptions, and claim boundary.",
+      "kind": "result_note",
+      "path": "problem_81_factor_interval_intersection_normal_form_gate/workstreams/P081-W01-factor-interval-intersection-normal-form-gate/RESULT.md",
+      "sha256": "5f379aa7ec086e70952fccae507d428d112e79a4f681b226f30468deec9f8114"
+    }
+  ],
+  "claim_boundary": "Finite CPU-local replay for explicitly supplied factor-interval records and direct enumeration consequences only; no public-N leakage, source discovery, asymptotic speed-up, Coppersmith/lattice/GNFS claim, GPU, remote-compute, paid API, external factor database, or practical RSA-break claim.",
+  "commands": [
+    "python3 problem_81_factor_interval_intersection_normal_form_gate/workstreams/P081-W01-factor-interval-intersection-normal-form-gate/replay_factor_interval_normal_form.py --self-test",
+    "python3 problem_81_factor_interval_intersection_normal_form_gate/workstreams/P081-W01-factor-interval-intersection-normal-form-gate/replay_factor_interval_normal_form.py --update-manifest",
+    "lean problem_81_factor_interval_intersection_normal_form_gate/workstreams/P081-W01-factor-interval-intersection-normal-form-gate/FactorIntervalIntersectionNormalForm.lean",
+    "rg -n \"s[o]rry|adm[i]t|ax[i]om|uns[a]fe\" problem_81_factor_interval_intersection_normal_form_gate/workstreams/P081-W01-factor-interval-intersection-normal-form-gate",
+    "python3 -m json.tool problem_81_factor_interval_intersection_normal_form_gate/workstreams/P081-W01-factor-interval-intersection-normal-form-gate/factor_interval_normal_form_replay.json >/dev/null",
+    "python3 -m json.tool problem_81_factor_interval_intersection_normal_form_gate/artifacts/manifest.json >/dev/null"
+  ],
+  "problem": "problem_81",
+  "updated_at": "2026-05-22T11:28:31Z"
+}

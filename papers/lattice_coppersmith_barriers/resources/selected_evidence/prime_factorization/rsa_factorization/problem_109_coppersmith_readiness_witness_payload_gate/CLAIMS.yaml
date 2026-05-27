@@ -1,0 +1,48 @@
+claims:
+  - id: P109-W01-C01
+    status: supported
+    summary: >-
+      The P109-W01 linter classified all 26 inherited Coppersmith-readiness rows
+      from P085, P097 fixtures, and P079 replay with explicit origins and zero
+      rows labelled root_recovery_ready.
+    scope: >-
+      Finite witness-payload classification for the named 12 P085 rows, 7 P097
+      fixture rows, and 7 P079 replay rows only.
+    evidence:
+      - path: workstreams/P109-W01-witness-payload-linter/p109_witness_payload_report.json
+        kind: cpu_local_json_report
+      - path: workstreams/P109-W01-witness-payload-linter/p109_required_field_table.csv
+        kind: required_field_table
+      - path: workstreams/P109-W01-witness-payload-linter/RESULT.md
+        kind: result_note
+    exact_counts:
+      row_counts:
+        p085: 12
+        p097_fixture: 7
+        p079_replay: 7
+        total: 26
+      payload_gate_verdicts:
+        reject_missing_witness_payload: 26
+      root_recovery_ready_rows: 0
+      required_field_presence:
+        source_label_present: 26
+        support_duplicate_free_present: 25
+        support_duplicate_free_missing: 1
+        sumset_metrics_present: 26
+        formal_coverage_present: 20
+        formal_coverage_missing: 6
+        direct_baseline_comparison_present: 25
+        direct_baseline_comparison_missing: 1
+        root_witness_source_missing: 26
+        endpoint_certificate_missing: 26
+    verification:
+      self_test_command: >-
+        python3 problem_109_coppersmith_readiness_witness_payload_gate/workstreams/P109-W01-witness-payload-linter/p109_witness_payload_linter.py --self-test
+      manifest_command: >-
+        python3 problem_109_coppersmith_readiness_witness_payload_gate/workstreams/P109-W01-witness-payload-linter/p109_witness_payload_linter.py --update-manifest
+      declared_source_only_root_recovery_ready_rows: 0
+      direct_baseline_dominated_root_recovery_ready_rows: 0
+    limitations: >-
+      Does not claim Coppersmith root recovery, LLL/BKZ performance, endpoint
+      factorization, ordinary-RSA leakage, practical RSA factorization, or an RSA
+      break.

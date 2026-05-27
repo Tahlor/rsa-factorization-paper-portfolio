@@ -1,0 +1,51 @@
+{
+  "artifacts": [
+    {
+      "command_lines": [
+        "python3 problem_79_coppersmith_sumset_support_lower_bound_formal_gate/workstreams/P079-W01-support-sumset-lower-bound-formal-gate/replay_support_sumsets.py --self-test",
+        "python3 problem_79_coppersmith_sumset_support_lower_bound_formal_gate/workstreams/P079-W01-support-sumset-lower-bound-formal-gate/replay_support_sumsets.py --update-manifest",
+        "lean problem_79_coppersmith_sumset_support_lower_bound_formal_gate/workstreams/P079-W01-support-sumset-lower-bound-formal-gate/SupportSumsetLowerBound.lean",
+        "rg -n \"s[o]rry|adm[i]t|ax[i]om|uns[a]fe\" problem_79_coppersmith_sumset_support_lower_bound_formal_gate/workstreams/P079-W01-support-sumset-lower-bound-formal-gate",
+        "python3 -m json.tool problem_79_coppersmith_sumset_support_lower_bound_formal_gate/workstreams/P079-W01-support-sumset-lower-bound-formal-gate/support_sumset_replay_result.json >/dev/null",
+        "python3 -m json.tool problem_79_coppersmith_sumset_support_lower_bound_formal_gate/artifacts/manifest.json >/dev/null"
+      ],
+      "description": "P079-W01 finite support/sumset replay and Lean lower-bound gate outputs.",
+      "outputs": [
+        {
+          "bytes": 8552,
+          "path": "problem_79_coppersmith_sumset_support_lower_bound_formal_gate/workstreams/P079-W01-support-sumset-lower-bound-formal-gate/replay_support_sumsets.py",
+          "sha256": "579a3e72e7040a927d213131c82ead58af15a4b39f1ff7133f65b1dbe3e7798f"
+        },
+        {
+          "bytes": 5115,
+          "path": "problem_79_coppersmith_sumset_support_lower_bound_formal_gate/workstreams/P079-W01-support-sumset-lower-bound-formal-gate/support_sumset_replay_result.json",
+          "sha256": "617e9e3da51c8a37d536681db8ab0156bbbcc7790799426b4f7af548c6da416a"
+        },
+        {
+          "bytes": 4098,
+          "path": "problem_79_coppersmith_sumset_support_lower_bound_formal_gate/workstreams/P079-W01-support-sumset-lower-bound-formal-gate/SupportSumsetLowerBound.lean",
+          "sha256": "6761edb00f66cd2e51f76f19717d6994018f8aacc9e01934ae87d6f333472763"
+        },
+        {
+          "bytes": 4535,
+          "path": "problem_79_coppersmith_sumset_support_lower_bound_formal_gate/workstreams/P079-W01-support-sumset-lower-bound-formal-gate/RESULT.md",
+          "sha256": "66cd59b211e77fb7760c876209688a831059760237486eaef279d455dbe61e6a"
+        }
+      ],
+      "parameters": {
+        "selected_p057_rows": [
+          "known_low_bits_p_univariate",
+          "sqrt_factor_offsets_rs",
+          "residue_lifted_fermat_with_external_rho",
+          "synthetic_declared_independent_source_accounting_control",
+          "P020_gap_mod_257_external_source",
+          "P020_public_sum_gap_identity",
+          "P020_midpoint_interval_leak"
+        ]
+      },
+      "work_order_id": "P079-W01-support-sumset-lower-bound-formal-gate"
+    }
+  ],
+  "created_at": "2026-05-22T11:00:04Z",
+  "problem": "problem_79"
+}

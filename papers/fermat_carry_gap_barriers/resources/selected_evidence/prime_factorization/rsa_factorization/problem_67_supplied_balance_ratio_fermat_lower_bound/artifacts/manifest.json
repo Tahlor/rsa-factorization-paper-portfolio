@@ -1,0 +1,51 @@
+{
+  "artifacts": [
+    {
+      "command": "python3 problem_67_supplied_balance_ratio_fermat_lower_bound/workstreams/P067-W01-supplied-balance-ratio-fermat-table/generate_supplied_balance_table.py --self-test",
+      "kind": "script",
+      "path": "problem_67_supplied_balance_ratio_fermat_lower_bound/workstreams/P067-W01-supplied-balance-ratio-fermat-table/generate_supplied_balance_table.py",
+      "sha256": "dc0e59b9c1766bcb96e6c8e4dd22d447b92179789aeed8cc1be8727d37acd673"
+    },
+    {
+      "arithmetic_mismatch_total": 0,
+      "command": "python3 problem_67_supplied_balance_ratio_fermat_lower_bound/workstreams/P067-W01-supplied-balance-ratio-fermat-table/generate_supplied_balance_table.py --self-test",
+      "family_counts": {
+        "p_interval_band": 45,
+        "ratio_band_q_over_p": 45
+      },
+      "kind": "compact_json_result",
+      "parameters": {
+        "integer_safe_ratio_derivation": "For r_lo <= q/p <= r_hi and pq=N, derive ceil_sqrt(ceil(N*r_hi.den/r_hi.num)) <= p <= floor_sqrt(floor(N*r_lo.den/r_lo.num)).",
+        "p_interval_radii": [
+          8,
+          64,
+          512
+        ],
+        "ratio_radii": [
+          8,
+          64,
+          256
+        ],
+        "sample_count": 15,
+        "source_p005_results": "problem_5_interval_leakage_coppersmith_bridge/workstreams/P005-W01-interval-leakage-catalogue/interval_leakage_catalogue_results.json"
+      },
+      "path": "problem_67_supplied_balance_ratio_fermat_lower_bound/workstreams/P067-W01-supplied-balance-ratio-fermat-table/supplied_balance_ratio_fermat_table.json",
+      "row_count": 90,
+      "sha256": "6e388a38143b06a066bacc643c15477fdff0673035e7b7528cf2d079092f0bdf"
+    },
+    {
+      "kind": "result_note",
+      "path": "problem_67_supplied_balance_ratio_fermat_lower_bound/workstreams/P067-W01-supplied-balance-ratio-fermat-table/RESULT.md",
+      "sha256": "028934dd0dbd43da88c3dc904ee6a0c0e952d0dde6a8bf8fbbe036aed8a4fa43"
+    }
+  ],
+  "claim_boundary": "Finite CPU-local accounting for explicitly supplied q/p ratio bands or direct p intervals only; no public-N-only leakage, Coppersmith, GNFS, average-case prime-gap, or practical RSA-break claim.",
+  "commands": [
+    "python3 problem_67_supplied_balance_ratio_fermat_lower_bound/workstreams/P067-W01-supplied-balance-ratio-fermat-table/generate_supplied_balance_table.py --self-test",
+    "python3 problem_67_supplied_balance_ratio_fermat_lower_bound/workstreams/P067-W01-supplied-balance-ratio-fermat-table/generate_supplied_balance_table.py --update-manifest",
+    "python3 -m json.tool problem_67_supplied_balance_ratio_fermat_lower_bound/workstreams/P067-W01-supplied-balance-ratio-fermat-table/supplied_balance_ratio_fermat_table.json >/dev/null",
+    "python3 -m json.tool problem_67_supplied_balance_ratio_fermat_lower_bound/artifacts/manifest.json >/dev/null"
+  ],
+  "problem": "problem_67",
+  "updated_at": "2026-05-22T09:10:01Z"
+}

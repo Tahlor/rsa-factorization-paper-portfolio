@@ -1,0 +1,66 @@
+problem:
+  id: problem_15
+  title: "Discriminant Residue Ambiguity Barrier"
+  slug: discriminant_residue_ambiguity_barrier
+  created_at: 2026-05-21T19:30:22Z
+  source_candidate: "candidate_discriminant_residue_ambiguity_barrier_20260521T183808Z"
+  contribution_route: "barrier_result"
+  source_type: "self_originated"
+  summary: |-
+    Map when residue or bit leakage of the RSA discriminant is factor-equivalent and when it leaves many compatible candidates.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "empirical_demo"
+  success_metric: |-
+    A reproducible benchmark shows either a discriminant-leak threshold that reduces candidate square tests by at least 10x over direct interval enumeration, or explicit ambiguity witnesses plus a Lean-ready statement explaining the density barrier.
+  baseline: |-
+    P002 fixed predicates give only period-density pruning, and P010 treats truncated p+q, phi(N), and |p-q| leakage; neither isolates discriminant-residue ambiguity for D=(p+q)^2-4N.
+  selection_score: "8"
+  selection_rationale: |-
+    Novelty/importance/tractability: it refines active symmetric leakage work without duplicating it, targets the exact algebraic recovery variable, and is falsifiable on small semiprimes.
+  first_artifact: |-
+    Create a discriminant-residue catalogue varying D mod M and high/low D bits, reporting candidate discriminant count, direct square test cost, recovered factors, and ambiguity witnesses.
+  claim_boundary: |-
+    Claims are limited to named residue or bit-window information about the discriminant. The candidate does not claim ordinary RSA moduli leak D and does not claim a factoring speed-up without that stated side information.
+  stop_condition: |-
+    Stop if discriminant residues reduce exactly to P002 fixed-period density or P010 already covers the tested thresholds through p+q/gap leakage.
+  paper_potential: |-
+    A barrier catalogue for discriminant residue leakage in RSA semiprime recovery, with exact ambiguity witnesses and a small Lean theorem for exact D recovery.
+  next_thread_to_tug: |-
+    If a discriminant residue threshold is sharper than P010 symmetric leakage, hand the relation to Coppersmith accounting; otherwise formalize the ambiguity threshold as a barrier.
+  right_problem_rationale: |-
+    It is a precise RSA leakage-barrier candidate with a CPU-local first artifact and a clear path to Lean proof skeletons.
+  deprecation_check: |-
+    This is not another square-gap fixed-predicate sweep: it targets the discriminant variable that exactly mediates symmetric leakage and Fermat recovery.
+  source_motivation: |-
+    P010 shows symmetric truncated leaks need careful candidate-count semantics; P002 shows fixed residues often only give density pruning. Discriminant residues are the exact boundary between those two observations.
+  data_and_compute_plan: |-
+    CPU-only enumeration of balanced semiprimes and candidate discriminants, plus a Lean skeleton for residue ambiguity and exact-discriminant factor recovery over natural numbers.
+  source_paths_or_urls:
+    - problem_10_symmetric_leakage_thresholds/STATUS.md
+    - problem_2_square_gap_residue_filters/STATUS.md
+    - problem_2_square_gap_residue_filters/workstreams/P002-W04-arbitrary-interval-density-bound/interval_density_square_gap_note.md
+    - https://leanprover-community.github.io/mathlib4_docs/Mathlib/Data/Nat/Factors.html
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: "2026-05-21T23:13:30Z"
+  closed_by: "problem_15_manager"
+  close_reason: "route exhausted after finite discriminant-side ambiguity catalogue and checked exact-D recovery lemma"
+  decision_basis: >-
+    Closed by manager review 2026-05-21T23:13:30Z: P015-W01 produced a
+    deterministic CPU-local discriminant side-information catalogue with
+    15 generated balanced semiprime samples, 240 rows, zero exact-D baseline
+    failures, 195 fixed-sample ambiguity witnesses, and 23 same-size
+    cross-sample collision witnesses. P015-W02 independently verified the
+    W01 summary, all 15 exact-D baselines, all 225 non-baseline
+    residue/high-bit/low-bit candidate-count rows, a 15-row deterministic
+    fixed-sample ambiguity subset, and all 10 W01-recorded cross-sample
+    collision examples. P015-W03 Lean-checked the exact-D recovery arithmetic
+    for fixed N under explicit square, order, parity, and recovered-half
+    hypotheses with no proof placeholders. No non-speculative
+    RSA-factorization successor remains inside this explicit-D
+    side-information boundary without widening into Coppersmith accounting,
+    GNFS tuning, new semiprime generation, broader leakage sweeps,
+    ordinary-RSA leakage claims, or practical-break claims.

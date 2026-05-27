@@ -1,0 +1,19 @@
+claims:
+  - id: P750-C1
+    status: checked
+    statement: >-
+      Over the fixed local P733 and P735-P749 P679 non-evidence inputs, the
+      P750 composite transition-closure artifact parsed 16 predecessor reports,
+      normalized 15 transition families, emitted 30 reachable closure rows with
+      15 composite paths, and admitted zero reachable states as P679/P011
+      factor-certificate evidence without row-local P742/P732 package
+      integrity.
+    evidence:
+      - workstreams/P750-W01-p679-composite-non-evidence-closure-falsifier/report.json
+      - workstreams/P750-W01-p679-composite-non-evidence-closure-falsifier/composite_non_evidence_closure_rows.csv
+      - workstreams/P750-W01-p679-composite-non-evidence-closure-falsifier/P679CompositeNonEvidenceClosure.lean
+    limitations: >-
+      Finite local replay over completed toy RSA-semiprime artifacts only; no
+      certificate discovery, factor search, leakage discovery, asymptotic
+      speed-up, Coppersmith/lattice/GNFS progress, remote/GPU compute, or
+      practical RSA-break claim.

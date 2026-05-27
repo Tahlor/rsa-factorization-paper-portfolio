@@ -1,0 +1,68 @@
+{
+  "artifacts": [
+    {
+      "path": "problem_87_multiplier_certificate_offset_normal_form_gate/workstreams/P087-W01-certificate-offset-normal-form-gate/certificate_offset_normal_form_gate.lean",
+      "sha256": "5ef2694ce0605034ce5cbba29d2f2812974ac45ac481220a7ca0a3b2b5ab1b49",
+      "description": "Std-only Lean normal-form gate for exact supplied certificate rows and P069-style minimum-midpoint first-success.",
+      "commands": [
+        "lean problem_87_multiplier_certificate_offset_normal_form_gate/workstreams/P087-W01-certificate-offset-normal-form-gate/certificate_offset_normal_form_gate.lean",
+        "rg -n \"s[o]rry|adm[i]t|ax[i]om|uns[a]fe\" problem_87_multiplier_certificate_offset_normal_form_gate/workstreams/P087-W01-certificate-offset-normal-form-gate"
+      ],
+      "source_paths": [
+        "problem_34_multiplier_fermat_offset_transfer_barrier/workstreams/P034-W01-factor-pair-offset-transfer/factor_pair_offset_transfer.lean",
+        "problem_69_multiplier_same_parity_minimum_offset_gate/workstreams/P069-W01-same-parity-minimum-offset-gate/same_parity_minimum_offset_gate.lean"
+      ]
+    },
+    {
+      "path": "problem_87_multiplier_certificate_offset_normal_form_gate/workstreams/P087-W01-certificate-offset-normal-form-gate/classify_certificate_offset_normal_form.py",
+      "sha256": "0dc433b80edf8d48e586fd157c6c32cee8480d70bb17e64845618d40742f5ce7",
+      "description": "Deterministic CPU classifier/replay over P033 fixtures and P034/P069 retained rows.",
+      "commands": [
+        "python3 problem_87_multiplier_certificate_offset_normal_form_gate/workstreams/P087-W01-certificate-offset-normal-form-gate/classify_certificate_offset_normal_form.py --self-test --write-json"
+      ],
+      "source_paths": [
+        "problem_33_multiplier_certificate_source_gate/workstreams/P033-W01-source-precondition-gate/fixtures.json",
+        "problem_33_multiplier_certificate_source_gate/workstreams/P033-W01-source-precondition-gate/lean_preconditions.json",
+        "problem_34_multiplier_fermat_offset_transfer_barrier/workstreams/P034-W01-factor-pair-offset-transfer/p017_multiplier_offset_replay.json",
+        "problem_69_multiplier_same_parity_minimum_offset_gate/workstreams/P069-W01-same-parity-minimum-offset-gate/same_parity_minimum_offset_replay.json"
+      ]
+    },
+    {
+      "path": "problem_87_multiplier_certificate_offset_normal_form_gate/workstreams/P087-W01-certificate-offset-normal-form-gate/certificate_offset_normal_form_report.json",
+      "sha256": "9980c607cfd600998498c29c8d5de8b87401c1e9bd582989efb174762ee9e47d",
+      "description": "Compact replay report with source digests, row counts, verdict counts, zero mismatch counts, selected square-found rows, and obstruction examples.",
+      "commands": [
+        "python3 problem_87_multiplier_certificate_offset_normal_form_gate/workstreams/P087-W01-certificate-offset-normal-form-gate/classify_certificate_offset_normal_form.py --self-test --write-json",
+        "python3 -m json.tool problem_87_multiplier_certificate_offset_normal_form_gate/workstreams/P087-W01-certificate-offset-normal-form-gate/certificate_offset_normal_form_report.json >/dev/null"
+      ],
+      "source_paths": [
+        "problem_33_multiplier_certificate_source_gate/workstreams/P033-W01-source-precondition-gate/fixtures.json",
+        "problem_33_multiplier_certificate_source_gate/workstreams/P033-W01-source-precondition-gate/lean_preconditions.json",
+        "problem_34_multiplier_fermat_offset_transfer_barrier/workstreams/P034-W01-factor-pair-offset-transfer/p017_multiplier_offset_replay.json",
+        "problem_69_multiplier_same_parity_minimum_offset_gate/workstreams/P069-W01-same-parity-minimum-offset-gate/same_parity_minimum_offset_replay.json"
+      ],
+      "source_digests": {
+        "problem_33_multiplier_certificate_source_gate/workstreams/P033-W01-source-precondition-gate/fixtures.json": "d0fca48c4318d6f9e1e39b9f8a56306012df737135089813db94064f0fd2193a",
+        "problem_33_multiplier_certificate_source_gate/workstreams/P033-W01-source-precondition-gate/lean_preconditions.json": "799eb9a52050f6090de8903266eb65f164e56527d976b8b626d81101f1991bf0",
+        "problem_34_multiplier_fermat_offset_transfer_barrier/workstreams/P034-W01-factor-pair-offset-transfer/p017_multiplier_offset_replay.json": "8fc928c6c502683b18f5a0610b93b25c8f2039d20edaf35c1f55cdbe31d0920f",
+        "problem_69_multiplier_same_parity_minimum_offset_gate/workstreams/P069-W01-same-parity-minimum-offset-gate/same_parity_minimum_offset_replay.json": "6803b572f7c08c6ee8d4b2eff2875d4f3a9fbaea1b08be731d9c8ae89758bff5"
+      }
+    },
+    {
+      "path": "problem_87_multiplier_certificate_offset_normal_form_gate/workstreams/P087-W01-certificate-offset-normal-form-gate/RESULT.md",
+      "sha256": "737861761fdb47b6b262c3c1dc7d7c63d3288e5693f1420b7b70c210385da13d",
+      "description": "Workstream result note with pass status, commands, theorem names, replay counts, claim boundary, and paper effect.",
+      "commands": [
+        "lean problem_87_multiplier_certificate_offset_normal_form_gate/workstreams/P087-W01-certificate-offset-normal-form-gate/certificate_offset_normal_form_gate.lean",
+        "python3 problem_87_multiplier_certificate_offset_normal_form_gate/workstreams/P087-W01-certificate-offset-normal-form-gate/classify_certificate_offset_normal_form.py --self-test --write-json"
+      ],
+      "source_paths": [
+        "problem_87_multiplier_certificate_offset_normal_form_gate/workstreams/P087-W01-certificate-offset-normal-form-gate/certificate_offset_normal_form_gate.lean",
+        "problem_87_multiplier_certificate_offset_normal_form_gate/workstreams/P087-W01-certificate-offset-normal-form-gate/certificate_offset_normal_form_report.json"
+      ]
+    }
+  ],
+  "created_at": "2026-05-22T12:54:07Z",
+  "updated_at": "2026-05-22T13:03:00Z",
+  "problem": "problem_87"
+}

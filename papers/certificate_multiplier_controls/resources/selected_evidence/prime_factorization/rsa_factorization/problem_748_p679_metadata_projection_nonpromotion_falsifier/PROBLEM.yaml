@@ -1,0 +1,106 @@
+problem:
+  id: problem_748
+  title: "P679 Metadata Projection Nonpromotion Falsifier"
+  slug: p679_metadata_projection_nonpromotion_falsifier
+  created_at: 2026-05-25T22:11:03Z
+  source_candidate: "candidate_p679_metadata_projection_nonpromotion_falsifier_20260525T220651Z"
+  manager_decision: continue_current_paper_lane
+  manager_action: retain_independent
+  main_search_effort: priority
+  manager_decision_at: "2026-05-25T22:14:09Z"
+  contribution_route: "barrier_result"
+  source_type: "self_originated"
+  summary: |-
+    Enumerate metadata-only projections over completed P679 package evidence and verify that filenames, schema labels, theorem labels, problem/work-order labels, and paper-lane context never reconstruct or promote row-local factor-certificate packages.
+  domain: "cryptanalysis"
+  field: "cryptanalysis"
+  progress_mode: "empirical_demo"
+  success_metric: |-
+    Report records p742_positive_package_count=240, p747_pairwise_summary_rows=908720, metadata_projection_family_count>=6, generated_metadata_projection_rows>0, metadata_projection_collision_classes>0, metadata_projection_package_integrity_reconstruction_count=0, metadata_projection_admission_count=0, row_identity_inference_count=0, invented_field_count=0, predecessor_rows_promoted_as_new_factor_evidence=0, solver_execution_count=0, remote_or_gpu_execution_count=0, unsupported_factor_claims=0, and Lean checks metadata_projection_not_certificate, theorem_label_not_row_identity, and no_metadata_projection_factor_claim.
+  baseline: |-
+    P742 package-integrity iff theorem, P745 digest-alias nonpromotion falsifier, P746 aggregate-count signature nonpromotion falsifier, and P747 pairwise summary-reconstruction nonpromotion falsifier.
+  selection_score: "8"
+  selection_rationale: |-
+    The 2026-05-25T21:59 graph shows only P722 dashboard-active, zero scheduler-eligible backlog rows, P747 completed as support, and the certificate_multiplier_controls lane as the highest-scoring active paper lane. P747 closes digest-by-count pairwise summaries but still lists row order, filenames, schema labels, theorem labels, predecessor prose, and paper-lane context as no-inference sources. This candidate appends one fresh nonduplicate row with a concrete CPU-local corpus: metadata-only projections are enumerated and fail closed instead of being treated as package evidence. It is not a near-neighbor import-denial matrix; it is a falsifiable negative result against metadata-based evidence reconstruction.
+  first_artifact: |-
+    CPU-local metadata_projection_rows.csv/report plus a Std-only Lean skeleton over P742 package-integrity rows, P732 admission rows, P745/P746/P747 summary reports, P745 alias rows, P746 signature rows, P747 pairwise rows, and explicit local source-path metadata.
+  claim_boundary: |-
+    Finite metadata-only reconstruction nonpromotion test over completed toy RSA-semiprime P679/P011/P732/P742/P745/P746/P747 local artifacts only; no certificate discovery, factor search, leakage discovery, relation generation, Coppersmith/lattice/GNFS execution, GPU/remote compute, paid APIs, private credentials, bounties, leaderboards, routine tuning, or practical RSA-break claim.
+  stop_condition: |-
+    Stop after one metadata-projection report.json, metadata_projection_rows.csv, and P679MetadataProjectionNonpromotion.lean; stop earlier if a refreshed graph already contains this artifact. Also stop if metadata projections require inferred row identity or invented fields, if any metadata-only projection becomes admissible factor evidence, or if the task collapses into reprinting P742/P745/P746/P747 tables.
+  paper_potential: |-
+    Appendix or short section for certificate_multiplier_controls: a reader can see why artifact metadata and theorem labels are useful for reproducibility but cannot replace row-local proof-carrying factor-certificate facts. The result is a falsifiable metadata shortcut barrier, not an RSA break.
+  next_thread_to_tug: |-
+    W01 is complete. No worker follow-up is open unless a future manager records a refreshed graph-backed nonduplicate artifact delta beyond the metadata-only projection nonpromotion corpus.
+  right_problem_rationale: |-
+    This is a precise RSA-semiprime factor-certificate barrier around the next plausible shortcut after digest, count, and pairwise-summary evidence compression were ruled out: using artifact metadata or theorem labels to reconstruct P679 package evidence.
+  deprecation_check: |-
+    Not already solved: P745 covers hash/digest aliases, P746 covers aggregate/count signatures, and P747 covers digest-by-count pairwise intersections, but the 2026-05-25T21:59 graph and duplicate-risk report contain no artifact that enumerates metadata-only projections such as filenames, problem ids, work-order ids, schema versions, theorem labels, paper-lane tags, and predecessor-prose labels as nonpromoting P679 evidence. Deprecate if a refreshed graph already contains a P679 metadata-projection nonpromotion corpus, if W01 only reprints P742/P745/P746/P747 rows, if metadata projections require inferred row identities or invented fields, or if the route becomes manuscript packaging.
+  source_motivation: |-
+    P742 and P747 explicitly classify graph adjacency, theorem labels, filenames, hashes, row order, aggregate counts, schema labels, predecessor prose, and paper-lane context as non-evidence for P679 package integrity. P745, P746, and P747 converted hashes, counts, and digest/count intersections into checked nonpromotion artifacts, but the generated graph does not list a metadata-projection corpus for filenames, schema labels, theorem labels, or paper-lane context.
+  data_and_compute_plan: |-
+    Create problem_748_p679_metadata_projection_nonpromotion_falsifier/workstreams/P748-W01-p679-metadata-projection-nonpromotion-falsifier/build_p679_metadata_projection_nonpromotion.py, then run python3 problem_748_p679_metadata_projection_nonpromotion_falsifier/workstreams/P748-W01-p679-metadata-projection-nonpromotion-falsifier/build_p679_metadata_projection_nonpromotion.py --p742-report problem_742_p679_package_integrity_iff_lean_theorem/workstreams/P742-W01-p679-package-integrity-iff-lean-theorem/report.json --p742-index problem_742_p679_package_integrity_iff_lean_theorem/workstreams/P742-W01-p679-package-integrity-iff-lean-theorem/p679_package_integrity_index.csv --p732-rows problem_732_p679_original_extension_certificate_admission_surface/workstreams/P732-W01-p679-original-extension-certificate-admission-surface/p679_admission_surface_rows.csv --p745-report problem_745_p679_digest_alias_nonpromotion_falsifier/workstreams/P745-W01-p679-digest-alias-nonpromotion-falsifier/report.json --p745-alias-rows problem_745_p679_digest_alias_nonpromotion_falsifier/workstreams/P745-W01-p679-digest-alias-nonpromotion-falsifier/digest_alias_rows.csv --p746-report problem_746_p679_aggregate_count_signature_nonpromotion_falsifier/workstreams/P746-W01-p679-aggregate-count-signature-nonpromotion-falsifier/report.json --p746-signature-rows problem_746_p679_aggregate_count_signature_nonpromotion_falsifier/workstreams/P746-W01-p679-aggregate-count-signature-nonpromotion-falsifier/aggregate_count_signature_rows.csv --p747-report problem_747_p679_pairwise_summary_reconstruction_nonpromotion_falsifier/workstreams/P747-W01-p679-pairwise-summary-reconstruction-nonpromotion-falsifier/report.json --p747-rows problem_747_p679_pairwise_summary_reconstruction_nonpromotion_falsifier/workstreams/P747-W01-p679-pairwise-summary-reconstruction-nonpromotion-falsifier/pairwise_summary_reconstruction_rows.csv --out-json problem_748_p679_metadata_projection_nonpromotion_falsifier/workstreams/P748-W01-p679-metadata-projection-nonpromotion-falsifier/report.json --out-csv problem_748_p679_metadata_projection_nonpromotion_falsifier/workstreams/P748-W01-p679-metadata-projection-nonpromotion-falsifier/metadata_projection_rows.csv --out-lean problem_748_p679_metadata_projection_nonpromotion_falsifier/workstreams/P748-W01-p679-metadata-projection-nonpromotion-falsifier/P679MetadataProjectionNonpromotion.lean; python3 -m json.tool problem_748_p679_metadata_projection_nonpromotion_falsifier/workstreams/P748-W01-p679-metadata-projection-nonpromotion-falsifier/report.json >/tmp/p679_metadata_projection_nonpromotion.json; lean problem_748_p679_metadata_projection_nonpromotion_falsifier/workstreams/P748-W01-p679-metadata-projection-nonpromotion-falsifier/P679MetadataProjectionNonpromotion.lean.
+  graph_family: |-
+    multiplier_factor_certificate
+  predecessor_spine: |-
+    P011, P643, P679, P722, P732, P742, P745, P746, P747
+  graph_duplicate_check: |-
+    completed retained artifact delta: not duplicate of P745 digest-alias, P746 aggregate-count, or P747 pairwise summary reconstruction because P748 emits a filename/schema/theorem-label/report-path/problem-id/paper-lane metadata projection corpus and Lean nonpromotion skeleton over P679 package evidence rather than replaying predecessor tables.
+  graph_new_artifact_delta: |-
+    Completed metadata_projection_rows.csv/report and Lean skeleton showing that filenames, problem ids, work-order ids, schema versions, theorem labels, artifact-kind labels, paper-lane tags, and predecessor-prose/context labels remain non-evidence and cannot reconstruct the row-local source, payload, identity, admission, validator/source, and no-inference guards required for P679 admissible factor-certificate packages.
+  source_paths_or_urls:
+    - agent_system.yaml
+    - agent_scheduler/RESEARCH_AGENT_SYSTEM.md
+    - agent_scheduler/PROBLEM_SELECTION_STANDARDS.md
+    - agent_scheduler/prompts/researcher_turn.md
+    - ../reports/portfolio_graph/portfolio_graph.md
+    - ../reports/portfolio_graph/duplicate_risk_report.md
+    - ../reports/portfolio_graph/watch_status.json
+    - ../reports/research_directions/research_directions.md
+    - ../reports/research_directions/archive_index.md
+    - ../reports/research_directions/research_directions.json
+    - ../reports/research_directions/papers/certificate_multiplier_controls.md
+    - problem_732_p679_original_extension_certificate_admission_surface/workstreams/P732-W01-p679-original-extension-certificate-admission-surface/p679_admission_surface_rows.csv
+    - problem_742_p679_package_integrity_iff_lean_theorem/workstreams/P742-W01-p679-package-integrity-iff-lean-theorem/report.json
+    - problem_742_p679_package_integrity_iff_lean_theorem/workstreams/P742-W01-p679-package-integrity-iff-lean-theorem/p679_package_integrity_index.csv
+    - problem_745_p679_digest_alias_nonpromotion_falsifier/workstreams/P745-W01-p679-digest-alias-nonpromotion-falsifier/report.json
+    - problem_745_p679_digest_alias_nonpromotion_falsifier/workstreams/P745-W01-p679-digest-alias-nonpromotion-falsifier/digest_alias_rows.csv
+    - problem_746_p679_aggregate_count_signature_nonpromotion_falsifier/workstreams/P746-W01-p679-aggregate-count-signature-nonpromotion-falsifier/report.json
+    - problem_746_p679_aggregate_count_signature_nonpromotion_falsifier/workstreams/P746-W01-p679-aggregate-count-signature-nonpromotion-falsifier/aggregate_count_signature_rows.csv
+    - problem_747_p679_pairwise_summary_reconstruction_nonpromotion_falsifier/PROBLEM.yaml
+    - problem_747_p679_pairwise_summary_reconstruction_nonpromotion_falsifier/STATUS.md
+    - problem_747_p679_pairwise_summary_reconstruction_nonpromotion_falsifier/workstreams/P747-W01-p679-pairwise-summary-reconstruction-nonpromotion-falsifier/report.json
+    - problem_747_p679_pairwise_summary_reconstruction_nonpromotion_falsifier/workstreams/P747-W01-p679-pairwise-summary-reconstruction-nonpromotion-falsifier/pairwise_summary_reconstruction_rows.csv
+    - problem_747_p679_pairwise_summary_reconstruction_nonpromotion_falsifier/workstreams/P747-W01-p679-pairwise-summary-reconstruction-nonpromotion-falsifier/P679PairwiseSummaryReconstructionNonpromotion.lean
+    - problem_748_p679_metadata_projection_nonpromotion_falsifier/workstreams/P748-W01-p679-metadata-projection-nonpromotion-falsifier/build_p679_metadata_projection_nonpromotion.py
+    - problem_748_p679_metadata_projection_nonpromotion_falsifier/workstreams/P748-W01-p679-metadata-projection-nonpromotion-falsifier/report.json
+    - problem_748_p679_metadata_projection_nonpromotion_falsifier/workstreams/P748-W01-p679-metadata-projection-nonpromotion-falsifier/metadata_projection_rows.csv
+    - problem_748_p679_metadata_projection_nonpromotion_falsifier/workstreams/P748-W01-p679-metadata-projection-nonpromotion-falsifier/P679MetadataProjectionNonpromotion.lean
+    - problem_748_p679_metadata_projection_nonpromotion_falsifier/workstreams/P748-W01-p679-metadata-projection-nonpromotion-falsifier/RESULT.md
+  publication_triage:
+    schema_version: publication_triage_v1
+    source: worker_result
+    abstract: |-
+      P748-W01 completed the retained certificate_multiplier_controls metadata-projection artifact. It enumerated 238 metadata-only projection rows across 16 projection families and 64 collision classes over the fixed local P742/P732/P745/P746/P747 inputs. The report records p742_positive_package_count=240, p747_pairwise_summary_rows=908720, zero row-local package-integrity reconstructions, zero metadata admissions, zero row-identity inference, zero invented fields, zero solver/search/remote/GPU execution, and zero unsupported factor claims.
+    what_happened: "Worker W01 built and validated the CPU-local report, metadata_projection_rows.csv, Std-only Lean skeleton, RESULT.md, claim ledger, and manifest for the retained metadata-only projection nonpromotion artifact."
+    why_it_matters: |-
+      Appendix or short section for certificate_multiplier_controls: a reader can see why artifact metadata and theorem labels are useful for reproducibility but cannot replace row-local proof-carrying factor-certificate facts. The result is a falsifiable metadata shortcut barrier, not an RSA break.
+    stopped_because: "Goal achieved for the bounded worker artifact: W01 produced a checked report/CSV/Lean corpus and found zero metadata projection reconstructions or admissions. No follow-up is open without a future manager-recorded nonduplicate artifact delta."
+    stop_category: goal_achieved
+    stop_label: "metadata projection nonpromotion artifact complete"
+    recommendation: appendix_or_footnote
+    recommendation_label: "Use as appendix/footnote evidence"
+    meta_review_score_100: 83
+    novelty_usefulness_score_100: 80
+    progress_score_100: 100
+    confidence_score_100: 78
+    evidence_kind: mixed_evidence
+    evidence_label: "CPU-local JSON/CSV corpus plus Std-only Lean skeleton"
+    started_at: "2026-05-25T22:11:03Z"
+    stopped_at: "2026-05-25T22:20:57Z"
+
+status:
+  lifecycle: complete
+  manager_review_required: false
+  active_work_order: ""
+  last_completed_work_order: P748-W01-p679-metadata-projection-nonpromotion-falsifier

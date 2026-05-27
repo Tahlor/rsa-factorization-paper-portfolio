@@ -1,0 +1,38 @@
+{
+  "artifacts": [
+    {
+      "path": "problem_61_finite_list_dependency_certificate_kernel/workstreams/P061-W01-finite-list-dependency-kernel/finite_list_dependency_kernel.lean",
+      "kind": "lean_kernel",
+      "sha256": "fb0c170143ef60106c73371b9f21d3643676d2e7a9c17422402b36503fdb8f9f",
+      "commands": [
+        "lean problem_61_finite_list_dependency_certificate_kernel/workstreams/P061-W01-finite-list-dependency-kernel/finite_list_dependency_kernel.lean",
+        "rg -n \"s[o]rry|adm[i]t|ax[i]om|uns[a]fe\" problem_61_finite_list_dependency_certificate_kernel/workstreams/P061-W01-finite-list-dependency-kernel"
+      ],
+      "parameters": {
+        "lean_version": "4.29.1",
+        "dependency_shape": "supplied_finite_relation_row_list",
+        "checked_theorems": [
+          "relationRowsProductCongruenceNil",
+          "relationRowsProductCongruenceCons",
+          "relationRowsProductCongruence",
+          "finiteListDependencySquareCongruence",
+          "finiteListDependencyGcdMinusFactor",
+          "finiteListDependencyGcdPlusFactor"
+        ],
+        "toy_fixture": "three_rows_mod_15"
+      }
+    },
+    {
+      "path": "problem_61_finite_list_dependency_certificate_kernel/workstreams/P061-W01-finite-list-dependency-kernel/RESULT.md",
+      "kind": "workstream_result",
+      "sha256": "c2d7b1a28faf202fdadbf3d5aa1f64c3179dcb26d34f2bc67b07f7a24ce4653e",
+      "commands": [],
+      "parameters": {
+        "work_order": "P061-W01-finite-list-dependency-kernel"
+      }
+    }
+  ],
+  "created_at": "2026-05-22T08:00:57Z",
+  "updated_at": "2026-05-22T08:05:59Z",
+  "problem": "problem_61"
+}

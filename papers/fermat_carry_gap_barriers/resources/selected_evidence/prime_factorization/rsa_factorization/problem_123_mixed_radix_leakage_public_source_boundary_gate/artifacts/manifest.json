@@ -1,0 +1,158 @@
+{
+  "artifacts": [
+    {
+      "command_lines": [
+        "python3 problem_123_mixed_radix_leakage_public_source_boundary_gate/workstreams/P123-W01-public-source-boundary-classifier/public_source_boundary_classifier.py --self-test",
+        "python3 problem_123_mixed_radix_leakage_public_source_boundary_gate/workstreams/P123-W01-public-source-boundary-classifier/public_source_boundary_classifier.py --update-manifest"
+      ],
+      "input_paths": {
+        "p012_w01": "problem_12_independent_mixed_radix_leakage_thresholds/workstreams/P012-W01-independent-mixed-radix-threshold-catalogue/mixed_radix_threshold_results.json",
+        "p012_w02": "problem_12_independent_mixed_radix_leakage_thresholds/workstreams/P012-W02-mixed-radix-residue-semantics-barrier/mixed_radix_semantics_check.json",
+        "p020_w01": "problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json",
+        "p043_w01": "problem_43_supplied_prime_bits_coppersmith_boundary/workstreams/P043-W01-supplied-prime-bit-boundary-audit/supplied_prime_bit_boundary_audit_report.json",
+        "p071_w01": "problem_71_supplied_prime_bits_interval_formal_gate/workstreams/P071-W01-supplied-bit-interval-formal-gate/supplied_bit_replay_report.json",
+        "p096_w01": "problem_96_mixed_prime_bits_phi_interval_consistency_gate/workstreams/P096-W01-mixed-bit-phi-direct-intersection-catalogue/mixed_bit_phi_catalogue_report.json"
+      },
+      "input_sha256": {
+        "p012_w01": "37f4ef898829e1dbcaf79b5bca539d69d0f19907b6af8e3565460977d4b7d7ae",
+        "p012_w02": "65b4c69ff4eda91ba18ba873ec5c3509cfb6dab7210b8fff5747d76ede220aeb",
+        "p020_w01": "4ab3b8ab630ba798eee5df35eac710a4b599cb6adb548b8cdd4ca08ef209535e",
+        "p043_w01": "35176e4f62cb6115c200b6250e05129f19ddcfed7f0efddcc6d831d5fd836383",
+        "p071_w01": "4045d2aadff85132b7138c9af4a2663ae4485ccc07601aa2e993e79ab2510fc9",
+        "p096_w01": "6d0d8701cb3069dfe2d5009a301d1cc6fb68fc65360aada3aa0d73117e9de32b"
+      },
+      "outputs": [
+        {
+          "kind": "classifier_script",
+          "path": "problem_123_mixed_radix_leakage_public_source_boundary_gate/workstreams/P123-W01-public-source-boundary-classifier/public_source_boundary_classifier.py",
+          "sha256": "e32caf408bc42d80eb2fabc19b632a8b0d87029a992638892b7e2814d75b6906"
+        },
+        {
+          "kind": "verdict_table_json",
+          "path": "problem_123_mixed_radix_leakage_public_source_boundary_gate/workstreams/P123-W01-public-source-boundary-classifier/public_source_boundary_verdicts.json",
+          "sha256": "6f7533038aa4f31e9ecaa2f5339d6b35eb3b4a384db8c576f9362bbf7c8fc9d6"
+        },
+        {
+          "kind": "summary_table_csv",
+          "path": "problem_123_mixed_radix_leakage_public_source_boundary_gate/workstreams/P123-W01-public-source-boundary-classifier/public_source_boundary_summary.csv",
+          "sha256": "90621bce7f985b2e56d4890d6689c5d4509b585321ceaf8edd24641988e7e359"
+        },
+        {
+          "kind": "worker_result",
+          "path": "problem_123_mixed_radix_leakage_public_source_boundary_gate/workstreams/P123-W01-public-source-boundary-classifier/RESULT.md",
+          "sha256": "3a8fa25525bf0cd132a3c336233b651ea89825f3b047d37b25c5fcf1790077d2"
+        }
+      ],
+      "parameters": {
+        "expected_coverage": {
+          "P012-W01": 1125,
+          "P020-W01": 23,
+          "P043-W01": 12,
+          "P071-W01": 3,
+          "P096-W01": 90
+        },
+        "verdict_vocabulary": [
+          "independent_public_hint",
+          "phi_intersection_side_information",
+          "supplied_bit_interval",
+          "supplied_mixed_radix_residue",
+          "unsupported_coppersmith_handoff"
+        ]
+      },
+      "status": "complete",
+      "summary": {
+        "coverage_counts": {
+          "P012-W01": 1125,
+          "P020-W01": 23,
+          "P043-W01": 12,
+          "P071-W01": 3,
+          "P096-W01": 90
+        },
+        "fail_closed_status_counts": {
+          "classified": 1253
+        },
+        "inherited_checks": {
+          "p012_w02_mismatch_count": 0,
+          "p020_summary_mismatch_count": 0,
+          "p043_expected_boundary_mismatch_count": 0,
+          "p071_blocker_count": 0,
+          "p071_mismatch_count": 0,
+          "p096_overclaim_without_singleton_certificate_count": 0
+        },
+        "origin_report_counts": {
+          "P012-W01": 1125,
+          "P020-W01": 23,
+          "P043-W01": 12,
+          "P071-W01": 3,
+          "P096-W01": 90
+        },
+        "public_n_coppersmith_support_claim_counts": {
+          "false": 1253
+        },
+        "reason_code_counts": {
+          "accepted_singleton_divisibility_certificate": 90,
+          "explicit_gap_or_sum_residue_source": 750,
+          "explicit_independent_small_root_input": 4,
+          "factor_equivalent_supplied_residue_control": 375,
+          "mixed_direct_intersection_only": 90,
+          "mixed_p_bit_phi_direct_intersection": 90,
+          "no_declared_external_source": 5,
+          "overlapping_or_redundant_supplied_leak": 2,
+          "public_product_rewrite_control": 5,
+          "public_product_rewrite_no_external_source": 5,
+          "supplied_bit_interval_replay": 3,
+          "supplied_bit_or_interval_source": 8,
+          "supplied_mixed_radix_residue_channel": 1125,
+          "supplied_phi_side_information": 2,
+          "supplied_prime_bit_row": 7,
+          "supplied_sum_gap_or_residue_source": 4
+        },
+        "row_count": 1253,
+        "rows_claiming_public_n_coppersmith_support": [],
+        "source_family_counts": {
+          "explicit_leak_system": 9,
+          "gap_mod_m": 375,
+          "high_p": 30,
+          "independent_small_root_input": 4,
+          "low_p": 30,
+          "mixed_high_low_bits_across_primes": 1,
+          "mixed_low_high_bits_across_primes": 1,
+          "overlapping_or_redundant_leak": 5,
+          "p_mod_m_control": 375,
+          "public_N_rewrite_control": 5,
+          "public_product_rewrite": 5,
+          "redundant_overlap_low_bit_control": 1,
+          "same_prime_high_low_p": 30,
+          "sum_mod_m": 375,
+          "supplied_high_bits_both_primes": 1,
+          "supplied_high_bits_of_p": 1,
+          "supplied_high_bits_one_prime": 1,
+          "supplied_low_bits_both_primes": 1,
+          "supplied_low_bits_one_prime": 2,
+          "supplied_mixed_high_low_bits_of_p": 1
+        },
+        "source_independence_class_counts": {
+          "explicit_leak_system": 17,
+          "explicit_supplied_p_bit_and_phi_sources": 90,
+          "factor_equivalent": 375,
+          "independent_explicit_channel": 750,
+          "independent_small_root_input": 4,
+          "overlapping_or_redundant_leak": 7,
+          "public_product_rewrite": 10
+        },
+        "supplied_family_rows_classified_independent_public_hint": [],
+        "unsupported_coppersmith_handoff_count": 10,
+        "verdict_counts": {
+          "independent_public_hint": 4,
+          "phi_intersection_side_information": 92,
+          "supplied_bit_interval": 18,
+          "supplied_mixed_radix_residue": 1129,
+          "unsupported_coppersmith_handoff": 10
+        }
+      },
+      "work_order_id": "P123-W01-public-source-boundary-classifier"
+    }
+  ],
+  "created_at": "2026-05-22T22:50:00Z",
+  "problem": "problem_123"
+}

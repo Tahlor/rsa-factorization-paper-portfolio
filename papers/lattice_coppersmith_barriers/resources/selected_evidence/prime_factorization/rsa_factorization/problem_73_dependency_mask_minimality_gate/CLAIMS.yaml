@@ -1,0 +1,90 @@
+claims:
+  - id: P073-W01-claim-001
+    status: checked
+    statement: >-
+      For the supplied P036/P014 32-0 finite relation fixture, the supplied
+      mask [6, 8] is nonempty, has zero xor over reconstructed parity vectors,
+      has no earlier prefix dependency before relation index 8, and has no
+      proper nonempty submask with zero xor under the W01 predicate.
+    evidence:
+      artifact: problem_73_dependency_mask_minimality_gate/workstreams/P073-W01-supplied-mask-minimality-gate/supplied_mask_minimality_report.json
+      row_id: "32-0"
+      command: "python3 problem_73_dependency_mask_minimality_gate/workstreams/P073-W01-supplied-mask-minimality-gate/supplied_mask_minimality_replay.py --self-test"
+    boundaries:
+      - finite supplied P036/P014 fixture only
+      - no relation-generation or dependency-discovery claim
+  - id: P073-W01-claim-002
+    status: checked
+    statement: >-
+      The same P036/P014 32-0 supplied mask verifies the recorded square
+      congruence and the nontrivial gcd certificate
+      2386591561 = 47609 * 50129 with gcd side minus.
+    evidence:
+      artifact: problem_73_dependency_mask_minimality_gate/workstreams/P073-W01-supplied-mask-minimality-gate/supplied_mask_minimality_report.json
+      row_id: "32-0"
+      command: "python3 problem_73_dependency_mask_minimality_gate/workstreams/P073-W01-supplied-mask-minimality-gate/supplied_mask_minimality_replay.py --self-test"
+    boundaries:
+      - finite supplied P036/P014 fixture only
+      - no practical RSA breakage claim
+  - id: P073-W01-claim-003
+    status: checked
+    statement: >-
+      For the supplied P036/P018 32:0:uniform_residue_blake2b finite relation
+      fixture, the supplied mask [0, 14, 23, 32] is nonempty, has zero xor over
+      reconstructed parity vectors, has no earlier prefix dependency before
+      relation index 32, and has no proper nonempty submask with zero xor under
+      the W01 predicate.
+    evidence:
+      artifact: problem_73_dependency_mask_minimality_gate/workstreams/P073-W01-supplied-mask-minimality-gate/supplied_mask_minimality_report.json
+      row_id: "32:0:uniform_residue_blake2b"
+      command: "python3 problem_73_dependency_mask_minimality_gate/workstreams/P073-W01-supplied-mask-minimality-gate/supplied_mask_minimality_replay.py --self-test"
+    boundaries:
+      - finite supplied P036/P018 fixture only
+      - gcd branch remains trivial and no factor claim is promoted
+  - id: P073-W01-claim-004
+    status: checked
+    statement: >-
+      The explicit toy supplied mask [0, 1, 2, 3] over parity vectors
+      [1, 1, 2, 2] is valid but nonminimal under the W01 predicate because
+      proper submask [0, 1] is already zero-parity and an earlier prefix is
+      dependent.
+    evidence:
+      artifact: problem_73_dependency_mask_minimality_gate/workstreams/P073-W01-supplied-mask-minimality-gate/supplied_mask_minimality_report.json
+      row_id: "toy-valid-nonminimal"
+      command: "python3 problem_73_dependency_mask_minimality_gate/workstreams/P073-W01-supplied-mask-minimality-gate/supplied_mask_minimality_replay.py --self-test"
+    boundaries:
+      - explicit P073 toy fixture only
+  - id: P073-W01-claim-005
+    status: checked
+    statement: >-
+      Lean 4 checks the finite supplied-mask predicate/example names
+      valid_pair_mask, minimal_pair_example, valid_toy_nonminimal_mask, and
+      nonminimal_fixture_rejected with no placeholder tokens in the workstream.
+    evidence:
+      artifact: problem_73_dependency_mask_minimality_gate/workstreams/P073-W01-supplied-mask-minimality-gate/supplied_mask_minimality.lean
+      commands:
+        - "lean problem_73_dependency_mask_minimality_gate/workstreams/P073-W01-supplied-mask-minimality-gate/supplied_mask_minimality.lean"
+        - "rg -n \"s[o]rry|adm[i]t|ax[i]om|uns[a]fe\" problem_73_dependency_mask_minimality_gate/workstreams/P073-W01-supplied-mask-minimality-gate"
+    boundaries:
+      - finite supplied predicate/examples only
+  - id: P073-W02-claim-001
+    status: checked
+    statement: >-
+      The W02 appendix bridge records, and Lean 4 checks through
+      sideConditionPreservesMinusGcdEndpoint and
+      sideConditionPreservesPlusGcdEndpoint, that a supplied finite-mask side
+      condition can be carried beside a supplied aggregate square-congruence
+      certificate and nontrivial gcd bounds without changing the P011-shaped
+      nontrivial factor endpoint.
+    evidence:
+      artifacts:
+        - problem_73_dependency_mask_minimality_gate/workstreams/P073-W02-appendix-boundary-bridge/appendix_boundary_bridge.md
+        - problem_73_dependency_mask_minimality_gate/workstreams/P073-W02-appendix-boundary-bridge/minimality_boundary_bridge.lean
+      commands:
+        - "lean problem_73_dependency_mask_minimality_gate/workstreams/P073-W02-appendix-boundary-bridge/minimality_boundary_bridge.lean"
+        - "rg -n \"s[o]rry|adm[i]t|ax[i]om|uns[a]fe\" problem_73_dependency_mask_minimality_gate/workstreams/P073-W02-appendix-boundary-bridge"
+    boundaries:
+      - supplied finite-mask side condition only
+      - no relation-generation or dependency-discovery claim
+      - does not replace the supplied aggregate square-congruence certificate
+      - does not replace the gcd endpoint check

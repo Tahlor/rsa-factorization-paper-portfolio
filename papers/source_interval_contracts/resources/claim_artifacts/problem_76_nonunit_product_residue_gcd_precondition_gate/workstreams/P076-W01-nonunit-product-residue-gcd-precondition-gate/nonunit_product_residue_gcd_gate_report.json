@@ -1,0 +1,829 @@
+{
+  "aggregate": {
+    "classification_mismatch_count": 0,
+    "fixture_relation_counts": {
+      "equals_N": 4,
+      "equals_p": 8,
+      "equals_q": 4,
+      "other_nontrivial_divisor_of_N": 0
+    },
+    "nonunit_rows": 16,
+    "row_count": 26,
+    "unit_rows": 10
+  },
+  "artifact": "nonunit_product_residue_gcd_gate_report",
+  "claim_boundary": "Generated toy rows only: gcd(N,M)=1 rows are checked against the P022/P070 phi(M) unit-product ambiguity baseline; gcd(N,M)>1 rows are classified only as direct gcd/divisibility baselines.",
+  "generator": "nonunit_product_residue_gcd_gate.py",
+  "rows": [
+    {
+      "M": 9,
+      "N": 11413,
+      "N_mod_M": 1,
+      "baseline_label": "P022_P070_phi_M_unit_product_ambiguity",
+      "classification": "unit_product_ambiguity",
+      "gcd_N_M": 1,
+      "mismatch_flags": {
+        "classification_mismatch": false,
+        "gcd_not_one": false,
+        "swapped_true_pair_not_compatible": false,
+        "true_pair_not_compatible": false,
+        "unit_pair_count_not_phi": false
+      },
+      "ordered_unit_pair_count": 6,
+      "p": 101,
+      "phi_M": 6,
+      "q": 113,
+      "sample_id": "toy_101_113",
+      "true_factor_residues": {
+        "ordered_pair": [
+          2,
+          5
+        ],
+        "swapped_ordered_pair": [
+          5,
+          2
+        ]
+      },
+      "witness_pairs": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          4,
+          7
+        ]
+      ]
+    },
+    {
+      "M": 25,
+      "N": 11413,
+      "N_mod_M": 13,
+      "baseline_label": "P022_P070_phi_M_unit_product_ambiguity",
+      "classification": "unit_product_ambiguity",
+      "gcd_N_M": 1,
+      "mismatch_flags": {
+        "classification_mismatch": false,
+        "gcd_not_one": false,
+        "swapped_true_pair_not_compatible": false,
+        "true_pair_not_compatible": false,
+        "unit_pair_count_not_phi": false
+      },
+      "ordered_unit_pair_count": 20,
+      "p": 101,
+      "phi_M": 20,
+      "q": 113,
+      "sample_id": "toy_101_113",
+      "true_factor_residues": {
+        "ordered_pair": [
+          1,
+          13
+        ],
+        "swapped_ordered_pair": [
+          13,
+          1
+        ]
+      },
+      "witness_pairs": [
+        [
+          1,
+          13
+        ],
+        [
+          2,
+          19
+        ],
+        [
+          3,
+          21
+        ]
+      ]
+    },
+    {
+      "M": 35,
+      "N": 11413,
+      "N_mod_M": 3,
+      "baseline_label": "P022_P070_phi_M_unit_product_ambiguity",
+      "classification": "unit_product_ambiguity",
+      "gcd_N_M": 1,
+      "mismatch_flags": {
+        "classification_mismatch": false,
+        "gcd_not_one": false,
+        "swapped_true_pair_not_compatible": false,
+        "true_pair_not_compatible": false,
+        "unit_pair_count_not_phi": false
+      },
+      "ordered_unit_pair_count": 24,
+      "p": 101,
+      "phi_M": 24,
+      "q": 113,
+      "sample_id": "toy_101_113",
+      "true_factor_residues": {
+        "ordered_pair": [
+          31,
+          8
+        ],
+        "swapped_ordered_pair": [
+          8,
+          31
+        ]
+      },
+      "witness_pairs": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          19
+        ],
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "M": 101,
+      "N": 11413,
+      "N_mod_M": 0,
+      "baseline_label": "direct_gcd_divisibility_baseline",
+      "classification": "direct_gcd_baseline",
+      "fixture_gcd_metadata": "equals_p",
+      "gcd_N_M": 101,
+      "gcd_divides_M": true,
+      "gcd_divides_N": true,
+      "gcd_less_than_N": true,
+      "mismatch_flags": {
+        "classification_mismatch": false,
+        "gcd_does_not_divide_M": false,
+        "gcd_does_not_divide_N": false,
+        "gcd_not_greater_than_one": false
+      },
+      "p": 101,
+      "q": 113,
+      "sample_id": "toy_101_113",
+      "witness_pairs": []
+    },
+    {
+      "M": 113,
+      "N": 11413,
+      "N_mod_M": 0,
+      "baseline_label": "direct_gcd_divisibility_baseline",
+      "classification": "direct_gcd_baseline",
+      "fixture_gcd_metadata": "equals_q",
+      "gcd_N_M": 113,
+      "gcd_divides_M": true,
+      "gcd_divides_N": true,
+      "gcd_less_than_N": true,
+      "mismatch_flags": {
+        "classification_mismatch": false,
+        "gcd_does_not_divide_M": false,
+        "gcd_does_not_divide_N": false,
+        "gcd_not_greater_than_one": false
+      },
+      "p": 101,
+      "q": 113,
+      "sample_id": "toy_101_113",
+      "witness_pairs": []
+    },
+    {
+      "M": 303,
+      "N": 11413,
+      "N_mod_M": 202,
+      "baseline_label": "direct_gcd_divisibility_baseline",
+      "classification": "direct_gcd_baseline",
+      "fixture_gcd_metadata": "equals_p",
+      "gcd_N_M": 101,
+      "gcd_divides_M": true,
+      "gcd_divides_N": true,
+      "gcd_less_than_N": true,
+      "mismatch_flags": {
+        "classification_mismatch": false,
+        "gcd_does_not_divide_M": false,
+        "gcd_does_not_divide_N": false,
+        "gcd_not_greater_than_one": false
+      },
+      "p": 101,
+      "q": 113,
+      "sample_id": "toy_101_113",
+      "witness_pairs": []
+    },
+    {
+      "M": 11413,
+      "N": 11413,
+      "N_mod_M": 0,
+      "baseline_label": "direct_gcd_divisibility_baseline",
+      "classification": "direct_gcd_baseline",
+      "fixture_gcd_metadata": "equals_N",
+      "gcd_N_M": 11413,
+      "gcd_divides_M": true,
+      "gcd_divides_N": true,
+      "gcd_less_than_N": false,
+      "mismatch_flags": {
+        "classification_mismatch": false,
+        "gcd_does_not_divide_M": false,
+        "gcd_does_not_divide_N": false,
+        "gcd_not_greater_than_one": false
+      },
+      "p": 101,
+      "q": 113,
+      "sample_id": "toy_101_113",
+      "witness_pairs": []
+    },
+    {
+      "M": 9,
+      "N": 13081,
+      "N_mod_M": 4,
+      "baseline_label": "P022_P070_phi_M_unit_product_ambiguity",
+      "classification": "unit_product_ambiguity",
+      "gcd_N_M": 1,
+      "mismatch_flags": {
+        "classification_mismatch": false,
+        "gcd_not_one": false,
+        "swapped_true_pair_not_compatible": false,
+        "true_pair_not_compatible": false,
+        "unit_pair_count_not_phi": false
+      },
+      "ordered_unit_pair_count": 6,
+      "p": 103,
+      "phi_M": 6,
+      "q": 127,
+      "sample_id": "toy_103_127",
+      "true_factor_residues": {
+        "ordered_pair": [
+          4,
+          1
+        ],
+        "swapped_ordered_pair": [
+          1,
+          4
+        ]
+      },
+      "witness_pairs": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          4,
+          1
+        ]
+      ]
+    },
+    {
+      "M": 25,
+      "N": 13081,
+      "N_mod_M": 6,
+      "baseline_label": "P022_P070_phi_M_unit_product_ambiguity",
+      "classification": "unit_product_ambiguity",
+      "gcd_N_M": 1,
+      "mismatch_flags": {
+        "classification_mismatch": false,
+        "gcd_not_one": false,
+        "swapped_true_pair_not_compatible": false,
+        "true_pair_not_compatible": false,
+        "unit_pair_count_not_phi": false
+      },
+      "ordered_unit_pair_count": 20,
+      "p": 103,
+      "phi_M": 20,
+      "q": 127,
+      "sample_id": "toy_103_127",
+      "true_factor_residues": {
+        "ordered_pair": [
+          3,
+          2
+        ],
+        "swapped_ordered_pair": [
+          2,
+          3
+        ]
+      },
+      "witness_pairs": [
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          2
+        ]
+      ]
+    },
+    {
+      "M": 49,
+      "N": 13081,
+      "N_mod_M": 47,
+      "baseline_label": "P022_P070_phi_M_unit_product_ambiguity",
+      "classification": "unit_product_ambiguity",
+      "gcd_N_M": 1,
+      "mismatch_flags": {
+        "classification_mismatch": false,
+        "gcd_not_one": false,
+        "swapped_true_pair_not_compatible": false,
+        "true_pair_not_compatible": false,
+        "unit_pair_count_not_phi": false
+      },
+      "ordered_unit_pair_count": 42,
+      "p": 103,
+      "phi_M": 42,
+      "q": 127,
+      "sample_id": "toy_103_127",
+      "true_factor_residues": {
+        "ordered_pair": [
+          5,
+          29
+        ],
+        "swapped_ordered_pair": [
+          29,
+          5
+        ]
+      },
+      "witness_pairs": [
+        [
+          1,
+          47
+        ],
+        [
+          2,
+          48
+        ],
+        [
+          3,
+          32
+        ]
+      ]
+    },
+    {
+      "M": 103,
+      "N": 13081,
+      "N_mod_M": 0,
+      "baseline_label": "direct_gcd_divisibility_baseline",
+      "classification": "direct_gcd_baseline",
+      "fixture_gcd_metadata": "equals_p",
+      "gcd_N_M": 103,
+      "gcd_divides_M": true,
+      "gcd_divides_N": true,
+      "gcd_less_than_N": true,
+      "mismatch_flags": {
+        "classification_mismatch": false,
+        "gcd_does_not_divide_M": false,
+        "gcd_does_not_divide_N": false,
+        "gcd_not_greater_than_one": false
+      },
+      "p": 103,
+      "q": 127,
+      "sample_id": "toy_103_127",
+      "witness_pairs": []
+    },
+    {
+      "M": 127,
+      "N": 13081,
+      "N_mod_M": 0,
+      "baseline_label": "direct_gcd_divisibility_baseline",
+      "classification": "direct_gcd_baseline",
+      "fixture_gcd_metadata": "equals_q",
+      "gcd_N_M": 127,
+      "gcd_divides_M": true,
+      "gcd_divides_N": true,
+      "gcd_less_than_N": true,
+      "mismatch_flags": {
+        "classification_mismatch": false,
+        "gcd_does_not_divide_M": false,
+        "gcd_does_not_divide_N": false,
+        "gcd_not_greater_than_one": false
+      },
+      "p": 103,
+      "q": 127,
+      "sample_id": "toy_103_127",
+      "witness_pairs": []
+    },
+    {
+      "M": 515,
+      "N": 13081,
+      "N_mod_M": 206,
+      "baseline_label": "direct_gcd_divisibility_baseline",
+      "classification": "direct_gcd_baseline",
+      "fixture_gcd_metadata": "equals_p",
+      "gcd_N_M": 103,
+      "gcd_divides_M": true,
+      "gcd_divides_N": true,
+      "gcd_less_than_N": true,
+      "mismatch_flags": {
+        "classification_mismatch": false,
+        "gcd_does_not_divide_M": false,
+        "gcd_does_not_divide_N": false,
+        "gcd_not_greater_than_one": false
+      },
+      "p": 103,
+      "q": 127,
+      "sample_id": "toy_103_127",
+      "witness_pairs": []
+    },
+    {
+      "M": 13081,
+      "N": 13081,
+      "N_mod_M": 0,
+      "baseline_label": "direct_gcd_divisibility_baseline",
+      "classification": "direct_gcd_baseline",
+      "fixture_gcd_metadata": "equals_N",
+      "gcd_N_M": 13081,
+      "gcd_divides_M": true,
+      "gcd_divides_N": true,
+      "gcd_less_than_N": false,
+      "mismatch_flags": {
+        "classification_mismatch": false,
+        "gcd_does_not_divide_M": false,
+        "gcd_does_not_divide_N": false,
+        "gcd_not_greater_than_one": false
+      },
+      "p": 103,
+      "q": 127,
+      "sample_id": "toy_103_127",
+      "witness_pairs": []
+    },
+    {
+      "M": 15,
+      "N": 14279,
+      "N_mod_M": 14,
+      "baseline_label": "P022_P070_phi_M_unit_product_ambiguity",
+      "classification": "unit_product_ambiguity",
+      "gcd_N_M": 1,
+      "mismatch_flags": {
+        "classification_mismatch": false,
+        "gcd_not_one": false,
+        "swapped_true_pair_not_compatible": false,
+        "true_pair_not_compatible": false,
+        "unit_pair_count_not_phi": false
+      },
+      "ordered_unit_pair_count": 8,
+      "p": 109,
+      "phi_M": 8,
+      "q": 131,
+      "sample_id": "toy_109_131",
+      "true_factor_residues": {
+        "ordered_pair": [
+          4,
+          11
+        ],
+        "swapped_ordered_pair": [
+          11,
+          4
+        ]
+      },
+      "witness_pairs": [
+        [
+          1,
+          14
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          4,
+          11
+        ]
+      ]
+    },
+    {
+      "M": 77,
+      "N": 14279,
+      "N_mod_M": 34,
+      "baseline_label": "P022_P070_phi_M_unit_product_ambiguity",
+      "classification": "unit_product_ambiguity",
+      "gcd_N_M": 1,
+      "mismatch_flags": {
+        "classification_mismatch": false,
+        "gcd_not_one": false,
+        "swapped_true_pair_not_compatible": false,
+        "true_pair_not_compatible": false,
+        "unit_pair_count_not_phi": false
+      },
+      "ordered_unit_pair_count": 60,
+      "p": 109,
+      "phi_M": 60,
+      "q": 131,
+      "sample_id": "toy_109_131",
+      "true_factor_residues": {
+        "ordered_pair": [
+          32,
+          54
+        ],
+        "swapped_ordered_pair": [
+          54,
+          32
+        ]
+      },
+      "witness_pairs": [
+        [
+          1,
+          34
+        ],
+        [
+          2,
+          17
+        ],
+        [
+          3,
+          37
+        ]
+      ]
+    },
+    {
+      "M": 109,
+      "N": 14279,
+      "N_mod_M": 0,
+      "baseline_label": "direct_gcd_divisibility_baseline",
+      "classification": "direct_gcd_baseline",
+      "fixture_gcd_metadata": "equals_p",
+      "gcd_N_M": 109,
+      "gcd_divides_M": true,
+      "gcd_divides_N": true,
+      "gcd_less_than_N": true,
+      "mismatch_flags": {
+        "classification_mismatch": false,
+        "gcd_does_not_divide_M": false,
+        "gcd_does_not_divide_N": false,
+        "gcd_not_greater_than_one": false
+      },
+      "p": 109,
+      "q": 131,
+      "sample_id": "toy_109_131",
+      "witness_pairs": []
+    },
+    {
+      "M": 131,
+      "N": 14279,
+      "N_mod_M": 0,
+      "baseline_label": "direct_gcd_divisibility_baseline",
+      "classification": "direct_gcd_baseline",
+      "fixture_gcd_metadata": "equals_q",
+      "gcd_N_M": 131,
+      "gcd_divides_M": true,
+      "gcd_divides_N": true,
+      "gcd_less_than_N": true,
+      "mismatch_flags": {
+        "classification_mismatch": false,
+        "gcd_does_not_divide_M": false,
+        "gcd_does_not_divide_N": false,
+        "gcd_not_greater_than_one": false
+      },
+      "p": 109,
+      "q": 131,
+      "sample_id": "toy_109_131",
+      "witness_pairs": []
+    },
+    {
+      "M": 763,
+      "N": 14279,
+      "N_mod_M": 545,
+      "baseline_label": "direct_gcd_divisibility_baseline",
+      "classification": "direct_gcd_baseline",
+      "fixture_gcd_metadata": "equals_p",
+      "gcd_N_M": 109,
+      "gcd_divides_M": true,
+      "gcd_divides_N": true,
+      "gcd_less_than_N": true,
+      "mismatch_flags": {
+        "classification_mismatch": false,
+        "gcd_does_not_divide_M": false,
+        "gcd_does_not_divide_N": false,
+        "gcd_not_greater_than_one": false
+      },
+      "p": 109,
+      "q": 131,
+      "sample_id": "toy_109_131",
+      "witness_pairs": []
+    },
+    {
+      "M": 14279,
+      "N": 14279,
+      "N_mod_M": 0,
+      "baseline_label": "direct_gcd_divisibility_baseline",
+      "classification": "direct_gcd_baseline",
+      "fixture_gcd_metadata": "equals_N",
+      "gcd_N_M": 14279,
+      "gcd_divides_M": true,
+      "gcd_divides_N": true,
+      "gcd_less_than_N": false,
+      "mismatch_flags": {
+        "classification_mismatch": false,
+        "gcd_does_not_divide_M": false,
+        "gcd_does_not_divide_N": false,
+        "gcd_not_greater_than_one": false
+      },
+      "p": 109,
+      "q": 131,
+      "sample_id": "toy_109_131",
+      "witness_pairs": []
+    },
+    {
+      "M": 21,
+      "N": 20413,
+      "N_mod_M": 1,
+      "baseline_label": "P022_P070_phi_M_unit_product_ambiguity",
+      "classification": "unit_product_ambiguity",
+      "gcd_N_M": 1,
+      "mismatch_flags": {
+        "classification_mismatch": false,
+        "gcd_not_one": false,
+        "swapped_true_pair_not_compatible": false,
+        "true_pair_not_compatible": false,
+        "unit_pair_count_not_phi": false
+      },
+      "ordered_unit_pair_count": 12,
+      "p": 137,
+      "phi_M": 12,
+      "q": 149,
+      "sample_id": "toy_137_149",
+      "true_factor_residues": {
+        "ordered_pair": [
+          11,
+          2
+        ],
+        "swapped_ordered_pair": [
+          2,
+          11
+        ]
+      },
+      "witness_pairs": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          4,
+          16
+        ]
+      ]
+    },
+    {
+      "M": 55,
+      "N": 20413,
+      "N_mod_M": 8,
+      "baseline_label": "P022_P070_phi_M_unit_product_ambiguity",
+      "classification": "unit_product_ambiguity",
+      "gcd_N_M": 1,
+      "mismatch_flags": {
+        "classification_mismatch": false,
+        "gcd_not_one": false,
+        "swapped_true_pair_not_compatible": false,
+        "true_pair_not_compatible": false,
+        "unit_pair_count_not_phi": false
+      },
+      "ordered_unit_pair_count": 40,
+      "p": 137,
+      "phi_M": 40,
+      "q": 149,
+      "sample_id": "toy_137_149",
+      "true_factor_residues": {
+        "ordered_pair": [
+          27,
+          39
+        ],
+        "swapped_ordered_pair": [
+          39,
+          27
+        ]
+      },
+      "witness_pairs": [
+        [
+          1,
+          8
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          21
+        ]
+      ]
+    },
+    {
+      "M": 137,
+      "N": 20413,
+      "N_mod_M": 0,
+      "baseline_label": "direct_gcd_divisibility_baseline",
+      "classification": "direct_gcd_baseline",
+      "fixture_gcd_metadata": "equals_p",
+      "gcd_N_M": 137,
+      "gcd_divides_M": true,
+      "gcd_divides_N": true,
+      "gcd_less_than_N": true,
+      "mismatch_flags": {
+        "classification_mismatch": false,
+        "gcd_does_not_divide_M": false,
+        "gcd_does_not_divide_N": false,
+        "gcd_not_greater_than_one": false
+      },
+      "p": 137,
+      "q": 149,
+      "sample_id": "toy_137_149",
+      "witness_pairs": []
+    },
+    {
+      "M": 149,
+      "N": 20413,
+      "N_mod_M": 0,
+      "baseline_label": "direct_gcd_divisibility_baseline",
+      "classification": "direct_gcd_baseline",
+      "fixture_gcd_metadata": "equals_q",
+      "gcd_N_M": 149,
+      "gcd_divides_M": true,
+      "gcd_divides_N": true,
+      "gcd_less_than_N": true,
+      "mismatch_flags": {
+        "classification_mismatch": false,
+        "gcd_does_not_divide_M": false,
+        "gcd_does_not_divide_N": false,
+        "gcd_not_greater_than_one": false
+      },
+      "p": 137,
+      "q": 149,
+      "sample_id": "toy_137_149",
+      "witness_pairs": []
+    },
+    {
+      "M": 411,
+      "N": 20413,
+      "N_mod_M": 274,
+      "baseline_label": "direct_gcd_divisibility_baseline",
+      "classification": "direct_gcd_baseline",
+      "fixture_gcd_metadata": "equals_p",
+      "gcd_N_M": 137,
+      "gcd_divides_M": true,
+      "gcd_divides_N": true,
+      "gcd_less_than_N": true,
+      "mismatch_flags": {
+        "classification_mismatch": false,
+        "gcd_does_not_divide_M": false,
+        "gcd_does_not_divide_N": false,
+        "gcd_not_greater_than_one": false
+      },
+      "p": 137,
+      "q": 149,
+      "sample_id": "toy_137_149",
+      "witness_pairs": []
+    },
+    {
+      "M": 20413,
+      "N": 20413,
+      "N_mod_M": 0,
+      "baseline_label": "direct_gcd_divisibility_baseline",
+      "classification": "direct_gcd_baseline",
+      "fixture_gcd_metadata": "equals_N",
+      "gcd_N_M": 20413,
+      "gcd_divides_M": true,
+      "gcd_divides_N": true,
+      "gcd_less_than_N": false,
+      "mismatch_flags": {
+        "classification_mismatch": false,
+        "gcd_does_not_divide_M": false,
+        "gcd_does_not_divide_N": false,
+        "gcd_not_greater_than_one": false
+      },
+      "p": 137,
+      "q": 149,
+      "sample_id": "toy_137_149",
+      "witness_pairs": []
+    }
+  ],
+  "self_tests": {
+    "classification_exclusivity_failures": [],
+    "pass": true,
+    "rows_with_mismatches": [],
+    "schema_failures": [],
+    "tests": {
+      "classification_exclusivity": true,
+      "nonunit_gcd_divisibility": true,
+      "nonunit_rows_at_least_8": true,
+      "row_count_at_least_20": true,
+      "schema_complete": true,
+      "unit_pair_count_equals_phi_M": true,
+      "unit_rows_at_least_8": true,
+      "unit_true_pair_compatible": true,
+      "zero_classification_mismatches": true
+    }
+  },
+  "workstream_id": "P076-W01-nonunit-product-residue-gcd-precondition-gate"
+}

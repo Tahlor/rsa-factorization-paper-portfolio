@@ -1,0 +1,65 @@
+problem:
+  id: problem_78
+  title: "Close-Prime Square-Method First-Success Lean Gate"
+  slug: close_prime_square_method_first_success_lean_gate
+  created_at: 2026-05-22T10:59:19Z
+  source_candidate: "candidate_close_prime_square_method_first_success_lean_gate_20260522T093912Z"
+  contribution_route: "unpublished_formalization"
+  source_type: "self_originated"
+  summary: |-
+    Formalize the first-success equivalence behind the close-prime square-method gate.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "lean_proof"
+  success_metric: |-
+    Lean checks one first-success theorem or records a precise missing lemma, and CPU replay reports zero mismatch on all P055 report rows.
+  baseline: |-
+    P055 finite close-prime square-method report, P025 balanced-gap Fermat lower-bound Lean file, and P013 Fermat first-success minimal-pair certificate.
+  selection_score: "8"
+  selection_rationale: |-
+    Novelty: converts a finite recurrence equivalence into a checked first-success statement. Importance: close-prime methods are often framed as distinct from Fermat scanning. Tractability: the theorem is midpoint/offset arithmetic and replay uses compact P055 rows.
+  first_artifact: |-
+    State a Lean theorem that D_k=(ceil_sqrt N+k)^2-N first becomes a square at the Fermat offset under the supplied close-prime fixture hypotheses, then replay P055 rows.
+  claim_boundary: |-
+    Claims are limited to explicitly close-prime toy families and the equivalence of the named square-method recurrence to Fermat first-success accounting. No average-case RSA claim, public close-prime detector, GNFS relevance, or practical RSA break is claimed.
+  stop_condition: |-
+    Stop if the Lean target is only a restatement of P013/P025 with no P055 recurrence bridge, or if replay mismatches any P055 certificate field.
+  paper_potential: |-
+    Publishable as a narrow RSA semiprime factorization-barrier note if the first artifact turns the sourced ambiguity or certificate boundary into reproducible CPU evidence or a Lean-checkable statement.
+  next_thread_to_tug: |-
+    State a Lean theorem that D_k=(ceil_sqrt N+k)^2-N first becomes a square at the Fermat offset under the supplied close-prime fixture hypotheses, then replay P055 rows.
+  right_problem_rationale: |-
+    Fits the frontier as a precise Fermat/barrier formalization with a CPU replay fallback.
+  deprecation_check: |-
+    Stop if the Lean target is only a restatement of P013/P025 with no P055 recurrence bridge, or if replay mismatches any P055 certificate field.
+  source_motivation: |-
+    P055 showed the close-prime square-method recurrence is Fermat-equivalent on finite rows. A small Lean first-success gate would preserve the exact theorem boundary for future close-prime square-method proposals.
+  data_and_compute_plan: |-
+    Lean arithmetic skeleton plus CPU replay over P055 JSON; no broader close-prime benchmarking, remote compute, GPU work, paid APIs, private credentials, or GNFS tuning.
+  source_paths_or_urls:
+    - problem_55_close_prime_square_method_fermat_gate/STATUS.md
+    - problem_55_close_prime_square_method_fermat_gate/workstreams/P055-W01-close-prime-square-method-fermat-gate/close_prime_square_gate_report.json
+    - problem_25_balanced_gap_fermat_offset_lower_bound/workstreams/P025-W01-balanced-gap-offset-lower-bound/balanced_gap_offset_lower_bound.lean
+    - problem_13_fermat_first_success_minimal_pair_certificate/STATUS.md
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: "2026-05-22T11:13:42Z"
+  closed_by: "problem_78_manager"
+  close_reason: "success metric met; close-prime recurrence first-success Lean/replay gate complete"
+  close_decision_basis: |-
+    P078-W01 produced the requested P078-local recurrence bridge and finite
+    replay. The standalone Std-only Lean file checks
+    p078_recurrence_first_success_from_fermat_first_success and
+    p078_recurrence_first_success_from_p013_shape with no forbidden
+    proof-placeholder or unsafe-token matches. The exact CPU replay covers all
+    five P055 deterministic close-prime toy-family rows and recomputes
+    ceil_sqrt_N, Fermat offset, first recurrence-square offset,
+    recurrence_candidates, certificate_ok, recurrence_decision, and
+    strict_reduction_over_fermat with zero mismatches against P055. The result
+    is a bounded formalization/finite-replay gate, not a new close-prime
+    factoring method. No narrow successor remains without restating the same
+    recurrence bridge or widening into unsupported practical RSA breakage,
+    average-case claims, close-prime detection, Coppersmith/lattice/GNFS work,
+    GPU, remote compute, paid APIs, or private credentials.

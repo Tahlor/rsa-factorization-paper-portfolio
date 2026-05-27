@@ -1,0 +1,42 @@
+{
+  "bit_size_counts": {
+    "32": 72,
+    "48": 72,
+    "64": 72,
+    "80": 90,
+    "96": 90
+  },
+  "checked_fields": [
+    "intervals",
+    "total_interval_width",
+    "contains_expected_factor"
+  ],
+  "claim_boundary": "Replay covers only explicit quotient_floor_2U_times_q_over_p side information from the P019 generated catalogue; it is not an ordinary-RSA leakage or factoring speed-up claim.",
+  "first_mismatch": null,
+  "formula": {
+    "A": "(1 << precision_bits) * N",
+    "factor_range": "[2^(prime_bit_length-1), isqrt(N)]",
+    "positive_z_min": "isqrt(A // (z_max + 1)) + 1 <= p <= isqrt(A // z_min)",
+    "zero_z_min": "isqrt(A // (z_max + 1)) + 1 <= p <= declared_factor_hi"
+  },
+  "leak_model": "quotient_floor_2U_times_q_over_p",
+  "mismatch_count": 0,
+  "precision_bits_counts": {
+    "16": 90,
+    "24": 90,
+    "32": 90,
+    "40": 18,
+    "48": 18,
+    "8": 90
+  },
+  "problem_id": "problem_29",
+  "row_count": 396,
+  "row_type_counts": {
+    "exact_leak": 66,
+    "high_bits_truncated_leak": 330
+  },
+  "source_catalogue": "/home/ubuntu/Projects/prime_factorization/rsa_factorization/problem_19_reciprocal_quotient_leakage_barrier/workstreams/P019-W01-reciprocal-quotient-leakage-catalogue/reciprocal_quotient_catalogue.json",
+  "source_catalogue_sha256": "68e0cc063d1cc5c01b73735b941f74e3416d55c72caf28f9a47b7551795043f1",
+  "work_order_id": "P029-W02-quotient-square-interval-exactness",
+  "zero_lower_rows": 66
+}

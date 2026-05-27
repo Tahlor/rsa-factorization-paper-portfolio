@@ -1,0 +1,97 @@
+problem:
+  id: problem_345
+  title: "Square-Gap Digest Mismatch Manifest Policy Bridge"
+  slug: square_gap_digest_mismatch_manifest_policy_bridge
+  created_at: 2026-05-24T00:59:58Z
+  source_candidate: "candidate_square_gap_digest_mismatch_manifest_policy_bridge_20260524T002551Z"
+  contribution_route: "barrier_result"
+  source_type: "self_originated"
+  summary: |-
+    Replay square-gap/Fermat digest mismatch evidence into a reusable fail-closed manifest policy bridge.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "empirical_demo"
+  success_metric: |-
+    Represent all 126 P324 rows, preserve 28 retained endpoint rows, 11 fail-closed rows, 87 denied non-endpoint rows, attach P310/P294/P269/P259 provenance where explicit, and report zero stale-digest endpoint-permission promotions.
+  baseline: |-
+    P324 fail-closed digest Lean boundary, P310 provenance certificate, P294 mismatch matrix, P269 independent verifier, and P259 policy guard Lean surface.
+  selection_score: "8"
+  selection_rationale: |-
+    High-value barrier candidate because it separates stale-evidence denial from factorization failure. Non-specialist triage: a digest mismatch is a publication-safety gate, not evidence for or against a factorization route.
+  first_artifact: |-
+    A deterministic replay table that joins P324's fail-closed digest mismatch classification to P310/P294/P269/P259 source rows and records the exact policy that prevents stale digest evidence from implying endpoint permission.
+  claim_boundary: |-
+    Finite square-gap/Fermat policy-guard, manifest digest, endpoint-permission, and mismatch rows only. No factor recovery, new square-gap discovery, Coppersmith/lattice/GNFS work, remote/GPU compute, paid/private resources, bounties, leaderboards, or practical RSA-break claim is in scope.
+  stop_condition: |-
+    Stop if any predecessor digest cannot be read, if P324 row counts drift from 126 total rows, if mismatch status cannot be attached without inference, or if progress requires new square-gap/Fermat search.
+  paper_potential: |-
+    Appendix potential: square-gap digest mismatch manifest policy bridge. It would explain to a non-specialist that a changed predecessor artifact is quarantined as a reproducibility failure, so square-gap/Fermat rows are not promoted unless their manifest evidence matches exactly.
+  next_thread_to_tug: |-
+    Use P324's 126 companion rows as the spine, attach P310/P294/P269/P259 source status, and isolate the mismatch row family under a named fail-closed policy.
+  right_problem_rationale: |-
+    Fits semiprime square-gap barrier work and starts from finite local reports plus an existing Lean boundary.
+  deprecation_check: |-
+    Deprecate if P324 is reopened with this manifest-policy bridge or if P310/P294/P269 digest fields are already unified before promotion.
+  source_motivation: |-
+    P324 records a fail-closed manifest digest mismatch while preserving endpoint-denial counts. A cross-artifact replay would make that policy auditable outside P324's single workstream.
+  data_and_compute_plan: |-
+    CPU-local manifest/report replay and optional Std-only Lean policy skeleton; no square-gap search or factor search.
+  source_paths_or_urls:
+    - problem_324_square_gap_fermat_fail_closed_digest_lean_boundary/workstreams/P324-W01-fail-closed-digest-lean-boundary/p324_w01_fail_closed_digest_boundary_report.json
+    - problem_324_square_gap_fermat_fail_closed_digest_lean_boundary/workstreams/P324-W01-fail-closed-digest-lean-boundary/p324_w01_fail_closed_digest_boundary.lean
+    - problem_310_square_gap_fermat_digest_mismatch_boundary_certificate/workstreams/P310-W01-provenance-boundary-certificate/p310_w01_provenance_boundary_certificate.json
+    - problem_294_square_gap_fermat_policy_guard_mismatch_matrix/workstreams/P294-W01-mismatch-aware-count-matrix/p294_w01_mismatch_aware_report.json
+    - problem_269_square_gap_fermat_policy_guard_independent_verifier/workstreams/P269-W01-p259-policy-guard-independent-verifier/p269_w01_independent_verification_report.json
+    - problem_259_square_gap_fermat_policy_mutation_lean_guard/workstreams/P259-W01-square-gap-fermat-policy-mutation-lean-guard/p259_w01_policy_guard_report.json
+  publication_triage:
+    schema_version: publication_triage_v1
+    source: manager_closure_20260524T011341Z
+    abstract: |-
+      Problem 345 is closed as a completed bounded replay of square-gap/Fermat digest-mismatch policy evidence. P345-W01 uses P324's 126-row companion table as the row spine, joins all rows to P294 by explicit row identity, verifies P310/P294/P269/P259 predecessor fields directly, preserves 28 retained endpoint rows, 11 fail-closed rows, and 87 denied non-endpoint rows, and records zero forbidden endpoint-evidence promotions. The result shows that the P259 report digest mismatch is stale provenance quarantined by manifest policy, not endpoint factor evidence or a practical RSA break.
+    what_happened: |-
+      The worker produced `p345_w01_manifest_policy_bridge.py`, `p345_w01_manifest_policy_bridge_report.json`, `p345_w01_manifest_policy_bridge_rows.csv`, `RESULT.md`, and an updated P345 manifest. Manager review reran the self-test and JSON parse checks, confirmed the 126-row coverage, 28 retained endpoint rows, 11 fail-closed rows, 87 non-endpoint denied rows, zero forbidden endpoint-evidence promotions, and exact stale P259 digest gate. No P345 Lean file was emitted; P324 predecessor Lean status was verified as checked by the worker artifact.
+    why_it_matters: |-
+      A non-specialist publication can use this as a reproducibility-safety example: a changed predecessor artifact is quarantined as a manifest failure, so square-gap/Fermat rows are not promoted unless their digest evidence matches exactly. W01 turns that policy into a rerunnable report/table rather than leaving it as an aggregate predecessor summary.
+    stopped_because: "The finite replay success metric is met. Further P345 work would only package the same stale-digest denial as an optional proof surface; that successor is already suitable for the researcher backlog rather than keeping this active slot open."
+    stop_category: goal_achieved
+    stop_label: "manifest-policy bridge complete"
+    recommendation: appendix_or_footnote
+    recommendation_label: "Use as square-gap digest-mismatch manifest-policy appendix/footnote evidence"
+    meta_review_score_100: 62
+    novelty_usefulness_score_100: 80
+    progress_score_100: 100
+    confidence_score_100: 86
+    evidence_kind: empirical_evaluation
+    evidence_label: "Deterministic CPU-local replay bridge with manifest validation"
+    started_at: "2026-05-24T00:59:58Z"
+    stopped_at: "2026-05-24T01:13:41Z"
+    last_reviewed_at: "2026-05-24T01:13:41Z"
+    evidence_paths:
+      - problem_345_square_gap_digest_mismatch_manifest_policy_bridge/manager_reviews/20260524T010107Z_initial_manager_review.md
+      - problem_345_square_gap_digest_mismatch_manifest_policy_bridge/manager_reviews/20260524T011341Z_manager_closure.md
+      - problem_345_square_gap_digest_mismatch_manifest_policy_bridge/work_orders/P345-W01-manifest-policy-bridge.yaml
+      - problem_345_square_gap_digest_mismatch_manifest_policy_bridge/workstreams/P345-W01-manifest-policy-bridge/p345_w01_manifest_policy_bridge.py
+      - problem_345_square_gap_digest_mismatch_manifest_policy_bridge/workstreams/P345-W01-manifest-policy-bridge/p345_w01_manifest_policy_bridge_report.json
+      - problem_345_square_gap_digest_mismatch_manifest_policy_bridge/workstreams/P345-W01-manifest-policy-bridge/p345_w01_manifest_policy_bridge_rows.csv
+      - problem_345_square_gap_digest_mismatch_manifest_policy_bridge/workstreams/P345-W01-manifest-policy-bridge/RESULT.md
+      - problem_345_square_gap_digest_mismatch_manifest_policy_bridge/artifacts/manifest.json
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: "2026-05-24T01:13:41Z"
+  closed_by: "problem_345_manager"
+  close_reason: "success metric met; square-gap digest-mismatch manifest-policy bridge complete"
+  close_decision_basis: |-
+    P345-W01 satisfies the finite replay success metric: it uses P324's
+    126-row companion table as the spine, joins every row to P294 by explicit
+    row identity, verifies the cited P310/P294/P269/P259 predecessor fields
+    directly, preserves 28 retained endpoint rows, 11 fail-closed rows, and 87
+    denied non-endpoint rows, records zero forbidden endpoint-evidence
+    promotions, preserves the exact P259 expected/current SHA256 mismatch as
+    `fail_closed_manifest_digest_mismatch`, and records the P345 policy
+    decision `deny_stale_manifest_digest`. Manager verification reran the
+    self-test and JSON parse checks. No follow-up solver work is opened because
+    the only remaining refinement is optional proof packaging, already
+    represented in the researcher backlog, not new RSA-factorization evidence
+    for this active route.

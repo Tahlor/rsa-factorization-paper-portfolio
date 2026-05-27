@@ -1,0 +1,102 @@
+{
+  "artifacts": [
+    {
+      "commands": [
+        "python3 problem_184_dependency_certificate_endpoint_payload_kernel/workstreams/P184-W01-endpoint-payload-kernel/p184_endpoint_payload_kernel.py",
+        "python3 problem_184_dependency_certificate_endpoint_payload_kernel/workstreams/P184-W01-endpoint-payload-kernel/p184_endpoint_payload_kernel.py --self-test",
+        "python3 problem_184_dependency_certificate_endpoint_payload_kernel/workstreams/P184-W01-endpoint-payload-kernel/p184_endpoint_payload_kernel.py --self-test --update-manifest"
+      ],
+      "constructor_counts": {
+        "dependency_contract_satisfied": 1,
+        "endpoint_payload_missing": 23,
+        "endpoint_payload_present": 5,
+        "endpoint_permission": 69,
+        "finite_dependency": 101,
+        "public_discovery_denied": 127,
+        "relation_join_without_strict_replay": 7,
+        "supplied_mask_minimal": 12
+      },
+      "denied_label_guard_counters": {
+        "denied_constructor_rows_labelled_allowed": 0,
+        "inherited_drift_allowed": 0,
+        "missing_source_row_ids": 0,
+        "public_discovery_only_allowed": 0,
+        "relation_join_without_strict_replay_allowed": 0,
+        "under_specified_allowed": 0,
+        "unsupported_promotions": 0
+      },
+      "inherited_drift_total": 0,
+      "inputs": {
+        "p061_lean": "fb0c170143ef60106c73371b9f21d3643676d2e7a9c17422402b36503fdb8f9f",
+        "p073_lean": "a9f2c5598f2b7ab3f5104c378688bb7591c29cd05da8e19a11caa032f6869ddf",
+        "p073_report": "5e5cbbeb0d1a74e27b84a17250d6c56104be797a04f1edc603ff8af4d285cd61",
+        "p098_lean": "e2b1782b8595ea95c8a0f6cb7b558814488ac5cce0488a667c2c942be6602fae",
+        "p098_report": "d8925eaa284f895dbaa2e38f886a37dfd86cc11bad8e3d6b9b97b88128e481cb",
+        "p110_report": "02f63f2d47de310c7a9577084f09e020fd6c424b320729a22b2fdef2fb9417c0",
+        "p122_report": "d088a626daf42743e43ed5c9ef4a7df8b28d3d0013254646e9e31d192c7e94ed",
+        "p144_lean": "4316056d7da44ea7cf93675f990c05e02db897116c0d50326a8d2ac2025b3302",
+        "p144_report": "b9a303f88836b4361822f320351f98aa0690feb1a2fe082ab049f8474baeefc3",
+        "p165_lean": "4d7364bdb49cbe2479af5831aa84296c0c59c1bdbf8101d9c0ad16ff14302f9f",
+        "p165_report": "62ec4b7d2cfe5bec0d657521769b774eeb9ee315aee84d89b3c938a5ba348207",
+        "p166_lean": "b7ec344af470622a380305681b8e2bdfea240ec7c85d2c838bee47d62de5feb8",
+        "p166_report": "7af457e9badb44d36b2d97fa48d06440b77f33b7366f50f208a8513a32f9e603"
+      },
+      "lean": {
+        "checker_command": "lean problem_184_dependency_certificate_endpoint_payload_kernel/workstreams/P184-W01-endpoint-payload-kernel/endpoint_payload_kernel_bridge.lean",
+        "path": "problem_184_dependency_certificate_endpoint_payload_kernel/workstreams/P184-W01-endpoint-payload-kernel/endpoint_payload_kernel_bridge.lean",
+        "theorem_names": [
+          "suppliedMaskOnlyDenied",
+          "publicDiscoveryOnlyDenied",
+          "unsupportedEndpointDenied",
+          "endpointPayloadMissingDenied",
+          "relationJoinWithoutStrictReplayDenied",
+          "driftOrUnknownDenied",
+          "allowedEndpointPayloadKernelHasEvidence"
+        ]
+      },
+      "outputs": {
+        "problem_184_dependency_certificate_endpoint_payload_kernel/workstreams/P184-W01-endpoint-payload-kernel/RESULT.md": "559601dde5ca1d65cb399b1b79b78b8071d52024297dfe99735382a185b1b3d5",
+        "problem_184_dependency_certificate_endpoint_payload_kernel/workstreams/P184-W01-endpoint-payload-kernel/endpoint_payload_kernel_bridge.lean": "058eb8fd7ff370fab18ad481d93444d10df8a5a9c2c22a62f148f0d268748bc4",
+        "problem_184_dependency_certificate_endpoint_payload_kernel/workstreams/P184-W01-endpoint-payload-kernel/p184_endpoint_payload_kernel.py": "1e62f19d65cd82e2741e74b3d97dfde4f777c76a8ff4806ba6cd260421dae02e",
+        "problem_184_dependency_certificate_endpoint_payload_kernel/workstreams/P184-W01-endpoint-payload-kernel/p184_endpoint_payload_kernel_report.json": "5dc39fbabacb1a98bcbd1e25765b731bc87cf20637010d4e92ca737bea2741fb",
+        "problem_184_dependency_certificate_endpoint_payload_kernel/workstreams/P184-W01-endpoint-payload-kernel/p184_endpoint_payload_kernel_summary.csv": "b071cc49aaecccaeb0f603fb9e3c949f2a4906e15ee443956c624681b9998ec6"
+      },
+      "parameters": {
+        "closed_constructor_vocabulary": [
+          "finite_dependency",
+          "supplied_mask_minimal",
+          "endpoint_payload_present",
+          "relation_payload_join",
+          "dependency_contract_satisfied",
+          "endpoint_permission",
+          "public_discovery_denied",
+          "unsupported_dependency_endpoint",
+          "endpoint_payload_missing",
+          "relation_join_without_strict_replay",
+          "source_drift_or_unknown"
+        ],
+        "permission_rule": "fail_closed_endpoint_payload_kernel_v1"
+      },
+      "permission_counts": {
+        "allow_endpoint_payload_kernel": 3,
+        "deny_endpoint_payload_kernel": 342
+      },
+      "source_coverage": {
+        "invented_provenance_rows": 0,
+        "missing_source_row_ids": 0,
+        "p073_rows": 3,
+        "p098_rows": 6,
+        "p110_rows": 7,
+        "p122_rows": 67,
+        "p144_rows": 67,
+        "p165_rows": 128,
+        "p166_rows": 67,
+        "p184_rows": 345
+      },
+      "updated_at_utc": "2026-05-23T03:28:08Z",
+      "work_order_id": "P184-W01-endpoint-payload-kernel"
+    }
+  ],
+  "created_at": "2026-05-23T03:15:55Z",
+  "problem": "problem_184"
+}

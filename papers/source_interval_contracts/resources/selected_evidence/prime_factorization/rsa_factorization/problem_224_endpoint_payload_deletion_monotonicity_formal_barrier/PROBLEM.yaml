@@ -1,0 +1,75 @@
+problem:
+  id: problem_224
+  title: "Endpoint Payload Deletion Monotonicity Formal Barrier"
+  slug: endpoint_payload_deletion_monotonicity_formal_barrier
+  created_at: 2026-05-23T06:01:17Z
+  source_candidate: "candidate_endpoint_payload_deletion_monotonicity_formal_barrier_20260523T055534Z"
+  contribution_route: "barrier_result"
+  source_type: "self_originated"
+  summary: |-
+    Formalize a cross-family rule that deleting endpoint payload evidence cannot preserve a supported factorization claim.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "lean_proof"
+  success_metric: |-
+    Replay P198/P204/P205/P214/P216/P217/P219 with zero inherited drift and build a Lean theorem skeleton in which every payload_deleted row is denied unless a retained direct_divisibility, exact_square_endpoint, certificate_retained, or equivalent endpoint constructor remains.
+  baseline: |-
+    P198 public-discovery payload bridge, P204 multiplier source union, P205 modular-sqrt endpoint union, P214 CFRAC endpoint boundary, P216 certificate mutation suite, P217 approximate-phi mutation suite, and P219 multiplier payload-source mutation suite.
+  selection_score: "9"
+  selection_rationale: |-
+    Many current tracks differ in arithmetic mechanism but use the same evidentiary boundary: a public RSA factor claim must retain endpoint evidence. A monotonicity theorem would turn that shared intuition into a reusable barrier for future promotions.
+  first_artifact: |-
+    Emit a replay table and Lean skeleton with endpoint_payload_present, direct_divisibility, exact_square_endpoint, certificate_retained, payload_deleted, private_seeded_only, transfer_only, and unsupported_after_deletion labels.
+  claim_boundary: |-
+    Finite retained dependency, residue, CFRAC, factor-certificate, multiplier, approximate-phi, and interval endpoint rows only; no new factor search, relation generation, interval generation, Coppersmith/lattice/GNFS work, GPU or remote compute, paid API, private credential, bounty, leaderboard, or practical RSA break.
+  stop_condition: |-
+    Stop if source reports cannot expose a deterministic before/after payload-deletion row pair, if an existing artifact already proves the monotonicity theorem across the same families, or if progress requires constructing new factor witnesses.
+  paper_potential: |-
+    Section potential: an endpoint-evidence monotonicity barrier. A non-specialist abstract can say that removing the final endpoint payload from a dependency, residue, CFRAC, certificate, interval, or multiplier record must make the factorization claim fail; the theorem explains why bookkeeping evidence is not itself a factor.
+  next_thread_to_tug: |-
+    Start from P216/P219 mutation rows as concrete deletion controls, then map P198/P205/P214/P217 constructors into the same accepted-versus-deleted vocabulary.
+  right_problem_rationale: |-
+    Fits the four-slot frontier as a precise barrier around proposed factoring mechanisms and starts from deterministic local reports.
+  deprecation_check: |-
+    Deprecate before promotion if P208 or later manager reviews already contain a cross-family payload-deletion monotonicity proof rather than just a triage matrix.
+  source_motivation: |-
+    Recent closed and active artifacts repeatedly deny rows when endpoint payloads are absent. P216 and P219 already provide mutation evidence; P198, P205, P214, and P217 provide family-specific endpoint constructors. Their union supports a precise formal barrier.
+  data_and_compute_plan: |-
+    CPU-local JSON/CSV replay plus a small Std-only Lean theorem skeleton; no new arithmetic search, GPUs, paid APIs, private credentials, bounties, leaderboards, remote accelerators, or GNFS tuning.
+  source_paths_or_urls:
+    - problem_198_dependency_public_discovery_payload_lean_bridge/workstreams/P198-W01-public-discovery-payload-lean-bridge/p198_public_discovery_payload_bridge_report.json
+    - problem_204_multiplier_certificate_transfer_source_union/workstreams/P204-W01-multiplier-certificate-source-union-lean-bridge/p204_endpoint_source_report.json
+    - problem_205_modular_sqrt_residue_precondition_endpoint_union/workstreams/P205-W01-union-replay-permission-predicate/p205_union_replay_report.json
+    - problem_214_cfrac_certificate_retention_endpoint_boundary/workstreams/P214-W01-cfrac-endpoint-retention-boundary-table/p214_cfrac_endpoint_boundary_report.json
+    - problem_216_factor_certificate_public_private_control_mutation_suite/workstreams/P216-W01-factor-certificate-control-mutation-suite/mutation_suite_report.json
+    - problem_217_approx_phi_balance_interval_mutation_suite/workstreams/P217-W01-approx-phi-balance-interval-mutation-suite/approx_phi_balance_interval_mutation_report.json
+    - problem_219_multiplier_certificate_transfer_payload_mutation_suite/workstreams/P219-W01-p204-payload-source-mutation-suite/p219_payload_source_mutation_report.json
+  publication_triage:
+    schema_version: publication_triage_v1
+    source: manager_review_20260523T061700Z
+    abstract: |-
+      Problem 224 produced a finite endpoint-evidence deletion barrier over named RSA-style predecessor artifacts P198/P204/P205/P214/P216/P217/P219. The W01 checker emitted 752 rows or source-provided buckets, representing 5,619 predecessor source records after expanding P205's 23 grouped buckets, with zero invented joins, zero checked drift, and zero unsupported endpoint promotions. A Std-only Lean file defines the closed P224 constructor vocabulary and proves that deleted-payload and bookkeeping-only constructors do not support an endpoint claim unless retained endpoint payload, direct divisibility, exact-square endpoint, or certificate-retention evidence remains. This is not a factoring method or RSA break; it is a bounded evidence-retention barrier for future claim triage.
+    what_happened: "W01 completed the deterministic replay, JSON report, CSV table, manifest update, and Std-only Lean predicate theorem package; manager review closed the route as success-metric complete."
+    why_it_matters: |-
+      The result gives future dependency, residue, CFRAC, certificate, interval, and multiplier proposals a common fail-closed rule: source bookkeeping, transfer-only data, private seeding, provenance, branch context, or deleted payloads are not endpoint factor evidence. It packages repeated local negative controls into a reusable RSA-specific barrier.
+    stopped_because: "The recorded finite success metric is met; a stronger mechanized parser or source-row schema theorem would be a new, broader problem rather than the next step of this closed route."
+    stop_category: goal_achieved
+    stop_label: "closed after W01 replay and Lean skeleton"
+    recommendation: section_in_publication
+    recommendation_label: "Use as a compact section or appendix barrier"
+    meta_review_score_100: 76
+    novelty_usefulness_score_100: 90
+    progress_score_100: 92
+    confidence_score_100: 82
+    evidence_kind: mixed_evidence
+    evidence_label: "CPU replay over predecessor artifacts plus Std-only Lean predicate theorems"
+    started_at: "2026-05-23T06:01:17Z"
+    stopped_at: "2026-05-23T06:17:00Z"
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: "2026-05-23T06:17:00Z"
+  closed_by: "problem_224_manager"
+  closure_decision: |-
+    Closed as goal achieved after W01 met the bounded success metric. No W02 is opened because source-row schema mechanization would widen the route beyond the finite predecessor replay and Lean skeleton promised here.

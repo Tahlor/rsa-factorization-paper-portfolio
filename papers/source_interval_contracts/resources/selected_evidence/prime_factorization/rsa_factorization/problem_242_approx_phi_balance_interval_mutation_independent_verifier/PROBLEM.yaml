@@ -1,0 +1,99 @@
+problem:
+  id: problem_242
+  title: "Approx-Phi Balance Interval Mutation Independent Verifier"
+  slug: approx_phi_balance_interval_mutation_independent_verifier
+  created_at: 2026-05-23T07:23:49Z
+  source_candidate: "candidate_approx_phi_balance_interval_mutation_independent_verifier_20260523T071539Z"
+  contribution_route: "barrier_result"
+  source_type: "self_originated"
+  summary: |-
+    Independently verify the approximate-phi and balance-interval mutation suite without reusing its implementation.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "empirical_demo"
+  success_metric: |-
+    Without importing P217's mutation implementation, verify all 45 P217 mutation rows, all five source-family counts, zero forbidden-promotion guard counters, and exact manifest digest coverage for P217 W01 inputs and outputs.
+  baseline: |-
+    P129 balance/phi endpoint boundary, P153 approximate-phi singleton bridge, P167 width endpoint regression, P191 width regression Lean bridge, P203 interval endpoint provenance compaction, and P217 mutation suite.
+  selection_score: "8"
+  selection_rationale: |-
+    P217 closed as useful section-level evidence, but unlike P230 it has no recorded independent verifier. A small CPU verifier would raise confidence without broadening the mathematical claim.
+  first_artifact: |-
+    Emit an independent verification report that parses P217's JSON and CSV outputs, recomputes row counts and guard counters from source reports, and labels width_positive, provenance_only, singleton_endpoint, payload_deleted, and unsupported_interval_claim cases.
+  claim_boundary: |-
+    Finite retained approximate-phi, balance-ratio, interval-width, singleton, endpoint-provenance, payload-deletion, and mutation rows only; no interval generation, hidden phi leakage, Coppersmith/lattice/GNFS handoff, GPU or remote compute, paid API, private credential, bounty, leaderboard, or practical RSA break.
+  stop_condition: |-
+    Stop if P217 artifacts lack enough retained fields for independent recomputation, if P239 already supplies an independent verifier, or if progress requires new interval generation.
+  paper_potential: |-
+    Appendix potential: independent verifier for interval mutation evidence. A non-specialist abstract can say interval narrowing from approximate phi or balance hints is not factor evidence unless it reaches a singleton or endpoint payload; the verifier checks the mutation table that enforces this boundary.
+  next_thread_to_tug: |-
+    Parse P217's report and table, recompute declared totals from the predecessor reports, and compare against the manifest digests.
+  right_problem_rationale: |-
+    Fits approximate-phi interval-barrier work with a concrete CPU-local first artifact.
+  deprecation_check: |-
+    Deprecate before promotion if P239 closes with an independent verifier covering P217, not just a Lean guard.
+  source_motivation: |-
+    P129/P153/P167/P191/P203 define the endpoint boundary for approximate-phi and balance intervals, and P217 stress-tested that boundary with deterministic mutations. Independent verification is the missing confidence layer.
+  data_and_compute_plan: |-
+    CPU-local JSON/CSV parser and self-test only; no interval generation, search, GPUs, paid APIs, private credentials, bounties, leaderboards, remote accelerators, or GNFS tuning.
+  source_paths_or_urls:
+    - problem_129_balance_ratio_phi_fermat_endpoint_boundary/workstreams/P129-W01-balance-phi-endpoint-boundary-linter/balance_phi_endpoint_boundary_report.json
+    - problem_153_approx_phi_singleton_permission_bridge/workstreams/P153-W01-approx-phi-singleton-permission-bridge/approx_phi_singleton_permission_bridge_report.json
+    - problem_167_approx_phi_width_endpoint_regression/workstreams/P167-W01-cross-source-endpoint-regression/cross_source_endpoint_regression_report.json
+    - problem_191_approx_phi_width_regression_lean_bridge/workstreams/P191-W01-approx-phi-width-regression-lean-bridge/approx_phi_width_regression_bridge_report.json
+    - problem_203_interval_endpoint_provenance_lean_compaction/workstreams/P203-W01-interval-endpoint-provenance-lean-compaction/interval_endpoint_provenance_compaction_report.json
+    - problem_217_approx_phi_balance_interval_mutation_suite/workstreams/P217-W01-approx-phi-balance-interval-mutation-suite/approx_phi_balance_interval_mutation_report.json
+    - problem_217_approx_phi_balance_interval_mutation_suite/workstreams/P217-W01-approx-phi-balance-interval-mutation-suite/mutation_table.csv
+  publication_triage:
+    schema_version: publication_triage_v1
+    source: manager_closure_20260523T074430Z
+    abstract: |-
+      Problem 242 produced an implementation-independent, CPU-local verifier for
+      the P217 approximate-phi and balance-interval mutation suite. The W01
+      artifact parses P217's JSON report, CSV mutation table, and manifest,
+      then independently accounts for all 45 mutation rows, source-family
+      counts P129=13/P153=6/P167=9/P191=10/P203=7, endpoint permission counts
+      false=30/true=15, zero forbidden-promotion guard counters, and SHA256
+      digest coverage for the P217 inputs and outputs. It also records a compact
+      reviewer vocabulary for width-positive, singleton endpoint, payload
+      deletion, provenance-only, source-only, endpoint-payload, and unsupported
+      interval-claim cases. This is appendix-level verification evidence only:
+      no hidden phi leakage, new interval generation, factor recovery,
+      asymptotic speed-up, Coppersmith/lattice/GNFS progress, or practical RSA
+      break is claimed.
+    what_happened: "P242-W01 completed the independent P217 verifier with exact retained-row, count, guard-counter, and manifest digest coverage."
+    why_it_matters: |-
+      P217 is already section-level evidence that interval narrowing from
+      approximate phi or balance hints is not factor evidence unless endpoint
+      evidence remains. P242 reduces reviewer risk by checking the same finite
+      RSA-style semiprime boundary with a separate standard-library verifier
+      rather than relying on P217's implementation.
+    stopped_because: "The bounded success metric was met by P242-W01; remaining work is manuscript packaging, not another solver task."
+    stop_category: goal_achieved
+    stop_label: "independent P217 verifier complete"
+    recommendation: appendix_or_footnote
+    recommendation_label: "Appendix verification evidence"
+    meta_review_score_100: 74
+    novelty_usefulness_score_100: 82
+    progress_score_100: 100
+    confidence_score_100: 86
+    evidence_kind: empirical_evaluation
+    evidence_label: "CPU-local independent retained-row replay with manifest digests"
+    started_at: "2026-05-23T07:23:49Z"
+    stopped_at: "2026-05-23T07:44:30Z"
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: "2026-05-23T07:44:30Z"
+  closed_by: "problem_242_manager"
+  close_reason: "success metric met; independent P217 mutation verifier complete"
+  close_decision_basis: |-
+    P242-W01 passed its self-test and records exact coverage of all 45 retained
+    P217 mutation rows, source-family counts P129=13/P153=6/P167=9/P191=10/P203=7,
+    endpoint permission counts false=30/true=15, all requested zero
+    forbidden-promotion guard counters, P217 input/output SHA256 manifest
+    coverage, and available P129/P153/P167/P191/P203 predecessor coverage
+    summaries. No second solver work order is opened because the route's
+    empirical verification target is complete and any further value is
+    manuscript packaging.

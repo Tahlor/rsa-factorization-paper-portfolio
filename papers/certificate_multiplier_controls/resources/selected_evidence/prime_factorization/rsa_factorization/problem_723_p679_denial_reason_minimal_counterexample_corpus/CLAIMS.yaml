@@ -1,0 +1,21 @@
+claims:
+  - id: P723-C1
+    status: checked
+    statement: >-
+      Over the fixed P679 family-boundary CSV, all 2625 nonaccepted rows are
+      classified as fail-closed denial controls by explicit row-local fields,
+      with 80 minimal representative rows, 12 coarse denial classes, 7 families,
+      zero P011 validator acceptances for denials, zero invented or inferred
+      fields, zero predecessor/P679 row promotion as new factor evidence, zero
+      solver/search execution, and zero unsupported factor claims.
+    evidence:
+      - problem_723_p679_denial_reason_minimal_counterexample_corpus/workstreams/P723-W01-p679-denial-reason-minimal-counterexample-corpus/report.json
+      - problem_723_p679_denial_reason_minimal_counterexample_corpus/workstreams/P723-W01-p679-denial-reason-minimal-counterexample-corpus/p679_minimal_denial_rows.csv
+      - problem_723_p679_denial_reason_minimal_counterexample_corpus/workstreams/P723-W01-p679-denial-reason-minimal-counterexample-corpus/P679DenialReasonMinimalCounterexamples.lean
+      - problem_723_p679_denial_reason_minimal_counterexample_corpus/workstreams/P723-W01-p679-denial-reason-minimal-counterexample-corpus/RESULT.md
+    claim_boundary: >-
+      Finite denial minimization over completed toy RSA-semiprime P679 and P011
+      artifacts only; no new factor search, certificate discovery, leakage
+      discovery, Coppersmith/lattice/GNFS execution, GPU, remote compute, paid
+      APIs, private credentials, bounties, leaderboards, or practical RSA-break
+      claim.

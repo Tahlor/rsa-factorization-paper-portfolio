@@ -1,0 +1,92 @@
+problem:
+  id: problem_410
+  title: "Factor-Certificate Held-Out Agreement Digest Bridge"
+  slug: factor_certificate_held_out_agreement_digest_bridge
+  created_at: 2026-05-24T05:15:11Z
+  source_candidate: "candidate_factor_certificate_held_out_agreement_digest_bridge_20260524T041426Z"
+  contribution_route: "unpublished_formalization"
+  source_type: "self_originated"
+  summary: |-
+    Build a digest-backed Lean bridge between P377 held-out replay and the P360 factor-certificate source-union surface.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "lean_proof"
+  success_metric: |-
+    Represent 42 unique P377 mutation ids, public payload ids exactly mut_006/mut_017/mut_028, P314 allowed=3 denied=39, theorem label gaps=0, unsupported public-search promotions=0, and prove held-out agreement predicates against P360 labels.
+  baseline: |-
+    P377 held-out source-union replay, P360 Lean surface, P343 public/private crosswalk, P328 theorem index, and P314 theorem surface matrix.
+  selection_score: "8"
+  selection_rationale: |-
+    Strong provenance hardening candidate. Non-specialist triage: the table distinguishes real finite certificates from unsupported public-search claims and shows held-out replay agrees with the formal surface.
+  first_artifact: |-
+    A digest-backed agreement table and Lean-checkable skeleton binding the 42 P377 reconstructed mutation ids to P360 theorem/source-union labels.
+  claim_boundary: |-
+    Finite factor-certificate source-union, held-out agreement, public/private provenance, theorem-label, and unsupported-public-search rows only. No new factor certificate discovery, public-N search, relation generation, Coppersmith/lattice/GNFS work, remote/GPU compute, paid/private resource, bounty, leaderboard, or practical RSA-break claim is in scope.
+  stop_condition: |-
+    Stop if P377/P360 row ids or public payload ids drift, if theorem labels cannot be bound without importing generated P360 proof terms wholesale, or if progress requires discovering new certificates.
+  paper_potential: |-
+    Appendix potential: factor-certificate held-out agreement digest bridge. It would let a reader verify that the P360 public/private source-union theorem surface is independently reconstructed by P377.
+  next_thread_to_tug: |-
+    Use P377's pre-P360 reconstruction snapshot and 42-row CSV as the row spine, then attach P360/P343/P328/P314 labels.
+  right_problem_rationale: |-
+    Fits the four-slot RSA frontier as a source-backed semiprime factorization barrier with a CPU-local first artifact or Lean-checkable proof skeleton.
+  deprecation_check: |-
+    Deprecate if P377 or P360 receives digest-backed held-out agreement theorem packaging before promotion.
+  source_motivation: |-
+    P377 reconstructs exactly 42 unique mutation ids before P360 comparison, with public payload permission limited to mut_006, mut_017, and mut_028, P314 allowed=3 denied=39, zero theorem gaps, and zero unsupported public-search promotions.
+  data_and_compute_plan: |-
+    CPU-local CSV/JSON/Lean-source reconciliation only; no GPU, remote accelerator, paid API, private credential, bounty, leaderboard, routine GNFS tuning, or practical RSA-break claim.
+  graph_family: |-
+    multiplier_factor_certificate
+  predecessor_spine: |-
+    P377 factor-certificate source-union held-out replay, P360 source-union Lean surface, P343 public/private source-union crosswalk, P328 public/private control theorem index, P314 theorem surface matrix
+  graph_duplicate_check: |-
+    Manager graph check 2026-05-24T05:15:16Z, refreshed against the 2026-05-24T05:15:47Z generated graph: P410 was dashboard-active in `multiplier_factor_certificate` and was not listed in duplicate/supersession alerts, but the predecessor spine was crowded. P377 already completed the held-out replay and records P360 agreement; P360 already supplies the 42-row source-union Lean surface. P410's only allowed active delta was the now-completed P410-owned digest/theorem-label bridge: validate P377's pre-P360 reconstruction and stored P360 digests first, then attach current P360 theorem labels without using P360 to rebuild the row spine. Rebuilding P377 or restating P360 would be duplicate packaging.
+  graph_new_artifact_delta: |-
+    New artifact is a digest-backed Lean bridge over exactly 42 P377 mutation ids and P360 theorem labels.
+  source_paths_or_urls:
+    - problem_377_factor_certificate_source_union_held_out_replay/workstreams/P377-W01-held-out-source-union-replay/p377_held_out_source_union_replay_report.json
+    - problem_377_factor_certificate_source_union_held_out_replay/workstreams/P377-W01-held-out-source-union-replay/p377_held_out_source_union_replay.csv
+    - problem_360_factor_certificate_public_private_source_union_lean_surface/workstreams/P360-W01-lean-source-union-surface/P360SourceUnionSurface.lean
+    - problem_360_factor_certificate_public_private_source_union_lean_surface/workstreams/P360-W01-lean-source-union-surface/p360_source_union_surface_report.json
+    - problem_343_factor_certificate_public_private_source_union_crosswalk/workstreams/P343-W01-public-private-source-union-crosswalk/p343_public_private_source_union_crosswalk.csv
+    - problem_328_factor_certificate_public_private_control_theorem_index/workstreams/P328-W01-public-private-control-theorem-index/p328_public_private_control_theorem_index.csv
+    - problem_314_factor_certificate_source_union_theorem_surface_matrix/workstreams/P314-W01-theorem-surface-matrix/P314TheoremSurface.lean
+  publication_triage:
+    schema_version: publication_triage_v1
+    source: manager_review_20260524T052654Z
+    abstract: |-
+      P410 W01 completed a digest-backed bridge from P377's held-out factor-certificate reconstruction to the P360 public/private source-union Lean surface. The bridge validates P377's pre-P360 snapshot and CSV first, confirms current P360 report/table digests match the digests stored in P377, and then attaches P360 row classes and theorem labels to the same 42 mutation ids. It preserves public payload ids mut_006, mut_017, and mut_028, P314 allowed=3/denied=39, complete theorem-label coverage, and zero drift/promotion/drop/invented-id counters. The result is appendix-scale provenance evidence, not a factoring method.
+    what_happened: "Worker completed P410-W01 with JSON/CSV bridge evidence, a Std-only Lean agreement surface, manifest update, and a supported bounded claim."
+    why_it_matters: |-
+      Appendix potential: factor-certificate held-out agreement digest bridge. It would let a reader verify that the P360 public/private source-union theorem surface is independently reconstructed by P377.
+    stopped_because: "Manager review closed the route after rerunning the bridge self-test, Lean check, JSON parse checks, and graph duplicate check. W01 achieved the declared first artifact and leaves only appendix/footnote provenance value; no broader solver route is supported by the artifact."
+    stop_category: goal_achieved
+    stop_label: "W01 digest bridge complete"
+    recommendation: appendix_or_footnote
+    recommendation_label: "Use as appendix provenance bridge; no further solver work"
+    meta_review_score_100: 78
+    novelty_usefulness_score_100: 76
+    progress_score_100: 100
+    confidence_score_100: 90
+    evidence_kind: mixed_evidence
+    evidence_label: "Digest-backed replay bridge plus Std-only Lean agreement surface"
+    started_at: "2026-05-24T05:15:11Z"
+    stopped_at: "2026-05-24T05:26:54Z"
+    last_reviewed_at: "2026-05-24T05:26:54Z"
+    active_work_order: ""
+    evidence_paths:
+      - problem_410_factor_certificate_held_out_agreement_digest_bridge/manager_reviews/20260524T051516Z_initial_manager_review.md
+      - problem_410_factor_certificate_held_out_agreement_digest_bridge/manager_reviews/20260524T052654Z_closure_review.md
+      - problem_410_factor_certificate_held_out_agreement_digest_bridge/work_orders/P410-W01-held-out-agreement-digest-bridge.yaml
+      - problem_410_factor_certificate_held_out_agreement_digest_bridge/workstreams/P410-W01-held-out-agreement-digest-bridge/p410_held_out_agreement_digest_bridge_report.json
+      - problem_410_factor_certificate_held_out_agreement_digest_bridge/workstreams/P410-W01-held-out-agreement-digest-bridge/p410_row_to_theorem_bridge.csv
+      - problem_410_factor_certificate_held_out_agreement_digest_bridge/workstreams/P410-W01-held-out-agreement-digest-bridge/P410HeldOutAgreementBridge.lean
+      - problem_410_factor_certificate_held_out_agreement_digest_bridge/workstreams/P410-W01-held-out-agreement-digest-bridge/RESULT.md
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  active_work_order: ""
+  closed_at: 2026-05-24T05:26:54Z
+  close_reason: "W01 achieved the bounded digest bridge; remaining value is appendix/footnote provenance, not active solver work."

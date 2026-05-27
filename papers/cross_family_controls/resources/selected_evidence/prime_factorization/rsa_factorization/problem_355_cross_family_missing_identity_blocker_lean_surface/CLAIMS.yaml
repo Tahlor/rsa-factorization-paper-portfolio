@@ -1,0 +1,26 @@
+claims:
+  - id: P355-W01-C1
+    status: supported
+    evidence_kind: mixed_replay_and_formal_verification
+    statement: >-
+      For the finite P342/P330 cross-family publication boundary, the checked
+      P355 replay preserves 28 rows and 112 nonexact attachment cells
+      (8 ambiguous fail-closed and 104 missing fail-closed), with 0 exact
+      attachments, 0 invented joins, and 0 unsupported factor-evidence
+      promotions; the Std-only Lean surface proves that the represented
+      nonexact identity-key statuses and blocker classes do not satisfy the
+      factor-evidence promotion predicate without an exact identity key.
+    evidence:
+      - problem_355_cross_family_missing_identity_blocker_lean_surface/workstreams/P355-W01-cross-family-missing-identity-blocker-lean-surface/p355_cross_family_missing_identity_blocker_lean_surface_report.json
+      - problem_355_cross_family_missing_identity_blocker_lean_surface/workstreams/P355-W01-cross-family-missing-identity-blocker-lean-surface/p355_constructor_count_table.csv
+      - problem_355_cross_family_missing_identity_blocker_lean_surface/workstreams/P355-W01-cross-family-missing-identity-blocker-lean-surface/P355CrossFamilyMissingIdentityBlockerLeanSurface.lean
+      - problem_355_cross_family_missing_identity_blocker_lean_surface/artifacts/manifest.json
+    verification:
+      - lean problem_355_cross_family_missing_identity_blocker_lean_surface/workstreams/P355-W01-cross-family-missing-identity-blocker-lean-surface/P355CrossFamilyMissingIdentityBlockerLeanSurface.lean
+      - python3 problem_355_cross_family_missing_identity_blocker_lean_surface/workstreams/P355-W01-cross-family-missing-identity-blocker-lean-surface/p355_cross_family_missing_identity_blocker_lean_surface.py --self-test --update-manifest
+    boundary: >-
+      Finite blocker bookkeeping over named local P342/P330/P320/P321/P333
+      artifacts only. No factor recovery, hidden leakage, endpoint discovery,
+      Coppersmith execution, lattice/GNFS progress, asymptotic speed-up, GPU or
+      remote compute relevance, paid/private resource use, bounties,
+      leaderboards, routine tuning, or practical RSA breakage is asserted.

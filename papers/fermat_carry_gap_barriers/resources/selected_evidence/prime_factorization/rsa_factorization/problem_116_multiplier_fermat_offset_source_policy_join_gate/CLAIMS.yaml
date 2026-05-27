@@ -1,0 +1,40 @@
+claims:
+  - id: P116-C01-finite-multiplier-fermat-source-policy-join
+    status: supported
+    statement: >-
+      The P116-W01 linter validates the retained P105 multiplier payload report
+      and P111 Fermat endpoint-policy report with zero inherited drift, then
+      emits a 20-row source-class matrix over five multiplier verdict classes
+      and four endpoint source labels. The matrix records zero public
+      strict-reduction promotions for transfer-only multiplier rows,
+      supplied-window endpoint rows, or factor-seeded endpoint rows.
+    evidence:
+      - problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/multiplier_fermat_source_policy_join_report.json
+      - problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/multiplier_fermat_source_policy_matrix.csv
+      - problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/RESULT.md
+      - problem_116_multiplier_fermat_offset_source_policy_join_gate/artifacts/manifest.json
+    verification:
+      command: "python3 problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/multiplier_fermat_source_policy_join_linter.py --self-test"
+      status: passed
+      source_class_join_rows: 20
+      p105_required_counts:
+        p033_fixture_rows: 12
+        p033_emitted_precondition_rows: 5
+        p034_p069_joined_rows: 240
+        selected_square_found_rows: 51
+      p111_required_counts:
+        p092_policy_specs: 45
+        generated_endpoint_variants: 405
+        endpoint_source_mismatches: 0
+        public_strict_reduction_flags: 0
+        supplied_window_strict_reductions: 36
+        factor_seeded_rejections: 90
+      fail_closed_guard_violations: 0
+      row_level_join_note: row_level_join_not_available
+    scope: >-
+      Finite source-class join over retained P105 multiplier classes and P111
+      endpoint source-policy labels for toy RSA-style semiprimes only.
+    limitations:
+      - No row-level join key exists between the P105 and P111 artifacts; W01 reports a source-class matrix only.
+      - No transfer-only, supplied-window, factor-seeded, parity-obstructed, or scan-cap-exhausted class is public strict Fermat-reduction evidence.
+      - No new multiplier search, endpoint benchmark, public-N factoring method, asymptotic speed-up, or practical RSA break is claimed.

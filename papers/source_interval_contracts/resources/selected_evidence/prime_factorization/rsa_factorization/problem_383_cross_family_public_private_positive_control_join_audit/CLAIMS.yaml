@@ -1,0 +1,48 @@
+claims:
+  - id: P383-W01-public-private-positive-control-join-audit
+    status: supported
+    evidence_kind: empirical_replay
+    evidence_paths:
+      - problem_383_cross_family_public_private_positive_control_join_audit/workstreams/P383-W01-public-private-positive-control-join-audit/p383_public_private_positive_control_join_audit_report.json
+      - problem_383_cross_family_public_private_positive_control_join_audit/workstreams/P383-W01-public-private-positive-control-join-audit/p383_public_private_positive_control_join_audit.csv
+      - problem_383_cross_family_public_private_positive_control_join_audit/artifacts/manifest.json
+    statement: >-
+      For the named local P376/P377/P360/P319/P330 predecessor artifacts, the
+      P383 W01 CPU-local join audit conserves the requested guard totals:
+      101 P376 ledger rows plus 42 P377/P360 source-union mutation rows,
+      duplicate positive-control identity keys=0, unsupported promotion
+      rows=0, inferred cross-family identities=0, public payload ids exactly
+      mut_006/mut_017/mut_028, P314 allowed=3 and denied=39, missing
+      source-family keys=0, and unsupported public-search promotions=0.
+    boundary: >-
+      This is finite source-path-backed bookkeeping over named local artifacts
+      only. It does not assert endpoint discovery, factor recovery, hidden
+      leakage, relation generation, public-N factor recovery,
+      Coppersmith/lattice/GNFS progress, asymptotic speed-up, GPU or remote
+      compute relevance, paid API use, private credentials, bounties,
+      leaderboards, routine tuning, or practical RSA breakage.
+  - id: P383-W02-independent-join-replay-review
+    status: supported
+    evidence_kind: empirical_replay
+    evidence_paths:
+      - problem_383_cross_family_public_private_positive_control_join_audit/workstreams/P383-W02-independent-join-replay-review/p383_w02_independent_join_replay_review_summary.json
+      - problem_383_cross_family_public_private_positive_control_join_audit/workstreams/P383-W02-independent-join-replay-review/p383_w02_reviewer_risk_table.md
+      - problem_383_cross_family_public_private_positive_control_join_audit/workstreams/P383-W02-independent-join-replay-review/RESULT.md
+      - problem_383_cross_family_public_private_positive_control_join_audit/artifacts/manifest.json
+    statement: >-
+      For the named local P383/P376/P377/P360/P319/P330 artifacts, the W02
+      independent replay recomputes the W01 finite bookkeeping totals without
+      importing or executing the W01 verifier and finds 113 drift checks passed
+      with 0 failed: W01 rows=143, P376 rows=101, source-union rows=42,
+      public payload ids exactly mut_006/mut_017/mut_028, P314 allowed=3 and
+      denied=39, duplicate positive-control identity keys=0, unsupported
+      promotion rows=0, inferred cross-family identity rows=0, missing
+      source-family keys=0, missing/incompatible source-union joins=0, P330
+      ambiguous attachments=8, and P330 fail-closed missing attachments=104.
+    boundary: >-
+      This is finite CPU-local independent replay evidence over named local
+      artifacts only. It does not assert endpoint discovery, factor recovery,
+      hidden leakage, relation generation, public-N factor recovery,
+      Coppersmith/lattice/GNFS progress, asymptotic speed-up, GPU or remote
+      compute relevance, paid API use, private credentials, bounties,
+      leaderboards, routine tuning, or practical RSA breakage.

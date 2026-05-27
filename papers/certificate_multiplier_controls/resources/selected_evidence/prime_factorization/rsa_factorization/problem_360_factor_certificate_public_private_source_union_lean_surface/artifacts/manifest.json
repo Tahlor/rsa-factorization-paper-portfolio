@@ -1,0 +1,75 @@
+{
+  "artifacts": [
+    {
+      "claim_boundary": "Finite CPU-local replay and Lean proof over the named local P343/P314/P328/P232/P262 factor-certificate mutation artifacts only; no certificate generation, factor recovery, hidden-source discovery, relation generation, public-N factor recovery, asymptotic speed-up, Coppersmith/lattice/GNFS progress, GPU or remote compute relevance, paid API use, private credentials, bounties, leaderboards, or practical RSA breakage is claimed.",
+      "commands": [
+        "lean problem_360_factor_certificate_public_private_source_union_lean_surface/workstreams/P360-W01-lean-source-union-surface/P360SourceUnionSurface.lean",
+        "rg -n \"s[o]rry|adm[i]t|ax[i]om|const[a]nt|uns[a]fe\" problem_360_factor_certificate_public_private_source_union_lean_surface/workstreams/P360-W01-lean-source-union-surface",
+        "python3 problem_360_factor_certificate_public_private_source_union_lean_surface/workstreams/P360-W01-lean-source-union-surface/p360_source_union_surface_replay.py --self-test",
+        "python3 problem_360_factor_certificate_public_private_source_union_lean_surface/workstreams/P360-W01-lean-source-union-surface/p360_source_union_surface_replay.py --self-test --update-manifest",
+        "python3 -m json.tool problem_360_factor_certificate_public_private_source_union_lean_surface/workstreams/P360-W01-lean-source-union-surface/p360_source_union_surface_report.json >/dev/null",
+        "python3 -m json.tool problem_360_factor_certificate_public_private_source_union_lean_surface/artifacts/manifest.json >/dev/null"
+      ],
+      "id": "P360-W01-lean-source-union-surface",
+      "input_paths": [
+        "problem_343_factor_certificate_public_private_source_union_crosswalk/workstreams/P343-W01-public-private-source-union-crosswalk/p343_public_private_source_union_crosswalk_report.json",
+        "problem_343_factor_certificate_public_private_source_union_crosswalk/workstreams/P343-W01-public-private-source-union-crosswalk/p343_public_private_source_union_crosswalk.csv"
+      ],
+      "kind": "lean_surface_and_csv_replay",
+      "lean_status": {
+        "command": "lean problem_360_factor_certificate_public_private_source_union_lean_surface/workstreams/P360-W01-lean-source-union-surface/P360SourceUnionSurface.lean",
+        "returncode": 0,
+        "status": "passed",
+        "stderr": "",
+        "stdout": ""
+      },
+      "output_paths": [
+        "problem_360_factor_certificate_public_private_source_union_lean_surface/workstreams/P360-W01-lean-source-union-surface/P360SourceUnionSurface.lean",
+        "problem_360_factor_certificate_public_private_source_union_lean_surface/workstreams/P360-W01-lean-source-union-surface/p360_source_union_surface_replay.py",
+        "problem_360_factor_certificate_public_private_source_union_lean_surface/workstreams/P360-W01-lean-source-union-surface/p360_source_union_surface.csv",
+        "problem_360_factor_certificate_public_private_source_union_lean_surface/workstreams/P360-W01-lean-source-union-surface/p360_source_union_surface_report.json",
+        "problem_360_factor_certificate_public_private_source_union_lean_surface/workstreams/P360-W01-lean-source-union-surface/p360_source_union_surface_summary.md",
+        "problem_360_factor_certificate_public_private_source_union_lean_surface/workstreams/P360-W01-lean-source-union-surface/RESULT.md"
+      ],
+      "p314_counts": {
+        "allowed": 3,
+        "denied": 39
+      },
+      "payload_counts": {
+        "expected_ids": [
+          "mut_006",
+          "mut_017",
+          "mut_028"
+        ],
+        "final_denied_or_fail_closed_count": 39,
+        "final_public_payload_count": 3,
+        "final_public_payload_ids": [
+          "mut_006",
+          "mut_017",
+          "mut_028"
+        ],
+        "forbidden_public_promotions": []
+      },
+      "problem": "problem_360",
+      "row_counts": {
+        "p343_crosswalk_rows": 42,
+        "p360_replay_rows": 42,
+        "unique_mutation_ids": 42
+      },
+      "self_test_status": "passed",
+      "sha256": {
+        "problem_343_factor_certificate_public_private_source_union_crosswalk/workstreams/P343-W01-public-private-source-union-crosswalk/p343_public_private_source_union_crosswalk.csv": "48facad2f3b104fd01c3d2ac0174ee8f9903cf93804c7c77304694c016e50fc0",
+        "problem_343_factor_certificate_public_private_source_union_crosswalk/workstreams/P343-W01-public-private-source-union-crosswalk/p343_public_private_source_union_crosswalk_report.json": "a129d43c8cc14756505bbe9fe1921b6cb69a0b144b592937d7e599adcec33dac",
+        "problem_360_factor_certificate_public_private_source_union_lean_surface/workstreams/P360-W01-lean-source-union-surface/P360SourceUnionSurface.lean": "df13fbafb06a78b66b22b3cea76d8bb8f311e1d222b5f9498656cb3252e96ce9",
+        "problem_360_factor_certificate_public_private_source_union_lean_surface/workstreams/P360-W01-lean-source-union-surface/RESULT.md": "3a43c70a87a486fb990f86af59b9c694c1fe5c154f2b5931898c8673600b2339",
+        "problem_360_factor_certificate_public_private_source_union_lean_surface/workstreams/P360-W01-lean-source-union-surface/p360_source_union_surface.csv": "fa702caeff6d3020487c5dce28f6b0b294dab93e99c5335c3c43b2070222b6fa",
+        "problem_360_factor_certificate_public_private_source_union_lean_surface/workstreams/P360-W01-lean-source-union-surface/p360_source_union_surface_replay.py": "d848663498193fa13a5049cbf71a01719dbebda9052ffdc33c51b7319cc1ac35",
+        "problem_360_factor_certificate_public_private_source_union_lean_surface/workstreams/P360-W01-lean-source-union-surface/p360_source_union_surface_report.json": "66d237fc6e576b034e76248db882b8e210501b1642b7c60b6168bb5ba06d6e86",
+        "problem_360_factor_certificate_public_private_source_union_lean_surface/workstreams/P360-W01-lean-source-union-surface/p360_source_union_surface_summary.md": "55bb8e6f3a3f4f171d97fb2d4a7ca189659c85cedce40257c61afd25f1755bff"
+      },
+      "status": "passed"
+    }
+  ],
+  "created_at": "2026-05-24T01:45:22Z",
+  "problem": "problem_360"
+}

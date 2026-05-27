@@ -1,0 +1,58 @@
+claims:
+  - id: P002-C0
+    status: supported
+    statement: "This problem is an active research seed with no validated square-gap filter speed-up claim yet."
+    evidence:
+      - PROBLEM.yaml
+      - rsa_factorization/RESEARCH_FRONTIER_2026-05-21.md
+    limitations: "No new factoring speed-up has been demonstrated."
+  - id: P002-C1
+    status: supported
+    statement: "For the tested quadratic-residue filters modulo 105, 1155, and 15015, the true Fermat gap was never filtered out across the deterministic 40 to 160 bit semiprime benchmark."
+    evidence:
+      - artifacts/square_gap_filter_benchmark.py --self-test
+      - artifacts/square_gap_filter_results.json
+      - artifacts/square_gap_filter_proof_note.md
+    limitations: "This supports soundness of the tested predicate and samples, not an RSA factoring speed-up."
+  - id: P002-C2
+    status: supported
+    statement: "On nontrivial scans in the generated benchmark, survivor counts matched the exact allowed-a-residue period-density baseline; observed/expected ratios ranged from 0.995638 to 1.056877 with mean 1.001779."
+    evidence:
+      - artifacts/square_gap_filter_results.json
+      - artifacts/square_gap_filter_summary.md
+    limitations: "This is a negative/barrier observation for fixed residue filters only; it does not rule out adaptive, multi-stage, or non-residue square-gap methods."
+  - id: P002-C3
+    status: supported
+    statement: "For any positive natural modulus M, a true Fermat candidate satisfying a^2 - N = b^2 passes the fixed quadratic-residue filter that keeps a when a^2 - N is a quadratic residue modulo M."
+    evidence:
+      - workstreams/P002-W02-square-gap-soundness-formalization/square_gap_soundness_certificate.lean
+      - lean rsa_factorization/problem_2_square_gap_residue_filters/workstreams/P002-W02-square-gap-soundness-formalization/square_gap_soundness_certificate.lean
+    limitations: "This is a soundness theorem for the fixed predicate only. It does not prove a period-counting theorem, excess pruning, asymptotic improvement, or practical RSA speed-up."
+  - id: P002-C4
+    status: supported
+    statement: "For a fixed Boolean predicate determined by a % M, the Lean-checked full-period scan count equals the number of periods times the one-period allowed-residue count."
+    evidence:
+      - workstreams/P002-W03-period-density-lean-baseline/period_density_baseline_certificate.lean
+      - lean rsa_factorization/problem_2_square_gap_residue_filters/workstreams/P002-W03-period-density-lean-baseline/period_density_baseline_certificate.lean
+      - workstreams/P002-W03-period-density-lean-baseline/period_density_square_gap_note.md
+    limitations: "This theorem covers fixed residue predicates over complete periods only. It does not prove an RSA speed-up or rule out adaptive, interval-aware, Coppersmith-side, or non-residue square-gap methods."
+  - id: P002-C5
+    status: supported
+    statement: "For a fixed Boolean predicate determined by a % M with M > 0, the Lean-checked arbitrary-interval survivor count differs from the complete-period endpoint contribution by at most 2 * M."
+    evidence:
+      - workstreams/P002-W04-arbitrary-interval-density-bound/interval_density_bound_certificate.lean
+      - lean rsa_factorization/problem_2_square_gap_residue_filters/workstreams/P002-W04-arbitrary-interval-density-bound/interval_density_bound_certificate.lean
+      - workstreams/P002-W04-arbitrary-interval-density-bound/interval_density_square_gap_note.md
+    limitations: "This is a boundary-effect theorem for fixed predicates on a mod M only. It does not prove an RSA speed-up, excess pruning, or a barrier for adaptive, Coppersmith-side, or non-residue square-gap methods."
+  - id: P002-C6
+    status: supported
+    statement: "Combining P002-W02, P002-W03, and P002-W04 gives a bounded barrier for Fermat square-gap filters whose decision is a fixed predicate of a mod M: complete periods have exactly the one-period allowed-residue density, arbitrary windows add endpoint error at most 2 * M, and the fixed quadratic-residue predicate retains true Fermat candidates."
+    evidence:
+      - workstreams/P002-W05-fixed-predicate-barrier-writeup/fixed_predicate_barrier_note.md
+      - workstreams/P002-W02-square-gap-soundness-formalization/square_gap_soundness_certificate.lean
+      - workstreams/P002-W03-period-density-lean-baseline/period_density_baseline_certificate.lean
+      - workstreams/P002-W04-arbitrary-interval-density-bound/interval_density_bound_certificate.lean
+      - artifacts/square_gap_filter_summary.md
+      - WORKING_PAPER.md
+      - workstreams/P002-W06-short-note-manuscript-polish/RESULT.md
+    limitations: "This is a packaged fixed-predicate barrier only. It does not prove a practical RSA break, an asymptotic factoring improvement, or an exclusion for adaptive, interval-aware, Coppersmith-side, or non-residue square-gap methods."

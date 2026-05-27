@@ -1,0 +1,113 @@
+{
+  "artifacts": [
+    {
+      "kind": "deterministic_standard_library_checker",
+      "path": "problem_411_cross_family_positive_control_theorem_mutation_suite/workstreams/P411-W01-p403-theorem-mutation-suite/p411_p403_theorem_mutation_suite.py",
+      "sha256": "41e6de635520ae29ed3c1f7e87ebb577a1fefa8482227bd32770584177714467"
+    },
+    {
+      "kind": "compact_json_report",
+      "path": "problem_411_cross_family_positive_control_theorem_mutation_suite/workstreams/P411-W01-p403-theorem-mutation-suite/p411_p403_theorem_mutation_report.json",
+      "sha256": "ed958d3c8aa7b3a7a25d38b592450c10d1bbc6829f0f6638383db2db657fd595"
+    },
+    {
+      "kind": "compact_csv_mutation_matrix",
+      "path": "problem_411_cross_family_positive_control_theorem_mutation_suite/workstreams/P411-W01-p403-theorem-mutation-suite/p411_p403_theorem_mutation_matrix.csv",
+      "sha256": "fd709f206c19a4dc4b063ac2d6666e21d95e0a7ec5f3e93a3dcf7000d787afc2"
+    },
+    {
+      "kind": "result_note",
+      "path": "problem_411_cross_family_positive_control_theorem_mutation_suite/workstreams/P411-W01-p403-theorem-mutation-suite/RESULT.md",
+      "sha256": "0b7c9ce1bd0db710f63028dbf8334209b3c1ba111a60ba7d84a57f31d4570690"
+    }
+  ],
+  "blockers": [],
+  "command_lines": [
+    "python3 problem_411_cross_family_positive_control_theorem_mutation_suite/workstreams/P411-W01-p403-theorem-mutation-suite/p411_p403_theorem_mutation_suite.py --self-test",
+    "python3 problem_411_cross_family_positive_control_theorem_mutation_suite/workstreams/P411-W01-p403-theorem-mutation-suite/p411_p403_theorem_mutation_suite.py --self-test --update-manifest",
+    "python3 -m json.tool problem_411_cross_family_positive_control_theorem_mutation_suite/workstreams/P411-W01-p403-theorem-mutation-suite/p411_p403_theorem_mutation_report.json >/dev/null",
+    "python3 -m json.tool problem_411_cross_family_positive_control_theorem_mutation_suite/artifacts/manifest.json >/dev/null"
+  ],
+  "created_at": "2026-05-24T05:18:05Z",
+  "duplicate_or_supersession_assessment": {
+    "basis": "The 2026-05-24T05:15:47Z graph predates P411 and flags the predecessor cluster; P411-W01 adds only the P403-owned theorem-label/source-problem/citation-key/attachment-status mutation matrix, not a P376 ledger, P383 audit, P403 index rebuild, or P409 Lean surface.",
+    "status": "not_duplicate_within_allowed_delta"
+  },
+  "input_paths": {
+    "p403_csv": "problem_403_cross_family_positive_control_theorem_index/workstreams/P403-W01-positive-control-theorem-index/p403_positive_control_theorem_index.csv",
+    "p403_report": "problem_403_cross_family_positive_control_theorem_index/workstreams/P403-W01-positive-control-theorem-index/p403_positive_control_theorem_index_report.json"
+  },
+  "input_sha256": {
+    "problem_403_cross_family_positive_control_theorem_index/workstreams/P403-W01-positive-control-theorem-index/p403_positive_control_theorem_index.csv": "8e27556ca643d59fddeecfbaca7035a506e63f58d9052d7f65a5201358b1db38",
+    "problem_403_cross_family_positive_control_theorem_index/workstreams/P403-W01-positive-control-theorem-index/p403_positive_control_theorem_index_report.json": "ac40c60d44564bd6cb98e156174a355a9a00939c4e248b928f2ef67a424d938b"
+  },
+  "mutation_counters": {
+    "endpoint_promotion_count": 0,
+    "factor_promotion_count": 0,
+    "fail_closed_mutations": 404,
+    "inferred_cross_family_identities": 0,
+    "mutated_cases": 404,
+    "mutation_family_counts": {
+      "attachment_status_flip": 101,
+      "duplicate_citation_key_injection": 101,
+      "source_problem_swap": 101,
+      "theorem_label_deletion": 101
+    },
+    "represented_source_rows": 101,
+    "row_drops": 0,
+    "silent_row_additions": 0,
+    "unsupported_endpoint_or_factor_promotions": 0
+  },
+  "mutation_family_counts": {
+    "attachment_status_flip": 101,
+    "duplicate_citation_key_injection": 101,
+    "source_problem_swap": 101,
+    "theorem_label_deletion": 101
+  },
+  "output_sha256": {
+    "problem_411_cross_family_positive_control_theorem_mutation_suite/workstreams/P411-W01-p403-theorem-mutation-suite/RESULT.md": "0b7c9ce1bd0db710f63028dbf8334209b3c1ba111a60ba7d84a57f31d4570690",
+    "problem_411_cross_family_positive_control_theorem_mutation_suite/workstreams/P411-W01-p403-theorem-mutation-suite/p411_p403_theorem_mutation_matrix.csv": "fd709f206c19a4dc4b063ac2d6666e21d95e0a7ec5f3e93a3dcf7000d787afc2",
+    "problem_411_cross_family_positive_control_theorem_mutation_suite/workstreams/P411-W01-p403-theorem-mutation-suite/p411_p403_theorem_mutation_report.json": "ed958d3c8aa7b3a7a25d38b592450c10d1bbc6829f0f6638383db2db657fd595",
+    "problem_411_cross_family_positive_control_theorem_mutation_suite/workstreams/P411-W01-p403-theorem-mutation-suite/p411_p403_theorem_mutation_suite.py": "41e6de635520ae29ed3c1f7e87ebb577a1fefa8482227bd32770584177714467"
+  },
+  "p403_source_counters": {
+    "duplicate_citation_keys": [],
+    "family_totals": {
+      "problem_319": {
+        "denied": 381,
+        "positive": 25
+      },
+      "problem_330": {
+        "denied": 0,
+        "positive": 0
+      },
+      "problem_360": {
+        "denied": 39,
+        "positive": 3
+      },
+      "problem_364": {
+        "denied": 875,
+        "positive": 45
+      },
+      "problem_371": {
+        "denied": 4929,
+        "positive": 90
+      },
+      "problem_372": {
+        "denied": 149,
+        "positive": 7
+      }
+    },
+    "finite_positive_control_endpoint_or_factor_counts": 14,
+    "inferred_cross_family_identities": 0,
+    "row_count": 101,
+    "row_drops": [],
+    "rows_missing_explicit_labels": 25,
+    "rows_with_direct_or_source_labels": 76,
+    "rows_with_intentionally_structural_or_fail_closed_labels": 48,
+    "silent_row_additions": [],
+    "unsupported_endpoint_or_factor_promotions": 0
+  },
+  "problem": "problem_411",
+  "self_test_status": "passed"
+}

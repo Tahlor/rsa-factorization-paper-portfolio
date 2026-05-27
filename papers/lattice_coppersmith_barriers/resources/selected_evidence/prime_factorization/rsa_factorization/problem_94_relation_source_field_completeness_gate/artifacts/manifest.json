@@ -1,0 +1,130 @@
+{
+  "artifacts": [
+    {
+      "commands": [
+        "python3 problem_94_relation_source_field_completeness_gate/workstreams/P094-W01-source-field-completeness-linter/source_field_completeness_linter.py --self-test",
+        "python3 problem_94_relation_source_field_completeness_gate/workstreams/P094-W01-source-field-completeness-linter/source_field_completeness_linter.py",
+        "python3 -m json.tool problem_94_relation_source_field_completeness_gate/workstreams/P094-W01-source-field-completeness-linter/source_field_completeness_report.json >/dev/null",
+        "python3 -m json.tool problem_94_relation_source_field_completeness_gate/workstreams/P094-W01-source-field-completeness-linter/required_field_table.json >/dev/null",
+        "python3 problem_94_relation_source_field_completeness_gate/workstreams/P094-W01-source-field-completeness-linter/source_field_completeness_linter.py --update-manifest",
+        "python3 -m json.tool problem_94_relation_source_field_completeness_gate/artifacts/manifest.json >/dev/null"
+      ],
+      "outputs": [
+        {
+          "path": "problem_94_relation_source_field_completeness_gate/workstreams/P094-W01-source-field-completeness-linter/source_field_completeness_linter.py",
+          "role": "P094 W01 linter output",
+          "sha256": "9a5129f27f167a2a2a13cf6922b3d00022c90d42ef40f75575d69ce41d98da81"
+        },
+        {
+          "path": "problem_94_relation_source_field_completeness_gate/workstreams/P094-W01-source-field-completeness-linter/required_field_table.json",
+          "role": "P094 W01 linter output",
+          "sha256": "34af24207a8a78d6fd35243ae576723293f9d3deef41896175b3c1309dc8f2ce"
+        },
+        {
+          "path": "problem_94_relation_source_field_completeness_gate/workstreams/P094-W01-source-field-completeness-linter/required_field_table.md",
+          "role": "P094 W01 linter output",
+          "sha256": "5b521411738eddfb469542bd4b5fd7bb077f8219d2dc4cb0c2e50b02686d0720"
+        },
+        {
+          "path": "problem_94_relation_source_field_completeness_gate/workstreams/P094-W01-source-field-completeness-linter/source_field_completeness_report.json",
+          "role": "P094 W01 linter output",
+          "sha256": "baf649c12e0134219a054e18d55b580b2015a2e84371d5c4f0a06c9ab603d987"
+        },
+        {
+          "path": "problem_94_relation_source_field_completeness_gate/workstreams/P094-W01-source-field-completeness-linter/RESULT.md",
+          "role": "P094 W01 linter output",
+          "sha256": "5c653e61d5240067aac32c7e47811a7bc566601f2294d846e22151d7fd56b09c"
+        }
+      ],
+      "parameters": {
+        "classification_basis": "retained artifact fields only",
+        "source_code_recomputation_counted_as_retained_field_pass": false
+      },
+      "sources": [
+        {
+          "expected_label": "aggregate_only_relation_yield",
+          "id": "P018_W01_results",
+          "path": "problem_18_public_relation_yield_null_model/workstreams/P018-W01-public-relation-yield-null-model/public_relation_yield_null_model_results.json",
+          "sha256": "cf8672fd66f031e5498e9c4fde20f4af37a416f004e6dd6fd479c426fe687630"
+        },
+        {
+          "expected_label": "named_row_rank_threshold_replay",
+          "id": "P036_W01_report",
+          "path": "problem_36_relation_matrix_rank_threshold_gate/workstreams/P036-W01-relation-rank-threshold-replay/relation_rank_threshold_report.json",
+          "sha256": "6f460cf89ed218bc9293328bcce60af67c35d2c31bf52fb93dfa83d2d18af670"
+        },
+        {
+          "expected_label": "supplied_finite_list_dependency_endpoint",
+          "id": "P061_W01_lean",
+          "path": "problem_61_finite_list_dependency_certificate_kernel/workstreams/P061-W01-finite-list-dependency-kernel/finite_list_dependency_kernel.lean",
+          "sha256": "fb0c170143ef60106c73371b9f21d3643676d2e7a9c17422402b36503fdb8f9f"
+        },
+        {
+          "expected_label": "supplied_dependency_mask_minimality",
+          "id": "P073_W01_report",
+          "path": "problem_73_dependency_mask_minimality_gate/workstreams/P073-W01-supplied-mask-minimality-gate/supplied_mask_minimality_report.json",
+          "sha256": "5e5cbbeb0d1a74e27b84a17250d6c56104be797a04f1edc603ff8af4d285cd61"
+        },
+        {
+          "expected_label": "supplied_dependency_mask_minimality",
+          "id": "P073_W02_bridge_note",
+          "path": "problem_73_dependency_mask_minimality_gate/workstreams/P073-W02-appendix-boundary-bridge/appendix_boundary_bridge.md",
+          "sha256": "57cbe23933fa72d922fdc65eae64b708722a2353404828858a2f9437d0d6723d"
+        }
+      ],
+      "status": "complete",
+      "work_order_id": "P094-W01-source-field-completeness-linter"
+    },
+    {
+      "commands": [
+        "python3 problem_94_relation_source_field_completeness_gate/workstreams/P094-W02-paper-table-packaging/package_w02_tables.py",
+        "python3 -m json.tool problem_94_relation_source_field_completeness_gate/workstreams/P094-W02-paper-table-packaging/publication_retained_field_gate.json >/dev/null"
+      ],
+      "outputs": [
+        {
+          "path": "problem_94_relation_source_field_completeness_gate/workstreams/P094-W02-paper-table-packaging/package_w02_tables.py",
+          "role": "P094 W02 packaging script",
+          "sha256": "eb84183da86ed8b430e54d658703099d822176ad156c336986ec34682fa9bf18"
+        },
+        {
+          "path": "problem_94_relation_source_field_completeness_gate/workstreams/P094-W02-paper-table-packaging/publication_retained_field_gate.json",
+          "role": "P094 W02 structured publication table",
+          "sha256": "b68bcda255247b757d47eb43b9e67aee073c0b7c35babfc62c0aed8f36d2d923"
+        },
+        {
+          "path": "problem_94_relation_source_field_completeness_gate/workstreams/P094-W02-paper-table-packaging/publication_retained_field_gate.md",
+          "role": "P094 W02 paper-facing retained-field gate table",
+          "sha256": "ae9ddba596dfe1eedba3392dde5501d1ff0770e32be866fd3ac1369099db9572"
+        },
+        {
+          "path": "problem_94_relation_source_field_completeness_gate/workstreams/P094-W02-paper-table-packaging/RESULT.md",
+          "role": "P094 W02 result note",
+          "sha256": "eee26b3027f6f3a5dbdf771534699aa61c21abb87104163aee1468fb629be159"
+        }
+      ],
+      "parameters": {
+        "derived_from_work_order_id": "P094-W01-source-field-completeness-linter",
+        "classification_basis": "checked W01 retained-field artifacts only",
+        "source_code_recomputation_counted_as_retained_field_pass": false
+      },
+      "sources": [
+        {
+          "path": "problem_94_relation_source_field_completeness_gate/workstreams/P094-W01-source-field-completeness-linter/source_field_completeness_report.json"
+        },
+        {
+          "path": "problem_94_relation_source_field_completeness_gate/workstreams/P094-W01-source-field-completeness-linter/required_field_table.json"
+        },
+        {
+          "path": "problem_94_relation_source_field_completeness_gate/workstreams/P094-W01-source-field-completeness-linter/required_field_table.md"
+        },
+        {
+          "path": "problem_94_relation_source_field_completeness_gate/workstreams/P094-W01-source-field-completeness-linter/RESULT.md"
+        }
+      ],
+      "status": "complete",
+      "work_order_id": "P094-W02-paper-table-packaging"
+    }
+  ],
+  "created_at": "2026-05-22T20:43:14Z",
+  "problem": "problem_94"
+}

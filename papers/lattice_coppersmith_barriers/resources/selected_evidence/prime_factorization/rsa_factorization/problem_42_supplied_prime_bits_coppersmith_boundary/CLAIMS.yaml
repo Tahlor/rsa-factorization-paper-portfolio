@@ -1,0 +1,23 @@
+claims:
+  - id: P042-C01-supplied-prime-bit-boundary-audit
+    status: supported
+    supported_by:
+      - problem_42_supplied_prime_bits_coppersmith_boundary/workstreams/P042-W01-supplied-prime-bit-boundary-audit/supplied_prime_bit_boundary_report.json
+      - problem_42_supplied_prime_bits_coppersmith_boundary/workstreams/P042-W01-supplied-prime-bit-boundary-audit/RESULT.md
+    statement: >-
+      A finite P042 audit row set separates supplied high-bit, low-bit, and
+      mixed prime-bit templates from public-N rewrites by requiring declared
+      external source fields, direct enumeration baselines, decisions, and
+      evidence paths before any lattice interpretation.
+    evidence_summary: >-
+      The W01 report contains 14 rows, zero expected-boundary mismatches,
+      direct enumeration counts for every nonpublic row, and inherited
+      rejection witnesses for public rewrite controls.
+    claim_limits: >-
+      Finite supplied-prime-bit source/accounting audit evidence only; no
+      LLL/BKZ success, Coppersmith recovery theorem, root recovery, RSA
+      factorization, ordinary-RSA leakage, or practical RSA-break claim.
+    next_action: >-
+      No further P042 solver action is open. The manager closed P042 as a
+      supplied-bit boundary note because no supplied-prime-bit row beats direct
+      enumeration under the predeclared comparison.

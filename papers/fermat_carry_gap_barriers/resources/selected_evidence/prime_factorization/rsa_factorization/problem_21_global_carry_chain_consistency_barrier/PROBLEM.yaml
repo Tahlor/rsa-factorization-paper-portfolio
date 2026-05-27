@@ -1,0 +1,64 @@
+problem:
+  id: problem_21
+  title: "Global Carry-Chain Consistency Barrier"
+  slug: global_carry_chain_consistency_barrier
+  created_at: 2026-05-21T23:27:24Z
+  source_candidate: "candidate_global_carry_chain_consistency_barrier_20260521T223521Z"
+  contribution_route: "barrier_result"
+  source_type: "self_originated"
+  summary: |-
+    Test whether global multiplication-carry consistency provides a real public-N factor-bit source beyond the closed local carry-window ambiguity theorem.
+  domain: "cryptanalysis"
+  field: "cryptanalysis"
+  progress_mode: "empirical_demo"
+  success_metric: |-
+    A reproducible JSON table over 24, 32, 40, and 48 bit generated semiprimes reports branch count, forced-bit fraction, contradictions, and runtime; positive continuation requires at least 25 percent factor-bit forcing on every sample at two adjacent sizes without false pruning.
+  baseline: |-
+    P008 proves local WECP-w carry-window ambiguity for all widths w >= 2, while the frontier carry/SAT references are only negative baselines for exact encodings. The baseline is width-1 branching plus the P008 local ambiguity family, not a solver leaderboard.
+  selection_score: "8"
+  selection_rationale: |-
+    Novelty/importance/tractability: tests the exact global mechanism not covered by P008, has an explicit forced-bit metric, and avoids solver-leaderboard claims.
+  first_artifact: |-
+    Implement a deterministic global-carry branch counter for public N, bit-length bounds, and schoolbook carry recurrences, then compare forced-bit yield and runtime against P008 WECP-w local ambiguity and naive balanced split enumeration.
+  claim_boundary: |-
+    Claims are limited to full schoolbook multiplication carry constraints for generated balanced RSA-style semiprimes under public N and bit-length bounds. No claim may assert practical RSA factoring or use private factor bits as inputs.
+  stop_condition: |-
+    Stop if the branch counter shows no stable forced-bit gain over P008 local ambiguity or if any gain requires seeded/private factor bits rather than public N and bit-length bounds.
+  paper_potential: |-
+    A precise carry-chain barrier note showing whether public multiplication carries give more than local ambiguity for RSA semiprime recovery.
+  next_thread_to_tug: |-
+    If global carry consistency forces a stable fraction of factor bits, isolate the recurrence invariant for a proof skeleton or Coppersmith handoff; otherwise write the branch-growth barrier and close the carry successor path.
+  right_problem_rationale: |-
+    It is RSA-semiprime-specific, source-backed by a closed carry-window theorem, and starts from a compact CPU-local experiment with a conservative barrier boundary.
+  deprecation_check: |-
+    This is not generic SAT intake or benchmark administration: it tests one precise RSA multiplication-carry mechanism that P008 explicitly left outside its local-window theorem.
+  source_motivation: |-
+    P008 closed only exact local WECP-w windows and left reopening conditions for a distinct RSA-specific carry-propagation mechanism. A global carry-consistency branch counter is the narrowest such successor.
+  data_and_compute_plan: |-
+    CPU-only exact backtracking over 24-48 bit generated semiprimes with deterministic seeds, recording branch counts, forced bits, contradictions, runtime, and cross-checks against P008 local witnesses. Optional Lean skeletons cover recurrence soundness for finite prefixes.
+  source_paths_or_urls:
+    - problem_8_carry_propagation_window_barrier/STATUS.md
+    - problem_8_carry_propagation_window_barrier/workstreams/P008-W04-all-width-local-ambiguity-proof/RESULT.md
+    - RESEARCH_FRONTIER_2026-05-21.md
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: "2026-05-21T23:56:30Z"
+  closed_by: "problem_21_manager"
+  close_reason: "route exhausted as a branch-growth barrier after W02 found no stable public carry-chain forcing invariant"
+  decision_basis: >-
+    Closed by manager review 2026-05-21T23:56:30Z: P021-W01 built a
+    deterministic CPU-local public-N schoolbook carry-prefix counter over two
+    generated balanced semiprime samples at each of 24, 32, 40, and 48 total
+    bits. The 24-bit and 32-bit rows completed exactly and met the small
+    adjacent-size positive continuation metric with no singleton mismatches,
+    but the 40-bit and 48-bit rows hit the 250,000 live-state cutoff after
+    19 processed columns with 262,144 live states and zero nonpublic forced-bit
+    fraction. P021-W02 explained the cutoff behavior from the public recurrence:
+    before the balanced top-bit column, each live prefix has exactly two
+    parity-compatible successors for the next factor-bit pair. This supports a
+    precise branch-growth barrier for the implemented carry-successor route,
+    not a Lean proof-check continuation, Coppersmith handoff, practical RSA
+    break, SAT/SMT result, GNFS result, or theorem for all global carry
+    mechanisms.

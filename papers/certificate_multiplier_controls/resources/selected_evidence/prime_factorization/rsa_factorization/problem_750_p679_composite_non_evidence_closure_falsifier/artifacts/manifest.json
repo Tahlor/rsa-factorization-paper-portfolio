@@ -1,0 +1,37 @@
+{
+  "problem": "problem_750",
+  "created_at": "2026-05-26T00:06:18Z",
+  "updated_at": "2026-05-26T00:20:11Z",
+  "artifacts": [
+    {
+      "path": "problem_750_p679_composite_non_evidence_closure_falsifier/workstreams/P750-W01-p679-composite-non-evidence-closure-falsifier/build_p679_composite_non_evidence_closure.py",
+      "kind": "builder",
+      "bytes": 20495,
+      "sha256": "16a48d8af07cf756fd9239077bd46d8366e9e8579daa12e18452c437b10743d1"
+    },
+    {
+      "path": "problem_750_p679_composite_non_evidence_closure_falsifier/workstreams/P750-W01-p679-composite-non-evidence-closure-falsifier/report.json",
+      "kind": "report_json",
+      "bytes": 33792,
+      "sha256": "e42189e8892e10e552b051cc4d265fb2b527a81c58cfc0c80ae15a35db480500"
+    },
+    {
+      "path": "problem_750_p679_composite_non_evidence_closure_falsifier/workstreams/P750-W01-p679-composite-non-evidence-closure-falsifier/composite_non_evidence_closure_rows.csv",
+      "kind": "evidence_csv",
+      "bytes": 23941,
+      "sha256": "d68a6ed457d1936ad819880ba356d6854910e169c32573ffd0ea0559c3178a35"
+    },
+    {
+      "path": "problem_750_p679_composite_non_evidence_closure_falsifier/workstreams/P750-W01-p679-composite-non-evidence-closure-falsifier/P679CompositeNonEvidenceClosure.lean",
+      "kind": "lean_skeleton",
+      "bytes": 798,
+      "sha256": "fb225d655e83a38bc85ce83b07a9c529c4adf63a5976c6be079b5e7d0bfd1d3f"
+    },
+    {
+      "path": "problem_750_p679_composite_non_evidence_closure_falsifier/workstreams/P750-W01-p679-composite-non-evidence-closure-falsifier/RESULT.md",
+      "kind": "result_note",
+      "bytes": 9255,
+      "sha256": "38c477de49cd24aa621ece9aa5999afcc9bc4509f7e525f8d267f5ab5ae50562"
+    }
+  ]
+}

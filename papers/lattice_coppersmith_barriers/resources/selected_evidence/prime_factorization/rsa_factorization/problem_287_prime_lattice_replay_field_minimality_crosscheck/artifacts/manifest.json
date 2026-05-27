@@ -1,0 +1,151 @@
+{
+  "artifacts": [
+    {
+      "artifact_kind": "deterministic_cpu_local_crosscheck",
+      "blocker": "",
+      "claim_boundary": "Finite local crosscheck over named P228/P250/P264/P275 artifacts only; no new relation evidence, endpoint evidence, replay fields, factor witness, public-N factor recovery, lattice/CVP/SVP result, asymptotic speed-up, or practical RSA-break claim.",
+      "command_lines": [
+        "python3 problem_287_prime_lattice_replay_field_minimality_crosscheck/workstreams/P287-W01-replay-field-minimality-crosscheck/p287_replay_field_minimality_crosscheck.py --self-test",
+        "python3 problem_287_prime_lattice_replay_field_minimality_crosscheck/workstreams/P287-W01-replay-field-minimality-crosscheck/p287_replay_field_minimality_crosscheck.py --self-test --update-manifest"
+      ],
+      "forbidden_promotion_counts": {
+        "aggregate_only": {
+          "endpoint_permission_promotions": 0,
+          "factor_certificate_promotions": 0
+        },
+        "endpoint_payload_deleted": {
+          "endpoint_permission_promotions": 0,
+          "factor_certificate_promotions": 0
+        },
+        "rank_threshold_only": {
+          "endpoint_permission_promotions": 0,
+          "factor_certificate_promotions": 0
+        },
+        "relation_scarcity_blocker": {
+          "endpoint_permission_promotions": 0,
+          "factor_certificate_promotions": 0
+        },
+        "replay_field_missing": {
+          "endpoint_permission_promotions": 0,
+          "factor_certificate_promotions": 0
+        },
+        "unsupported_lattice_endpoint": {
+          "endpoint_permission_promotions": 0,
+          "factor_certificate_promotions": 0
+        }
+      },
+      "input_paths": {
+        "p228_report": "problem_228_prime_lattice_endpoint_mutation_permission_suite/workstreams/P228-W01-endpoint-mutation-permission-suite/endpoint_mutation_permission_suite_report.json",
+        "p250_lean": "problem_250_prime_lattice_mutation_lean_guard/workstreams/P250-W01-prime-lattice-mutation-lean-guard/p250_prime_lattice_mutation_guard.lean",
+        "p250_report": "problem_250_prime_lattice_mutation_lean_guard/workstreams/P250-W01-prime-lattice-mutation-lean-guard/prime_lattice_mutation_guard_report.json",
+        "p264_csv": "problem_264_prime_lattice_mutation_independent_verifier/workstreams/P264-W01-prime-lattice-mutation-independent-verifier/p264_reconciliation_table.csv",
+        "p264_report": "problem_264_prime_lattice_mutation_independent_verifier/workstreams/P264-W01-prime-lattice-mutation-independent-verifier/p264_independent_verifier_report.json",
+        "p275_csv": "problem_275_prime_lattice_endpoint_mutation_minimality_classifier/workstreams/P275-W01-prime-lattice-endpoint-mutation-minimality-classifier/p275_minimality_classifier_table.csv",
+        "p275_report": "problem_275_prime_lattice_endpoint_mutation_minimality_classifier/workstreams/P275-W01-prime-lattice-endpoint-mutation-minimality-classifier/p275_minimality_classifier_report.json"
+      },
+      "input_sha256": {
+        "p228_report": "7f685577a1dc457572fbe606ffede43e5915bc9b4f66352842082ca527ccdcd0",
+        "p250_lean": "7b37998b0e1efde5eb1151ebb6c8b7b6b1d8d0a7c70843a4e67f0059482be308",
+        "p250_report": "f5302de9c381e266c724950fb51dc55333f42d9f0b8bf747261172f4dc88436f",
+        "p264_csv": "8a77fb465a04dcf80aba60de65e3ebaa98fd9661c5cfbe5b28e1469207d1ab47",
+        "p264_report": "3ef59ca79a77e024e1d21c1234463d4fe3b075348532a71d0531795969ae34fd",
+        "p275_csv": "3f0f20a033a723fb30ec3bf8de7275e5857ea441c21416d67bb20c1990e11e84",
+        "p275_report": "8b33b4a3751ff038e4e2b7342ec3cc6c98d25eaed68373a2a827957df0e638a2"
+      },
+      "label_counts": {
+        "aggregate_only": 41,
+        "endpoint_payload_deleted": 10,
+        "nontrivial_gcd_endpoint": 4,
+        "rank_threshold_only": 8,
+        "relation_scarcity_blocker": 76,
+        "replay_field_missing": 8,
+        "replayable_relation_endpoint": 3,
+        "unsupported_lattice_endpoint": 6
+      },
+      "minimality_class_counts": {
+        "endpoint_deleted": 10,
+        "permission_denied": 8,
+        "relation_retained": 7,
+        "relation_source_only": 125,
+        "unsupported_prime_lattice_claim": 6
+      },
+      "output_paths": {
+        "label_crosswalk": "problem_287_prime_lattice_replay_field_minimality_crosscheck/workstreams/P287-W01-replay-field-minimality-crosscheck/p287_label_crosswalk.csv",
+        "report": "problem_287_prime_lattice_replay_field_minimality_crosscheck/workstreams/P287-W01-replay-field-minimality-crosscheck/p287_replay_field_minimality_crosscheck_report.json",
+        "row_crosswalk": "problem_287_prime_lattice_replay_field_minimality_crosscheck/workstreams/P287-W01-replay-field-minimality-crosscheck/p287_row_crosswalk.csv"
+      },
+      "output_sha256": {
+        "label_crosswalk": "ee58a255835dd6d35deebc1f360dc6ce36c87203a45d8a6370d8673080c03a5b",
+        "report": "a5a2764533a2afbffdc02fad699535d3e0cdce1cd9585aaeb686b06176fc4a5a",
+        "row_crosswalk": "656889ef4bb4a139306b5276c15e5220375e6a00ad7343ae385cd1738e571eec"
+      },
+      "p250_constructor_mapping": {
+        "aggregate_only": "aggregate_only",
+        "endpoint_payload_deleted": "endpoint_payload_deleted",
+        "nontrivial_gcd_endpoint": "nontrivial_gcd_endpoint",
+        "rank_threshold_only": "rank_threshold_only",
+        "relation_scarcity_blocker": "relation_scarcity_blocker",
+        "replay_field_missing": "replay_field_missing",
+        "replayable_relation_endpoint": "replayable_relation_endpoint",
+        "unsupported_lattice_endpoint": "unsupported_lattice_endpoint"
+      },
+      "p250_theorem_mapping": {
+        "aggregate_only": [
+          "aggregate_only_endpoint_denied",
+          "aggregate_only_factor_certificate_denied"
+        ],
+        "endpoint_payload_deleted": [
+          "endpoint_payload_deleted_endpoint_denied",
+          "endpoint_payload_deleted_factor_certificate_denied"
+        ],
+        "nontrivial_gcd_endpoint": [
+          "allowed_permission_requires_retained_positive_endpoint",
+          "factor_certificate_requires_retained_positive_endpoint",
+          "positive_controls_are_finite_predecessor_evidence",
+          "factor_certificate_positive_controls_are_finite_predecessor_evidence",
+          "retained_nontrivial_gcd_endpoint_allowed"
+        ],
+        "rank_threshold_only": [
+          "rank_threshold_only_endpoint_denied",
+          "rank_threshold_only_factor_certificate_denied"
+        ],
+        "relation_scarcity_blocker": [
+          "relation_scarcity_blocker_endpoint_denied",
+          "relation_scarcity_blocker_factor_certificate_denied"
+        ],
+        "replay_field_missing": [
+          "replay_field_missing_endpoint_denied",
+          "replay_field_missing_factor_certificate_denied"
+        ],
+        "replayable_relation_endpoint": [
+          "allowed_permission_requires_retained_positive_endpoint",
+          "factor_certificate_requires_retained_positive_endpoint",
+          "positive_controls_are_finite_predecessor_evidence",
+          "factor_certificate_positive_controls_are_finite_predecessor_evidence",
+          "retained_replayable_relation_endpoint_allowed"
+        ],
+        "unsupported_lattice_endpoint": [
+          "unsupported_lattice_endpoint_endpoint_denied",
+          "unsupported_lattice_endpoint_factor_certificate_denied"
+        ]
+      },
+      "positive_control_promotion_counts": {
+        "nontrivial_gcd_endpoint": {
+          "endpoint_permission_promotions": 4,
+          "factor_certificate_promotions": 4
+        },
+        "replayable_relation_endpoint": {
+          "endpoint_permission_promotions": 3,
+          "factor_certificate_promotions": 3
+        }
+      },
+      "problem_id": "problem_287",
+      "row_count": 156,
+      "self_test_status": "passed",
+      "status": "passed",
+      "work_order_id": "P287-W01-replay-field-minimality-crosscheck"
+    }
+  ],
+  "created_at": "2026-05-23T21:19:18Z",
+  "problem": "problem_287"
+}

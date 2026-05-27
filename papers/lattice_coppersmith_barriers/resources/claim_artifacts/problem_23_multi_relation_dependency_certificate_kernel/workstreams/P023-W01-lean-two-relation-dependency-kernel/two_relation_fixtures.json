@@ -1,0 +1,72 @@
+{
+  "schema": "p023.two_relation_dependency_fixture.v1",
+  "notes": {
+    "proof_carrying_fields": [
+      "N",
+      "rows[].x",
+      "rows[].y",
+      "aggregate_x",
+      "aggregate_y"
+    ],
+    "precheck_only_fields": [
+      "case_id",
+      "description",
+      "gcd_branch",
+      "expected"
+    ]
+  },
+  "cases": [
+    {
+      "case_id": "accepted_nontrivial_gcd",
+      "description": "Two valid rows over N=15 produce aggregate square congruence 4^2 = 1^2 mod 15 and gcd(4-1, 15)=3.",
+      "N": 15,
+      "rows": [
+        {"x": 2, "y": 4},
+        {"x": 2, "y": 4}
+      ],
+      "aggregate_x": 4,
+      "aggregate_y": 1,
+      "gcd_branch": "minus",
+      "expected": {
+        "status": "accept",
+        "kind": "nontrivial",
+        "gcd": 3
+      }
+    },
+    {
+      "case_id": "accepted_trivial_gcd",
+      "description": "Two valid rows over N=15 produce aggregate square congruence 16^2 = 1^2 mod 15 and the minus gcd is the trivial divisor N.",
+      "N": 15,
+      "rows": [
+        {"x": 2, "y": 4},
+        {"x": 8, "y": 4}
+      ],
+      "aggregate_x": 16,
+      "aggregate_y": 1,
+      "gcd_branch": "minus",
+      "expected": {
+        "status": "accept",
+        "kind": "trivial_N",
+        "gcd": 15
+      }
+    },
+    {
+      "case_id": "rejected_invalid_dependency",
+      "description": "Rows are individually valid, but aggregate_y=2 is not a square root of y1*y2 mod 15.",
+      "N": 15,
+      "rows": [
+        {"x": 2, "y": 4},
+        {"x": 2, "y": 4}
+      ],
+      "aggregate_x": 4,
+      "aggregate_y": 2,
+      "gcd_branch": "minus",
+      "expected": {
+        "status": "reject",
+        "reason": "dependency_square_mismatch",
+        "lhs": 4,
+        "rhs": 1
+      }
+    }
+  ]
+}

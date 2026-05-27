@@ -1,0 +1,61 @@
+problem:
+  id: problem_70
+  title: "Public Product Residue Multiplicity Lean Barrier"
+  slug: public_product_residue_multiplicity_lean_barrier
+  created_at: 2026-05-22T09:19:43Z
+  source_candidate: "candidate_public_product_residue_multiplicity_lean_barrier_20260522T083854Z"
+  contribution_route: "unpublished_formalization"
+  source_type: "self_originated"
+  summary: |-
+    Formalize the public product-residue multiplicity barrier so residue singleton claims require an explicit nonpublic source.
+  domain: "formal_methods"
+  field: "formal_methods"
+  progress_mode: "lean_proof"
+  success_metric: |-
+    Lean checks one non-singleton public-product residue theorem and CPU replay reports zero mismatch against at least eight product-only P056 rows.
+  baseline: |-
+    P022 public residue-pair entropy gate and P056 product-plus-explicit-source source gate.
+  selection_score: "9"
+  selection_rationale: |-
+    This is a reusable source-boundary proof target adjacent to closed residue gates, not another residue catalogue.
+  first_artifact: |-
+    Define a Lean predicate for ordered unit factor-residue pairs with product N mod M and prove or block a finite non-singleton witness lemma for one composite modulus row.
+  claim_boundary: |-
+    Claims are limited to public product residues modulo M and explicitly labelled residue side information. No claim treats product compatibility alone as factor leakage or asserts practical factor recovery.
+  stop_condition: |-
+    Stop if the selected modulus cannot be expressed without ad hoc finite enumeration in Lean or if no statement survives beyond P022 prose.
+  paper_potential: |-
+    A Lean-backed source gate showing public product residues preserve inverse-pair ambiguity unless an external residue source is declared.
+  next_thread_to_tug: |-
+    Start from the P022 unit inverse graph for M=15 or M=21, then replay the matching P056 product-only rows as fixtures.
+  right_problem_rationale: |-
+    Fits the frontier as a semiprime-specific residue barrier that can begin with a small Lean proof and CPU replay.
+  deprecation_check: |-
+    Deprecate if the theorem is fully subsumed by P022's proof note with no reusable Lean predicate, or if singleton rows require explicit p mod M leakage already classified by P056.
+  source_motivation: |-
+    P022 and P056 both isolate public product-residue ambiguity, but the reusable checked theorem layer remains absent.
+  data_and_compute_plan: |-
+    Lean theorem skeleton for finite modular inverse-pair multiplicity plus CPU replay over P022/P056 JSON rows. No broad search, remote compute, GPU work, paid APIs, private credentials, or GNFS tuning.
+  source_paths_or_urls:
+    - problem_22_public_residue_pair_entropy_gate/workstreams/P022-W02-unit-graph-proof-note/NOTE.md
+    - problem_22_public_residue_pair_entropy_gate/workstreams/P022-W01-residue-pair-entropy-catalogue/residue_pair_entropy_catalogue.json
+    - problem_56_product_plus_sum_residue_source_gate/STATUS.md
+    - problem_56_product_plus_sum_residue_source_gate/workstreams/P056-W01-product-plus-sum-residue-source-gate/product_plus_source_gate_report.json
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: 2026-05-22T09:45:24Z
+  closed_by: "problem_70_manager"
+  close_reason: "success metric met; bounded Lean-backed public product-residue source gate completed"
+  close_decision_basis: |-
+    P070-W01 and P070-W02 are complete. W01 Lean-checks the finite theorem
+    M15_residue4_public_product_non_singleton and replays 12 P056 product-only
+    rows for M = 15 and M = 21 with zero phi(M), P056 count, or
+    product_only_count mismatches. W02 Lean-checks
+    publicProductUnit_firstProjection_bijective_of_unique_second, a general
+    projection-bijection theorem under the explicit HasUniqueCompatibleSecond
+    source-gate assumption. The original success metric is met, and a further
+    W03 would be a broader modular-inverse library formalization rather than a
+    distinct RSA-factorization-specific active route. P070 is closed as a
+    bounded source-boundary artifact.

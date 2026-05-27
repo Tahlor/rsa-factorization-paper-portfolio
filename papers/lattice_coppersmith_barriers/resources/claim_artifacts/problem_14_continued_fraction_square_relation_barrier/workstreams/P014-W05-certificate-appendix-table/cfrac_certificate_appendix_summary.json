@@ -1,0 +1,242 @@
+{
+  "work_order_id": "P014-W05-certificate-appendix-table",
+  "problem_id": "problem_14",
+  "generated_at_utc": "2026-05-21T23:21:56Z",
+  "status": "passed",
+  "validation": {
+    "mismatch_count": 0,
+    "mismatches": [],
+    "reference_alignment_mismatch_count": 0,
+    "certificate_validation_mismatch_count": 0,
+    "certificate_counts": {
+      "total": 19772,
+      "by_row_id": {
+        "32-0": 11417,
+        "32-1": 4917,
+        "40-0": 1139,
+        "40-1": 1578,
+        "48-0": 300,
+        "48-1": 219,
+        "56-0": 16,
+        "56-1": 186
+      },
+      "by_bit_size": {
+        "32": 16334,
+        "40": 2717,
+        "48": 519,
+        "56": 202
+      }
+    },
+    "w04_status": "passed",
+    "w03_status": "failed",
+    "w03_mismatch_count": 4,
+    "w04_drift_mismatch_count": 0
+  },
+  "parameters_checked": {
+    "bits": [
+      32,
+      40,
+      48,
+      56
+    ],
+    "convergent_cap": 100000,
+    "corrected_formula": "x = prod(p_k) mod N; y = sqrt(prod(r_k)) mod N; no prod(q_k) factor",
+    "factor_base": [
+      2,
+      3,
+      5,
+      7,
+      11,
+      13,
+      17,
+      19,
+      23,
+      29,
+      31,
+      37,
+      41,
+      43,
+      47,
+      53,
+      59,
+      61,
+      67,
+      71,
+      73,
+      79,
+      83,
+      89,
+      97
+    ],
+    "factor_base_bound": 97,
+    "samples_per_bits": 2,
+    "seed": 20260521
+  },
+  "appendix_table_rows": [
+    {
+      "bit_size": 32,
+      "sample_count": 2,
+      "convergents_tested": 200000,
+      "relations": 32651,
+      "relation_yield_per_100k": 16325.5,
+      "p003_baseline_per_100k": 9.67,
+      "p004_baseline_per_100k": 6.922,
+      "dependency_count": 32629,
+      "corrected_nontrivial_gcd_certificate_count": 16334,
+      "three_x_gate_status": "pass"
+    },
+    {
+      "bit_size": 40,
+      "sample_count": 2,
+      "convergents_tested": 200000,
+      "relations": 5512,
+      "relation_yield_per_100k": 2756.0,
+      "p003_baseline_per_100k": 1.128,
+      "p004_baseline_per_100k": 0.675,
+      "dependency_count": 5491,
+      "corrected_nontrivial_gcd_certificate_count": 2717,
+      "three_x_gate_status": "pass"
+    },
+    {
+      "bit_size": 48,
+      "sample_count": 2,
+      "convergents_tested": 200000,
+      "relations": 1113,
+      "relation_yield_per_100k": 556.5,
+      "p003_baseline_per_100k": 0.174,
+      "p004_baseline_per_100k": 0.169,
+      "dependency_count": 1090,
+      "corrected_nontrivial_gcd_certificate_count": 519,
+      "three_x_gate_status": "pass"
+    },
+    {
+      "bit_size": 56,
+      "sample_count": 2,
+      "convergents_tested": 200000,
+      "relations": 469,
+      "relation_yield_per_100k": 234.5,
+      "p003_baseline_per_100k": 0.0,
+      "p004_baseline_per_100k": 0.0,
+      "dependency_count": 446,
+      "corrected_nontrivial_gcd_certificate_count": 202,
+      "three_x_gate_status": "pass"
+    }
+  ],
+  "deterministic_certificate_selection_rule": "For each bit size, sort W04 corrected certificates by row_id, first_convergent_index, last_convergent_index, dependency_size, x_mod_N, corrected_y_mod_N, factor, and cofactor; select the first record.",
+  "selected_certificates": [
+    {
+      "cofactor": 47609,
+      "corrected_y_mod_N": 167257142,
+      "dependency_size": 9,
+      "factor": 50129,
+      "first_convergent_index": 7,
+      "gcd_side": "minus",
+      "last_convergent_index": 59,
+      "row_id": "32-0",
+      "x_mod_N": 2259992505,
+      "x_square_mod_N": 677377927,
+      "y_square_mod_N": 677377927,
+      "N": 2386591561,
+      "bit_size": 32
+    },
+    {
+      "cofactor": 772691,
+      "corrected_y_mod_N": 581754247932,
+      "dependency_size": 5,
+      "factor": 1006433,
+      "first_convergent_index": 0,
+      "gcd_side": "minus",
+      "last_convergent_index": 412,
+      "row_id": "40-0",
+      "x_mod_N": 589487679104,
+      "x_square_mod_N": 478008653439,
+      "y_square_mod_N": 478008653439,
+      "N": 777661721203,
+      "bit_size": 40
+    },
+    {
+      "cofactor": 15955553,
+      "corrected_y_mod_N": 170592619017314,
+      "dependency_size": 35,
+      "factor": 12649111,
+      "first_convergent_index": 227,
+      "gcd_side": "minus",
+      "last_convergent_index": 2342,
+      "row_id": "48-0",
+      "x_mod_N": 65929738344017,
+      "x_square_mod_N": 24951686414847,
+      "y_square_mod_N": 24951686414847,
+      "N": 201823560963383,
+      "bit_size": 48
+    },
+    {
+      "cofactor": 259598453,
+      "corrected_y_mod_N": 7701982491835558,
+      "dependency_size": 6,
+      "factor": 142410007,
+      "first_convergent_index": 892,
+      "gcd_side": "minus",
+      "last_convergent_index": 33822,
+      "row_id": "56-0",
+      "x_mod_N": 1224088357892127,
+      "x_square_mod_N": 36133692521733602,
+      "y_square_mod_N": 36133692521733602,
+      "N": 36969417508919171,
+      "bit_size": 56
+    }
+  ],
+  "w02_compact_recovery_dispositions": [
+    {
+      "record_id": "32-0:factor_recovery_sample[0]",
+      "row_id": "32-0",
+      "original_square_congruence_valid": false,
+      "corrected_square_congruence_valid": true,
+      "corrected_nontrivial_gcd": true,
+      "decision": "repairable_with_corrected_y",
+      "corrected_y_mod_N": 1811955009,
+      "corrected_plus_gcd": 50129,
+      "corrected_minus_gcd": 47609
+    },
+    {
+      "record_id": "32-0:factor_recovery_sample[1]",
+      "row_id": "32-0",
+      "original_square_congruence_valid": false,
+      "corrected_square_congruence_valid": true,
+      "corrected_nontrivial_gcd": false,
+      "decision": "excluded_trivial_under_corrected_formula",
+      "corrected_y_mod_N": 1864461850,
+      "corrected_plus_gcd": 1,
+      "corrected_minus_gcd": 2386591561
+    },
+    {
+      "record_id": "32-0:factor_recovery_sample[2]",
+      "row_id": "32-0",
+      "original_square_congruence_valid": false,
+      "corrected_square_congruence_valid": true,
+      "corrected_nontrivial_gcd": true,
+      "decision": "repairable_with_corrected_y",
+      "corrected_y_mod_N": 1535759490,
+      "corrected_plus_gcd": 47609,
+      "corrected_minus_gcd": 50129
+    },
+    {
+      "record_id": "32-1:factor_recovery_sample[0]",
+      "row_id": "32-1",
+      "original_square_congruence_valid": false,
+      "corrected_square_congruence_valid": true,
+      "corrected_nontrivial_gcd": false,
+      "decision": "excluded_trivial_under_corrected_formula",
+      "corrected_y_mod_N": 753930672,
+      "corrected_plus_gcd": 1,
+      "corrected_minus_gcd": 2954349899
+    }
+  ],
+  "source_artifacts": {
+    "w02_work_order_id": "P014-W02-optimized-cfrac-benchmark",
+    "w03_work_order_id": "P014-W03-cfrac-certificate-check",
+    "w04_work_order_id": "P014-W04-cfrac-y-construction-correction",
+    "w02_source_sha256_in_w03": "582eb03eec52c9cdbe5b2d97133311551bad7058c40b70d1f7b54c13aabe1401",
+    "w02_source_sha256_in_w04": "582eb03eec52c9cdbe5b2d97133311551bad7058c40b70d1f7b54c13aabe1401"
+  },
+  "claim_boundary": "Appendix extraction and validation only for the deterministic W02 32-56 bit toy grid with seed 20260521, factor-base bound 97, two samples per bit size, and 100000 convergents per sample. This does not claim a practical RSA break, asymptotic improvement, GNFS success, a larger sweep, hidden factor-derived parameter selection, lattice or Coppersmith progress, or Lean proof support."
+}

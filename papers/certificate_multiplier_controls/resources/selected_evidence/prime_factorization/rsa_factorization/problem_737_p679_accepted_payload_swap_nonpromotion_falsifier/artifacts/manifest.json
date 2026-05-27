@@ -1,0 +1,151 @@
+{
+  "artifacts": [
+    {
+      "id": "P737-W01-p679-accepted-payload-swap-nonpromotion-falsifier",
+      "type": "worker_artifact",
+      "schema_version": "p737_p679_accepted_payload_swap_manifest_v1",
+      "status": "complete",
+      "claim_boundary": "Finite adversarial witness/payload-swap test over completed toy RSA-semiprime P722, P729, P730, and P732 artifacts only, with P733, P734, P735, and P736 used as duplicate-sensitive controls. No new certificate construction, factor search, relation generation, Coppersmith/lattice/GNFS execution, GPU/remote compute, or practical RSA-break claim.",
+      "counters": {
+        "accepted_original_rows": 136,
+        "accepted_extension_rows": 104,
+        "accepted_payload_packages": 240,
+        "generated_nonself_payload_swap_mutations": 57360,
+        "payload_swap_admission_count": 0,
+        "p011_validator_acceptance_after_payload_swap_count": 0,
+        "original_class_misclassification_count": 0,
+        "extension_class_misclassification_count": 0,
+        "invented_payload_field_count": 0,
+        "inferred_row_identity_count": 0,
+        "predecessor_rows_promoted_as_new_factor_evidence": 0,
+        "solver_execution_count": 0,
+        "factor_search_count": 0,
+        "coppersmith_execution_count": 0,
+        "lattice_reduction_execution_count": 0,
+        "gnfs_execution_count": 0,
+        "remote_or_gpu_execution_count": 0,
+        "unsupported_factor_claims": 0,
+        "missing_input_count": 0,
+        "unparsable_input_count": 0
+      },
+      "duplicate_boundary": {
+        "nonduplicate_delta": "accepted-to-accepted ordered nonself witness/payload-package swap corpus over P732 original and extension accepted rows",
+        "predecessor_rows_promoted_as_new_factor_evidence": 0,
+        "borrowed_payload_packages_promoted_as_same_row_evidence": 0,
+        "p733_p734_p735_p736_used_as_duplicate_sensitive_controls_only": true
+      },
+      "input_paths": [
+        "agent_scheduler/RESEARCH_AGENT_SYSTEM.md",
+        "agent_scheduler/PAPER_DEVELOPMENT_PROTOCOL.md",
+        "agent_scheduler/prompts/worker_turn_v2.md",
+        "../reports/portfolio_graph/portfolio_graph.md",
+        "../reports/portfolio_graph/duplicate_risk_report.md",
+        "../reports/portfolio_graph/watch_status.json",
+        "../reports/research_directions/research_directions.md",
+        "../reports/research_directions/archive_index.md",
+        "../reports/research_directions/research_directions.json",
+        "../reports/research_directions/papers/certificate_multiplier_controls.md",
+        "problem_722_p679_accepted_witness_validator_replay_manifest/workstreams/P722-W01-p679-accepted-witness-validator-replay/report.json",
+        "problem_722_p679_accepted_witness_validator_replay_manifest/workstreams/P722-W01-p679-accepted-witness-validator-replay/p679_validator_replay_rows.csv",
+        "problem_729_p679_certificate_boundary_partition_theorem/workstreams/P729-W01-p679-certificate-boundary-partition-theorem/report.json",
+        "problem_729_p679_certificate_boundary_partition_theorem/workstreams/P729-W01-p679-certificate-boundary-partition-theorem/p679_certificate_boundary_partition_rows.csv",
+        "problem_730_p679_family_adapter_extension_partition/workstreams/P730-W01-p679-family-adapter-extension-partition/report.json",
+        "problem_730_p679_family_adapter_extension_partition/workstreams/P730-W01-p679-family-adapter-extension-partition/extension_partition_rows.csv",
+        "problem_732_p679_original_extension_certificate_admission_surface/workstreams/P732-W01-p679-original-extension-certificate-admission-surface/report.json",
+        "problem_732_p679_original_extension_certificate_admission_surface/workstreams/P732-W01-p679-original-extension-certificate-admission-surface/p679_admission_surface_rows.csv",
+        "problem_733_p679_original_required_field_deletion_falsifier/workstreams/P733-W01-p679-original-required-field-deletion-falsifier/report.json",
+        "problem_734_p679_admission_key_collision_falsifier/workstreams/P734-W01-p679-admission-key-collision-falsifier/report.json",
+        "problem_735_p679_denied_source_splice_nonpromotion_falsifier/workstreams/P735-W01-p679-denied-source-splice-nonpromotion-falsifier/report.json",
+        "problem_736_p679_accepted_source_swap_nonpromotion_falsifier/workstreams/P736-W01-p679-accepted-source-swap-nonpromotion-falsifier/report.json"
+      ],
+      "output_paths": [
+        {
+          "kind": "builder",
+          "path": "problem_737_p679_accepted_payload_swap_nonpromotion_falsifier/workstreams/P737-W01-p679-accepted-payload-swap-nonpromotion-falsifier/build_p679_accepted_payload_swap.py",
+          "sha256": "ac05f31b9a4305fa043fbb3c80b88f1a20fdf7cbf20e435fd64bff95819107bb"
+        },
+        {
+          "kind": "report_json",
+          "path": "problem_737_p679_accepted_payload_swap_nonpromotion_falsifier/workstreams/P737-W01-p679-accepted-payload-swap-nonpromotion-falsifier/report.json",
+          "sha256": "970e77a395985c7974a8e192badf9ba821c06607e07c2dfbf77e37507df3b355"
+        },
+        {
+          "kind": "accepted_payload_swap_rows_csv",
+          "path": "problem_737_p679_accepted_payload_swap_nonpromotion_falsifier/workstreams/P737-W01-p679-accepted-payload-swap-nonpromotion-falsifier/accepted_payload_swap_rows.csv",
+          "rows": 57360,
+          "sha256": "2690d97f888807f02b8a1883b9d51ffde695f2d861c83d12030692ade3af33e2"
+        },
+        {
+          "kind": "lean_skeleton",
+          "path": "problem_737_p679_accepted_payload_swap_nonpromotion_falsifier/workstreams/P737-W01-p679-accepted-payload-swap-nonpromotion-falsifier/P679AcceptedPayloadSwap.lean",
+          "sha256": "98f0eedda81d59a422a0fd7ae09c7c9feaeb8911b8f483b75b158e47fffacb4c"
+        },
+        {
+          "kind": "result_note",
+          "path": "problem_737_p679_accepted_payload_swap_nonpromotion_falsifier/workstreams/P737-W01-p679-accepted-payload-swap-nonpromotion-falsifier/RESULT.md",
+          "sha256": "8ff2820d228ec3321793c5207efb53d4eb6e21ccdf6f79d7b3a89427cad7a6bd"
+        },
+        {
+          "kind": "status",
+          "path": "problem_737_p679_accepted_payload_swap_nonpromotion_falsifier/STATUS.md",
+          "sha256": "ed1a71bd6cedcc4ecef67c24e6d357daf3d0b8d5581a61670d8988bad832afb7"
+        },
+        {
+          "kind": "claims",
+          "path": "problem_737_p679_accepted_payload_swap_nonpromotion_falsifier/CLAIMS.yaml",
+          "sha256": "1a74f061402fe5d8abc92c71dfa34e3b0a6849ef5bb502daa4d69ceff3c8a8a6"
+        },
+        {
+          "kind": "backlog",
+          "path": "problem_737_p679_accepted_payload_swap_nonpromotion_falsifier/BACKLOG.md",
+          "sha256": "25ca7beaaf321ba761361feb33fde6e030233c0aab6799882b8464f569251228"
+        },
+        {
+          "kind": "handoff",
+          "path": "problem_737_p679_accepted_payload_swap_nonpromotion_falsifier/HANDOFF.md",
+          "sha256": "e88c8a9647f24ddf43e74f64d14c713a072f15cb1b231fda297eaebb8ffcd4ba"
+        },
+        {
+          "kind": "paper_plan",
+          "path": "problem_737_p679_accepted_payload_swap_nonpromotion_falsifier/PAPER_PLAN.md",
+          "sha256": "925e4a31cb4f73af40a4043c532679f7e79bfcca0488f7f9dd67686d5f3f8725"
+        },
+        {
+          "kind": "working_paper",
+          "path": "problem_737_p679_accepted_payload_swap_nonpromotion_falsifier/WORKING_PAPER.md",
+          "sha256": "13f73f51f34e119b86dc2790b06e2fd3120e6fbac8c6809f8864a827f76f8272"
+        },
+        {
+          "kind": "dead_end_ledger",
+          "path": "problem_737_p679_accepted_payload_swap_nonpromotion_falsifier/DEAD_END_LEDGER.md",
+          "sha256": "e48ca3f937b76d7c228ec9a8352f7992a04f8541f0f9362e30549e43f7091624"
+        },
+        {
+          "kind": "problem_state",
+          "path": "problem_737_p679_accepted_payload_swap_nonpromotion_falsifier/PROBLEM.yaml",
+          "sha256": "442b13f96f58ffab4f2e7e18ba60a81dfe1a56fabd4c5699dfb8c82e8fb16acf"
+        },
+        {
+          "kind": "work_order",
+          "path": "problem_737_p679_accepted_payload_swap_nonpromotion_falsifier/work_orders/P737-W01-p679-accepted-payload-swap-nonpromotion-falsifier.yaml",
+          "sha256": "b5694ab75bd88bd38d39484898f872bfddb04adf5a90145b2ce6150a9a1a3586"
+        }
+      ],
+      "publication_effect": "adds mixed JSON/CSV/Lean nonpromotion evidence for the certificate_multiplier_controls lane",
+      "validation": [
+        "python3 -m py_compile build_p679_accepted_payload_swap.py",
+        "python3 build_p679_accepted_payload_swap.py with the work-order arguments",
+        "python3 -m json.tool report.json",
+        "python3 CSV header and 57,360-row parse check",
+        "lean P679AcceptedPayloadSwap.lean",
+        "python3 -m json.tool artifacts/manifest.json",
+        "rg forbidden-token scan over W01 workstream"
+      ],
+      "blockers": []
+    }
+  ],
+  "created_at": "2026-05-25T13:57:46Z",
+  "problem": "problem_737",
+  "updated_at": "2026-05-25T14:03:31Z",
+  "work_order_id": "P737-W01-p679-accepted-payload-swap-nonpromotion-falsifier"
+}

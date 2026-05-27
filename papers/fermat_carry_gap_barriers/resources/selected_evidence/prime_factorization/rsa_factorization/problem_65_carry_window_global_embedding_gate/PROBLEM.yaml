@@ -1,0 +1,62 @@
+problem:
+  id: problem_65
+  title: "Carry Window Global Embedding Gate"
+  slug: carry_window_global_embedding_gate
+  created_at: 2026-05-22T08:42:40Z
+  source_candidate: "candidate_carry_window_global_embedding_gate_20260522T083854Z"
+  contribution_route: "barrier_result"
+  source_type: "self_originated"
+  summary: |-
+    Test whether local carry-window ambiguity witnesses survive global schoolbook prefix constraints in bounded RSA-style semiprime rows.
+  domain: "cryptanalysis"
+  field: "cryptanalysis"
+  progress_mode: "empirical_demo"
+  success_metric: |-
+    A reproducible benchmark covers at least 30 toy prefix/window rows, reports branch-count and witness-survival metrics, and records zero arithmetic consistency mismatches.
+  baseline: |-
+    P008 all-width local carry-window ambiguity theorem, P021 global carry-prefix growth benchmark, and P060 recurrence wrapper theorem.
+  selection_score: "8"
+  selection_rationale: |-
+    The active set has closed local and prefix carry barriers, but not their finite interaction; this candidate tests that precise gap without broadening into solvers.
+  first_artifact: |-
+    Create a reproducible benchmark that tries to embed P008 local ambiguity witnesses into P021-style prefix states for generated 24-40 bit semiprimes, recording success, failure reason, and branch counts.
+  claim_boundary: |-
+    Claims are limited to bounded carry-window or carry-prefix ambiguity witnesses for schoolbook multiplication. No global factor recovery, Coppersmith leak, SAT/SMT solver claim, or practical RSA break is claimed.
+  stop_condition: |-
+    Stop if no embedding can be stated without factor-derived state labels, or if every successful embedding is already exactly a P008 local witness with no global prefix check.
+  paper_potential: |-
+    A finite bridge table showing when local carry-window ambiguity persists under adjacent global prefix constraints.
+  next_thread_to_tug: |-
+    Start with the width-3 P008 witness and the smallest P021 fixture, then test whether the local alternate completion survives adjacent global carry equations.
+  right_problem_rationale: |-
+    Fits the frontier as a carry-propagation barrier with a bounded CPU-local first artifact.
+  deprecation_check: |-
+    Deprecate if embedding the local ambiguity into global prefixes requires unsupported hidden choices or if it duplicates P008/P060 without a new witness catalogue.
+  source_motivation: |-
+    P008 proves all-width local ambiguity and P060 proves early-prefix two-successor behavior. Their interaction is a precise barrier candidate for future carry mechanisms.
+  data_and_compute_plan: |-
+    CPU-local embedding search on toy schoolbook rows plus optional Lean witness skeleton for a selected row. No remote compute, GPU work, paid APIs, private credentials, solver farms, or GNFS/lattice tuning.
+  source_paths_or_urls:
+    - problem_8_carry_propagation_window_barrier/STATUS.md
+    - problem_8_carry_propagation_window_barrier/workstreams/P008-W04-all-width-local-ambiguity-proof/NOTE.md
+    - problem_21_global_carry_chain_consistency_barrier/workstreams/P021-W02-carry-prefix-growth-note/RESULT.md
+    - problem_60_carry_prefix_doubling_lean_barrier/STATUS.md
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: 2026-05-22T08:57:22Z
+  closed_by: "problem_65_manager"
+  close_reason: "route exhausted; W01 found no nonduplicate adjacent public-prefix survivor"
+  close_decision_basis: |-
+    P065-W01 completed the required deterministic CPU-local bridge benchmark.
+    It generated six balanced odd semiprime samples at 24, 32, and 40 total
+    bits and checked 252 P008-completion variant rows over 126 unique
+    prefix/window placements. The report records zero arithmetic consistency
+    mismatches, zero generated true-factor containment losses, and no use of
+    true factors for public-state pruning. It found 30 public P008-pattern
+    rows and four survivor rows, but every survivor is a window-start-0
+    lower-bit P008 duplicate with no adjacent global prefix check. There are
+    zero nonduplicate adjacent P021-style public-prefix survivors. A successor
+    P065 work order would therefore be duplicate P008/P021/P060 packaging or
+    a widened solver route, not a distinct CPU-local RSA-factorization task.

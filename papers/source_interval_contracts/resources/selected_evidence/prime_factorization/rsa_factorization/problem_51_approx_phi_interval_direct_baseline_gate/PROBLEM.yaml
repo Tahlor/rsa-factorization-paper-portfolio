@@ -1,0 +1,61 @@
+problem:
+  id: problem_51
+  title: "Approximate Phi Interval Direct-Baseline Gate"
+  slug: approx_phi_interval_direct_baseline_gate
+  created_at: 2026-05-22T07:01:18Z
+  source_candidate: "candidate_approx_phi_interval_direct_baseline_gate_20260522T063837Z"
+  contribution_route: "barrier_result"
+  source_type: "self_originated"
+  summary: |-
+    Build a finite side-information boundary for approximate phi(N) intervals by comparing induced discriminant candidates with direct factor-interval enumeration.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "empirical_demo"
+  success_metric: |-
+    A reproducible benchmark report covers at least 120 approximate-phi rows with zero interval-arithmetic mismatches and names whether any row beats direct factor-interval enumeration by a predeclared 10x metric.
+  baseline: |-
+    P030 exact supplied-phi bridge, P015 exact-D recovery, and P019 direct interval enumeration.
+  selection_score: "9"
+  selection_rationale: |-
+    It extends a closed exact-leak certificate into a falsifiable approximate-leak gate with a named baseline.
+  first_artifact: |-
+    Create a deterministic JSON catalogue for supplied intervals phi_hat +/- E, recording induced s=p+q intervals, discriminant-square candidates, direct p-enumeration counts, and exact-phi acceptance rows.
+  claim_boundary: |-
+    Claims are limited to explicitly supplied approximate phi(N) interval records and their exact direct-enumeration baseline. No ordinary public-N leakage, Coppersmith speed-up, side-channel collection, or practical RSA break is claimed.
+  stop_condition: |-
+    Stop if every approximate-phi row reduces to direct interval enumeration with no sharper certificate boundary, or if the route depends on unmodeled side-channel acquisition.
+  paper_potential: |-
+    A finite side-information table showing when approximate phi intervals are only direct enumeration and when exact rows recover factors.
+  next_thread_to_tug: |-
+    Seed the table with exact P030 phi fixtures, then widen phi by fixed error radii and compare candidate counts against direct p-interval enumeration.
+  right_problem_rationale: |-
+    Fits the frontier as a precise RSA leakage-barrier candidate with CPU-local first evidence and conservative source discipline.
+  deprecation_check: |-
+    Deprecate if the candidate becomes a generic leakage survey or if no row supports a statement beyond the existing direct-enumeration baseline.
+  source_motivation: |-
+    P030 closes exact supplied phi/lambda certificates, while P015 and P019 show exact-D and interval baselines. Approximate phi claims need a direct enumeration gate before being treated as factor recovery.
+  data_and_compute_plan: |-
+    CPU-local enumeration of toy balanced semiprimes, supplied phi-interval rows, discriminant-square checks, and direct interval baselines. No lattice sweeps, GNFS tuning, remote compute, paid APIs, private credentials, or accelerators.
+  source_paths_or_urls:
+    - problem_30_totient_carmichael_leak_certificate_boundary/workstreams/P030-W02-paper-integration-boundary-note/THEOREM_TABLE_BOUNDARY_NOTE.md
+    - problem_30_totient_carmichael_leak_certificate_boundary/workstreams/P030-W02-paper-integration-boundary-note/fixture_table_summary.json
+    - problem_15_discriminant_residue_ambiguity_barrier/workstreams/P015-W02-exact-d-proof-and-ambiguity-certificate/EXACT_D_THEOREM_TARGET.md
+    - problem_19_reciprocal_quotient_leakage_barrier/workstreams/P019-W01-reciprocal-quotient-leakage-catalogue/reciprocal_quotient_catalogue.json
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: 2026-05-22T07:04:38Z
+  closed_by: problem_51_manager
+  close_reason: "duplicate active route"
+  close_decision_basis: |-
+    Problem 51 was promoted from the same
+    candidate_approx_phi_interval_direct_baseline_gate_20260522T063837Z source
+    as Problem 48, Problem 49, Problem 50, and Problem 52 with the same title,
+    slug, baseline, success metric, first artifact, claim boundary, and stop
+    condition. Problem 48 already has the manager-reviewed running work order
+    P048-W01-approx-phi-interval-catalogue, and Problem 50 also has the
+    duplicate running work order P050-W01-approx-phi-interval-catalogue. Opening
+    a P051 worker order would duplicate active CPU-local work and consume an
+    active slot without adding a distinct RSA-factorization claim, source model,
+    direct baseline, proof obligation, or artifact target.

@@ -1,0 +1,53 @@
+problem:
+  id: problem_32
+  title: "Carry-Prefix Two-Successor Barrier"
+  slug: carry_prefix_two_successor_barrier
+  created_at: 2026-05-22T04:52:37Z
+  source_candidate: "candidate_carry_prefix_two_successor_barrier_20260522T043731Z"
+  contribution_route: "unpublished_formalization"
+  source_type: "self_originated"
+  summary: |-
+    Formalize the early-column branch-growth barrier for public carry-prefix RSA semiprime multiplication encodings.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "lean_proof"
+  success_metric: |-
+    Lean checks the finite two-successor recurrence lemma for named side conditions, and CPU replay reproduces P021 24-bit and 32-bit completed state counts with zero mismatches.
+  baseline: |-
+    P021 public carry-prefix branch-growth barrier and P027 leakage taxonomy baseline selection.
+  selection_score: "8"
+  selection_rationale: |-
+    It turns a completed empirical barrier into a checkable theorem target with a clear stop rule.
+  first_artifact: |-
+    State a Lean-ready lemma for the early schoolbook carry recurrence showing each live public prefix has two parity-compatible successors before the balanced top-bit column, then replay P021 toy rows.
+  claim_boundary: |-
+    Claims are limited to finite carry-prefix state growth and public-information non-forcing for balanced semiprime multiplication. No SAT benchmark victory, practical RSA break, or private-bit leakage is claimed.
+  stop_condition: |-
+    Stop if the recurrence proof cannot be stated without committing to a solver encoding, or if it duplicates P021 notes without a new checkable theorem skeleton.
+  paper_potential: |-
+    A short formal barrier note for public carry-chain factoring encodings, explaining why early columns do not force private bits under balanced hypotheses.
+  next_thread_to_tug: |-
+    Extract the recurrence and side conditions from P021-W02, then build the smallest checked fixture matching the 24-bit and 32-bit completed rows.
+  right_problem_rationale: |-
+    Fits the frontier as a precise factorization-barrier candidate for exact encodings, not as leaderboard or solver tuning work.
+  deprecation_check: |-
+    Deprecate if P021 already contains the exact theorem or if state growth evidence cannot be separated from generic SAT benchmarking.
+  source_motivation: |-
+    P021 closed after W02 explained early live-state doubling from the public recurrence, while the frontier treats SAT and carry formulations as exact encodings and negative baselines. A proof skeleton would make that barrier reusable.
+  data_and_compute_plan: |-
+    CPU-local exact state-count replay for small bit sizes plus a Lean-checkable recurrence skeleton for the pre-balanced-column two-successor lemma. No SAT leaderboards, annealing, GPU work, or remote accelerators.
+  source_paths_or_urls:
+    - problem_21_global_carry_chain_consistency_barrier/STATUS.md
+    - problem_21_global_carry_chain_consistency_barrier/WORKING_PAPER.md
+    - problem_21_global_carry_chain_consistency_barrier/workstreams/P021-W01-global-carry-branch-counter/RESULT.md
+    - problem_21_global_carry_chain_consistency_barrier/workstreams/P021-W02-carry-prefix-growth-note/RESULT.md
+    - RESEARCH_FRONTIER_2026-05-21.md
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: 2026-05-22T05:03:16Z
+  closed_by: "problem_32_manager"
+  close_reason: "success metric met; bounded carry-prefix two-successor barrier note complete"
+  close_decision_basis: |-
+    W01 Lean-checks the finite Boolean two-successor parity skeleton and recurrence-value carry definition without sorry/admit/axiom/unsafe tokens, and its CPU replay covers all eight P021 W01 rows with zero mismatches. The 24-bit and 32-bit completed rows reproduce branch counts, leaf counts, singleton-agreement status, and first non-doubling top-bit columns; the 40-bit and 48-bit cutoff rows reproduce branch_count 524287, live-state count 262144, cutoff at column 18, and zero nonpublic forced-bit fraction. A full balanced schoolbook summation theorem remains unproved, but that is a larger proof-engineering follow-up rather than a distinct RSA-factorization route for this active slot. No SAT benchmark, practical RSA break, private-bit leakage, Coppersmith/lattice, GNFS, GPU, remote-compute, paid-API, or private-credential claim is supported.

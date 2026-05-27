@@ -1,0 +1,40 @@
+claims:
+  - id: P264-W01-finite-independent-reconciliation
+    status: supported
+    kind: finite_artifact_reconciliation
+    statement: >-
+      The P264 W01 standard-library verifier independently re-parses the named
+      P228 mutation report, P250 guard report/Lean surface, and P236 endpoint
+      schema report/table/Lean surface and reconciles all 156 P228 mutation
+      rows exactly once with zero forbidden-label endpoint-permission
+      promotions and zero forbidden-label factor-certificate promotions.
+    evidence:
+      - problem_264_prime_lattice_mutation_independent_verifier/workstreams/P264-W01-prime-lattice-mutation-independent-verifier/p264_independent_verifier.py
+      - problem_264_prime_lattice_mutation_independent_verifier/workstreams/P264-W01-prime-lattice-mutation-independent-verifier/p264_independent_verifier_report.json
+      - problem_264_prime_lattice_mutation_independent_verifier/workstreams/P264-W01-prime-lattice-mutation-independent-verifier/p264_reconciliation_table.csv
+      - problem_264_prime_lattice_mutation_independent_verifier/workstreams/P264-W01-prime-lattice-mutation-independent-verifier/RESULT.md
+      - problem_264_prime_lattice_mutation_independent_verifier/artifacts/manifest.json
+    checked_counts:
+      row_count: 156
+      unique_mutation_ids: 156
+      label_counts:
+        aggregate_only: 41
+        endpoint_payload_deleted: 10
+        nontrivial_gcd_endpoint: 4
+        rank_threshold_only: 8
+        relation_scarcity_blocker: 76
+        replay_field_missing: 8
+        replayable_relation_endpoint: 3
+        unsupported_lattice_endpoint: 6
+      forbidden_endpoint_permission_promotions: 0
+      forbidden_factor_certificate_promotions: 0
+    positive_controls:
+      nontrivial_gcd_endpoint: "4 endpoint and 4 factor promotions; finite predecessor control only"
+      replayable_relation_endpoint: "3 endpoint and 3 factor promotions; finite predecessor control only"
+    lean_status: checked locally for the compact P250 and P236 Lean files
+    limitations: >-
+      Finite local artifact reconciliation only. No factor discovery, relation
+      generation, dependency discovery, public-N factor recovery, Coppersmith,
+      lattice reduction, GNFS progress, asymptotic speed-up, GPU or remote
+      compute relevance, paid API use, private credentials, bounties,
+      leaderboards, or practical RSA breakage is claimed.

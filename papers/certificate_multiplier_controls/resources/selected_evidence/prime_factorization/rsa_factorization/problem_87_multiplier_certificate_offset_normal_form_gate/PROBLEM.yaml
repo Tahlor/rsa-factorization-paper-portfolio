@@ -1,0 +1,62 @@
+problem:
+  id: problem_87
+  title: "Multiplier Certificate Offset Normal-Form Gate"
+  slug: multiplier_certificate_offset_normal_form_gate
+  created_at: 2026-05-22T12:54:07Z
+  source_candidate: "candidate_multiplier_certificate_offset_normal_form_gate_20260522T113946Z"
+  contribution_route: "unpublished_formalization"
+  source_type: "self_originated"
+  summary: |-
+    Normalize supplied multiplier certificates into Fermat offset accounting boundaries.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "lean_proof"
+  success_metric: |-
+    Lean checks one normal-form theorem or records the exact blocker, and CPU replay reports zero mismatches on selected P033/P034/P069 fixture rows.
+  baseline: |-
+    P033 supplied multiplier certificate source gate, P034 multiplier Fermat offset transfer barrier, P069 same-parity minimum offset gate, and P017 public multiplier near-square benchmark.
+  selection_score: "8"
+  selection_rationale: |-
+    It closes a recurrent ambiguity between supplied multiplier certificates and public multiplier searches.
+  first_artifact: |-
+    State a Lean-compatible normal-form lemma linking supplied multiplier certificate fields to same-parity Fermat offset accounting, then replay P033/P034/P069 rows.
+  claim_boundary: |-
+    Claims are limited to explicitly supplied multiplier certificates and Fermat offset normal forms for toy RSA semiprimes. No public multiplier discovery, average-case RSA claim, GNFS relevance, or practical RSA break is claimed.
+  stop_condition: |-
+    Stop if P034/P069 already jointly state the full normal form, if fixtures cannot be aligned by source fields, or if replay mismatches any recorded multiplier offset row.
+  paper_potential: |-
+    Publishable as a formal source-boundary note for multiplier-assisted Fermat variants.
+  next_thread_to_tug: |-
+    Collect supplied multiplier rows and encode the exact conditions under which multiplier offset transfer is just Fermat accounting on the supplied factor pair.
+  right_problem_rationale: |-
+    Fits the frontier as a precise barrier around multiplier-based RSA factorization claims.
+  deprecation_check: |-
+    Deprecate before promotion if an active or closed problem already covers this exact gate, if the first artifact cannot remain CPU-local or Lean-checkable, or if the claim would require bounties, leaderboards, routine GNFS tuning, GPU/remote acceleration, paid APIs, private credentials, or a practical RSA-break assertion beyond the stated boundary.
+  source_motivation: |-
+    P033, P034, and P069 each isolated parts of the supplied multiplier boundary. A normal-form gate would stop future multiplier proposals from counting supplied factor-pair information as public near-square progress.
+  data_and_compute_plan: |-
+    Lean arithmetic skeleton plus CPU replay over existing multiplier fixtures; no new multiplier search, remote compute, GPU work, paid APIs, private credentials, or GNFS tuning.
+  source_paths_or_urls:
+    - problem_33_multiplier_certificate_source_gate/workstreams/P033-W01-source-precondition-gate/fixtures.json
+    - problem_33_multiplier_certificate_source_gate/workstreams/P033-W01-source-precondition-gate/lean_preconditions.json
+    - problem_34_multiplier_fermat_offset_transfer_barrier/workstreams/P034-W01-factor-pair-offset-transfer/factor_pair_offset_transfer.lean
+    - problem_34_multiplier_fermat_offset_transfer_barrier/workstreams/P034-W01-factor-pair-offset-transfer/p017_multiplier_offset_replay.json
+    - problem_69_multiplier_same_parity_minimum_offset_gate/workstreams/P069-W01-same-parity-minimum-offset-gate/same_parity_minimum_offset_gate.lean
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: "2026-05-22T13:07:39Z"
+  closed_by: "problem_87_manager"
+  close_reason: "success metric met; reusable supplied-multiplier certificate normal-form gate complete"
+  close_decision_basis: |-
+    P087-W01 checked a Std-only Lean normal-form gate for exact supplied
+    certificate rows and P069-style minimum-midpoint first-success, with no
+    placeholder proof tokens. Its CPU-local classifier/replay covered all 12
+    P033 fixture rows, all 5 P033 emitted precondition rows, and all 240 joined
+    P034/P069 retained rows, selected all 51 square-found offset rows, and
+    reported zero source/gate/emitted-row, join, first-offset/minimum-offset,
+    or pair-projection mismatches. The result separates P033 admissible
+    square-congruence transfer rows from exact Fermat offset rows, so no
+    multiplier-search or packaging successor remains inside the stated claim
+    boundary.

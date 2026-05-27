@@ -1,0 +1,60 @@
+problem:
+  id: problem_10
+  title: "Symmetric Leakage Thresholds"
+  slug: symmetric_leakage_thresholds
+  created_at: 2026-05-21T18:11:52Z
+  source_candidate: "candidate_symmetric_leakage_thresholds_20260521T173740Z"
+  contribution_route: "barrier_result"
+  source_type: "self_originated"
+  summary: |-
+    Map exact recovery and ambiguity thresholds for truncated symmetric leakage such as p+q, phi(N), and p-q in RSA semiprimes.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "empirical_demo"
+  success_metric: |-
+    A reproducible benchmark table showing candidate-count collapse thresholds for at least three symmetric leakage types on 32-96 bit samples, with baseline comparisons and ambiguity witnesses where recovery fails.
+  baseline: |-
+    The baseline is textbook semiprime recovery from exact phi(N) or p+q and existing Coppersmith partial-information accounting; no current local track isolates truncated symmetric-leakage thresholds.
+  selection_score: "8"
+  selection_rationale: |-
+    Novelty/importance/tractability: quantifies a precise leakage family adjacent to known factor-equivalent values, protects claim boundaries, and can be tested with exact CPU enumeration.
+  first_artifact: |-
+    Create a reproducible benchmark that varies known high or low bits of p+q, phi(N), and p-q, measuring candidate count, runtime, and successful factor recovery against exact discriminant and Coppersmith-style baselines.
+  claim_boundary: |-
+    Claims are limited to threshold tables and proof skeletons for stated leakage bits of p+q, phi(N), or p-q; no result applies to ordinary RSA without that leakage.
+  stop_condition: |-
+    Stop if all truncated symmetric leaks either reduce to exhaustive Fermat intervals or require already factor-equivalent precision with no new threshold.
+  paper_potential: |-
+    A compact barrier catalogue for symmetric RSA semiprime leakage, with exact recovery thresholds and ambiguity witnesses.
+  next_thread_to_tug: |-
+    If a threshold is sharper than known exact-sum recovery, pass the polynomial family to Coppersmith shift synthesis; otherwise keep the ambiguity thresholds as a barrier table.
+  right_problem_rationale: |-
+    It is RSA-semiprime-specific, source-gated, and starts from local experiments that can feed either Coppersmith systems or Lean ambiguity proofs.
+  deprecation_check: |-
+    This is not a bounty, leaderboard, or generic math problem; it defines exact RSA side-information thresholds and barriers around symmetric semiprime leakage.
+  source_motivation: |-
+    The active tracks repeatedly distinguish useful independent side information from public-N rewrites; symmetric leakage offers a controlled way to map when side information becomes factor-equivalent.
+  data_and_compute_plan: |-
+    CPU-only exact arithmetic enumerator over small balanced semiprimes, symbolic inequalities for discriminant recovery, and optional Lean skeleton for exact p+q-to-factor and truncated-ambiguity lemmas.
+  source_paths_or_urls:
+    - rsa_factorization/problem_1_coppersmith_shift_synthesis/STATUS.md
+    - rsa_factorization/problem_1_coppersmith_shift_synthesis/artifacts/coppersmith_system_summary.md
+    - https://artifacts.iacr.org/eurocrypt/2025/a13/readme.html
+    - https://iacr.org/cryptodb/data/paper.php?pubkey=35638
+    - rsa_factorization/RESEARCH_FRONTIER_2026-05-21.md
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  last_manager_review: "2026-05-21T19:27:17Z"
+  closed_at: "2026-05-21T18:47:23Z"
+  close_reason: "route exhausted after benchmark catalogue and exact-leak semantics proof note"
+  close_decision_basis: |-
+    P010-W01 produced the deterministic 32-96 bit symmetric leakage benchmark
+    table with 450 rows, 26 distinct-sample collision witnesses, no exact
+    discriminant baseline failures, and no Coppersmith proxy row justified for
+    shift synthesis. P010-W02 converted the benchmark semantics into a
+    hand-checkable exact-leak and truncated-candidate proof note, finding no
+    sharper theorem target beyond optional machine-checking of the same
+    propositions. No narrow RSA-factorization successor remains without
+    widening into formalization preference work.

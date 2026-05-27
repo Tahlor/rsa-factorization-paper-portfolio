@@ -1,0 +1,117 @@
+{
+  "problem_id": "problem_1",
+    "artifact_status": "p001_w07_complete",
+  "created_at": "2026-05-21T05:09:23Z",
+    "updated_at": "2026-05-21T12:29:27Z",
+  "artifacts": [
+    {
+      "path": "rsa_factorization/problem_1_coppersmith_shift_synthesis/artifacts/coppersmith_system_scorer.py",
+      "kind": "scorer_script",
+      "verification": "python3 rsa_factorization/problem_1_coppersmith_shift_synthesis/artifacts/coppersmith_system_scorer.py --self-test"
+    },
+    {
+      "path": "rsa_factorization/problem_1_coppersmith_shift_synthesis/artifacts/coppersmith_system_manifest.json",
+      "kind": "candidate_manifest",
+      "candidate_systems": 6
+    },
+    {
+      "path": "rsa_factorization/problem_1_coppersmith_shift_synthesis/artifacts/coppersmith_system_summary.md",
+      "kind": "summary"
+    },
+    {
+      "path": "rsa_factorization/problem_1_coppersmith_shift_synthesis/artifacts/hybrid_side_info_collapse.py",
+      "kind": "side_info_barrier_script",
+      "verification": "python3 rsa_factorization/problem_1_coppersmith_shift_synthesis/artifacts/hybrid_side_info_collapse.py --self-test"
+    },
+    {
+      "path": "rsa_factorization/problem_1_coppersmith_shift_synthesis/artifacts/hybrid_side_info_collapse_results.json",
+      "kind": "side_info_barrier_results",
+      "rows": 12
+    },
+    {
+      "path": "rsa_factorization/problem_1_coppersmith_shift_synthesis/artifacts/hybrid_side_info_collapse_summary.md",
+      "kind": "side_info_barrier_summary"
+    },
+    {
+      "path": "rsa_factorization/problem_1_coppersmith_shift_synthesis/artifacts/independent_side_info_moduli.py",
+      "kind": "side_info_moduli_classifier",
+      "verification": "python3 rsa_factorization/problem_1_coppersmith_shift_synthesis/artifacts/independent_side_info_moduli.py --self-test"
+    },
+    {
+      "path": "rsa_factorization/problem_1_coppersmith_shift_synthesis/artifacts/independent_side_info_moduli.json",
+      "kind": "side_info_moduli_classification",
+      "candidate_models": 3
+    },
+        {
+            "path": "rsa_factorization/problem_1_coppersmith_shift_synthesis/artifacts/independent_side_info_moduli_summary.md",
+            "kind": "side_info_moduli_summary"
+        },
+        {
+            "path": "rsa_factorization/problem_1_coppersmith_shift_synthesis/workstreams/P001-W04-overlap-barrier-lean-certificate/overlap_barrier_certificate.lean",
+            "kind": "lean_certificate",
+            "verification": "lean rsa_factorization/problem_1_coppersmith_shift_synthesis/workstreams/P001-W04-overlap-barrier-lean-certificate/overlap_barrier_certificate.lean"
+        },
+        {
+            "path": "rsa_factorization/problem_1_coppersmith_shift_synthesis/workstreams/P001-W04-overlap-barrier-lean-certificate/RESULT.md",
+            "kind": "lean_certificate_result"
+        },
+        {
+            "path": "rsa_factorization/problem_1_coppersmith_shift_synthesis/artifacts/public_n_odd_gap_source_gate.py",
+            "kind": "public_n_odd_gap_source_gate_script",
+            "verification": "python3 rsa_factorization/problem_1_coppersmith_shift_synthesis/artifacts/public_n_odd_gap_source_gate.py --self-test"
+        },
+        {
+            "path": "rsa_factorization/problem_1_coppersmith_shift_synthesis/artifacts/public_n_odd_gap_source_gate.json",
+            "kind": "public_n_odd_gap_source_gate_results",
+            "moduli": [3, 5, 17, 257],
+            "modulus_257_rows": 4
+        },
+        {
+            "path": "rsa_factorization/problem_1_coppersmith_shift_synthesis/artifacts/public_n_odd_gap_source_gate_summary.md",
+            "kind": "public_n_odd_gap_source_gate_summary"
+        },
+        {
+            "path": "rsa_factorization/problem_1_coppersmith_shift_synthesis/workstreams/P001-W05-public-n-odd-gap-source-gate/RESULT.md",
+            "kind": "public_n_odd_gap_source_gate_result"
+        },
+        {
+            "path": "rsa_factorization/problem_1_coppersmith_shift_synthesis/workstreams/P001-W06-odd-source-ambiguity-proof-note/odd_source_ambiguity_proof_note.md",
+            "kind": "odd_source_ambiguity_proof_note"
+        },
+        {
+            "path": "rsa_factorization/problem_1_coppersmith_shift_synthesis/workstreams/P001-W06-odd-source-ambiguity-proof-note/odd_source_ambiguity_checker.py",
+            "kind": "odd_source_ambiguity_checker",
+            "verification": "python3 rsa_factorization/problem_1_coppersmith_shift_synthesis/workstreams/P001-W06-odd-source-ambiguity-proof-note/odd_source_ambiguity_checker.py --self-test"
+        },
+        {
+            "path": "rsa_factorization/problem_1_coppersmith_shift_synthesis/workstreams/P001-W06-odd-source-ambiguity-proof-note/odd_source_ambiguity_checker_results.json",
+            "kind": "odd_source_ambiguity_checker_results",
+            "modulus": 257,
+            "sample_rows_checked": 4
+        },
+        {
+            "path": "rsa_factorization/problem_1_coppersmith_shift_synthesis/workstreams/P001-W06-odd-source-ambiguity-proof-note/RESULT.md",
+            "kind": "odd_source_ambiguity_result"
+        },
+        {
+            "path": "rsa_factorization/problem_1_coppersmith_shift_synthesis/workstreams/P001-W07-no-leak-rewrite-barrier-note/no_leak_rewrite_barrier_note.md",
+            "kind": "no_leak_rewrite_barrier_note"
+        },
+        {
+            "path": "rsa_factorization/problem_1_coppersmith_shift_synthesis/workstreams/P001-W07-no-leak-rewrite-barrier-note/no_leak_rewrite_checker.py",
+            "kind": "no_leak_rewrite_checker",
+            "verification": "python3 rsa_factorization/problem_1_coppersmith_shift_synthesis/workstreams/P001-W07-no-leak-rewrite-barrier-note/no_leak_rewrite_checker.py --self-test"
+        },
+        {
+            "path": "rsa_factorization/problem_1_coppersmith_shift_synthesis/workstreams/P001-W07-no-leak-rewrite-barrier-note/no_leak_rewrite_checker_results.json",
+            "kind": "no_leak_rewrite_checker_results",
+            "sample_rows_checked": 3,
+            "sample_system_rows_checked": 9
+        },
+        {
+            "path": "rsa_factorization/problem_1_coppersmith_shift_synthesis/workstreams/P001-W07-no-leak-rewrite-barrier-note/RESULT.md",
+            "kind": "no_leak_rewrite_result"
+        }
+    ],
+  "shared_scratch": "/home/ubuntu/Projects/shared_resources/scratch/rsa_coppersmith_shift_synthesis"
+}

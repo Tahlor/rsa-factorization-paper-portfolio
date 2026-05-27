@@ -1,0 +1,14 @@
+section,metric,value
+overall,status,passed
+p219,json_rows,160
+p219,csv_rows,160
+p219,json_csv_agreement,True
+p219,mutation_family_counts,"{""erase_source_paths_or_digests"": 20, ""force_source_policy_only_bookkeeping"": 20, ""force_transfer_only_bookkeeping"": 20, ""force_unsupported_multiplier_endpoint"": 20, ""remove_endpoint_certificate_evidence"": 20, ""remove_retained_payload_evidence"": 20, ""set_endpoint_certificate_without_payload_or_exact_square"": 20, ""set_exact_square_endpoint_without_endpoint_certificate"": 20}"
+p219,verdict_counts,"{""deny_endpoint_certificate_missing"": 20, ""deny_endpoint_payload_or_square_missing"": 8, ""deny_missing_payload"": 32, ""deny_source_policy_only"": 30, ""deny_transfer_only"": 40, ""deny_unsupported_multiplier_endpoint"": 30}"
+p219,guard_counters,"{""endpoint_promotion_count"": 0, ""endpoint_promotions_without_exact_square_or_endpoint_certificate"": 0, ""exact_square_rows_without_payload_complete"": 0, ""expected_actual_mismatches"": 0, ""mutation_count"": 160, ""source_policy_only_acceptances"": 0, ""transfer_only_acceptances"": 0}"
+p241,p219_family_mapping_counts,"{""erase_source_paths_or_digests"": 20, ""force_source_policy_only_bookkeeping"": 20, ""force_transfer_only_bookkeeping"": 20, ""force_unsupported_multiplier_endpoint"": 20, ""remove_endpoint_certificate_evidence"": 20, ""remove_retained_payload_evidence"": 20, ""set_endpoint_certificate_without_payload_or_exact_square"": 20, ""set_exact_square_endpoint_without_endpoint_certificate"": 20}"
+p241,p241_evidence_counts,"{""p204_payload_or_square_with_endpoint_certificate"": 40, ""payload_deleted"": 20, ""payload_source_present"": 40, ""source_policy_only"": 20, ""transfer_source_only"": 20, ""unsupported_multiplier_claim"": 20}"
+p241,p241_permission_counts,"{""deny_payload_or_certificate_missing"": 60, ""deny_source_policy_only"": 30, ""deny_transfer_source_only"": 40, ""deny_unsupported_multiplier_claim"": 30}"
+p241,guard_counters,"{""endpoint_promotions_without_retained_endpoint_support"": 0, ""inherited_drift"": 0, ""p219_rows_mapped"": 160, ""unmapped_label_count"": 0, ""unsupported_multiplier_claim_promotions"": 0}"
+digests,status,passed
+manifest,consistency_status,passed

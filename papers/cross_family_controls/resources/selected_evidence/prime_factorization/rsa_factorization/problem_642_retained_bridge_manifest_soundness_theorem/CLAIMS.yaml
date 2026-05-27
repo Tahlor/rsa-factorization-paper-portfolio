@@ -1,0 +1,24 @@
+claims:
+  - id: P642-C1
+    status: supported
+    statement: >-
+      The P642-W01 CPU-local retained-bridge manifest normalizes exactly the
+      eight completed bridge reports P615/P616/P617/P618/P619/P621/P622/P623
+      into one row per family, and every row exposes retained-payload evidence,
+      emits P011-compatible direct-product or square-congruence fixture output,
+      and records zero invalid fixture outputs, search/execution counters,
+      unsupported factor claims, invented/inferred-field counters, missing
+      reports, missing fixtures, and blocker rows.
+    evidence:
+      - workstreams/P642-W01-retained-bridge-manifest-soundness-theorem/report.json
+      - workstreams/P642-W01-retained-bridge-manifest-soundness-theorem/retained_bridge_manifest_rows.csv
+      - workstreams/P642-W01-retained-bridge-manifest-soundness-theorem/RetainedBridgeManifestSoundness.lean
+      - workstreams/P642-W01-retained-bridge-manifest-soundness-theorem/RESULT.md
+    checked_by:
+      - python3 -m json.tool workstreams/P642-W01-retained-bridge-manifest-soundness-theorem/report.json
+      - lean workstreams/P642-W01-retained-bridge-manifest-soundness-theorem/RetainedBridgeManifestSoundness.lean
+    claim_boundary: >-
+      Finite manifest predicate over eight completed local toy retained bridge
+      reports only; no new relation generation, endpoint/source/leakage
+      discovery, factor search, public-N recovery, Coppersmith/lattice/GNFS
+      execution, remote/GPU work, or practical RSA-break claim.

@@ -1,0 +1,119 @@
+problem:
+  id: problem_341
+  title: "CFRAC Manifest Digest Policy Schema"
+  slug: cfrac_manifest_digest_policy_schema
+  created_at: 2026-05-24T00:38:08Z
+  source_candidate: "candidate_cfrac_manifest_digest_policy_schema_20260524T002551Z"
+  contribution_route: "barrier_result"
+  source_type: "self_originated"
+  summary: |-
+    Define a CFRAC manifest digest policy schema over dependency and theorem-surface rows.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "empirical_demo"
+  success_metric: |-
+    Represent all 50 P279/P296 rows and all 16 P296 theorem names, preserve 43 recurrence-deleted, four certificate-deleted, and three unjoined-fail-closed rows, match all present P332 digests, classify absent predecessor digests explicitly, and report zero public-claim-supported rows.
+  baseline: |-
+    P332 independent CFRAC manifest replay, P296 theorem-surface index, P279 deletion-minimality skeleton, and P307 supersession record.
+  selection_score: "8"
+  selection_rationale: |-
+    Useful lower-ranked candidate because it improves reproducibility around a closed CFRAC barrier without widening into relation generation. Non-specialist triage: a CFRAC row cannot support a factoring claim when its dependency or manifest evidence is missing or deleted.
+  first_artifact: |-
+    A manifest-policy replay table that distinguishes present, absent, and matched predecessor digests for P296/P279 CFRAC theorem-surface rows, with absent digest coverage treated as a publication-boundary limitation.
+  claim_boundary: |-
+    Finite CFRAC recurrence, certificate, endpoint-payload, theorem-name, dependency, manifest digest, and unsupported-public-claim rows only. No CFRAC relation generation, factor search, Coppersmith/lattice/GNFS work, remote/GPU compute, paid/private resources, bounties, leaderboards, or practical RSA-break claim is in scope.
+  stop_condition: |-
+    Stop if manifest rows lack stable source paths, if P332/P296/P279 row counts drift, or if progress requires generating CFRAC relations or factors.
+  paper_potential: |-
+    Appendix potential: CFRAC manifest digest policy schema. It would explain that CFRAC-shaped rows require recurrence, certificate, endpoint payload, and reproducible predecessor evidence; missing manifest links are recorded as limitations, not factor evidence.
+  next_thread_to_tug: |-
+    None for the closed route. W01 attached P332 digest coverage to P296/P279
+    theorem rows and classified missing predecessor digests as fail-closed
+    metadata rather than mathematical support.
+  right_problem_rationale: |-
+    Fits exact certificate/barrier verification for a classical factorization mechanism and starts with local manifest artifacts.
+  deprecation_check: |-
+    Deprecate if P332 is reopened with row-level predecessor digest policy or if P296 manifests are extended to cover the same schema before promotion.
+  source_motivation: |-
+    P332 matched all locally present P296 manifest SHA256 entries but notes the publication value of upstream row-level predecessor-digest policy. That policy can be made into a bounded replay artifact.
+  data_and_compute_plan: |-
+    CPU-local manifest/schema replay and optional proof note; no CFRAC relation generation or factor search.
+  source_paths_or_urls:
+    - problem_332_cfrac_dependency_manifest_replay_audit/workstreams/P332-W01-independent-cfrac-manifest-replay/p332_manifest_replay_report.json
+    - problem_332_cfrac_dependency_manifest_replay_audit/workstreams/P332-W01-independent-cfrac-manifest-replay/p332_digest_coverage.csv
+    - problem_332_cfrac_dependency_manifest_replay_audit/workstreams/P332-W01-independent-cfrac-manifest-replay/p332_replay_table.csv
+    - problem_296_cfrac_retention_deletion_minimality_theorem_index/workstreams/P296-W01-theorem-surface-index/p296_theorem_surface_index_report.json
+    - problem_279_cfrac_retention_deletion_lean_minimality/workstreams/P279-W01-cfrac-deletion-minimality-skeleton/P279CfracDeletionMinimality.lean
+    - problem_307_cfrac_unsupported_endpoint_constructor_regression/STATUS.md
+  publication_triage:
+    schema_version: publication_triage_v1
+    source: manager_close_review_20260524T004647Z
+    abstract: |-
+      P341 closed after a deterministic, CPU-local CFRAC manifest digest policy
+      replay over the finite P279/P296/P332 retention-deletion surface. The W01
+      artifact represents all 50 unsupported CFRAC endpoint rows and all 16 P296
+      theorem names exactly once, preserves the expected 43 recurrence-deleted,
+      four certificate-deleted, and three unjoined-fail-closed classes, matches
+      all nine P296 manifest digests already replayed by P332, and classifies
+      row-level predecessor digest gaps as fail-closed metadata. It reports zero
+      public-claim-supported rows and zero endpoint-factor-evidence promotions.
+      This is appendix-strength reproducibility policy evidence for a bounded
+      CFRAC barrier, not a factorization method.
+    what_happened: |-
+      P341-W01 completed the scoped no-import replay script, JSON report, row,
+      theorem, and digest policy CSVs, RESULT note, manifest update, and checked
+      finite claim. Manager review closed the route because the declared policy
+      schema success metric is met and no narrower solver follow-up remains
+      inside the P341 boundary.
+    why_it_matters: |-
+      A reviewer-facing CFRAC appendix needs to distinguish matched artifact
+      digests from missing row-level predecessor digests. P341 makes that policy
+      explicit: deleted or unjoined CFRAC rows with absent predecessor digest
+      coverage remain reproducibility limitations, not endpoint factor evidence
+      or public factoring support.
+    stopped_because: |-
+      The finite replay target is complete: all required row counts, theorem
+      names, deletion/fail-closed classes, P332 digest parity checks,
+      predecessor digest absence classifications, public-claim counters, and
+      endpoint-evidence counters pass. A possible future addition of row-level
+      predecessor evidence digests belongs to upstream manifest packaging, not a
+      new P341 solver work order.
+    stop_category: goal_achieved
+    stop_label: "CFRAC manifest digest policy replay complete"
+    recommendation: appendix_or_footnote
+    recommendation_label: "Use as appendix/footnote policy evidence"
+    meta_review_score_100: 74
+    novelty_usefulness_score_100: 74
+    progress_score_100: 100
+    confidence_score_100: 87
+    evidence_kind: empirical_evaluation
+    evidence_label: "CPU-local policy replay: 50 rows, 16 theorem names, 9/9 digest matches"
+    started_at: "2026-05-24T00:38:08Z"
+    stopped_at: "2026-05-24T00:46:47Z"
+    evidence_paths:
+      - problem_341_cfrac_manifest_digest_policy_schema/workstreams/P341-W01-cfrac-manifest-digest-policy-schema/cfrac_manifest_digest_policy_replay.py
+      - problem_341_cfrac_manifest_digest_policy_schema/workstreams/P341-W01-cfrac-manifest-digest-policy-schema/p341_manifest_digest_policy_report.json
+      - problem_341_cfrac_manifest_digest_policy_schema/workstreams/P341-W01-cfrac-manifest-digest-policy-schema/p341_row_policy.csv
+      - problem_341_cfrac_manifest_digest_policy_schema/workstreams/P341-W01-cfrac-manifest-digest-policy-schema/p341_theorem_policy.csv
+      - problem_341_cfrac_manifest_digest_policy_schema/workstreams/P341-W01-cfrac-manifest-digest-policy-schema/p341_digest_policy.csv
+      - problem_341_cfrac_manifest_digest_policy_schema/workstreams/P341-W01-cfrac-manifest-digest-policy-schema/RESULT.md
+      - problem_341_cfrac_manifest_digest_policy_schema/artifacts/manifest.json
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: "2026-05-24T00:46:47Z"
+  closed_by: "problem_341_manager"
+  close_reason: "success metric met; CFRAC manifest digest policy schema recorded"
+  close_decision_basis: |-
+    P341-W01 met the finite policy schema metric: all 50 P279/P296 rows and all
+    16 theorem names are represented exactly once; classes remain 43
+    recurrence_deleted, 4 certificate_deleted, and 3 unjoined_fail_closed; all
+    50 rows remain unsupported_cfrac_endpoint; all 9 P296 manifest-listed
+    digest entries match local SHA256 and P332 coverage; 242 row-level
+    predecessor path references are classified as
+    predecessor_digest_absent_from_manifest and 1 as
+    predecessor_path_missing_local; zero public-claim-supported rows and zero
+    endpoint-factor-evidence promotions are reported. No P341-W02 is opened
+    because the remaining row-level digest packaging idea is manifest
+    maintenance, not a new claim-bounded RSA-factorization solver task.

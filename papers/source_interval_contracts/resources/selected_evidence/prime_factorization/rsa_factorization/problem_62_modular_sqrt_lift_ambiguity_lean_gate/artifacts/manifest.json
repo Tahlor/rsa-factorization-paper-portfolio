@@ -1,0 +1,79 @@
+{
+  "artifacts": [
+    {
+      "path": "problem_62_modular_sqrt_lift_ambiguity_lean_gate/workstreams/P062-W01-final-row-ambiguity-lean-gate/replay_emit_final_row_ambiguity.py",
+      "kind": "cpu_replay_emitter",
+      "sha256": "cb356f754505f0abd55fe64974a65148e5cffc30f0a30eacdd0c849016d79be5",
+      "commands": [
+        "python3 problem_62_modular_sqrt_lift_ambiguity_lean_gate/workstreams/P062-W01-final-row-ambiguity-lean-gate/replay_emit_final_row_ambiguity.py --self-test"
+      ],
+      "parameters": {
+        "source_certificate": "problem_16_modular_square_root_lift_gate/workstreams/P016-W02-final-row-ambiguity-certificate/final_row_ambiguity_certificate.json",
+        "row_count": 30,
+        "new_semiprime_search": false,
+        "new_modulus_family_search": false
+      }
+    },
+    {
+      "path": "problem_62_modular_sqrt_lift_ambiguity_lean_gate/workstreams/P062-W01-final-row-ambiguity-lean-gate/final_row_public_predicate_witnesses.lean",
+      "kind": "lean_public_predicate_witnesses",
+      "sha256": "454d78ab19d6d09fc56a003fd28222d1d25b09884ab441de89b3d9921574b2a4",
+      "commands": [
+        "lean problem_62_modular_sqrt_lift_ambiguity_lean_gate/workstreams/P062-W01-final-row-ambiguity-lean-gate/final_row_public_predicate_witnesses.lean",
+        "rg -n \"s[o]rry|adm[i]t|ax[i]om|uns[a]fe\" problem_62_modular_sqrt_lift_ambiguity_lean_gate/workstreams/P062-W01-final-row-ambiguity-lean-gate"
+      ],
+      "parameters": {
+        "lean_version": "4.29.1",
+        "predicate": "PublicPredicate N M r := IsSquareMod M ((r * r + M - (N % M)) % M)",
+        "smallest_row_nonunique_theorem": "P062W01.row_00_pow2_to_2_pow_8_bits32_sample0_public_predicate_nonunique",
+        "nonunique_theorem_count": 30,
+        "checked_declaration_count": 90,
+        "uses_factor_inputs_in_core_theorem": false
+      }
+    },
+    {
+      "path": "problem_62_modular_sqrt_lift_ambiguity_lean_gate/workstreams/P062-W01-final-row-ambiguity-lean-gate/replay_summary.json",
+      "kind": "replay_summary",
+      "sha256": "9754875beea208cbe75cc7e217f53add8691d960fa499216b4cc73cc5c43d9e5",
+      "commands": [
+        "python3 problem_62_modular_sqrt_lift_ambiguity_lean_gate/workstreams/P062-W01-final-row-ambiguity-lean-gate/replay_emit_final_row_ambiguity.py --self-test"
+      ],
+      "parameters": {
+        "fixture_mismatch_count": 0,
+        "all_verification_flags_true": true,
+        "row_count": 30
+      }
+    },
+    {
+      "path": "problem_62_modular_sqrt_lift_ambiguity_lean_gate/workstreams/P062-W01-final-row-ambiguity-lean-gate/coverage_table.md",
+      "kind": "fixture_coverage_table",
+      "sha256": "ef2a72032383370d222bfbac37869972b175edd8b071192a6cd7ce74b2d37272",
+      "commands": [
+        "python3 problem_62_modular_sqrt_lift_ambiguity_lean_gate/workstreams/P062-W01-final-row-ambiguity-lean-gate/replay_emit_final_row_ambiguity.py --self-test"
+      ],
+      "parameters": {
+        "rows": 30,
+        "modulus_families": [
+          "mixed_3^3_5^2",
+          "pow2_to_2^10",
+          "pow2_to_2^8",
+          "pow3_to_3^5",
+          "pow5_to_5^4"
+        ]
+      }
+    },
+    {
+      "path": "problem_62_modular_sqrt_lift_ambiguity_lean_gate/workstreams/P062-W01-final-row-ambiguity-lean-gate/RESULT.md",
+      "kind": "workstream_result",
+      "sha256": "2b410a55211ef043391ea5ee641ba1cf6aa16c06666cec0d22df53750743ba2b",
+      "commands": [],
+      "parameters": {
+        "work_order": "P062-W01-final-row-ambiguity-lean-gate",
+        "status": "pass"
+      }
+    }
+  ],
+  "created_at": "2026-05-22T08:11:24Z",
+  "updated_at": "2026-05-22T08:18:19Z",
+  "problem": "problem_62"
+}

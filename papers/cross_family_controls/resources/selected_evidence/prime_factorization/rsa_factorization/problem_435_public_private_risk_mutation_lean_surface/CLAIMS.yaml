@@ -1,0 +1,41 @@
+claims:
+  - id: P435-C01
+    status: supported
+    statement: >-
+      Over the fixed P427 public/private reviewer-risk mutation matrix, the P435
+      theorem-index CSV and Std-only Lean surface preserve 143 represented P409
+      source rows, five 143-case mutation families, six reviewer-risk classes,
+      715 mutation cases, 715 fail-closed outcomes, P314 allowed=3 and denied=39,
+      public payload ids mut_006/mut_017/mut_028, and zero endpoint, factor,
+      unsupported public-payload, inferred cross-family identity, missing
+      source-family-key, incompatible source-union join, ambiguous attachment,
+      invented-row-identity, or silent-drop promotions.
+    evidence:
+      - problem_435_public_private_risk_mutation_lean_surface/workstreams/P435-W01-p427-risk-mutation-lean-surface/p435_p427_risk_mutation_lean_surface_report.json
+      - problem_435_public_private_risk_mutation_lean_surface/workstreams/P435-W01-p427-risk-mutation-lean-surface/p435_p427_risk_mutation_theorem_index.csv
+      - problem_435_public_private_risk_mutation_lean_surface/workstreams/P435-W01-p427-risk-mutation-lean-surface/P435PublicPrivateRiskMutationLeanSurface.lean
+      - problem_435_public_private_risk_mutation_lean_surface/artifacts/manifest.json
+      - problem_427_public_private_positive_control_risk_mutation_suite/workstreams/P427-W01-p409-risk-public-private-mutation-suite/p427_p409_risk_public_private_mutation_report.json
+      - problem_427_public_private_positive_control_risk_mutation_suite/workstreams/P427-W01-p409-risk-public-private-mutation-suite/p427_p409_risk_public_private_mutation_matrix.csv
+      - problem_427_public_private_positive_control_risk_mutation_suite/workstreams/P427-W01-p409-risk-public-private-mutation-suite/p427_p409_risk_class_summary.csv
+      - problem_409_public_private_positive_control_risk_lean_surface/workstreams/P409-W01-p383-public-private-risk-lean-surface/p409_p383_public_private_risk_surface_report.json
+      - problem_409_public_private_positive_control_risk_lean_surface/workstreams/P409-W01-p383-public-private-risk-lean-surface/p409_p383_row_class_projection.csv
+      - problem_409_public_private_positive_control_risk_lean_surface/workstreams/P409-W01-p383-public-private-risk-lean-surface/p409_p383_reviewer_risk_table.csv
+      - problem_409_public_private_positive_control_risk_lean_surface/workstreams/P409-W01-p383-public-private-risk-lean-surface/P409PublicPrivateRiskSurface.lean
+    verification:
+      - python3 problem_435_public_private_risk_mutation_lean_surface/workstreams/P435-W01-p427-risk-mutation-lean-surface/p435_p427_risk_mutation_lean_surface.py --self-test
+      - python3 problem_435_public_private_risk_mutation_lean_surface/workstreams/P435-W01-p427-risk-mutation-lean-surface/p435_p427_risk_mutation_lean_surface.py --self-test --update-manifest
+      - lean problem_435_public_private_risk_mutation_lean_surface/workstreams/P435-W01-p427-risk-mutation-lean-surface/P435PublicPrivateRiskMutationLeanSurface.lean
+      - rg -n "s[o]rry|adm[i]t|ax[i]om|const[a]nt|uns[a]fe" problem_435_public_private_risk_mutation_lean_surface/workstreams/P435-W01-p427-risk-mutation-lean-surface
+    boundary: >-
+      Finite local no-factor-evidence formalization over named
+      P435/P427/P409/P383/P376/P377/P360/P314 artifacts only. This does not
+      assert endpoint discovery, factor witness discovery, hidden leakage,
+      public-N factor recovery, cross-family identity inference, asymptotic
+      speed-up, Coppersmith/lattice/GNFS progress, accelerator relevance, paid
+      API use, private credentials, bounties, leaderboards, routine tuning, or
+      practical RSA breakage.
+    paper_effect: >-
+      Adds checked appendix-scale formal verification evidence tying P427's
+      empirical public/private reviewer-risk mutation matrix to finite
+      no-factor-evidence theorems.

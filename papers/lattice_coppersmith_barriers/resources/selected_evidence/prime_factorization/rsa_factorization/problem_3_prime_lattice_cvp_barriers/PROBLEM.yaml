@@ -1,0 +1,47 @@
+problem:
+  id: problem_3
+  title: "RSA Prime-Lattice CVP Barriers"
+  slug: prime_lattice_cvp_barriers
+  created_at: 2026-05-21T05:09:23Z
+  contribution_route: "novel_solution"
+  source_type: "self_originated"
+  summary: |-
+    Replicate and stress-test Schnorr-style prime-lattice/CVP factoring mechanisms on CPU, then isolate the exact assumptions that make or break semiprime factor recovery.
+  domain: "number_theory"
+  field: "integer_factorization"
+  progress_mode: "empirical_demo"
+  success_metric: |-
+    Produce a rerunnable small-instance replication and barrier report. Positive success is a parameter regime where the local CVP refinement factors balanced semiprimes with fewer trials than a simple baseline. Negative success is a quantified failure mode tied to smoothness, lattice dimension, approximation factor, or relation extraction.
+  baseline: |-
+    Schnorr-style lattice factoring claims reduce relation finding to lattice/CVP tasks; a 2025 probabilistic-computing preprint reports fewer lattice instances on semiprimes, but practical scaling needs independent CPU-local scrutiny.
+  selection_score: "8"
+  selection_rationale: |-
+    The track is high-risk but valuable: either it uncovers a real relation-generation improvement or produces a precise, source-backed barrier around a recurring RSA-breaking claim family.
+  first_artifact: |-
+    Build a small prime-lattice relation harness that generates semiprimes, constructs the relevant lattice/proxy objective, records approximation quality, and verifies whether any recovered relation yields a nontrivial gcd factor.
+  claim_boundary: |-
+    Do not claim that Schnorr/CVP breaks RSA. Interim claims are limited to reproduced small instances, failed scaling regimes, exact relation-to-factor certificates, and measured barriers.
+  stop_condition: |-
+    Pause if the harness cannot reproduce tiny claimed successes or if recovered relations are no better than random smooth-relation search under the same CPU budget.
+  paper_potential: |-
+    A cryptanalysis note giving reproducible evidence for or against prime-lattice CVP factoring, with exact certificates connecting candidate lattice outputs to gcd-based factor recovery.
+  next_thread_to_tug: |-
+    If small instances work, vary dimension, smoothness bound, and approximation factor to locate the scaling transition; if they fail, formalize the missing implication as a barrier lemma.
+  right_problem_rationale: |-
+    This matches local strengths in empirical replication, exact verifier construction, and cautious claim boundaries around controversial RSA-shortcut proposals.
+  deprecation_check: |-
+    This is not a quantum-demo or hardware-benchmark task; the deliverable is a CPU-local mathematical replication or barrier for a claimed factoring mechanism.
+  source_motivation: |-
+    Repeated claims around lattice/CVP shortcuts need careful independent analysis. The 2025 probabilistic-computing framing gives concrete parameters to test without relying on unavailable hardware.
+  data_and_compute_plan: |-
+    Store generated lattices, semiprime seeds, and relation logs under /home/ubuntu/Projects/shared_resources/scratch/rsa_prime_lattice_cvp_barriers. Keep compact certificates and summaries in artifacts. CPU-only Python first; use system lattice tools only if already available.
+  source_paths_or_urls:
+    - https://eprint.iacr.org/2021/232
+    - https://arxiv.org/abs/2510.19390
+    - https://arxiv.org/abs/2506.16799
+    - rsa_factorization/RESEARCH_FRONTIER_2026-05-21.md
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  decision_basis: "Closed on 2026-05-21T17:40:30Z after P003-W01 through P003-W04 completed a bounded smoothness-bottleneck barrier for the prime-product multiplier proxy. P003-W02 relation yield collapsed from 9.670 per 100k candidates at 32 bits to 1.128 at 40 bits, 0.174 at 48 bits, and 0 at 56 bits; P003-W04 separated relation scarcity from the Lean-checked nontrivial-gcd certificate boundary. No distinct RSA-specific CPU-local relation-generation mechanism is recorded."

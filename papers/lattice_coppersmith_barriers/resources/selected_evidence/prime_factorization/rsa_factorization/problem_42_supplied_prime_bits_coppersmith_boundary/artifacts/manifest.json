@@ -1,0 +1,53 @@
+{
+  "artifacts": [
+    {
+      "artifact": "supplied_prime_bit_boundary_audit",
+      "claim_boundary": "Finite supplied-prime-bit source/accounting audit evidence only; no LLL/BKZ success, Coppersmith recovery theorem, root recovery, RSA factorization, ordinary-RSA leakage, or practical RSA-break claim.",
+      "command_lines": [
+        "python3 problem_42_supplied_prime_bits_coppersmith_boundary/workstreams/P042-W01-supplied-prime-bit-boundary-audit/supplied_prime_bit_boundary_audit.py --self-test",
+        "python3 problem_42_supplied_prime_bits_coppersmith_boundary/workstreams/P042-W01-supplied-prime-bit-boundary-audit/supplied_prime_bit_boundary_audit.py --update-manifest",
+        "python3 -m json.tool problem_42_supplied_prime_bits_coppersmith_boundary/workstreams/P042-W01-supplied-prime-bit-boundary-audit/supplied_prime_bit_boundary_report.json >/dev/null",
+        "python3 -m json.tool problem_42_supplied_prime_bits_coppersmith_boundary/artifacts/manifest.json >/dev/null"
+      ],
+      "outputs": [
+        {
+          "bytes": 38107,
+          "path": "problem_42_supplied_prime_bits_coppersmith_boundary/workstreams/P042-W01-supplied-prime-bit-boundary-audit/supplied_prime_bit_boundary_audit.py",
+          "sha256": "2a4e705b805952ad0d3cbcad93eac1c8f677e86f6aadc2dd91b57c95abdc7c5c"
+        },
+        {
+          "bytes": 40827,
+          "path": "problem_42_supplied_prime_bits_coppersmith_boundary/workstreams/P042-W01-supplied-prime-bit-boundary-audit/supplied_prime_bit_boundary_report.json",
+          "sha256": "2b737029dec26429d0ef5925e1e0d1fe21425571f97e251ffce376de679c6a36"
+        },
+        {
+          "bytes": 2569,
+          "path": "problem_42_supplied_prime_bits_coppersmith_boundary/workstreams/P042-W01-supplied-prime-bit-boundary-audit/RESULT.md",
+          "sha256": "95f65114b702d8634b429aec335fd02210cbd09a7a97b9bb5b9fd4b4273e36f4"
+        }
+      ],
+      "parameters": {
+        "prime_grid": "primes in [128, 256)",
+        "row_count": 14,
+        "sample": {
+          "N": 41707,
+          "bit_width": 8,
+          "gap_modulus": 16,
+          "known_bits": 4,
+          "p": 179,
+          "q": 233
+        },
+        "source_classes": [
+          "explicit_prime_bit_leak",
+          "redundant_overlap",
+          "public_product_rewrite",
+          "declared_independent_source_control"
+        ]
+      },
+      "updated_at": "2026-05-22T06:49:39Z",
+      "work_order_id": "P042-W01-supplied-prime-bit-boundary-audit"
+    }
+  ],
+  "created_at": "2026-05-22T06:20:40Z",
+  "problem": "problem_42"
+}

@@ -1,0 +1,22 @@
+claims:
+  - id: P103-C01
+    status: supported
+    statement: |-
+      The P103 W01 retained-field linter joins the named P076, P083 W01,
+      P083 W02, and P086 JSON artifacts into a normalized finite reason-code
+      report with 286 source rows, zero inherited mismatch drift, zero
+      source-field blockers, and zero classification-exclusivity failures.
+      The normalized row counts are 10 `unit_public_product_ambiguity`, 36
+      `nonunit_direct_gcd`, 24 `coprime_crt_sqrt_branch_ambiguity`, and 216
+      `lcm_overlap_no_double_counting`.
+    evidence:
+      - path: problem_103_residue_precondition_reason_code_union_gate/workstreams/P103-W01-residue-precondition-reason-code-union-linter/residue_precondition_reason_code_union_report.json
+        command: python3 problem_103_residue_precondition_reason_code_union_gate/workstreams/P103-W01-residue-precondition-reason-code-union-linter/residue_reason_code_union_linter.py --self-test
+      - path: problem_103_residue_precondition_reason_code_union_gate/workstreams/P103-W01-residue-precondition-reason-code-union-linter/NORMALIZED_REASON_CODE_SCHEMA.md
+      - path: problem_103_residue_precondition_reason_code_union_gate/artifacts/manifest.json
+    boundary: |-
+      Finite retained toy RSA-style semiprime source rows only. The claim is a
+      source-contract and classification-boundary check over named local JSON
+      artifacts; it does not claim a public residue factoring method, hidden
+      leakage detector, root recovery method, practical RSA break, asymptotic
+      speed-up, Coppersmith/lattice handoff, or GNFS tuning result.

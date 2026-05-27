@@ -1,0 +1,80 @@
+{
+  "artifacts": [
+    {
+      "path": "workstreams/P077-W01-joint-interval-intersection-gate/replay_joint_interval_gate.py",
+      "sha256": "2ef8566d54417d4c394057fdd917558ad9e24a9503aeb17fa873e60a330447b1",
+      "command": "python3 problem_77_reciprocal_quotient_joint_interval_intersection_gate/workstreams/P077-W01-joint-interval-intersection-gate/replay_joint_interval_gate.py --write-json",
+      "parameters": {
+        "input": "problem_19_reciprocal_quotient_leakage_barrier/workstreams/P019-W01-reciprocal-quotient-leakage-catalogue/reciprocal_quotient_catalogue.json",
+        "output": "problem_77_reciprocal_quotient_joint_interval_intersection_gate/workstreams/P077-W01-joint-interval-intersection-gate/joint_interval_gate_report.json",
+        "reciprocal_model": "reciprocal_floor_2T_over_p",
+        "quotient_model": "quotient_floor_2U_times_q_over_p"
+      },
+      "description": "Deterministic pure-Python exact integer replay for paired P019 reciprocal/quotient rows."
+    },
+    {
+      "path": "workstreams/P077-W01-joint-interval-intersection-gate/joint_interval_gate_report.json",
+      "sha256": "486194e7eda6a2252c13ba8167872d17d61327636b5294a0585e264d22c9823e",
+      "command": "python3 -m json.tool problem_77_reciprocal_quotient_joint_interval_intersection_gate/workstreams/P077-W01-joint-interval-intersection-gate/joint_interval_gate_report.json >/dev/null",
+      "parameters": {
+        "paired_rows": 396,
+        "source_consistent_pairs": 396,
+        "source_mismatch_count": 0,
+        "joint_true_factor_containment_failures": 0
+      },
+      "description": "Compact replay report with pair counts, source consistency checks, joint width summaries, containment summaries, source digests, and command lines."
+    },
+    {
+      "path": "workstreams/P077-W01-joint-interval-intersection-gate/joint_interval_intersection.lean",
+      "sha256": "0668c754b1b94e346fb8a486651e26118b8b53d4eae7cd18852e1f07bd461c63",
+      "command": "lean problem_77_reciprocal_quotient_joint_interval_intersection_gate/workstreams/P077-W01-joint-interval-intersection-gate/joint_interval_intersection.lean",
+      "parameters": {
+        "theorem_names": [
+          "P077.joint_interval_membership_implies_sources",
+          "P077.source_memberships_imply_joint_interval_membership",
+          "P077.joint_interval_membership_iff_sources"
+        ]
+      },
+      "description": "Standalone Lean certificate for Nat closed-interval intersection containment."
+    },
+    {
+      "path": "workstreams/P077-W01-joint-interval-intersection-gate/RESULT.md",
+      "sha256": "abf9c8902e6e76ae7c2751cc4f7c9a27886f984cc2f35d6860217169d5274a18",
+      "command": "rg -n \"s[o]rry|adm[i]t|ax[i]om|uns[a]fe\" problem_77_reciprocal_quotient_joint_interval_intersection_gate/workstreams/P077-W01-joint-interval-intersection-gate",
+      "parameters": {
+        "placeholder_scan_matches": 0
+      },
+      "description": "Workstream result note with commands, replay summary, theorem names, claim boundaries, paper effect, and recommendation."
+    }
+  ],
+  "created_at": "2026-05-22T10:47:42Z",
+  "problem": "problem_77",
+  "source_inputs": [
+    {
+      "path": "problem_19_reciprocal_quotient_leakage_barrier/workstreams/P019-W01-reciprocal-quotient-leakage-catalogue/reciprocal_quotient_catalogue.json",
+      "sha256": "68e0cc063d1cc5c01b73735b941f74e3416d55c72caf28f9a47b7551795043f1",
+      "description": "P019 source catalogue containing reciprocal and quotient leakage rows."
+    },
+    {
+      "path": "problem_63_reciprocal_quotient_interval_composition_kernel/workstreams/P063-W01-reciprocal-band-composition-kernel/replay_reciprocal_band_p019.py",
+      "sha256": "3760a0196c54f7b24db1322b620d1d7a6e65c864365805cc821c54a21a29a57b",
+      "description": "P063 reciprocal replay logic mirrored by W01."
+    },
+    {
+      "path": "problem_63_reciprocal_quotient_interval_composition_kernel/workstreams/P063-W01-reciprocal-band-composition-kernel/reciprocal_band_composition_kernel.lean",
+      "sha256": "7665ece2b517830dd0a77b7b04ac985a9a03532bbc507fd3879a64f89f96cc0c",
+      "description": "P063 reciprocal theorem surface used as source context."
+    },
+    {
+      "path": "problem_63_reciprocal_quotient_interval_composition_kernel/workstreams/P063-W02-quotient-band-witness-composition-kernel/replay_quotient_band_p019.py",
+      "sha256": "54e018c5bdf82d648bc387e1df8bcc9dc7f1b357c3a8d4cc5c8d579fbbb1ab6a",
+      "description": "P063 quotient replay logic mirrored by W01."
+    },
+    {
+      "path": "problem_63_reciprocal_quotient_interval_composition_kernel/workstreams/P063-W02-quotient-band-witness-composition-kernel/quotient_band_witness_composition_kernel.lean",
+      "sha256": "b50bb01c7d1bac6610c1199c9dd703bca8e15f70b201948876e05cc3e75d9d81",
+      "description": "P063 quotient theorem surface used as source context."
+    }
+  ],
+  "updated_at": "2026-05-22T10:52:00Z"
+}

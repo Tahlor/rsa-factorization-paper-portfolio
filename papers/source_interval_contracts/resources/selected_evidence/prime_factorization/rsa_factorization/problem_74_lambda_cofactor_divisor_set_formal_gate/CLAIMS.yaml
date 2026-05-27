@@ -1,0 +1,62 @@
+claims:
+  - id: P074-W01-C01
+    status: lean_checked
+    statement: >-
+      The P074-W01 standalone Lean gate checks a finite supplied-lambda
+      candidate-cofactor predicate for the named P030/P045 toy row
+      `p030_replay_valid_lambda_cofactor_65`, including candidate phi
+      `lambda*c`, candidate sum, discriminant, finite square check, parity
+      checks, half definitions, and product side condition.
+    scope: >-
+      Explicitly supplied finite toy-row fields only. This claim does not infer
+      lambda(N), a cofactor, p, or q from public N, and it does not support
+      bare-lambda recovery, ordinary RSA leakage, private-key recovery,
+      practical factorization, large-N behavior, or asymptotic speed-up.
+    evidence:
+      - problem_74_lambda_cofactor_divisor_set_formal_gate/workstreams/P074-W01-lambda-cofactor-divisor-set-formal-gate/LambdaCofactorGate.lean
+      - problem_74_lambda_cofactor_divisor_set_formal_gate/workstreams/P074-W01-lambda-cofactor-divisor-set-formal-gate/RESULT.md
+      - problem_74_lambda_cofactor_divisor_set_formal_gate/artifacts/manifest.json
+    verification:
+      - lean problem_74_lambda_cofactor_divisor_set_formal_gate/workstreams/P074-W01-lambda-cofactor-divisor-set-formal-gate/LambdaCofactorGate.lean
+      - rg -n "s[o]rry|adm[i]t|ax[i]om|uns[a]fe" problem_74_lambda_cofactor_divisor_set_formal_gate/workstreams/P074-W01-lambda-cofactor-divisor-set-formal-gate
+    summary:
+      lean_version: "Lean 4.29.1"
+      checked_theorems:
+        - P074.valid_lambda_cofactor_65_arithmetic_gate
+        - P074.valid_lambda_cofactor_65_accepts
+        - P074.generated_001_small_divisor_candidate_arithmetic_gate
+        - P074.generated_001_small_divisor_candidate_finite_divisor_gate
+        - P074.generated_001_small_divisor_candidate_rejected_discriminant
+        - P074.generated_001_small_divisor_candidate_square_check_fails
+      proof_placeholders_found: 0
+    limitations:
+      - Concrete finite examples, not a reusable general RSA theorem.
+      - The finite square check is part of a supplied-candidate gate, not a method for deriving hidden factors from N.
+  - id: P074-W01-C02
+    status: cpu_replay_checked
+    statement: >-
+      The P074-W01 replay extracts exactly two P045 catalogue rows,
+      `p030_replay_valid_lambda_cofactor_65` and
+      `generated_001_small_divisor_candidate`, recomputes retained arithmetic
+      fields, and reports zero observed-vs-catalogue mismatches.
+    scope: >-
+      Two named toy rows from the retained P045 catalogue only. The rejected
+      generated row is rejected at the finite discriminant-square check; no
+      broader catalogue, large-N, public-N, or bare-lambda claim is made.
+    evidence:
+      - problem_74_lambda_cofactor_divisor_set_formal_gate/workstreams/P074-W01-lambda-cofactor-divisor-set-formal-gate/replay_lambda_cofactor_gate.py
+      - problem_74_lambda_cofactor_divisor_set_formal_gate/workstreams/P074-W01-lambda-cofactor-divisor-set-formal-gate/replay_report.json
+      - problem_74_lambda_cofactor_divisor_set_formal_gate/workstreams/P074-W01-lambda-cofactor-divisor-set-formal-gate/RESULT.md
+      - problem_74_lambda_cofactor_divisor_set_formal_gate/artifacts/manifest.json
+    verification:
+      - python3 problem_74_lambda_cofactor_divisor_set_formal_gate/workstreams/P074-W01-lambda-cofactor-divisor-set-formal-gate/replay_lambda_cofactor_gate.py --self-test
+      - python3 -m json.tool problem_74_lambda_cofactor_divisor_set_formal_gate/workstreams/P074-W01-lambda-cofactor-divisor-set-formal-gate/replay_report.json >/dev/null
+    summary:
+      selected_row_ids:
+        - p030_replay_valid_lambda_cofactor_65
+        - generated_001_small_divisor_candidate
+      rows: 2
+      mismatches: 0
+      missing_field_blockers: 0
+    limitations:
+      - The replay compares retained source fields only; it does not invent hidden data for absent fields.

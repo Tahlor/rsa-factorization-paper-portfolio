@@ -1,0 +1,85 @@
+{
+  "artifacts": [
+    {
+      "bytes": 26754,
+      "path": "problem_642_retained_bridge_manifest_soundness_theorem/workstreams/P642-W01-retained-bridge-manifest-soundness-theorem/build_bridge_manifest.py",
+      "sha256": "9494021544213447d967d6d4914e317711707d0366c48d8bec6db8b5a98effd0"
+    },
+    {
+      "bytes": 15879,
+      "path": "problem_642_retained_bridge_manifest_soundness_theorem/workstreams/P642-W01-retained-bridge-manifest-soundness-theorem/retained_bridge_manifest_rows.csv",
+      "sha256": "32c134695489f673966601e67602195e21974f339cc31ffb28732e0b3bcaea78"
+    },
+    {
+      "bytes": 97901,
+      "path": "problem_642_retained_bridge_manifest_soundness_theorem/workstreams/P642-W01-retained-bridge-manifest-soundness-theorem/report.json",
+      "sha256": "7b2595e27e5f1b02df4bbd72eeacbf13963ccceadd11b0bfac0f2aacbd322982"
+    },
+    {
+      "bytes": 3098,
+      "path": "problem_642_retained_bridge_manifest_soundness_theorem/workstreams/P642-W01-retained-bridge-manifest-soundness-theorem/RetainedBridgeManifestSoundness.lean",
+      "sha256": "b95d94b3629730bc33deef3ba65a0d81de1003ef0e6e226bbaf02f0f76941d1d"
+    },
+    {
+      "bytes": 5827,
+      "path": "problem_642_retained_bridge_manifest_soundness_theorem/workstreams/P642-W01-retained-bridge-manifest-soundness-theorem/RESULT.md",
+      "sha256": "24eb012c68e99b927005bc5eceee78d444aeb313020c3bdeb6cc36e82a13b328"
+    },
+    {
+      "bytes": 15745,
+      "path": "problem_642_retained_bridge_manifest_soundness_theorem/work_orders/P642-W01-retained-bridge-manifest-soundness-theorem.yaml",
+      "sha256": "6af76400bd8cc41768e3016c58e98d62f934034b80dff4b3e35ac3b6d720558e"
+    },
+    {
+      "bytes": 1523,
+      "path": "problem_642_retained_bridge_manifest_soundness_theorem/CLAIMS.yaml",
+      "sha256": "bd65f92cf6f77370c8a221ccafb23fc2048aa375d02361cf9f4c6ddeea609c95"
+    },
+    {
+      "bytes": 1771,
+      "path": "problem_642_retained_bridge_manifest_soundness_theorem/STATUS.md",
+      "sha256": "ee5f7663098ded070ccc422e91430cb625ca5a41fb94aa0c5c0d3381786a4a5f"
+    },
+    {
+      "bytes": 389,
+      "path": "problem_642_retained_bridge_manifest_soundness_theorem/BACKLOG.md",
+      "sha256": "8e44dd695566e50a03fe1729d8032479b1b2062bbaad41134282e2e70415c69f"
+    },
+    {
+      "bytes": 1665,
+      "path": "problem_642_retained_bridge_manifest_soundness_theorem/HANDOFF.md",
+      "sha256": "034ce25e607a58e84a510c21e8f548b4767d69c53f5df373c739b4e6cc3da232"
+    },
+    {
+      "bytes": 2450,
+      "path": "problem_642_retained_bridge_manifest_soundness_theorem/PAPER_PLAN.md",
+      "sha256": "c95bb46d0e8176a4f6940fd6b4a8fdf8b4f32590f7c6ca0bc0d1201af765b8ce"
+    },
+    {
+      "bytes": 827,
+      "path": "problem_642_retained_bridge_manifest_soundness_theorem/WORKING_PAPER.md",
+      "sha256": "bcd972b5c5d680f2f5a4de277ea47d98895ae4e7c2e41f76d96ee4a825783951"
+    },
+    {
+      "bytes": 721,
+      "path": "problem_642_retained_bridge_manifest_soundness_theorem/DEAD_END_LEDGER.md",
+      "sha256": "8c0bda53402b1948f66cc4967c0c4881bdfca88c15a011149ee975425401d990"
+    },
+    {
+      "bytes": 11223,
+      "path": "problem_642_retained_bridge_manifest_soundness_theorem/PROBLEM.yaml",
+      "sha256": "3fee7e6c845c254ae729d3b13503bf89a9f239879e56a62fb66b047d19207790"
+    },
+    {
+      "bytes": 2424,
+      "path": "problem_642_retained_bridge_manifest_soundness_theorem/manager_reviews/20260524T235830Z_closure_review.md",
+      "sha256": "f89f01d586a46b0ce05a7123e10695eaf83f91e15b4523125c37107091e73062"
+    }
+  ],
+  "created_at": "2026-05-24T23:41:19Z",
+  "problem": "problem_642",
+  "schema_version": "p642_artifact_manifest_v1",
+  "self_digest_policy": "manifest digest intentionally omitted to avoid self-reference",
+  "updated_at": "2026-05-24T23:58:30Z",
+  "work_order_id": "P642-W01-retained-bridge-manifest-soundness-theorem"
+}

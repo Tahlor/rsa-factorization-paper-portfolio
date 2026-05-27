@@ -1,0 +1,81 @@
+{
+  "artifacts": [
+    {
+      "id": "P651-W01-multiplier-retained-direct-gcd-summary-pairing",
+      "type": "multiplier_retained_direct_gcd_summary_pairing",
+      "schema_version": "p651_multiplier_retained_direct_gcd_summary_pairing_v1",
+      "status": "pass",
+      "publication_effect": "finite_multiplier_certificate_boundary_section_candidate",
+      "counters": {
+        "retained_direct_gcd_positive_count": 24,
+        "retained_direct_gcd_positive_acceptances": 24,
+        "branch_summary_negative_count": 12,
+        "branch_summary_acceptances": 0,
+        "offset_count_summary_acceptances": 0,
+        "source_union_summary_acceptances": 0,
+        "product_check_failures": 12,
+        "inferred_direct_gcd_field_count": 0,
+        "invented_direct_gcd_payload_count": 0,
+        "invented_product_payload_count": 0,
+        "inferred_row_identity_count": 0,
+        "duplicate_predecessor_rows_promoted": 0,
+        "multiplier_search_count": 0,
+        "factor_search_count": 0,
+        "coppersmith_execution_count": 0,
+        "lattice_reduction_execution_count": 0,
+        "gnfs_execution_count": 0,
+        "remote_or_gpu_execution_count": 0,
+        "unsupported_factor_claims": 0,
+        "missing_input_count": 0,
+        "unparsable_input_count": 0
+      },
+      "input_paths": [
+        "problem_618_multiplier_retained_direct_gcd_proof_carrying_bridge/workstreams/P618-W01-multiplier-retained-direct-gcd-proof-carrying-bridge/report.json",
+        "problem_618_multiplier_retained_direct_gcd_proof_carrying_bridge/workstreams/P618-W01-multiplier-retained-direct-gcd-proof-carrying-bridge/multiplier_p011_direct_product_fixtures.json",
+        "problem_627_multiplier_direct_gcd_proof_carrying_mutation_fail_closed_suite/workstreams/P627-W01-multiplier-direct-gcd-proof-carrying-mutation-fail-closed-suite/report.json",
+        "problem_627_multiplier_direct_gcd_proof_carrying_mutation_fail_closed_suite/workstreams/P627-W01-multiplier-direct-gcd-proof-carrying-mutation-fail-closed-suite/p618_mutation_reject_fixtures.json",
+        "problem_636_multiplier_branch_summary_noninjectivity_certificate/workstreams/P636-W01-multiplier-branch-summary-noninjectivity-certificate/report.json",
+        "problem_636_multiplier_branch_summary_noninjectivity_certificate/workstreams/P636-W01-multiplier-branch-summary-noninjectivity-certificate/p636_noninjectivity_classes.json",
+        "problem_600_multiplier_branch_count_cross_component_import_denial_lean_surface/workstreams/P600-W01-multiplier-branch-count-cross-component-import-denial-lean-surface/p600_branch_cross_component_import_denial_report.json",
+        "problem_606_multiplier_branch_collision_offset_count_import_denial_lean_surface/workstreams/P606-W01-multiplier-branch-collision-offset-count-import-denial-lean-surface/p606_branch_collision_offset_count_import_denial_report.json",
+        "problem_611_multiplier_branch_collision_source_union_import_denial_lean_surface/workstreams/P611-W01-multiplier-branch-collision-source-union-import-denial-lean-surface/p611_branch_collision_source_union_import_denial_report.json"
+      ],
+      "output_paths": [
+        "problem_651_multiplier_retained_direct_gcd_summary_pairing/workstreams/P651-W01-multiplier-retained-direct-gcd-summary-pairing/build_multiplier_summary_pairing.py",
+        "problem_651_multiplier_retained_direct_gcd_summary_pairing/workstreams/P651-W01-multiplier-retained-direct-gcd-summary-pairing/report.json",
+        "problem_651_multiplier_retained_direct_gcd_summary_pairing/workstreams/P651-W01-multiplier-retained-direct-gcd-summary-pairing/retained_direct_gcd_positive_rows.csv",
+        "problem_651_multiplier_retained_direct_gcd_summary_pairing/workstreams/P651-W01-multiplier-retained-direct-gcd-summary-pairing/summary_rejection_rows.csv",
+        "problem_651_multiplier_retained_direct_gcd_summary_pairing/workstreams/P651-W01-multiplier-retained-direct-gcd-summary-pairing/MultiplierRetainedDirectGcdSummaryPairing.lean",
+        "problem_651_multiplier_retained_direct_gcd_summary_pairing/workstreams/P651-W01-multiplier-retained-direct-gcd-summary-pairing/RESULT.md"
+      ],
+      "output_digests": {
+        "problem_651_multiplier_retained_direct_gcd_summary_pairing/workstreams/P651-W01-multiplier-retained-direct-gcd-summary-pairing/build_multiplier_summary_pairing.py": "a4136d2a046613dd8a4b21640fa42406c4c06c7f2cf3e712cff28eb64cb95f21",
+        "problem_651_multiplier_retained_direct_gcd_summary_pairing/workstreams/P651-W01-multiplier-retained-direct-gcd-summary-pairing/report.json": "fab1164f633ebff63c0db3369ee4d85f8a96f60702e20484e134776080234c65",
+        "problem_651_multiplier_retained_direct_gcd_summary_pairing/workstreams/P651-W01-multiplier-retained-direct-gcd-summary-pairing/retained_direct_gcd_positive_rows.csv": "f494c40ce0f008a2ebc69329c9712c74025de4f00eeb72c448372b08944d2ada",
+        "problem_651_multiplier_retained_direct_gcd_summary_pairing/workstreams/P651-W01-multiplier-retained-direct-gcd-summary-pairing/summary_rejection_rows.csv": "f889b62b1b0a31f0ff0cdd746402837912cd859731662df571d15f0c1e8b0e03",
+        "problem_651_multiplier_retained_direct_gcd_summary_pairing/workstreams/P651-W01-multiplier-retained-direct-gcd-summary-pairing/MultiplierRetainedDirectGcdSummaryPairing.lean": "4630eee3a112d31ff637d7140d239c65be17b0f8dcce3a021d31b0f6890e8f16",
+        "problem_651_multiplier_retained_direct_gcd_summary_pairing/workstreams/P651-W01-multiplier-retained-direct-gcd-summary-pairing/RESULT.md": "5baf924931c593c73b12b890f9f7b88561f8c40fddf7d81a68f5742bb112bdd7"
+      },
+      "command_lines": [
+        "python3 problem_651_multiplier_retained_direct_gcd_summary_pairing/workstreams/P651-W01-multiplier-retained-direct-gcd-summary-pairing/build_multiplier_summary_pairing.py --p618-report problem_618_multiplier_retained_direct_gcd_proof_carrying_bridge/workstreams/P618-W01-multiplier-retained-direct-gcd-proof-carrying-bridge/report.json --p618-fixtures problem_618_multiplier_retained_direct_gcd_proof_carrying_bridge/workstreams/P618-W01-multiplier-retained-direct-gcd-proof-carrying-bridge/multiplier_p011_direct_product_fixtures.json --p627-report problem_627_multiplier_direct_gcd_proof_carrying_mutation_fail_closed_suite/workstreams/P627-W01-multiplier-direct-gcd-proof-carrying-mutation-fail-closed-suite/report.json --p627-reject-fixtures problem_627_multiplier_direct_gcd_proof_carrying_mutation_fail_closed_suite/workstreams/P627-W01-multiplier-direct-gcd-proof-carrying-mutation-fail-closed-suite/p618_mutation_reject_fixtures.json --p636-report problem_636_multiplier_branch_summary_noninjectivity_certificate/workstreams/P636-W01-multiplier-branch-summary-noninjectivity-certificate/report.json --p636-classes problem_636_multiplier_branch_summary_noninjectivity_certificate/workstreams/P636-W01-multiplier-branch-summary-noninjectivity-certificate/p636_noninjectivity_classes.json --p600-report problem_600_multiplier_branch_count_cross_component_import_denial_lean_surface/workstreams/P600-W01-multiplier-branch-count-cross-component-import-denial-lean-surface/p600_branch_cross_component_import_denial_report.json --p606-report problem_606_multiplier_branch_collision_offset_count_import_denial_lean_surface/workstreams/P606-W01-multiplier-branch-collision-offset-count-import-denial-lean-surface/p606_branch_collision_offset_count_import_denial_report.json --p611-report problem_611_multiplier_branch_collision_source_union_import_denial_lean_surface/workstreams/P611-W01-multiplier-branch-collision-source-union-import-denial-lean-surface/p611_branch_collision_source_union_import_denial_report.json --out-json problem_651_multiplier_retained_direct_gcd_summary_pairing/workstreams/P651-W01-multiplier-retained-direct-gcd-summary-pairing/report.json --out-positive-csv problem_651_multiplier_retained_direct_gcd_summary_pairing/workstreams/P651-W01-multiplier-retained-direct-gcd-summary-pairing/retained_direct_gcd_positive_rows.csv --out-negative-csv problem_651_multiplier_retained_direct_gcd_summary_pairing/workstreams/P651-W01-multiplier-retained-direct-gcd-summary-pairing/summary_rejection_rows.csv --out-lean problem_651_multiplier_retained_direct_gcd_summary_pairing/workstreams/P651-W01-multiplier-retained-direct-gcd-summary-pairing/MultiplierRetainedDirectGcdSummaryPairing.lean",
+        "python3 -m json.tool problem_651_multiplier_retained_direct_gcd_summary_pairing/workstreams/P651-W01-multiplier-retained-direct-gcd-summary-pairing/report.json >/tmp/p651_multiplier_summary_pairing_report_check.json",
+        "python3 - <<'PY' ... csv DictReader header/nonempty check ... PY",
+        "lean problem_651_multiplier_retained_direct_gcd_summary_pairing/workstreams/P651-W01-multiplier-retained-direct-gcd-summary-pairing/MultiplierRetainedDirectGcdSummaryPairing.lean",
+        "python3 -m json.tool problem_651_multiplier_retained_direct_gcd_summary_pairing/artifacts/manifest.json >/tmp/p651_manifest_check.json"
+      ],
+      "manifest_consistency_status": "passed",
+      "duplicate_boundary": {
+        "nonduplicate_delta": "Combined checker pairing P618/P627 retained direct-GCD positives with P636 summary-only rejection rows and P600/P606/P611 denial context",
+        "p618_bridge_replayed_as_new_evidence": 0,
+        "p627_mutation_suite_replayed_as_new_evidence": 0,
+        "p636_noninjectivity_replayed_as_new_evidence": 0,
+        "p600_p606_p611_import_denial_replayed_as_new_evidence": 0,
+        "duplicate_predecessor_rows_promoted": 0
+      },
+      "blockers": []
+    }
+  ],
+  "created_at": "2026-05-25T00:20:34Z",
+  "problem": "problem_651",
+  "updated_at": "2026-05-25T00:29:05Z"
+}

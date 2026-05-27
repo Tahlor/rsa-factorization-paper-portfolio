@@ -1,0 +1,16 @@
+claims:
+  - id: P748-C1
+    status: checked
+    statement: >-
+      Over the fixed local P742/P732/P745/P746/P747 inputs, 238 metadata-only
+      projection rows across 16 projection families reconstruct zero row-local
+      P679 package-integrity records and admit zero metadata projections as
+      factor-certificate evidence.
+    evidence:
+      - workstreams/P748-W01-p679-metadata-projection-nonpromotion-falsifier/report.json
+      - workstreams/P748-W01-p679-metadata-projection-nonpromotion-falsifier/metadata_projection_rows.csv
+      - workstreams/P748-W01-p679-metadata-projection-nonpromotion-falsifier/P679MetadataProjectionNonpromotion.lean
+    limitations: >-
+      Finite local replay over completed toy RSA-semiprime artifacts only; no
+      certificate discovery, factor search, leakage discovery, asymptotic
+      speed-up, or practical RSA-break claim.

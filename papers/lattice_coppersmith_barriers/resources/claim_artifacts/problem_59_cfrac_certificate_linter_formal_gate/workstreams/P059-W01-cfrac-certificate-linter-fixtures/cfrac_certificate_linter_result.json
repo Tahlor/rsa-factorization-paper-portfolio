@@ -1,0 +1,312 @@
+{
+  "accepted_w04_corrected_certificate_sample_bits": [
+    "32",
+    "40",
+    "48",
+    "56"
+  ],
+  "counts_by_expected_outcome": {
+    "accept": 6,
+    "reject": 10
+  },
+  "counts_by_expected_reason_code": {
+    "ACCEPT": 6,
+    "BAD_BRANCH": 1,
+    "DECLARED_GCD_MISMATCH": 1,
+    "MISSING_FIELD": 1,
+    "SQUARE_CONGRUENCE_MISMATCH": 4,
+    "STRICT_NONTRIVIAL_BOUNDS": 3
+  },
+  "finite_claim_boundary": "This artifact checks only the finite named P014/P011 supplied square-congruence fixture rows in cfrac_certificate_linter_fixtures.json. It does not certify relation generation, CFRAC speed, asymptotic behavior, GNFS behavior, practical RSA breakage, or any row outside this fixture set.",
+  "fixture_path": "problem_59_cfrac_certificate_linter_formal_gate/workstreams/P059-W01-cfrac-certificate-linter-fixtures/cfrac_certificate_linter_fixtures.json",
+  "mismatch_count": 0,
+  "mismatches": [],
+  "observed_reason_codes": {
+    "ACCEPT": 6,
+    "BAD_BRANCH": 1,
+    "DECLARED_GCD_MISMATCH": 1,
+    "MISSING_FIELD": 1,
+    "SQUARE_CONGRUENCE_MISMATCH": 4,
+    "STRICT_NONTRIVIAL_BOUNDS": 3
+  },
+  "row_class_counts": {
+    "deliberate_malformed_dependency": 4,
+    "w03_original_malformed_compact": 4,
+    "w04_corrected_but_trivial_compact": 2,
+    "w04_corrected_certificate_sample": 4,
+    "w04_repairable_corrected_compact": 2
+  },
+  "row_count": 16,
+  "row_results": [
+    {
+      "diagnostics": {
+        "x_squared_mod_N": 489482672,
+        "y_squared_mod_N": 2375084726
+      },
+      "expected_outcome": "reject",
+      "expected_reason_code": "SQUARE_CONGRUENCE_MISMATCH",
+      "id": "w03_original_malformed_32-0_factor_recovery_sample_0",
+      "lean_ready": true,
+      "mismatch": false,
+      "observed_outcome": "reject",
+      "observed_reason_code": "SQUARE_CONGRUENCE_MISMATCH",
+      "row_class": "w03_original_malformed_compact",
+      "source_row_id": "32-0:factor_recovery_sample[0]"
+    },
+    {
+      "diagnostics": {
+        "x_squared_mod_N": 2320256067,
+        "y_squared_mod_N": 428702888
+      },
+      "expected_outcome": "reject",
+      "expected_reason_code": "SQUARE_CONGRUENCE_MISMATCH",
+      "id": "w03_original_malformed_32-0_factor_recovery_sample_1",
+      "lean_ready": true,
+      "mismatch": false,
+      "observed_outcome": "reject",
+      "observed_reason_code": "SQUARE_CONGRUENCE_MISMATCH",
+      "row_class": "w03_original_malformed_compact",
+      "source_row_id": "32-0:factor_recovery_sample[1]"
+    },
+    {
+      "diagnostics": {
+        "x_squared_mod_N": 875052066,
+        "y_squared_mod_N": 2154115460
+      },
+      "expected_outcome": "reject",
+      "expected_reason_code": "SQUARE_CONGRUENCE_MISMATCH",
+      "id": "w03_original_malformed_32-0_factor_recovery_sample_2",
+      "lean_ready": true,
+      "mismatch": false,
+      "observed_outcome": "reject",
+      "observed_reason_code": "SQUARE_CONGRUENCE_MISMATCH",
+      "row_class": "w03_original_malformed_compact",
+      "source_row_id": "32-0:factor_recovery_sample[2]"
+    },
+    {
+      "diagnostics": {
+        "x_squared_mod_N": 207734835,
+        "y_squared_mod_N": 431496919
+      },
+      "expected_outcome": "reject",
+      "expected_reason_code": "SQUARE_CONGRUENCE_MISMATCH",
+      "id": "w03_original_malformed_32-1_factor_recovery_sample_0",
+      "lean_ready": true,
+      "mismatch": false,
+      "observed_outcome": "reject",
+      "observed_reason_code": "SQUARE_CONGRUENCE_MISMATCH",
+      "row_class": "w03_original_malformed_compact",
+      "source_row_id": "32-1:factor_recovery_sample[0]"
+    },
+    {
+      "diagnostics": {
+        "observed_gcd": 47609,
+        "x_squared_mod_N": 489482672,
+        "y_squared_mod_N": 489482672
+      },
+      "expected_outcome": "accept",
+      "expected_reason_code": "ACCEPT",
+      "id": "w04_compact_repair_32-0_factor_recovery_sample_0",
+      "lean_ready": true,
+      "mismatch": false,
+      "observed_outcome": "accept",
+      "observed_reason_code": "ACCEPT",
+      "row_class": "w04_repairable_corrected_compact",
+      "source_row_id": "32-0:factor_recovery_sample[0]"
+    },
+    {
+      "diagnostics": {
+        "observed_gcd": 2386591561,
+        "strict_bounds": {
+          "d_lt_N": false,
+          "one_lt_d": true
+        },
+        "x_squared_mod_N": 2320256067,
+        "y_squared_mod_N": 2320256067
+      },
+      "expected_outcome": "reject",
+      "expected_reason_code": "STRICT_NONTRIVIAL_BOUNDS",
+      "id": "w04_compact_trivial_32-0_factor_recovery_sample_1",
+      "lean_ready": true,
+      "mismatch": false,
+      "observed_outcome": "reject",
+      "observed_reason_code": "STRICT_NONTRIVIAL_BOUNDS",
+      "row_class": "w04_corrected_but_trivial_compact",
+      "source_row_id": "32-0:factor_recovery_sample[1]"
+    },
+    {
+      "diagnostics": {
+        "observed_gcd": 47609,
+        "x_squared_mod_N": 875052066,
+        "y_squared_mod_N": 875052066
+      },
+      "expected_outcome": "accept",
+      "expected_reason_code": "ACCEPT",
+      "id": "w04_compact_repair_32-0_factor_recovery_sample_2",
+      "lean_ready": true,
+      "mismatch": false,
+      "observed_outcome": "accept",
+      "observed_reason_code": "ACCEPT",
+      "row_class": "w04_repairable_corrected_compact",
+      "source_row_id": "32-0:factor_recovery_sample[2]"
+    },
+    {
+      "diagnostics": {
+        "observed_gcd": 2954349899,
+        "strict_bounds": {
+          "d_lt_N": false,
+          "one_lt_d": true
+        },
+        "x_squared_mod_N": 207734835,
+        "y_squared_mod_N": 207734835
+      },
+      "expected_outcome": "reject",
+      "expected_reason_code": "STRICT_NONTRIVIAL_BOUNDS",
+      "id": "w04_compact_trivial_32-1_factor_recovery_sample_0",
+      "lean_ready": true,
+      "mismatch": false,
+      "observed_outcome": "reject",
+      "observed_reason_code": "STRICT_NONTRIVIAL_BOUNDS",
+      "row_class": "w04_corrected_but_trivial_compact",
+      "source_row_id": "32-1:factor_recovery_sample[0]"
+    },
+    {
+      "diagnostics": {
+        "observed_gcd": 47609,
+        "x_squared_mod_N": 406425600,
+        "y_squared_mod_N": 406425600
+      },
+      "expected_outcome": "accept",
+      "expected_reason_code": "ACCEPT",
+      "id": "w04_corrected_certificate_0_32-0",
+      "lean_ready": true,
+      "mismatch": false,
+      "observed_outcome": "accept",
+      "observed_reason_code": "ACCEPT",
+      "row_class": "w04_corrected_certificate_sample",
+      "source_row_id": "corrected_certificates[0]"
+    },
+    {
+      "diagnostics": {
+        "observed_gcd": 772691,
+        "x_squared_mod_N": 700569,
+        "y_squared_mod_N": 700569
+      },
+      "expected_outcome": "accept",
+      "expected_reason_code": "ACCEPT",
+      "id": "w04_corrected_certificate_16334_40-0",
+      "lean_ready": true,
+      "mismatch": false,
+      "observed_outcome": "accept",
+      "observed_reason_code": "ACCEPT",
+      "row_class": "w04_corrected_certificate_sample",
+      "source_row_id": "corrected_certificates[16334]"
+    },
+    {
+      "diagnostics": {
+        "observed_gcd": 15955553,
+        "x_squared_mod_N": 16540489,
+        "y_squared_mod_N": 16540489
+      },
+      "expected_outcome": "accept",
+      "expected_reason_code": "ACCEPT",
+      "id": "w04_corrected_certificate_19051_48-0",
+      "lean_ready": true,
+      "mismatch": false,
+      "observed_outcome": "accept",
+      "observed_reason_code": "ACCEPT",
+      "row_class": "w04_corrected_certificate_sample",
+      "source_row_id": "corrected_certificates[19051]"
+    },
+    {
+      "diagnostics": {
+        "observed_gcd": 259598453,
+        "x_squared_mod_N": 36286288338487941,
+        "y_squared_mod_N": 36286288338487941
+      },
+      "expected_outcome": "accept",
+      "expected_reason_code": "ACCEPT",
+      "id": "w04_corrected_certificate_19570_56-0",
+      "lean_ready": true,
+      "mismatch": false,
+      "observed_outcome": "accept",
+      "observed_reason_code": "ACCEPT",
+      "row_class": "w04_corrected_certificate_sample",
+      "source_row_id": "corrected_certificates[19570]"
+    },
+    {
+      "diagnostics": {
+        "missing_field": "y"
+      },
+      "expected_outcome": "reject",
+      "expected_reason_code": "MISSING_FIELD",
+      "id": "deliberate_missing_y_field",
+      "lean_ready": false,
+      "mismatch": false,
+      "observed_outcome": "reject",
+      "observed_reason_code": "MISSING_FIELD",
+      "row_class": "deliberate_malformed_dependency",
+      "source_row_id": "corrected_certificates[0]"
+    },
+    {
+      "diagnostics": {
+        "branch": "sideways",
+        "format": "p011-factor-certificate-v1"
+      },
+      "expected_outcome": "reject",
+      "expected_reason_code": "BAD_BRANCH",
+      "id": "deliberate_wrong_branch",
+      "lean_ready": false,
+      "mismatch": false,
+      "observed_outcome": "reject",
+      "observed_reason_code": "BAD_BRANCH",
+      "row_class": "deliberate_malformed_dependency",
+      "source_row_id": "corrected_certificates[0]"
+    },
+    {
+      "diagnostics": {
+        "declared_d": 47610,
+        "observed_gcd": 47609,
+        "x_squared_mod_N": 406425600,
+        "y_squared_mod_N": 406425600
+      },
+      "expected_outcome": "reject",
+      "expected_reason_code": "DECLARED_GCD_MISMATCH",
+      "id": "deliberate_mismatched_declared_gcd",
+      "lean_ready": false,
+      "mismatch": false,
+      "observed_outcome": "reject",
+      "observed_reason_code": "DECLARED_GCD_MISMATCH",
+      "row_class": "deliberate_malformed_dependency",
+      "source_row_id": "corrected_certificates[0]"
+    },
+    {
+      "diagnostics": {
+        "observed_gcd": 2386591561,
+        "strict_bounds": {
+          "d_lt_N": false,
+          "one_lt_d": true
+        },
+        "x_squared_mod_N": 406425600,
+        "y_squared_mod_N": 406425600
+      },
+      "expected_outcome": "reject",
+      "expected_reason_code": "STRICT_NONTRIVIAL_BOUNDS",
+      "id": "deliberate_failed_strict_nontrivial_bounds",
+      "lean_ready": false,
+      "mismatch": false,
+      "observed_outcome": "reject",
+      "observed_reason_code": "STRICT_NONTRIVIAL_BOUNDS",
+      "row_class": "deliberate_malformed_dependency",
+      "source_row_id": "corrected_certificates[0]"
+    }
+  ],
+  "source_digests": {
+    "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/CERTIFICATE_FORMAT.md": "d2556e257bd677fbb5f62f892ee5203efd2875312d894c78bfa74c41efea14e2",
+    "problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W03-cfrac-certificate-check/RESULT.md": "6397af824ec918a62df78a218a652e9a34b76cc1842fc534dd3d30ef7fca43bc",
+    "problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W03-cfrac-certificate-check/cfrac_certificate_result.json": "7104e437f264d0b6fc81f3b8b466e927d81bff756721e517127df4a533aa5e5f",
+    "problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W04-cfrac-y-construction-correction/RESULT.md": "dc8b9b05d56ac4719eded72a210779fa15ecd2a7a63f05530f81e3ee12b1ad11",
+    "problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W04-cfrac-y-construction-correction/cfrac_y_correction_result.json": "48dc728def5966322326d56c61de65b327aa8329135d49048974a72e7b0f87dd"
+  },
+  "work_order_id": "P059-W01-cfrac-certificate-linter-fixtures"
+}

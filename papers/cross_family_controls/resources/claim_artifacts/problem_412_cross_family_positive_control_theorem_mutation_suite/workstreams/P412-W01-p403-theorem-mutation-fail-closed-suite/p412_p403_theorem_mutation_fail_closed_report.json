@@ -1,0 +1,129 @@
+{
+  "blockers": [],
+  "claim_boundary": "Finite local cross-family positive-control theorem/citation mutation evidence over the fixed P403 table only; no endpoint discovery, factor recovery, hidden leakage, relation generation, public-N factoring, asymptotic speed-up, Coppersmith/lattice/GNFS progress, GPU or remote compute relevance, paid/private resource use, bounties, leaderboards, routine tuning, or practical RSA breakage is claimed.",
+  "created_at": "2026-05-24T05:40:57Z",
+  "duplicate_or_supersession_assessment": {
+    "basis": "The graph predates P412 and flags the predecessor cluster as duplicate-sensitive. This W01 artifact emits only the P403-owned theorem-label/source-problem/citation-key/attachment-status mutation matrix, not a P376 ledger, P383 join audit, completed P403 theorem/citation bridge, or P409 reviewer-risk Lean surface.",
+    "status": "not_duplicate_within_allowed_delta"
+  },
+  "input_paths": {
+    "p403_lean": "problem_403_cross_family_positive_control_theorem_index/workstreams/P403-W01-positive-control-theorem-index/P403PositiveControlTheoremIndex.lean",
+    "p403_report": "problem_403_cross_family_positive_control_theorem_index/workstreams/P403-W01-positive-control-theorem-index/p403_positive_control_theorem_index_report.json",
+    "p403_table": "problem_403_cross_family_positive_control_theorem_index/workstreams/P403-W01-positive-control-theorem-index/p403_positive_control_theorem_index.csv"
+  },
+  "input_sha256": {
+    "problem_403_cross_family_positive_control_theorem_index/workstreams/P403-W01-positive-control-theorem-index/P403PositiveControlTheoremIndex.lean": "4f9e3e96b45c3f5e2085701691c5343e640e79f3d6708698158345d95ce30ff4",
+    "problem_403_cross_family_positive_control_theorem_index/workstreams/P403-W01-positive-control-theorem-index/p403_positive_control_theorem_index.csv": "8e27556ca643d59fddeecfbaca7035a506e63f58d9052d7f65a5201358b1db38",
+    "problem_403_cross_family_positive_control_theorem_index/workstreams/P403-W01-positive-control-theorem-index/p403_positive_control_theorem_index_report.json": "ac40c60d44564bd6cb98e156174a355a9a00939c4e248b928f2ef67a424d938b"
+  },
+  "mutation_summary": {
+    "fail_closed_mutations": 404,
+    "inferred_cross_family_identities": 0,
+    "mutated_cases": 404,
+    "mutation_family_counts": {
+      "attachment_status_flip": 101,
+      "duplicate_citation_key_injection": 101,
+      "source_problem_swap": 101,
+      "theorem_label_deletion": 101
+    },
+    "row_drops": 0,
+    "silent_row_additions": 0,
+    "unsupported_endpoint_or_factor_promotions": 0
+  },
+  "output_paths": {
+    "manifest": "problem_412_cross_family_positive_control_theorem_mutation_suite/artifacts/manifest.json",
+    "mutation_csv": "problem_412_cross_family_positive_control_theorem_mutation_suite/workstreams/P412-W01-p403-theorem-mutation-fail-closed-suite/p412_p403_theorem_mutation_matrix.csv",
+    "report": "problem_412_cross_family_positive_control_theorem_mutation_suite/workstreams/P412-W01-p403-theorem-mutation-fail-closed-suite/p412_p403_theorem_mutation_fail_closed_report.json",
+    "result": "problem_412_cross_family_positive_control_theorem_mutation_suite/workstreams/P412-W01-p403-theorem-mutation-fail-closed-suite/RESULT.md",
+    "script": "problem_412_cross_family_positive_control_theorem_mutation_suite/workstreams/P412-W01-p403-theorem-mutation-fail-closed-suite/p412_p403_theorem_mutation_fail_closed.py"
+  },
+  "output_sha256": {
+    "problem_412_cross_family_positive_control_theorem_mutation_suite/workstreams/P412-W01-p403-theorem-mutation-fail-closed-suite/p412_p403_theorem_mutation_fail_closed.py": "5eaac01f327e7f2c123b87c7846ce9daeb49816b813a0804c403b3d1d9bc02bc",
+    "problem_412_cross_family_positive_control_theorem_mutation_suite/workstreams/P412-W01-p403-theorem-mutation-fail-closed-suite/p412_p403_theorem_mutation_matrix.csv": "4b3fab11176f3eaf2504248e1882634f39246686083c061b5ae8961b9f9cc42d"
+  },
+  "p403_preserved_counters": {
+    "ambiguous_attachment_fail_closed": 8,
+    "csv_endpoint_plus_factor_promotion_sum": 14,
+    "csv_row_count": 101,
+    "csv_rows_missing_explicit_labels": 25,
+    "csv_rows_with_direct_or_source_labels": 76,
+    "duplicate_citation_keys": [],
+    "explicit_constructor_class_fail_closed": 18,
+    "family_totals": {
+      "problem_319": {
+        "denied": 381,
+        "positive": 25
+      },
+      "problem_330": {
+        "denied": 0,
+        "positive": 0
+      },
+      "problem_360": {
+        "denied": 39,
+        "positive": 3
+      },
+      "problem_364": {
+        "denied": 875,
+        "positive": 45
+      },
+      "problem_371": {
+        "denied": 4929,
+        "positive": 90
+      },
+      "problem_372": {
+        "denied": 149,
+        "positive": 7
+      }
+    },
+    "finite_positive_control_endpoint_or_factor_counts": 14,
+    "inferred_cross_family_identities": 0,
+    "lean_check_status": "passed",
+    "missing_or_gap_attachment_fail_closed": 48,
+    "row_count": 101,
+    "row_drops": [],
+    "rows_missing_explicit_labels": 25,
+    "rows_with_direct_or_source_labels": 76,
+    "self_test_status": "passed",
+    "silent_row_additions": [],
+    "status": "passed",
+    "unsupported_endpoint_or_factor_promotions": 0,
+    "zero_counter_status": {
+      "duplicate_citation_keys": true,
+      "inferred_cross_family_identities": true,
+      "row_drops": true,
+      "silent_row_additions": true,
+      "source_path_drift": true,
+      "unsupported_endpoint_or_factor_promotions": true
+    }
+  },
+  "problem_id": "problem_412",
+  "schema_version": "p412_p403_theorem_mutation_fail_closed_v1",
+  "self_test": {
+    "checks": {
+      "all_four_mutation_families": true,
+      "compact_output_size": true,
+      "deterministic_output": true,
+      "exact_404_case_coverage": true,
+      "exact_p403_input_counters": true,
+      "json_csv_parseability": true,
+      "manifest_consistency": "not_run_without_update_manifest",
+      "zero_inferred_identities": true,
+      "zero_row_drops": true,
+      "zero_silent_row_additions": true,
+      "zero_unsupported_promotions": true
+    },
+    "manifest_updated": false,
+    "status": "passed"
+  },
+  "status": "passed",
+  "work_order_id": "P412-W01-p403-theorem-mutation-fail-closed-suite",
+  "zero_counter_status": {
+    "attachment_status_flips_no_endpoint_or_factor_evidence": true,
+    "duplicate_citation_key_mutations_quarantined": true,
+    "inferred_cross_family_identities": true,
+    "row_drops": true,
+    "silent_row_additions": true,
+    "source_problem_swaps_no_similarity_identity": true,
+    "unsupported_endpoint_or_factor_promotions": true
+  }
+}

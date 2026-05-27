@@ -1,0 +1,86 @@
+claims:
+  - id: P084-W01-denominator-endpoint-two-row-replay
+    status: checked
+    statement: >-
+      The P084-W01 replay accepts the named P072 denominator-free row
+      `w04_compact_repair_32-0_factor_recovery_sample_0` over
+      `N=2386591561` as a supplied square-congruence nontrivial endpoint with
+      observed `x^2 mod N = y^2 mod N = 489482672`, minus gcd `47609`, plus
+      gcd `50129`, selected branch `minus`, and reason
+      `selected_branch_nontrivial_factor`; it rejects paired row
+      `w03_original_malformed_32-0_factor_recovery_sample_0` before endpoint
+      classification as `SQUARE_CONGRUENCE_MISMATCH`. The two-row replay has
+      zero expected-vs-observed mismatches.
+    evidence:
+      - problem_84_cfrac_denominator_endpoint_bridge_gate/workstreams/P084-W01-denominator-endpoint-bridge-gate/p084_denominator_endpoint_bridge.py
+      - problem_84_cfrac_denominator_endpoint_bridge_gate/workstreams/P084-W01-denominator-endpoint-bridge-gate/p084_denominator_endpoint_bridge_report.json
+      - problem_84_cfrac_denominator_endpoint_bridge_gate/workstreams/P084-W01-denominator-endpoint-bridge-gate/RESULT.md
+    checked_commands:
+      - python3 problem_84_cfrac_denominator_endpoint_bridge_gate/workstreams/P084-W01-denominator-endpoint-bridge-gate/p084_denominator_endpoint_bridge.py --self-test
+      - python3 problem_84_cfrac_denominator_endpoint_bridge_gate/workstreams/P084-W01-denominator-endpoint-bridge-gate/p084_denominator_endpoint_bridge.py
+      - python3 -m json.tool problem_84_cfrac_denominator_endpoint_bridge_gate/workstreams/P084-W01-denominator-endpoint-bridge-gate/p084_denominator_endpoint_bridge_report.json >/dev/null
+    limitations:
+      - The replay covers only the two named finite supplied P072 fixture rows over toy semiprime `N=2386591561`.
+      - The replay verifies endpoint reason codes from supplied row values; it does not generate CFRAC relations or dependencies.
+      - No smoothness-yield, asymptotic speed-up, GNFS improvement, larger RSA coverage, or practical RSA-break claim is made.
+  - id: P084-W01-lean-finite-denominator-endpoint-bridge
+    status: checked
+    statement: >-
+      The P084-W01 Lean file checks a finite fixture theorem connecting the
+      supplied P072 denominator-free endpoint
+      `(N, x, y) = (2386591561, 2162071595, 1811955009)` to P082-style
+      nontrivial minus endpoint classification and the corresponding
+      `NontrivialFactor` endpoint shape.
+    evidence:
+      - problem_84_cfrac_denominator_endpoint_bridge_gate/workstreams/P084-W01-denominator-endpoint-bridge-gate/p084_denominator_endpoint_bridge.lean
+      - problem_84_cfrac_denominator_endpoint_bridge_gate/workstreams/P084-W01-denominator-endpoint-bridge-gate/RESULT.md
+    checked_commands:
+      - lean problem_84_cfrac_denominator_endpoint_bridge_gate/workstreams/P084-W01-denominator-endpoint-bridge-gate/p084_denominator_endpoint_bridge.lean
+      - rg -n "s[o]rry|adm[i]t|ax[i]om|uns[a]fe" problem_84_cfrac_denominator_endpoint_bridge_gate/workstreams/P084-W01-denominator-endpoint-bridge-gate
+    theorem_names:
+      - p084_w01_denominator_free_square_congruence
+      - p084_w01_denominator_free_minus_nontrivial_endpoint
+      - p084_w01_denominator_free_minus_nontrivial_factor
+    limitations:
+      - The theorem is a standalone finite fixture theorem, not an imported cross-problem library composition.
+      - It does not formalize relation generation, continued-fraction recurrence, or full P072 source-row construction.
+      - No theorem is claimed beyond the listed checked names.
+  - id: P084-W02-appendix-table-verification
+    status: checked
+    statement: >-
+      The P084-W02 appendix table is derived from the P084-W01 bridge report
+      and verifies against it with exactly two rows and zero mismatches. The
+      table records the accepted supplied denominator-free row
+      `w04_compact_repair_32-0_factor_recovery_sample_0` and rejected malformed
+      row `w03_original_malformed_32-0_factor_recovery_sample_0` over
+      `N=2386591561`, including square-congruence status, endpoint gcd/class
+      fields when available, selected branch, reason code, mismatch count,
+      W01 theorem evidence, and finite-fixture limitations.
+    evidence:
+      - problem_84_cfrac_denominator_endpoint_bridge_gate/workstreams/P084-W02-denominator-endpoint-appendix-package/APPENDIX_NOTE.md
+      - problem_84_cfrac_denominator_endpoint_bridge_gate/workstreams/P084-W02-denominator-endpoint-appendix-package/p084_w02_appendix_table.json
+      - problem_84_cfrac_denominator_endpoint_bridge_gate/workstreams/P084-W02-denominator-endpoint-appendix-package/verify_p084_w02_appendix_table.py
+      - problem_84_cfrac_denominator_endpoint_bridge_gate/workstreams/P084-W02-denominator-endpoint-appendix-package/RESULT.md
+    checked_commands:
+      - python3 -m json.tool problem_84_cfrac_denominator_endpoint_bridge_gate/workstreams/P084-W01-denominator-endpoint-bridge-gate/p084_denominator_endpoint_bridge_report.json >/dev/null
+      - python3 problem_84_cfrac_denominator_endpoint_bridge_gate/workstreams/P084-W02-denominator-endpoint-appendix-package/verify_p084_w02_appendix_table.py
+      - python3 -m json.tool problem_84_cfrac_denominator_endpoint_bridge_gate/workstreams/P084-W02-denominator-endpoint-appendix-package/p084_w02_appendix_table.json >/dev/null
+    limitations:
+      - The table is a packaging and verification artifact for the two named finite supplied toy RSA-style CFRAC rows over `N=2386591561`.
+      - It checks table agreement with the W01 report; it does not generate relations, discover dependencies, improve smoothness yield, tune GNFS, or claim practical RSA breakage.
+  - id: P084-W02-lean-import-composition-decision
+    status: checked
+    statement: >-
+      P084-W02 adds no Lean file and promotes no new theorem names because a
+      cross-problem import composition for the appendix package would only
+      duplicate W01's standalone finite supplied-fixture theorem, not prove a
+      distinct bridge theorem.
+    evidence:
+      - problem_84_cfrac_denominator_endpoint_bridge_gate/workstreams/P084-W02-denominator-endpoint-appendix-package/LEAN_IMPORT_DECISION.md
+      - problem_84_cfrac_denominator_endpoint_bridge_gate/workstreams/P084-W02-denominator-endpoint-appendix-package/RESULT.md
+    checked_commands:
+      - rg -n "s[o]rry|adm[i]t|ax[i]om|uns[a]fe" problem_84_cfrac_denominator_endpoint_bridge_gate/workstreams/P084-W02-denominator-endpoint-appendix-package
+    theorem_names: []
+    limitations:
+      - This is an import-composition decision, not a new formal theorem.
+      - W01 theorem names remain the only promoted Lean theorem names for P084.

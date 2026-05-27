@@ -1,0 +1,50 @@
+claims:
+  - id: P341-CLAIM-01
+    status: supported
+    evidence_kind: empirical_replay
+    statement: >-
+      A deterministic CPU-local standard-library replay over named
+      P296/P332 artifacts represents all 50 P279/P296 CFRAC theorem-surface
+      rows and all 16 P296 theorem names exactly once, matches all 9 locally
+      present P296 manifest digests against P332, classifies row-level
+      predecessor digest gaps as fail-closed metadata, and reports zero
+      public-claim-supported rows and zero endpoint-factor-evidence
+      promotions.
+    evidence:
+      - problem_341_cfrac_manifest_digest_policy_schema/workstreams/P341-W01-cfrac-manifest-digest-policy-schema/cfrac_manifest_digest_policy_replay.py
+      - problem_341_cfrac_manifest_digest_policy_schema/workstreams/P341-W01-cfrac-manifest-digest-policy-schema/p341_manifest_digest_policy_report.json
+      - problem_341_cfrac_manifest_digest_policy_schema/workstreams/P341-W01-cfrac-manifest-digest-policy-schema/p341_row_policy.csv
+      - problem_341_cfrac_manifest_digest_policy_schema/workstreams/P341-W01-cfrac-manifest-digest-policy-schema/p341_theorem_policy.csv
+      - problem_341_cfrac_manifest_digest_policy_schema/workstreams/P341-W01-cfrac-manifest-digest-policy-schema/p341_digest_policy.csv
+      - problem_341_cfrac_manifest_digest_policy_schema/workstreams/P341-W01-cfrac-manifest-digest-policy-schema/RESULT.md
+      - problem_341_cfrac_manifest_digest_policy_schema/artifacts/manifest.json
+    verification:
+      - python3 problem_341_cfrac_manifest_digest_policy_schema/workstreams/P341-W01-cfrac-manifest-digest-policy-schema/cfrac_manifest_digest_policy_replay.py --self-test
+      - python3 problem_341_cfrac_manifest_digest_policy_schema/workstreams/P341-W01-cfrac-manifest-digest-policy-schema/cfrac_manifest_digest_policy_replay.py --self-test --update-manifest
+      - python3 -m json.tool problem_341_cfrac_manifest_digest_policy_schema/workstreams/P341-W01-cfrac-manifest-digest-policy-schema/p341_manifest_digest_policy_report.json >/dev/null
+      - python3 -m json.tool problem_341_cfrac_manifest_digest_policy_schema/artifacts/manifest.json >/dev/null
+    checked_counts:
+      row_policy_rows: 50
+      theorem_policy_rows: 16
+      deletion_fail_closed_class_counts:
+        certificate_deleted: 4
+        recurrence_deleted: 43
+        unjoined_fail_closed: 3
+      support_verdict_counts:
+        unsupported_cfrac_endpoint: 50
+      manifest_digest_entries: 9
+      manifest_digest_matched: 9
+      predecessor_path_references: 243
+      predecessor_digest_absent_from_manifest: 242
+      predecessor_path_missing_local: 1
+      public_claim_supported_rows: 0
+      endpoint_factor_evidence_promotions: 0
+      self_test_status: passed
+    limitations: >-
+      Finite local artifact replay only. Absent row-level predecessor manifest
+      digests and one locally missing predecessor path string are fail-closed
+      reproducibility metadata, not mathematical support or contradiction. The
+      claim does not cover CFRAC relation generation, dependency solving,
+      factor recovery, practical RSA breakage, asymptotic speed-up,
+      Coppersmith/lattice/GNFS progress, GPU or remote compute, paid APIs,
+      private credentials, bounties, leaderboards, or routine tuning.

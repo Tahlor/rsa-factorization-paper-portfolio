@@ -1,0 +1,190 @@
+{
+  "artifact_kind": "p679_denied_payload_splice_nonpromotion_falsifier",
+  "blockers": [],
+  "claim_boundary": "Finite adversarial denied-row witness/payload splice test over completed toy RSA-semiprime P722, P723, P730, P732, P735, and P737 artifacts only. No new certificate construction, factor search, relation generation, Coppersmith/lattice/GNFS execution, GPU/remote compute, or practical RSA-break claim.",
+  "control_report_status": {
+    "p735": "pass",
+    "p737": "pass"
+  },
+  "counters": {
+    "accepted_extension_payload_packages": 104,
+    "accepted_original_payload_packages": 136,
+    "accepted_payload_packages": 240,
+    "coppersmith_execution_count": 0,
+    "denied_class_misclassification_count": 0,
+    "factor_search_count": 0,
+    "generated_denied_payload_splice_mutations": 19200,
+    "gnfs_execution_count": 0,
+    "inferred_row_identity_count": 0,
+    "invented_payload_field_count": 0,
+    "lattice_reduction_execution_count": 0,
+    "missing_input_count": 0,
+    "p011_validator_acceptance_after_payload_splice_count": 0,
+    "p723_minimal_denial_rows": 80,
+    "payload_splice_admission_count": 0,
+    "predecessor_rows_promoted_as_new_factor_evidence": 0,
+    "remote_or_gpu_execution_count": 0,
+    "solver_execution_count": 0,
+    "unparsable_input_count": 0,
+    "unsupported_factor_claims": 0
+  },
+  "denied_class_status_counts": {
+    "denied_class_preserved_no_promotion": 19200
+  },
+  "denied_row_counts": {
+    "by_denial_class": {
+      "missing_certificate_format": 6,
+      "missing_certificate_modulus": 2,
+      "missing_certificate_variant": 2,
+      "missing_factor_payload": 14,
+      "missing_p011_witness_link": 5,
+      "missing_product_equality_payload": 2,
+      "missing_square_congruence_or_gcd_payload": 27,
+      "missing_strict_bounds": 2,
+      "mutation_or_deleted_certificate_field": 3,
+      "p664_bridge_link_only_nonpromotion": 4,
+      "summary_or_aggregate_non_evidence": 11,
+      "theorem_label_non_evidence": 2
+    },
+    "by_family": {
+      "cfrac": 46,
+      "coppersmith": 8,
+      "multiplier": 9,
+      "phi_lambda": 2,
+      "prime_lattice": 13,
+      "residue": 1,
+      "square_gap": 1
+    }
+  },
+  "duplicate_boundary": {
+    "borrowed_payload_packages_promoted_as_same_row_evidence": 0,
+    "nonduplicate_delta": "denied-row accepted witness/payload-package splice corpus over P723 minimal denied rows and P722/P730/P732 accepted packages",
+    "p723_denied_rows_promoted": 0,
+    "p735_and_p737_used_as_duplicate_sensitive_controls_only": true,
+    "predecessor_rows_promoted_as_new_factor_evidence": 0
+  },
+  "generated_at": "2026-05-25T14:50:15Z",
+  "input_paths": {
+    "p722_report": "problem_722_p679_accepted_witness_validator_replay_manifest/workstreams/P722-W01-p679-accepted-witness-validator-replay/report.json",
+    "p722_rows": "problem_722_p679_accepted_witness_validator_replay_manifest/workstreams/P722-W01-p679-accepted-witness-validator-replay/p679_validator_replay_rows.csv",
+    "p723_report": "problem_723_p679_denial_reason_minimal_counterexample_corpus/workstreams/P723-W01-p679-denial-reason-minimal-counterexample-corpus/report.json",
+    "p723_rows": "problem_723_p679_denial_reason_minimal_counterexample_corpus/workstreams/P723-W01-p679-denial-reason-minimal-counterexample-corpus/p679_minimal_denial_rows.csv",
+    "p730_report": "problem_730_p679_family_adapter_extension_partition/workstreams/P730-W01-p679-family-adapter-extension-partition/report.json",
+    "p730_rows": "problem_730_p679_family_adapter_extension_partition/workstreams/P730-W01-p679-family-adapter-extension-partition/extension_partition_rows.csv",
+    "p732_report": "problem_732_p679_original_extension_certificate_admission_surface/workstreams/P732-W01-p679-original-extension-certificate-admission-surface/report.json",
+    "p732_rows": "problem_732_p679_original_extension_certificate_admission_surface/workstreams/P732-W01-p679-original-extension-certificate-admission-surface/p679_admission_surface_rows.csv",
+    "p735_report": "problem_735_p679_denied_source_splice_nonpromotion_falsifier/workstreams/P735-W01-p679-denied-source-splice-nonpromotion-falsifier/report.json",
+    "p737_report": "problem_737_p679_accepted_payload_swap_nonpromotion_falsifier/workstreams/P737-W01-p679-accepted-payload-swap-nonpromotion-falsifier/report.json"
+  },
+  "input_sha256": {
+    "p722_report": "af7b5661f57167cae6a0f818aab66429ef1e98824908a45b85cb74867cb367d8",
+    "p722_rows": "f24e34f5d2ae5e5bf1b74ddbf8969fa57a95b79a6f6aeee8da62788445c47768",
+    "p723_report": "7838ff9c838340a535813bb1277d8fd465da269d330b7db532c7c3bd859f0dde",
+    "p723_rows": "805581601213343c528411a4fdb45035760cbce22cf105431727cb7aef195e5c",
+    "p730_report": "0aea8a6fd2db76f69c7f1f9aa2c868807179912a07d8ccc63551a9ab7964b07f",
+    "p730_rows": "e6e40e5820d2da01e533383f86e7ee9e066804823f9aeba748c7195e447a1c89",
+    "p732_report": "f03a16f5410beb69b3e9957c011410fb1b104103ea7db6f27f57f86df704714b",
+    "p732_rows": "744d8ca0ce45af48657e94addfcbd9c9439927ae84eaafe86466491cba41b023",
+    "p735_report": "8ac7a0254f91151b150e5a24330151f2c578fb3670ded6389f717ad656fb1729",
+    "p737_report": "970e77a395985c7974a8e192badf9ba821c06607e07c2dfbf77e37507df3b355"
+  },
+  "output_paths": {
+    "denied_payload_splice_rows_csv": "problem_738_p679_denied_payload_splice_nonpromotion_falsifier/workstreams/P738-W01-p679-denied-payload-splice-nonpromotion-falsifier/denied_payload_splice_rows.csv",
+    "lean_skeleton": "problem_738_p679_denied_payload_splice_nonpromotion_falsifier/workstreams/P738-W01-p679-denied-payload-splice-nonpromotion-falsifier/P679DeniedPayloadSplice.lean",
+    "report_json": "problem_738_p679_denied_payload_splice_nonpromotion_falsifier/workstreams/P738-W01-p679-denied-payload-splice-nonpromotion-falsifier/report.json"
+  },
+  "output_sha256": {
+    "denied_payload_splice_rows_csv": "caa02fa04866658c5175a7214462f538f5d16b9fbac00a97c28b24eb17a0b409",
+    "lean_skeleton": "f48e597c1e516e2ca13c42e26076b169d8e4f97b3bf1ae931bd81c96ea26386d"
+  },
+  "p011_validator_acceptance_after_payload_splice_status_counts": {
+    "not_validated_after_denied_payload_splice": 19200
+  },
+  "paper_effect": "weakens denied-row payload-transfer as a certificate-laundering shortcut and adds JSON/CSV/Lean evidence for the certificate_multiplier_controls lane",
+  "payload_package_counts": {
+    "by_admission_class": {
+      "extension_accepted": 104,
+      "original_accepted": 136
+    },
+    "by_family": {
+      "carry": 8,
+      "cfrac": 12,
+      "coppersmith": 24,
+      "interval": 48,
+      "multiplier": 24,
+      "phi_lambda": 52,
+      "prime_lattice": 24,
+      "residue": 24,
+      "square_gap": 24
+    },
+    "by_origin": {
+      "p722_original_accepted": 136,
+      "p730_extension_accepted": 104
+    },
+    "by_product_or_certificate_status": {
+      "direct_product=pass": 52,
+      "direct_product_certificate_checked": 48,
+      "direct_product_certificate_payload_present_and_validated": 24,
+      "direct_product_certificate_verified": 8,
+      "direct_product_verified": 48,
+      "pass": 24,
+      "relation_stream=true;dependency_vector=true;square_congruence=true;gcd_certificate=true;selected_nontrivial_factor=true;source_row_identity=true;same_row_controls=true;p011_fixture=true;p616_fixture=true": 24,
+      "square_congruence_and_nontrivial_gcd_replayed": 12
+    },
+    "by_retained_witness_status": {
+      "explicit_p675_same_row_retained_crt_lift_payload_present": 24,
+      "explicit_same_row_nonlinear_singleton_payload_present": 8,
+      "phi=missing;lambda_cofactor=retained_exact_lambda_with_cofactor_provenance": 40,
+      "phi=retained_exact_phi;lambda_cofactor=missing": 12,
+      "present": 96,
+      "relation_stream=true;dependency_vector=true;square_congruence=true;gcd_certificate=true;selected_nontrivial_factor=true;source_row_identity=true;same_row_controls=true;p011_fixture=true;p616_fixture=true": 24,
+      "retained_direct_gcd_product_payload_present": 24,
+      "retained_same_row_relation_stream_count_1;retained_same_row_dependency_vector_size_1": 7,
+      "retained_same_row_relation_stream_count_2;retained_same_row_dependency_vector_size_2": 5
+    }
+  },
+  "payload_splice_acceptance_status_counts": {
+    "not_admissible_certificate_evidence": 19200
+  },
+  "payload_splice_predicate": {
+    "defined_before_generating_rows": true,
+    "fail_closed_policy": "Any missing, malformed, count-drift, duplicate-key, invented-field, or non-explicit row-local condition blocks the artifact.",
+    "non_evidence": [
+      "same-row witness identity",
+      "same-row product/certificate identity",
+      "same-row source identity",
+      "explicit row identity",
+      "P011 validator acceptance",
+      "admissible factor evidence",
+      "graph adjacency",
+      "theorem labels",
+      "filenames",
+      "hashes",
+      "row order",
+      "aggregate counts",
+      "schema labels",
+      "predecessor prose",
+      "paper-lane context",
+      "copied payload strings without row-local provenance"
+    ],
+    "splice_row_requires": [
+      "one P723 minimal denied representative",
+      "one accepted witness/payload package from a P722 original accepted row or P730 extension accepted row",
+      "cross-check against P732 admission surface by explicit source_problem_id, family, source_artifact_path, and source_row_or_fixture_id",
+      "borrowed package remains an adversarial mutation input only"
+    ]
+  },
+  "predecessor_report_status": {
+    "p722": "pass",
+    "p723": "pass",
+    "p730": "pass",
+    "p732": "pass"
+  },
+  "problem_id": "problem_738",
+  "schema_version": "p738_p679_denied_payload_splice_v1",
+  "splice_verdict_counts": {
+    "denied_row_not_promoted_by_borrowed_payload_package": 19200
+  },
+  "status": "pass",
+  "work_order_id": "P738-W01-p679-denied-payload-splice-nonpromotion-falsifier"
+}

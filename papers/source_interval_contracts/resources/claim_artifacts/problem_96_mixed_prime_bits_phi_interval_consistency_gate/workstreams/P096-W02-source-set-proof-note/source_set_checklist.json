@@ -1,0 +1,77 @@
+{
+  "work_order_id": "P096-W02-source-set-proof-note",
+  "status": "pass",
+  "proof_note": "PROOF_NOTE.md",
+  "w01_report": "problem_96_mixed_prime_bits_phi_interval_consistency_gate/workstreams/P096-W01-mixed-bit-phi-direct-intersection-catalogue/mixed_bit_phi_catalogue_report.json",
+  "terminology": {
+    "B": "bit_only_candidates",
+    "F": "phi_only_candidates",
+    "M": "mixed_direct_intersection_candidates",
+    "singleton_certificate": "accepted_singleton_divisibility_certificate"
+  },
+  "definitions_present": {
+    "bit_source_candidate_set_B": true,
+    "phi_source_candidate_set_F": true,
+    "mixed_gate_M": true,
+    "two_way_set_inclusion_proof": true,
+    "singleton_divisibility_certificate": true,
+    "exclusions": true
+  },
+  "w01_aggregate_counts": {
+    "row_count": 90,
+    "predicate_family_counts": {
+      "high_p": 30,
+      "low_p": 30,
+      "same_prime_high_low_p": 30
+    },
+    "phi_radius_counts": {
+      "0": 30,
+      "1": 30,
+      "4": 30
+    },
+    "true_factor_containment_failures": 0,
+    "bit_only_singleton_count": 0,
+    "phi_only_singleton_count": 90,
+    "mixed_singleton_count": 90,
+    "rows_where_mixed_width_less_than_both_single_source_widths": 0,
+    "rows_claiming_improvement_beyond_direct_intersection": 0,
+    "accepted_singleton_certificate_count": 90,
+    "overclaim_without_singleton_certificate_count": 0,
+    "reason_code_counts": {
+      "mixed_direct_intersection_only": 90,
+      "accepted_singleton_divisibility_certificate": 90
+    }
+  },
+  "claim_boundary": [
+    "explicitly supplied p-bit predicates",
+    "explicitly supplied closed phi(N) intervals",
+    "finite W01 generated toy rows",
+    "source-set equality only"
+  ],
+  "excluded_claims": [
+    "ordinary public-N leakage",
+    "inferred side-channel leakage",
+    "private-key recovery",
+    "Coppersmith/lattice speed-up",
+    "GNFS relevance",
+    "large-N factoring",
+    "practical RSA-break claims"
+  ],
+  "checks": [
+    {
+      "name": "M_equals_B_intersection_F",
+      "evidence": "W01 validator and PROOF_NOTE.md definition/inclusion proof",
+      "status": "pass"
+    },
+    {
+      "name": "singleton_certificate_condition",
+      "evidence": "PROOF_NOTE.md and W01 accepted_singleton_certificate_count=90",
+      "status": "pass"
+    },
+    {
+      "name": "w01_counts_match_report",
+      "evidence": "mixed_bit_phi_catalogue_report.json aggregate_counts",
+      "status": "pass"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "problem": "problem_748",
+  "created_at": "2026-05-25T22:11:03Z",
+  "updated_at": "2026-05-25T22:20:57Z",
+  "artifacts": [
+    {
+      "path": "problem_748_p679_metadata_projection_nonpromotion_falsifier/workstreams/P748-W01-p679-metadata-projection-nonpromotion-falsifier/build_p679_metadata_projection_nonpromotion.py",
+      "kind": "builder",
+      "bytes": 28944,
+      "sha256": "ac49c775c56fe36115f230ce8b2fc76a8bce41d35d43e882956d7942a5faf772"
+    },
+    {
+      "path": "problem_748_p679_metadata_projection_nonpromotion_falsifier/workstreams/P748-W01-p679-metadata-projection-nonpromotion-falsifier/report.json",
+      "kind": "report_json",
+      "bytes": 6725,
+      "sha256": "b748b42808dd82be68faf010a169fd1216714fd02a9c58d82f0b5c7c3d7798d6"
+    },
+    {
+      "path": "problem_748_p679_metadata_projection_nonpromotion_falsifier/workstreams/P748-W01-p679-metadata-projection-nonpromotion-falsifier/metadata_projection_rows.csv",
+      "kind": "evidence_csv",
+      "bytes": 156983,
+      "sha256": "d6a9a4b8b7f105f65f745c7ac34b5c88a7e1aa9d2f31175e9706a16595e09a2c"
+    },
+    {
+      "path": "problem_748_p679_metadata_projection_nonpromotion_falsifier/workstreams/P748-W01-p679-metadata-projection-nonpromotion-falsifier/P679MetadataProjectionNonpromotion.lean",
+      "kind": "lean_skeleton",
+      "bytes": 2040,
+      "sha256": "a85c7acc9c7e631d9d52d11297befb5e177e03bb2582a13400ab675ccafcf253"
+    },
+    {
+      "path": "problem_748_p679_metadata_projection_nonpromotion_falsifier/workstreams/P748-W01-p679-metadata-projection-nonpromotion-falsifier/RESULT.md",
+      "kind": "result_note",
+      "bytes": 4402,
+      "sha256": "a82c6f99a0b278ae90982fa842eb07d0a420cd2597efefde71e855472dea08af"
+    }
+  ]
+}

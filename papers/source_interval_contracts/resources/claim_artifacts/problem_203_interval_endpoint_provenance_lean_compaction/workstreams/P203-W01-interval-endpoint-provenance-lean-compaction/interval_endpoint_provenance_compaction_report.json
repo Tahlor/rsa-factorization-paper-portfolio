@@ -1,0 +1,815 @@
+{
+  "claim_boundary": "Finite retained interval/supplied-source endpoint-provenance compaction over named local RSA-style semiprime artifacts only; no hidden leakage, prime enumeration, interval search, Coppersmith/lattice/GNFS progress, factor recovery, practical RSA breakage, GPU or remote compute, paid API use, private credential, bounty, leaderboard, routine tuning, or broader asymptotic claim.",
+  "constructor_counts": {
+    "endpoint_payload_present": 0,
+    "finite_candidate_set": 0,
+    "positive_width_denied": 2920,
+    "singleton_direct_divisibility": 427,
+    "source_only_denied": 2541,
+    "source_provenance_present": 15,
+    "supplied_closed_interval": 0,
+    "unjoined_fail_closed": 0,
+    "unsupported_interval_endpoint": 26
+  },
+  "generated_at": "2026-05-23T04:48:46Z",
+  "guard_counters": {
+    "accepted_endpoint_rows_without_direct_singleton_evidence_or_endpoint_payload_provenance": 0,
+    "inherited_drift": 0,
+    "missing_payload_rows_promoted": 0,
+    "positive_width_rows_promoted": 0,
+    "silent_drops": 0,
+    "source_only_rows_promoted": 0,
+    "total_endpoint_allowed_rows": 442,
+    "unjoined_rows_promoted": 0,
+    "unsupported_rows_promoted": 0
+  },
+  "inherited_checks": {
+    "P163": {
+      "expected": {
+        "accepted": 1,
+        "rejected": 6,
+        "rows": 7
+      },
+      "observed": {
+        "accepted": 1,
+        "rejected": 6,
+        "rows": 7
+      },
+      "passed": true
+    },
+    "P169": {
+      "expected": {
+        "accepted": 351,
+        "non_endpoint": 2930,
+        "positive_width_rejections": 2636,
+        "rows": 3281,
+        "singleton_without_provenance_rejections": 179,
+        "unsupported_or_ambiguous_rejections": 19
+      },
+      "observed": {
+        "accepted": 351,
+        "non_endpoint": 2930,
+        "positive_width_rejections": 2636,
+        "rows": 3281,
+        "singleton_without_provenance_rejections": 179,
+        "unsupported_or_ambiguous_rejections": 19
+      },
+      "passed": true
+    },
+    "P190": {
+      "expected": {
+        "accepted_singleton_direct_rows": 90,
+        "groups": 42,
+        "inherited_drift": 0,
+        "rows": 2641,
+        "silent_drops": 0
+      },
+      "observed": {
+        "accepted_singleton_direct_rows": 90,
+        "groups": 42,
+        "inherited_drift": 0,
+        "rows": 2641,
+        "silent_drops": 0
+      },
+      "passed": true
+    }
+  },
+  "input_paths": {
+    "P112_lean": "problem_112_interval_source_family_union_normal_form_gate/workstreams/P112-W02-lean-union-boundary-proof/SourceFamilyUnionBoundary.lean",
+    "P134_lean": "problem_134_interval_singleton_endpoint_formal_bridge/workstreams/P134-W01-formal-singleton-endpoint-bridge/SingletonEndpointBridge.lean",
+    "P163_lean": "problem_163_interval_source_endpoint_normal_form_kernel/workstreams/P163-W01-endpoint-normal-form-kernel/EndpointNormalFormKernel.lean",
+    "P163_report": "problem_163_interval_source_endpoint_normal_form_kernel/workstreams/P163-W01-endpoint-normal-form-kernel/endpoint_normal_form_report.json",
+    "P169_report": "problem_169_interval_width_endpoint_provenance_regression/workstreams/P169-W01-interval-width-endpoint-provenance-regression/p169_interval_width_endpoint_provenance_report.json",
+    "P190_report": "problem_190_supplied_prime_bit_endpoint_permission_compaction/workstreams/P190-W01-supplied-source-endpoint-compaction/endpoint_permission_compaction_report.json"
+  },
+  "lean": {
+    "check": {
+      "command": "lean problem_203_interval_endpoint_provenance_lean_compaction/workstreams/P203-W01-interval-endpoint-provenance-lean-compaction/IntervalEndpointProvenanceCompaction.lean",
+      "returncode": 0,
+      "status": "passed",
+      "stderr": "",
+      "stdout": ""
+    },
+    "import_policy": "Std only",
+    "path": "problem_203_interval_endpoint_provenance_lean_compaction/workstreams/P203-W01-interval-endpoint-provenance-lean-compaction/IntervalEndpointProvenanceCompaction.lean",
+    "proof_token_scan": {
+      "hits": [],
+      "status": "passed"
+    },
+    "theorem_names": [
+      "P203.acceptedEvidence_implies_permission",
+      "P203.permission_requires_allowed_constructor",
+      "P203.positiveWidthDenied_rejects_endpoint_permission",
+      "P203.sourceOnlyDenied_rejects_endpoint_permission",
+      "P203.suppliedClosedInterval_rejects_endpoint_permission",
+      "P203.finiteCandidateSet_rejects_endpoint_permission",
+      "P203.missingPayload_rejects_endpoint_permission",
+      "P203.unsupportedIntervalEndpoint_rejects_endpoint_permission",
+      "P203.unjoinedFailClosed_rejects_endpoint_permission",
+      "P203.singletonDirectDivisibility_accepts_endpoint_permission",
+      "P203.endpointPayloadPresent_accepts_endpoint_permission",
+      "P203.sourceProvenancePresent_accepts_endpoint_permission",
+      "P203.singletonDirectEvidence_accepts",
+      "P203.endpointPayloadEvidence_accepts",
+      "P203.sourceProvenanceEvidence_accepts"
+    ]
+  },
+  "mapping_rows": [
+    {
+      "endpoint_permission": false,
+      "evidence_paths": [
+        "problem_163_interval_source_endpoint_normal_form_kernel/workstreams/P163-W01-endpoint-normal-form-kernel/EndpointNormalFormKernel.lean",
+        "problem_163_interval_source_endpoint_normal_form_kernel/workstreams/P163-W01-endpoint-normal-form-kernel/endpoint_normal_form_report.json"
+      ],
+      "evidence_requirement": "no endpoint permission; fail closed without accepted endpoint evidence",
+      "inherited_count": 1,
+      "p203_constructor": "positive_width_denied",
+      "p203_verdict": "endpoint_denied_positive_width",
+      "predecessor": "P163",
+      "predecessor_label": "joint_interval_intersection",
+      "reason_codes": [
+        "p163_permission_label:reject_joint_interval_only"
+      ],
+      "source_path": "problem_163_interval_source_endpoint_normal_form_kernel/workstreams/P163-W01-endpoint-normal-form-kernel/endpoint_normal_form_report.json"
+    },
+    {
+      "endpoint_permission": false,
+      "evidence_paths": [
+        "problem_163_interval_source_endpoint_normal_form_kernel/workstreams/P163-W01-endpoint-normal-form-kernel/EndpointNormalFormKernel.lean",
+        "problem_163_interval_source_endpoint_normal_form_kernel/workstreams/P163-W01-endpoint-normal-form-kernel/endpoint_normal_form_report.json"
+      ],
+      "evidence_requirement": "no endpoint permission; fail closed without accepted endpoint evidence",
+      "inherited_count": 1,
+      "p203_constructor": "source_only_denied",
+      "p203_verdict": "endpoint_denied_source_only",
+      "predecessor": "P163",
+      "predecessor_label": "mixed_source_union",
+      "reason_codes": [
+        "p163_permission_label:reject_source_union_only"
+      ],
+      "source_path": "problem_163_interval_source_endpoint_normal_form_kernel/workstreams/P163-W01-endpoint-normal-form-kernel/endpoint_normal_form_report.json"
+    },
+    {
+      "endpoint_permission": false,
+      "evidence_paths": [
+        "problem_163_interval_source_endpoint_normal_form_kernel/workstreams/P163-W01-endpoint-normal-form-kernel/EndpointNormalFormKernel.lean",
+        "problem_163_interval_source_endpoint_normal_form_kernel/workstreams/P163-W01-endpoint-normal-form-kernel/endpoint_normal_form_report.json"
+      ],
+      "evidence_requirement": "no endpoint permission; fail closed without accepted endpoint evidence",
+      "inherited_count": 1,
+      "p203_constructor": "positive_width_denied",
+      "p203_verdict": "endpoint_denied_positive_width",
+      "predecessor": "P163",
+      "predecessor_label": "positive_width_interval",
+      "reason_codes": [
+        "p163_permission_label:reject_positive_width_no_endpoint"
+      ],
+      "source_path": "problem_163_interval_source_endpoint_normal_form_kernel/workstreams/P163-W01-endpoint-normal-form-kernel/endpoint_normal_form_report.json"
+    },
+    {
+      "endpoint_permission": false,
+      "evidence_paths": [
+        "problem_163_interval_source_endpoint_normal_form_kernel/workstreams/P163-W01-endpoint-normal-form-kernel/EndpointNormalFormKernel.lean",
+        "problem_163_interval_source_endpoint_normal_form_kernel/workstreams/P163-W01-endpoint-normal-form-kernel/endpoint_normal_form_report.json"
+      ],
+      "evidence_requirement": "no endpoint permission; fail closed without accepted endpoint evidence",
+      "inherited_count": 1,
+      "p203_constructor": "positive_width_denied",
+      "p203_verdict": "endpoint_denied_positive_width",
+      "predecessor": "P163",
+      "predecessor_label": "quotient_band",
+      "reason_codes": [
+        "p163_permission_label:reject_quotient_interval_only"
+      ],
+      "source_path": "problem_163_interval_source_endpoint_normal_form_kernel/workstreams/P163-W01-endpoint-normal-form-kernel/endpoint_normal_form_report.json"
+    },
+    {
+      "endpoint_permission": false,
+      "evidence_paths": [
+        "problem_163_interval_source_endpoint_normal_form_kernel/workstreams/P163-W01-endpoint-normal-form-kernel/EndpointNormalFormKernel.lean",
+        "problem_163_interval_source_endpoint_normal_form_kernel/workstreams/P163-W01-endpoint-normal-form-kernel/endpoint_normal_form_report.json"
+      ],
+      "evidence_requirement": "no endpoint permission; fail closed without accepted endpoint evidence",
+      "inherited_count": 1,
+      "p203_constructor": "positive_width_denied",
+      "p203_verdict": "endpoint_denied_positive_width",
+      "predecessor": "P163",
+      "predecessor_label": "reciprocal_band",
+      "reason_codes": [
+        "p163_permission_label:reject_reciprocal_interval_only"
+      ],
+      "source_path": "problem_163_interval_source_endpoint_normal_form_kernel/workstreams/P163-W01-endpoint-normal-form-kernel/endpoint_normal_form_report.json"
+    },
+    {
+      "endpoint_permission": true,
+      "evidence_paths": [
+        "problem_163_interval_source_endpoint_normal_form_kernel/workstreams/P163-W01-endpoint-normal-form-kernel/EndpointNormalFormKernel.lean",
+        "problem_163_interval_source_endpoint_normal_form_kernel/workstreams/P163-W01-endpoint-normal-form-kernel/endpoint_normal_form_report.json"
+      ],
+      "evidence_requirement": "retained singleton direct-divisibility evidence",
+      "inherited_count": 1,
+      "p203_constructor": "singleton_direct_divisibility",
+      "p203_verdict": "endpoint_allowed_singleton_direct_divisibility",
+      "predecessor": "P163",
+      "predecessor_label": "singleton_direct_divisibility",
+      "reason_codes": [
+        "p163_permission_label:accept_singleton_direct_divisibility"
+      ],
+      "source_path": "problem_163_interval_source_endpoint_normal_form_kernel/workstreams/P163-W01-endpoint-normal-form-kernel/endpoint_normal_form_report.json"
+    },
+    {
+      "endpoint_permission": false,
+      "evidence_paths": [
+        "problem_163_interval_source_endpoint_normal_form_kernel/workstreams/P163-W01-endpoint-normal-form-kernel/EndpointNormalFormKernel.lean",
+        "problem_163_interval_source_endpoint_normal_form_kernel/workstreams/P163-W01-endpoint-normal-form-kernel/endpoint_normal_form_report.json"
+      ],
+      "evidence_requirement": "no endpoint permission; fail closed without accepted endpoint evidence",
+      "inherited_count": 1,
+      "p203_constructor": "unsupported_interval_endpoint",
+      "p203_verdict": "endpoint_denied_unsupported",
+      "predecessor": "P163",
+      "predecessor_label": "unsupported_interval_endpoint",
+      "reason_codes": [
+        "p163_permission_label:reject_unsupported_endpoint"
+      ],
+      "source_path": "problem_163_interval_source_endpoint_normal_form_kernel/workstreams/P163-W01-endpoint-normal-form-kernel/endpoint_normal_form_report.json"
+    },
+    {
+      "endpoint_permission": true,
+      "evidence_paths": [
+        "problem_163_interval_source_endpoint_normal_form_kernel/workstreams/P163-W01-endpoint-normal-form-kernel/endpoint_normal_form_report.json",
+        "problem_63_reciprocal_quotient_interval_composition_kernel/workstreams/P063-W01-reciprocal-band-composition-kernel/reciprocal_band_composition_kernel.lean",
+        "problem_63_reciprocal_quotient_interval_composition_kernel/workstreams/P063-W02-quotient-band-witness-composition-kernel/quotient_band_witness_composition_kernel.lean",
+        "problem_81_factor_interval_intersection_normal_form_gate/workstreams/P081-W01-factor-interval-intersection-normal-form-gate/FactorIntervalIntersectionNormalForm.lean"
+      ],
+      "evidence_requirement": "retained singleton direct-divisibility evidence",
+      "inherited_count": 1,
+      "p203_constructor": "singleton_direct_divisibility",
+      "p203_verdict": "endpoint_allowed_singleton_direct_divisibility",
+      "predecessor": "P169",
+      "predecessor_label": "factor_interval_normal_form:accept_endpoint_permission",
+      "reason_codes": [
+        "p163_constructor:singleton_direct_divisibility",
+        "p163_normal_form_control",
+        "p163_permission_label:accept_singleton_direct_divisibility"
+      ],
+      "source_path": "problem_169_interval_width_endpoint_provenance_regression/workstreams/P169-W01-interval-width-endpoint-provenance-regression/p169_interval_width_endpoint_provenance_report.json"
+    },
+    {
+      "endpoint_permission": false,
+      "evidence_paths": [
+        "problem_163_interval_source_endpoint_normal_form_kernel/workstreams/P163-W01-endpoint-normal-form-kernel/endpoint_normal_form_report.json",
+        "problem_63_reciprocal_quotient_interval_composition_kernel/workstreams/P063-W01-reciprocal-band-composition-kernel/reciprocal_band_composition_kernel.lean",
+        "problem_63_reciprocal_quotient_interval_composition_kernel/workstreams/P063-W02-quotient-band-witness-composition-kernel/quotient_band_witness_composition_kernel.lean",
+        "problem_81_factor_interval_intersection_normal_form_gate/workstreams/P081-W01-factor-interval-intersection-normal-form-gate/FactorIntervalIntersectionNormalForm.lean"
+      ],
+      "evidence_requirement": "no endpoint permission; fail closed without accepted endpoint evidence",
+      "inherited_count": 5,
+      "p203_constructor": "positive_width_denied",
+      "p203_verdict": "endpoint_denied_positive_width",
+      "predecessor": "P169",
+      "predecessor_label": "factor_interval_normal_form:reject_interval_only_positive_width",
+      "reason_codes": [
+        "p163_constructor:joint_interval_intersection",
+        "p163_constructor:mixed_source_union",
+        "p163_constructor:positive_width_interval",
+        "p163_constructor:quotient_band",
+        "p163_constructor:reciprocal_band",
+        "p163_normal_form_control",
+        "p163_permission_label:reject_joint_interval_only",
+        "p163_permission_label:reject_positive_width_no_endpoint",
+        "p163_permission_label:reject_quotient_interval_only",
+        "p163_permission_label:reject_reciprocal_interval_only",
+        "p163_permission_label:reject_source_union_only"
+      ],
+      "source_path": "problem_169_interval_width_endpoint_provenance_regression/workstreams/P169-W01-interval-width-endpoint-provenance-regression/p169_interval_width_endpoint_provenance_report.json"
+    },
+    {
+      "endpoint_permission": false,
+      "evidence_paths": [
+        "problem_163_interval_source_endpoint_normal_form_kernel/workstreams/P163-W01-endpoint-normal-form-kernel/endpoint_normal_form_report.json",
+        "problem_63_reciprocal_quotient_interval_composition_kernel/workstreams/P063-W01-reciprocal-band-composition-kernel/reciprocal_band_composition_kernel.lean",
+        "problem_63_reciprocal_quotient_interval_composition_kernel/workstreams/P063-W02-quotient-band-witness-composition-kernel/quotient_band_witness_composition_kernel.lean",
+        "problem_81_factor_interval_intersection_normal_form_gate/workstreams/P081-W01-factor-interval-intersection-normal-form-gate/FactorIntervalIntersectionNormalForm.lean"
+      ],
+      "evidence_requirement": "no endpoint permission; fail closed without accepted endpoint evidence",
+      "inherited_count": 1,
+      "p203_constructor": "unsupported_interval_endpoint",
+      "p203_verdict": "endpoint_denied_unsupported",
+      "predecessor": "P169",
+      "predecessor_label": "factor_interval_normal_form:reject_unsupported_or_ambiguous_endpoint",
+      "reason_codes": [
+        "p163_constructor:unsupported_interval_endpoint",
+        "p163_normal_form_control",
+        "p163_permission_label:reject_unsupported_endpoint"
+      ],
+      "source_path": "problem_169_interval_width_endpoint_provenance_regression/workstreams/P169-W01-interval-width-endpoint-provenance-regression/p169_interval_width_endpoint_provenance_report.json"
+    },
+    {
+      "endpoint_permission": false,
+      "evidence_paths": [
+        "problem_5_interval_leakage_coppersmith_bridge/workstreams/P005-W01-interval-leakage-catalogue/interval_leakage_catalogue_results.json"
+      ],
+      "evidence_requirement": "no endpoint permission; fail closed without accepted endpoint evidence",
+      "inherited_count": 90,
+      "p203_constructor": "positive_width_denied",
+      "p203_verdict": "endpoint_denied_positive_width",
+      "predecessor": "P169",
+      "predecessor_label": "interval_catalogue_row:reject_interval_only_positive_width",
+      "reason_codes": [
+        "coppersmith_proxy_fields_not_endpoint_evidence",
+        "interval_catalogue_recovery_is_not_endpoint_permission",
+        "p005_explicit_factor_payload_verified"
+      ],
+      "source_path": "problem_169_interval_width_endpoint_provenance_regression/workstreams/P169-W01-interval-width-endpoint-provenance-regression/p169_interval_width_endpoint_provenance_report.json"
+    },
+    {
+      "endpoint_permission": false,
+      "evidence_paths": [
+        "problem_77_reciprocal_quotient_joint_interval_intersection_gate/workstreams/P077-W01-joint-interval-intersection-gate/joint_interval_gate_report.json"
+      ],
+      "evidence_requirement": "no endpoint permission; fail closed without accepted endpoint evidence",
+      "inherited_count": 336,
+      "p203_constructor": "positive_width_denied",
+      "p203_verdict": "endpoint_denied_positive_width",
+      "predecessor": "P169",
+      "predecessor_label": "joint_intersection:reject_interval_only_positive_width",
+      "reason_codes": [
+        "p077_joint_interval_contains_true_factor",
+        "source_interval_or_intersection_not_endpoint_permission"
+      ],
+      "source_path": "problem_169_interval_width_endpoint_provenance_regression/workstreams/P169-W01-interval-width-endpoint-provenance-regression/p169_interval_width_endpoint_provenance_report.json"
+    },
+    {
+      "endpoint_permission": false,
+      "evidence_paths": [
+        "problem_77_reciprocal_quotient_joint_interval_intersection_gate/workstreams/P077-W01-joint-interval-intersection-gate/joint_interval_gate_report.json"
+      ],
+      "evidence_requirement": "no endpoint permission; fail closed without accepted endpoint evidence",
+      "inherited_count": 60,
+      "p203_constructor": "source_only_denied",
+      "p203_verdict": "endpoint_denied_missing_payload",
+      "predecessor": "P169",
+      "predecessor_label": "joint_intersection:reject_interval_only_singleton_without_endpoint_provenance",
+      "reason_codes": [
+        "p077_joint_interval_contains_true_factor",
+        "source_interval_or_intersection_not_endpoint_permission"
+      ],
+      "source_path": "problem_169_interval_width_endpoint_provenance_regression/workstreams/P169-W01-interval-width-endpoint-provenance-regression/p169_interval_width_endpoint_provenance_report.json"
+    },
+    {
+      "endpoint_permission": false,
+      "evidence_paths": [
+        "problem_151_reciprocal_phi_width_lean_permission_bridge/workstreams/P151-W01-reciprocal-phi-width-permission-bridge/p151_permission_bridge_report.json"
+      ],
+      "evidence_requirement": "no endpoint permission; fail closed without accepted endpoint evidence",
+      "inherited_count": 96,
+      "p203_constructor": "positive_width_denied",
+      "p203_verdict": "endpoint_denied_positive_width",
+      "predecessor": "P169",
+      "predecessor_label": "positive_width_no_endpoint:reject_endpoint_control_without_public_discovery_permission",
+      "reason_codes": [
+        "p131_verdict:supplied_phi_interval_only",
+        "p151_permission_label:reject_supplied_phi_interval_only"
+      ],
+      "source_path": "problem_169_interval_width_endpoint_provenance_regression/workstreams/P169-W01-interval-width-endpoint-provenance-regression/p169_interval_width_endpoint_provenance_report.json"
+    },
+    {
+      "endpoint_permission": false,
+      "evidence_paths": [
+        "problem_117_singleton_interval_endpoint_certificate_boundary_gate/workstreams/P117-W01-singleton-interval-endpoint-certificate-linter/singleton_endpoint_certificate_linter_report.json",
+        "problem_151_reciprocal_phi_width_lean_permission_bridge/workstreams/P151-W01-reciprocal-phi-width-permission-bridge/p151_permission_bridge_report.json"
+      ],
+      "evidence_requirement": "no endpoint permission; fail closed without accepted endpoint evidence",
+      "inherited_count": 1196,
+      "p203_constructor": "positive_width_denied",
+      "p203_verdict": "endpoint_denied_positive_width",
+      "predecessor": "P169",
+      "predecessor_label": "positive_width_no_endpoint:reject_interval_only_positive_width",
+      "reason_codes": [
+        "p117_endpoint_verdict:width_gt_one_no_endpoint_obligation",
+        "p131_verdict:width_positive_no_endpoint",
+        "p151_permission_label:reject_positive_width_no_endpoint",
+        "positive_width_not_endpoint_permission"
+      ],
+      "source_path": "problem_169_interval_width_endpoint_provenance_regression/workstreams/P169-W01-interval-width-endpoint-provenance-regression/p169_interval_width_endpoint_provenance_report.json"
+    },
+    {
+      "endpoint_permission": false,
+      "evidence_paths": [
+        "problem_151_reciprocal_phi_width_lean_permission_bridge/workstreams/P151-W01-reciprocal-phi-width-permission-bridge/p151_permission_bridge_report.json",
+        "problem_77_reciprocal_quotient_joint_interval_intersection_gate/workstreams/P077-W01-joint-interval-intersection-gate/joint_interval_gate_report.json"
+      ],
+      "evidence_requirement": "no endpoint permission; fail closed without accepted endpoint evidence",
+      "inherited_count": 672,
+      "p203_constructor": "positive_width_denied",
+      "p203_verdict": "endpoint_denied_positive_width",
+      "predecessor": "P169",
+      "predecessor_label": "quotient_band_composition:reject_interval_only_positive_width",
+      "reason_codes": [
+        "p077_quotient_interval_contains_true_factor",
+        "p131_verdict:quotient_interval_only",
+        "p151_permission_label:reject_quotient_interval_only",
+        "source_interval_or_intersection_not_endpoint_permission"
+      ],
+      "source_path": "problem_169_interval_width_endpoint_provenance_regression/workstreams/P169-W01-interval-width-endpoint-provenance-regression/p169_interval_width_endpoint_provenance_report.json"
+    },
+    {
+      "endpoint_permission": false,
+      "evidence_paths": [
+        "problem_77_reciprocal_quotient_joint_interval_intersection_gate/workstreams/P077-W01-joint-interval-intersection-gate/joint_interval_gate_report.json"
+      ],
+      "evidence_requirement": "no endpoint permission; fail closed without accepted endpoint evidence",
+      "inherited_count": 60,
+      "p203_constructor": "source_only_denied",
+      "p203_verdict": "endpoint_denied_missing_payload",
+      "predecessor": "P169",
+      "predecessor_label": "quotient_band_composition:reject_interval_only_singleton_without_endpoint_provenance",
+      "reason_codes": [
+        "p077_quotient_interval_contains_true_factor",
+        "source_interval_or_intersection_not_endpoint_permission"
+      ],
+      "source_path": "problem_169_interval_width_endpoint_provenance_regression/workstreams/P169-W01-interval-width-endpoint-provenance-regression/p169_interval_width_endpoint_provenance_report.json"
+    },
+    {
+      "endpoint_permission": false,
+      "evidence_paths": [
+        "problem_77_reciprocal_quotient_joint_interval_intersection_gate/workstreams/P077-W01-joint-interval-intersection-gate/joint_interval_gate_report.json"
+      ],
+      "evidence_requirement": "no endpoint permission; fail closed without accepted endpoint evidence",
+      "inherited_count": 337,
+      "p203_constructor": "positive_width_denied",
+      "p203_verdict": "endpoint_denied_positive_width",
+      "predecessor": "P169",
+      "predecessor_label": "reciprocal_band_composition:reject_interval_only_positive_width",
+      "reason_codes": [
+        "p077_reciprocal_interval_contains_true_factor",
+        "source_interval_or_intersection_not_endpoint_permission"
+      ],
+      "source_path": "problem_169_interval_width_endpoint_provenance_regression/workstreams/P169-W01-interval-width-endpoint-provenance-regression/p169_interval_width_endpoint_provenance_report.json"
+    },
+    {
+      "endpoint_permission": false,
+      "evidence_paths": [
+        "problem_77_reciprocal_quotient_joint_interval_intersection_gate/workstreams/P077-W01-joint-interval-intersection-gate/joint_interval_gate_report.json"
+      ],
+      "evidence_requirement": "no endpoint permission; fail closed without accepted endpoint evidence",
+      "inherited_count": 59,
+      "p203_constructor": "source_only_denied",
+      "p203_verdict": "endpoint_denied_missing_payload",
+      "predecessor": "P169",
+      "predecessor_label": "reciprocal_band_composition:reject_interval_only_singleton_without_endpoint_provenance",
+      "reason_codes": [
+        "p077_reciprocal_interval_contains_true_factor",
+        "source_interval_or_intersection_not_endpoint_permission"
+      ],
+      "source_path": "problem_169_interval_width_endpoint_provenance_regression/workstreams/P169-W01-interval-width-endpoint-provenance-regression/p169_interval_width_endpoint_provenance_report.json"
+    },
+    {
+      "endpoint_permission": true,
+      "evidence_paths": [
+        "problem_117_singleton_interval_endpoint_certificate_boundary_gate/workstreams/P117-W01-singleton-interval-endpoint-certificate-linter/singleton_endpoint_certificate_linter_report.json",
+        "problem_151_reciprocal_phi_width_lean_permission_bridge/workstreams/P151-W01-reciprocal-phi-width-permission-bridge/p151_permission_bridge_report.json"
+      ],
+      "evidence_requirement": "retained singleton direct-divisibility evidence",
+      "inherited_count": 335,
+      "p203_constructor": "singleton_direct_divisibility",
+      "p203_verdict": "endpoint_allowed_singleton_direct_divisibility",
+      "predecessor": "P169",
+      "predecessor_label": "singleton_endpoint_certificate:accept_endpoint_permission",
+      "reason_codes": [
+        "p117_endpoint_verdict:direct_divisibility_endpoint",
+        "p131_verdict:singleton_with_direct_divisibility",
+        "p151_permission_label:accept_singleton_direct_divisibility",
+        "retained_singleton_direct_divisibility_endpoint"
+      ],
+      "source_path": "problem_169_interval_width_endpoint_provenance_regression/workstreams/P169-W01-interval-width-endpoint-provenance-regression/p169_interval_width_endpoint_provenance_report.json"
+    },
+    {
+      "endpoint_permission": true,
+      "evidence_paths": [
+        "problem_117_singleton_interval_endpoint_certificate_boundary_gate/workstreams/P117-W01-singleton-interval-endpoint-certificate-linter/singleton_endpoint_certificate_linter_report.json"
+      ],
+      "evidence_requirement": "retained predecessor endpoint provenance",
+      "inherited_count": 15,
+      "p203_constructor": "source_provenance_present",
+      "p203_verdict": "endpoint_allowed_source_provenance_present",
+      "predecessor": "P169",
+      "predecessor_label": "singleton_endpoint_certificate:accept_endpoint_permission",
+      "reason_codes": [
+        "equivalent_predecessor_endpoint_witness",
+        "p117_endpoint_verdict:supplied_certificate_endpoint"
+      ],
+      "source_path": "problem_169_interval_width_endpoint_provenance_regression/workstreams/P169-W01-interval-width-endpoint-provenance-regression/p169_interval_width_endpoint_provenance_report.json"
+    },
+    {
+      "endpoint_permission": false,
+      "evidence_paths": [
+        "problem_117_singleton_interval_endpoint_certificate_boundary_gate/workstreams/P117-W01-singleton-interval-endpoint-certificate-linter/singleton_endpoint_certificate_linter_report.json"
+      ],
+      "evidence_requirement": "no endpoint permission; fail closed without accepted endpoint evidence",
+      "inherited_count": 18,
+      "p203_constructor": "unsupported_interval_endpoint",
+      "p203_verdict": "endpoint_denied_unsupported",
+      "predecessor": "P169",
+      "predecessor_label": "unsupported_interval_factor_claim:reject_unsupported_or_ambiguous_endpoint",
+      "reason_codes": [
+        "p117_endpoint_verdict:rejected_or_ambiguous_endpoint",
+        "rejected_or_ambiguous_endpoint_control"
+      ],
+      "source_path": "problem_169_interval_width_endpoint_provenance_regression/workstreams/P169-W01-interval-width-endpoint-provenance-regression/p169_interval_width_endpoint_provenance_report.json"
+    },
+    {
+      "endpoint_permission": false,
+      "evidence_paths": [
+        "problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json",
+        "problem_24_coppersmith_template_source_audit/workstreams/P024-W01-template-source-audit-table/template_source_audit_report.json",
+        "problem_27_leakage_source_taxonomy_gate/workstreams/P027-W01-leakage-source-taxonomy-json/leakage_source_taxonomy_report.json",
+        "problem_37_supplied_prime_bits_coppersmith_boundary/PROBLEM.yaml",
+        "problem_37_supplied_prime_bits_coppersmith_boundary/work_orders/P037-W01-supplied-prime-bit-boundary-audit.yaml",
+        "problem_38_supplied_prime_bits_coppersmith_boundary/workstreams/P038-W01-supplied-prime-bit-boundary-audit/supplied_prime_bit_boundary_audit_report.json",
+        "problem_43_supplied_prime_bits_coppersmith_boundary/workstreams/P043-W01-supplied-prime-bit-boundary-audit/supplied_prime_bit_boundary_audit_report.json",
+        "problem_71_supplied_prime_bits_interval_formal_gate/workstreams/P071-W01-supplied-bit-interval-formal-gate/supplied_bit_replay_report.json"
+      ],
+      "evidence_requirement": "no endpoint permission; fail closed without accepted endpoint evidence",
+      "inherited_count": 13,
+      "p203_constructor": "source_only_denied",
+      "p203_verdict": "endpoint_denied_source_only",
+      "predecessor": "P190",
+      "predecessor_label": "mixed_prime_bits:endpoint_denied_source_only",
+      "reason_codes": [
+        "p190_permission:accepted_supplied_bits",
+        "p190_verdict:endpoint_denied_source_only"
+      ],
+      "source_path": "problem_190_supplied_prime_bit_endpoint_permission_compaction/workstreams/P190-W01-supplied-source-endpoint-compaction/endpoint_permission_compaction_report.json"
+    },
+    {
+      "endpoint_permission": false,
+      "evidence_paths": [
+        "problem_12_independent_mixed_radix_leakage_thresholds/workstreams/P012-W01-independent-mixed-radix-threshold-catalogue/mixed_radix_threshold_results.json",
+        "problem_12_independent_mixed_radix_leakage_thresholds/workstreams/P012-W02-mixed-radix-residue-semantics-barrier/mixed_radix_semantics_check.json",
+        "problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json"
+      ],
+      "evidence_requirement": "no endpoint permission; fail closed without accepted endpoint evidence",
+      "inherited_count": 2266,
+      "p203_constructor": "source_only_denied",
+      "p203_verdict": "endpoint_denied_source_only",
+      "predecessor": "P190",
+      "predecessor_label": "mixed_radix_source:endpoint_denied_source_only",
+      "reason_codes": [
+        "p190_permission:accepted_explicit_public_source",
+        "p190_permission:denied_unsupported_handoff",
+        "p190_permission:unclassified_permission_blocker",
+        "p190_verdict:endpoint_denied_source_only"
+      ],
+      "source_path": "problem_190_supplied_prime_bit_endpoint_permission_compaction/workstreams/P190-W01-supplied-source-endpoint-compaction/endpoint_permission_compaction_report.json"
+    },
+    {
+      "endpoint_permission": false,
+      "evidence_paths": [
+        "problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json",
+        "problem_96_mixed_prime_bits_phi_interval_consistency_gate/workstreams/P096-W01-mixed-bit-phi-direct-intersection-catalogue/mixed_bit_phi_catalogue_report.json"
+      ],
+      "evidence_requirement": "no endpoint permission; fail closed without accepted endpoint evidence",
+      "inherited_count": 184,
+      "p203_constructor": "positive_width_denied",
+      "p203_verdict": "endpoint_denied_positive_width",
+      "predecessor": "P190",
+      "predecessor_label": "positive_width_interval:endpoint_denied_positive_width",
+      "reason_codes": [
+        "p190_permission:accepted_supplied_phi_interval",
+        "p190_verdict:endpoint_denied_positive_width"
+      ],
+      "source_path": "problem_190_supplied_prime_bit_endpoint_permission_compaction/workstreams/P190-W01-supplied-source-endpoint-compaction/endpoint_permission_compaction_report.json"
+    },
+    {
+      "endpoint_permission": true,
+      "evidence_paths": [
+        "problem_96_mixed_prime_bits_phi_interval_consistency_gate/workstreams/P096-W01-mixed-bit-phi-direct-intersection-catalogue/mixed_bit_phi_catalogue_report.json"
+      ],
+      "evidence_requirement": "retained singleton direct-divisibility evidence",
+      "inherited_count": 90,
+      "p203_constructor": "singleton_direct_divisibility",
+      "p203_verdict": "endpoint_allowed_singleton_direct_divisibility",
+      "predecessor": "P190",
+      "predecessor_label": "singleton_direct_divisibility:endpoint_allowed_singleton_direct_divisibility",
+      "reason_codes": [
+        "p190_permission:accepted_supplied_phi_interval",
+        "p190_verdict:endpoint_allowed_singleton_direct_divisibility"
+      ],
+      "source_path": "problem_190_supplied_prime_bit_endpoint_permission_compaction/workstreams/P190-W01-supplied-source-endpoint-compaction/endpoint_permission_compaction_report.json"
+    },
+    {
+      "endpoint_permission": false,
+      "evidence_paths": [
+        "problem_172_supplied_prime_bit_source_permission_matrix/work_orders/P172-W01-supplied-source-permission-matrix.yaml",
+        "problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json",
+        "problem_24_coppersmith_template_source_audit/STATUS.md",
+        "problem_24_coppersmith_template_source_audit/workstreams/P024-W01-template-source-audit-table/template_source_audit_report.json",
+        "problem_27_leakage_source_taxonomy_gate/workstreams/P027-W01-leakage-source-taxonomy-json/leakage_source_taxonomy_report.json",
+        "problem_43_supplied_prime_bits_coppersmith_boundary/workstreams/P043-W01-supplied-prime-bit-boundary-audit/supplied_prime_bit_boundary_audit_report.json"
+      ],
+      "evidence_requirement": "no endpoint permission; fail closed without accepted endpoint evidence",
+      "inherited_count": 34,
+      "p203_constructor": "source_only_denied",
+      "p203_verdict": "endpoint_denied_missing_payload",
+      "predecessor": "P190",
+      "predecessor_label": "source_only_context:endpoint_denied_missing_payload",
+      "reason_codes": [
+        "p190_permission:denied_missing_source_payload",
+        "p190_permission:denied_public_rewrite_only",
+        "p190_verdict:endpoint_denied_missing_payload"
+      ],
+      "source_path": "problem_190_supplied_prime_bit_endpoint_permission_compaction/workstreams/P190-W01-supplied-source-endpoint-compaction/endpoint_permission_compaction_report.json"
+    },
+    {
+      "endpoint_permission": false,
+      "evidence_paths": [
+        "problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json",
+        "problem_24_coppersmith_template_source_audit/workstreams/P024-W01-template-source-audit-table/template_source_audit_report.json",
+        "problem_27_leakage_source_taxonomy_gate/workstreams/P027-W01-leakage-source-taxonomy-json/leakage_source_taxonomy_report.json",
+        "problem_37_supplied_prime_bits_coppersmith_boundary/PROBLEM.yaml",
+        "problem_37_supplied_prime_bits_coppersmith_boundary/work_orders/P037-W01-supplied-prime-bit-boundary-audit.yaml",
+        "problem_38_supplied_prime_bits_coppersmith_boundary/workstreams/P038-W01-supplied-prime-bit-boundary-audit/supplied_prime_bit_boundary_audit_report.json",
+        "problem_43_supplied_prime_bits_coppersmith_boundary/workstreams/P043-W01-supplied-prime-bit-boundary-audit/supplied_prime_bit_boundary_audit_report.json",
+        "problem_71_supplied_prime_bits_interval_formal_gate/workstreams/P071-W01-supplied-bit-interval-formal-gate/supplied_bit_replay_report.json"
+      ],
+      "evidence_requirement": "no endpoint permission; fail closed without accepted endpoint evidence",
+      "inherited_count": 14,
+      "p203_constructor": "source_only_denied",
+      "p203_verdict": "endpoint_denied_source_only",
+      "predecessor": "P190",
+      "predecessor_label": "supplied_high_bits:endpoint_denied_source_only",
+      "reason_codes": [
+        "p190_permission:accepted_supplied_bits",
+        "p190_verdict:endpoint_denied_source_only"
+      ],
+      "source_path": "problem_190_supplied_prime_bit_endpoint_permission_compaction/workstreams/P190-W01-supplied-source-endpoint-compaction/endpoint_permission_compaction_report.json"
+    },
+    {
+      "endpoint_permission": false,
+      "evidence_paths": [
+        "problem_1_coppersmith_shift_synthesis/artifacts/coppersmith_system_manifest.json",
+        "problem_1_coppersmith_shift_synthesis/artifacts/coppersmith_system_summary.md",
+        "problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json",
+        "problem_24_coppersmith_template_source_audit/workstreams/P024-W01-template-source-audit-table/template_source_audit_report.json",
+        "problem_27_leakage_source_taxonomy_gate/workstreams/P027-W01-leakage-source-taxonomy-json/leakage_source_taxonomy_report.json",
+        "problem_43_supplied_prime_bits_coppersmith_boundary/workstreams/P043-W01-supplied-prime-bit-boundary-audit/supplied_prime_bit_boundary_audit_report.json",
+        "problem_71_supplied_prime_bits_interval_formal_gate/workstreams/P071-W01-supplied-bit-interval-formal-gate/supplied_bit_replay_report.json"
+      ],
+      "evidence_requirement": "no endpoint permission; fail closed without accepted endpoint evidence",
+      "inherited_count": 34,
+      "p203_constructor": "source_only_denied",
+      "p203_verdict": "endpoint_denied_source_only",
+      "predecessor": "P190",
+      "predecessor_label": "supplied_low_bits:endpoint_denied_source_only",
+      "reason_codes": [
+        "p190_permission:accepted_supplied_bits",
+        "p190_permission:denied_unsupported_handoff",
+        "p190_verdict:endpoint_denied_source_only"
+      ],
+      "source_path": "problem_190_supplied_prime_bit_endpoint_permission_compaction/workstreams/P190-W01-supplied-source-endpoint-compaction/endpoint_permission_compaction_report.json"
+    },
+    {
+      "endpoint_permission": false,
+      "evidence_paths": [
+        "problem_172_supplied_prime_bit_source_permission_matrix/work_orders/P172-W01-supplied-source-permission-matrix.yaml",
+        "problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json",
+        "problem_27_leakage_source_taxonomy_gate/workstreams/P027-W01-leakage-source-taxonomy-json/leakage_source_taxonomy_report.json"
+      ],
+      "evidence_requirement": "no endpoint permission; fail closed without accepted endpoint evidence",
+      "inherited_count": 6,
+      "p203_constructor": "unsupported_interval_endpoint",
+      "p203_verdict": "endpoint_denied_unsupported",
+      "predecessor": "P190",
+      "predecessor_label": "unsupported_supplied_bit_endpoint:endpoint_denied_unsupported",
+      "reason_codes": [
+        "p190_permission:denied_unsupported_bit_endpoint",
+        "p190_verdict:endpoint_denied_unsupported"
+      ],
+      "source_path": "problem_190_supplied_prime_bit_endpoint_permission_compaction/workstreams/P190-W01-supplied-source-endpoint-compaction/endpoint_permission_compaction_report.json"
+    },
+    {
+      "endpoint_permission": true,
+      "evidence_paths": [
+        "problem_190_supplied_prime_bit_endpoint_permission_compaction/workstreams/P190-W01-supplied-source-endpoint-compaction/endpoint_permission_compaction_report.json"
+      ],
+      "evidence_requirement": "retained endpoint payload",
+      "inherited_count": 0,
+      "p203_constructor": "endpoint_payload_present",
+      "p203_verdict": "endpoint_allowed_endpoint_payload_present",
+      "predecessor": "P190",
+      "predecessor_label": "P190 endpoint_payload_present zero-count vocabulary guard",
+      "reason_codes": [
+        "closed_vocabulary_zero_count_guard"
+      ],
+      "source_path": "problem_190_supplied_prime_bit_endpoint_permission_compaction/workstreams/P190-W01-supplied-source-endpoint-compaction/endpoint_permission_compaction_report.json"
+    },
+    {
+      "endpoint_permission": false,
+      "evidence_paths": [
+        "problem_190_supplied_prime_bit_endpoint_permission_compaction/workstreams/P190-W01-supplied-source-endpoint-compaction/endpoint_permission_compaction_report.json"
+      ],
+      "evidence_requirement": "no endpoint permission; fail closed without accepted endpoint evidence",
+      "inherited_count": 0,
+      "p203_constructor": "unjoined_fail_closed",
+      "p203_verdict": "endpoint_denied_unjoined",
+      "predecessor": "P190",
+      "predecessor_label": "P190 unjoined_fail_closed zero-count vocabulary guard",
+      "reason_codes": [
+        "closed_vocabulary_zero_count_guard"
+      ],
+      "source_path": "problem_190_supplied_prime_bit_endpoint_permission_compaction/workstreams/P190-W01-supplied-source-endpoint-compaction/endpoint_permission_compaction_report.json"
+    },
+    {
+      "endpoint_permission": false,
+      "evidence_paths": [
+        "problem_112_interval_source_family_union_normal_form_gate/workstreams/P112-W02-lean-union-boundary-proof/SourceFamilyUnionBoundary.lean"
+      ],
+      "evidence_requirement": "no endpoint permission; fail closed without accepted endpoint evidence",
+      "inherited_count": 0,
+      "p203_constructor": "finite_candidate_set",
+      "p203_verdict": "endpoint_denied_source_only",
+      "predecessor": "P112",
+      "predecessor_label": "finiteCandidateIntersection zero-count vocabulary guard",
+      "reason_codes": [
+        "closed_vocabulary_zero_count_guard"
+      ],
+      "source_path": "problem_112_interval_source_family_union_normal_form_gate/workstreams/P112-W02-lean-union-boundary-proof/SourceFamilyUnionBoundary.lean"
+    },
+    {
+      "endpoint_permission": false,
+      "evidence_paths": [
+        "problem_112_interval_source_family_union_normal_form_gate/workstreams/P112-W02-lean-union-boundary-proof/SourceFamilyUnionBoundary.lean",
+        "problem_134_interval_singleton_endpoint_formal_bridge/workstreams/P134-W01-formal-singleton-endpoint-bridge/SingletonEndpointBridge.lean"
+      ],
+      "evidence_requirement": "no endpoint permission; fail closed without accepted endpoint evidence",
+      "inherited_count": 0,
+      "p203_constructor": "supplied_closed_interval",
+      "p203_verdict": "endpoint_denied_source_only",
+      "predecessor": "P112/P134",
+      "predecessor_label": "supplied closed interval without endpoint payload",
+      "reason_codes": [
+        "closed_vocabulary_zero_count_guard"
+      ],
+      "source_path": "problem_134_interval_singleton_endpoint_formal_bridge/workstreams/P134-W01-formal-singleton-endpoint-bridge/SingletonEndpointBridge.lean"
+    }
+  ],
+  "p203_constructor_vocabulary": [
+    "supplied_closed_interval",
+    "finite_candidate_set",
+    "positive_width_denied",
+    "source_only_denied",
+    "singleton_direct_divisibility",
+    "endpoint_payload_present",
+    "source_provenance_present",
+    "unsupported_interval_endpoint",
+    "unjoined_fail_closed"
+  ],
+  "p203_verdict_vocabulary": [
+    "endpoint_denied_positive_width",
+    "endpoint_denied_source_only",
+    "endpoint_denied_missing_payload",
+    "endpoint_denied_unsupported",
+    "endpoint_denied_unjoined",
+    "endpoint_allowed_singleton_direct_divisibility",
+    "endpoint_allowed_endpoint_payload_present",
+    "endpoint_allowed_source_provenance_present"
+  ],
+  "predecessor_coverage_counts": {
+    "P112": 0,
+    "P112/P134": 0,
+    "P163": 7,
+    "P169": 3281,
+    "P190": 2641
+  },
+  "problem_id": "problem_203",
+  "schema": "p203_interval_endpoint_provenance_compaction_v1",
+  "self_test": {
+    "checks": [
+      "expected P169 counts",
+      "expected P190 counts",
+      "closed P203 constructor vocabulary",
+      "closed P203 verdict vocabulary",
+      "zero silent drops",
+      "zero inherited drift",
+      "zero denied-constructor promotions",
+      "JSON parseability",
+      "Lean command availability and proof status",
+      "forbidden proof-token scan"
+    ],
+    "errors": [],
+    "status": "passed"
+  },
+  "verdict_counts": {
+    "endpoint_allowed_endpoint_payload_present": 0,
+    "endpoint_allowed_singleton_direct_divisibility": 427,
+    "endpoint_allowed_source_provenance_present": 15,
+    "endpoint_denied_missing_payload": 213,
+    "endpoint_denied_positive_width": 2920,
+    "endpoint_denied_source_only": 2328,
+    "endpoint_denied_unjoined": 0,
+    "endpoint_denied_unsupported": 26
+  },
+  "work_order_id": "P203-W01-interval-endpoint-provenance-lean-compaction"
+}

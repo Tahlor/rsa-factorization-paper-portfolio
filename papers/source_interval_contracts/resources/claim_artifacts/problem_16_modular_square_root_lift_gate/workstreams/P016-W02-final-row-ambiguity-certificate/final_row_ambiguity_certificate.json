@@ -1,0 +1,930 @@
+{
+  "metadata": {
+    "excluded_claims": [
+      "factor recovery",
+      "ordinary RSA break",
+      "asymptotic speed-up",
+      "hidden leakage",
+      "interval leakage",
+      "Coppersmith",
+      "GNFS",
+      "GPU or remote-compute result"
+    ],
+    "modulus_families": [
+      "mixed_3^3_5^2",
+      "pow2_to_2^10",
+      "pow2_to_2^8",
+      "pow3_to_3^5",
+      "pow5_to_5^4"
+    ],
+    "row_count": 30,
+    "sample_grid": [
+      {
+        "bit_size": 32,
+        "sample_id": 0
+      },
+      {
+        "bit_size": 32,
+        "sample_id": 1
+      },
+      {
+        "bit_size": 48,
+        "sample_id": 0
+      },
+      {
+        "bit_size": 48,
+        "sample_id": 1
+      },
+      {
+        "bit_size": 64,
+        "sample_id": 0
+      },
+      {
+        "bit_size": 64,
+        "sample_id": 1
+      }
+    ],
+    "scope": "finite certificate for the 30 P016-W01 final-level rows over six generated semiprimes and five named final moduli",
+    "source": "problem_16_modular_square_root_lift_gate/workstreams/P016-W01-lift-tree-density-enumerator/lift_tree_density_results.json",
+    "verified_predicate": "r^2 - N is a square modulo M",
+    "work_order_id": "P016-W02-final-row-ambiguity-certificate"
+  },
+  "rows": [
+    {
+      "M": 256,
+      "N": 3803090353,
+      "allowed_count": 16,
+      "bit_size": 32,
+      "compatible_square_residues": {
+        "true_midpoint": 0,
+        "witness": 16
+      },
+      "density": 0.0625,
+      "family_description": "power-of-two chain ending at 2^8",
+      "modulus_family": "pow2_to_2^8",
+      "sample_id": 0,
+      "source_row_index": 7,
+      "true_midpoint_residue": 57,
+      "verification_flags": {
+        "allowed_count_matches_record": true,
+        "compatible_square_residue_matches_record": true,
+        "density_matches_record": true,
+        "fermat_identity_verified": true,
+        "final_level": true,
+        "true_midpoint_allowed": true,
+        "true_midpoint_residue_matches_a_mod_M": true,
+        "witness_allowed": true,
+        "witness_available": true,
+        "witness_distinct_mod_M": true
+      },
+      "witness_residue": 31
+    },
+    {
+      "M": 1024,
+      "N": 3803090353,
+      "allowed_count": 48,
+      "bit_size": 32,
+      "compatible_square_residues": {
+        "true_midpoint": 256,
+        "witness": 528
+      },
+      "density": 0.046875,
+      "family_description": "power-of-two chain ending at 2^10",
+      "modulus_family": "pow2_to_2^10",
+      "sample_id": 0,
+      "source_row_index": 17,
+      "true_midpoint_residue": 313,
+      "verification_flags": {
+        "allowed_count_matches_record": true,
+        "compatible_square_residue_matches_record": true,
+        "density_matches_record": true,
+        "fermat_identity_verified": true,
+        "final_level": true,
+        "true_midpoint_allowed": true,
+        "true_midpoint_residue_matches_a_mod_M": true,
+        "witness_allowed": true,
+        "witness_available": true,
+        "witness_distinct_mod_M": true
+      },
+      "witness_residue": 31
+    },
+    {
+      "M": 243,
+      "N": 3803090353,
+      "allowed_count": 22,
+      "bit_size": 32,
+      "compatible_square_residues": {
+        "true_midpoint": 90,
+        "witness": 117
+      },
+      "density": 0.09053497942386832,
+      "family_description": "odd prime-power chain ending at 3^5",
+      "modulus_family": "pow3_to_3^5",
+      "sample_id": 0,
+      "source_row_index": 22,
+      "true_midpoint_residue": 31,
+      "verification_flags": {
+        "allowed_count_matches_record": true,
+        "compatible_square_residue_matches_record": true,
+        "density_matches_record": true,
+        "fermat_identity_verified": true,
+        "final_level": true,
+        "true_midpoint_allowed": true,
+        "true_midpoint_residue_matches_a_mod_M": true,
+        "witness_allowed": true,
+        "witness_available": true,
+        "witness_distinct_mod_M": true
+      },
+      "witness_residue": 4
+    },
+    {
+      "M": 625,
+      "N": 3803090353,
+      "allowed_count": 250,
+      "bit_size": 32,
+      "compatible_square_residues": {
+        "true_midpoint": 156,
+        "witness": 276
+      },
+      "density": 0.4,
+      "family_description": "odd prime-power chain ending at 5^4",
+      "modulus_family": "pow5_to_5^4",
+      "sample_id": 0,
+      "source_row_index": 26,
+      "true_midpoint_residue": 503,
+      "verification_flags": {
+        "allowed_count_matches_record": true,
+        "compatible_square_residue_matches_record": true,
+        "density_matches_record": true,
+        "fermat_identity_verified": true,
+        "final_level": true,
+        "true_midpoint_allowed": true,
+        "true_midpoint_residue_matches_a_mod_M": true,
+        "witness_allowed": true,
+        "witness_available": true,
+        "witness_distinct_mod_M": true
+      },
+      "witness_residue": 2
+    },
+    {
+      "M": 675,
+      "N": 3803090353,
+      "allowed_count": 40,
+      "bit_size": 32,
+      "compatible_square_residues": {
+        "true_midpoint": 306,
+        "witness": 216
+      },
+      "density": 0.05925925925925926,
+      "family_description": "nested mixed odd chain ending at 3^3 * 5^2",
+      "modulus_family": "mixed_3^3_5^2",
+      "sample_id": 0,
+      "source_row_index": 31,
+      "true_midpoint_residue": 328,
+      "verification_flags": {
+        "allowed_count_matches_record": true,
+        "compatible_square_residue_matches_record": true,
+        "density_matches_record": true,
+        "fermat_identity_verified": true,
+        "final_level": true,
+        "true_midpoint_allowed": true,
+        "true_midpoint_residue_matches_a_mod_M": true,
+        "witness_allowed": true,
+        "witness_available": true,
+        "witness_distinct_mod_M": true
+      },
+      "witness_residue": 13
+    },
+    {
+      "M": 256,
+      "N": 2281455389,
+      "allowed_count": 32,
+      "bit_size": 32,
+      "compatible_square_residues": {
+        "true_midpoint": 196,
+        "witness": 228
+      },
+      "density": 0.125,
+      "family_description": "power-of-two chain ending at 2^8",
+      "modulus_family": "pow2_to_2^8",
+      "sample_id": 1,
+      "source_row_index": 39,
+      "true_midpoint_residue": 113,
+      "verification_flags": {
+        "allowed_count_matches_record": true,
+        "compatible_square_residue_matches_record": true,
+        "density_matches_record": true,
+        "fermat_identity_verified": true,
+        "final_level": true,
+        "true_midpoint_allowed": true,
+        "true_midpoint_residue_matches_a_mod_M": true,
+        "witness_allowed": true,
+        "witness_available": true,
+        "witness_distinct_mod_M": true
+      },
+      "witness_residue": 1
+    },
+    {
+      "M": 1024,
+      "N": 2281455389,
+      "allowed_count": 128,
+      "bit_size": 32,
+      "compatible_square_residues": {
+        "true_midpoint": 196,
+        "witness": 228
+      },
+      "density": 0.125,
+      "family_description": "power-of-two chain ending at 2^10",
+      "modulus_family": "pow2_to_2^10",
+      "sample_id": 1,
+      "source_row_index": 49,
+      "true_midpoint_residue": 881,
+      "verification_flags": {
+        "allowed_count_matches_record": true,
+        "compatible_square_residue_matches_record": true,
+        "density_matches_record": true,
+        "fermat_identity_verified": true,
+        "final_level": true,
+        "true_midpoint_allowed": true,
+        "true_midpoint_residue_matches_a_mod_M": true,
+        "witness_allowed": true,
+        "witness_available": true,
+        "witness_distinct_mod_M": true
+      },
+      "witness_residue": 1
+    },
+    {
+      "M": 243,
+      "N": 2281455389,
+      "allowed_count": 81,
+      "bit_size": 32,
+      "compatible_square_residues": {
+        "true_midpoint": 43,
+        "witness": 169
+      },
+      "density": 0.3333333333333333,
+      "family_description": "odd prime-power chain ending at 3^5",
+      "modulus_family": "pow3_to_3^5",
+      "sample_id": 1,
+      "source_row_index": 54,
+      "true_midpoint_residue": 114,
+      "verification_flags": {
+        "allowed_count_matches_record": true,
+        "compatible_square_residue_matches_record": true,
+        "density_matches_record": true,
+        "fermat_identity_verified": true,
+        "final_level": true,
+        "true_midpoint_allowed": true,
+        "true_midpoint_residue_matches_a_mod_M": true,
+        "witness_allowed": true,
+        "witness_available": true,
+        "witness_distinct_mod_M": true
+      },
+      "witness_residue": 0
+    },
+    {
+      "M": 625,
+      "N": 2281455389,
+      "allowed_count": 147,
+      "bit_size": 32,
+      "compatible_square_residues": {
+        "true_midpoint": 461,
+        "witness": 236
+      },
+      "density": 0.2352,
+      "family_description": "odd prime-power chain ending at 5^4",
+      "modulus_family": "pow5_to_5^4",
+      "sample_id": 1,
+      "source_row_index": 58,
+      "true_midpoint_residue": 485,
+      "verification_flags": {
+        "allowed_count_matches_record": true,
+        "compatible_square_residue_matches_record": true,
+        "density_matches_record": true,
+        "fermat_identity_verified": true,
+        "final_level": true,
+        "true_midpoint_allowed": true,
+        "true_midpoint_residue_matches_a_mod_M": true,
+        "witness_allowed": true,
+        "witness_available": true,
+        "witness_distinct_mod_M": true
+      },
+      "witness_residue": 0
+    },
+    {
+      "M": 675,
+      "N": 2281455389,
+      "allowed_count": 63,
+      "bit_size": 32,
+      "compatible_square_residues": {
+        "true_midpoint": 286,
+        "witness": 61
+      },
+      "density": 0.09333333333333334,
+      "family_description": "nested mixed odd chain ending at 3^3 * 5^2",
+      "modulus_family": "mixed_3^3_5^2",
+      "sample_id": 1,
+      "source_row_index": 63,
+      "true_midpoint_residue": 60,
+      "verification_flags": {
+        "allowed_count_matches_record": true,
+        "compatible_square_residue_matches_record": true,
+        "density_matches_record": true,
+        "fermat_identity_verified": true,
+        "final_level": true,
+        "true_midpoint_allowed": true,
+        "true_midpoint_residue_matches_a_mod_M": true,
+        "witness_allowed": true,
+        "witness_available": true,
+        "witness_distinct_mod_M": true
+      },
+      "witness_residue": 0
+    },
+    {
+      "M": 256,
+      "N": 148020399218537,
+      "allowed_count": 16,
+      "bit_size": 48,
+      "compatible_square_residues": {
+        "true_midpoint": 0,
+        "witness": 16
+      },
+      "density": 0.0625,
+      "family_description": "power-of-two chain ending at 2^8",
+      "modulus_family": "pow2_to_2^8",
+      "sample_id": 0,
+      "source_row_index": 71,
+      "true_midpoint_residue": 237,
+      "verification_flags": {
+        "allowed_count_matches_record": true,
+        "compatible_square_residue_matches_record": true,
+        "density_matches_record": true,
+        "fermat_identity_verified": true,
+        "final_level": true,
+        "true_midpoint_allowed": true,
+        "true_midpoint_residue_matches_a_mod_M": true,
+        "witness_allowed": true,
+        "witness_available": true,
+        "witness_distinct_mod_M": true
+      },
+      "witness_residue": 11
+    },
+    {
+      "M": 1024,
+      "N": 148020399218537,
+      "allowed_count": 48,
+      "bit_size": 48,
+      "compatible_square_residues": {
+        "true_midpoint": 0,
+        "witness": 272
+      },
+      "density": 0.046875,
+      "family_description": "power-of-two chain ending at 2^10",
+      "modulus_family": "pow2_to_2^10",
+      "sample_id": 0,
+      "source_row_index": 81,
+      "true_midpoint_residue": 237,
+      "verification_flags": {
+        "allowed_count_matches_record": true,
+        "compatible_square_residue_matches_record": true,
+        "density_matches_record": true,
+        "fermat_identity_verified": true,
+        "final_level": true,
+        "true_midpoint_allowed": true,
+        "true_midpoint_residue_matches_a_mod_M": true,
+        "witness_allowed": true,
+        "witness_available": true,
+        "witness_distinct_mod_M": true
+      },
+      "witness_residue": 11
+    },
+    {
+      "M": 243,
+      "N": 148020399218537,
+      "allowed_count": 81,
+      "bit_size": 48,
+      "compatible_square_residues": {
+        "true_midpoint": 91,
+        "witness": 55
+      },
+      "density": 0.3333333333333333,
+      "family_description": "odd prime-power chain ending at 3^5",
+      "modulus_family": "pow3_to_3^5",
+      "sample_id": 0,
+      "source_row_index": 86,
+      "true_midpoint_residue": 168,
+      "verification_flags": {
+        "allowed_count_matches_record": true,
+        "compatible_square_residue_matches_record": true,
+        "density_matches_record": true,
+        "fermat_identity_verified": true,
+        "final_level": true,
+        "true_midpoint_allowed": true,
+        "true_midpoint_residue_matches_a_mod_M": true,
+        "witness_allowed": true,
+        "witness_available": true,
+        "witness_distinct_mod_M": true
+      },
+      "witness_residue": 0
+    },
+    {
+      "M": 625,
+      "N": 148020399218537,
+      "allowed_count": 250,
+      "bit_size": 48,
+      "compatible_square_residues": {
+        "true_midpoint": 409,
+        "witness": 214
+      },
+      "density": 0.4,
+      "family_description": "odd prime-power chain ending at 5^4",
+      "modulus_family": "pow5_to_5^4",
+      "sample_id": 0,
+      "source_row_index": 90,
+      "true_midpoint_residue": 611,
+      "verification_flags": {
+        "allowed_count_matches_record": true,
+        "compatible_square_residue_matches_record": true,
+        "density_matches_record": true,
+        "fermat_identity_verified": true,
+        "final_level": true,
+        "true_midpoint_allowed": true,
+        "true_midpoint_residue_matches_a_mod_M": true,
+        "witness_allowed": true,
+        "witness_available": true,
+        "witness_distinct_mod_M": true
+      },
+      "witness_residue": 1
+    },
+    {
+      "M": 675,
+      "N": 148020399218537,
+      "allowed_count": 90,
+      "bit_size": 48,
+      "compatible_square_residues": {
+        "true_midpoint": 334,
+        "witness": 199
+      },
+      "density": 0.13333333333333333,
+      "family_description": "nested mixed odd chain ending at 3^3 * 5^2",
+      "modulus_family": "mixed_3^3_5^2",
+      "sample_id": 0,
+      "source_row_index": 95,
+      "true_midpoint_residue": 411,
+      "verification_flags": {
+        "allowed_count_matches_record": true,
+        "compatible_square_residue_matches_record": true,
+        "density_matches_record": true,
+        "fermat_identity_verified": true,
+        "final_level": true,
+        "true_midpoint_allowed": true,
+        "true_midpoint_residue_matches_a_mod_M": true,
+        "witness_allowed": true,
+        "witness_available": true,
+        "witness_distinct_mod_M": true
+      },
+      "witness_residue": 6
+    },
+    {
+      "M": 256,
+      "N": 202240912969091,
+      "allowed_count": 64,
+      "bit_size": 48,
+      "compatible_square_residues": {
+        "true_midpoint": 225,
+        "witness": 129
+      },
+      "density": 0.25,
+      "family_description": "power-of-two chain ending at 2^8",
+      "modulus_family": "pow2_to_2^8",
+      "sample_id": 1,
+      "source_row_index": 103,
+      "true_midpoint_residue": 202,
+      "verification_flags": {
+        "allowed_count_matches_record": true,
+        "compatible_square_residue_matches_record": true,
+        "density_matches_record": true,
+        "fermat_identity_verified": true,
+        "final_level": true,
+        "true_midpoint_allowed": true,
+        "true_midpoint_residue_matches_a_mod_M": true,
+        "witness_allowed": true,
+        "witness_available": true,
+        "witness_distinct_mod_M": true
+      },
+      "witness_residue": 2
+    },
+    {
+      "M": 1024,
+      "N": 202240912969091,
+      "allowed_count": 256,
+      "bit_size": 48,
+      "compatible_square_residues": {
+        "true_midpoint": 481,
+        "witness": 641
+      },
+      "density": 0.25,
+      "family_description": "power-of-two chain ending at 2^10",
+      "modulus_family": "pow2_to_2^10",
+      "sample_id": 1,
+      "source_row_index": 113,
+      "true_midpoint_residue": 458,
+      "verification_flags": {
+        "allowed_count_matches_record": true,
+        "compatible_square_residue_matches_record": true,
+        "density_matches_record": true,
+        "fermat_identity_verified": true,
+        "final_level": true,
+        "true_midpoint_allowed": true,
+        "true_midpoint_residue_matches_a_mod_M": true,
+        "witness_allowed": true,
+        "witness_available": true,
+        "witness_distinct_mod_M": true
+      },
+      "witness_residue": 2
+    },
+    {
+      "M": 243,
+      "N": 202240912969091,
+      "allowed_count": 81,
+      "bit_size": 48,
+      "compatible_square_residues": {
+        "true_midpoint": 232,
+        "witness": 232
+      },
+      "density": 0.3333333333333333,
+      "family_description": "odd prime-power chain ending at 3^5",
+      "modulus_family": "pow3_to_3^5",
+      "sample_id": 1,
+      "source_row_index": 118,
+      "true_midpoint_residue": 54,
+      "verification_flags": {
+        "allowed_count_matches_record": true,
+        "compatible_square_residue_matches_record": true,
+        "density_matches_record": true,
+        "fermat_identity_verified": true,
+        "final_level": true,
+        "true_midpoint_allowed": true,
+        "true_midpoint_residue_matches_a_mod_M": true,
+        "witness_allowed": true,
+        "witness_available": true,
+        "witness_distinct_mod_M": true
+      },
+      "witness_residue": 0
+    },
+    {
+      "M": 625,
+      "N": 202240912969091,
+      "allowed_count": 147,
+      "bit_size": 48,
+      "compatible_square_residues": {
+        "true_midpoint": 384,
+        "witness": 284
+      },
+      "density": 0.2352,
+      "family_description": "odd prime-power chain ending at 5^4",
+      "modulus_family": "pow5_to_5^4",
+      "sample_id": 1,
+      "source_row_index": 122,
+      "true_midpoint_residue": 615,
+      "verification_flags": {
+        "allowed_count_matches_record": true,
+        "compatible_square_residue_matches_record": true,
+        "density_matches_record": true,
+        "fermat_identity_verified": true,
+        "final_level": true,
+        "true_midpoint_allowed": true,
+        "true_midpoint_residue_matches_a_mod_M": true,
+        "witness_allowed": true,
+        "witness_available": true,
+        "witness_distinct_mod_M": true
+      },
+      "witness_residue": 0
+    },
+    {
+      "M": 675,
+      "N": 202240912969091,
+      "allowed_count": 63,
+      "bit_size": 48,
+      "compatible_square_residues": {
+        "true_midpoint": 259,
+        "witness": 259
+      },
+      "density": 0.09333333333333334,
+      "family_description": "nested mixed odd chain ending at 3^3 * 5^2",
+      "modulus_family": "mixed_3^3_5^2",
+      "sample_id": 1,
+      "source_row_index": 127,
+      "true_midpoint_residue": 540,
+      "verification_flags": {
+        "allowed_count_matches_record": true,
+        "compatible_square_residue_matches_record": true,
+        "density_matches_record": true,
+        "fermat_identity_verified": true,
+        "final_level": true,
+        "true_midpoint_allowed": true,
+        "true_midpoint_residue_matches_a_mod_M": true,
+        "witness_allowed": true,
+        "witness_available": true,
+        "witness_distinct_mod_M": true
+      },
+      "witness_residue": 0
+    },
+    {
+      "M": 256,
+      "N": 9878473140444040879,
+      "allowed_count": 64,
+      "bit_size": 64,
+      "compatible_square_residues": {
+        "true_midpoint": 225,
+        "witness": 81
+      },
+      "density": 0.25,
+      "family_description": "power-of-two chain ending at 2^8",
+      "modulus_family": "pow2_to_2^8",
+      "sample_id": 0,
+      "source_row_index": 135,
+      "true_midpoint_residue": 172,
+      "verification_flags": {
+        "allowed_count_matches_record": true,
+        "compatible_square_residue_matches_record": true,
+        "density_matches_record": true,
+        "fermat_identity_verified": true,
+        "final_level": true,
+        "true_midpoint_allowed": true,
+        "true_midpoint_residue_matches_a_mod_M": true,
+        "witness_allowed": true,
+        "witness_available": true,
+        "witness_distinct_mod_M": true
+      },
+      "witness_residue": 0
+    },
+    {
+      "M": 1024,
+      "N": 9878473140444040879,
+      "allowed_count": 256,
+      "bit_size": 64,
+      "compatible_square_residues": {
+        "true_midpoint": 225,
+        "witness": 337
+      },
+      "density": 0.25,
+      "family_description": "power-of-two chain ending at 2^10",
+      "modulus_family": "pow2_to_2^10",
+      "sample_id": 0,
+      "source_row_index": 145,
+      "true_midpoint_residue": 428,
+      "verification_flags": {
+        "allowed_count_matches_record": true,
+        "compatible_square_residue_matches_record": true,
+        "density_matches_record": true,
+        "fermat_identity_verified": true,
+        "final_level": true,
+        "true_midpoint_allowed": true,
+        "true_midpoint_residue_matches_a_mod_M": true,
+        "witness_allowed": true,
+        "witness_available": true,
+        "witness_distinct_mod_M": true
+      },
+      "witness_residue": 0
+    },
+    {
+      "M": 243,
+      "N": 9878473140444040879,
+      "allowed_count": 22,
+      "bit_size": 64,
+      "compatible_square_residues": {
+        "true_midpoint": 225,
+        "witness": 171
+      },
+      "density": 0.09053497942386832,
+      "family_description": "odd prime-power chain ending at 3^5",
+      "modulus_family": "pow3_to_3^5",
+      "sample_id": 0,
+      "source_row_index": 150,
+      "true_midpoint_residue": 19,
+      "verification_flags": {
+        "allowed_count_matches_record": true,
+        "compatible_square_residue_matches_record": true,
+        "density_matches_record": true,
+        "fermat_identity_verified": true,
+        "final_level": true,
+        "true_midpoint_allowed": true,
+        "true_midpoint_residue_matches_a_mod_M": true,
+        "witness_allowed": true,
+        "witness_available": true,
+        "witness_distinct_mod_M": true
+      },
+      "witness_residue": 8
+    },
+    {
+      "M": 625,
+      "N": 9878473140444040879,
+      "allowed_count": 147,
+      "bit_size": 64,
+      "compatible_square_residues": {
+        "true_midpoint": 600,
+        "witness": 371
+      },
+      "density": 0.2352,
+      "family_description": "odd prime-power chain ending at 5^4",
+      "modulus_family": "pow5_to_5^4",
+      "sample_id": 0,
+      "source_row_index": 154,
+      "true_midpoint_residue": 527,
+      "verification_flags": {
+        "allowed_count_matches_record": true,
+        "compatible_square_residue_matches_record": true,
+        "density_matches_record": true,
+        "fermat_identity_verified": true,
+        "final_level": true,
+        "true_midpoint_allowed": true,
+        "true_midpoint_residue_matches_a_mod_M": true,
+        "witness_allowed": true,
+        "witness_available": true,
+        "witness_distinct_mod_M": true
+      },
+      "witness_residue": 0
+    },
+    {
+      "M": 675,
+      "N": 9878473140444040879,
+      "allowed_count": 28,
+      "bit_size": 64,
+      "compatible_square_residues": {
+        "true_midpoint": 225,
+        "witness": 171
+      },
+      "density": 0.04148148148148148,
+      "family_description": "nested mixed odd chain ending at 3^3 * 5^2",
+      "modulus_family": "mixed_3^3_5^2",
+      "sample_id": 0,
+      "source_row_index": 159,
+      "true_midpoint_residue": 127,
+      "verification_flags": {
+        "allowed_count_matches_record": true,
+        "compatible_square_residue_matches_record": true,
+        "density_matches_record": true,
+        "fermat_identity_verified": true,
+        "final_level": true,
+        "true_midpoint_allowed": true,
+        "true_midpoint_residue_matches_a_mod_M": true,
+        "witness_allowed": true,
+        "witness_available": true,
+        "witness_distinct_mod_M": true
+      },
+      "witness_residue": 35
+    },
+    {
+      "M": 256,
+      "N": 16854605805749806441,
+      "allowed_count": 16,
+      "bit_size": 64,
+      "compatible_square_residues": {
+        "true_midpoint": 0,
+        "witness": 16
+      },
+      "density": 0.0625,
+      "family_description": "power-of-two chain ending at 2^8",
+      "modulus_family": "pow2_to_2^8",
+      "sample_id": 1,
+      "source_row_index": 167,
+      "true_midpoint_residue": 147,
+      "verification_flags": {
+        "allowed_count_matches_record": true,
+        "compatible_square_residue_matches_record": true,
+        "density_matches_record": true,
+        "fermat_identity_verified": true,
+        "final_level": true,
+        "true_midpoint_allowed": true,
+        "true_midpoint_residue_matches_a_mod_M": true,
+        "witness_allowed": true,
+        "witness_available": true,
+        "witness_distinct_mod_M": true
+      },
+      "witness_residue": 11
+    },
+    {
+      "M": 1024,
+      "N": 16854605805749806441,
+      "allowed_count": 48,
+      "bit_size": 64,
+      "compatible_square_residues": {
+        "true_midpoint": 256,
+        "witness": 784
+      },
+      "density": 0.046875,
+      "family_description": "power-of-two chain ending at 2^10",
+      "modulus_family": "pow2_to_2^10",
+      "sample_id": 1,
+      "source_row_index": 177,
+      "true_midpoint_residue": 915,
+      "verification_flags": {
+        "allowed_count_matches_record": true,
+        "compatible_square_residue_matches_record": true,
+        "density_matches_record": true,
+        "fermat_identity_verified": true,
+        "final_level": true,
+        "true_midpoint_allowed": true,
+        "true_midpoint_residue_matches_a_mod_M": true,
+        "witness_allowed": true,
+        "witness_available": true,
+        "witness_distinct_mod_M": true
+      },
+      "witness_residue": 11
+    },
+    {
+      "M": 243,
+      "N": 16854605805749806441,
+      "allowed_count": 22,
+      "bit_size": 64,
+      "compatible_square_residues": {
+        "true_midpoint": 9,
+        "witness": 81
+      },
+      "density": 0.09053497942386832,
+      "family_description": "odd prime-power chain ending at 3^5",
+      "modulus_family": "pow3_to_3^5",
+      "sample_id": 1,
+      "source_row_index": 182,
+      "true_midpoint_residue": 44,
+      "verification_flags": {
+        "allowed_count_matches_record": true,
+        "compatible_square_residue_matches_record": true,
+        "density_matches_record": true,
+        "fermat_identity_verified": true,
+        "final_level": true,
+        "true_midpoint_allowed": true,
+        "true_midpoint_residue_matches_a_mod_M": true,
+        "witness_allowed": true,
+        "witness_available": true,
+        "witness_distinct_mod_M": true
+      },
+      "witness_residue": 8
+    },
+    {
+      "M": 625,
+      "N": 16854605805749806441,
+      "allowed_count": 147,
+      "bit_size": 64,
+      "compatible_square_residues": {
+        "true_midpoint": 525,
+        "witness": 434
+      },
+      "density": 0.2352,
+      "family_description": "odd prime-power chain ending at 5^4",
+      "modulus_family": "pow5_to_5^4",
+      "sample_id": 1,
+      "source_row_index": 186,
+      "true_midpoint_residue": 221,
+      "verification_flags": {
+        "allowed_count_matches_record": true,
+        "compatible_square_residue_matches_record": true,
+        "density_matches_record": true,
+        "fermat_identity_verified": true,
+        "final_level": true,
+        "true_midpoint_allowed": true,
+        "true_midpoint_residue_matches_a_mod_M": true,
+        "witness_allowed": true,
+        "witness_available": true,
+        "witness_distinct_mod_M": true
+      },
+      "witness_residue": 0
+    },
+    {
+      "M": 675,
+      "N": 16854605805749806441,
+      "allowed_count": 28,
+      "bit_size": 64,
+      "compatible_square_residues": {
+        "true_midpoint": 225,
+        "witness": 9
+      },
+      "density": 0.04148148148148148,
+      "family_description": "nested mixed odd chain ending at 3^3 * 5^2",
+      "modulus_family": "mixed_3^3_5^2",
+      "sample_id": 1,
+      "source_row_index": 191,
+      "true_midpoint_residue": 71,
+      "verification_flags": {
+        "allowed_count_matches_record": true,
+        "compatible_square_residue_matches_record": true,
+        "density_matches_record": true,
+        "fermat_identity_verified": true,
+        "final_level": true,
+        "true_midpoint_allowed": true,
+        "true_midpoint_residue_matches_a_mod_M": true,
+        "witness_allowed": true,
+        "witness_available": true,
+        "witness_distinct_mod_M": true
+      },
+      "witness_residue": 10
+    }
+  ],
+  "summary": {
+    "all_verification_flags_passed": true,
+    "rows_with_distinct_allowed_witness": 30,
+    "rows_with_true_midpoint_allowed": 30,
+    "verified_final_level_rows": 30
+  }
+}

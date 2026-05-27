@@ -1,0 +1,140 @@
+{
+  "artifacts": [
+    {
+      "blockers": [],
+      "command_lines": [
+        "python3 problem_409_public_private_positive_control_risk_lean_surface/workstreams/P409-W01-p383-public-private-risk-lean-surface/p409_p383_public_private_risk_surface.py --self-test",
+        "python3 problem_409_public_private_positive_control_risk_lean_surface/workstreams/P409-W01-p383-public-private-risk-lean-surface/p409_p383_public_private_risk_surface.py --self-test --update-manifest",
+        "lean problem_409_public_private_positive_control_risk_lean_surface/workstreams/P409-W01-p383-public-private-risk-lean-surface/P409PublicPrivateRiskSurface.lean",
+        "rg -n \"s[o]rry|adm[i]t|ax[i]om|const[a]nt|uns[a]fe\" problem_409_public_private_positive_control_risk_lean_surface/workstreams/P409-W01-p383-public-private-risk-lean-surface",
+        "python3 -m json.tool problem_409_public_private_positive_control_risk_lean_surface/workstreams/P409-W01-p383-public-private-risk-lean-surface/p409_p383_public_private_risk_surface_report.json >/dev/null",
+        "python3 -m json.tool problem_409_public_private_positive_control_risk_lean_surface/artifacts/manifest.json >/dev/null"
+      ],
+      "conserved_p383_counters": {
+        "duplicate_positive_control_identity_keys": 0,
+        "inferred_cross_family_identity_rows": 0,
+        "missing_or_incompatible_joins": 0,
+        "missing_source_family_keys": 0,
+        "p314_allowed": 3,
+        "p314_denied": 39,
+        "p330_ambiguous_attachments": 8,
+        "p330_fail_closed_missing_attachments": 104,
+        "p376_rows": 101,
+        "public_payload_ids": [
+          "mut_006",
+          "mut_017",
+          "mut_028"
+        ],
+        "row_count": 143,
+        "source_union_rows": 42,
+        "status": "passed",
+        "unsupported_promotion_rows": 0,
+        "unsupported_public_search_promotions": 0
+      },
+      "duplicate_supersession_assessment": "Not duplicate as generated: this W01 artifact keeps P376/P377/P360/P383/P403 as fixed predecessor evidence and adds only a P409-owned P383 reviewer-risk/no-overpromotion Lean surface plus compact projections.",
+      "input_paths": {
+        "p319_report": "problem_319_cross_family_endpoint_evidence_publication_spine/workstreams/P319-W01-publication-spine-index/p319_publication_spine_report.json",
+        "p330_report": "problem_330_cross_family_endpoint_publication_boundary_independent_replay/workstreams/P330-W01-cross-family-boundary-replay/p330_cross_family_boundary_replay_report.json",
+        "p360_lean": "problem_360_factor_certificate_public_private_source_union_lean_surface/workstreams/P360-W01-lean-source-union-surface/P360SourceUnionSurface.lean",
+        "p376_csv": "problem_376_cross_family_endpoint_positive_control_ledger/workstreams/P376-W01-cross-family-positive-control-ledger/p376_cross_family_positive_control_ledger.csv",
+        "p377_csv": "problem_377_factor_certificate_source_union_held_out_replay/workstreams/P377-W01-held-out-source-union-replay/p377_held_out_source_union_replay.csv",
+        "p383_w01_csv": "problem_383_cross_family_public_private_positive_control_join_audit/workstreams/P383-W01-public-private-positive-control-join-audit/p383_public_private_positive_control_join_audit.csv",
+        "p383_w01_report": "problem_383_cross_family_public_private_positive_control_join_audit/workstreams/P383-W01-public-private-positive-control-join-audit/p383_public_private_positive_control_join_audit_report.json",
+        "p383_w02_risk_table": "problem_383_cross_family_public_private_positive_control_join_audit/workstreams/P383-W02-independent-join-replay-review/p383_w02_reviewer_risk_table.md",
+        "p383_w02_summary": "problem_383_cross_family_public_private_positive_control_join_audit/workstreams/P383-W02-independent-join-replay-review/p383_w02_independent_join_replay_review_summary.json"
+      },
+      "input_sha256": {
+        "p319_report": "7803beb12010951e174d6b4f57f06d406dc2bf975cd9bbdde0a9c464388462dc",
+        "p330_report": "3d4b14d2f053ad323a32fa49e8f091bad23ef8420c3864f376ec1fd9d8b6d481",
+        "p360_lean": "df13fbafb06a78b66b22b3cea76d8bb8f311e1d222b5f9498656cb3252e96ce9",
+        "p376_csv": "3e31ae2aa7089f271fe3c526c2e35cd99c5ab6529f8c559ef4efd0a36336d483",
+        "p377_csv": "e43e2987dd60388ef7cd9d26c72ce56fc6ba2170b9f3880e9c4e4d0eef83830e",
+        "p383_w01_csv": "e59adb128dd02a768e063902747f0a8b69f1e03f6e9284ad563bd27170721d82",
+        "p383_w01_report": "8e9989cd633ac62e42bbbc410dcf0085d7d0c8f42d09bc3a3c8e338e0ae323e0",
+        "p383_w02_risk_table": "b8f130c3f37b320776c1dce93fffd826bd1875e45cc1e2deee9e5d3e1939f36a",
+        "p383_w02_summary": "25eab11ef14fcd2ba72b6cf67f306a40630796c69fed2fb7202cd27ad5c11bda"
+      },
+      "lean_theorem_names": [
+        "valid_row_cannot_promote_endpoint",
+        "valid_row_cannot_promote_factor",
+        "valid_row_has_no_endpoint_or_factor_promotion",
+        "ambiguous_attachment_remains_fail_closed",
+        "missing_attachment_remains_fail_closed",
+        "public_payload_permission_alone_is_not_factor_evidence"
+      ],
+      "output_paths": {
+        "checker": "problem_409_public_private_positive_control_risk_lean_surface/workstreams/P409-W01-p383-public-private-risk-lean-surface/p409_p383_public_private_risk_surface.py",
+        "lean": "problem_409_public_private_positive_control_risk_lean_surface/workstreams/P409-W01-p383-public-private-risk-lean-surface/P409PublicPrivateRiskSurface.lean",
+        "manifest": "problem_409_public_private_positive_control_risk_lean_surface/artifacts/manifest.json",
+        "report": "problem_409_public_private_positive_control_risk_lean_surface/workstreams/P409-W01-p383-public-private-risk-lean-surface/p409_p383_public_private_risk_surface_report.json",
+        "result": "problem_409_public_private_positive_control_risk_lean_surface/workstreams/P409-W01-p383-public-private-risk-lean-surface/RESULT.md",
+        "risk_table": "problem_409_public_private_positive_control_risk_lean_surface/workstreams/P409-W01-p383-public-private-risk-lean-surface/p409_p383_reviewer_risk_table.csv",
+        "row_projection": "problem_409_public_private_positive_control_risk_lean_surface/workstreams/P409-W01-p383-public-private-risk-lean-surface/p409_p383_row_class_projection.csv"
+      },
+      "output_sha256": {
+        "checker": "a48586e74bf2ce1608228b134620e82a09b170f9ef5c5cdc116a4978eb987310",
+        "lean": "3df3ad28c35ea233b5358359a8807bfa3b9ac090d65b9d47c86e880c14db577b",
+        "report": "00c112dea278f5a9796f99ba93cd021092b2b7c76977ae0a2e57259e3e3d41a9",
+        "result": "9ec27d9d8bf8f17822f5b815f0015dfeacdd4b63db65ab27de19d9c4a918d44e",
+        "risk_table": "e07926a930924e58f785332a78ef008583b2ecb7153e5dff81891699a06ca153",
+        "row_projection": "aaa516c02ac763494c875d691a6b8477ffda5a482a79d76b6e1652651574a373"
+      },
+      "problem_id": "problem_409",
+      "row_counts": {
+        "p376_rows": 101,
+        "p383_rows": 143,
+        "risk_classes": 6,
+        "source_union_rows": 42
+      },
+      "schema": "p409_manifest_entry_v1",
+      "self_test": {
+        "checks": {
+          "compact_output_size": "passed",
+          "deterministic_output": "passed",
+          "exact_p383_counters": "passed",
+          "exact_source_paths": "passed",
+          "json_parseability": "passed",
+          "lean_check": "passed",
+          "manifest_consistency": "passed",
+          "proof_escape_scan": "passed",
+          "six_risk_class_coverage": "passed",
+          "table_parseability": "passed",
+          "zero_inferred_identities": "passed",
+          "zero_missing_or_incompatible_joins": "passed",
+          "zero_unsupported_promotions": "passed"
+        },
+        "lean_stderr": "",
+        "lean_stdout": "",
+        "manifest_consistency": {
+          "expected_output_sha256": {
+            "checker": "a48586e74bf2ce1608228b134620e82a09b170f9ef5c5cdc116a4978eb987310",
+            "lean": "3df3ad28c35ea233b5358359a8807bfa3b9ac090d65b9d47c86e880c14db577b",
+            "report": "00c112dea278f5a9796f99ba93cd021092b2b7c76977ae0a2e57259e3e3d41a9",
+            "result": "9ec27d9d8bf8f17822f5b815f0015dfeacdd4b63db65ab27de19d9c4a918d44e",
+            "risk_table": "e07926a930924e58f785332a78ef008583b2ecb7153e5dff81891699a06ca153",
+            "row_projection": "aaa516c02ac763494c875d691a6b8477ffda5a482a79d76b6e1652651574a373"
+          },
+          "observed_output_sha256": {
+            "checker": "a48586e74bf2ce1608228b134620e82a09b170f9ef5c5cdc116a4978eb987310",
+            "lean": "3df3ad28c35ea233b5358359a8807bfa3b9ac090d65b9d47c86e880c14db577b",
+            "report": "00c112dea278f5a9796f99ba93cd021092b2b7c76977ae0a2e57259e3e3d41a9",
+            "result": "9ec27d9d8bf8f17822f5b815f0015dfeacdd4b63db65ab27de19d9c4a918d44e",
+            "risk_table": "e07926a930924e58f785332a78ef008583b2ecb7153e5dff81891699a06ca153",
+            "row_projection": "aaa516c02ac763494c875d691a6b8477ffda5a482a79d76b6e1652651574a373"
+          },
+          "status": "passed"
+        },
+        "manifest_updated": true,
+        "proof_escape_scan": {
+          "matches": [],
+          "status": "passed"
+        },
+        "status": "passed"
+      },
+      "status": "passed",
+      "work_order_id": "P409-W01-p383-public-private-risk-lean-surface"
+    }
+  ],
+  "created_at": "2026-05-24T05:11:19Z",
+  "problem": "problem_409"
+}

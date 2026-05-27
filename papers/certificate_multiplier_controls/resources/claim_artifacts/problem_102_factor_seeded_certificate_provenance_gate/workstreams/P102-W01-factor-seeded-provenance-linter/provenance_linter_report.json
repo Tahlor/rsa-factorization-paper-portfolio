@@ -1,0 +1,1078 @@
+{
+  "bounded_claim_statement": "P102-W01 classifies 23 named finite retained rows from P090, P091, P011, and P030 with zero upstream expected-outcome drift and zero public-search labels on factor-bearing rows. The classification is provenance accounting only and does not support factor discovery.",
+  "generated_at": "deterministic_no_runtime_timestamp",
+  "mismatches": [],
+  "problem_id": "problem_102",
+  "provenance_labels": [
+    "explicit_side_information_certificate",
+    "independent_relation_endpoint",
+    "public_search_evidence",
+    "verification_only_supplied_factor"
+  ],
+  "provenance_statuses": [
+    "accepted_provenance_row",
+    "rejected_provenance_row"
+  ],
+  "reason_codes": [
+    "direct_product_witness",
+    "exact_d_lambda_cofactor_endpoint",
+    "exact_d_phi_endpoint",
+    "factor_seeded_window_policy_inputs",
+    "public_no_retained_factor_fields",
+    "square_congruence_gcd_endpoint",
+    "supplied_factor_cofactor_fields",
+    "supplied_p_q_endpoints",
+    "upstream_rejected"
+  ],
+  "rows": [
+    {
+      "discovery_evidence_permission": false,
+      "expected_provenance_label": "verification_only_supplied_factor",
+      "expected_provenance_status": "rejected_provenance_row",
+      "factor_bearing_fields": [
+        "factor_derived_singleton_endpoint",
+        "policy_inputs.p",
+        "policy_inputs.q"
+      ],
+      "mismatches": [],
+      "p102_provenance_label": "verification_only_supplied_factor",
+      "p102_provenance_status": "rejected_provenance_row",
+      "public_search_exception": null,
+      "raw_digest": "5c0c7069385e9b7452dec40027fa2ce8c78a858f84787307c51e856772e62266",
+      "reason_code": "factor_seeded_window_policy_inputs",
+      "reason_codes": [
+        "factor_seeded_window_policy_inputs",
+        "supplied_p_q_endpoints",
+        "upstream_rejected"
+      ],
+      "row_id": "control::constant_half_gap::factor_seeded_singleton",
+      "source_family": "P090",
+      "source_paths": [
+        {
+          "path": "problem_90_close_prime_public_window_source_gate/workstreams/P090-W01-public-window-source-classifier/public_window_source_classifier_report.json",
+          "sha256": "d83a159f5030d7438808a628ee4a0134e229d77dfa01aed82b5ed75f9914da4b"
+        },
+        {
+          "path": "problem_90_close_prime_public_window_source_gate/workstreams/P090-W01-public-window-source-classifier/public_window_source_classifier.py",
+          "sha256": "df2f8697d33daed4740867ad9228de81138ba2ed0aa63004646aae368fd443c7"
+        },
+        {
+          "path": "problem_90_close_prime_public_window_source_gate/workstreams/P090-W01-public-window-source-classifier/RESULT.md",
+          "sha256": "ade59cefb249d88ce716516a298291804d7af5e528285401a79baa9c381555c4"
+        }
+      ],
+      "upstream_expected_outcome": "reject",
+      "upstream_observed_outcome": "reject",
+      "upstream_reason_code": "factor_seeded_rejected_from_supported_claims",
+      "upstream_source_family": null
+    },
+    {
+      "discovery_evidence_permission": false,
+      "expected_provenance_label": "verification_only_supplied_factor",
+      "expected_provenance_status": "rejected_provenance_row",
+      "factor_bearing_fields": [
+        "factor_derived_singleton_endpoint",
+        "policy_inputs.p",
+        "policy_inputs.q"
+      ],
+      "mismatches": [],
+      "p102_provenance_label": "verification_only_supplied_factor",
+      "p102_provenance_status": "rejected_provenance_row",
+      "public_search_exception": null,
+      "raw_digest": "7eda40d52f8444e271bc7a85c9cc18dc40bde958cf73872a242e0d27ffd5e91b",
+      "reason_code": "factor_seeded_window_policy_inputs",
+      "reason_codes": [
+        "factor_seeded_window_policy_inputs",
+        "supplied_p_q_endpoints",
+        "upstream_rejected"
+      ],
+      "row_id": "control::logarithmic_half_gap::factor_seeded_singleton",
+      "source_family": "P090",
+      "source_paths": [
+        {
+          "path": "problem_90_close_prime_public_window_source_gate/workstreams/P090-W01-public-window-source-classifier/public_window_source_classifier_report.json",
+          "sha256": "d83a159f5030d7438808a628ee4a0134e229d77dfa01aed82b5ed75f9914da4b"
+        },
+        {
+          "path": "problem_90_close_prime_public_window_source_gate/workstreams/P090-W01-public-window-source-classifier/public_window_source_classifier.py",
+          "sha256": "df2f8697d33daed4740867ad9228de81138ba2ed0aa63004646aae368fd443c7"
+        },
+        {
+          "path": "problem_90_close_prime_public_window_source_gate/workstreams/P090-W01-public-window-source-classifier/RESULT.md",
+          "sha256": "ade59cefb249d88ce716516a298291804d7af5e528285401a79baa9c381555c4"
+        }
+      ],
+      "upstream_expected_outcome": "reject",
+      "upstream_observed_outcome": "reject",
+      "upstream_reason_code": "factor_seeded_rejected_from_supported_claims",
+      "upstream_source_family": null
+    },
+    {
+      "discovery_evidence_permission": false,
+      "expected_provenance_label": "verification_only_supplied_factor",
+      "expected_provenance_status": "rejected_provenance_row",
+      "factor_bearing_fields": [
+        "factor_derived_singleton_endpoint",
+        "policy_inputs.p",
+        "policy_inputs.q"
+      ],
+      "mismatches": [],
+      "p102_provenance_label": "verification_only_supplied_factor",
+      "p102_provenance_status": "rejected_provenance_row",
+      "public_search_exception": null,
+      "raw_digest": "85049cc2ff4265f4d6e04789ab2fe0c1487f6f44acaf0cf31272d46e58a90eb7",
+      "reason_code": "factor_seeded_window_policy_inputs",
+      "reason_codes": [
+        "factor_seeded_window_policy_inputs",
+        "supplied_p_q_endpoints",
+        "upstream_rejected"
+      ],
+      "row_id": "control::power_of_two_half_gap::factor_seeded_singleton",
+      "source_family": "P090",
+      "source_paths": [
+        {
+          "path": "problem_90_close_prime_public_window_source_gate/workstreams/P090-W01-public-window-source-classifier/public_window_source_classifier_report.json",
+          "sha256": "d83a159f5030d7438808a628ee4a0134e229d77dfa01aed82b5ed75f9914da4b"
+        },
+        {
+          "path": "problem_90_close_prime_public_window_source_gate/workstreams/P090-W01-public-window-source-classifier/public_window_source_classifier.py",
+          "sha256": "df2f8697d33daed4740867ad9228de81138ba2ed0aa63004646aae368fd443c7"
+        },
+        {
+          "path": "problem_90_close_prime_public_window_source_gate/workstreams/P090-W01-public-window-source-classifier/RESULT.md",
+          "sha256": "ade59cefb249d88ce716516a298291804d7af5e528285401a79baa9c381555c4"
+        }
+      ],
+      "upstream_expected_outcome": "reject",
+      "upstream_observed_outcome": "reject",
+      "upstream_reason_code": "factor_seeded_rejected_from_supported_claims",
+      "upstream_source_family": null
+    },
+    {
+      "discovery_evidence_permission": false,
+      "expected_provenance_label": "verification_only_supplied_factor",
+      "expected_provenance_status": "rejected_provenance_row",
+      "factor_bearing_fields": [
+        "factor_derived_singleton_endpoint",
+        "policy_inputs.p",
+        "policy_inputs.q"
+      ],
+      "mismatches": [],
+      "p102_provenance_label": "verification_only_supplied_factor",
+      "p102_provenance_status": "rejected_provenance_row",
+      "public_search_exception": null,
+      "raw_digest": "77782c01db48215d0b83aac709d7d49dc56720a217acc4f6c38fd21095fb6e80",
+      "reason_code": "factor_seeded_window_policy_inputs",
+      "reason_codes": [
+        "factor_seeded_window_policy_inputs",
+        "supplied_p_q_endpoints",
+        "upstream_rejected"
+      ],
+      "row_id": "control::square_root_scale_toy_half_gap::factor_seeded_singleton",
+      "source_family": "P090",
+      "source_paths": [
+        {
+          "path": "problem_90_close_prime_public_window_source_gate/workstreams/P090-W01-public-window-source-classifier/public_window_source_classifier_report.json",
+          "sha256": "d83a159f5030d7438808a628ee4a0134e229d77dfa01aed82b5ed75f9914da4b"
+        },
+        {
+          "path": "problem_90_close_prime_public_window_source_gate/workstreams/P090-W01-public-window-source-classifier/public_window_source_classifier.py",
+          "sha256": "df2f8697d33daed4740867ad9228de81138ba2ed0aa63004646aae368fd443c7"
+        },
+        {
+          "path": "problem_90_close_prime_public_window_source_gate/workstreams/P090-W01-public-window-source-classifier/RESULT.md",
+          "sha256": "ade59cefb249d88ce716516a298291804d7af5e528285401a79baa9c381555c4"
+        }
+      ],
+      "upstream_expected_outcome": "reject",
+      "upstream_observed_outcome": "reject",
+      "upstream_reason_code": "factor_seeded_rejected_from_supported_claims",
+      "upstream_source_family": null
+    },
+    {
+      "discovery_evidence_permission": false,
+      "expected_provenance_label": "verification_only_supplied_factor",
+      "expected_provenance_status": "rejected_provenance_row",
+      "factor_bearing_fields": [
+        "factor_derived_singleton_endpoint",
+        "policy_inputs.p",
+        "policy_inputs.q"
+      ],
+      "mismatches": [],
+      "p102_provenance_label": "verification_only_supplied_factor",
+      "p102_provenance_status": "rejected_provenance_row",
+      "public_search_exception": null,
+      "raw_digest": "c89926f436a5e7b2b0117961e559f963fb968d4398843fd71b6ffbe8cdb3d0cc",
+      "reason_code": "factor_seeded_window_policy_inputs",
+      "reason_codes": [
+        "factor_seeded_window_policy_inputs",
+        "supplied_p_q_endpoints",
+        "upstream_rejected"
+      ],
+      "row_id": "control::fixed_bit_window_half_gap::factor_seeded_singleton",
+      "source_family": "P090",
+      "source_paths": [
+        {
+          "path": "problem_90_close_prime_public_window_source_gate/workstreams/P090-W01-public-window-source-classifier/public_window_source_classifier_report.json",
+          "sha256": "d83a159f5030d7438808a628ee4a0134e229d77dfa01aed82b5ed75f9914da4b"
+        },
+        {
+          "path": "problem_90_close_prime_public_window_source_gate/workstreams/P090-W01-public-window-source-classifier/public_window_source_classifier.py",
+          "sha256": "df2f8697d33daed4740867ad9228de81138ba2ed0aa63004646aae368fd443c7"
+        },
+        {
+          "path": "problem_90_close_prime_public_window_source_gate/workstreams/P090-W01-public-window-source-classifier/RESULT.md",
+          "sha256": "ade59cefb249d88ce716516a298291804d7af5e528285401a79baa9c381555c4"
+        }
+      ],
+      "upstream_expected_outcome": "reject",
+      "upstream_observed_outcome": "reject",
+      "upstream_reason_code": "factor_seeded_rejected_from_supported_claims",
+      "upstream_source_family": null
+    },
+    {
+      "discovery_evidence_permission": false,
+      "expected_provenance_label": "verification_only_supplied_factor",
+      "expected_provenance_status": "accepted_provenance_row",
+      "factor_bearing_fields": [
+        "shared_factor.cofactor",
+        "shared_factor.factor"
+      ],
+      "mismatches": [],
+      "p102_provenance_label": "verification_only_supplied_factor",
+      "p102_provenance_status": "accepted_provenance_row",
+      "public_search_exception": null,
+      "raw_digest": "1552886e70a9025d36608a41ea758612575a22cd71a1df1f2f8c69e08364e045",
+      "reason_code": "direct_product_witness",
+      "reason_codes": [
+        "direct_product_witness"
+      ],
+      "row_id": "w01_direct_product_N21",
+      "source_family": "P091",
+      "source_paths": [
+        {
+          "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/fixtures.json",
+          "sha256": "02b5960a8ed5c29829ff7362413c7615b44061d98445b7e2d290b20110ac9586"
+        },
+        {
+          "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/validation_report.json",
+          "sha256": "a6e83b3ae6ca36bfe7fbc6ec12025c2e222667648051a931c8c26483b9e59b27"
+        },
+        {
+          "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/normal_form_spec.md",
+          "sha256": "5ed90edb01b88dcf1dd28752bd92f4ef1185f44910a8b7f1b8b5945e0b80a8ae"
+        },
+        {
+          "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/RESULT.md",
+          "sha256": "6a33990f365d4e25e58cf543bc2ad4c454425444535e3e754b08e1787a3227d5"
+        }
+      ],
+      "upstream_expected_outcome": "accept",
+      "upstream_observed_outcome": "accept",
+      "upstream_reason_code": "accepted",
+      "upstream_source_family": "P011"
+    },
+    {
+      "discovery_evidence_permission": false,
+      "expected_provenance_label": "verification_only_supplied_factor",
+      "expected_provenance_status": "rejected_provenance_row",
+      "factor_bearing_fields": [
+        "shared_factor.cofactor",
+        "shared_factor.factor"
+      ],
+      "mismatches": [],
+      "p102_provenance_label": "verification_only_supplied_factor",
+      "p102_provenance_status": "rejected_provenance_row",
+      "public_search_exception": null,
+      "raw_digest": "005c3606bc7c1f5179a369b39b2d74cd808480b342a605deeb3550b0f5b97291",
+      "reason_code": "direct_product_witness",
+      "reason_codes": [
+        "direct_product_witness",
+        "upstream_rejected"
+      ],
+      "row_id": "bad_direct_product_mismatched_product",
+      "source_family": "P091",
+      "source_paths": [
+        {
+          "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/fixtures.json",
+          "sha256": "02b5960a8ed5c29829ff7362413c7615b44061d98445b7e2d290b20110ac9586"
+        },
+        {
+          "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/validation_report.json",
+          "sha256": "a6e83b3ae6ca36bfe7fbc6ec12025c2e222667648051a931c8c26483b9e59b27"
+        },
+        {
+          "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/normal_form_spec.md",
+          "sha256": "5ed90edb01b88dcf1dd28752bd92f4ef1185f44910a8b7f1b8b5945e0b80a8ae"
+        },
+        {
+          "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/RESULT.md",
+          "sha256": "6a33990f365d4e25e58cf543bc2ad4c454425444535e3e754b08e1787a3227d5"
+        }
+      ],
+      "upstream_expected_outcome": "reject",
+      "upstream_observed_outcome": "reject",
+      "upstream_reason_code": "shared_product_mismatch",
+      "upstream_source_family": "P011"
+    },
+    {
+      "discovery_evidence_permission": false,
+      "expected_provenance_label": "explicit_side_information_certificate",
+      "expected_provenance_status": "accepted_provenance_row",
+      "factor_bearing_fields": [
+        "shared_factor.cofactor",
+        "shared_factor.factor",
+        "source_preconditions.p",
+        "source_preconditions.q"
+      ],
+      "mismatches": [],
+      "p102_provenance_label": "explicit_side_information_certificate",
+      "p102_provenance_status": "accepted_provenance_row",
+      "public_search_exception": null,
+      "raw_digest": "b7a87e33c59fd6f91af1d4db905e97407574f12004a00f21e5685c526a5466f3",
+      "reason_code": "exact_d_phi_endpoint",
+      "reason_codes": [
+        "exact_d_phi_endpoint",
+        "supplied_factor_cofactor_fields",
+        "supplied_p_q_endpoints"
+      ],
+      "row_id": "valid_phi_33",
+      "source_family": "P091",
+      "source_paths": [
+        {
+          "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/fixtures.json",
+          "sha256": "02b5960a8ed5c29829ff7362413c7615b44061d98445b7e2d290b20110ac9586"
+        },
+        {
+          "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/validation_report.json",
+          "sha256": "a6e83b3ae6ca36bfe7fbc6ec12025c2e222667648051a931c8c26483b9e59b27"
+        },
+        {
+          "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/normal_form_spec.md",
+          "sha256": "5ed90edb01b88dcf1dd28752bd92f4ef1185f44910a8b7f1b8b5945e0b80a8ae"
+        },
+        {
+          "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/RESULT.md",
+          "sha256": "6a33990f365d4e25e58cf543bc2ad4c454425444535e3e754b08e1787a3227d5"
+        }
+      ],
+      "upstream_expected_outcome": "accept",
+      "upstream_observed_outcome": "accept",
+      "upstream_reason_code": "accepted",
+      "upstream_source_family": "P030"
+    },
+    {
+      "discovery_evidence_permission": false,
+      "expected_provenance_label": "explicit_side_information_certificate",
+      "expected_provenance_status": "rejected_provenance_row",
+      "factor_bearing_fields": [
+        "shared_factor.cofactor",
+        "shared_factor.factor",
+        "source_preconditions.p",
+        "source_preconditions.q"
+      ],
+      "mismatches": [],
+      "p102_provenance_label": "explicit_side_information_certificate",
+      "p102_provenance_status": "rejected_provenance_row",
+      "public_search_exception": null,
+      "raw_digest": "cda5edc8ffbb0e8b64eacbc30b819ae83b8c0bad46d45fed9c87e382245ef0d8",
+      "reason_code": "exact_d_phi_endpoint",
+      "reason_codes": [
+        "exact_d_phi_endpoint",
+        "supplied_factor_cofactor_fields",
+        "supplied_p_q_endpoints",
+        "upstream_rejected"
+      ],
+      "row_id": "invalid_factor_side_condition_33",
+      "source_family": "P091",
+      "source_paths": [
+        {
+          "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/fixtures.json",
+          "sha256": "02b5960a8ed5c29829ff7362413c7615b44061d98445b7e2d290b20110ac9586"
+        },
+        {
+          "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/validation_report.json",
+          "sha256": "a6e83b3ae6ca36bfe7fbc6ec12025c2e222667648051a931c8c26483b9e59b27"
+        },
+        {
+          "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/normal_form_spec.md",
+          "sha256": "5ed90edb01b88dcf1dd28752bd92f4ef1185f44910a8b7f1b8b5945e0b80a8ae"
+        },
+        {
+          "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/RESULT.md",
+          "sha256": "6a33990f365d4e25e58cf543bc2ad4c454425444535e3e754b08e1787a3227d5"
+        }
+      ],
+      "upstream_expected_outcome": "reject",
+      "upstream_observed_outcome": "reject",
+      "upstream_reason_code": "source_precondition_mismatch",
+      "upstream_source_family": "P030"
+    },
+    {
+      "discovery_evidence_permission": false,
+      "expected_provenance_label": "independent_relation_endpoint",
+      "expected_provenance_status": "accepted_provenance_row",
+      "factor_bearing_fields": [
+        "shared_factor.cofactor",
+        "shared_factor.factor",
+        "source_preconditions.gcd_value"
+      ],
+      "mismatches": [],
+      "p102_provenance_label": "independent_relation_endpoint",
+      "p102_provenance_status": "accepted_provenance_row",
+      "public_search_exception": null,
+      "raw_digest": "27e286cb96f638ba9fb08cdb10bed513c48d2563dfbc319e40c9cd48760fc52e",
+      "reason_code": "square_congruence_gcd_endpoint",
+      "reason_codes": [
+        "square_congruence_gcd_endpoint",
+        "supplied_factor_cofactor_fields"
+      ],
+      "row_id": "toyThreeRows_N15",
+      "source_family": "P091",
+      "source_paths": [
+        {
+          "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/fixtures.json",
+          "sha256": "02b5960a8ed5c29829ff7362413c7615b44061d98445b7e2d290b20110ac9586"
+        },
+        {
+          "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/validation_report.json",
+          "sha256": "a6e83b3ae6ca36bfe7fbc6ec12025c2e222667648051a931c8c26483b9e59b27"
+        },
+        {
+          "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/normal_form_spec.md",
+          "sha256": "5ed90edb01b88dcf1dd28752bd92f4ef1185f44910a8b7f1b8b5945e0b80a8ae"
+        },
+        {
+          "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/RESULT.md",
+          "sha256": "6a33990f365d4e25e58cf543bc2ad4c454425444535e3e754b08e1787a3227d5"
+        }
+      ],
+      "upstream_expected_outcome": "accept",
+      "upstream_observed_outcome": "accept",
+      "upstream_reason_code": "accepted",
+      "upstream_source_family": "P061"
+    },
+    {
+      "discovery_evidence_permission": false,
+      "expected_provenance_label": "independent_relation_endpoint",
+      "expected_provenance_status": "rejected_provenance_row",
+      "factor_bearing_fields": [
+        "shared_factor.cofactor",
+        "shared_factor.factor",
+        "source_preconditions.gcd_value"
+      ],
+      "mismatches": [],
+      "p102_provenance_label": "independent_relation_endpoint",
+      "p102_provenance_status": "rejected_provenance_row",
+      "public_search_exception": null,
+      "raw_digest": "88b93c6cb33bab1f95924d24eaf5f1f0b8e689baf989700fa44695d3ea973a06",
+      "reason_code": "square_congruence_gcd_endpoint",
+      "reason_codes": [
+        "square_congruence_gcd_endpoint",
+        "supplied_factor_cofactor_fields",
+        "upstream_rejected"
+      ],
+      "row_id": "p091_derived_p061_bad_dependency_square_N15",
+      "source_family": "P091",
+      "source_paths": [
+        {
+          "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/fixtures.json",
+          "sha256": "02b5960a8ed5c29829ff7362413c7615b44061d98445b7e2d290b20110ac9586"
+        },
+        {
+          "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/validation_report.json",
+          "sha256": "a6e83b3ae6ca36bfe7fbc6ec12025c2e222667648051a931c8c26483b9e59b27"
+        },
+        {
+          "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/normal_form_spec.md",
+          "sha256": "5ed90edb01b88dcf1dd28752bd92f4ef1185f44910a8b7f1b8b5945e0b80a8ae"
+        },
+        {
+          "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/RESULT.md",
+          "sha256": "6a33990f365d4e25e58cf543bc2ad4c454425444535e3e754b08e1787a3227d5"
+        }
+      ],
+      "upstream_expected_outcome": "reject",
+      "upstream_observed_outcome": "reject",
+      "upstream_reason_code": "source_precondition_mismatch",
+      "upstream_source_family": "P061"
+    },
+    {
+      "discovery_evidence_permission": false,
+      "expected_provenance_label": "independent_relation_endpoint",
+      "expected_provenance_status": "accepted_provenance_row",
+      "factor_bearing_fields": [
+        "shared_factor.cofactor",
+        "shared_factor.factor",
+        "source_preconditions.minus_gcd",
+        "source_preconditions.plus_gcd"
+      ],
+      "mismatches": [],
+      "p102_provenance_label": "independent_relation_endpoint",
+      "p102_provenance_status": "accepted_provenance_row",
+      "public_search_exception": null,
+      "raw_digest": "260d0aca17d18cc8dbaa4f4892a5a794e389d026b0125e8677d9f765e582e1c9",
+      "reason_code": "square_congruence_gcd_endpoint",
+      "reason_codes": [
+        "square_congruence_gcd_endpoint",
+        "supplied_factor_cofactor_fields"
+      ],
+      "row_id": "32-0",
+      "source_family": "P091",
+      "source_paths": [
+        {
+          "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/fixtures.json",
+          "sha256": "02b5960a8ed5c29829ff7362413c7615b44061d98445b7e2d290b20110ac9586"
+        },
+        {
+          "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/validation_report.json",
+          "sha256": "a6e83b3ae6ca36bfe7fbc6ec12025c2e222667648051a931c8c26483b9e59b27"
+        },
+        {
+          "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/normal_form_spec.md",
+          "sha256": "5ed90edb01b88dcf1dd28752bd92f4ef1185f44910a8b7f1b8b5945e0b80a8ae"
+        },
+        {
+          "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/RESULT.md",
+          "sha256": "6a33990f365d4e25e58cf543bc2ad4c454425444535e3e754b08e1787a3227d5"
+        }
+      ],
+      "upstream_expected_outcome": "accept",
+      "upstream_observed_outcome": "accept",
+      "upstream_reason_code": "accepted",
+      "upstream_source_family": "P082"
+    },
+    {
+      "discovery_evidence_permission": false,
+      "expected_provenance_label": "independent_relation_endpoint",
+      "expected_provenance_status": "rejected_provenance_row",
+      "factor_bearing_fields": [
+        "shared_factor.cofactor",
+        "shared_factor.factor",
+        "source_preconditions.minus_gcd",
+        "source_preconditions.plus_gcd"
+      ],
+      "mismatches": [],
+      "p102_provenance_label": "independent_relation_endpoint",
+      "p102_provenance_status": "rejected_provenance_row",
+      "public_search_exception": null,
+      "raw_digest": "3216b76df9920c46eef94f23502351bfd7674d5743e31a64e920e8e383db97bc",
+      "reason_code": "square_congruence_gcd_endpoint",
+      "reason_codes": [
+        "square_congruence_gcd_endpoint",
+        "supplied_factor_cofactor_fields",
+        "upstream_rejected"
+      ],
+      "row_id": "32:0:uniform_residue_blake2b",
+      "source_family": "P091",
+      "source_paths": [
+        {
+          "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/fixtures.json",
+          "sha256": "02b5960a8ed5c29829ff7362413c7615b44061d98445b7e2d290b20110ac9586"
+        },
+        {
+          "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/validation_report.json",
+          "sha256": "a6e83b3ae6ca36bfe7fbc6ec12025c2e222667648051a931c8c26483b9e59b27"
+        },
+        {
+          "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/normal_form_spec.md",
+          "sha256": "5ed90edb01b88dcf1dd28752bd92f4ef1185f44910a8b7f1b8b5945e0b80a8ae"
+        },
+        {
+          "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/RESULT.md",
+          "sha256": "6a33990f365d4e25e58cf543bc2ad4c454425444535e3e754b08e1787a3227d5"
+        }
+      ],
+      "upstream_expected_outcome": "reject",
+      "upstream_observed_outcome": "reject",
+      "upstream_reason_code": "strict_bound_evidence_false",
+      "upstream_source_family": "P082"
+    },
+    {
+      "discovery_evidence_permission": false,
+      "expected_provenance_label": "independent_relation_endpoint",
+      "expected_provenance_status": "accepted_provenance_row",
+      "factor_bearing_fields": [
+        "shared_factor.cofactor",
+        "shared_factor.factor",
+        "source_preconditions.minus_gcd",
+        "source_preconditions.plus_gcd"
+      ],
+      "mismatches": [],
+      "p102_provenance_label": "independent_relation_endpoint",
+      "p102_provenance_status": "accepted_provenance_row",
+      "public_search_exception": null,
+      "raw_digest": "b122d43fdbe1f98dc81437e65963565dbca44090c955d1c6ef47ef604697433b",
+      "reason_code": "square_congruence_gcd_endpoint",
+      "reason_codes": [
+        "square_congruence_gcd_endpoint",
+        "supplied_factor_cofactor_fields"
+      ],
+      "row_id": "w04_compact_repair_32-0_factor_recovery_sample_0",
+      "source_family": "P091",
+      "source_paths": [
+        {
+          "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/fixtures.json",
+          "sha256": "02b5960a8ed5c29829ff7362413c7615b44061d98445b7e2d290b20110ac9586"
+        },
+        {
+          "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/validation_report.json",
+          "sha256": "a6e83b3ae6ca36bfe7fbc6ec12025c2e222667648051a931c8c26483b9e59b27"
+        },
+        {
+          "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/normal_form_spec.md",
+          "sha256": "5ed90edb01b88dcf1dd28752bd92f4ef1185f44910a8b7f1b8b5945e0b80a8ae"
+        },
+        {
+          "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/RESULT.md",
+          "sha256": "6a33990f365d4e25e58cf543bc2ad4c454425444535e3e754b08e1787a3227d5"
+        }
+      ],
+      "upstream_expected_outcome": "accept",
+      "upstream_observed_outcome": "accept",
+      "upstream_reason_code": "accepted",
+      "upstream_source_family": "P084"
+    },
+    {
+      "discovery_evidence_permission": false,
+      "expected_provenance_label": "verification_only_supplied_factor",
+      "expected_provenance_status": "rejected_provenance_row",
+      "factor_bearing_fields": [
+        "shared_factor.cofactor",
+        "shared_factor.factor"
+      ],
+      "mismatches": [],
+      "p102_provenance_label": "verification_only_supplied_factor",
+      "p102_provenance_status": "rejected_provenance_row",
+      "public_search_exception": null,
+      "raw_digest": "b1672e30dc68d927136750868757bdcc913197e0ed344bac6b71a41d1fe24e54",
+      "reason_code": "supplied_factor_cofactor_fields",
+      "reason_codes": [
+        "supplied_factor_cofactor_fields",
+        "upstream_rejected"
+      ],
+      "row_id": "w03_original_malformed_32-0_factor_recovery_sample_0",
+      "source_family": "P091",
+      "source_paths": [
+        {
+          "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/fixtures.json",
+          "sha256": "02b5960a8ed5c29829ff7362413c7615b44061d98445b7e2d290b20110ac9586"
+        },
+        {
+          "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/validation_report.json",
+          "sha256": "a6e83b3ae6ca36bfe7fbc6ec12025c2e222667648051a931c8c26483b9e59b27"
+        },
+        {
+          "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/normal_form_spec.md",
+          "sha256": "5ed90edb01b88dcf1dd28752bd92f4ef1185f44910a8b7f1b8b5945e0b80a8ae"
+        },
+        {
+          "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/RESULT.md",
+          "sha256": "6a33990f365d4e25e58cf543bc2ad4c454425444535e3e754b08e1787a3227d5"
+        }
+      ],
+      "upstream_expected_outcome": "reject",
+      "upstream_observed_outcome": "reject",
+      "upstream_reason_code": "source_precondition_mismatch",
+      "upstream_source_family": "P084"
+    },
+    {
+      "discovery_evidence_permission": false,
+      "expected_provenance_label": "independent_relation_endpoint",
+      "expected_provenance_status": "accepted_provenance_row",
+      "factor_bearing_fields": [
+        "certificate.d",
+        "certificate.gcd_equality.value"
+      ],
+      "mismatches": [],
+      "p102_provenance_label": "independent_relation_endpoint",
+      "p102_provenance_status": "accepted_provenance_row",
+      "public_search_exception": null,
+      "raw_digest": "eb70bc49a020cc2e708c586a156bf6ee2bb598130c2e9ff2a6377ba8d0c5d546",
+      "reason_code": "square_congruence_gcd_endpoint",
+      "reason_codes": [
+        "square_congruence_gcd_endpoint"
+      ],
+      "row_id": "w01_square_minus_N15",
+      "source_family": "P011",
+      "source_paths": [
+        {
+          "path": "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/valid_certificates.json",
+          "sha256": "02a66682f2f2d8d9c89726f070557a6bdcdb4b6673252dc857c68bd8181c317d"
+        },
+        {
+          "path": "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/RESULT.md",
+          "sha256": "973b93a9aedc98b9c82e59209a9d9a523b69ba20626a1414938600e65bb0dde9"
+        }
+      ],
+      "upstream_expected_outcome": "accept",
+      "upstream_observed_outcome": "accept",
+      "upstream_reason_code": "accepted",
+      "upstream_source_family": null
+    },
+    {
+      "discovery_evidence_permission": false,
+      "expected_provenance_label": "independent_relation_endpoint",
+      "expected_provenance_status": "accepted_provenance_row",
+      "factor_bearing_fields": [
+        "certificate.d",
+        "certificate.gcd_equality.value"
+      ],
+      "mismatches": [],
+      "p102_provenance_label": "independent_relation_endpoint",
+      "p102_provenance_status": "accepted_provenance_row",
+      "public_search_exception": null,
+      "raw_digest": "6d435193363c437f1ea0fd142ee7fa9b9421b31fdd04460eb76328abe9b8a66d",
+      "reason_code": "square_congruence_gcd_endpoint",
+      "reason_codes": [
+        "square_congruence_gcd_endpoint"
+      ],
+      "row_id": "square_plus_N15",
+      "source_family": "P011",
+      "source_paths": [
+        {
+          "path": "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/valid_certificates.json",
+          "sha256": "02a66682f2f2d8d9c89726f070557a6bdcdb4b6673252dc857c68bd8181c317d"
+        },
+        {
+          "path": "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/RESULT.md",
+          "sha256": "973b93a9aedc98b9c82e59209a9d9a523b69ba20626a1414938600e65bb0dde9"
+        }
+      ],
+      "upstream_expected_outcome": "accept",
+      "upstream_observed_outcome": "accept",
+      "upstream_reason_code": "accepted",
+      "upstream_source_family": null
+    },
+    {
+      "discovery_evidence_permission": false,
+      "expected_provenance_label": "verification_only_supplied_factor",
+      "expected_provenance_status": "accepted_provenance_row",
+      "factor_bearing_fields": [
+        "certificate.d"
+      ],
+      "mismatches": [],
+      "p102_provenance_label": "verification_only_supplied_factor",
+      "p102_provenance_status": "accepted_provenance_row",
+      "public_search_exception": null,
+      "raw_digest": "ba5cdaafa537b6a1107432b42a3064dea451968dcbf826b6686a11f62f5c9960",
+      "reason_code": "direct_product_witness",
+      "reason_codes": [
+        "direct_product_witness"
+      ],
+      "row_id": "w01_direct_product_N21",
+      "source_family": "P011",
+      "source_paths": [
+        {
+          "path": "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/valid_certificates.json",
+          "sha256": "02a66682f2f2d8d9c89726f070557a6bdcdb4b6673252dc857c68bd8181c317d"
+        },
+        {
+          "path": "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/RESULT.md",
+          "sha256": "973b93a9aedc98b9c82e59209a9d9a523b69ba20626a1414938600e65bb0dde9"
+        }
+      ],
+      "upstream_expected_outcome": "accept",
+      "upstream_observed_outcome": "accept",
+      "upstream_reason_code": "accepted",
+      "upstream_source_family": null
+    },
+    {
+      "discovery_evidence_permission": false,
+      "expected_provenance_label": "verification_only_supplied_factor",
+      "expected_provenance_status": "rejected_provenance_row",
+      "factor_bearing_fields": [
+        "certificate.d"
+      ],
+      "mismatches": [],
+      "p102_provenance_label": "verification_only_supplied_factor",
+      "p102_provenance_status": "rejected_provenance_row",
+      "public_search_exception": null,
+      "raw_digest": "07f363e5147119f0f32b8a97fd867ea06b22e917d3ab3552319bf9fae49e2e7e",
+      "reason_code": "direct_product_witness",
+      "reason_codes": [
+        "direct_product_witness",
+        "upstream_rejected"
+      ],
+      "row_id": "bad_direct_product_mismatched_product",
+      "source_family": "P011",
+      "source_paths": [
+        {
+          "path": "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/invalid_certificates.json",
+          "sha256": "c1337ebb88fcec969414968557c081860c6acf77b591932a9703bb23dba35e0a"
+        },
+        {
+          "path": "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/RESULT.md",
+          "sha256": "973b93a9aedc98b9c82e59209a9d9a523b69ba20626a1414938600e65bb0dde9"
+        }
+      ],
+      "upstream_expected_outcome": "reject",
+      "upstream_observed_outcome": "reject",
+      "upstream_reason_code": "product_equality.d_times_e",
+      "upstream_source_family": null
+    },
+    {
+      "discovery_evidence_permission": false,
+      "expected_provenance_label": "explicit_side_information_certificate",
+      "expected_provenance_status": "accepted_provenance_row",
+      "factor_bearing_fields": [
+        "p",
+        "q"
+      ],
+      "mismatches": [],
+      "p102_provenance_label": "explicit_side_information_certificate",
+      "p102_provenance_status": "accepted_provenance_row",
+      "public_search_exception": null,
+      "raw_digest": "8a40d0264497c1a89b706ad22029f154ab5877296b0439cc8b0e2e0b64c2fe47",
+      "reason_code": "exact_d_phi_endpoint",
+      "reason_codes": [
+        "exact_d_phi_endpoint",
+        "supplied_p_q_endpoints"
+      ],
+      "row_id": "valid_phi_33",
+      "source_family": "P030",
+      "source_paths": [
+        {
+          "path": "problem_30_totient_carmichael_leak_certificate_boundary/workstreams/P030-W01-phi-lambda-bridge-certificate/fixtures.json",
+          "sha256": "24a842480f71046a53e7a013955bc998108331a7325e13bacd22be2b8723bbd1"
+        },
+        {
+          "path": "problem_30_totient_carmichael_leak_certificate_boundary/workstreams/P030-W01-phi-lambda-bridge-certificate/results.json",
+          "sha256": "304bc8e5e39d611eba88daadc4ef09f41768b0be9688442433432b9d8b20b5a3"
+        },
+        {
+          "path": "problem_30_totient_carmichael_leak_certificate_boundary/workstreams/P030-W01-phi-lambda-bridge-certificate/RESULT.md",
+          "sha256": "ea672d4c23943c08c6eba853a6d0cd3b94d5c590f282add370f5999b0f8aff5b"
+        }
+      ],
+      "upstream_expected_outcome": "accept",
+      "upstream_observed_outcome": "accept",
+      "upstream_reason_code": "accepted",
+      "upstream_source_family": null
+    },
+    {
+      "discovery_evidence_permission": false,
+      "expected_provenance_label": "explicit_side_information_certificate",
+      "expected_provenance_status": "accepted_provenance_row",
+      "factor_bearing_fields": [
+        "cofactor",
+        "p",
+        "q"
+      ],
+      "mismatches": [],
+      "p102_provenance_label": "explicit_side_information_certificate",
+      "p102_provenance_status": "accepted_provenance_row",
+      "public_search_exception": null,
+      "raw_digest": "de87388e94536a7e1e53355874c28dfef8987357b3fefae674bfd4e816fb4ec5",
+      "reason_code": "exact_d_lambda_cofactor_endpoint",
+      "reason_codes": [
+        "exact_d_lambda_cofactor_endpoint",
+        "supplied_p_q_endpoints"
+      ],
+      "row_id": "valid_lambda_cofactor_65",
+      "source_family": "P030",
+      "source_paths": [
+        {
+          "path": "problem_30_totient_carmichael_leak_certificate_boundary/workstreams/P030-W01-phi-lambda-bridge-certificate/fixtures.json",
+          "sha256": "24a842480f71046a53e7a013955bc998108331a7325e13bacd22be2b8723bbd1"
+        },
+        {
+          "path": "problem_30_totient_carmichael_leak_certificate_boundary/workstreams/P030-W01-phi-lambda-bridge-certificate/results.json",
+          "sha256": "304bc8e5e39d611eba88daadc4ef09f41768b0be9688442433432b9d8b20b5a3"
+        },
+        {
+          "path": "problem_30_totient_carmichael_leak_certificate_boundary/workstreams/P030-W01-phi-lambda-bridge-certificate/RESULT.md",
+          "sha256": "ea672d4c23943c08c6eba853a6d0cd3b94d5c590f282add370f5999b0f8aff5b"
+        }
+      ],
+      "upstream_expected_outcome": "accept",
+      "upstream_observed_outcome": "accept",
+      "upstream_reason_code": "accepted",
+      "upstream_source_family": null
+    },
+    {
+      "discovery_evidence_permission": false,
+      "expected_provenance_label": "explicit_side_information_certificate",
+      "expected_provenance_status": "rejected_provenance_row",
+      "factor_bearing_fields": [
+        "p",
+        "q"
+      ],
+      "mismatches": [],
+      "p102_provenance_label": "explicit_side_information_certificate",
+      "p102_provenance_status": "rejected_provenance_row",
+      "public_search_exception": null,
+      "raw_digest": "026720c74de853940487c431ab366cd5f64f3a5c7b2405edba981e4a59efa83c",
+      "reason_code": "exact_d_phi_endpoint",
+      "reason_codes": [
+        "exact_d_phi_endpoint",
+        "supplied_p_q_endpoints",
+        "upstream_rejected"
+      ],
+      "row_id": "invalid_non_square_discriminant_35",
+      "source_family": "P030",
+      "source_paths": [
+        {
+          "path": "problem_30_totient_carmichael_leak_certificate_boundary/workstreams/P030-W01-phi-lambda-bridge-certificate/fixtures.json",
+          "sha256": "24a842480f71046a53e7a013955bc998108331a7325e13bacd22be2b8723bbd1"
+        },
+        {
+          "path": "problem_30_totient_carmichael_leak_certificate_boundary/workstreams/P030-W01-phi-lambda-bridge-certificate/results.json",
+          "sha256": "304bc8e5e39d611eba88daadc4ef09f41768b0be9688442433432b9d8b20b5a3"
+        },
+        {
+          "path": "problem_30_totient_carmichael_leak_certificate_boundary/workstreams/P030-W01-phi-lambda-bridge-certificate/RESULT.md",
+          "sha256": "ea672d4c23943c08c6eba853a6d0cd3b94d5c590f282add370f5999b0f8aff5b"
+        }
+      ],
+      "upstream_expected_outcome": "reject",
+      "upstream_observed_outcome": "reject",
+      "upstream_reason_code": "discriminant_not_square",
+      "upstream_source_family": null
+    },
+    {
+      "discovery_evidence_permission": false,
+      "expected_provenance_label": "explicit_side_information_certificate",
+      "expected_provenance_status": "rejected_provenance_row",
+      "factor_bearing_fields": [
+        "p",
+        "q"
+      ],
+      "mismatches": [],
+      "p102_provenance_label": "explicit_side_information_certificate",
+      "p102_provenance_status": "rejected_provenance_row",
+      "public_search_exception": null,
+      "raw_digest": "34dca8118f4ed1e7891712169568526b6c85e16879e217000f8de0ae58cb2f41",
+      "reason_code": "exact_d_phi_endpoint",
+      "reason_codes": [
+        "exact_d_phi_endpoint",
+        "supplied_p_q_endpoints",
+        "upstream_rejected"
+      ],
+      "row_id": "invalid_factor_side_condition_33",
+      "source_family": "P030",
+      "source_paths": [
+        {
+          "path": "problem_30_totient_carmichael_leak_certificate_boundary/workstreams/P030-W01-phi-lambda-bridge-certificate/fixtures.json",
+          "sha256": "24a842480f71046a53e7a013955bc998108331a7325e13bacd22be2b8723bbd1"
+        },
+        {
+          "path": "problem_30_totient_carmichael_leak_certificate_boundary/workstreams/P030-W01-phi-lambda-bridge-certificate/results.json",
+          "sha256": "304bc8e5e39d611eba88daadc4ef09f41768b0be9688442433432b9d8b20b5a3"
+        },
+        {
+          "path": "problem_30_totient_carmichael_leak_certificate_boundary/workstreams/P030-W01-phi-lambda-bridge-certificate/RESULT.md",
+          "sha256": "ea672d4c23943c08c6eba853a6d0cd3b94d5c590f282add370f5999b0f8aff5b"
+        }
+      ],
+      "upstream_expected_outcome": "reject",
+      "upstream_observed_outcome": "reject",
+      "upstream_reason_code": "factor_side_condition_mismatch",
+      "upstream_source_family": null
+    }
+  ],
+  "schema": "p102_factor_seeded_provenance_linter_report_v1",
+  "source_paths": [
+    {
+      "path": "problem_90_close_prime_public_window_source_gate/workstreams/P090-W01-public-window-source-classifier/public_window_source_classifier_report.json",
+      "sha256": "d83a159f5030d7438808a628ee4a0134e229d77dfa01aed82b5ed75f9914da4b"
+    },
+    {
+      "path": "problem_90_close_prime_public_window_source_gate/workstreams/P090-W01-public-window-source-classifier/public_window_source_classifier.py",
+      "sha256": "df2f8697d33daed4740867ad9228de81138ba2ed0aa63004646aae368fd443c7"
+    },
+    {
+      "path": "problem_90_close_prime_public_window_source_gate/workstreams/P090-W01-public-window-source-classifier/RESULT.md",
+      "sha256": "ade59cefb249d88ce716516a298291804d7af5e528285401a79baa9c381555c4"
+    },
+    {
+      "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/fixtures.json",
+      "sha256": "02b5960a8ed5c29829ff7362413c7615b44061d98445b7e2d290b20110ac9586"
+    },
+    {
+      "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/validation_report.json",
+      "sha256": "a6e83b3ae6ca36bfe7fbc6ec12025c2e222667648051a931c8c26483b9e59b27"
+    },
+    {
+      "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/normal_form_spec.md",
+      "sha256": "5ed90edb01b88dcf1dd28752bd92f4ef1185f44910a8b7f1b8b5945e0b80a8ae"
+    },
+    {
+      "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/RESULT.md",
+      "sha256": "6a33990f365d4e25e58cf543bc2ad4c454425444535e3e754b08e1787a3227d5"
+    },
+    {
+      "path": "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/valid_certificates.json",
+      "sha256": "02a66682f2f2d8d9c89726f070557a6bdcdb4b6673252dc857c68bd8181c317d"
+    },
+    {
+      "path": "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/invalid_certificates.json",
+      "sha256": "c1337ebb88fcec969414968557c081860c6acf77b591932a9703bb23dba35e0a"
+    },
+    {
+      "path": "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/RESULT.md",
+      "sha256": "973b93a9aedc98b9c82e59209a9d9a523b69ba20626a1414938600e65bb0dde9"
+    },
+    {
+      "path": "problem_30_totient_carmichael_leak_certificate_boundary/workstreams/P030-W01-phi-lambda-bridge-certificate/fixtures.json",
+      "sha256": "24a842480f71046a53e7a013955bc998108331a7325e13bacd22be2b8723bbd1"
+    },
+    {
+      "path": "problem_30_totient_carmichael_leak_certificate_boundary/workstreams/P030-W01-phi-lambda-bridge-certificate/results.json",
+      "sha256": "304bc8e5e39d611eba88daadc4ef09f41768b0be9688442433432b9d8b20b5a3"
+    },
+    {
+      "path": "problem_30_totient_carmichael_leak_certificate_boundary/workstreams/P030-W01-phi-lambda-bridge-certificate/RESULT.md",
+      "sha256": "ea672d4c23943c08c6eba853a6d0cd3b94d5c590f282add370f5999b0f8aff5b"
+    }
+  ],
+  "status": "passed",
+  "summary": {
+    "coverage": {
+      "P011_valid_plus_rejected_direct_product": 4,
+      "P030_fixtures": 4,
+      "P090_factor_seeded_controls": 5,
+      "P091_payload_fixtures": 10
+    },
+    "expected_outcome_drift_total": 0,
+    "label_counts": {
+      "explicit_side_information_certificate": 6,
+      "independent_relation_endpoint": 7,
+      "public_search_evidence": 0,
+      "verification_only_supplied_factor": 10
+    },
+    "mismatch_total": 0,
+    "provenance_status_counts": {
+      "accepted_provenance_row": 10,
+      "rejected_provenance_row": 13
+    },
+    "reason_code_counts": {
+      "direct_product_witness": 4,
+      "exact_d_lambda_cofactor_endpoint": 1,
+      "exact_d_phi_endpoint": 5,
+      "factor_seeded_window_policy_inputs": 5,
+      "public_no_retained_factor_fields": 0,
+      "square_congruence_gcd_endpoint": 7,
+      "supplied_factor_cofactor_fields": 8,
+      "supplied_p_q_endpoints": 11,
+      "upstream_rejected": 13
+    },
+    "row_count": 23,
+    "source_counts": {
+      "P011": 4,
+      "P030": 4,
+      "P090": 5,
+      "P091": 10
+    },
+    "unsupported_claim_guard_totals": {
+      "accepted_or_discovery_factor_bearing_public_search_labels": 0,
+      "discovery_permitted_rows": 0,
+      "factor_bearing_public_search_labels": 0,
+      "factor_bearing_rows": 23
+    },
+    "unused_reason_codes": [
+      "public_no_retained_factor_fields"
+    ]
+  },
+  "work_order_id": "P102-W01-factor-seeded-provenance-linter"
+}

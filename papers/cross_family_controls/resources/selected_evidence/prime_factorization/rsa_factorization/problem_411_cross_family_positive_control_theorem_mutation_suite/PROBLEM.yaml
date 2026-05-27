@@ -1,0 +1,105 @@
+problem:
+  id: problem_411
+  title: "Cross-Family Positive-Control Theorem Mutation Suite"
+  slug: cross_family_positive_control_theorem_mutation_suite
+  created_at: 2026-05-24T05:18:05Z
+  source_candidate: "candidate_cross_family_positive_control_theorem_mutation_suite_20260524T051123Z"
+  contribution_route: "barrier_result"
+  source_type: "self_originated"
+  summary: |-
+    Mutate P403 cross-family positive-control theorem labels and citation keys so unsupported joins fail closed.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "empirical_demo"
+  success_metric: |-
+    Generate theorem-label deletion, source-problem swap, duplicate citation-key, and attachment-status flip mutations over all 101 P403 rows. Success requires mutated_cases=404, fail_closed_mutations=404, unsupported_endpoint_or_factor_promotions=0, inferred_cross_family_identities=0, row_drops=0, silent_row_additions=0, rows_with_direct_or_source_labels=76, rows_missing_explicit_labels=25, and original P403 counters preserved.
+  baseline: |-
+    P403 positive-control theorem index, P376 cross-family endpoint positive-control ledger, P383 public/private join audit, P319 publication spine, P330 boundary replay, P360 source-union Lean surface, P364 deletion rollup, P371 mixed-radix Lean surface, and P372 prime-lattice Lean surface.
+  selection_score: "8"
+  selection_rationale: |-
+    Good barrier experiment. It tests whether theorem labels and citation keys are doing real work in cross-family positive-control boundaries and prevents accidental identity invention.
+  first_artifact: |-
+    A deterministic mutation harness and CSV that corrupts theorem labels, source problem ids, structural attachment classes, and citation keys in P403, requiring no inferred cross-family identity and no unsupported endpoint or factor promotion.
+  claim_boundary: |-
+    Finite cross-family positive-control, theorem-label, source-problem, citation-key, structural attachment, and fail-closed label rows only. No endpoint discovery, factor recovery, hidden leakage, relation generation, public-N factoring, Coppersmith/lattice/GNFS progress, GPU/remote compute, paid/private resource, bounty, leaderboard, routine tuning, or practical RSA-break claim is in scope.
+  stop_condition: |-
+    Stop if P403 row or label counts drift, if mutation logic duplicates P409 public/private predicates, or if source identities must be inferred rather than read from P403/P376.
+  paper_potential: |-
+    Appendix potential: cross-family positive-control theorem mutation suite. Non-specialist triage: positive controls are sanity checks, not a new factorization route; corrupted cross-family theorem labels must not create identities or endpoint claims.
+  next_thread_to_tug: |-
+    Use P403's 101-row theorem index as the fixture and mutate source-problem ids, theorem labels, citation keys, and structural/fail-closed attachment statuses.
+  right_problem_rationale: |-
+    Fits the frontier as a precise endpoint-evidence barrier with a CPU-local first artifact over completed finite tables.
+  deprecation_check: |-
+    Deprecate if active P409's public/private positive-control risk surface absorbs the same P403 theorem-label mutation matrix before promotion.
+  source_motivation: |-
+    P403 W01 passed over 101 P376 ledger rows with finite_positive_control_endpoint_or_factor_counts=14, unsupported_endpoint_or_factor_promotions=0, inferred_cross_family_identities=0, rows_with_direct_or_source_labels=76, rows_missing_explicit_labels=25, ambiguous_attachment_fail_closed=8, explicit_constructor_class_fail_closed=18, missing_or_gap_attachment_fail_closed=48, and zero row drops or silent additions.
+  data_and_compute_plan: |-
+    CPU-local mutation checker over P403 theorem-index CSV and P376 ledger rows; no solver, no external data.
+  graph_family: |-
+    interval_endpoint_schema
+  predecessor_spine: |-
+    P403 cross-family positive-control theorem index, P376 cross-family endpoint positive-control ledger, P383 public/private positive-control join audit, P319 cross-family publication spine, P330 publication boundary replay, P360 source-union Lean surface, P364 endpoint positive-constructor deletion rollup, P371/P372 source-boundary Lean surfaces
+  graph_duplicate_check: |-
+    Manager graph check 2026-05-24T05:19:09Z against the 2026-05-24T05:15:47Z portfolio graph: P411 is not present because the graph predates promotion, but its predecessor cluster is heavily duplicate-sensitive. P403 is closed after the 101-row theorem/citation bridge; P376 already owns the positive-control ledger; P383 already owns the public/private join audit; and active P409 is limited to a P383 reviewer-risk Lean surface. P411 remains active only for a P403-owned mutation fail-closed matrix over theorem labels, source-problem ids, citation keys, and attachment statuses. Rebuilding any predecessor table or P409 surface is duplicate packaging.
+  graph_new_artifact_delta: |-
+    New artifact is a theorem-label and citation-key mutation fail-closed matrix over P403, not another P376 ledger, P383 join audit, or publication spine table.
+  source_paths_or_urls:
+    - problem_403_cross_family_positive_control_theorem_index/workstreams/P403-W01-positive-control-theorem-index/p403_positive_control_theorem_index_report.json
+    - problem_403_cross_family_positive_control_theorem_index/workstreams/P403-W01-positive-control-theorem-index/p403_positive_control_theorem_index.csv
+    - problem_403_cross_family_positive_control_theorem_index/workstreams/P403-W01-positive-control-theorem-index/P403PositiveControlTheoremIndex.lean
+    - problem_376_cross_family_endpoint_positive_control_ledger/workstreams/P376-W01-cross-family-positive-control-ledger/p376_cross_family_positive_control_ledger_report.json
+    - problem_383_cross_family_public_private_positive_control_join_audit/workstreams/P383-W01-public-private-positive-control-join-audit/p383_public_private_positive_control_join_audit_report.json
+  publication_triage:
+    schema_version: publication_triage_v1
+    source: worker_w01_completion_20260524T052745Z
+    abstract: |-
+      P411 completed its bounded cross-family positive-control theorem mutation
+      artifact. The CPU-local checker validates the fixed P403 theorem/citation
+      bridge first, preserving row_count=101, rows_with_direct_or_source_labels=76,
+      rows_missing_explicit_labels=25, finite_positive_control_endpoint_or_factor_counts=14,
+      unsupported_endpoint_or_factor_promotions=0, inferred_cross_family_identities=0,
+      row_drops=[], silent_row_additions=[], and the original P403 family totals.
+      It then emits 404 deterministic theorem-label deletion, source-problem swap,
+      duplicate citation-key injection, and attachment-status flip mutations. All
+      404 fail closed, with no endpoint/factor promotion evidence and no inferred
+      cross-family identities. No RSA break or factor recovery is claimed.
+    what_happened: "Worker W01 produced the deterministic standard-library checker, compact JSON report, 404-row CSV mutation matrix, RESULT.md, manifest update, and supported claim P411-C01."
+    why_it_matters: |-
+      Appendix potential: the result shows that corrupted theorem labels,
+      source-problem ids, citation keys, and attachment statuses in a completed
+      cross-family positive-control bridge cannot manufacture identities or
+      endpoint/factor promotion evidence.
+    stopped_because: "The finite W01 success metric was met with no P403 count drift, no mutation acceptance, no unsupported endpoint/factor promotion, no inferred identity, no row drop, and no silent addition; further solver work visible from the graph would only repackage P376, P383, P403, P409, or the completed P411 matrix unless a new artifact delta is named."
+    stop_category: goal_achieved
+    stop_label: "P403 theorem mutation matrix complete"
+    recommendation: appendix_or_footnote
+    recommendation_label: "Use W01 as appendix/footnote fail-closed evidence"
+    meta_review_score_100: 66
+    novelty_usefulness_score_100: 80
+    progress_score_100: 100
+    confidence_score_100: 84
+    evidence_kind: empirical_evaluation
+    evidence_label: "CPU-local 404-case theorem/citation mutation fail-closed matrix"
+    started_at: "2026-05-24T05:18:05Z"
+    stopped_at: "2026-05-24T05:27:45Z"
+    active_work_order: ""
+    graph_checked_at: "2026-05-24T05:19:09Z"
+    latest_artifact: problem_411_cross_family_positive_control_theorem_mutation_suite/workstreams/P411-W01-p403-theorem-mutation-suite/p411_p403_theorem_mutation_report.json
+    latest_claim: P411-C01
+    evidence_paths:
+      - problem_411_cross_family_positive_control_theorem_mutation_suite/manager_reviews/20260524T051909Z_initial_manager_review.md
+      - problem_411_cross_family_positive_control_theorem_mutation_suite/work_orders/P411-W01-p403-theorem-mutation-suite.yaml
+      - problem_411_cross_family_positive_control_theorem_mutation_suite/workstreams/P411-W01-p403-theorem-mutation-suite/p411_p403_theorem_mutation_suite.py
+      - problem_411_cross_family_positive_control_theorem_mutation_suite/workstreams/P411-W01-p403-theorem-mutation-suite/p411_p403_theorem_mutation_report.json
+      - problem_411_cross_family_positive_control_theorem_mutation_suite/workstreams/P411-W01-p403-theorem-mutation-suite/p411_p403_theorem_mutation_matrix.csv
+      - problem_411_cross_family_positive_control_theorem_mutation_suite/workstreams/P411-W01-p403-theorem-mutation-suite/RESULT.md
+      - problem_411_cross_family_positive_control_theorem_mutation_suite/artifacts/manifest.json
+
+status:
+  lifecycle: complete
+  manager_review_required: true
+  active_work_order: ""
+  last_manager_reviewed_at: "2026-05-24T05:19:09Z"
+  completed_at: "2026-05-24T05:27:45Z"
+  completion_reason: "success metric met; worker recommends closure as appendix/footnote evidence"

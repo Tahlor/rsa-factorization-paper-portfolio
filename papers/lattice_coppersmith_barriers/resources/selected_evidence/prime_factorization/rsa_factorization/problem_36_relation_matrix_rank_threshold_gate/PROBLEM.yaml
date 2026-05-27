@@ -1,0 +1,52 @@
+problem:
+  id: problem_36
+  title: "Relation Matrix Rank Threshold Gate"
+  slug: relation_matrix_rank_threshold_gate
+  created_at: 2026-05-22T05:53:30Z
+  source_candidate: "candidate_relation_matrix_rank_threshold_gate_20260522T053806Z"
+  contribution_route: "unpublished_formalization"
+  source_type: "self_originated"
+  summary: |-
+    Add a finite rank-threshold gate between square-congruence relation counts and proof-carrying factor certificates.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "empirical_demo"
+  success_metric: |-
+    A reproducible report gives first-dependency ranks for at least two existing relation sources and either emits checked certificate rows or documents why relation counts do not reach a dependency threshold.
+  baseline: |-
+    P018 finite relation-yield gate, P014 corrected CFRAC relation certificates, and P023 finite dependency certificate kernel.
+  selection_score: "8"
+  selection_rationale: |-
+    It makes existing relation-yield artifacts solver-ready without inventing new generators or running larger sweeps.
+  first_artifact: |-
+    Build a CPU replay that converts P014/P018 smooth relation rows into exponent-parity matrices, records the first dependency index, and emits the matching certificate row when a dependency exists.
+  claim_boundary: |-
+    Claims are limited to finite dependency rank thresholds for supplied smooth square-congruence relations. It does not claim a new relation generator or improved smoothness probability.
+  stop_condition: |-
+    Stop if existing artifacts lack enough exponent vectors to compute rank without rerunning relation generation, or if the dependency handoff is already fully covered by P023.
+  paper_potential: |-
+    A finite relation-matrix appendix that reports when square-congruence relation rows actually cross the dependency threshold required for checked factor certificates.
+  next_thread_to_tug: |-
+    Start with one P014 corrected relation fixture and one P018 public-gate fixture, then normalize their factor-base exponent parity vectors.
+  right_problem_rationale: |-
+    Fits the frontier as an exact relation-to-certificate barrier around square-congruence mechanisms.
+  deprecation_check: |-
+    Deprecate if P023 already proves the needed dependency endpoint and P014/P018 already expose rank thresholds in machine-readable form.
+  source_motivation: |-
+    P014 and P018 record relation yields and certificates, while P023 packages dependency certificates. A rank-threshold gate can prevent future candidates from treating relation counts as sufficient evidence of factoring progress.
+  data_and_compute_plan: |-
+    CPU-local GF(2) matrix rank replay over existing toy relation rows plus optional Lean statement for dependency-to-certificate handoff. No new CFRAC sweeps beyond tiny fixtures.
+  source_paths_or_urls:
+    - problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W04-cfrac-y-construction-correction/cfrac_y_correction_result.json
+    - problem_18_public_relation_yield_null_model/workstreams/P018-W02-finite-gate-spec-and-verifier/FINITE_GATE_SPEC.json
+    - problem_23_multi_relation_dependency_certificate_kernel/STATUS.md
+    - problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W01-factor-certificate-kernel/factor_certificate_kernel.lean
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: 2026-05-22T06:13:29Z
+  closed_by: "problem_36_manager"
+  close_reason: "success metric met; bounded rank-threshold replay and appendix packaging complete"
+  close_decision_basis: |-
+    P036-W01 reconstructs GF(2) parity matrices for one P014 CFRAC row and two named P018 public-candidate rows, records first dependency thresholds where present, and separates threshold crossings from nontrivial gcd certificates. P014 `32-0` crosses at relation index 8 and yields a checked certificate for 2386591561 = 47609 * 50129; P018 `32:0:uniform_residue_blake2b` crosses at relation index 32 but has gcd-trivial branches; P018 `56:0:fermat_midpoint_offsets` scans 11 relations with rank 11 and no threshold. P036-W02 packages those rows into a stable appendix table and coverage decision, using P018 aggregate rows and P023 only as boundaries. The bounded P036 success metric is met without a new relation generator, larger sweep, Lean task, practical RSA-break claim, P018 aggregate rank-threshold claim, GPU/remote compute, paid API, external factor database, or GNFS tuning. A future all-recorded-P018 replay is justified only for a later aggregate P018 claim and should be a separate researcher-selected CPU-local work order over already recorded rows.

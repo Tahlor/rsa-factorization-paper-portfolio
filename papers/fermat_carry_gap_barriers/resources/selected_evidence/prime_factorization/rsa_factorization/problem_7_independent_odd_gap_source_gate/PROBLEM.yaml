@@ -1,0 +1,47 @@
+problem:
+  id: problem_7
+  title: "RSA Odd-Gap Source Gate Barrier"
+  slug: independent_odd_gap_source_gate
+  created_at: 2026-05-21T17:40:59Z
+  source_candidate: "candidate_independent_odd_gap_source_gate_20260521T173740Z"
+  contribution_route: "barrier_result"
+  source_type: "self_originated"
+  summary: |-
+    Formalize and test the source-gate barrier for deriving odd components of the RSA prime gap from public N plus overlapping low-bit leakage.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "lean_proof"
+  success_metric: |-
+    Lean statement plus reproducible result JSON showing at least two compatible odd residues for every sampled public-N/low-bit instance in the named leakage model, or a concrete counterexample that identifies the missing independent source.
+  baseline: |-
+    P001-W06/P001-W07 show public N plus overlapping low-bit leakage does not determine odd gap components; the baseline is the existing ambiguity checker and no-leak rewrite barrier.
+  selection_score: "9"
+  selection_rationale: |-
+    Novelty/importance/tractability: turns a live blocker into a finite theorem target, prevents false positive factorization claims, and starts from exact CPU enumeration plus Lean-checkable proof obligations.
+  first_artifact: |-
+    Build a reproducible benchmark enumerating compatible semiprime pairs for public N, p mod 2^k, and candidate odd moduli m, then draft a Lean lemma stating non-uniqueness of (q-p) mod m under the recorded leakage model.
+  claim_boundary: |-
+    A promotion may claim only a source-gate/barrier theorem for named leakage models, not a factorization method or any practical RSA break.
+  stop_condition: |-
+    Stop if the ambiguity theorem is already fully covered by P001-W06/P001-W07 or if every tested model requires explicit factor-equivalent leakage.
+  paper_potential: |-
+    Short barrier note on modular source independence for RSA semiprime gap leakage, with machine-checkable ambiguity certificates.
+  next_thread_to_tug: |-
+    If ambiguity collapses only under a new independent odd-modulus source, hand that exact source to the Coppersmith slot; otherwise promote the barrier as a replacement-ready negative track.
+  right_problem_rationale: |-
+    It fits the fourth slot because it is a precise RSA-factorization barrier with a solver-ready first artifact and it directly addresses a blocker in the current Coppersmith frontier.
+  deprecation_check: |-
+    This is not generic math intake or routine tuning; it directly supports a factorization barrier by proving when proposed side information cannot feed an RSA small-root or Fermat shortcut.
+  source_motivation: |-
+    The active Coppersmith track records that odd gap components are useful only if sourced independently; P001-W06 and P001-W07 show public N plus p mod 2^16 leaves multiple compatible odd residues.
+  data_and_compute_plan: |-
+    CPU-only Python enumerator over 32-80 bit balanced semiprimes plus a Lean skeleton for the finite modular ambiguity lemma; keep generated tables in shared scratch and durable summaries only in the promoted problem artifacts.
+  source_paths_or_urls:
+    - rsa_factorization/problem_1_coppersmith_shift_synthesis/STATUS.md
+    - rsa_factorization/problem_1_coppersmith_shift_synthesis/workstreams/P001-W06-odd-source-ambiguity-proof-note/odd_source_ambiguity_proof_note.md
+    - rsa_factorization/problem_1_coppersmith_shift_synthesis/workstreams/P001-W07-no-leak-rewrite-barrier-note/no_leak_rewrite_barrier_note.md
+    - rsa_factorization/RESEARCH_FRONTIER_2026-05-21.md
+
+status:
+  lifecycle: closed
+  manager_review_required: false

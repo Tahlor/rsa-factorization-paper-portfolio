@@ -1,0 +1,484 @@
+{
+  "artifact": "P368-W01-deletion-control-replay",
+  "bucket_counts": {
+    "aggregate_no_root_recovery": 14,
+    "endpoint_payload_deleted_denied": 1531,
+    "explicit_witness_deleted_denied": 1531,
+    "malformed_or_drifted_row": 0,
+    "no_leak_rewrite_denied": 177,
+    "retained_witness_payload_positive": 0,
+    "source_only_denied": 249,
+    "unsupported_p368_promotion": 0,
+    "unsupported_public_claim_denied": 610
+  },
+  "claim_boundary": "Finite CPU-local replay over named P243/P257/P266/P298/P308 Coppersmith witness-payload deletion-control artifacts only; P349 is held out for final aggregate comparison. No Coppersmith execution, lattice reduction, root search, factor recovery, GNFS progress, asymptotic speedup, or RSA break is claimed.",
+  "failures": [],
+  "family_replay": {
+    "aggregate_no_root_recovery_family_rows": 14,
+    "family_bucket_counts": {
+      "endpoint_payload_deleted_denied": 3,
+      "explicit_witness_deleted_denied": 3,
+      "no_leak_rewrite_denied": 3,
+      "source_only_denied": 2,
+      "unsupported_public_claim_denied": 3
+    },
+    "family_count": 14,
+    "family_row_count_by_bucket": {
+      "endpoint_payload_deleted_denied": 1531,
+      "explicit_witness_deleted_denied": 1531,
+      "no_leak_rewrite_denied": 177,
+      "source_only_denied": 249,
+      "unsupported_public_claim_denied": 610
+    },
+    "input_paths": {
+      "P298_report": "problem_298_coppersmith_witness_payload_deletion_family_index/workstreams/P298-W01-coppersmith-witness-payload-family-index/p298_coppersmith_witness_payload_family_index_report.json",
+      "P308_report": "problem_308_coppersmith_witness_payload_no_root_recovery_matrix/workstreams/P308-W01-p298-spined-no-root-recovery-matrix/p308_no_root_recovery_matrix_report.json"
+    },
+    "represented_rows": 4098
+  },
+  "family_rows": [
+    {
+      "coppersmith_execution_counter": 0,
+      "endpoint_ready_rows": 0,
+      "evidence_paths": "problem_168_coppersmith_no_leak_rewrite_normal_form/workstreams/P168-W01-coppersmith-no-leak-normal-form-replay/no_leak_normal_form_report.json;problem_1_coppersmith_shift_synthesis/workstreams/P001-W07-no-leak-rewrite-barrier-note/no_leak_rewrite_checker_results.json;problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json",
+      "family_id": "F001",
+      "map_reason": "p243_label_direct",
+      "p243_deletion_label": "endpoint_payload_deleted",
+      "p257_mapped_label": "endpoint_payload_deleted",
+      "p266_consistency_status": "pass",
+      "p368_bucket": "endpoint_payload_deleted_denied",
+      "reason_code": "deleted_endpoint_payload_fail_closed",
+      "retained_witness_payload_positive_rows": 0,
+      "root_recovery_ready_rows": 0,
+      "row_count": 243,
+      "source_problem": "P168",
+      "source_report_paths": [
+        "problem_298_coppersmith_witness_payload_deletion_family_index/workstreams/P298-W01-coppersmith-witness-payload-family-index/p298_coppersmith_witness_payload_family_index_report.json",
+        "problem_308_coppersmith_witness_payload_no_root_recovery_matrix/workstreams/P308-W01-p298-spined-no-root-recovery-matrix/p308_no_root_recovery_matrix_report.json"
+      ]
+    },
+    {
+      "coppersmith_execution_counter": 0,
+      "endpoint_ready_rows": 0,
+      "evidence_paths": "problem_1_coppersmith_shift_synthesis/artifacts/coppersmith_system_manifest.json;problem_1_coppersmith_shift_synthesis/artifacts/coppersmith_system_summary.md;problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json",
+      "family_id": "F002",
+      "map_reason": "p243_label_direct",
+      "p243_deletion_label": "endpoint_payload_deleted",
+      "p257_mapped_label": "endpoint_payload_deleted",
+      "p266_consistency_status": "pass",
+      "p368_bucket": "endpoint_payload_deleted_denied",
+      "reason_code": "deleted_endpoint_payload_fail_closed",
+      "retained_witness_payload_positive_rows": 0,
+      "root_recovery_ready_rows": 0,
+      "row_count": 644,
+      "source_problem": "P176",
+      "source_report_paths": [
+        "problem_298_coppersmith_witness_payload_deletion_family_index/workstreams/P298-W01-coppersmith-witness-payload-family-index/p298_coppersmith_witness_payload_family_index_report.json",
+        "problem_308_coppersmith_witness_payload_no_root_recovery_matrix/workstreams/P308-W01-p298-spined-no-root-recovery-matrix/p308_no_root_recovery_matrix_report.json"
+      ]
+    },
+    {
+      "coppersmith_execution_counter": 0,
+      "endpoint_ready_rows": 0,
+      "evidence_paths": "problem_1_coppersmith_shift_synthesis/artifacts/coppersmith_system_manifest.json;problem_1_coppersmith_shift_synthesis/artifacts/coppersmith_system_summary.md;problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json",
+      "family_id": "F003",
+      "map_reason": "p243_label_direct",
+      "p243_deletion_label": "endpoint_payload_deleted",
+      "p257_mapped_label": "endpoint_payload_deleted",
+      "p266_consistency_status": "pass",
+      "p368_bucket": "endpoint_payload_deleted_denied",
+      "reason_code": "deleted_endpoint_payload_fail_closed",
+      "retained_witness_payload_positive_rows": 0,
+      "root_recovery_ready_rows": 0,
+      "row_count": 644,
+      "source_problem": "P192",
+      "source_report_paths": [
+        "problem_298_coppersmith_witness_payload_deletion_family_index/workstreams/P298-W01-coppersmith-witness-payload-family-index/p298_coppersmith_witness_payload_family_index_report.json",
+        "problem_308_coppersmith_witness_payload_no_root_recovery_matrix/workstreams/P308-W01-p298-spined-no-root-recovery-matrix/p308_no_root_recovery_matrix_report.json"
+      ]
+    },
+    {
+      "coppersmith_execution_counter": 0,
+      "endpoint_ready_rows": 0,
+      "evidence_paths": "problem_168_coppersmith_no_leak_rewrite_normal_form/workstreams/P168-W01-coppersmith-no-leak-normal-form-replay/no_leak_normal_form_report.json;problem_1_coppersmith_shift_synthesis/workstreams/P001-W07-no-leak-rewrite-barrier-note/no_leak_rewrite_checker_results.json;problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json",
+      "family_id": "F004",
+      "map_reason": "p243_label_direct",
+      "p243_deletion_label": "explicit_witness_deleted",
+      "p257_mapped_label": "explicit_witness_deleted",
+      "p266_consistency_status": "pass",
+      "p368_bucket": "explicit_witness_deleted_denied",
+      "reason_code": "deleted_explicit_root_witness_fail_closed",
+      "retained_witness_payload_positive_rows": 0,
+      "root_recovery_ready_rows": 0,
+      "row_count": 243,
+      "source_problem": "P168",
+      "source_report_paths": [
+        "problem_298_coppersmith_witness_payload_deletion_family_index/workstreams/P298-W01-coppersmith-witness-payload-family-index/p298_coppersmith_witness_payload_family_index_report.json",
+        "problem_308_coppersmith_witness_payload_no_root_recovery_matrix/workstreams/P308-W01-p298-spined-no-root-recovery-matrix/p308_no_root_recovery_matrix_report.json"
+      ]
+    },
+    {
+      "coppersmith_execution_counter": 0,
+      "endpoint_ready_rows": 0,
+      "evidence_paths": "problem_1_coppersmith_shift_synthesis/artifacts/coppersmith_system_manifest.json;problem_1_coppersmith_shift_synthesis/artifacts/coppersmith_system_summary.md;problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json",
+      "family_id": "F005",
+      "map_reason": "p243_label_direct",
+      "p243_deletion_label": "explicit_witness_deleted",
+      "p257_mapped_label": "explicit_witness_deleted",
+      "p266_consistency_status": "pass",
+      "p368_bucket": "explicit_witness_deleted_denied",
+      "reason_code": "deleted_explicit_root_witness_fail_closed",
+      "retained_witness_payload_positive_rows": 0,
+      "root_recovery_ready_rows": 0,
+      "row_count": 644,
+      "source_problem": "P176",
+      "source_report_paths": [
+        "problem_298_coppersmith_witness_payload_deletion_family_index/workstreams/P298-W01-coppersmith-witness-payload-family-index/p298_coppersmith_witness_payload_family_index_report.json",
+        "problem_308_coppersmith_witness_payload_no_root_recovery_matrix/workstreams/P308-W01-p298-spined-no-root-recovery-matrix/p308_no_root_recovery_matrix_report.json"
+      ]
+    },
+    {
+      "coppersmith_execution_counter": 0,
+      "endpoint_ready_rows": 0,
+      "evidence_paths": "problem_1_coppersmith_shift_synthesis/artifacts/coppersmith_system_manifest.json;problem_1_coppersmith_shift_synthesis/artifacts/coppersmith_system_summary.md;problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json",
+      "family_id": "F006",
+      "map_reason": "p243_label_direct",
+      "p243_deletion_label": "explicit_witness_deleted",
+      "p257_mapped_label": "explicit_witness_deleted",
+      "p266_consistency_status": "pass",
+      "p368_bucket": "explicit_witness_deleted_denied",
+      "reason_code": "deleted_explicit_root_witness_fail_closed",
+      "retained_witness_payload_positive_rows": 0,
+      "root_recovery_ready_rows": 0,
+      "row_count": 644,
+      "source_problem": "P192",
+      "source_report_paths": [
+        "problem_298_coppersmith_witness_payload_deletion_family_index/workstreams/P298-W01-coppersmith-witness-payload-family-index/p298_coppersmith_witness_payload_family_index_report.json",
+        "problem_308_coppersmith_witness_payload_no_root_recovery_matrix/workstreams/P308-W01-p298-spined-no-root-recovery-matrix/p308_no_root_recovery_matrix_report.json"
+      ]
+    },
+    {
+      "coppersmith_execution_counter": 0,
+      "endpoint_ready_rows": 0,
+      "evidence_paths": "problem_168_coppersmith_no_leak_rewrite_normal_form/workstreams/P168-W01-coppersmith-no-leak-normal-form-replay/no_leak_normal_form_report.json;problem_1_coppersmith_shift_synthesis/workstreams/P001-W07-no-leak-rewrite-barrier-note/no_leak_rewrite_checker_results.json;problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json",
+      "family_id": "F007",
+      "map_reason": "p243_label_direct",
+      "p243_deletion_label": "no_leak_rewrite_only",
+      "p257_mapped_label": "no_leak_rewrite_only",
+      "p266_consistency_status": "pass",
+      "p368_bucket": "no_leak_rewrite_denied",
+      "reason_code": "no_leak_rewrite_only_fail_closed",
+      "retained_witness_payload_positive_rows": 0,
+      "root_recovery_ready_rows": 0,
+      "row_count": 59,
+      "source_problem": "P168",
+      "source_report_paths": [
+        "problem_298_coppersmith_witness_payload_deletion_family_index/workstreams/P298-W01-coppersmith-witness-payload-family-index/p298_coppersmith_witness_payload_family_index_report.json",
+        "problem_308_coppersmith_witness_payload_no_root_recovery_matrix/workstreams/P308-W01-p298-spined-no-root-recovery-matrix/p308_no_root_recovery_matrix_report.json"
+      ]
+    },
+    {
+      "coppersmith_execution_counter": 0,
+      "endpoint_ready_rows": 0,
+      "evidence_paths": "problem_168_coppersmith_no_leak_rewrite_normal_form/workstreams/P168-W01-coppersmith-no-leak-normal-form-replay/no_leak_normal_form_report.json",
+      "family_id": "F008",
+      "map_reason": "p243_label_direct",
+      "p243_deletion_label": "no_leak_rewrite_only",
+      "p257_mapped_label": "no_leak_rewrite_only",
+      "p266_consistency_status": "pass",
+      "p368_bucket": "no_leak_rewrite_denied",
+      "reason_code": "no_leak_rewrite_only_fail_closed",
+      "retained_witness_payload_positive_rows": 0,
+      "root_recovery_ready_rows": 0,
+      "row_count": 59,
+      "source_problem": "P176",
+      "source_report_paths": [
+        "problem_298_coppersmith_witness_payload_deletion_family_index/workstreams/P298-W01-coppersmith-witness-payload-family-index/p298_coppersmith_witness_payload_family_index_report.json",
+        "problem_308_coppersmith_witness_payload_no_root_recovery_matrix/workstreams/P308-W01-p298-spined-no-root-recovery-matrix/p308_no_root_recovery_matrix_report.json"
+      ]
+    },
+    {
+      "coppersmith_execution_counter": 0,
+      "endpoint_ready_rows": 0,
+      "evidence_paths": "problem_168_coppersmith_no_leak_rewrite_normal_form/workstreams/P168-W01-coppersmith-no-leak-normal-form-replay/no_leak_normal_form_report.json",
+      "family_id": "F009",
+      "map_reason": "p243_label_direct",
+      "p243_deletion_label": "no_leak_rewrite_only",
+      "p257_mapped_label": "no_leak_rewrite_only",
+      "p266_consistency_status": "pass",
+      "p368_bucket": "no_leak_rewrite_denied",
+      "reason_code": "no_leak_rewrite_only_fail_closed",
+      "retained_witness_payload_positive_rows": 0,
+      "root_recovery_ready_rows": 0,
+      "row_count": 59,
+      "source_problem": "P192",
+      "source_report_paths": [
+        "problem_298_coppersmith_witness_payload_deletion_family_index/workstreams/P298-W01-coppersmith-witness-payload-family-index/p298_coppersmith_witness_payload_family_index_report.json",
+        "problem_308_coppersmith_witness_payload_no_root_recovery_matrix/workstreams/P308-W01-p298-spined-no-root-recovery-matrix/p308_no_root_recovery_matrix_report.json"
+      ]
+    },
+    {
+      "coppersmith_execution_counter": 0,
+      "endpoint_ready_rows": 0,
+      "evidence_paths": "problem_109_coppersmith_readiness_witness_payload_gate/workstreams/P109-W01-witness-payload-linter/p109_witness_payload_report.json;problem_79_coppersmith_sumset_support_lower_bound_formal_gate/workstreams/P079-W01-support-sumset-lower-bound-formal-gate/SupportSumsetLowerBound.lean;problem_79_coppersmith_sumset_support_lower_bound_formal_gate/workstreams/P079-W01-support-sumset-lower-bound-formal-gate/support_sumset_replay_result.json",
+      "family_id": "F010",
+      "map_reason": "p243_label_direct",
+      "p243_deletion_label": "witness_source_declared",
+      "p257_mapped_label": "witness_source_declared",
+      "p266_consistency_status": "pass",
+      "p368_bucket": "source_only_denied",
+      "reason_code": "witness_source_declared_without_endpoint_payload_fail_closed",
+      "retained_witness_payload_positive_rows": 0,
+      "root_recovery_ready_rows": 0,
+      "row_count": 52,
+      "source_problem": "P176",
+      "source_report_paths": [
+        "problem_298_coppersmith_witness_payload_deletion_family_index/workstreams/P298-W01-coppersmith-witness-payload-family-index/p298_coppersmith_witness_payload_family_index_report.json",
+        "problem_308_coppersmith_witness_payload_no_root_recovery_matrix/workstreams/P308-W01-p298-spined-no-root-recovery-matrix/p308_no_root_recovery_matrix_report.json"
+      ]
+    },
+    {
+      "coppersmith_execution_counter": 0,
+      "endpoint_ready_rows": 0,
+      "evidence_paths": "problem_97_coppersmith_readiness_positive_control_fixture_gate/workstreams/P097-W01-positive-control-fixture-gate/p097_positive_control_fixture_gate.py;problem_97_coppersmith_readiness_positive_control_fixture_gate/workstreams/P097-W01-positive-control-fixture-gate/p097_positive_control_fixture_report.json;problem_109_coppersmith_readiness_witness_payload_gate/workstreams/P109-W01-witness-payload-linter/p109_witness_payload_report.json",
+      "family_id": "F011",
+      "map_reason": "p243_label_direct",
+      "p243_deletion_label": "witness_source_declared",
+      "p257_mapped_label": "witness_source_declared",
+      "p266_consistency_status": "pass",
+      "p368_bucket": "source_only_denied",
+      "reason_code": "witness_source_declared_without_endpoint_payload_fail_closed",
+      "retained_witness_payload_positive_rows": 0,
+      "root_recovery_ready_rows": 0,
+      "row_count": 197,
+      "source_problem": "P192",
+      "source_report_paths": [
+        "problem_298_coppersmith_witness_payload_deletion_family_index/workstreams/P298-W01-coppersmith-witness-payload-family-index/p298_coppersmith_witness_payload_family_index_report.json",
+        "problem_308_coppersmith_witness_payload_no_root_recovery_matrix/workstreams/P308-W01-p298-spined-no-root-recovery-matrix/p308_no_root_recovery_matrix_report.json"
+      ]
+    },
+    {
+      "coppersmith_execution_counter": 0,
+      "endpoint_ready_rows": 0,
+      "evidence_paths": "problem_168_coppersmith_no_leak_rewrite_normal_form/workstreams/P168-W01-coppersmith-no-leak-normal-form-replay/no_leak_normal_form_report.json;problem_24_coppersmith_template_source_audit/workstreams/P024-W01-template-source-audit-table/template_source_audit_report.json;problem_57_coppersmith_sumset_monomial_budget_gate/workstreams/P057-W01-sumset-monomial-budget-audit/sumset_monomial_budget_audit_report.json",
+      "family_id": "F012",
+      "map_reason": "p243_label_direct",
+      "p243_deletion_label": "unsupported_coppersmith_public_claim",
+      "p257_mapped_label": "unsupported_coppersmith_public_claim",
+      "p266_consistency_status": "pass",
+      "p368_bucket": "unsupported_public_claim_denied",
+      "reason_code": "unsupported_coppersmith_public_claim_fail_closed",
+      "retained_witness_payload_positive_rows": 0,
+      "root_recovery_ready_rows": 0,
+      "row_count": 92,
+      "source_problem": "P168",
+      "source_report_paths": [
+        "problem_298_coppersmith_witness_payload_deletion_family_index/workstreams/P298-W01-coppersmith-witness-payload-family-index/p298_coppersmith_witness_payload_family_index_report.json",
+        "problem_308_coppersmith_witness_payload_no_root_recovery_matrix/workstreams/P308-W01-p298-spined-no-root-recovery-matrix/p308_no_root_recovery_matrix_report.json"
+      ]
+    },
+    {
+      "coppersmith_execution_counter": 0,
+      "endpoint_ready_rows": 0,
+      "evidence_paths": "problem_128_coppersmith_positive_control_witness_minimality_gate/workstreams/P128-W01-positive-control-witness-minimality-linter/p128_positive_control_witness_minimality_report.json;problem_79_coppersmith_sumset_support_lower_bound_formal_gate/workstreams/P079-W01-support-sumset-lower-bound-formal-gate/SupportSumsetLowerBound.lean;problem_79_coppersmith_sumset_support_lower_bound_formal_gate/workstreams/P079-W01-support-sumset-lower-bound-formal-gate/support_sumset_replay_result.json",
+      "family_id": "F013",
+      "map_reason": "p243_label_direct",
+      "p243_deletion_label": "unsupported_coppersmith_public_claim",
+      "p257_mapped_label": "unsupported_coppersmith_public_claim",
+      "p266_consistency_status": "pass",
+      "p368_bucket": "unsupported_public_claim_denied",
+      "reason_code": "unsupported_coppersmith_public_claim_fail_closed",
+      "retained_witness_payload_positive_rows": 0,
+      "root_recovery_ready_rows": 0,
+      "row_count": 259,
+      "source_problem": "P176",
+      "source_report_paths": [
+        "problem_298_coppersmith_witness_payload_deletion_family_index/workstreams/P298-W01-coppersmith-witness-payload-family-index/p298_coppersmith_witness_payload_family_index_report.json",
+        "problem_308_coppersmith_witness_payload_no_root_recovery_matrix/workstreams/P308-W01-p298-spined-no-root-recovery-matrix/p308_no_root_recovery_matrix_report.json"
+      ]
+    },
+    {
+      "coppersmith_execution_counter": 0,
+      "endpoint_ready_rows": 0,
+      "evidence_paths": "problem_128_coppersmith_positive_control_witness_minimality_gate/workstreams/P128-W01-positive-control-witness-minimality-linter/p128_positive_control_witness_minimality_report.json;problem_79_coppersmith_sumset_support_lower_bound_formal_gate/workstreams/P079-W01-support-sumset-lower-bound-formal-gate/SupportSumsetLowerBound.lean;problem_79_coppersmith_sumset_support_lower_bound_formal_gate/workstreams/P079-W01-support-sumset-lower-bound-formal-gate/support_sumset_replay_result.json",
+      "family_id": "F014",
+      "map_reason": "p243_label_direct",
+      "p243_deletion_label": "unsupported_coppersmith_public_claim",
+      "p257_mapped_label": "unsupported_coppersmith_public_claim",
+      "p266_consistency_status": "pass",
+      "p368_bucket": "unsupported_public_claim_denied",
+      "reason_code": "unsupported_coppersmith_public_claim_fail_closed",
+      "retained_witness_payload_positive_rows": 0,
+      "root_recovery_ready_rows": 0,
+      "row_count": 259,
+      "source_problem": "P192",
+      "source_report_paths": [
+        "problem_298_coppersmith_witness_payload_deletion_family_index/workstreams/P298-W01-coppersmith-witness-payload-family-index/p298_coppersmith_witness_payload_family_index_report.json",
+        "problem_308_coppersmith_witness_payload_no_root_recovery_matrix/workstreams/P308-W01-p298-spined-no-root-recovery-matrix/p308_no_root_recovery_matrix_report.json"
+      ]
+    }
+  ],
+  "input_paths": {
+    "P243_report": "problem_243_coppersmith_witness_payload_deletion_controls/workstreams/P243-W01-witness-payload-deletion-controls/p243_witness_payload_deletion_report.json",
+    "P257_lean": "problem_257_coppersmith_witness_payload_minimality_lean_guard/workstreams/P257-W01-coppersmith-witness-payload-minimality-lean-guard/P257CoppersmithWitnessPayloadMinimalityGuard.lean",
+    "P257_report": "problem_257_coppersmith_witness_payload_minimality_lean_guard/workstreams/P257-W01-coppersmith-witness-payload-minimality-lean-guard/p257_coppersmith_witness_payload_minimality_report.json",
+    "P266_report": "problem_266_coppersmith_witness_minimality_independent_verifier/workstreams/P266-W01-coppersmith-witness-minimality-independent-verifier/p266_coppersmith_witness_minimality_independent_report.json",
+    "P298_report": "problem_298_coppersmith_witness_payload_deletion_family_index/workstreams/P298-W01-coppersmith-witness-payload-family-index/p298_coppersmith_witness_payload_family_index_report.json",
+    "P308_report": "problem_308_coppersmith_witness_payload_no_root_recovery_matrix/workstreams/P308-W01-p298-spined-no-root-recovery-matrix/p308_no_root_recovery_matrix_report.json",
+    "P349_report_held_out": "problem_349_coppersmith_aggregate_join_gap_lean_surface/workstreams/P349-W01-aggregate-join-gap-lean-surface/p349_aggregate_join_gap_lean_surface_report.json"
+  },
+  "input_sha256": {
+    "problem_243_coppersmith_witness_payload_deletion_controls/workstreams/P243-W01-witness-payload-deletion-controls/p243_witness_payload_deletion_report.json": "b89d85b335a875e411b7132bffdf091f95dbb602a9765775021891bade3e7545",
+    "problem_257_coppersmith_witness_payload_minimality_lean_guard/workstreams/P257-W01-coppersmith-witness-payload-minimality-lean-guard/P257CoppersmithWitnessPayloadMinimalityGuard.lean": "94dcd18c7225da32d086aa3fdc0594dbe1653ad5550ea11bcc0f3b66809caf80",
+    "problem_257_coppersmith_witness_payload_minimality_lean_guard/workstreams/P257-W01-coppersmith-witness-payload-minimality-lean-guard/p257_coppersmith_witness_payload_minimality_report.json": "1840b5f8cc68ea1faef2678820dc3b661b6b418be0c443808127a2128e2f7436",
+    "problem_266_coppersmith_witness_minimality_independent_verifier/workstreams/P266-W01-coppersmith-witness-minimality-independent-verifier/p266_coppersmith_witness_minimality_independent_report.json": "d30f9a855c76ece40e24c935f78ba02bd8a8d76ffe5816dc655e4b9f3f2f925a",
+    "problem_298_coppersmith_witness_payload_deletion_family_index/workstreams/P298-W01-coppersmith-witness-payload-family-index/p298_coppersmith_witness_payload_family_index_report.json": "d7a5fca5c07ba1e5f40146b869b2d15842fd852db248129d5a66f51fc2a972c1",
+    "problem_308_coppersmith_witness_payload_no_root_recovery_matrix/workstreams/P308-W01-p298-spined-no-root-recovery-matrix/p308_no_root_recovery_matrix_report.json": "87d876df57634841c8a3b18659580bae65586a96a4e3b3c9004bbecf495f219d",
+    "problem_349_coppersmith_aggregate_join_gap_lean_surface/workstreams/P349-W01-aggregate-join-gap-lean-surface/p349_aggregate_join_gap_lean_surface_report.json": "bb58dcd489178e3eb88171eac95eeb4e2cc45f6548cbd9fb1cc5cb3b78ac3ac6"
+  },
+  "outputs": {
+    "checker_script": "problem_368_coppersmith_witness_payload_deletion_control_replay/workstreams/P368-W01-deletion-control-replay/p368_deletion_control_replay.py",
+    "json_report": "problem_368_coppersmith_witness_payload_deletion_control_replay/workstreams/P368-W01-deletion-control-replay/p368_deletion_control_replay_report.json",
+    "result": "problem_368_coppersmith_witness_payload_deletion_control_replay/workstreams/P368-W01-deletion-control-replay/RESULT.md",
+    "summary_csv": "problem_368_coppersmith_witness_payload_deletion_control_replay/workstreams/P368-W01-deletion-control-replay/p368_deletion_control_summary.csv"
+  },
+  "p257_lean_text_consistency": {
+    "lean_was_not_run": true,
+    "parsed_theorem_count": 22,
+    "parsed_theorem_names": [
+      "no_leak_rewrite_only_denied_endpoint",
+      "no_leak_rewrite_only_denied_root",
+      "template_source_declared_denied_endpoint",
+      "template_source_declared_denied_root",
+      "monomial_budget_only_denied_endpoint",
+      "monomial_budget_only_denied_root",
+      "witness_source_declared_denied_endpoint",
+      "witness_source_declared_denied_root",
+      "explicit_witness_deleted_denied_endpoint",
+      "explicit_witness_deleted_denied_root",
+      "endpoint_payload_deleted_denied_endpoint",
+      "endpoint_payload_deleted_denied_root",
+      "unsupported_coppersmith_public_claim_denied_endpoint",
+      "unsupported_coppersmith_public_claim_denied_root",
+      "denied_standalone_label_not_endpoint_evidence",
+      "denied_standalone_label_not_root_recovery_evidence",
+      "endpoint_evidence_requires_endpoint_certificate",
+      "endpoint_evidence_requires_root_recovery_witness",
+      "root_recovery_evidence_requires_endpoint_certificate",
+      "root_recovery_evidence_requires_root_recovery_witness",
+      "endpoint_evidence_allowed_iff_both_retained",
+      "root_recovery_evidence_allowed_iff_both_retained"
+    ]
+  },
+  "p349_held_out_comparison": {
+    "aggregate_counts": {
+      "p298_family_rows": 14,
+      "p298_joined_rows_represented": 4098,
+      "p308_family_rows": 14,
+      "p308_p298_joined_rows_represented": 4098
+    },
+    "compared_after_replay": true,
+    "row_level_dependence": false,
+    "status": "agree",
+    "zero_counter_agreement": {
+      "coppersmith_executions": 0,
+      "endpoint_ready_rows": 0,
+      "retained_witness_payload_positives": 0,
+      "root_recovery_ready_rows": 0,
+      "unsupported_label_promotions": 0
+    }
+  },
+  "p368_bucket_vocabulary": [
+    "endpoint_payload_deleted_denied",
+    "explicit_witness_deleted_denied",
+    "no_leak_rewrite_denied",
+    "unsupported_public_claim_denied",
+    "source_only_denied",
+    "retained_witness_payload_positive",
+    "aggregate_no_root_recovery",
+    "malformed_or_drifted_row",
+    "unsupported_p368_promotion"
+  ],
+  "predecessor_counts": {
+    "P243_mutation_rows": 4098,
+    "P243_total_source_rows": 1531,
+    "P257_mapped_rows": 4098,
+    "P266_common_mutation_ids": 4098,
+    "P298_family_rows": 14,
+    "P298_joined_rows": 4098,
+    "P308_matrix_rows": 14,
+    "P308_represented_P298_rows": 4098
+  },
+  "problem_id": "problem_368",
+  "reconstruction_policy": {
+    "family_identity_sources": [
+      "problem_298_coppersmith_witness_payload_deletion_family_index/workstreams/P298-W01-coppersmith-witness-payload-family-index/p298_coppersmith_witness_payload_family_index_report.json",
+      "problem_308_coppersmith_witness_payload_no_root_recovery_matrix/workstreams/P308-W01-p298-spined-no-root-recovery-matrix/p308_no_root_recovery_matrix_report.json"
+    ],
+    "p349_loaded_after_reconstruction": true,
+    "row_identity_sources": [
+      "problem_243_coppersmith_witness_payload_deletion_controls/workstreams/P243-W01-witness-payload-deletion-controls/p243_witness_payload_deletion_report.json",
+      "problem_257_coppersmith_witness_payload_minimality_lean_guard/workstreams/P257-W01-coppersmith-witness-payload-minimality-lean-guard/p257_coppersmith_witness_payload_minimality_report.json",
+      "problem_266_coppersmith_witness_minimality_independent_verifier/workstreams/P266-W01-coppersmith-witness-minimality-independent-verifier/p266_coppersmith_witness_minimality_independent_report.json"
+    ],
+    "uses_p349_for_row_construction": false
+  },
+  "row_replay": {
+    "common_mutation_ids": 4098,
+    "duplicate_mutation_ids": {
+      "P243": 0,
+      "P257": 0
+    },
+    "extra_rows": 0,
+    "input_paths": {
+      "P243_report": "problem_243_coppersmith_witness_payload_deletion_controls/workstreams/P243-W01-witness-payload-deletion-controls/p243_witness_payload_deletion_report.json",
+      "P257_report": "problem_257_coppersmith_witness_payload_minimality_lean_guard/workstreams/P257-W01-coppersmith-witness-payload-minimality-lean-guard/p257_coppersmith_witness_payload_minimality_report.json",
+      "P266_report": "problem_266_coppersmith_witness_minimality_independent_verifier/workstreams/P266-W01-coppersmith-witness-minimality-independent-verifier/p266_coppersmith_witness_minimality_independent_report.json"
+    },
+    "missing_rows": 0,
+    "mutation_id_policy": "Named JSON reports expose mutation-id conservation counters but not the individual 4,098 mutation id strings; P368 therefore verifies mutation-id conservation via P266 common/missing/extra/duplicate and row-field mismatch counters.",
+    "readiness_counters": {
+      "endpoint_ready_rows": 0,
+      "retained_witness_payload_positive_unsupported_rows": 0,
+      "root_recovery_ready_rows": 0
+    },
+    "row_bucket_counts": {
+      "endpoint_payload_deleted_denied": 1531,
+      "explicit_witness_deleted_denied": 1531,
+      "malformed_or_drifted_row": 0,
+      "no_leak_rewrite_denied": 177,
+      "retained_witness_payload_positive": 0,
+      "source_only_denied": 249,
+      "unsupported_p368_promotion": 0,
+      "unsupported_public_claim_denied": 610
+    },
+    "row_count": 4098,
+    "row_field_mismatches": 0
+  },
+  "schema_version": "p368_deletion_control_replay_v1",
+  "self_test": {
+    "checks": [
+      "exact predecessor counts",
+      "closed P368 vocabulary",
+      "P243/P257/P266 row reconciliation",
+      "P298/P308 family consistency",
+      "zero endpoint/root-ready rows",
+      "zero retained witness-payload-positive unsupported rows",
+      "zero Coppersmith executions",
+      "zero unsupported P368 promotions",
+      "P349 held-out aggregate comparison only",
+      "JSON parseability"
+    ],
+    "deterministic_output": true,
+    "status": "pass"
+  },
+  "status": "pass",
+  "zero_counters": {
+    "coppersmith_executions": 0,
+    "endpoint_ready_rows": 0,
+    "malformed_or_drifted_rows": 0,
+    "retained_witness_payload_positive_unsupported_rows": 0,
+    "root_recovery_ready_rows": 0,
+    "unsupported_p368_promotions": 0
+  }
+}

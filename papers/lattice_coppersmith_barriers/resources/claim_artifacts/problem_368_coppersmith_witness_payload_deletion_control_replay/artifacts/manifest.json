@@ -1,0 +1,78 @@
+{
+  "artifacts": [
+    {
+      "artifact": "p368_deletion_control_replay",
+      "commands": [
+        "python3 problem_368_coppersmith_witness_payload_deletion_control_replay/workstreams/P368-W01-deletion-control-replay/p368_deletion_control_replay.py --self-test",
+        "python3 problem_368_coppersmith_witness_payload_deletion_control_replay/workstreams/P368-W01-deletion-control-replay/p368_deletion_control_replay.py --self-test --update-manifest",
+        "python3 -m json.tool problem_368_coppersmith_witness_payload_deletion_control_replay/workstreams/P368-W01-deletion-control-replay/p368_deletion_control_replay_report.json >/dev/null",
+        "python3 -m json.tool problem_368_coppersmith_witness_payload_deletion_control_replay/artifacts/manifest.json >/dev/null"
+      ],
+      "held_out_p349_comparison_status": "agree",
+      "input_paths": {
+        "P243_report": "problem_243_coppersmith_witness_payload_deletion_controls/workstreams/P243-W01-witness-payload-deletion-controls/p243_witness_payload_deletion_report.json",
+        "P257_lean": "problem_257_coppersmith_witness_payload_minimality_lean_guard/workstreams/P257-W01-coppersmith-witness-payload-minimality-lean-guard/P257CoppersmithWitnessPayloadMinimalityGuard.lean",
+        "P257_report": "problem_257_coppersmith_witness_payload_minimality_lean_guard/workstreams/P257-W01-coppersmith-witness-payload-minimality-lean-guard/p257_coppersmith_witness_payload_minimality_report.json",
+        "P266_report": "problem_266_coppersmith_witness_minimality_independent_verifier/workstreams/P266-W01-coppersmith-witness-minimality-independent-verifier/p266_coppersmith_witness_minimality_independent_report.json",
+        "P298_report": "problem_298_coppersmith_witness_payload_deletion_family_index/workstreams/P298-W01-coppersmith-witness-payload-family-index/p298_coppersmith_witness_payload_family_index_report.json",
+        "P308_report": "problem_308_coppersmith_witness_payload_no_root_recovery_matrix/workstreams/P308-W01-p298-spined-no-root-recovery-matrix/p308_no_root_recovery_matrix_report.json",
+        "P349_report_held_out": "problem_349_coppersmith_aggregate_join_gap_lean_surface/workstreams/P349-W01-aggregate-join-gap-lean-surface/p349_aggregate_join_gap_lean_surface_report.json"
+      },
+      "input_sha256": {
+        "problem_243_coppersmith_witness_payload_deletion_controls/workstreams/P243-W01-witness-payload-deletion-controls/p243_witness_payload_deletion_report.json": "b89d85b335a875e411b7132bffdf091f95dbb602a9765775021891bade3e7545",
+        "problem_257_coppersmith_witness_payload_minimality_lean_guard/workstreams/P257-W01-coppersmith-witness-payload-minimality-lean-guard/P257CoppersmithWitnessPayloadMinimalityGuard.lean": "94dcd18c7225da32d086aa3fdc0594dbe1653ad5550ea11bcc0f3b66809caf80",
+        "problem_257_coppersmith_witness_payload_minimality_lean_guard/workstreams/P257-W01-coppersmith-witness-payload-minimality-lean-guard/p257_coppersmith_witness_payload_minimality_report.json": "1840b5f8cc68ea1faef2678820dc3b661b6b418be0c443808127a2128e2f7436",
+        "problem_266_coppersmith_witness_minimality_independent_verifier/workstreams/P266-W01-coppersmith-witness-minimality-independent-verifier/p266_coppersmith_witness_minimality_independent_report.json": "d30f9a855c76ece40e24c935f78ba02bd8a8d76ffe5816dc655e4b9f3f2f925a",
+        "problem_298_coppersmith_witness_payload_deletion_family_index/workstreams/P298-W01-coppersmith-witness-payload-family-index/p298_coppersmith_witness_payload_family_index_report.json": "d7a5fca5c07ba1e5f40146b869b2d15842fd852db248129d5a66f51fc2a972c1",
+        "problem_308_coppersmith_witness_payload_no_root_recovery_matrix/workstreams/P308-W01-p298-spined-no-root-recovery-matrix/p308_no_root_recovery_matrix_report.json": "87d876df57634841c8a3b18659580bae65586a96a4e3b3c9004bbecf495f219d",
+        "problem_349_coppersmith_aggregate_join_gap_lean_surface/workstreams/P349-W01-aggregate-join-gap-lean-surface/p349_aggregate_join_gap_lean_surface_report.json": "bb58dcd489178e3eb88171eac95eeb4e2cc45f6548cbd9fb1cc5cb3b78ac3ac6"
+      },
+      "output_paths": {
+        "checker_script": "problem_368_coppersmith_witness_payload_deletion_control_replay/workstreams/P368-W01-deletion-control-replay/p368_deletion_control_replay.py",
+        "json_report": "problem_368_coppersmith_witness_payload_deletion_control_replay/workstreams/P368-W01-deletion-control-replay/p368_deletion_control_replay_report.json",
+        "result": "problem_368_coppersmith_witness_payload_deletion_control_replay/workstreams/P368-W01-deletion-control-replay/RESULT.md",
+        "summary_csv": "problem_368_coppersmith_witness_payload_deletion_control_replay/workstreams/P368-W01-deletion-control-replay/p368_deletion_control_summary.csv"
+      },
+      "output_sha256": {
+        "problem_368_coppersmith_witness_payload_deletion_control_replay/workstreams/P368-W01-deletion-control-replay/RESULT.md": "578692715cc3f243ebea4a290226ca5d43b640d05447daaa201fdf9c8a015e56",
+        "problem_368_coppersmith_witness_payload_deletion_control_replay/workstreams/P368-W01-deletion-control-replay/p368_deletion_control_replay.py": "bfc0735162c116e74cee63e7dea558caaf441bb9c038294ae2a19a25ee9fccf3",
+        "problem_368_coppersmith_witness_payload_deletion_control_replay/workstreams/P368-W01-deletion-control-replay/p368_deletion_control_replay_report.json": "19abae2fd2a7a0ec9d7b1852c011c253450d515bb4c93459f5b54d1c433a3f4b",
+        "problem_368_coppersmith_witness_payload_deletion_control_replay/workstreams/P368-W01-deletion-control-replay/p368_deletion_control_summary.csv": "9abc696de39f8e4ee5bfbd3f07a76dc3e8ad7acfc7862bd56daf2ee9139fc733"
+      },
+      "predecessor_counts": {
+        "P243_mutation_rows": 4098,
+        "P243_total_source_rows": 1531,
+        "P257_mapped_rows": 4098,
+        "P266_common_mutation_ids": 4098,
+        "P298_family_rows": 14,
+        "P298_joined_rows": 4098,
+        "P308_matrix_rows": 14,
+        "P308_represented_P298_rows": 4098
+      },
+      "replay_bucket_counts": {
+        "aggregate_no_root_recovery": 14,
+        "endpoint_payload_deleted_denied": 1531,
+        "explicit_witness_deleted_denied": 1531,
+        "malformed_or_drifted_row": 0,
+        "no_leak_rewrite_denied": 177,
+        "retained_witness_payload_positive": 0,
+        "source_only_denied": 249,
+        "unsupported_p368_promotion": 0,
+        "unsupported_public_claim_denied": 610
+      },
+      "self_test_status": "pass",
+      "status": "pass",
+      "work_order_id": "P368-W01-deletion-control-replay",
+      "zero_counters": {
+        "coppersmith_executions": 0,
+        "endpoint_ready_rows": 0,
+        "malformed_or_drifted_rows": 0,
+        "retained_witness_payload_positive_unsupported_rows": 0,
+        "root_recovery_ready_rows": 0,
+        "unsupported_p368_promotions": 0
+      }
+    }
+  ],
+  "created_at": "2026-05-24T02:13:19Z",
+  "problem": "problem_368"
+}

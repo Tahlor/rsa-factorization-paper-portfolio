@@ -1,0 +1,47 @@
+claims:
+  - id: P216-W01-finite-mutation-suite
+    status: checked
+    evidence_kind: empirical_replay
+    artifact: problem_216_factor_certificate_public_private_control_mutation_suite/workstreams/P216-W01-factor-certificate-control-mutation-suite/mutation_suite_report.json
+    table: problem_216_factor_certificate_public_private_control_mutation_suite/workstreams/P216-W01-factor-certificate-control-mutation-suite/mutation_table.csv
+    manifest: problem_216_factor_certificate_public_private_control_mutation_suite/artifacts/manifest.json
+    verification:
+      command: >-
+        python3 problem_216_factor_certificate_public_private_control_mutation_suite/workstreams/P216-W01-factor-certificate-control-mutation-suite/factor_certificate_control_mutation_suite.py --self-test --update-manifest
+      status: passed
+      valid_fixture_count: 3
+      invalid_fixture_count: 1
+      mutation_count: 42
+      guard_totals:
+        schema_invalid_acceptances: 0
+        private_seeded_only_public_discovery: 0
+        public_claims_without_endpoint_payload: 0
+        unsupported_public_claims_accepted: 0
+        invented_factor_evidence: 0
+        unknown_taxonomy_labels: 0
+        silent_drops: 0
+      verdict_counts:
+        public_discovery: 3
+        rejected_endpoint_payload_missing: 3
+        rejected_private_seeded_only: 6
+        rejected_schema_invalid: 27
+        rejected_unsupported_public_claim: 3
+    predecessor_artifacts:
+      - problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/valid_certificates.json
+      - problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/invalid_certificates.json
+      - problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W01-factor-seeded-provenance-linter/provenance_linter_report.json
+      - problem_186_factor_certificate_public_discovery_control_matrix/workstreams/P186-W01-factor-certificate-public-discovery-control-matrix/control_matrix_report.json
+      - problem_202_factor_certificate_taxonomy_control_bridge/workstreams/P202-W01-factor-certificate-taxonomy-control-bridge/taxonomy_control_bridge_summary.json
+    claim: >-
+      The deterministic P216-W01 replay classifies 42 finite adversarial
+      mutations over the retained P011 valid/invalid factor-certificate fixtures
+      with zero schema-invalid public-discovery acceptances, zero private-seeded
+      rows promoted to public discovery, zero accepted public claims without
+      endpoint payload, zero accepted unsupported public claims, zero invented
+      factor evidence, zero unknown taxonomy labels, and zero silent drops.
+    boundary: >-
+      Finite retained fixture mutation replay against named P011, P102, P186,
+      and P202 artifacts only; no new factor discovery, public-N recovery,
+      relation generation, hidden seed use, general certificate theorem,
+      asymptotic speed-up, Coppersmith/lattice/GNFS improvement, or practical
+      RSA breakage is claimed.

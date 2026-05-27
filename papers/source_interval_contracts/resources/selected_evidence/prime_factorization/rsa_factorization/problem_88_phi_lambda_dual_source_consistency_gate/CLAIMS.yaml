@@ -1,0 +1,51 @@
+claims:
+  - id: P088-W01-C01
+    status: lean_and_cpu_checked
+    statement: >-
+      P088-W01 checks a finite dual-source consistency gate over six named toy
+      RSA-style semiprime rows: two explicitly supplied phi/lambda/cofactor
+      rows are accepted, and four boundary/control rows are rejected with fixed
+      source-boundary reason codes.
+    scope: >-
+      Finite named toy rows only. Accepted rows require explicit phi, lambda,
+      and cofactor fields with phi = lambda * cofactor, exact-D square/parity
+      and half-factor checks, and p*q = N. Missing-cofactor rows are rejected
+      before exact-D promotion. This claim does not support bare-lambda
+      recovery, public-N recovery, inferred leakage, private-key recovery,
+      Coppersmith/lattice claims, GNFS claims, large-N behavior, or a practical
+      RSA break.
+    evidence:
+      - problem_88_phi_lambda_dual_source_consistency_gate/workstreams/P088-W01-dual-source-consistency-gate/dual_source_consistency_replay.py
+      - problem_88_phi_lambda_dual_source_consistency_gate/workstreams/P088-W01-dual-source-consistency-gate/replay_report.json
+      - problem_88_phi_lambda_dual_source_consistency_gate/workstreams/P088-W01-dual-source-consistency-gate/DualSourceConsistencyGate.lean
+      - problem_88_phi_lambda_dual_source_consistency_gate/workstreams/P088-W01-dual-source-consistency-gate/RESULT.md
+      - problem_88_phi_lambda_dual_source_consistency_gate/artifacts/manifest.json
+    verification:
+      - python3 problem_88_phi_lambda_dual_source_consistency_gate/workstreams/P088-W01-dual-source-consistency-gate/dual_source_consistency_replay.py --self-test
+      - lean problem_88_phi_lambda_dual_source_consistency_gate/workstreams/P088-W01-dual-source-consistency-gate/DualSourceConsistencyGate.lean
+      - rg -n "s[o]rry|adm[i]t|ax[i]om|uns[a]fe" problem_88_phi_lambda_dual_source_consistency_gate/workstreams/P088-W01-dual-source-consistency-gate
+      - python3 -m json.tool problem_88_phi_lambda_dual_source_consistency_gate/workstreams/P088-W01-dual-source-consistency-gate/replay_report.json >/dev/null
+      - python3 -m json.tool problem_88_phi_lambda_dual_source_consistency_gate/artifacts/manifest.json >/dev/null
+    summary:
+      selected_row_ids:
+        - p030_valid_lambda_cofactor_65
+        - p074_p030_replay_valid_lambda_cofactor_65
+        - p074_generated_001_small_divisor_candidate
+        - p045_generated_001_product_side_condition_failure
+        - p045_generated_001_bare_lambda_no_cofactor
+        - p045_generated_001_small_divisor_candidate_true_phi_control
+      rows: 6
+      accepted: 2
+      rejected: 4
+      baseline_outcome_mismatches: 0
+      expected_reason_mismatches: 0
+      lean_version: "Lean 4.29.1"
+      reason_codes:
+        - accepted_dual_source_consistent
+        - reject_missing_cofactor
+        - reject_phi_lambda_cofactor_mismatch
+        - reject_discriminant_not_square
+        - reject_factor_side_condition_mismatch
+    limitations:
+      - The replay uses selected predecessor rows and one P045 true-phi control profile to exercise the P088 mismatch boundary; it does not claim a broader catalogue theorem.
+      - The Lean file proves concrete finite examples by decide, not a generalized RSA theorem.

@@ -1,0 +1,57 @@
+problem:
+  id: problem_9
+  title: "Fermat Gap Interval Density Barrier"
+  slug: fermat_gap_interval_density_barrier
+  created_at: 2026-05-21T18:03:51Z
+  source_candidate: "candidate_fermat_gap_interval_density_barrier_20260521T173740Z"
+  contribution_route: "barrier_result"
+  source_type: "self_originated"
+  summary: |-
+    Formalize a finite interval barrier for Fermat-style methods when balanced RSA prime gaps are not explicitly close.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "lean_proof"
+  success_metric: |-
+    Lean skeleton states and checks the finite Fermat-step lower-bound lemma for natural-number semiprimes, and Python witnesses match the theorem on 40-160 bit balanced samples.
+  baseline: |-
+    The baseline is empirical random balanced-semiprime square-gap scans and P002's fixed-predicate density theorem; close-prime Fermat variants only help when |p-q| is already small.
+  selection_score: "8"
+  selection_rationale: |-
+    Novelty/importance/tractability: converts a common informal limitation into a reusable theorem target, protects against overclaimed square-gap methods, and starts from finite arithmetic.
+  first_artifact: |-
+    Produce a Lean-checkable proof skeleton and companion Python benchmark for finite intervals showing how many Fermat steps are required when the prime gap exceeds a declared bound, with exact toy semiprime witnesses.
+  claim_boundary: |-
+    Claims are limited to finite interval counting barriers for sampled or explicitly bounded semiprime models; no unproved prime-distribution theorem or practical RSA break is claimed.
+  stop_condition: |-
+    Stop if the theorem is too tautological to add beyond P002's existing square-gap barrier or if it cannot be stated without unproved prime-distribution assumptions.
+  paper_potential: |-
+    A formal barrier note for Fermat-style methods outside explicitly close-prime semiprime families.
+  next_thread_to_tug: |-
+    If the finite theorem is clean, connect it to the square-gap working paper as a formal non-close-prime boundary; otherwise keep only the exact toy certificates.
+  right_problem_rationale: |-
+    It is a precise factorization-barrier candidate with a Lean-checkable skeleton and clear relevance to RSA semiprime square-gap mechanisms.
+  deprecation_check: |-
+    This is not source collection or another fixed-residue benchmark; it directly formalizes the square-gap barrier that close-prime methods do not cover balanced random RSA semiprimes.
+  source_motivation: |-
+    The frontier snapshot notes square-based variants are active but limited; P002 has already shown fixed residue pruning does not change the basic density story.
+  data_and_compute_plan: |-
+    CPU-local exact counting over finite integer intervals, with optional primality filtering for experiments; Lean skeleton for interval cardinality and Fermat-step lower-bound statements over natural numbers.
+  source_paths_or_urls:
+    - rsa_factorization/problem_2_square_gap_residue_filters/STATUS.md
+    - https://arxiv.org/abs/2506.17233
+    - https://leanprover-community.github.io/mathlib4_docs/Mathlib/Data/Nat/Factors.html
+    - rsa_factorization/RESEARCH_FRONTIER_2026-05-21.md
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  last_manager_review: "2026-05-21T18:26:29Z"
+  closed_at: "2026-05-21T18:26:29Z"
+  close_reason: "route exhausted after checked finite identity and tautological first-success reduction"
+  close_decision_basis: |-
+    P009-W01 produced the checked explicit-gap Fermat identity and deterministic
+    40-160 bit witness table. P009-W02 showed that the desired first-success
+    theorem follows only after adding an explicit all-square-gap-minimality
+    assumption, which is the substantive missing factor-pair uniqueness content.
+    No narrow paper-useful successor work order remains without widening into a
+    separate primality/factorization uniqueness theorem.

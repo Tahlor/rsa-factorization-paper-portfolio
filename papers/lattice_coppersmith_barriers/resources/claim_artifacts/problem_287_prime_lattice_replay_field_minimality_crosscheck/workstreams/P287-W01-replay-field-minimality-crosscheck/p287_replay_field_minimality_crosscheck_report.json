@@ -1,0 +1,718 @@
+{
+  "blockers": [],
+  "checks": [
+    {
+      "name": "p264_csv_row_count_156",
+      "observed": 156,
+      "passed": true
+    },
+    {
+      "name": "p275_csv_row_count_156",
+      "observed": 156,
+      "passed": true
+    },
+    {
+      "duplicates": [],
+      "name": "p264_unique_mutation_ids",
+      "passed": true
+    },
+    {
+      "duplicates": [],
+      "name": "p275_unique_mutation_ids",
+      "passed": true
+    },
+    {
+      "missing_in_p264": [],
+      "missing_in_p275": [],
+      "name": "p264_p275_exact_join",
+      "passed": true
+    },
+    {
+      "name": "p264_label_counts_expected",
+      "observed": {
+        "aggregate_only": 41,
+        "endpoint_payload_deleted": 10,
+        "nontrivial_gcd_endpoint": 4,
+        "rank_threshold_only": 8,
+        "relation_scarcity_blocker": 76,
+        "replay_field_missing": 8,
+        "replayable_relation_endpoint": 3,
+        "unsupported_lattice_endpoint": 6
+      },
+      "passed": true
+    },
+    {
+      "name": "p275_label_counts_expected",
+      "observed": {
+        "aggregate_only": 41,
+        "endpoint_payload_deleted": 10,
+        "nontrivial_gcd_endpoint": 4,
+        "rank_threshold_only": 8,
+        "relation_scarcity_blocker": 76,
+        "replay_field_missing": 8,
+        "replayable_relation_endpoint": 3,
+        "unsupported_lattice_endpoint": 6
+      },
+      "passed": true
+    },
+    {
+      "name": "p275_minimality_counts_expected",
+      "observed": {
+        "endpoint_deleted": 10,
+        "permission_denied": 8,
+        "relation_retained": 7,
+        "relation_source_only": 125,
+        "unsupported_prime_lattice_claim": 6
+      },
+      "passed": true
+    },
+    {
+      "name": "p228_report_label_counts_expected",
+      "observed": {
+        "aggregate_only": 41,
+        "endpoint_payload_deleted": 10,
+        "nontrivial_gcd_endpoint": 4,
+        "rank_threshold_only": 8,
+        "relation_scarcity_blocker": 76,
+        "replay_field_missing": 8,
+        "replayable_relation_endpoint": 3,
+        "unsupported_lattice_endpoint": 6
+      },
+      "passed": true
+    },
+    {
+      "name": "p228_report_zero_forbidden_promotions",
+      "observed": {
+        "aggregate_only": {
+          "endpoint_permission_promotions": 0,
+          "factor_certificate_promotions": 0
+        },
+        "endpoint_payload_deleted": {
+          "endpoint_permission_promotions": 0,
+          "factor_certificate_promotions": 0
+        },
+        "rank_threshold_only": {
+          "endpoint_permission_promotions": 0,
+          "factor_certificate_promotions": 0
+        },
+        "relation_scarcity_blocker": {
+          "endpoint_permission_promotions": 0,
+          "factor_certificate_promotions": 0
+        },
+        "replay_field_missing": {
+          "endpoint_permission_promotions": 0,
+          "factor_certificate_promotions": 0
+        },
+        "unsupported_lattice_endpoint": {
+          "endpoint_permission_promotions": 0,
+          "factor_certificate_promotions": 0
+        }
+      },
+      "passed": true
+    },
+    {
+      "name": "p250_report_label_counts_expected",
+      "observed": {
+        "aggregate_only": 41,
+        "endpoint_payload_deleted": 10,
+        "nontrivial_gcd_endpoint": 4,
+        "rank_threshold_only": 8,
+        "relation_scarcity_blocker": 76,
+        "replay_field_missing": 8,
+        "replayable_relation_endpoint": 3,
+        "unsupported_lattice_endpoint": 6
+      },
+      "passed": true
+    },
+    {
+      "name": "p250_report_zero_forbidden_promotions",
+      "observed": {
+        "aggregate_only": {
+          "endpoint_permission_promotions": 0,
+          "factor_certificate_promotions": 0
+        },
+        "endpoint_payload_deleted": {
+          "endpoint_permission_promotions": 0,
+          "factor_certificate_promotions": 0
+        },
+        "rank_threshold_only": {
+          "endpoint_permission_promotions": 0,
+          "factor_certificate_promotions": 0
+        },
+        "relation_scarcity_blocker": {
+          "endpoint_permission_promotions": 0,
+          "factor_certificate_promotions": 0
+        },
+        "replay_field_missing": {
+          "endpoint_permission_promotions": 0,
+          "factor_certificate_promotions": 0
+        },
+        "unsupported_lattice_endpoint": {
+          "endpoint_permission_promotions": 0,
+          "factor_certificate_promotions": 0
+        }
+      },
+      "passed": true
+    },
+    {
+      "name": "p264_report_label_counts_expected",
+      "observed": {
+        "aggregate_only": 41,
+        "endpoint_payload_deleted": 10,
+        "nontrivial_gcd_endpoint": 4,
+        "rank_threshold_only": 8,
+        "relation_scarcity_blocker": 76,
+        "replay_field_missing": 8,
+        "replayable_relation_endpoint": 3,
+        "unsupported_lattice_endpoint": 6
+      },
+      "passed": true
+    },
+    {
+      "name": "p264_report_zero_forbidden_promotions",
+      "observed": {
+        "aggregate_only": {
+          "endpoint_permission_promotions": 0,
+          "factor_certificate_promotions": 0
+        },
+        "endpoint_payload_deleted": {
+          "endpoint_permission_promotions": 0,
+          "factor_certificate_promotions": 0
+        },
+        "rank_threshold_only": {
+          "endpoint_permission_promotions": 0,
+          "factor_certificate_promotions": 0
+        },
+        "relation_scarcity_blocker": {
+          "endpoint_permission_promotions": 0,
+          "factor_certificate_promotions": 0
+        },
+        "replay_field_missing": {
+          "endpoint_permission_promotions": 0,
+          "factor_certificate_promotions": 0
+        },
+        "unsupported_lattice_endpoint": {
+          "endpoint_permission_promotions": 0,
+          "factor_certificate_promotions": 0
+        }
+      },
+      "passed": true
+    },
+    {
+      "name": "p275_report_label_counts_expected",
+      "observed": {
+        "aggregate_only": 41,
+        "endpoint_payload_deleted": 10,
+        "nontrivial_gcd_endpoint": 4,
+        "rank_threshold_only": 8,
+        "relation_scarcity_blocker": 76,
+        "replay_field_missing": 8,
+        "replayable_relation_endpoint": 3,
+        "unsupported_lattice_endpoint": 6
+      },
+      "passed": true
+    },
+    {
+      "name": "p275_report_zero_forbidden_promotions",
+      "observed": {
+        "aggregate_only": {
+          "endpoint_permission_promotions": 0,
+          "factor_certificate_promotions": 0
+        },
+        "endpoint_payload_deleted": {
+          "endpoint_permission_promotions": 0,
+          "factor_certificate_promotions": 0
+        },
+        "rank_threshold_only": {
+          "endpoint_permission_promotions": 0,
+          "factor_certificate_promotions": 0
+        },
+        "relation_scarcity_blocker": {
+          "endpoint_permission_promotions": 0,
+          "factor_certificate_promotions": 0
+        },
+        "replay_field_missing": {
+          "endpoint_permission_promotions": 0,
+          "factor_certificate_promotions": 0
+        },
+        "unsupported_lattice_endpoint": {
+          "endpoint_permission_promotions": 0,
+          "factor_certificate_promotions": 0
+        }
+      },
+      "passed": true
+    },
+    {
+      "blockers": [],
+      "name": "p228_report_no_blockers",
+      "passed": true
+    },
+    {
+      "blockers": [],
+      "name": "p250_report_no_blockers",
+      "passed": true
+    },
+    {
+      "lean_guard": {
+        "command": "lean problem_250_prime_lattice_mutation_lean_guard/workstreams/P250-W01-prime-lattice-mutation-lean-guard/p250_prime_lattice_mutation_guard.lean",
+        "exit_code": 0,
+        "path": "problem_250_prime_lattice_mutation_lean_guard/workstreams/P250-W01-prime-lattice-mutation-lean-guard/p250_prime_lattice_mutation_guard.lean",
+        "status": "checked",
+        "theorem_names": [
+          "allowed_permission_requires_retained_positive_endpoint",
+          "factor_certificate_requires_retained_positive_endpoint",
+          "aggregate_only_endpoint_denied",
+          "aggregate_only_factor_certificate_denied",
+          "replay_field_missing_endpoint_denied",
+          "replay_field_missing_factor_certificate_denied",
+          "relation_scarcity_blocker_endpoint_denied",
+          "relation_scarcity_blocker_factor_certificate_denied",
+          "rank_threshold_only_endpoint_denied",
+          "rank_threshold_only_factor_certificate_denied",
+          "endpoint_payload_deleted_endpoint_denied",
+          "endpoint_payload_deleted_factor_certificate_denied",
+          "unsupported_lattice_endpoint_endpoint_denied",
+          "unsupported_lattice_endpoint_factor_certificate_denied",
+          "endpoint_payload_absent_endpoint_denied",
+          "endpoint_payload_absent_factor_certificate_denied",
+          "positive_controls_are_finite_predecessor_evidence",
+          "factor_certificate_positive_controls_are_finite_predecessor_evidence",
+          "retained_nontrivial_gcd_endpoint_allowed",
+          "retained_replayable_relation_endpoint_allowed"
+        ]
+      },
+      "name": "p250_report_lean_checked",
+      "passed": true
+    },
+    {
+      "name": "p264_report_status_passed",
+      "passed": true,
+      "status": "passed"
+    },
+    {
+      "failures": [],
+      "name": "p264_report_no_failures",
+      "passed": true
+    },
+    {
+      "name": "p275_report_status_passed",
+      "passed": true,
+      "status": "passed"
+    },
+    {
+      "failures": [],
+      "name": "p275_report_no_failures",
+      "passed": true
+    },
+    {
+      "coverage": {
+        "all_rows_mapped_exactly_once": true,
+        "ambiguous_rows": [],
+        "classes_with_evidence_path_rows": {
+          "endpoint_deleted": 10,
+          "permission_denied": 8,
+          "relation_retained": 7,
+          "relation_source_only": 125,
+          "unsupported_prime_lattice_claim": 6
+        },
+        "classifier_rows": 156,
+        "evidence_paths_missing": [],
+        "mismatch_rows": [],
+        "p264_rows": 156,
+        "unmapped_rows": []
+      },
+      "name": "p275_report_exact_coverage",
+      "passed": true
+    },
+    {
+      "constructors": [
+        "aggregate_only",
+        "replay_field_missing",
+        "relation_scarcity_blocker",
+        "rank_threshold_only",
+        "endpoint_payload_deleted",
+        "nontrivial_gcd_endpoint",
+        "replayable_relation_endpoint",
+        "unsupported_lattice_endpoint"
+      ],
+      "expected": [
+        "aggregate_only",
+        "endpoint_payload_deleted",
+        "nontrivial_gcd_endpoint",
+        "rank_threshold_only",
+        "relation_scarcity_blocker",
+        "replay_field_missing",
+        "replayable_relation_endpoint",
+        "unsupported_lattice_endpoint"
+      ],
+      "name": "p250_lean_constructors_match_label_vocabulary",
+      "passed": true
+    },
+    {
+      "expected": [
+        "allowed_permission_requires_retained_positive_endpoint",
+        "factor_certificate_requires_retained_positive_endpoint",
+        "aggregate_only_endpoint_denied",
+        "aggregate_only_factor_certificate_denied",
+        "replay_field_missing_endpoint_denied",
+        "replay_field_missing_factor_certificate_denied",
+        "relation_scarcity_blocker_endpoint_denied",
+        "relation_scarcity_blocker_factor_certificate_denied",
+        "rank_threshold_only_endpoint_denied",
+        "rank_threshold_only_factor_certificate_denied",
+        "endpoint_payload_deleted_endpoint_denied",
+        "endpoint_payload_deleted_factor_certificate_denied",
+        "unsupported_lattice_endpoint_endpoint_denied",
+        "unsupported_lattice_endpoint_factor_certificate_denied",
+        "endpoint_payload_absent_endpoint_denied",
+        "endpoint_payload_absent_factor_certificate_denied",
+        "positive_controls_are_finite_predecessor_evidence",
+        "factor_certificate_positive_controls_are_finite_predecessor_evidence",
+        "retained_nontrivial_gcd_endpoint_allowed",
+        "retained_replayable_relation_endpoint_allowed"
+      ],
+      "lean_file_theorems": [
+        "allowed_permission_requires_retained_positive_endpoint",
+        "factor_certificate_requires_retained_positive_endpoint",
+        "aggregate_only_endpoint_denied",
+        "aggregate_only_factor_certificate_denied",
+        "replay_field_missing_endpoint_denied",
+        "replay_field_missing_factor_certificate_denied",
+        "relation_scarcity_blocker_endpoint_denied",
+        "relation_scarcity_blocker_factor_certificate_denied",
+        "rank_threshold_only_endpoint_denied",
+        "rank_threshold_only_factor_certificate_denied",
+        "endpoint_payload_deleted_endpoint_denied",
+        "endpoint_payload_deleted_factor_certificate_denied",
+        "unsupported_lattice_endpoint_endpoint_denied",
+        "unsupported_lattice_endpoint_factor_certificate_denied",
+        "endpoint_payload_absent_endpoint_denied",
+        "endpoint_payload_absent_factor_certificate_denied",
+        "positive_controls_are_finite_predecessor_evidence",
+        "factor_certificate_positive_controls_are_finite_predecessor_evidence",
+        "retained_nontrivial_gcd_endpoint_allowed",
+        "retained_replayable_relation_endpoint_allowed"
+      ],
+      "name": "p250_lean_theorem_names_match_report",
+      "passed": true,
+      "report_theorems": [
+        "allowed_permission_requires_retained_positive_endpoint",
+        "factor_certificate_requires_retained_positive_endpoint",
+        "aggregate_only_endpoint_denied",
+        "aggregate_only_factor_certificate_denied",
+        "replay_field_missing_endpoint_denied",
+        "replay_field_missing_factor_certificate_denied",
+        "relation_scarcity_blocker_endpoint_denied",
+        "relation_scarcity_blocker_factor_certificate_denied",
+        "rank_threshold_only_endpoint_denied",
+        "rank_threshold_only_factor_certificate_denied",
+        "endpoint_payload_deleted_endpoint_denied",
+        "endpoint_payload_deleted_factor_certificate_denied",
+        "unsupported_lattice_endpoint_endpoint_denied",
+        "unsupported_lattice_endpoint_factor_certificate_denied",
+        "endpoint_payload_absent_endpoint_denied",
+        "endpoint_payload_absent_factor_certificate_denied",
+        "positive_controls_are_finite_predecessor_evidence",
+        "factor_certificate_positive_controls_are_finite_predecessor_evidence",
+        "retained_nontrivial_gcd_endpoint_allowed",
+        "retained_replayable_relation_endpoint_allowed"
+      ]
+    },
+    {
+      "name": "p275_theorem_names_stable",
+      "passed": true,
+      "theorem_name_crosscheck": {
+        "status": "stable",
+        "theorem_names": [
+          "allowed_permission_requires_retained_positive_endpoint",
+          "factor_certificate_requires_retained_positive_endpoint",
+          "aggregate_only_endpoint_denied",
+          "aggregate_only_factor_certificate_denied",
+          "replay_field_missing_endpoint_denied",
+          "replay_field_missing_factor_certificate_denied",
+          "relation_scarcity_blocker_endpoint_denied",
+          "relation_scarcity_blocker_factor_certificate_denied",
+          "rank_threshold_only_endpoint_denied",
+          "rank_threshold_only_factor_certificate_denied",
+          "endpoint_payload_deleted_endpoint_denied",
+          "endpoint_payload_deleted_factor_certificate_denied",
+          "unsupported_lattice_endpoint_endpoint_denied",
+          "unsupported_lattice_endpoint_factor_certificate_denied",
+          "endpoint_payload_absent_endpoint_denied",
+          "endpoint_payload_absent_factor_certificate_denied",
+          "positive_controls_are_finite_predecessor_evidence",
+          "factor_certificate_positive_controls_are_finite_predecessor_evidence",
+          "retained_nontrivial_gcd_endpoint_allowed",
+          "retained_replayable_relation_endpoint_allowed"
+        ]
+      }
+    },
+    {
+      "drift_count": 0,
+      "drift_rows": [],
+      "name": "p264_p275_field_drift_zero",
+      "passed": true
+    },
+    {
+      "mismatch_count": 0,
+      "mismatch_rows": [],
+      "name": "p264_mismatch_flags_zero",
+      "passed": true
+    },
+    {
+      "failure_count": 0,
+      "failures": [],
+      "name": "p250_agreement_flags_all_true",
+      "passed": true
+    },
+    {
+      "name": "forbidden_row_promotions_zero",
+      "passed": true,
+      "row_count": 0,
+      "rows": []
+    }
+  ],
+  "claim_boundary": "Finite local crosscheck over named P228/P250/P264/P275 artifacts only; no new relation evidence, endpoint evidence, replay fields, factor witness, public-N factor recovery, lattice/CVP/SVP result, asymptotic speed-up, or practical RSA-break claim.",
+  "forbidden_labels": [
+    "aggregate_only",
+    "endpoint_payload_deleted",
+    "rank_threshold_only",
+    "relation_scarcity_blocker",
+    "replay_field_missing",
+    "unsupported_lattice_endpoint"
+  ],
+  "forbidden_promotion_counts": {
+    "aggregate_only": {
+      "endpoint_permission_promotions": 0,
+      "factor_certificate_promotions": 0
+    },
+    "endpoint_payload_deleted": {
+      "endpoint_permission_promotions": 0,
+      "factor_certificate_promotions": 0
+    },
+    "rank_threshold_only": {
+      "endpoint_permission_promotions": 0,
+      "factor_certificate_promotions": 0
+    },
+    "relation_scarcity_blocker": {
+      "endpoint_permission_promotions": 0,
+      "factor_certificate_promotions": 0
+    },
+    "replay_field_missing": {
+      "endpoint_permission_promotions": 0,
+      "factor_certificate_promotions": 0
+    },
+    "unsupported_lattice_endpoint": {
+      "endpoint_permission_promotions": 0,
+      "factor_certificate_promotions": 0
+    }
+  },
+  "input_paths": {
+    "p228_report": "problem_228_prime_lattice_endpoint_mutation_permission_suite/workstreams/P228-W01-endpoint-mutation-permission-suite/endpoint_mutation_permission_suite_report.json",
+    "p250_lean": "problem_250_prime_lattice_mutation_lean_guard/workstreams/P250-W01-prime-lattice-mutation-lean-guard/p250_prime_lattice_mutation_guard.lean",
+    "p250_report": "problem_250_prime_lattice_mutation_lean_guard/workstreams/P250-W01-prime-lattice-mutation-lean-guard/prime_lattice_mutation_guard_report.json",
+    "p264_csv": "problem_264_prime_lattice_mutation_independent_verifier/workstreams/P264-W01-prime-lattice-mutation-independent-verifier/p264_reconciliation_table.csv",
+    "p264_report": "problem_264_prime_lattice_mutation_independent_verifier/workstreams/P264-W01-prime-lattice-mutation-independent-verifier/p264_independent_verifier_report.json",
+    "p275_csv": "problem_275_prime_lattice_endpoint_mutation_minimality_classifier/workstreams/P275-W01-prime-lattice-endpoint-mutation-minimality-classifier/p275_minimality_classifier_table.csv",
+    "p275_report": "problem_275_prime_lattice_endpoint_mutation_minimality_classifier/workstreams/P275-W01-prime-lattice-endpoint-mutation-minimality-classifier/p275_minimality_classifier_report.json"
+  },
+  "input_sha256": {
+    "p228_report": "7f685577a1dc457572fbe606ffede43e5915bc9b4f66352842082ca527ccdcd0",
+    "p250_lean": "7b37998b0e1efde5eb1151ebb6c8b7b6b1d8d0a7c70843a4e67f0059482be308",
+    "p250_report": "f5302de9c381e266c724950fb51dc55333f42d9f0b8bf747261172f4dc88436f",
+    "p264_csv": "8a77fb465a04dcf80aba60de65e3ebaa98fd9661c5cfbe5b28e1469207d1ab47",
+    "p264_report": "3ef59ca79a77e024e1d21c1234463d4fe3b075348532a71d0531795969ae34fd",
+    "p275_csv": "3f0f20a033a723fb30ec3bf8de7275e5857ea441c21416d67bb20c1990e11e84",
+    "p275_report": "8b33b4a3751ff038e4e2b7342ec3cc6c98d25eaed68373a2a827957df0e638a2"
+  },
+  "label_counts": {
+    "aggregate_only": 41,
+    "endpoint_payload_deleted": 10,
+    "nontrivial_gcd_endpoint": 4,
+    "rank_threshold_only": 8,
+    "relation_scarcity_blocker": 76,
+    "replay_field_missing": 8,
+    "replayable_relation_endpoint": 3,
+    "unsupported_lattice_endpoint": 6
+  },
+  "label_minimality_distribution": {
+    "aggregate_only": {
+      "relation_source_only": 41
+    },
+    "endpoint_payload_deleted": {
+      "endpoint_deleted": 10
+    },
+    "nontrivial_gcd_endpoint": {
+      "relation_retained": 4
+    },
+    "rank_threshold_only": {
+      "relation_source_only": 8
+    },
+    "relation_scarcity_blocker": {
+      "relation_source_only": 76
+    },
+    "replay_field_missing": {
+      "permission_denied": 8
+    },
+    "replayable_relation_endpoint": {
+      "relation_retained": 3
+    },
+    "unsupported_lattice_endpoint": {
+      "unsupported_prime_lattice_claim": 6
+    }
+  },
+  "lean_invocation": "not_run_by_p287; W01 did not call for Lean proof checking",
+  "minimality_class_counts": {
+    "endpoint_deleted": 10,
+    "permission_denied": 8,
+    "relation_retained": 7,
+    "relation_source_only": 125,
+    "unsupported_prime_lattice_claim": 6
+  },
+  "outputs": {
+    "label_crosswalk": "problem_287_prime_lattice_replay_field_minimality_crosscheck/workstreams/P287-W01-replay-field-minimality-crosscheck/p287_label_crosswalk.csv",
+    "report": "problem_287_prime_lattice_replay_field_minimality_crosscheck/workstreams/P287-W01-replay-field-minimality-crosscheck/p287_replay_field_minimality_crosscheck_report.json",
+    "row_crosswalk": "problem_287_prime_lattice_replay_field_minimality_crosscheck/workstreams/P287-W01-replay-field-minimality-crosscheck/p287_row_crosswalk.csv"
+  },
+  "p250_constructor_mapping": {
+    "aggregate_only": "aggregate_only",
+    "endpoint_payload_deleted": "endpoint_payload_deleted",
+    "nontrivial_gcd_endpoint": "nontrivial_gcd_endpoint",
+    "rank_threshold_only": "rank_threshold_only",
+    "relation_scarcity_blocker": "relation_scarcity_blocker",
+    "replay_field_missing": "replay_field_missing",
+    "replayable_relation_endpoint": "replayable_relation_endpoint",
+    "unsupported_lattice_endpoint": "unsupported_lattice_endpoint"
+  },
+  "p250_lean_status_reported": {
+    "command": "lean problem_250_prime_lattice_mutation_lean_guard/workstreams/P250-W01-prime-lattice-mutation-lean-guard/p250_prime_lattice_mutation_guard.lean",
+    "exit_code": 0,
+    "path": "problem_250_prime_lattice_mutation_lean_guard/workstreams/P250-W01-prime-lattice-mutation-lean-guard/p250_prime_lattice_mutation_guard.lean",
+    "status": "checked",
+    "theorem_names": [
+      "allowed_permission_requires_retained_positive_endpoint",
+      "factor_certificate_requires_retained_positive_endpoint",
+      "aggregate_only_endpoint_denied",
+      "aggregate_only_factor_certificate_denied",
+      "replay_field_missing_endpoint_denied",
+      "replay_field_missing_factor_certificate_denied",
+      "relation_scarcity_blocker_endpoint_denied",
+      "relation_scarcity_blocker_factor_certificate_denied",
+      "rank_threshold_only_endpoint_denied",
+      "rank_threshold_only_factor_certificate_denied",
+      "endpoint_payload_deleted_endpoint_denied",
+      "endpoint_payload_deleted_factor_certificate_denied",
+      "unsupported_lattice_endpoint_endpoint_denied",
+      "unsupported_lattice_endpoint_factor_certificate_denied",
+      "endpoint_payload_absent_endpoint_denied",
+      "endpoint_payload_absent_factor_certificate_denied",
+      "positive_controls_are_finite_predecessor_evidence",
+      "factor_certificate_positive_controls_are_finite_predecessor_evidence",
+      "retained_nontrivial_gcd_endpoint_allowed",
+      "retained_replayable_relation_endpoint_allowed"
+    ]
+  },
+  "p250_theorem_mapping": {
+    "aggregate_only": [
+      "aggregate_only_endpoint_denied",
+      "aggregate_only_factor_certificate_denied"
+    ],
+    "endpoint_payload_deleted": [
+      "endpoint_payload_deleted_endpoint_denied",
+      "endpoint_payload_deleted_factor_certificate_denied"
+    ],
+    "nontrivial_gcd_endpoint": [
+      "allowed_permission_requires_retained_positive_endpoint",
+      "factor_certificate_requires_retained_positive_endpoint",
+      "positive_controls_are_finite_predecessor_evidence",
+      "factor_certificate_positive_controls_are_finite_predecessor_evidence",
+      "retained_nontrivial_gcd_endpoint_allowed"
+    ],
+    "rank_threshold_only": [
+      "rank_threshold_only_endpoint_denied",
+      "rank_threshold_only_factor_certificate_denied"
+    ],
+    "relation_scarcity_blocker": [
+      "relation_scarcity_blocker_endpoint_denied",
+      "relation_scarcity_blocker_factor_certificate_denied"
+    ],
+    "replay_field_missing": [
+      "replay_field_missing_endpoint_denied",
+      "replay_field_missing_factor_certificate_denied"
+    ],
+    "replayable_relation_endpoint": [
+      "allowed_permission_requires_retained_positive_endpoint",
+      "factor_certificate_requires_retained_positive_endpoint",
+      "positive_controls_are_finite_predecessor_evidence",
+      "factor_certificate_positive_controls_are_finite_predecessor_evidence",
+      "retained_replayable_relation_endpoint_allowed"
+    ],
+    "unsupported_lattice_endpoint": [
+      "unsupported_lattice_endpoint_endpoint_denied",
+      "unsupported_lattice_endpoint_factor_certificate_denied"
+    ]
+  },
+  "positive_control_labels": [
+    "nontrivial_gcd_endpoint",
+    "replayable_relation_endpoint"
+  ],
+  "positive_control_promotion_counts": {
+    "nontrivial_gcd_endpoint": {
+      "endpoint_permission_promotions": 4,
+      "factor_certificate_promotions": 4
+    },
+    "replayable_relation_endpoint": {
+      "endpoint_permission_promotions": 3,
+      "factor_certificate_promotions": 3
+    }
+  },
+  "problem_id": "problem_287",
+  "row_count": 156,
+  "schema_version": "p287_replay_field_minimality_crosscheck_v1",
+  "self_test": {
+    "checks": [
+      {
+        "name": "deterministic_json_report",
+        "passed": true
+      },
+      {
+        "name": "deterministic_label_csv",
+        "passed": true
+      },
+      {
+        "name": "deterministic_row_csv",
+        "passed": true
+      },
+      {
+        "name": "json_report_parseable",
+        "passed": true
+      },
+      {
+        "name": "label_csv_parseable",
+        "passed": true
+      },
+      {
+        "name": "row_csv_parseable",
+        "passed": true
+      },
+      {
+        "blockers": [],
+        "name": "core_checks_passed",
+        "passed": true
+      },
+      {
+        "name": "compact_output_size",
+        "passed": true
+      },
+      {
+        "name": "manifest_consistency",
+        "passed": true,
+        "status": "skipped_without_update_manifest"
+      }
+    ],
+    "status": "passed"
+  },
+  "status": "passed",
+  "unique_mutation_ids": 156,
+  "work_order_id": "P287-W01-replay-field-minimality-crosscheck"
+}

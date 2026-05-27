@@ -1,0 +1,133 @@
+{
+  "artifact_kind": "p679_composite_guard_cutset_lean_surface",
+  "blockers": {
+    "closure_states_without_cutset": [],
+    "missing_inputs": [],
+    "row_join_blockers": [],
+    "unparsable_inputs": []
+  },
+  "claim_boundary": "Finite transition-aware guard-cutset theorem/index over completed toy RSA-semiprime P679/P011/P643/P722/P732/P742/P743/P744/P750 local artifacts only. No certificate discovery, factor search, leakage discovery, relation generation, Coppersmith/lattice/GNFS execution, GPU/remote compute, paid APIs, private credentials, bounties, leaderboards, routine tuning, statistical cryptanalysis claim, or practical RSA-break claim.",
+  "counters": {
+    "closure_states_without_cutset": 0,
+    "coppersmith_execution_count": 0,
+    "factor_search_count": 0,
+    "gnfs_execution_count": 0,
+    "guard_cutset_rows": 30,
+    "inferred_identity_count": 0,
+    "invented_field_count": 0,
+    "lattice_reduction_execution_count": 0,
+    "missing_input_count": 0,
+    "p743_guard_witness_rows": 6,
+    "p744_proper_guard_subset_count": 63,
+    "p750_closure_state_count": 30,
+    "p750_transition_family_count": 15,
+    "predecessor_rows_promoted_as_new_factor_evidence": 0,
+    "remote_or_gpu_execution_count": 0,
+    "solver_execution_count": 0,
+    "unparsable_input_count": 0,
+    "unsupported_factor_claims": 0
+  },
+  "cutset_size_counts": {
+    "1": 14,
+    "2": 1,
+    "3": 2,
+    "4": 0,
+    "5": 0,
+    "6": 13
+  },
+  "duplicate_boundary": {
+    "nonduplicate_delta": "transition-aware P750 closure-state to P742/P743/P744 guard-cutset join",
+    "p743_p744_p750_reprinted_as_final_artifact": false,
+    "predecessor_rows_promoted_as_new_factor_evidence": 0
+  },
+  "generated_at": "2026-05-26T01:31:01+00:00",
+  "guard_set": [
+    "source_guard",
+    "payload_guard",
+    "row_identity_guard",
+    "admission_class_guard",
+    "validator_or_source_guard",
+    "no_inference_guard"
+  ],
+  "input_paths": {
+    "p742_index": "problem_742_p679_package_integrity_iff_lean_theorem/workstreams/P742-W01-p679-package-integrity-iff-lean-theorem/p679_package_integrity_index.csv",
+    "p742_report": "problem_742_p679_package_integrity_iff_lean_theorem/workstreams/P742-W01-p679-package-integrity-iff-lean-theorem/report.json",
+    "p743_report": "problem_743_p679_package_integrity_guard_irredundancy_theorem/workstreams/P743-W01-p679-package-integrity-guard-irredundancy-theorem/report.json",
+    "p743_witnesses": "problem_743_p679_package_integrity_guard_irredundancy_theorem/workstreams/P743-W01-p679-package-integrity-guard-irredundancy-theorem/p679_guard_irredundancy_witnesses.csv",
+    "p744_lattice": "problem_744_p679_guard_subset_lattice_theorem/workstreams/P744-W01-p679-guard-subset-lattice-theorem/p679_guard_subset_lattice.csv",
+    "p744_report": "problem_744_p679_guard_subset_lattice_theorem/workstreams/P744-W01-p679-guard-subset-lattice-theorem/report.json",
+    "p750_report": "problem_750_p679_composite_non_evidence_closure_falsifier/workstreams/P750-W01-p679-composite-non-evidence-closure-falsifier/report.json",
+    "p750_rows": "problem_750_p679_composite_non_evidence_closure_falsifier/workstreams/P750-W01-p679-composite-non-evidence-closure-falsifier/composite_non_evidence_closure_rows.csv"
+  },
+  "input_sha256": {
+    "p742_index": "d931d17fcd31c257d817f0481ff49b22e6b13fb41effeb9246cd893c8a0e49ae",
+    "p742_report": "e695dd2c7439c7cbf5039bf9d808f62a40d0a26d641d4af0d95433cd5d0fe792",
+    "p743_report": "01604d1b4677332f17a3a596fe91542b124c547a6328ba07c0979fb9112d6838",
+    "p743_witnesses": "0f7966af239bfdc6e8361e1c221bbfcf823c7705c819129d1f57ab32f24071d2",
+    "p744_lattice": "b54062abef50a1ab11c02660b2ef0abb0c0f23e5fee4735ab53dbfdc8142b2e9",
+    "p744_report": "eaae179d3affde953936852537488418ae27a37f39bfef45d2958052b3881637",
+    "p750_report": "e42189e8892e10e552b051cc4d265fb2b527a81c58cfc0c80ae15a35db480500",
+    "p750_rows": "d68a6ed457d1936ad819880ba356d6854910e169c32573ffd0ea0559c3178a35"
+  },
+  "output_paths": {
+    "guard_cutset_rows_csv": "problem_751_p679_composite_guard_cutset_lean_surface/workstreams/P751-W01-p679-composite-guard-cutset-lean-surface/guard_cutset_rows.csv",
+    "lean_skeleton": "problem_751_p679_composite_guard_cutset_lean_surface/workstreams/P751-W01-p679-composite-guard-cutset-lean-surface/P679CompositeGuardCutset.lean",
+    "report_json": "problem_751_p679_composite_guard_cutset_lean_surface/workstreams/P751-W01-p679-composite-guard-cutset-lean-surface/report.json"
+  },
+  "p742_guard_source": {
+    "accepted_package_requires": [
+      "same-row explicit source provenance",
+      "same-row witness/payload or certificate payload",
+      "explicit source row or fixture identity",
+      "original or extension admission class from P732",
+      "P011 validator acceptance or source-admission evidence from local row fields",
+      "no-inference guard forbidding graph, theorem-label, filename/hash, row-order, aggregate-count, and paper-lane inference"
+    ],
+    "guard_requirement_map": {
+      "admission_class_guard": "original or extension admission class from P732",
+      "no_inference_guard": "no-inference guard forbidding graph, theorem-label, filename/hash, row-order, aggregate-count, and paper-lane inference",
+      "payload_guard": "same-row witness/payload or certificate payload",
+      "row_identity_guard": "explicit source row or fixture identity",
+      "source_guard": "same-row explicit source provenance",
+      "validator_or_source_guard": "P011 validator acceptance or source-admission evidence from local row fields"
+    },
+    "p742_positive_package_count": 240
+  },
+  "p743_witness_source": {
+    "witness_ids_by_guard": {
+      "admission_class_guard": "P734-MUTATION-00001",
+      "no_inference_guard": "P733-MUT-0001-14",
+      "payload_guard": "P737-SWAP-00001",
+      "row_identity_guard": "P740-GRAFT-00001",
+      "source_guard": "P735-SPLICE-00001",
+      "validator_or_source_guard": "P723-P679-DENIAL-0013"
+    },
+    "witness_rows": 6
+  },
+  "p744_subset_source": {
+    "proper_guard_subset_count": 63,
+    "selection_rule": "For each P750 closure state, use the exact P744 row whose omitted_guards set equals the P750 missing_required_guards cutset."
+  },
+  "paper_effect": "adds a transition-aware guard-cutset theorem/index linking P750 composite closure states to P742/P743/P744 row-local guard evidence",
+  "problem_id": "problem_751",
+  "schema_version": "p751_p679_composite_guard_cutset_v1",
+  "status": "pass",
+  "transition_family_counts": {
+    "accepted_full_package_graft": 3,
+    "accepted_payload_swap": 3,
+    "accepted_source_swap": 3,
+    "aggregate_count_signature": 3,
+    "denied_full_package_graft": 3,
+    "denied_payload_splice": 3,
+    "denied_source_splice": 3,
+    "digest_alias": 3,
+    "guard_irredundancy": 3,
+    "guard_subset": 3,
+    "metadata_augmented_summary": 3,
+    "metadata_projection": 3,
+    "pairwise_summary": 3,
+    "required_field_deletion": 3,
+    "two_donor_mixed_package_graft": 4
+  },
+  "work_order_id": "P751-W01-p679-composite-guard-cutset-lean-surface"
+}

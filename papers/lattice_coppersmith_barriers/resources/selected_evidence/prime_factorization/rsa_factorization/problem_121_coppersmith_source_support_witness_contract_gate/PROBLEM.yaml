@@ -1,0 +1,87 @@
+problem:
+  id: problem_121
+  title: "Coppersmith Source-Support Witness Contract Gate"
+  slug: coppersmith_source_support_witness_contract_gate
+  created_at: 2026-05-22T22:41:50Z
+  source_candidate: "candidate_coppersmith_source_support_witness_contract_gate_20260522T222301Z"
+  contribution_route: "barrier_result"
+  source_type: "self_originated"
+  summary: |-
+    Require Coppersmith-style rows to distinguish declared source, monomial/support accounting, and actual root-witness payloads before follow-up status.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "empirical_demo"
+  success_metric: |-
+    Classify all P085 rows, all P097 fixtures, all P079 support rows, and retained P020/P024/P043/P057 source rows with zero inherited drift; zero source-only/support-only rows may be root-recovery-ready.
+  baseline: |-
+    P020 source-independence; P024 template audit; P043 supplied prime-bit boundary; P057 monomial budget; P079 support lower bound; P085 readiness; P097 controls.
+  selection_score: "8"
+  selection_rationale: |-
+    Fits preferred Coppersmith barrier work while excluding routine lattice tuning.
+  first_artifact: |-
+    Build a CPU linter with declared_source_only, support_shape_only, direct_baseline_dominated, positive_control_with_witness_payload, and missing_endpoint_certificate verdicts.
+  claim_boundary: |-
+    Finite Coppersmith readiness and witness-payload classification only; no LLL/BKZ run, root-recovery theorem, ordinary public-N leakage claim, GNFS relevance, or practical RSA break.
+  stop_condition: |-
+    Stop if source/support/witness fields cannot be separated or if progress would require running Coppersmith searches.
+  paper_potential: |-
+    Appendix potential: a three-question Coppersmith intake checklist: source, support shape, and actual root witness.
+  next_thread_to_tug: |-
+    None for the active route. W01 produced the finite witness-contract table; a follow-up would require a new concrete witness-payload or endpoint-certificate source rather than another join-normalization pass.
+  right_problem_rationale: |-
+    Fits the four-slot RSA frontier as a source-backed semiprime factorization barrier with a local first artifact and conservative claim boundary.
+  deprecation_check: |-
+    Deprecate before promotion if an active or closed problem already contains the exact joined boundary, if row joins require invented provenance, or if the task drifts outside the stated CPU/Lean barrier scope.
+  source_motivation: |-
+    Coppersmith-adjacent tracks found source and support barriers; a compact witness contract makes missing positive evidence explicit.
+  data_and_compute_plan: |-
+    CPU-local JSON/CSV replay and, where stated, a Std-only Lean skeleton over finite labels; no GPU, remote accelerator, paid API, private credential, bounty, leaderboard, or routine GNFS tuning.
+  source_paths_or_urls:
+    - problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json
+    - problem_24_coppersmith_template_source_audit/workstreams/P024-W01-template-source-audit-table/template_source_audit_report.json
+    - problem_43_supplied_prime_bits_coppersmith_boundary/workstreams/P043-W01-supplied-prime-bit-boundary-audit/supplied_prime_bit_boundary_audit_report.json
+    - problem_57_coppersmith_sumset_monomial_budget_gate/workstreams/P057-W01-sumset-monomial-budget-audit/sumset_monomial_budget_audit_report.json
+    - problem_79_coppersmith_sumset_support_lower_bound_formal_gate/workstreams/P079-W01-support-sumset-lower-bound-formal-gate/support_sumset_replay_result.json
+    - problem_85_coppersmith_template_support_readiness_gate/workstreams/P085-W01-coppersmith-template-readiness-linter/coppersmith_template_readiness_verdicts.json
+    - problem_97_coppersmith_readiness_positive_control_fixture_gate/workstreams/P097-W01-positive-control-fixture-gate/p097_positive_control_fixture_report.json
+  publication_triage:
+    schema_version: publication_triage_v1
+    source: manager_closure_20260522T225632Z
+    abstract: |-
+      Problem 121 closed after producing a deterministic CPU-local witness-contract linter for 82 finite Coppersmith-adjacent intake rows. The table covers 12 P085 readiness rows, 7 P097 fixture rows, 7 P079 support replay rows, and 56 retained P020/P024/P043/P057 source rows. It separates declared-source-only rows, support-shape-only rows, direct-baseline-dominated rows, rows missing endpoint certificates, public-product rewrites, redundant-source rows, and unjoined retained source rows. The key result is fail-closed: zero rows contain witness-payload fields, zero rows contain endpoint-certificate fields, and zero source/support-only rows are marked witness-ready. No RSA factorization, Coppersmith root-recovery theorem, lattice-performance claim, ordinary public-N leakage claim, or practical RSA break is supported.
+    what_happened: "P121-W01 completed the scoped linter, JSON verdict table, CSV summary, manifest entry, and checked finite claims. It covered all required P085, P097, P079, and retained source rows with zero inherited drift and no witness-payload promotions."
+    why_it_matters: |-
+      A compact witness contract prevents Coppersmith-style follow-up from treating source provenance, monomial-support accounting, or fixture/control labels as evidence of root recovery. The result is useful as an appendix checklist: source, support shape, and actual root witness must be distinct evidence layers.
+    stopped_because: "The finite success metric was met and W01 found no concrete witness-payload or endpoint-certificate source for a narrower follow-up. Continuing inside P121 would require new upstream evidence or would drift into speculative Coppersmith searches, which are outside the claim boundary."
+    stop_category: goal_achieved
+    stop_label: "finite witness-contract table complete"
+    recommendation: appendix_or_footnote
+    recommendation_label: "Use as Coppersmith intake checklist appendix"
+    meta_review_score_100: 69
+    novelty_usefulness_score_100: 78
+    progress_score_100: 83
+    confidence_score_100: 79
+    evidence_kind: empirical_evaluation
+    evidence_label: "CPU-local witness-contract linter over 82 retained Coppersmith intake rows"
+    started_at: "2026-05-22T22:41:50Z"
+    stopped_at: "2026-05-22T22:56:32Z"
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: "2026-05-22T22:56:32Z"
+  closed_by: "problem_121_manager"
+  close_reason: "success metric met; witness-contract barrier complete"
+  close_decision_basis: |-
+    P121-W01 covers all named rows required by the success metric: 12 P085
+    readiness rows, 7 P097 fixture rows, 7 P079 support replay rows, and 56
+    retained P020/P024/P043/P057 source rows. The linter verified inherited
+    drift and mismatch gates at zero, emitted 82 verdict rows, and reported
+    zero witness-payload fields, zero endpoint-certificate fields, zero
+    `positive_control_with_witness_payload` rows, and zero source/support-only
+    rows marked witness-ready. The 20 unjoined retained source rows are
+    explicitly retained with `unjoined_retained_source_row` rather than silently
+    dropped. No second work order is opened because a useful follow-up would
+    require a new concrete witness-payload or endpoint-certificate source; a
+    Coppersmith search, lattice reduction run, or practical RSA-break claim is
+    outside this problem's boundary.

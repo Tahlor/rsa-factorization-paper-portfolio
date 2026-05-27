@@ -1,0 +1,132 @@
+{
+  "artifacts": [
+    {
+      "path": "/home/ubuntu/Projects/prime_factorization/rsa_factorization/problem_15_discriminant_residue_ambiguity_barrier/workstreams/P015-W01-discriminant-residue-catalogue/discriminant_residue_catalogue.py",
+      "sha256": "dfcb968f243fe3414e98236e82520d74857fa0e4ff7d73c51408f3d99852f80a",
+      "type": "script",
+      "work_order_id": "P015-W01-discriminant-residue-catalogue"
+    },
+    {
+      "command": "python3 problem_15_discriminant_residue_ambiguity_barrier/workstreams/P015-W01-discriminant-residue-catalogue/discriminant_residue_catalogue.py --samples-per-bits 3 --seed 20260521 --enumeration-cap 65536",
+      "path": "problem_15_discriminant_residue_ambiguity_barrier/workstreams/P015-W01-discriminant-residue-catalogue/discriminant_residue_catalogue_results.json",
+      "sample_parameters": {
+        "bit_sizes": [
+          32,
+          48,
+          64,
+          80,
+          96
+        ],
+        "command_line": "python3 problem_15_discriminant_residue_ambiguity_barrier/workstreams/P015-W01-discriminant-residue-catalogue/discriminant_residue_catalogue.py --samples-per-bits 3 --seed 20260521 --enumeration-cap 65536",
+        "enumeration_cap": 65536,
+        "known_fractions": [
+          0.0,
+          0.25,
+          0.5,
+          0.75,
+          1.0
+        ],
+        "residue_moduli": [
+          16,
+          64,
+          256,
+          105,
+          1155
+        ],
+        "samples_per_bits": 3,
+        "seed": 20260521
+      },
+      "sha256": "fb3bbb4ecd46c48887397eb915edb10214fda3ea383efe96947feebb61ec4ce5",
+      "type": "json_result",
+      "work_order_id": "P015-W01-discriminant-residue-catalogue"
+    },
+    {
+      "path": "problem_15_discriminant_residue_ambiguity_barrier/workstreams/P015-W01-discriminant-residue-catalogue/RESULT.md",
+      "sha256": "8f7c68c3adc2c5f22430e3ce9bd725b1495169af64921dc2a547c9ee2bcc3233",
+      "type": "result_note",
+      "work_order_id": "P015-W01-discriminant-residue-catalogue"
+    },
+    {
+      "commands": [
+        "python3 problem_15_discriminant_residue_ambiguity_barrier/workstreams/P015-W02-exact-d-proof-and-ambiguity-certificate/exact_d_ambiguity_verifier.py --self-test",
+        "python3 problem_15_discriminant_residue_ambiguity_barrier/workstreams/P015-W02-exact-d-proof-and-ambiguity-certificate/exact_d_ambiguity_verifier.py --input problem_15_discriminant_residue_ambiguity_barrier/workstreams/P015-W01-discriminant-residue-catalogue/discriminant_residue_catalogue_results.json"
+      ],
+      "parameters": {
+        "expected_summary": {
+          "baseline_failures": 0,
+          "bit_sizes": [
+            32,
+            48,
+            64,
+            80,
+            96
+          ],
+          "cross_sample_collision_witnesses": 23,
+          "fixed_sample_ambiguity_witnesses": 195,
+          "row_count": 240,
+          "sample_count": 15
+        },
+        "selection_rule": "one fixed witness per leakage model and bit size, plus all recorded W01 cross-sample collision examples"
+      },
+      "path": "problem_15_discriminant_residue_ambiguity_barrier/workstreams/P015-W02-exact-d-proof-and-ambiguity-certificate/exact_d_ambiguity_verifier.py",
+      "sha256": "8961a4af02e4769fcce9183ab69c692c20c9db61f582e14ee62817465c22c78a",
+      "type": "verifier_script",
+      "work_order_id": "P015-W02-exact-d-proof-and-ambiguity-certificate"
+    },
+    {
+      "command": "python3 problem_15_discriminant_residue_ambiguity_barrier/workstreams/P015-W02-exact-d-proof-and-ambiguity-certificate/exact_d_ambiguity_verifier.py --input problem_15_discriminant_residue_ambiguity_barrier/workstreams/P015-W01-discriminant-residue-catalogue/discriminant_residue_catalogue_results.json",
+      "parameters": {
+        "cross_sample_collision_examples": "all recorded in W01 ambiguity catalogue",
+        "fixed_witness_groups": [
+          "residue by bit size",
+          "high_bits by bit size",
+          "low_bits by bit size"
+        ]
+      },
+      "path": "problem_15_discriminant_residue_ambiguity_barrier/workstreams/P015-W02-exact-d-proof-and-ambiguity-certificate/exact_d_ambiguity_certificate.json",
+      "sha256": "5d41a0255ef43f520582d87c656d75bcfed6d071a7f2612174256c99c3adb3f9",
+      "source": "problem_15_discriminant_residue_ambiguity_barrier/workstreams/P015-W01-discriminant-residue-catalogue/discriminant_residue_catalogue_results.json",
+      "type": "certificate_json",
+      "work_order_id": "P015-W02-exact-d-proof-and-ambiguity-certificate"
+    },
+    {
+      "parameters": {
+        "lean_run": false,
+        "scope": "fixed-N exact-D recovery and finite P015-W01 catalogue ambiguity"
+      },
+      "path": "problem_15_discriminant_residue_ambiguity_barrier/workstreams/P015-W02-exact-d-proof-and-ambiguity-certificate/EXACT_D_THEOREM_TARGET.md",
+      "sha256": "9e102336a23cf715d8e758fa0c4731610feec000574f57de6ca8331d7db19246",
+      "type": "theorem_target_note",
+      "work_order_id": "P015-W02-exact-d-proof-and-ambiguity-certificate"
+    },
+    {
+      "path": "problem_15_discriminant_residue_ambiguity_barrier/workstreams/P015-W02-exact-d-proof-and-ambiguity-certificate/RESULT.md",
+      "sha256": "0ddfaa758ee11f26531a615cb6eee45a564d83935e8c0ca241adf702e4145cf9",
+      "type": "result_note",
+      "work_order_id": "P015-W02-exact-d-proof-and-ambiguity-certificate"
+    },
+    {
+      "commands": [
+        "lean problem_15_discriminant_residue_ambiguity_barrier/workstreams/P015-W03-exact-d-lean-formalization/ExactDRecovery.lean",
+        "rg -n \"sorry|admit|axiom|unsafe\" problem_15_discriminant_residue_ambiguity_barrier/workstreams/P015-W03-exact-d-lean-formalization"
+      ],
+      "parameters": {
+        "lean_version": "Lean 4.29.1",
+        "scope": "fixed-N exact-D recovery arithmetic from explicit certificate-side hypotheses"
+      },
+      "path": "problem_15_discriminant_residue_ambiguity_barrier/workstreams/P015-W03-exact-d-lean-formalization/ExactDRecovery.lean",
+      "sha256": "4602c0ee5d7a9b5fe1b3b6b611120aed330b31b5a3588bc6e5ec096ae3d16fd0",
+      "type": "lean_certificate",
+      "work_order_id": "P015-W03-exact-d-lean-formalization"
+    },
+    {
+      "path": "problem_15_discriminant_residue_ambiguity_barrier/workstreams/P015-W03-exact-d-lean-formalization/RESULT.md",
+      "sha256": "c788467d8bd22f27e65d75a581bcc8af0a6457c442d25ef634600b983cbb337c",
+      "type": "result_note",
+      "work_order_id": "P015-W03-exact-d-lean-formalization"
+    }
+  ],
+  "created_at": "2026-05-21T19:30:22Z",
+  "problem": "problem_15",
+  "updated_at": "2026-05-21T23:09:03Z"
+}

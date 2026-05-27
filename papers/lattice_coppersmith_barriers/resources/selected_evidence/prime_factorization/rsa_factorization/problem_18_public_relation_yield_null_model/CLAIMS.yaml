@@ -1,0 +1,62 @@
+claims:
+  - id: P018-C01
+    status: supported
+    statement: >-
+      For the W01 finite parameter set, P018 defines a reproducible
+      public-N-only square-congruence relation-yield null model with three named
+      public candidate distributions, deterministic 32/40/48/56-bit semiprime
+      samples, B-smooth residual counting over factor-base bound 257, GF(2)
+      dependency bookkeeping, and checked nontrivial gcd certificate boundaries.
+    evidence:
+      - problem_18_public_relation_yield_null_model/workstreams/P018-W01-public-relation-yield-null-model/public_relation_yield_null_model.py
+      - problem_18_public_relation_yield_null_model/workstreams/P018-W01-public-relation-yield-null-model/public_relation_yield_null_model_results.json
+      - problem_18_public_relation_yield_null_model/workstreams/P018-W01-public-relation-yield-null-model/NULL_MODEL_PROOF_NOTE.md
+      - problem_18_public_relation_yield_null_model/workstreams/P018-W01-public-relation-yield-null-model/RESULT.md
+      - problem_18_public_relation_yield_null_model/artifacts/manifest.json
+    finite_parameters:
+      bits: [32, 40, 48, 56]
+      samples_per_bits: 2
+      candidate_budget: 20000
+      factor_base_bound: 257
+      distributions:
+        - uniform_residue_blake2b
+        - fermat_midpoint_offsets
+        - public_lcg_residue
+    aggregate_relation_yield_per_100k:
+      32: 1324.166667
+      40: 125.833333
+      48: 125.000000
+      56: 21.666667
+    boundary: >-
+      This is a finite, parameter-bound null-model and certificate artifact. It
+      is not a practical RSA break, an asymptotic smoothness theorem, a GNFS
+      tuning result, or evidence for a hidden-leakage relation generator.
+  - id: P018-C02
+    status: supported
+    statement: >-
+      The W01 null-model artifact is packaged as a reusable finite promotion
+      gate with a machine-readable spec and independent CPU-local checker for
+      W01 fixed parameters, row counts, recomputed aggregate yields, W01
+      manifest SHA256 digests, public-field square-congruence gcd certificates
+      recorded in the JSON, and future-row pass/fail gate arithmetic.
+    evidence:
+      - problem_18_public_relation_yield_null_model/workstreams/P018-W02-finite-gate-spec-and-verifier/FINITE_GATE_SPEC.json
+      - problem_18_public_relation_yield_null_model/workstreams/P018-W02-finite-gate-spec-and-verifier/finite_gate_checker.py
+      - problem_18_public_relation_yield_null_model/workstreams/P018-W02-finite-gate-spec-and-verifier/RESULT.md
+    checked_w01_aggregate_relation_yield_per_100k:
+      32: 1324.166667
+      40: 125.833333
+      48: 125.000000
+      56: 21.666667
+    checked_recorded_public_gcd_certificates: 45
+    promotion_rule: >-
+      A future public relation generator clears the finite gate only under a
+      matching W01 bit size, candidate budget, and factor-base bound; with a
+      public candidate rule; with at least 3x the matching W01 aggregate
+      relation yield; and with at least one independently checked nontrivial
+      gcd certificate.
+    boundary: >-
+      W02 verifies every certificate present in the W01 JSON but not capped
+      certificates whose public fields are absent. It is a finite gate
+      packaging result only, not a new generator, practical RSA break, or
+      asymptotic theorem.

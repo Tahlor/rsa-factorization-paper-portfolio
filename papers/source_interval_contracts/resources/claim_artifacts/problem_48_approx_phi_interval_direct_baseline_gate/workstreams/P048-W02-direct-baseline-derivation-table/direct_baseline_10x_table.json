@@ -1,0 +1,271 @@
+{
+  "problem_id": "problem_48",
+  "replay_scope": "Recomputes direct factor interval, direct candidate-space size, and beats_direct_10x from W01 row fields N, s_low, s_high, s_values_tested, and accepted_factor_pairs.",
+  "rows": [
+    {
+      "bit_size": 32,
+      "direct_candidate_space_size": 35,
+      "direct_cap_exceeded": false,
+      "direct_to_s_space_ratio": 11.666666666666666,
+      "error_radius": 1,
+      "row_id": "generated_b32_s1_E1",
+      "s_values_tested": 3,
+      "sample_id": "generated_b32_s1"
+    },
+    {
+      "bit_size": 32,
+      "direct_candidate_space_size": 70,
+      "direct_cap_exceeded": false,
+      "direct_to_s_space_ratio": 14.0,
+      "error_radius": 2,
+      "row_id": "generated_b32_s1_E2",
+      "s_values_tested": 5,
+      "sample_id": "generated_b32_s1"
+    },
+    {
+      "bit_size": 32,
+      "direct_candidate_space_size": 140,
+      "direct_cap_exceeded": false,
+      "direct_to_s_space_ratio": 15.555555555555555,
+      "error_radius": 4,
+      "row_id": "generated_b32_s1_E4",
+      "s_values_tested": 9,
+      "sample_id": "generated_b32_s1"
+    },
+    {
+      "bit_size": 32,
+      "direct_candidate_space_size": 282,
+      "direct_cap_exceeded": false,
+      "direct_to_s_space_ratio": 16.58823529411765,
+      "error_radius": 8,
+      "row_id": "generated_b32_s1_E8",
+      "s_values_tested": 17,
+      "sample_id": "generated_b32_s1"
+    },
+    {
+      "bit_size": 32,
+      "direct_candidate_space_size": 574,
+      "direct_cap_exceeded": false,
+      "direct_to_s_space_ratio": 17.393939393939394,
+      "error_radius": 16,
+      "row_id": "generated_b32_s1_E16",
+      "s_values_tested": 33,
+      "sample_id": "generated_b32_s1"
+    },
+    {
+      "bit_size": 32,
+      "direct_candidate_space_size": 1282,
+      "direct_cap_exceeded": false,
+      "direct_to_s_space_ratio": 19.723076923076924,
+      "error_radius": 32,
+      "row_id": "generated_b32_s1_E32",
+      "s_values_tested": 65,
+      "sample_id": "generated_b32_s1"
+    },
+    {
+      "bit_size": 32,
+      "direct_candidate_space_size": 2189,
+      "direct_cap_exceeded": false,
+      "direct_to_s_space_ratio": 16.968992248062015,
+      "error_radius": 64,
+      "row_id": "generated_b32_s1_E64",
+      "s_values_tested": 129,
+      "sample_id": "generated_b32_s1"
+    },
+    {
+      "bit_size": 32,
+      "direct_candidate_space_size": 173,
+      "direct_cap_exceeded": false,
+      "direct_to_s_space_ratio": 10.176470588235293,
+      "error_radius": 8,
+      "row_id": "generated_b32_s2_E8",
+      "s_values_tested": 17,
+      "sample_id": "generated_b32_s2"
+    },
+    {
+      "bit_size": 32,
+      "direct_candidate_space_size": 346,
+      "direct_cap_exceeded": false,
+      "direct_to_s_space_ratio": 10.484848484848484,
+      "error_radius": 16,
+      "row_id": "generated_b32_s2_E16",
+      "s_values_tested": 33,
+      "sample_id": "generated_b32_s2"
+    },
+    {
+      "bit_size": 32,
+      "direct_candidate_space_size": 700,
+      "direct_cap_exceeded": false,
+      "direct_to_s_space_ratio": 10.76923076923077,
+      "error_radius": 32,
+      "row_id": "generated_b32_s2_E32",
+      "s_values_tested": 65,
+      "sample_id": "generated_b32_s2"
+    },
+    {
+      "bit_size": 32,
+      "direct_candidate_space_size": 1481,
+      "direct_cap_exceeded": false,
+      "direct_to_s_space_ratio": 11.48062015503876,
+      "error_radius": 64,
+      "row_id": "generated_b32_s2_E64",
+      "s_values_tested": 129,
+      "sample_id": "generated_b32_s2"
+    },
+    {
+      "bit_size": 64,
+      "direct_candidate_space_size": 301,
+      "direct_cap_exceeded": false,
+      "direct_to_s_space_ratio": 100.33333333333333,
+      "error_radius": 1,
+      "row_id": "generated_b64_s1_E1",
+      "s_values_tested": 3,
+      "sample_id": "generated_b64_s1"
+    },
+    {
+      "bit_size": 64,
+      "direct_candidate_space_size": 601,
+      "direct_cap_exceeded": false,
+      "direct_to_s_space_ratio": 120.2,
+      "error_radius": 2,
+      "row_id": "generated_b64_s1_E2",
+      "s_values_tested": 5,
+      "sample_id": "generated_b64_s1"
+    },
+    {
+      "bit_size": 64,
+      "direct_candidate_space_size": 1201,
+      "direct_cap_exceeded": false,
+      "direct_to_s_space_ratio": 133.44444444444446,
+      "error_radius": 4,
+      "row_id": "generated_b64_s1_E4",
+      "s_values_tested": 9,
+      "sample_id": "generated_b64_s1"
+    },
+    {
+      "bit_size": 64,
+      "direct_candidate_space_size": 2401,
+      "direct_cap_exceeded": false,
+      "direct_to_s_space_ratio": 141.23529411764707,
+      "error_radius": 8,
+      "row_id": "generated_b64_s1_E8",
+      "s_values_tested": 17,
+      "sample_id": "generated_b64_s1"
+    },
+    {
+      "bit_size": 64,
+      "direct_candidate_space_size": 4803,
+      "direct_cap_exceeded": false,
+      "direct_to_s_space_ratio": 145.54545454545453,
+      "error_radius": 16,
+      "row_id": "generated_b64_s1_E16",
+      "s_values_tested": 33,
+      "sample_id": "generated_b64_s1"
+    },
+    {
+      "bit_size": 64,
+      "direct_candidate_space_size": 9607,
+      "direct_cap_exceeded": false,
+      "direct_to_s_space_ratio": 147.8,
+      "error_radius": 32,
+      "row_id": "generated_b64_s1_E32",
+      "s_values_tested": 65,
+      "sample_id": "generated_b64_s1"
+    },
+    {
+      "bit_size": 64,
+      "direct_candidate_space_size": 19212,
+      "direct_cap_exceeded": true,
+      "direct_to_s_space_ratio": 148.93023255813952,
+      "error_radius": 64,
+      "row_id": "generated_b64_s1_E64",
+      "s_values_tested": 129,
+      "sample_id": "generated_b64_s1"
+    },
+    {
+      "bit_size": 64,
+      "direct_candidate_space_size": 37,
+      "direct_cap_exceeded": false,
+      "direct_to_s_space_ratio": 12.333333333333334,
+      "error_radius": 1,
+      "row_id": "generated_b64_s2_E1",
+      "s_values_tested": 3,
+      "sample_id": "generated_b64_s2"
+    },
+    {
+      "bit_size": 64,
+      "direct_candidate_space_size": 75,
+      "direct_cap_exceeded": false,
+      "direct_to_s_space_ratio": 15.0,
+      "error_radius": 2,
+      "row_id": "generated_b64_s2_E2",
+      "s_values_tested": 5,
+      "sample_id": "generated_b64_s2"
+    },
+    {
+      "bit_size": 64,
+      "direct_candidate_space_size": 151,
+      "direct_cap_exceeded": false,
+      "direct_to_s_space_ratio": 16.77777777777778,
+      "error_radius": 4,
+      "row_id": "generated_b64_s2_E4",
+      "s_values_tested": 9,
+      "sample_id": "generated_b64_s2"
+    },
+    {
+      "bit_size": 64,
+      "direct_candidate_space_size": 301,
+      "direct_cap_exceeded": false,
+      "direct_to_s_space_ratio": 17.705882352941178,
+      "error_radius": 8,
+      "row_id": "generated_b64_s2_E8",
+      "s_values_tested": 17,
+      "sample_id": "generated_b64_s2"
+    },
+    {
+      "bit_size": 64,
+      "direct_candidate_space_size": 601,
+      "direct_cap_exceeded": false,
+      "direct_to_s_space_ratio": 18.21212121212121,
+      "error_radius": 16,
+      "row_id": "generated_b64_s2_E16",
+      "s_values_tested": 33,
+      "sample_id": "generated_b64_s2"
+    },
+    {
+      "bit_size": 64,
+      "direct_candidate_space_size": 1201,
+      "direct_cap_exceeded": false,
+      "direct_to_s_space_ratio": 18.476923076923075,
+      "error_radius": 32,
+      "row_id": "generated_b64_s2_E32",
+      "s_values_tested": 65,
+      "sample_id": "generated_b64_s2"
+    },
+    {
+      "bit_size": 64,
+      "direct_candidate_space_size": 2401,
+      "direct_cap_exceeded": false,
+      "direct_to_s_space_ratio": 18.612403100775193,
+      "error_radius": 64,
+      "row_id": "generated_b64_s2_E64",
+      "s_values_tested": 129,
+      "sample_id": "generated_b64_s2"
+    }
+  ],
+  "schema": "p048_w02_direct_baseline_10x_table_v1",
+  "source_catalogue": "problem_48_approx_phi_interval_direct_baseline_gate/workstreams/P048-W01-approx-phi-interval-catalogue/approx_phi_interval_catalogue.json",
+  "summary": {
+    "beats_direct_10x_rows": 25,
+    "families": [
+      "generated_b32_s1",
+      "generated_b32_s2",
+      "generated_b64_s1",
+      "generated_b64_s2"
+    ],
+    "first_mismatch": null,
+    "mismatch_count": 0,
+    "rows_replayed": 122
+  },
+  "work_order_id": "P048-W02-direct-baseline-derivation-table"
+}

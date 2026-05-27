@@ -1,0 +1,107 @@
+problem:
+  id: problem_222
+  title: "Supplied-Bit Mixed-Radix Permission Compaction"
+  slug: supplied_bit_mixed_radix_permission_compaction
+  created_at: 2026-05-23T05:55:32Z
+  source_candidate: "candidate_supplied_bit_mixed_radix_permission_compaction_20260523T051939Z"
+  contribution_route: "unpublished_formalization"
+  source_type: "self_originated"
+  summary: |-
+    Compact mixed-radix and supplied prime-bit source permission into one Lean-checkable endpoint theorem.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "lean_proof"
+  success_metric: |-
+    Replay P012/P146/P172/P190 with zero inherited drift and zero unsupported endpoint promotions; Lean must deny public_source_only and independent_source_denied unless singleton_direct_divisibility or endpoint_payload_present is retained.
+  baseline: |-
+    P012 mixed-radix leakage thresholds, P146 mixed-radix public-source formal permission gate, P172 supplied prime-bit source permission matrix, and P190 supplied prime-bit endpoint permission compaction.
+  selection_score: "9"
+  selection_rationale: |-
+    The workspace has separate mixed-radix and supplied-bit permission artifacts. A compact theorem would make the source/provenance rule reusable for future candidate screening and reduce duplicate supplied-leakage tracks.
+  first_artifact: |-
+    Build a Lean bridge with constructors for mixed_radix_source, supplied_prime_bits, public_source_only, independent_source_denied, singleton_direct_divisibility, endpoint_payload_present, and unsupported_supplied_bit_endpoint, with a replay-derived constructor table.
+  claim_boundary: |-
+    Finite retained mixed-radix, supplied-bit, public-source, endpoint-permission, direct-divisibility, singleton, and payload rows only; no hidden leakage discovery, bit-source generation, Coppersmith/lattice/GNFS handoff, GPU or remote compute, paid API, private credential, bounty, leaderboard, or practical RSA break.
+  stop_condition: |-
+    Stop if P190 already covers all mixed-radix row classes, if row labels cannot be mapped exactly, or if progress requires generating new leaked bits or Coppersmith instances.
+  paper_potential: |-
+    Section potential: a supplied-bit and mixed-radix permission compaction. A non-specialist abstract can say partial prime-bit or mixed-radix information is meaningful only when its source and endpoint semantics are explicit; public-source-only rows and independent thresholds do not by themselves factor an RSA semiprime.
+  next_thread_to_tug: |-
+    Map P012 threshold and semantics rows into the P172/P190 supplied-source vocabulary, then use P146 for the public-source denial theorem.
+  right_problem_rationale: |-
+    Fits supplied-source/Coppersmith barrier work with a Lean-checkable proof skeleton and CPU-local source replay.
+  deprecation_check: |-
+    Deprecate before promotion if P190 already contains the mixed-radix/public-source/supplied-bit source-union theorem and reviewer table.
+  source_motivation: |-
+    P012 showed mixed-radix threshold and residue semantics; P146 formalized public-source permission for mixed-radix rows; P172 built a supplied-source permission matrix; P190 compacted supplied prime-bit endpoint permission. A cross-source bridge would align these boundaries.
+  data_and_compute_plan: |-
+    CPU-local JSON replay plus Std-only Lean bridge; no leakage generation, GPUs, paid APIs, private credentials, bounties, leaderboards, remote accelerators, or GNFS tuning.
+  source_paths_or_urls:
+    - problem_12_independent_mixed_radix_leakage_thresholds/workstreams/P012-W01-independent-mixed-radix-threshold-catalogue/mixed_radix_threshold_results.json
+    - problem_12_independent_mixed_radix_leakage_thresholds/workstreams/P012-W02-mixed-radix-residue-semantics-barrier/mixed_radix_semantics_check.json
+    - problem_146_mixed_radix_public_source_formal_permission_gate/workstreams/P146-W01-mixed-radix-public-source-formal-permission-gate/mixed_radix_permission_gate.lean
+    - problem_172_supplied_prime_bit_source_permission_matrix/workstreams/P172-W01-supplied-source-permission-matrix/supplied_source_permission_matrix.json
+    - problem_172_supplied_prime_bit_source_permission_matrix/workstreams/P172-W02-reviewer-facing-appendix-table/reviewer_appendix_derivation_summary.json
+    - problem_190_supplied_prime_bit_endpoint_permission_compaction/workstreams/P190-W01-supplied-source-endpoint-compaction/endpoint_permission_compaction_report.json
+  publication_triage:
+    schema_version: publication_triage_v1
+    source: manager_closure_20260523T060746Z
+    abstract: |-
+      P222 completed a finite source/endpoint-permission bridge for retained
+      RSA-style semiprime leakage artifacts. W01 replayed P012 mixed-radix
+      semantics, P146 public-source denial, P172 supplied-source rows, and P190
+      endpoint permission into a closed seven-constructor bridge table. The
+      Std-only Lean file checks locally and proves that endpoint permission
+      requires retained singleton direct-divisibility evidence and endpoint
+      payload evidence, while public-source-only, independent-denied,
+      mixed-radix-without-payload, supplied-prime-bit-without-payload, and
+      unsupported supplied-bit endpoint rows are denied. This is a finite
+      permission-boundary result, not a public leakage theorem or practical RSA
+      break.
+    what_happened: |-
+      P222-W01 completed the intended CPU-local replay script, JSON report,
+      constructor table, manifest update, result note, and checked Lean bridge.
+      The replay preserved exact P012 semantics coverage of 1,125 rows, exact
+      P172/P190 coverage of 2,641 represented source rows, P190's 90
+      endpoint-allowed singleton direct-divisibility rows, zero silent drops,
+      zero inherited drift, and zero unsupported/public/source-only promotions.
+    why_it_matters: |-
+      The result is useful section or appendix material for RSA-factorization
+      screening: partial prime-bit and mixed-radix information should not be
+      mistaken for usable endpoint permission unless its source and endpoint
+      payload semantics are retained explicitly.
+    stopped_because: "The finite bridge success metric is met; further work would be paper packaging or a new source artifact rather than a narrower P222 solver step."
+    stop_category: goal_achieved
+    stop_label: "finite supplied-bit mixed-radix permission bridge complete"
+    recommendation: section_in_publication
+    recommendation_label: "Use as a section or appendix permission-boundary bridge"
+    meta_review_score_100: 74
+    novelty_usefulness_score_100: 82
+    progress_score_100: 100
+    confidence_score_100: 88
+    evidence_kind: mixed_evidence
+    evidence_label: "CPU replay over P012/P146/P172/P190 plus Std-only Lean bridge theorem"
+    started_at: "2026-05-23T05:55:32Z"
+    stopped_at: "2026-05-23T06:07:46Z"
+    evidence_paths:
+      - problem_222_supplied_bit_mixed_radix_permission_compaction/workstreams/P222-W01-supplied-bit-mixed-radix-permission-lean-bridge/replay_bridge.py
+      - problem_222_supplied_bit_mixed_radix_permission_compaction/workstreams/P222-W01-supplied-bit-mixed-radix-permission-lean-bridge/p222_bridge_report.json
+      - problem_222_supplied_bit_mixed_radix_permission_compaction/workstreams/P222-W01-supplied-bit-mixed-radix-permission-lean-bridge/p222_constructor_table.csv
+      - problem_222_supplied_bit_mixed_radix_permission_compaction/workstreams/P222-W01-supplied-bit-mixed-radix-permission-lean-bridge/p222_permission_bridge.lean
+      - problem_222_supplied_bit_mixed_radix_permission_compaction/workstreams/P222-W01-supplied-bit-mixed-radix-permission-lean-bridge/RESULT.md
+      - problem_222_supplied_bit_mixed_radix_permission_compaction/artifacts/manifest.json
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: "2026-05-23T06:07:46Z"
+  closed_by: "problem_222_manager"
+  close_reason: "success metric met; finite supplied-bit mixed-radix permission bridge complete"
+  close_decision_basis: |-
+    P222-W01 met the declared finite bridge objective by replaying P012, P146,
+    P172, and P190 retained artifacts into the closed constructor vocabulary,
+    preserving exact predecessor coverage and zero promotion guard violations.
+    The Std-only Lean bridge checks locally and proves the finite endpoint
+    permission and denial theorems named in CLAIMS.yaml. No new solver order is
+    opened because further work would be prose packaging or would need a new
+    retained source artifact.

@@ -1,0 +1,50 @@
+claims:
+  - id: P070-C01-public-product-residue-multiplicity-lean-fixture
+    status: checked
+    evidence:
+      - problem_70_public_product_residue_multiplicity_lean_barrier/workstreams/P070-W01-public-product-residue-multiplicity-lean-barrier/PublicProductResidueMultiplicity.lean
+      - problem_70_public_product_residue_multiplicity_lean_barrier/workstreams/P070-W01-public-product-residue-multiplicity-lean-barrier/p056_product_only_replay.json
+      - problem_70_public_product_residue_multiplicity_lean_barrier/workstreams/P070-W01-public-product-residue-multiplicity-lean-barrier/RESULT.md
+    statement: >-
+      Lean 4 checks a reusable predicate for ordered unit residue pairs
+      compatible with a public product residue, and theorem
+      M15_residue4_public_product_non_singleton certifies that the compatible
+      set is non-singleton for modulus 15 and public product residue 4. The
+      P056 replay covers 12 product-only fixture rows for M = 15 and M = 21 and
+      reports zero mismatches against phi(M), P056 count, and P056
+      product_only_count.
+    scope: >-
+      Lean theorem is a finite composite-modulus fixture for M = 15, residue 4.
+      Replay scope is the selected P056 product-only rows with M in {15, 21}.
+    boundaries:
+      - Does not prove a general phi(M) theorem.
+      - Does not claim public-product-only factor residue recovery.
+      - Does not use supplied sum mod M, signed gap mod M, or p mod M rows as
+        evidence for public-product-only leakage.
+      - Does not claim practical RSA breakage, ordinary-RSA leakage,
+        Coppersmith/lattice success, root recovery, GNFS improvement, GPU use,
+        paid API use, or remote accelerator use.
+  - id: P070-C02-conditional-unit-projection-bijection
+    status: checked
+    evidence:
+      - problem_70_public_product_residue_multiplicity_lean_barrier/workstreams/P070-W02-unit-projection-bijection-lean-theorem/UnitProjectionBijection.lean
+      - problem_70_public_product_residue_multiplicity_lean_barrier/workstreams/P070-W02-unit-projection-bijection-lean-theorem/RESULT.md
+    statement: >-
+      Lean 4 checks theorem
+      publicProductUnit_firstProjection_bijective_of_unique_second: for natural
+      residue representatives below M, if the public product residue n is a
+      unit modulo M and every unit first coordinate has a unique compatible
+      unit second coordinate, then first projection from public
+      product-compatible ordered unit pairs to unit residues is bijective.
+    scope: >-
+      General in natural M and n, but conditional on the explicit
+      HasUniqueCompatibleSecond M n source-gate assumption.
+    boundaries:
+      - Does not prove HasUniqueCompatibleSecond M n from Nat.gcd n M = 1.
+      - Does not prove an unconditional phi(M) cardinality theorem.
+      - Does not claim public-product-only factor residue recovery.
+      - Does not use supplied sum mod M, signed gap mod M, or p mod M rows as
+        evidence for public-product-only leakage.
+      - Does not claim practical RSA breakage, ordinary-RSA leakage,
+        Coppersmith/lattice success, root recovery, GNFS improvement, GPU use,
+        paid API use, or remote accelerator use.

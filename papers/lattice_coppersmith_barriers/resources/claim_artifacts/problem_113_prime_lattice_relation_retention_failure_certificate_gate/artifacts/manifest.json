@@ -1,0 +1,68 @@
+{
+  "artifacts": [
+    {
+      "aggregate_counts": {
+        "aggregate_only_rows": 40,
+        "endpoint_certificate_rows": 0,
+        "labels_assigned": {
+          "aggregate_only_relation_yield": 40,
+          "named_row_rank_threshold_replay": 3
+        },
+        "mismatches": 0,
+        "named_rank_threshold_replay_rows": 3,
+        "p018_finite_gate_rows": 0,
+        "p035_rows_covered": 40,
+        "p036_rows_covered": 3,
+        "p094_classifications_covered": 5,
+        "p094_observed_labels": {
+          "aggregate_only_relation_yield": 1,
+          "named_row_rank_threshold_replay": 1,
+          "supplied_dependency_mask_minimality": 2,
+          "supplied_finite_list_dependency_endpoint": 1
+        },
+        "relation_yield_comparable_rows": 0,
+        "source_field_blockers": {
+          "p035_rows_with_strict_replay_blockers": 40,
+          "p036_rows_with_strict_replay_blockers": 3,
+          "p094_classifications_with_strict_replay_blockers": 5
+        },
+        "strict_recorded_row_rank_replay_rows": 0
+      },
+      "claim_boundary": "Finite retained-field classification for named local toy semiprime relation artifacts only; no relation generation, smoothness-yield improvement, dependency discovery claim, asymptotic factorization claim, practical RSA break, GPU, remote accelerator, or paid API work.",
+      "command_lines": [
+        "python3 problem_113_prime_lattice_relation_retention_failure_certificate_gate/workstreams/P113-W01-retention-failure-certificate/retention_failure_certificate.py --self-test",
+        "python3 problem_113_prime_lattice_relation_retention_failure_certificate_gate/workstreams/P113-W01-retention-failure-certificate/retention_failure_certificate.py --update-manifest"
+      ],
+      "input_paths": {
+        "p003_sweep": "problem_3_prime_lattice_cvp_barriers/artifacts/prime_lattice_parameter_sweep_results.json",
+        "p035_adapted_rows": "problem_35_prime_lattice_relation_scarcity_formal_gate/workstreams/P035-W01-p003-finite-gate-adapter/adapted_p003_rows.json",
+        "p036_rank_threshold_report": "problem_36_relation_matrix_rank_threshold_gate/workstreams/P036-W01-relation-rank-threshold-replay/relation_rank_threshold_report.json",
+        "p094_source_field_completeness_report": "problem_94_relation_source_field_completeness_gate/workstreams/P094-W01-source-field-completeness-linter/source_field_completeness_report.json"
+      },
+      "input_sha256": {
+        "p003_sweep": "9b8dbcb9c49bff75eaace78136b93d7ac01ad4a2f85cf94ab1f2d526e5eb6d83",
+        "p035_adapted_rows": "a6b8c45650900ab42b5639bc3b4531c0c1dd3618f17ab254841c68c19b83dc22",
+        "p036_rank_threshold_report": "6f460cf89ed218bc9293328bcce60af67c35d2c31bf52fb93dfa83d2d18af670",
+        "p094_source_field_completeness_report": "baf649c12e0134219a054e18d55b580b2015a2e84371d5c4f0a06c9ab603d987"
+      },
+      "kind": "retention_failure_certificate",
+      "output_paths": [
+        "problem_113_prime_lattice_relation_retention_failure_certificate_gate/workstreams/P113-W01-retention-failure-certificate/retention_failure_certificate.py",
+        "problem_113_prime_lattice_relation_retention_failure_certificate_gate/workstreams/P113-W01-retention-failure-certificate/retention_failure_certificate_report.json",
+        "problem_113_prime_lattice_relation_retention_failure_certificate_gate/workstreams/P113-W01-retention-failure-certificate/retention_failure_certificate_table.md",
+        "problem_113_prime_lattice_relation_retention_failure_certificate_gate/workstreams/P113-W01-retention-failure-certificate/RESULT.md"
+      ],
+      "output_sha256": {
+        "problem_113_prime_lattice_relation_retention_failure_certificate_gate/workstreams/P113-W01-retention-failure-certificate/RESULT.md": "06ad037332f9af08eb65930e8a2f7ac91c2e7606f50f2428f4a9195fffa3ca3c",
+        "problem_113_prime_lattice_relation_retention_failure_certificate_gate/workstreams/P113-W01-retention-failure-certificate/retention_failure_certificate.py": "ed57a06a3c52cd271b1531abd6de767469124e2dd9dc7b80c6e3f1617e065f5c",
+        "problem_113_prime_lattice_relation_retention_failure_certificate_gate/workstreams/P113-W01-retention-failure-certificate/retention_failure_certificate_report.json": "d63392496dea1283771e81fd786d6bfc1fab7dcce4096a8e3bb26622358dc333",
+        "problem_113_prime_lattice_relation_retention_failure_certificate_gate/workstreams/P113-W01-retention-failure-certificate/retention_failure_certificate_table.md": "0c41c6d6177c065476e40c4cfdb5c88e84f4f2c8e2aac59112015a9dbb895a92"
+      },
+      "status": "pass",
+      "updated_at_utc": "2026-05-22T22:06:19Z",
+      "work_order_id": "P113-W01-retention-failure-certificate"
+    }
+  ],
+  "created_at": "2026-05-22T21:58:29Z",
+  "problem": "problem_113"
+}

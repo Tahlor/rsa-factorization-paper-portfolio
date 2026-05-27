@@ -1,0 +1,62 @@
+problem:
+  id: problem_26
+  title: "Discriminant-Residue Ambiguity Lower Bound"
+  slug: discriminant_residue_ambiguity_lower_bound
+  created_at: 2026-05-22T03:40:55Z
+  source_candidate: "candidate_discriminant_residue_ambiguity_lower_bound_20260522T033704Z"
+  contribution_route: "unpublished_formalization"
+  source_type: "self_originated"
+  summary: |-
+    Extract a reusable lower-bound family showing that D mod M side information can leave multiple compatible discriminant or factor-pair classes.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "lean_proof"
+  success_metric: |-
+    A proof note or Lean skeleton validates a non-singleton lower-bound family and CPU fixtures reproduce the ambiguity witnesses from P015 with zero mismatches.
+  baseline: |-
+    P015 exact-D recovery theorem and residue ambiguity catalogue.
+  selection_score: "8"
+  selection_rationale: |-
+    It builds directly on completed P015 artifacts while staying outside the closed exact-D route.
+  first_artifact: |-
+    Extract one modulus family from P015 and state a Lean-ready theorem that D mod M plus public N leaves at least two compatible discriminant/factor-pair classes under named hypotheses.
+  claim_boundary: |-
+    Claims are limited to ambiguity under explicit D mod M side information. Exact D remains a supplied catastrophic leak; residue ambiguity is not a factoring method.
+  stop_condition: |-
+    Stop if ambiguity witnesses are only isolated finite rows with no reusable theorem family, or if the proof requires unproved prime-distribution assumptions.
+  paper_potential: |-
+    A finite ambiguity theorem for discriminant-residue leaks, separating exact-D certificates from residue speculation.
+  next_thread_to_tug: |-
+    Identify one P015 modulus family with repeated ambiguity witnesses, then state the minimal hypotheses needed for a non-singleton theorem.
+  right_problem_rationale: |-
+    Fits the frontier as a precise barrier around discriminant side information.
+  deprecation_check: |-
+    Deprecate if no reusable family emerges from P015 rows or if the result is merely a table copy without a proof target.
+  source_motivation: |-
+    P015 proves exact discriminant recovery when D is supplied, but residue-only D mod M rows remain ambiguous. A finite lower-bound statement can separate exact-D certificates from residue leakage speculation.
+  data_and_compute_plan: |-
+    CPU extraction of witness families and Lean-ready arithmetic statements. No large samples, paid APIs, private data, or remote compute.
+  source_paths_or_urls:
+    - problem_15_discriminant_residue_ambiguity_barrier/workstreams/P015-W01-discriminant-residue-catalogue/RESULT.md
+    - problem_15_discriminant_residue_ambiguity_barrier/workstreams/P015-W01-discriminant-residue-catalogue/discriminant_residue_catalogue_results.json
+    - problem_15_discriminant_residue_ambiguity_barrier/workstreams/P015-W02-exact-d-proof-and-ambiguity-certificate/EXACT_D_THEOREM_TARGET.md
+    - problem_15_discriminant_residue_ambiguity_barrier/workstreams/P015-W03-exact-d-lean-formalization/ExactDRecovery.lean
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: "2026-05-22T04:00:27Z"
+  closed_by: "problem_26_manager"
+  close_reason: "success metric met; finite residue ambiguity family and Lean witness theorem complete"
+  decision_basis: >-
+    Closed by manager review 2026-05-22T04:00:27Z: P026-W01 selected the P015
+    residue family M = 16 across 15 rows spanning bit sizes 32, 48, 64, 80,
+    and 96, recomputed every interval/residue congruence count from [L,H], M,
+    and r, matched candidate_space_size, and recorded two candidate D witnesses
+    per row with minimum recomputed count 67,104,768. P026-W02 Lean-checks the
+    placeholder-free witness theorem
+    residueCandidates_nonSingleton_of_two_witnesses and compact instance
+    p026_w01_compact_row_nonSingleton. No non-speculative successor remains
+    inside the candidate-discriminant residue ambiguity claim boundary without
+    broadening into factor-pair ambiguity, ordinary RSA leakage, Coppersmith or
+    GNFS accounting, broader residue sweeps, or practical-break claims.

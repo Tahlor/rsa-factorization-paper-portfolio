@@ -1,0 +1,147 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+
+\newtheorem{definition}{Definition}
+\newtheorem{proposition}{Proposition}
+
+\title{Coppersmith, Lattice, and Relation-Retention Barriers}
+\author{Prime Factorization Research Portfolio}
+\date{May 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+This paper packages local artifacts about Coppersmith templates,
+prime-lattice and CVP experiments, continued-fraction relations, and retained
+dependency certificates.  The thesis is that these routes are useful only
+when their source and payload contracts are complete.  The retained artifacts
+isolate where small-root, lattice, continued-fraction, and dependency methods
+fail to create new factor evidence without extra private structure.  Standard
+lattice and Coppersmith results are treated as background; the local result is
+a fail-closed evidence boundary.
+\end{abstract}
+
+\section{Background and Intuition}
+
+A lattice is a grid-like set of integer combinations of basis vectors.  The
+LLL algorithm gives a polynomial-time way to find a relatively short, nearly
+orthogonal basis for a lattice \cite{lll1982}.  Coppersmith's method uses
+lattice reduction to find small roots of modular polynomial equations under
+explicit size hypotheses \cite{coppersmith1996}.  These are powerful tools,
+and modern RSA attacks often combine them with partial information about the
+secret primes \cite{boneh1999,may2003}.
+
+The danger in a research portfolio is that a row can mention a lattice,
+Coppersmith, a continued fraction, or a dependency vector and thereby look
+stronger than it is.  A verifier must still ask: What polynomial was used?
+What bound makes the root small?  Which relation rows are retained?  Does the
+dependency actually produce a square congruence?  Which gcd branch is
+nontrivial?  The local artifacts answer these questions by refusing to promote
+incomplete rows.
+
+\section{Definitions}
+
+\begin{definition}[Small-root row]
+A small-root row is a proposed use of a polynomial congruence
+$f(x)\equiv 0\pmod N$ together with a bound on $|x|$.  It is complete only
+when it states the source of the polynomial, the modulus, the bound, and the
+reason the bound lies in the theorem-supported range.
+\end{definition}
+
+\begin{definition}[Relation dependency]
+A relation dependency is a finite set of congruence relations whose product
+gives a square congruence modulo $N$.  It becomes factor evidence only after
+the square-congruence endpoint and a nontrivial gcd branch are supplied or
+checked.
+\end{definition}
+
+\begin{definition}[Retained witness]
+A retained witness is the concrete payload needed for replay: relation rows,
+dependency mask, products, square roots, and endpoint gcd data.  A digest or
+count of witnesses is not itself a retained witness.
+\end{definition}
+
+\section{Coppersmith Readiness}
+
+P085 gates Coppersmith-style templates by source evidence and monomial-support
+readiness.  P005 records interval-leakage Coppersmith bridges, while P257
+turns witness and payload deletion controls into a Lean minimality guard.  The
+common rule is that a small-root claim must specify all theorem inputs.  A
+template without its source and bound is a plan, not evidence.
+
+\begin{proposition}[Template incompleteness barrier]
+A Coppersmith template row is not promoted as factor evidence unless it carries
+the polynomial, modulus, root-size bound, source label, and replay payload
+needed by the cited theorem or local checker.
+\end{proposition}
+
+\begin{proof}
+The proposition is a packaging rule supported by P085 and P257.  Coppersmith's
+theorem has explicit hypotheses; omitting the bound or source prevents the
+verifier from checking those hypotheses.  The local mutation rows delete such
+fields and verify that the resulting rows fail closed.
+\end{proof}
+
+\section{Relation-Retention and Continued Fractions}
+
+Continued-fraction and quadratic-sieve style methods search for products of
+relations whose square parts line up \cite{morrison1975,pomerance1984}.  P023
+and P036 formalize the finite dependency and rank-threshold gates between a
+bag of relations and a proof-carrying certificate.  P072 corrects a
+denominator-free CFRAC certificate formula, and P073 adds supplied-mask
+minimality.  P184 connects finite dependency masks and relation joins to the
+endpoint payload required for factoring evidence.  P699 then records an
+interface between CFRAC and square-gap retained witnesses.
+
+The undergraduate picture is this.  Suppose several rows say
+$x_i^2\equiv y_i\pmod N$.  Multiplying selected rows gives
+\[
+  \left(\prod_i x_i\right)^2 \equiv \prod_i y_i \pmod N.
+\]
+If the right side is also a square, say $Y^2$, then we have a square
+congruence $X^2\equiv Y^2\pmod N$.  Only then does the gcd endpoint have a
+chance to reveal a factor.  Relation counts alone do not imply that the right
+subset was found, retained, and replayed.
+
+\section{Prime-Lattice and CVP Rows}
+
+P003 stress-tests prime-lattice/CVP factoring mechanisms on CPU and records
+which assumptions make or break recovery.  P436 builds a tiny positive-control
+corpus with explicit smooth relation streams, dependency vectors, and gcd
+certificates, together with deletion controls.  These artifacts are useful
+because they separate a true retained dependency from a suggestive but
+incomplete lattice transcript.
+
+\section{Novelty and Boundary}
+
+The lattice, Coppersmith, continued-fraction, and quadratic-sieve mathematics
+is standard background \cite{lll1982,coppersmith1996,morrison1975,pomerance1984}.
+The local novelty is the evidence discipline: every retained relation route
+must carry enough replay data to reach the proof-carrying gcd endpoint, and
+every missing source or payload field is treated as a blocker.  This paper
+does not tune GNFS, compare factoring leaderboards, or claim a new
+small-root success.
+
+\section{Reproducibility}
+
+The copied folder contains 304 selected evidence files and 182 resolved claim
+artifacts.  The demo \path{demos/relation_dependency_demo.py} shows a toy
+dependency on $N=15$ and a fail-closed row missing its endpoint.  It is not a
+substitute for the copied Lean and replay artifacts, but it makes the endpoint
+logic visible.
+
+\section{Conclusion}
+
+Lattice and relation methods are powerful when their hypotheses are met.  The
+local artifacts show the complementary fact: without source, bound, retained
+witness, and endpoint payload, a row remains a research note rather than
+factor evidence.  That fail-closed boundary is the paper's contribution.
+
+\bibliographystyle{plain}
+\bibliography{references}
+
+\end{document}

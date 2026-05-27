@@ -1,0 +1,51 @@
+problem:
+  id: problem_13
+  title: "Fermat First-Success Minimal-Pair Certificate"
+  slug: fermat_first_success_minimal_pair_certificate
+  created_at: 2026-05-21T18:59:34Z
+  source_candidate: "candidate_fermat_first_success_minimal_pair_certificate_20260521T183808Z"
+  contribution_route: "barrier_result"
+  source_type: "self_originated"
+  summary: |-
+    Formalize the missing finite closest-factor-pair theorem that makes Fermat first-success barriers non-tautological.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "lean_proof"
+  success_metric: |-
+    Lean checks a no-sorry theorem linking first Fermat square success to a closest divisor pair for finite odd N, and a CPU fixture confirms the statement over all generated divisor pairs for 32-80 bit toy semiprimes.
+  baseline: |-
+    P009-W02 checks only a reduction from an explicit all-square-gap-minimality assumption; the baseline is the closed P009 finite Fermat identity plus tautological first-success reduction.
+  selection_score: "9"
+  selection_rationale: |-
+    Novelty/importance/tractability: addresses the strongest remaining proof gap from P009, prevents overclaimed Fermat barriers, and starts from small finite arithmetic.
+  first_artifact: |-
+    Draft a Lean proof skeleton showing that Fermat's first square witness is governed by the closest divisor pair of N, then connect the theorem to the existing explicit-gap success identity from P009-W01/P009-W02.
+  claim_boundary: |-
+    A promoted problem may claim only a Lean-checked finite factor-pair/Fermat-first-success boundary. It must not claim a new factoring algorithm, an RSA break, or any prime-distribution statement.
+  stop_condition: |-
+    Stop if the theorem cannot be stated without broadening into prime-distribution assumptions, or if mathlib already supplies the exact closest-factor-pair theorem with the needed Fermat witness corollary.
+  paper_potential: |-
+    A short formal appendix for Fermat-style RSA barrier papers: first success is a closest-factor-pair certificate, not an empirical prime-gap heuristic.
+  next_thread_to_tug: |-
+    If the closest-divisor theorem checks cleanly, use it to strengthen future Fermat-barrier notes; if it collapses to an imported theorem, record the import boundary and do not promote additional work.
+  right_problem_rationale: |-
+    It fits the frontier as a precise RSA factorization-barrier formalization with a named local blocker and a Lean-checkable first artifact.
+  deprecation_check: |-
+    This is not generic math intake: it directly closes the exact theorem gap recorded by the Fermat-gap RSA barrier and keeps the claim at a finite factor-pair certificate boundary.
+  source_motivation: |-
+    P009 closed because the no-earlier-success theorem required a missing minimal-midpoint/factor-pair uniqueness statement. That missing statement is narrow enough to be a standalone Lean certificate candidate.
+  data_and_compute_plan: |-
+    Lean-first work using the shared Lean resource, plus a CPU-only Python enumerator over all divisor pairs of toy odd semiprimes to generate sanity fixtures. No remote compute or large factoring runs.
+  source_paths_or_urls:
+    - problem_9_fermat_gap_interval_density_barrier/STATUS.md
+    - problem_9_fermat_gap_interval_density_barrier/workstreams/P009-W02-first-success-ceil-witness-proof/RESULT.md
+    - problem_9_fermat_gap_interval_density_barrier/workstreams/P009-W02-first-success-ceil-witness-proof/fermat_first_success_reduction.lean
+    - https://leanprover-community.github.io/mathlib4_docs/Mathlib/Data/Nat/Factors.html
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: "2026-05-21T19:23:43Z"
+  closed_by: "problem_13_manager"
+  close_reason: "success metric met; finite Fermat first-success minimal-pair certificate complete"
+  decision_basis: "Closed by manager review 2026-05-21T19:23:43Z: P013-W01 checks the finite minimal-midpoint odd factor-pair reduction and CPU fixture over generated 32-80 bit known odd semiprimes; P013-W02 checks that positive odd N closes the square-gap side conditions and derives first_success_from_minimal_odd_factor_pair_of_odd_positive_N. No further narrow P013 solver order is justified without broadening into practical factor generation, prime-distribution assumptions, asymptotic factoring claims, remote compute, or GNFS tuning."

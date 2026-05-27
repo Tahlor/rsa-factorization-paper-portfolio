@@ -1,0 +1,43 @@
+claims:
+  - id: P254-W01-C01-p219-p241-independent-verifier
+    status: checked
+    statement: >-
+      The P254-W01 source-independent verifier parses the named saved P219/P241
+      report and table artifacts directly and reproduces the 160-row P219/P241
+      agreement: P219 has 160 JSON mutation rows, 160 CSV rows, eight mutation
+      families with 20 rows each, zero expected/actual mismatches, zero
+      endpoint promotions, zero transfer-only acceptances, zero
+      source-policy-only acceptances, and zero inherited P204 drift
+      indicators; P241 maps all 160 P219 rows with zero inherited drift, zero
+      unmapped labels, zero endpoint promotions without retained endpoint
+      support, zero unsupported multiplier claim promotions, and permission
+      counts deny_payload_or_certificate_missing=60,
+      deny_source_policy_only=30, deny_transfer_source_only=40, and
+      deny_unsupported_multiplier_claim=30.
+    evidence:
+      - problem_254_multiplier_payload_source_independent_verifier/workstreams/P254-W01-p219-p241-independent-verifier/p254_p219_p241_independent_verifier.py
+      - problem_254_multiplier_payload_source_independent_verifier/workstreams/P254-W01-p219-p241-independent-verifier/p254_p219_p241_independent_verification_report.json
+      - problem_254_multiplier_payload_source_independent_verifier/workstreams/P254-W01-p219-p241-independent-verifier/p254_p219_p241_summary.csv
+      - problem_254_multiplier_payload_source_independent_verifier/workstreams/P254-W01-p219-p241-independent-verifier/RESULT.md
+      - problem_254_multiplier_payload_source_independent_verifier/artifacts/manifest.json
+    verification:
+      commands:
+        - python3 problem_254_multiplier_payload_source_independent_verifier/workstreams/P254-W01-p219-p241-independent-verifier/p254_p219_p241_independent_verifier.py --verify
+        - python3 problem_254_multiplier_payload_source_independent_verifier/workstreams/P254-W01-p219-p241-independent-verifier/p254_p219_p241_independent_verifier.py --verify --update-manifest
+      status: passed
+      p219_rows: 160
+      p219_csv_rows: 160
+      p219_json_csv_agreement: true
+      p241_rows_mapped: 160
+      digest_comparison_status: passed
+      manifest_consistency_status: passed
+    scope: >-
+      Finite source-independent verification of the named local P219/P241
+      multiplier payload/source bookkeeping artifacts only.
+    boundaries:
+      - Does not claim multiplier search or certificate discovery.
+      - Does not claim relation generation, factor recovery, public leakage,
+        asymptotic speed-up, Coppersmith/lattice/GNFS progress, or practical
+        RSA breakage.
+      - Does not rely on GPU or remote compute, paid APIs, private
+        credentials, bounties, or leaderboards.

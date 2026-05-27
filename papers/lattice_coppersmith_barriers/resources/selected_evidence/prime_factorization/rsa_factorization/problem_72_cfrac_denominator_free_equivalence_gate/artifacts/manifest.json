@@ -1,0 +1,75 @@
+{
+  "artifacts": [
+    {
+      "command": "written as P072-W01 result note",
+      "description": "P072-W01 human-readable result with commands, pass/fail status, and boundaries.",
+      "parameters": {
+        "accepted_fixture_id": "w04_compact_repair_32-0_factor_recovery_sample_0",
+        "factor_base_bound": 97,
+        "rejected_fixture_id": "w03_original_malformed_32-0_factor_recovery_sample_0"
+      },
+      "path": "problem_72_cfrac_denominator_free_equivalence_gate/workstreams/P072-W01-denominator-free-equivalence-gate/RESULT.md",
+      "sha256": "52ff35deea649ca9f39c1575883ea5ca53f0ec0ce7b19e2fd1ccd2d34a5e387e"
+    },
+    {
+      "command": "lean problem_72_cfrac_denominator_free_equivalence_gate/workstreams/P072-W01-denominator-free-equivalence-gate/denominator_free_aggregate.lean",
+      "description": "Lean finite fixture for the denominator-free aggregate congruence endpoint.",
+      "parameters": {
+        "accepted_fixture_id": "w04_compact_repair_32-0_factor_recovery_sample_0",
+        "factor_base_bound": 97,
+        "rejected_fixture_id": "w03_original_malformed_32-0_factor_recovery_sample_0"
+      },
+      "path": "problem_72_cfrac_denominator_free_equivalence_gate/workstreams/P072-W01-denominator-free-equivalence-gate/denominator_free_aggregate.lean",
+      "sha256": "e2b633aa37f9c1d4546be3c33a8ab944c2ed5fbe2d8124b3f53f36111e4f64e2"
+    },
+    {
+      "command": "n/a: source file",
+      "description": "P072-W01 compact CPU extractor and two-row supplied-certificate replay.",
+      "parameters": {
+        "accepted_fixture_id": "w04_compact_repair_32-0_factor_recovery_sample_0",
+        "factor_base_bound": 97,
+        "rejected_fixture_id": "w03_original_malformed_32-0_factor_recovery_sample_0"
+      },
+      "path": "problem_72_cfrac_denominator_free_equivalence_gate/workstreams/P072-W01-denominator-free-equivalence-gate/p072_denominator_free_gate.py",
+      "sha256": "8ffb48e5ec6c3196fddc9f8e54755d97e864d180adf3e8b4798e2d58c74be66d"
+    },
+    {
+      "command": "python3 problem_72_cfrac_denominator_free_equivalence_gate/workstreams/P072-W01-denominator-free-equivalence-gate/p072_denominator_free_gate.py",
+      "description": "P072-W01 JSON fixture/result for the selected accepted and rejected compact rows.",
+      "parameters": {
+        "accepted_fixture_id": "w04_compact_repair_32-0_factor_recovery_sample_0",
+        "factor_base_bound": 97,
+        "rejected_fixture_id": "w03_original_malformed_32-0_factor_recovery_sample_0"
+      },
+      "path": "problem_72_cfrac_denominator_free_equivalence_gate/workstreams/P072-W01-denominator-free-equivalence-gate/p072_denominator_free_gate_result.json",
+      "sha256": "764eb832dbf2d1a30c0d685aee975eb7d9cb1584f013cf227e76b83365025cde"
+    },
+    {
+      "command": "lean problem_72_cfrac_denominator_free_equivalence_gate/workstreams/P072-W02-general-denominator-free-product-lemma/denominator_free_product_lemma.lean",
+      "description": "P072-W02 reusable Lean finite-list product congruence theorem and square-root bridge over supplied modular row facts.",
+      "parameters": {
+        "accepted_fixture_id": "w04_compact_repair_32-0_factor_recovery_sample_0",
+        "N": 2386591561,
+        "theorem_names": [
+          "p072_w02_prodMod_square_eq_prodMod_of_rows",
+          "p072_w02_square_root_bridge",
+          "p072_w02_recovers_w01_denominator_free_aggregate_congruence"
+        ]
+      },
+      "path": "problem_72_cfrac_denominator_free_equivalence_gate/workstreams/P072-W02-general-denominator-free-product-lemma/denominator_free_product_lemma.lean",
+      "sha256": "8e74d18326d166d947c3a78c34d1be75df53a809f847027afb73e635391382da"
+    },
+    {
+      "command": "written as P072-W02 result note after Lean and placeholder checks",
+      "description": "P072-W02 human-readable result with commands, theorem names, pass/fail status, claim boundaries, and closure recommendation.",
+      "parameters": {
+        "accepted_fixture_id": "w04_compact_repair_32-0_factor_recovery_sample_0",
+        "N": 2386591561
+      },
+      "path": "problem_72_cfrac_denominator_free_equivalence_gate/workstreams/P072-W02-general-denominator-free-product-lemma/RESULT.md",
+      "sha256": "9bfc5a14f24a8c4923c480711fd80684fe32ee3029bd11f7d85962720e030936"
+    }
+  ],
+  "created_at": "2026-05-22T09:23:23Z",
+  "problem": "problem_72"
+}

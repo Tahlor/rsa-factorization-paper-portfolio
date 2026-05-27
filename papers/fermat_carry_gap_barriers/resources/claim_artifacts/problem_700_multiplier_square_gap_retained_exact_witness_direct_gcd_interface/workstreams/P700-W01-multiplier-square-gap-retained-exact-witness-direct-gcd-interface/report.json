@@ -1,0 +1,141 @@
+{
+  "artifact_kind": "multiplier/square-gap retained exact-witness direct-GCD interface",
+  "blockers": [],
+  "claim_boundary": "Finite multiplier/square-gap retained exact-witness direct-GCD interface over completed toy RSA-semiprime P643/P673/P676/P679 artifacts only. No multiplier search, square-gap search, Fermat scan, exact gap discovery, factor search, Coppersmith/lattice/GNFS execution, GPU, remote compute, paid APIs, private credentials, bounties, leaderboards, or practical RSA-break claim.",
+  "common_retained_direct_gcd_exact_witness_predicate": {
+    "accepted_retained_positive_requires": [
+      "explicit retained multiplier direct-GCD status or retained square-gap exact-witness status",
+      "explicit product or factor-certificate payload status",
+      "explicit source provenance",
+      "explicit row identity",
+      "row-local no-inference guard",
+      "P643 retained-field guard",
+      "explicit P679/P011 witness-link evidence"
+    ],
+    "defined_before_selecting_rows": true,
+    "fail_closed_policy": "Missing retained payload, product/certificate payload, source identity, row identity, no-inference guard, P643 retained-field support, or P679 P011 linkage becomes a denied or blocker row and is never inferred.",
+    "non_evidence": [
+      "branch summaries",
+      "offset-count summaries",
+      "source-union summaries",
+      "gap summaries",
+      "midpoint summaries",
+      "residue or gap public-predicate labels",
+      "mutation summaries",
+      "theorem names",
+      "graph adjacency",
+      "filenames",
+      "hashes",
+      "row order",
+      "aggregate counts",
+      "schema labels",
+      "predecessor prose",
+      "P686/P692/P695 theorem proximity"
+    ]
+  },
+  "counters": {
+    "accepted_rows_missing_common_field_count": 0,
+    "aggregate_count_acceptance_count": 0,
+    "branch_or_gap_summary_acceptance_count": 0,
+    "branch_summary_acceptance_count": 0,
+    "coppersmith_execution_count": 0,
+    "duplicate_predecessor_rows_promoted": 0,
+    "exact_witness_family_count": 2,
+    "factor_search_count": 0,
+    "fermat_search_count": 0,
+    "field_inference_count": 0,
+    "filename_hash_or_row_order_acceptance_count": 0,
+    "gnfs_execution_count": 0,
+    "graph_adjacency_acceptance_count": 0,
+    "invented_direct_gcd_payload_count": 0,
+    "invented_p011_witness_link_count": 0,
+    "invented_product_payload_count": 0,
+    "invented_row_identity_count": 0,
+    "invented_source_identity_count": 0,
+    "invented_square_gap_witness_payload_count": 0,
+    "lattice_reduction_execution_count": 0,
+    "missing_input_count": 0,
+    "multiplier_retained_positive_controls": 24,
+    "multiplier_search_count": 0,
+    "mutation_summary_acceptance_count": 0,
+    "offset_count_summary_acceptance_count": 0,
+    "p011_witness_link_count": 48,
+    "p679_witness_rows_promoted_as_new_evidence": 0,
+    "p686_proximity_acceptance_count": 0,
+    "p686_rows_or_theorems_promoted_as_new_evidence": 0,
+    "p692_proximity_acceptance_count": 0,
+    "p692_rows_or_theorems_promoted_as_new_evidence": 0,
+    "p695_proximity_acceptance_count": 0,
+    "p695_rows_or_theorems_promoted_as_new_evidence": 0,
+    "public_gap_or_residue_label_acceptance_count": 0,
+    "remote_or_gpu_execution_count": 0,
+    "retained_positive_count": 48,
+    "solver_execution_count": 0,
+    "source_union_summary_acceptance_count": 0,
+    "square_gap_retained_positive_controls": 24,
+    "square_gap_search_count": 0,
+    "square_gap_summary_acceptance_count": 0,
+    "summary_negative_controls": 240,
+    "theorem_label_acceptance_count": 0,
+    "unparsable_input_count": 0,
+    "unsupported_factor_claims": 0
+  },
+  "duplicate_boundary": {
+    "duplicate_predecessor_rows_promoted": 0,
+    "p673_rows_used_as_predecessor_inputs_not_new_factor_evidence": true,
+    "p676_rows_used_as_predecessor_inputs_not_new_factor_evidence": true,
+    "p679_rows_used_only_for_explicit_witness_linkage": true,
+    "p679_witness_rows_promoted_as_new_evidence": 0,
+    "p686_p692_p695_used_only_as_duplicate_boundary_context": true
+  },
+  "generated_at": "2026-05-25T05:29:01.238309+00:00",
+  "input_paths": {
+    "p643_report": "problem_643_retained_certificate_minimal_field_schema/workstreams/P643-W01-retained-certificate-minimal-field-schema/report.json",
+    "p673_report": "problem_673_multiplier_retained_direct_gcd_boundary_theorem/workstreams/P673-W01-multiplier-retained-direct-gcd-boundary-theorem/report.json",
+    "p673_rows": "problem_673_multiplier_retained_direct_gcd_boundary_theorem/workstreams/P673-W01-multiplier-retained-direct-gcd-boundary-theorem/direct_gcd_boundary_rows.csv",
+    "p676_report": "problem_676_square_gap_retained_exact_witness_boundary_theorem/workstreams/P676-W01-square-gap-retained-exact-witness-boundary-theorem/report.json",
+    "p676_rows": "problem_676_square_gap_retained_exact_witness_boundary_theorem/workstreams/P676-W01-square-gap-retained-exact-witness-boundary-theorem/square_gap_exact_witness_boundary_rows.csv",
+    "p679_report": "problem_679_family_boundary_p011_factor_certificate_witness_checker/workstreams/P679-W01-family-boundary-p011-witness-checker/report.json",
+    "p679_rows": "problem_679_family_boundary_p011_factor_certificate_witness_checker/workstreams/P679-W01-family-boundary-p011-witness-checker/p011_witness_rows.csv"
+  },
+  "input_sha256": {
+    "p643_report": "700b771b507a7c6a7e0f9f987e4896849dc3b89ea0d3737e2553cb2e71e99ea3",
+    "p673_report": "2c952b04c594789f9811583cba3b6bd36ed7bf2f391e92c6fbbae383e784635e",
+    "p673_rows": "b435a9766bd02931b14d790ab353ab15edb3bdcf38e9deb3d908717fbd9697ca",
+    "p676_report": "6cf62ec95783453169cb4469f2b20f5221239dbddd6e0b8ef4dffcf4bfc242c4",
+    "p676_rows": "a0eb9c1391fd4064d71ae6886c78cbda1738cfb32897262a796b097e72fca2fa",
+    "p679_report": "ac71fd8ad97a2c5883727ab5eaaa092d06942c47c7bf206fb073036fad9dedf5",
+    "p679_rows": "30d11a87758c0a5c6437fca2276107f936d454ca2f1691722381a0936c28557a"
+  },
+  "output_paths": {
+    "lean_skeleton": "problem_700_multiplier_square_gap_retained_exact_witness_direct_gcd_interface/workstreams/P700-W01-multiplier-square-gap-retained-exact-witness-direct-gcd-interface/MultiplierSquareGapRetainedInterface.lean",
+    "multiplier_square_gap_common_witness_rows_csv": "problem_700_multiplier_square_gap_retained_exact_witness_direct_gcd_interface/workstreams/P700-W01-multiplier-square-gap-retained-exact-witness-direct-gcd-interface/multiplier_square_gap_common_witness_rows.csv",
+    "report_json": "problem_700_multiplier_square_gap_retained_exact_witness_direct_gcd_interface/workstreams/P700-W01-multiplier-square-gap-retained-exact-witness-direct-gcd-interface/report.json"
+  },
+  "p643_schema_check": {
+    "required_retained_field_groups_witnessed": true,
+    "used_as_schema_check_not_as_row_evidence": true
+  },
+  "paper_effect": "Adds a bounded two-family retained-interface report, CSV, and Std-only Lean skeleton. It strengthens the paper claim by separating retained multiplier direct-GCD and square-gap exact-witness payload evidence from branch summaries, gap summaries, public labels, theorem names, graph adjacency, filenames, hashes, row order, aggregate counts, schema labels, adjacent-interface proximity, and prose.",
+  "problem_id": "problem_700",
+  "row_counts": {
+    "csv_rows_emitted": 288,
+    "p673_denied_control_rows": 114,
+    "p673_retained_direct_gcd_positive_rows": 24,
+    "p676_denied_control_rows": 126,
+    "p676_retained_exact_witness_positive_rows": 24,
+    "p679_witness_rows_indexed": 48
+  },
+  "schema_version": "p700_multiplier_square_gap_retained_exact_witness_direct_gcd_interface_v1",
+  "status": "pass",
+  "witness_join_policy": {
+    "join_keys": [
+      "source_family",
+      "explicit_source_row_or_fixture_id"
+    ],
+    "multiplier_rows": "P673 retained positives join to P679 multiplier accepted rows by exact P673 source row identity.",
+    "p679_rows_promoted_as_new_evidence": 0,
+    "square_gap_rows": "P676 retained positives join to explicit P679 square_gap P664 support links by the retained P650 row identity prefix; P679 support links are guards only and are not promoted as new factor evidence."
+  },
+  "work_order_id": "P700-W01-multiplier-square-gap-retained-exact-witness-direct-gcd-interface"
+}

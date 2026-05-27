@@ -1,0 +1,33 @@
+claims:
+- id: P174-C01
+  status: checked
+  type: mixed_cpu_replay_and_lean_bridge
+  statement: >-
+    P174-W01 gives a finite endpoint-permission normal form over retained
+    P078/P090/P111 predecessor artifacts: endpoint permission is promoted only
+    for rows cross-checked to exact close-prime first-success evidence, while
+    public-window-only, rounding-policy-only, adaptive/supplied/factor-seeded,
+    balanced-gap-lower-bound-only, and unsupported endpoint constructors are
+    denied.
+  evidence:
+  - path: problem_174_fermat_window_endpoint_normal_form_kernel/workstreams/P174-W01-fermat-endpoint-normal-form-lean-bridge/fermat_endpoint_normal_form_replay.py
+  - path: problem_174_fermat_window_endpoint_normal_form_kernel/workstreams/P174-W01-fermat-endpoint-normal-form-lean-bridge/fermat_endpoint_normal_form_report.json
+  - path: problem_174_fermat_window_endpoint_normal_form_kernel/workstreams/P174-W01-fermat-endpoint-normal-form-lean-bridge/fermat_endpoint_normal_form_bridge.lean
+    theorem: endpointPermission_iff_exact_close_prime_first_success_evidence
+  - path: problem_174_fermat_window_endpoint_normal_form_kernel/workstreams/P174-W01-fermat-endpoint-normal-form-lean-bridge/RESULT.md
+  verification:
+  - command: python3 problem_174_fermat_window_endpoint_normal_form_kernel/workstreams/P174-W01-fermat-endpoint-normal-form-lean-bridge/fermat_endpoint_normal_form_replay.py --self-test
+    result: pass
+  - command: python3 problem_174_fermat_window_endpoint_normal_form_kernel/workstreams/P174-W01-fermat-endpoint-normal-form-lean-bridge/fermat_endpoint_normal_form_replay.py --self-test --update-manifest
+    result: pass
+  - command: lean problem_174_fermat_window_endpoint_normal_form_kernel/workstreams/P174-W01-fermat-endpoint-normal-form-lean-bridge/fermat_endpoint_normal_form_bridge.lean
+    result: pass
+  - command: rg -n "s[o]rry|adm[i]t|ax[i]om|uns[a]fe" problem_174_fermat_window_endpoint_normal_form_kernel/workstreams/P174-W01-fermat-endpoint-normal-form-lean-bridge
+    result: no_matches
+  boundaries:
+  - Finite retained P078/P090/P111 rows and P174 guard constructors only.
+  - P111 generated variants are consumed as the checked aggregate report row,
+    not as individually re-expanded P174 source rows.
+  - No public close-prime detector, broad Fermat scan, asymptotic speed-up,
+    Coppersmith/lattice/GNFS progress, GPU or remote-compute result, or
+    practical RSA-break claim is made.

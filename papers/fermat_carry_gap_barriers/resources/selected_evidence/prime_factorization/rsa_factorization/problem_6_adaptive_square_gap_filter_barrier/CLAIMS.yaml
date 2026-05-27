@@ -1,0 +1,45 @@
+claims:
+- id: P006-W01-periodic-transcript-benchmark
+  status: supported_by_artifact
+  type: empirical_barrier
+  statement: >-
+    For the named P006-W01 policies with transcript length t <= 4 and modulus
+    products in {105, 1155, 15015}, the deterministic CPU benchmark found no
+    zero-false-negative adaptive selector that beats the P002 fixed
+    modulus-product QR baseline by 10x; all 504 period audits verified the
+    induced rule repeats with period M after transcript warmup.
+  evidence:
+  - rsa_factorization/problem_6_adaptive_square_gap_filter_barrier/artifacts/adaptive_transcript_benchmark.py
+  - rsa_factorization/problem_6_adaptive_square_gap_filter_barrier/artifacts/adaptive_transcript_results.json
+  - rsa_factorization/problem_6_adaptive_square_gap_filter_barrier/artifacts/adaptive_transcript_summary.md
+  - rsa_factorization/problem_6_adaptive_square_gap_filter_barrier/workstreams/P006-W01-adaptive-transcript-benchmark/RESULT.md
+  verification:
+  - python3 rsa_factorization/problem_6_adaptive_square_gap_filter_barrier/artifacts/adaptive_transcript_benchmark.py --self-test
+  - python3 rsa_factorization/problem_6_adaptive_square_gap_filter_barrier/artifacts/adaptive_transcript_benchmark.py --bits 40,64,80,96,128,160 --max-modulus-product 15015 --max-transcript 4
+  - python3 -m json.tool rsa_factorization/problem_6_adaptive_square_gap_filter_barrier/artifacts/adaptive_transcript_results.json >/dev/null
+  boundary: >-
+    This is not a theorem about all adaptive filters and not an RSA speed-up.
+    It covers only the named deterministic policies, generated close and
+    balanced-random samples, transcript length t <= 4, and modulus products
+    <= 15015.
+- id: P006-W02-periodic-transcript-lean-barrier
+  status: supported_by_artifact
+  type: formal_barrier
+  statement: >-
+    For any observation stream with period M, any Boolean rule depending only on
+    the current observation and the previous t observations has period M after
+    warmup t; after shifting the scan origin by t, the induced rule is a fixed
+    periodic predicate and satisfies P002-style complete-period survivor counts
+    and arbitrary-interval endpoint bounds.
+  evidence:
+  - rsa_factorization/problem_6_adaptive_square_gap_filter_barrier/workstreams/P006-W02-periodic-transcript-lean-barrier/periodic_transcript_barrier.lean
+  - rsa_factorization/problem_6_adaptive_square_gap_filter_barrier/workstreams/P006-W02-periodic-transcript-lean-barrier/RESULT.md
+  verification:
+  - lean rsa_factorization/problem_6_adaptive_square_gap_filter_barrier/workstreams/P006-W02-periodic-transcript-lean-barrier/periodic_transcript_barrier.lean
+  - rg -n "sorry|admit" rsa_factorization/problem_6_adaptive_square_gap_filter_barrier/workstreams/P006-W02-periodic-transcript-lean-barrier
+  boundary: >-
+    This theorem is abstract over the observation alphabet. It applies to the
+    P006-W01 QR-mask policies because those masks are determined by a mod M for
+    fixed N and fixed modulus product M, but the Lean file does not formalize QR
+    masks, squarefree products, CRT, Fermat soundness, trained/oracle adaptive
+    state, unbounded memory, practical RSA breaking, or asymptotic speed-up.

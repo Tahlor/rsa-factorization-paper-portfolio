@@ -1,0 +1,95 @@
+problem:
+  id: problem_700
+  title: "Multiplier/Square-Gap Retained Exact-Witness Direct-GCD Interface"
+  slug: multiplier_square_gap_retained_exact_witness_direct_gcd_interface
+  created_at: 2026-05-25T04:50:43Z
+  source_candidate: "candidate_multiplier_square_gap_retained_exact_witness_direct_gcd_interface_20260525T044249Z"
+  contribution_route: "unpublished_formalization"
+  source_type: "self_originated"
+  summary: |-
+    Formalize a common interface for multiplier retained direct-GCD rows and square-gap retained exact-witness rows, distinguishing retained payload evidence from branch and gap summaries.
+  domain: "cryptanalysis"
+  field: "cryptanalysis"
+  progress_mode: "lean_proof"
+  success_metric: |-
+    Report covers exact_witness_family_count=2, multiplier_retained_positive_controls>=24, square_gap_retained_positive_controls>=24, summary_negative_controls>=96, p011_witness_link_count>=48, accepted_rows_missing_common_field_count=0, branch_or_gap_summary_acceptance_count=0, invented_payload_count=0, duplicate_predecessor_rows_promoted=0, solver_execution_count=0, unsupported_factor_claims=0, and Lean checks retained-interface sufficiency plus summary rejection stubs.
+  baseline: |-
+    P673 multiplier retained direct-GCD boundary theorem, P676 square-gap retained exact-witness boundary theorem, P643 retained field schema, P679 P011 witness checker, P692 multiplier/square-gap branch-summary nontransfer, P686 multiplier/phi-lambda interface, and P695 Coppersmith/square-gap interface.
+  selection_score: "8"
+  selection_rationale: |-
+    The graph supports this as a nonduplicate successor to P692: it moves from falsifying summary transfer to checking a retained certificate interface. That gives the frontier a bounded positive theorem surface rather than another import-denial table.
+  first_artifact: |-
+    CPU-local report/CSV plus Std-only Lean skeleton over P673/P676/P643/P679 defining shared retained direct-GCD/exact-witness obligations.
+  claim_boundary: |-
+    Finite multiplier/square-gap retained exact-witness direct-GCD interface over completed toy RSA-semiprime artifacts only; no multiplier search, Fermat scanning, square-gap search, factor search, Coppersmith/lattice/GNFS execution, remote compute, or practical RSA-break claim.
+  stop_condition: |-
+    Stop after one interface artifact, or earlier if the exact P673/P676 retained-interface predicate already exists, if retained fields must be invented, or if branch-summary or gap-summary rows validate.
+  paper_potential: |-
+    Appendix potential: a precise bridge showing when multiplier direct-GCD evidence and square-gap exact witnesses are retained factor-certificate evidence, and why branch or gap summaries are insufficient.
+  next_thread_to_tug: |-
+    Closed by manager consolidation review on 2026-05-25T05:44:22Z. Use W01 as supporting appendix material in the fermat_carry_gap_barriers lane; do not open a W02 unless a future graph refresh identifies a genuinely new nonduplicate retained row class.
+  right_problem_rationale: |-
+    It belongs in the frontier as a bounded RSA-semiprime factor-certificate bridge, not as multiplier search, Fermat scanning, or routine tuning.
+  deprecation_check: |-
+    Not already solved: P692 is a branch-summary nontransfer result and P673/P676 are family-local theorem surfaces; the graph lacks a positive retained direct-GCD/exact-witness interface. Deprecate if W01 only repeats P692, concatenates rows, invents fields, or becomes prose packaging.
+  source_motivation: |-
+    P673 isolates multiplier retained direct-GCD positives and branch-summary denials, while P676 isolates square-gap exact-witness positives and gap-summary denials. P692 tests branch-summary nontransfer to square-gap, but the graph lacks a retained direct-GCD/exact-witness interface over P673/P676.
+  data_and_compute_plan: |-
+    Create workstreams/W01-multiplier-square-gap-retained-exact-witness-direct-gcd-interface/build_multiplier_square_gap_interface.py, then run python3 workstreams/W01-multiplier-square-gap-retained-exact-witness-direct-gcd-interface/build_multiplier_square_gap_interface.py --p673-report problem_673_multiplier_retained_direct_gcd_boundary_theorem/workstreams/P673-W01-multiplier-retained-direct-gcd-boundary-theorem/report.json --p673-rows problem_673_multiplier_retained_direct_gcd_boundary_theorem/workstreams/P673-W01-multiplier-retained-direct-gcd-boundary-theorem/direct_gcd_boundary_rows.csv --p676-report problem_676_square_gap_retained_exact_witness_boundary_theorem/workstreams/P676-W01-square-gap-retained-exact-witness-boundary-theorem/report.json --p676-rows problem_676_square_gap_retained_exact_witness_boundary_theorem/workstreams/P676-W01-square-gap-retained-exact-witness-boundary-theorem/square_gap_exact_witness_boundary_rows.csv --p643-report problem_643_retained_certificate_minimal_field_schema/workstreams/P643-W01-retained-certificate-minimal-field-schema/report.json --p679-report problem_679_family_boundary_p011_factor_certificate_witness_checker/workstreams/P679-W01-family-boundary-p011-witness-checker/report.json --p679-rows problem_679_family_boundary_p011_factor_certificate_witness_checker/workstreams/P679-W01-family-boundary-p011-witness-checker/p011_witness_rows.csv --out-json workstreams/W01-multiplier-square-gap-retained-exact-witness-direct-gcd-interface/report.json --out-csv workstreams/W01-multiplier-square-gap-retained-exact-witness-direct-gcd-interface/common_direct_witness_rows.csv --out-lean workstreams/W01-multiplier-square-gap-retained-exact-witness-direct-gcd-interface/MultiplierSquareGapRetainedInterface.lean; python3 -m json.tool workstreams/W01-multiplier-square-gap-retained-exact-witness-direct-gcd-interface/report.json >/tmp/multiplier_square_gap_interface_check.json; lean workstreams/W01-multiplier-square-gap-retained-exact-witness-direct-gcd-interface/MultiplierSquareGapRetainedInterface.lean.
+  graph_family: |-
+    multiplier_factor_certificate
+  predecessor_spine: |-
+    P011, P643, P673, P676, P679, P686, P692, P695
+  graph_duplicate_check: |-
+    Manager rechecked 2026-05-25T05:44:22Z against portfolio_graph.md, duplicate_risk_report.md, watch_status.json, research_directions.md/json, archive_index.md, and the fermat_carry_gap_barriers context pack generated at 2026-05-25T05:41:25+00:00 / 2026-05-25T05:41:26+00:00. The graph includes P700 as dashboard-active and duplicate-review gated. The predecessor spine remains P011/P643/P673/P676/P679/P686/P692/P695. P692 covers multiplier/square-gap branch-summary nontransfer, P686 covers multiplier/phi-lambda retained direct certificates, and P695 covers Coppersmith/square-gap retained exact witnesses. W01 produced the intended direct P673/P676 retained direct-GCD/exact-witness common-interface artifact with P643/P679/P011 guards and zero predecessor-row promotion, zero summary/proximity acceptance, zero invented or inferred fields, zero solver/search execution, and zero unsupported factor claims. The route is therefore consolidated and closed as supporting appendix evidence; no W02 is open.
+  graph_new_artifact_delta: |-
+    W01 emitted the multiplier/square-gap retained-interface report/CSV/Lean skeleton over accepted retained rows, not another summary nontransfer matrix; manager consolidation marks this as supporting appendix material rather than an active solver route.
+  paper_lane: fermat_carry_gap_barriers
+  research_direction_priority: 59
+  main_search_effort: manager_review_only
+  duplicate_policy: manager_review
+  manager_decision: consolidate
+  manager_action: mark_supporting
+  manager_decision_basis: |-
+    The assigned lane already asks for manager-review-only consolidation. W01 satisfies the one-artifact stop condition and is nonduplicate only as a bounded P673/P676 retained-interface bridge. It should be cited as supporting appendix evidence for the Fermat/square-gap/carry paper lane, not kept active for more solver work, merged into an unrelated active route, or archived as duplicate.
+  source_paths_or_urls:
+    - agent_system.yaml
+    - agent_scheduler/RESEARCH_AGENT_SYSTEM.md
+    - agent_scheduler/PROBLEM_SELECTION_STANDARDS.md
+    - agent_scheduler/prompts/researcher_turn.md
+    - ../reports/portfolio_graph/portfolio_graph.md
+    - ../reports/portfolio_graph/duplicate_risk_report.md
+    - ../reports/portfolio_graph/watch_status.json
+    - problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W03-json-to-lean-fixture-emitter/RESULT.md
+    - problem_643_retained_certificate_minimal_field_schema/workstreams/P643-W01-retained-certificate-minimal-field-schema/report.json
+    - problem_673_multiplier_retained_direct_gcd_boundary_theorem/workstreams/P673-W01-multiplier-retained-direct-gcd-boundary-theorem/report.json
+    - problem_673_multiplier_retained_direct_gcd_boundary_theorem/workstreams/P673-W01-multiplier-retained-direct-gcd-boundary-theorem/direct_gcd_boundary_rows.csv
+    - problem_676_square_gap_retained_exact_witness_boundary_theorem/workstreams/P676-W01-square-gap-retained-exact-witness-boundary-theorem/report.json
+    - problem_676_square_gap_retained_exact_witness_boundary_theorem/workstreams/P676-W01-square-gap-retained-exact-witness-boundary-theorem/square_gap_exact_witness_boundary_rows.csv
+    - problem_679_family_boundary_p011_factor_certificate_witness_checker/workstreams/P679-W01-family-boundary-p011-witness-checker/report.json
+    - problem_679_family_boundary_p011_factor_certificate_witness_checker/workstreams/P679-W01-family-boundary-p011-witness-checker/p011_witness_rows.csv
+  publication_triage:
+    schema_version: publication_triage_v1
+    source: manager_consolidation_review_20260525T054422Z
+    abstract: |-
+      P700 is closed after manager consolidation of a checked finite common interface between multiplier retained direct-GCD evidence and square-gap retained exact-witness evidence. W01 emitted a CPU-local report, normalized CSV, and Std-only Lean skeleton over completed P673 and P676 rows, guarded by P643 retained-field support and P679/P011 witness links. The artifact records 24 accepted multiplier positives, 24 accepted square-gap positives, 240 denied summary/mutation/support controls, 48 P679/P011 witness links, and zero accepted missing-field, summary-only, invented, inferred, predecessor-promotion, search/execution, or unsupported-factor counters. The result is supporting appendix evidence for the fermat_carry_gap_barriers lane; no factorization result is claimed.
+    what_happened: "Worker W01 completed at 2026-05-25T05:29:16Z with a checked report/CSV/Std-only Lean artifact and no blocker; manager review at 2026-05-25T05:44:22Z consolidated it as supporting appendix evidence."
+    why_it_matters: |-
+      Appendix potential: a precise bridge showing when multiplier direct-GCD evidence and square-gap exact witnesses are retained factor-certificate evidence, and why branch or gap summaries are insufficient.
+    stopped_because: "The one-artifact stop condition is met. Graph and lane review found duplicate pressure but no missing nonduplicate solver obligation beyond W01; further worker work would be packaging or predecessor replay."
+    stop_category: goal_achieved
+    stop_label: "closed after checked retained-interface artifact"
+    recommendation: appendix_or_footnote
+    recommendation_label: "Use as supporting appendix evidence in the Fermat/square-gap/carry barriers paper"
+    meta_review_score_100: 79
+    novelty_usefulness_score_100: 80
+    progress_score_100: 100
+    confidence_score_100: 79
+    evidence_kind: mixed_evidence
+    evidence_label: "Checked report/CSV plus Std-only Lean skeleton"
+    started_at: "2026-05-25T04:50:43Z"
+    stopped_at: "2026-05-25T05:44:22Z"
+
+status:
+  lifecycle: closed
+  manager_review_required: false

@@ -1,0 +1,53 @@
+{
+  "artifacts": [
+    {
+      "bytes": 4889,
+      "description": "Std-only Lean certificate proving the minimum same-parity midpoint first-success theorem.",
+      "path": "problem_69_multiplier_same_parity_minimum_offset_gate/workstreams/P069-W01-same-parity-minimum-offset-gate/same_parity_minimum_offset_gate.lean",
+      "sha256": "9965d379b8a7d0bab2d03cbcef8c556ea63adc3a83c08a206fc65b54c53ca470"
+    },
+    {
+      "bytes": 12363,
+      "description": "CPU-only replay script joining retained P034/P017 rows and enumerating same-parity factor pairs of retained toy kN fixtures.",
+      "path": "problem_69_multiplier_same_parity_minimum_offset_gate/workstreams/P069-W01-same-parity-minimum-offset-gate/replay_same_parity_minimum_offsets.py",
+      "sha256": "f2ffd9d0fe573aef784747f9d94d9cce547d0f44bfd92ea5121d2ff5b171a324"
+    },
+    {
+      "bytes": 137952,
+      "description": "Compact replay report: 240 joined rows, 51 square-found rows, 70 mod-4 skips, 119 scan-cap rows, and zero mismatches.",
+      "path": "problem_69_multiplier_same_parity_minimum_offset_gate/workstreams/P069-W01-same-parity-minimum-offset-gate/same_parity_minimum_offset_replay.json",
+      "sha256": "6803b572f7c08c6ee8d4b2eff2875d4f3a9fbaea1b08be731d9c8ae89758bff5"
+    },
+    {
+      "bytes": 4277,
+      "description": "Workstream result note with commands, theorem names, replay counts, claim boundaries, and paper effect.",
+      "path": "problem_69_multiplier_same_parity_minimum_offset_gate/workstreams/P069-W01-same-parity-minimum-offset-gate/RESULT.md",
+      "sha256": "acd4c34f9ced4ed333684941ba8d7fd482df8bfd429baff302b16af0a7d6da1c"
+    }
+  ],
+  "command_lines": [
+    "lean problem_69_multiplier_same_parity_minimum_offset_gate/workstreams/P069-W01-same-parity-minimum-offset-gate/same_parity_minimum_offset_gate.lean",
+    "rg -n \"s[o]rry|adm[i]t|ax[i]om|uns[a]fe\" problem_69_multiplier_same_parity_minimum_offset_gate/workstreams/P069-W01-same-parity-minimum-offset-gate",
+    "python3 problem_69_multiplier_same_parity_minimum_offset_gate/workstreams/P069-W01-same-parity-minimum-offset-gate/replay_same_parity_minimum_offsets.py --write-json",
+    "python3 -m json.tool problem_69_multiplier_same_parity_minimum_offset_gate/workstreams/P069-W01-same-parity-minimum-offset-gate/same_parity_minimum_offset_replay.json >/dev/null",
+    "python3 -m json.tool problem_69_multiplier_same_parity_minimum_offset_gate/artifacts/manifest.json >/dev/null"
+  ],
+  "created_at": "2026-05-22T09:07:17Z",
+  "parameters": {
+    "p017_source_json": "problem_17_public_multiplier_near_square_bias_barrier/artifacts/public_near_square_multiplier_results.json",
+    "p017_source_sha256": "9778821e8a0a944fe575409a038644ccf292b738a3d410e29a0d16b97acc9108",
+    "p034_source_json": "problem_34_multiplier_fermat_offset_transfer_barrier/workstreams/P034-W01-factor-pair-offset-transfer/p017_multiplier_offset_replay.json",
+    "p034_source_sha256": "8fc928c6c502683b18f5a0610b93b25c8f2039d20edaf35c1f55cdbe31d0920f",
+    "retained_rows": 240,
+    "scan_cap_source": "per-row P017 scan_cap",
+    "square_found_rows": 51,
+    "mod4_no_square_rows": 70,
+    "scan_cap_exhausted_rows": 119,
+    "square_row_minimum_offset_mismatches": 0,
+    "mod4_mismatches": 0
+  },
+  "problem": "problem_69",
+  "updated_at": "2026-05-22T09:26:00Z",
+  "updated_by": "problem_69_worker_1",
+  "work_order_id": "P069-W01-same-parity-minimum-offset-gate"
+}

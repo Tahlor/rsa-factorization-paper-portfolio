@@ -1,0 +1,158 @@
+{
+  "artifacts": [
+    {
+      "id": "P751-W01-p679-composite-guard-cutset-lean-surface",
+      "type": "worker_artifact",
+      "status": "complete",
+      "schema_version": "p751_p679_composite_guard_cutset_manifest_v1",
+      "claim_boundary": "Finite transition-aware guard-cutset theorem/index over completed toy RSA-semiprime P679/P011/P643/P722/P732/P742/P743/P744/P750 local artifacts only. No certificate discovery, factor search, leakage discovery, relation generation, Coppersmith/lattice/GNFS execution, GPU/remote compute, paid APIs, private credentials, bounties, leaderboards, routine tuning, statistical cryptanalysis claim, or practical RSA-break claim.",
+      "publication_effect": "adds mixed JSON/CSV/Lean guard-cutset bridge evidence for the certificate-control lane",
+      "counters": {
+        "p750_closure_state_count": 30,
+        "p750_transition_family_count": 15,
+        "p743_guard_witness_rows": 6,
+        "p744_proper_guard_subset_count": 63,
+        "guard_cutset_rows": 30,
+        "closure_states_without_cutset": 0,
+        "missing_input_count": 0,
+        "unparsable_input_count": 0,
+        "inferred_identity_count": 0,
+        "invented_field_count": 0,
+        "predecessor_rows_promoted_as_new_factor_evidence": 0,
+        "solver_execution_count": 0,
+        "factor_search_count": 0,
+        "coppersmith_execution_count": 0,
+        "lattice_reduction_execution_count": 0,
+        "gnfs_execution_count": 0,
+        "remote_or_gpu_execution_count": 0,
+        "unsupported_factor_claims": 0
+      },
+      "blockers": [],
+      "duplicate_boundary": {
+        "nonduplicate_delta": "transition-aware P750 closure-state to P742/P743/P744 guard-cutset join",
+        "p743_p744_p750_reprinted_as_final_artifact": false,
+        "predecessor_rows_promoted_as_new_factor_evidence": 0
+      },
+      "input_paths": [
+        "agent_scheduler/RESEARCH_AGENT_SYSTEM.md",
+        "agent_scheduler/PAPER_DEVELOPMENT_PROTOCOL.md",
+        "agent_scheduler/prompts/worker_turn_v2.md",
+        "../reports/portfolio_graph/portfolio_graph.md",
+        "../reports/portfolio_graph/duplicate_risk_report.md",
+        "../reports/portfolio_graph/watch_status.json",
+        "../reports/research_directions/research_directions.md",
+        "../reports/research_directions/archive_index.md",
+        "../reports/research_directions/research_directions.json",
+        "../reports/research_directions/papers/cross_family_controls.md",
+        "problem_751_p679_composite_guard_cutset_lean_surface/work_orders/P751-W01-p679-composite-guard-cutset-lean-surface.yaml",
+        "problem_750_p679_composite_non_evidence_closure_falsifier/workstreams/P750-W01-p679-composite-non-evidence-closure-falsifier/report.json",
+        "problem_750_p679_composite_non_evidence_closure_falsifier/workstreams/P750-W01-p679-composite-non-evidence-closure-falsifier/composite_non_evidence_closure_rows.csv",
+        "problem_742_p679_package_integrity_iff_lean_theorem/workstreams/P742-W01-p679-package-integrity-iff-lean-theorem/report.json",
+        "problem_742_p679_package_integrity_iff_lean_theorem/workstreams/P742-W01-p679-package-integrity-iff-lean-theorem/p679_package_integrity_index.csv",
+        "problem_743_p679_package_integrity_guard_irredundancy_theorem/workstreams/P743-W01-p679-package-integrity-guard-irredundancy-theorem/report.json",
+        "problem_743_p679_package_integrity_guard_irredundancy_theorem/workstreams/P743-W01-p679-package-integrity-guard-irredundancy-theorem/p679_guard_irredundancy_witnesses.csv",
+        "problem_744_p679_guard_subset_lattice_theorem/workstreams/P744-W01-p679-guard-subset-lattice-theorem/report.json",
+        "problem_744_p679_guard_subset_lattice_theorem/workstreams/P744-W01-p679-guard-subset-lattice-theorem/p679_guard_subset_lattice.csv"
+      ],
+      "output_paths": [
+        {
+          "kind": "builder",
+          "path": "problem_751_p679_composite_guard_cutset_lean_surface/workstreams/P751-W01-p679-composite-guard-cutset-lean-surface/build_p679_composite_guard_cutset.py",
+          "bytes": 17165,
+          "sha256": "e06876c88d2e124c0f2b42adf3c46b8ce2e033aed0eb6cc9e436d373e71c0e53"
+        },
+        {
+          "kind": "report_json",
+          "path": "problem_751_p679_composite_guard_cutset_lean_surface/workstreams/P751-W01-p679-composite-guard-cutset-lean-surface/report.json",
+          "bytes": 7052,
+          "sha256": "c98ebd031d529373a235659ad8b04e1a7161e40417b9d1305c18c9dc520683f9"
+        },
+        {
+          "kind": "guard_cutset_rows_csv",
+          "path": "problem_751_p679_composite_guard_cutset_lean_surface/workstreams/P751-W01-p679-composite-guard-cutset-lean-surface/guard_cutset_rows.csv",
+          "rows": 30,
+          "bytes": 30773,
+          "sha256": "bdb81d0f6a79ebcdbf890f1412dcb52812ccd3946fa11dea6e5d53d5d89cfc83"
+        },
+        {
+          "kind": "lean_skeleton",
+          "path": "problem_751_p679_composite_guard_cutset_lean_surface/workstreams/P751-W01-p679-composite-guard-cutset-lean-surface/P679CompositeGuardCutset.lean",
+          "bytes": 1453,
+          "sha256": "95f4f5d090350d47f0846f8704c214d80e9041f99b9819f50145908178ab0035"
+        },
+        {
+          "kind": "result_note",
+          "path": "problem_751_p679_composite_guard_cutset_lean_surface/workstreams/P751-W01-p679-composite-guard-cutset-lean-surface/RESULT.md",
+          "bytes": 4543,
+          "sha256": "b1be906acd35c09f162cfb72d1a492fb8024e5366dca9ad019c3c70f1de63743"
+        },
+        {
+          "kind": "status",
+          "path": "problem_751_p679_composite_guard_cutset_lean_surface/STATUS.md",
+          "bytes": 904,
+          "sha256": "3c6dc1220a2e4ed439e804a7cc6ebc4c601a39acc51469c6041f211b399db3ce"
+        },
+        {
+          "kind": "claims",
+          "path": "problem_751_p679_composite_guard_cutset_lean_surface/CLAIMS.yaml",
+          "bytes": 1422,
+          "sha256": "73f62ee37f102f6e208d3c4a35cf7fe7b0b7b9894d4a5083534d2f59b0220ed7"
+        },
+        {
+          "kind": "backlog",
+          "path": "problem_751_p679_composite_guard_cutset_lean_surface/BACKLOG.md",
+          "bytes": 460,
+          "sha256": "73651e43403acc405f90fe67036accf2e9da28c7c28f18231b9cd53e98965fa7"
+        },
+        {
+          "kind": "handoff",
+          "path": "problem_751_p679_composite_guard_cutset_lean_surface/HANDOFF.md",
+          "bytes": 996,
+          "sha256": "293dd79f603641625f3abbfb5f7d8ab49b4f0c1f81ab1658191338aa499a1746"
+        },
+        {
+          "kind": "paper_plan",
+          "path": "problem_751_p679_composite_guard_cutset_lean_surface/PAPER_PLAN.md",
+          "bytes": 1888,
+          "sha256": "80e305108b47e986587ced1d3e0439cae6fa3f4e6dea72d9d910f256b22109fe"
+        },
+        {
+          "kind": "working_paper",
+          "path": "problem_751_p679_composite_guard_cutset_lean_surface/WORKING_PAPER.md",
+          "bytes": 1044,
+          "sha256": "d6c55d18f6c19eb7ff3fdd44fb9a5aa937dc4334d6bdf970e706dedff8e8edfb"
+        },
+        {
+          "kind": "dead_end_ledger",
+          "path": "problem_751_p679_composite_guard_cutset_lean_surface/DEAD_END_LEDGER.md",
+          "bytes": 589,
+          "sha256": "67ba810447eeda39ca2769333eee595b8750a419011573543697fbdc618d4f1f"
+        },
+        {
+          "kind": "problem_state",
+          "path": "problem_751_p679_composite_guard_cutset_lean_surface/PROBLEM.yaml",
+          "bytes": 12428,
+          "sha256": "0b493f7c42f70738853fb153dae85aa5023c7f763f75e41b54fc581a77cad64b"
+        },
+        {
+          "kind": "work_order",
+          "path": "problem_751_p679_composite_guard_cutset_lean_surface/work_orders/P751-W01-p679-composite-guard-cutset-lean-surface.yaml",
+          "bytes": 12898,
+          "sha256": "c855517b9766f954230531c5a20047cfceb38311caa583700ed8853c13c2b3ab"
+        }
+      ],
+      "validation": [
+        "python3 build_p679_composite_guard_cutset.py with the work-order arguments",
+        "python3 -m json.tool report.json",
+        "python3 CSV header and at-least-30-row parse check",
+        "lean P679CompositeGuardCutset.lean",
+        "python3 -m json.tool artifacts/manifest.json",
+        "rg forbidden-token scan over W01 workstream"
+      ]
+    }
+  ],
+  "created_at": "2026-05-26T01:19:29Z",
+  "updated_at": "2026-05-26T01:32:08Z",
+  "problem": "problem_751",
+  "work_order_id": "P751-W01-p679-composite-guard-cutset-lean-surface"
+}

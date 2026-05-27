@@ -1,0 +1,122 @@
+{
+  "artifacts": [
+    {
+      "blockers": [],
+      "command_lines": [
+        "python3 problem_695_coppersmith_square_gap_exact_witness_common_interface/workstreams/P695-W01-coppersmith-square-gap-exact-witness-common-interface/build_coppersmith_square_gap_interface.py --p643-report problem_643_retained_certificate_minimal_field_schema/workstreams/P643-W01-retained-certificate-minimal-field-schema/report.json --p666-report problem_666_coppersmith_retained_exact_root_boundary_theorem/workstreams/P666-W01-coppersmith-retained-exact-root-boundary-theorem/report.json --p666-rows problem_666_coppersmith_retained_exact_root_boundary_theorem/workstreams/P666-W01-coppersmith-retained-exact-root-boundary-theorem/exact_root_boundary_rows.csv --p676-report problem_676_square_gap_retained_exact_witness_boundary_theorem/workstreams/P676-W01-square-gap-retained-exact-witness-boundary-theorem/report.json --p676-rows problem_676_square_gap_retained_exact_witness_boundary_theorem/workstreams/P676-W01-square-gap-retained-exact-witness-boundary-theorem/square_gap_exact_witness_boundary_rows.csv --p679-report problem_679_family_boundary_p011_factor_certificate_witness_checker/workstreams/P679-W01-family-boundary-p011-witness-checker/report.json --p679-rows problem_679_family_boundary_p011_factor_certificate_witness_checker/workstreams/P679-W01-family-boundary-p011-witness-checker/p011_witness_rows.csv --out-json problem_695_coppersmith_square_gap_exact_witness_common_interface/workstreams/P695-W01-coppersmith-square-gap-exact-witness-common-interface/report.json --out-csv problem_695_coppersmith_square_gap_exact_witness_common_interface/workstreams/P695-W01-coppersmith-square-gap-exact-witness-common-interface/coppersmith_square_gap_common_rows.csv --out-lean problem_695_coppersmith_square_gap_exact_witness_common_interface/workstreams/P695-W01-coppersmith-square-gap-exact-witness-common-interface/CoppersmithSquareGapExactWitnessInterface.lean",
+        "python3 -m json.tool problem_695_coppersmith_square_gap_exact_witness_common_interface/workstreams/P695-W01-coppersmith-square-gap-exact-witness-common-interface/report.json >/tmp/p695_coppersmith_square_gap_common_interface_report_check.json",
+        "python3 - <<'PY' ... csv DictReader header/nonempty check ... PY",
+        "lean problem_695_coppersmith_square_gap_exact_witness_common_interface/workstreams/P695-W01-coppersmith-square-gap-exact-witness-common-interface/CoppersmithSquareGapExactWitnessInterface.lean",
+        "python3 -m json.tool problem_695_coppersmith_square_gap_exact_witness_common_interface/artifacts/manifest.json >/tmp/p695_manifest_check.json",
+        "rg -n \"s[o]rry|adm[i]t|ax[i]om|uns[a]fe\" problem_695_coppersmith_square_gap_exact_witness_common_interface/workstreams/P695-W01-coppersmith-square-gap-exact-witness-common-interface || true"
+      ],
+      "counters": {
+        "accepted_rows_missing_common_field_count": 0,
+        "aggregate_count_acceptances": 0,
+        "coppersmith_denied_control_rows": 491,
+        "coppersmith_execution_count": 0,
+        "coppersmith_retained_positive_controls": 24,
+        "duplicate_predecessor_rows_promoted": 0,
+        "exact_witness_family_count": 2,
+        "factor_search_count": 0,
+        "fermat_search_count": 0,
+        "field_inference_count": 0,
+        "filename_hash_or_row_order_acceptances": 0,
+        "gnfs_execution_count": 0,
+        "graph_adjacency_acceptances": 0,
+        "invented_payload_count": 0,
+        "invented_row_identity_count": 0,
+        "invented_source_identity_count": 0,
+        "invented_witness_link_count": 0,
+        "lattice_reduction_execution_count": 0,
+        "missing_input_count": 0,
+        "p011_witness_link_count": 48,
+        "p679_rows_promoted_as_new_evidence": 0,
+        "p685_or_p690_proximity_acceptances": 0,
+        "remote_or_gpu_execution_count": 0,
+        "retained_positive_count": 48,
+        "root_label_or_gap_summary_acceptance_count": 0,
+        "solver_execution_count": 0,
+        "square_gap_denied_control_rows": 126,
+        "square_gap_retained_positive_controls": 24,
+        "summary_negative_controls": 617,
+        "theorem_label_only_acceptances": 0,
+        "unparsable_input_count": 0,
+        "unsupported_factor_claims": 0
+      },
+      "duplicate_boundary": {
+        "duplicate_predecessor_rows_promoted": 0,
+        "nonduplicate_delta": "direct two-family exact-witness common predicate and normalized row table over explicit P666/P676 retained payloads and P679 witness links",
+        "p666_rows_replayed_as_new_evidence": 0,
+        "p676_rows_replayed_as_new_evidence": 0,
+        "p679_rows_promoted_as_new_evidence": 0,
+        "p685_or_p690_proximity_acceptances": 0
+      },
+      "id": "P695-W01-coppersmith-square-gap-exact-witness-common-interface",
+      "input_digests": {
+        "problem_643_retained_certificate_minimal_field_schema/workstreams/P643-W01-retained-certificate-minimal-field-schema/report.json": "700b771b507a7c6a7e0f9f987e4896849dc3b89ea0d3737e2553cb2e71e99ea3",
+        "problem_666_coppersmith_retained_exact_root_boundary_theorem/workstreams/P666-W01-coppersmith-retained-exact-root-boundary-theorem/exact_root_boundary_rows.csv": "e38fb3c63aec3e8d6ff6ff5ca7ce16f00aaf6c4322c88343df3256b16054a169",
+        "problem_666_coppersmith_retained_exact_root_boundary_theorem/workstreams/P666-W01-coppersmith-retained-exact-root-boundary-theorem/report.json": "437ce89363333bd9e74b3366e0e97589a81e65af3b9ef056f001d3aaa03cdfdc",
+        "problem_676_square_gap_retained_exact_witness_boundary_theorem/workstreams/P676-W01-square-gap-retained-exact-witness-boundary-theorem/report.json": "6cf62ec95783453169cb4469f2b20f5221239dbddd6e0b8ef4dffcf4bfc242c4",
+        "problem_676_square_gap_retained_exact_witness_boundary_theorem/workstreams/P676-W01-square-gap-retained-exact-witness-boundary-theorem/square_gap_exact_witness_boundary_rows.csv": "a0eb9c1391fd4064d71ae6886c78cbda1738cfb32897262a796b097e72fca2fa",
+        "problem_679_family_boundary_p011_factor_certificate_witness_checker/workstreams/P679-W01-family-boundary-p011-witness-checker/p011_witness_rows.csv": "30d11a87758c0a5c6437fca2276107f936d454ca2f1691722381a0936c28557a",
+        "problem_679_family_boundary_p011_factor_certificate_witness_checker/workstreams/P679-W01-family-boundary-p011-witness-checker/report.json": "ac71fd8ad97a2c5883727ab5eaaa092d06942c47c7bf206fb073036fad9dedf5"
+      },
+      "input_paths": [
+        "problem_643_retained_certificate_minimal_field_schema/workstreams/P643-W01-retained-certificate-minimal-field-schema/report.json",
+        "problem_666_coppersmith_retained_exact_root_boundary_theorem/workstreams/P666-W01-coppersmith-retained-exact-root-boundary-theorem/report.json",
+        "problem_666_coppersmith_retained_exact_root_boundary_theorem/workstreams/P666-W01-coppersmith-retained-exact-root-boundary-theorem/exact_root_boundary_rows.csv",
+        "problem_676_square_gap_retained_exact_witness_boundary_theorem/workstreams/P676-W01-square-gap-retained-exact-witness-boundary-theorem/report.json",
+        "problem_676_square_gap_retained_exact_witness_boundary_theorem/workstreams/P676-W01-square-gap-retained-exact-witness-boundary-theorem/square_gap_exact_witness_boundary_rows.csv",
+        "problem_679_family_boundary_p011_factor_certificate_witness_checker/workstreams/P679-W01-family-boundary-p011-witness-checker/report.json",
+        "problem_679_family_boundary_p011_factor_certificate_witness_checker/workstreams/P679-W01-family-boundary-p011-witness-checker/p011_witness_rows.csv"
+      ],
+      "manifest_consistency_status": "complete",
+      "output_digests": {
+        "problem_695_coppersmith_square_gap_exact_witness_common_interface/workstreams/P695-W01-coppersmith-square-gap-exact-witness-common-interface/CoppersmithSquareGapExactWitnessInterface.lean": "a06937e7c2429963a4cb796a4d3e7fe7cf42e1e26646f55f6b1ff79f962025d7",
+        "problem_695_coppersmith_square_gap_exact_witness_common_interface/workstreams/P695-W01-coppersmith-square-gap-exact-witness-common-interface/RESULT.md": "ccffdaf91e5853b0743e49ccef39dbd7782bd435a07c771016169efbabe1b4dc",
+        "problem_695_coppersmith_square_gap_exact_witness_common_interface/workstreams/P695-W01-coppersmith-square-gap-exact-witness-common-interface/build_coppersmith_square_gap_interface.py": "a95014be1b37f3efdd0cdc93c2d618684efb360c449f346288886336e3d0c280",
+        "problem_695_coppersmith_square_gap_exact_witness_common_interface/workstreams/P695-W01-coppersmith-square-gap-exact-witness-common-interface/coppersmith_square_gap_common_rows.csv": "c3428a1b65cf6b3ab4348c8037bcda4c6a5d19a1920f88663d0253eee5b0dbac",
+        "problem_695_coppersmith_square_gap_exact_witness_common_interface/workstreams/P695-W01-coppersmith-square-gap-exact-witness-common-interface/report.json": "3804350aec0581fb5040c3bf7e1847acaaa9922220e5afbcf5f06e2ea28d03ef"
+      },
+      "output_paths": [
+        "problem_695_coppersmith_square_gap_exact_witness_common_interface/workstreams/P695-W01-coppersmith-square-gap-exact-witness-common-interface/build_coppersmith_square_gap_interface.py",
+        "problem_695_coppersmith_square_gap_exact_witness_common_interface/workstreams/P695-W01-coppersmith-square-gap-exact-witness-common-interface/report.json",
+        "problem_695_coppersmith_square_gap_exact_witness_common_interface/workstreams/P695-W01-coppersmith-square-gap-exact-witness-common-interface/coppersmith_square_gap_common_rows.csv",
+        "problem_695_coppersmith_square_gap_exact_witness_common_interface/workstreams/P695-W01-coppersmith-square-gap-exact-witness-common-interface/CoppersmithSquareGapExactWitnessInterface.lean",
+        "problem_695_coppersmith_square_gap_exact_witness_common_interface/workstreams/P695-W01-coppersmith-square-gap-exact-witness-common-interface/RESULT.md"
+      ],
+      "publication_effect": "finite_exact_witness_common_interface_section_or_appendix_candidate",
+      "schema_version": "p695_coppersmith_square_gap_exact_witness_common_interface_v1",
+      "state_digests": {
+        "problem_695_coppersmith_square_gap_exact_witness_common_interface/BACKLOG.md": "8b81a7274b55196e03a1212060772a310fad1131b8337ffad512ea6eb7452129",
+        "problem_695_coppersmith_square_gap_exact_witness_common_interface/CLAIMS.yaml": "b55f249745019bd3abba4af49f4e31884ed1e12abca4621eba6d5d7fb629c8fa",
+        "problem_695_coppersmith_square_gap_exact_witness_common_interface/DEAD_END_LEDGER.md": "7c77a28f52eed050287e95ca256d68981bd9e6454863e05dc5461aa30ddab4de",
+        "problem_695_coppersmith_square_gap_exact_witness_common_interface/HANDOFF.md": "712532d30dee34b2e4e6749bfc4688e042ab4a75e2f653278c41bbd6e7529c50",
+        "problem_695_coppersmith_square_gap_exact_witness_common_interface/PAPER_PLAN.md": "8efe9a9b92510b2ea9b625b3b08beca966de6564113eff1904b67ad20c8b3357",
+        "problem_695_coppersmith_square_gap_exact_witness_common_interface/PROBLEM.yaml": "8f426d7994758862739b17cc41f20c7ea240266226ccee10d53b46167de0f3b9",
+        "problem_695_coppersmith_square_gap_exact_witness_common_interface/STATUS.md": "4ffc4bb2c7b0f1c39b6071c671c32ae3d618df5fbf7ff6172ec7f9212e198ec3",
+        "problem_695_coppersmith_square_gap_exact_witness_common_interface/WORKING_PAPER.md": "dadc87f4b0d0c290c8045182d4acda311992552ded24a654b69721a5dbe5b9d5",
+        "problem_695_coppersmith_square_gap_exact_witness_common_interface/manager_reviews/20260525T044249Z_closure_review.md": "1d7742f9f915a6c93f54b73e4e576e386229221710c8219f9d3c65343c0a1c52",
+        "problem_695_coppersmith_square_gap_exact_witness_common_interface/work_orders/P695-W01-coppersmith-square-gap-exact-witness-common-interface.yaml": "2de30bb06e2946654b74529680c8617f58302b07d7965d5ed1a9ad1358738334"
+      },
+      "state_paths": [
+        "problem_695_coppersmith_square_gap_exact_witness_common_interface/PROBLEM.yaml",
+        "problem_695_coppersmith_square_gap_exact_witness_common_interface/STATUS.md",
+        "problem_695_coppersmith_square_gap_exact_witness_common_interface/HANDOFF.md",
+        "problem_695_coppersmith_square_gap_exact_witness_common_interface/CLAIMS.yaml",
+        "problem_695_coppersmith_square_gap_exact_witness_common_interface/PAPER_PLAN.md",
+        "problem_695_coppersmith_square_gap_exact_witness_common_interface/WORKING_PAPER.md",
+        "problem_695_coppersmith_square_gap_exact_witness_common_interface/DEAD_END_LEDGER.md",
+        "problem_695_coppersmith_square_gap_exact_witness_common_interface/BACKLOG.md",
+        "problem_695_coppersmith_square_gap_exact_witness_common_interface/work_orders/P695-W01-coppersmith-square-gap-exact-witness-common-interface.yaml",
+        "problem_695_coppersmith_square_gap_exact_witness_common_interface/manager_reviews/20260525T044249Z_closure_review.md"
+      ],
+      "status": "pass",
+      "type": "coppersmith_square_gap_exact_witness_common_interface"
+    }
+  ],
+  "created_at": "2026-05-25T04:22:33Z",
+  "problem": "problem_695",
+  "updated_at": "2026-05-25T04:45:24.415743Z"
+}

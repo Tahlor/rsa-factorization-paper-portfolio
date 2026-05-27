@@ -1,0 +1,47 @@
+problem:
+  id: problem_1
+  title: "RSA Coppersmith Shift Synthesis"
+  slug: coppersmith_shift_synthesis
+  created_at: 2026-05-21T05:09:23Z
+  contribution_route: "novel_solution"
+  source_type: "self_originated"
+  summary: |-
+    Search for new RSA-semiprime-derived multivariate small-root systems and smaller shift-polynomial constructions, using 2025 Coppersmith automation as the baseline rather than hand-tuned attacks.
+  domain: "number_theory"
+  field: "integer_factorization"
+  progress_mode: "empirical_demo"
+  success_metric: |-
+    Produce a rerunnable catalogue of RSA polynomial systems with exact bound accounting; success is either one new family whose predicted recoverable region beats the recorded baseline on small CPU instances, or a certified barrier explaining why the family cannot beat known partial-information bounds.
+  baseline: |-
+    EUROCRYPT 2025 cuso automates multivariate Coppersmith shift selection and matches or improves several known bounds; CRYPTO 2025 sumset work gives a provable route for asymptotic-bound accounting.
+  selection_score: "9"
+  selection_rationale: |-
+    This directly targets a live RSA cryptanalysis frontier, has a CPU-local first artifact, and fits local strengths in exact enumeration, verifier design, literature synthesis, and optional Lean proof of lattice-precondition bookkeeping.
+  first_artifact: |-
+    Build a pure-Python monomial and shift-set scorer for candidate RSA polynomial systems, replay the known partial-prime-bit toy example at small bit sizes, and record a manifest of systems that deserve lattice reduction.
+  claim_boundary: |-
+    Do not claim practical RSA breakage. Interim claims are limited to exact polynomial-system accounting, small-instance recovery, and certified comparisons to named baselines.
+  stop_condition: |-
+    Pause this slot if the first catalogue only reproduces known partial-bit attacks without a smaller lattice, wider bound, or precise new barrier.
+  paper_potential: |-
+    A cryptanalysis or computational number-theory note on automated discovery of RSA-specific Coppersmith systems, including exact certificates for shift-set selection and failure cases.
+  next_thread_to_tug: |-
+    If monomial accounting finds a promising system, add lattice reduction and compare graph-selected shifts against sumset-derived asymptotic predictions.
+  right_problem_rationale: |-
+    The work is speculative but bounded: exact symbolic accounting is cheap, small instances are CPU-local, and Lean can verify determinant/bound lemmas once a candidate family stabilizes.
+  deprecation_check: |-
+    This is not a benchmark, reward-hunting, leaderboard, or routine GNFS task; it is a search for new RSA small-root mechanisms or barriers.
+  source_motivation: |-
+    Recent Coppersmith automation and sumset-bound work reduce the cost of exploring new multivariate RSA polynomial systems. That makes systematic local conjecture generation realistic on a single CPU machine.
+  data_and_compute_plan: |-
+    Use /home/ubuntu/Projects/shared_resources/downloads/rsa_factorization for source caches and /home/ubuntu/Projects/shared_resources/scratch/rsa_coppersmith_shift_synthesis for generated tables. CPU-only Python first; optional Sage/cuso use only if already available or installed centrally.
+  source_paths_or_urls:
+    - https://artifacts.iacr.org/eurocrypt/2025/a13/index.html
+    - https://artifacts.iacr.org/eurocrypt/2025/a13/readme.html
+    - https://iacr.org/cryptodb/data/paper.php?pubkey=35638
+    - rsa_factorization/RESEARCH_FRONTIER_2026-05-21.md
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  decision_basis: "Closed by manager review 2026-05-21T17:39:10Z: P001-W01 through P001-W07 are complete; the retained side-information route lacks an independent odd-gap source, the no-leak rewrites are bounded barrier cases, and no new RSA-specific polynomial system with a CPU-local success metric is recorded."

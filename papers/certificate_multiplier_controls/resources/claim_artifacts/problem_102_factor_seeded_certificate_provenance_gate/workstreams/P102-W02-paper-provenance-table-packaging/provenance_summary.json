@@ -1,0 +1,93 @@
+{
+  "accepted_or_discovery_factor_bearing_public_search_labels": 0,
+  "command_lines": [
+    "python3 problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W02-paper-provenance-table-packaging/package_provenance_table.py --self-test",
+    "python3 -m py_compile problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W02-paper-provenance-table-packaging/package_provenance_table.py",
+    "python3 -m json.tool problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W02-paper-provenance-table-packaging/provenance_summary.json >/dev/null",
+    "python3 problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W02-paper-provenance-table-packaging/package_provenance_table.py --self-test --update-manifest",
+    "python3 -m json.tool problem_102_factor_seeded_certificate_provenance_gate/artifacts/manifest.json >/dev/null"
+  ],
+  "copied_checks": {
+    "expected_outcome_drift_total": 0,
+    "factor_bearing_public_search_label_total": 0,
+    "factor_bearing_row_total": 23,
+    "provenance_label_counts": {
+      "explicit_side_information_certificate": 6,
+      "independent_relation_endpoint": 7,
+      "public_search_evidence": 0,
+      "verification_only_supplied_factor": 10
+    },
+    "provenance_mismatch_total": 0,
+    "reason_code_counts": {
+      "direct_product_witness": 4,
+      "exact_d_lambda_cofactor_endpoint": 1,
+      "exact_d_phi_endpoint": 5,
+      "factor_seeded_window_policy_inputs": 5,
+      "public_no_retained_factor_fields": 0,
+      "square_congruence_gcd_endpoint": 7,
+      "supplied_factor_cofactor_fields": 8,
+      "supplied_p_q_endpoints": 11,
+      "upstream_rejected": 13
+    },
+    "row_count": 23,
+    "source_row_counts": {
+      "P011": 4,
+      "P030": 4,
+      "P090": 5,
+      "P091": 10
+    }
+  },
+  "coverage_row_counts": {
+    "P011_valid_plus_rejected_direct_product": 4,
+    "P030_fixtures": 4,
+    "P090_factor_seeded_controls": 5,
+    "P091_payload_fixtures": 10
+  },
+  "discovery_permitted_rows": 0,
+  "expected_outcome_drift_total": 0,
+  "factor_bearing_public_search_label_total": 0,
+  "factor_bearing_row_total": 23,
+  "generated_at": "deterministic_no_runtime_timestamp",
+  "input_report": {
+    "path": "problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W01-factor-seeded-provenance-linter/provenance_linter_report.json",
+    "sha256": "e5b842a9f9976853561bd1d2ef17b1b530299fd22e9eb8691ef3cd9449c6e650"
+  },
+  "output_paths": [
+    "problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W02-paper-provenance-table-packaging/provenance_table.md",
+    "problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W02-paper-provenance-table-packaging/provenance_summary.json"
+  ],
+  "paper_use_boundary": "Finite provenance accounting for named W01 rows only; no factor discovery, relation discovery, leakage detection, asymptotic speed-up, or practical RSA break is claimed.",
+  "problem_id": "problem_102",
+  "provenance_label_counts": {
+    "explicit_side_information_certificate": 6,
+    "independent_relation_endpoint": 7,
+    "public_search_evidence": 0,
+    "verification_only_supplied_factor": 10
+  },
+  "provenance_mismatch_total": 0,
+  "provenance_status_counts": {
+    "accepted_provenance_row": 10,
+    "rejected_provenance_row": 13
+  },
+  "reason_code_counts": {
+    "direct_product_witness": 4,
+    "exact_d_lambda_cofactor_endpoint": 1,
+    "exact_d_phi_endpoint": 5,
+    "factor_seeded_window_policy_inputs": 5,
+    "public_no_retained_factor_fields": 0,
+    "square_congruence_gcd_endpoint": 7,
+    "supplied_factor_cofactor_fields": 8,
+    "supplied_p_q_endpoints": 11,
+    "upstream_rejected": 13
+  },
+  "row_count": 23,
+  "schema": "p102_paper_provenance_packaging_summary_v1",
+  "source_row_counts": {
+    "P011": 4,
+    "P030": 4,
+    "P090": 5,
+    "P091": 10
+  },
+  "verification_status": "passed",
+  "work_order_id": "P102-W02-paper-provenance-table-packaging"
+}

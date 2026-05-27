@@ -1,0 +1,31 @@
+claims:
+  - id: P410-W01-held-out-agreement-digest-bridge
+    status: supported
+    statement: >-
+      The P410 W01 bridge validates the P377 pre-P360 42-row held-out
+      reconstruction before parsing P360 labels, verifies that current P360
+      report/table digests match the digests stored in P377, attaches P360
+      theorem labels to all 42 retained mutation ids, and preserves public
+      payload ids mut_006, mut_017, and mut_028 with P314 counts allowed=3 and
+      denied=39. The bridge records zero row-id drift, row-class drift, silent
+      row drops, invented ids, missing theorem labels, unsupported public-search
+      promotions, forbidden public promotions, and predecessor digest drift.
+    evidence:
+      - problem_410_factor_certificate_held_out_agreement_digest_bridge/workstreams/P410-W01-held-out-agreement-digest-bridge/p410_held_out_agreement_digest_bridge_report.json
+      - problem_410_factor_certificate_held_out_agreement_digest_bridge/workstreams/P410-W01-held-out-agreement-digest-bridge/p410_row_to_theorem_bridge.csv
+      - problem_410_factor_certificate_held_out_agreement_digest_bridge/workstreams/P410-W01-held-out-agreement-digest-bridge/P410HeldOutAgreementBridge.lean
+      - problem_377_factor_certificate_source_union_held_out_replay/workstreams/P377-W01-held-out-source-union-replay/p377_held_out_source_union_replay_report.json
+      - problem_360_factor_certificate_public_private_source_union_lean_surface/workstreams/P360-W01-lean-source-union-surface/p360_source_union_surface_report.json
+    verification:
+      - python3 problem_410_factor_certificate_held_out_agreement_digest_bridge/workstreams/P410-W01-held-out-agreement-digest-bridge/p410_held_out_agreement_digest_bridge.py --self-test --update-manifest
+      - lean problem_410_factor_certificate_held_out_agreement_digest_bridge/workstreams/P410-W01-held-out-agreement-digest-bridge/P410HeldOutAgreementBridge.lean
+      - rg -n "s[o]rry|adm[i]t|ax[i]om|const[a]nt|uns[a]fe" problem_410_factor_certificate_held_out_agreement_digest_bridge/workstreams/P410-W01-held-out-agreement-digest-bridge
+      - python3 -m json.tool problem_410_factor_certificate_held_out_agreement_digest_bridge/workstreams/P410-W01-held-out-agreement-digest-bridge/p410_held_out_agreement_digest_bridge_report.json
+      - python3 -m json.tool problem_410_factor_certificate_held_out_agreement_digest_bridge/artifacts/manifest.json
+    claim_boundary: >-
+      Finite CPU-local held-out agreement and theorem-label bridge evidence
+      only. This claim does not assert certificate discovery, public-N factor
+      recovery, hidden leakage, source discovery, relation generation,
+      asymptotic speed-up, Coppersmith/lattice/GNFS progress, GPU or remote
+      compute relevance, paid API use, private credentials, bounties,
+      leaderboards, routine tuning, or practical RSA breakage.

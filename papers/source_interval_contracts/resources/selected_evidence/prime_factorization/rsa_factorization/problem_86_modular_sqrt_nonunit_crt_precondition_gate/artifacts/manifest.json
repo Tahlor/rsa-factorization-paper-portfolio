@@ -1,0 +1,58 @@
+{
+  "artifacts": [
+    {
+      "path": "problem_86_modular_sqrt_nonunit_crt_precondition_gate/workstreams/P086-W01-sqrt-nonunit-crt-precondition-replay/replay_sqrt_nonunit_crt_precondition.py",
+      "sha256": "29d934f022de2ca51480611ab4ed6176c1ff8ba4b067cab89652b5b0e8e643c0",
+      "description": "Deterministic pure-Python replay generating P086 coprime CRT square-root ambiguity rows and nonunit direct-gcd baseline rows.",
+      "source_paths": [
+        "problem_86_modular_sqrt_nonunit_crt_precondition_gate/work_orders/P086-W01-sqrt-nonunit-crt-precondition-replay.yaml",
+        "problem_75_modular_sqrt_crt_branch_product_gate/workstreams/P075-W01-crt-composed-branch-product-gate/crt_composed_branch_product_replay.json",
+        "problem_76_nonunit_product_residue_gcd_precondition_gate/workstreams/P076-W01-nonunit-product-residue-gcd-precondition-gate/RESULT.md"
+      ],
+      "commands": [
+        "python3 problem_86_modular_sqrt_nonunit_crt_precondition_gate/workstreams/P086-W01-sqrt-nonunit-crt-precondition-replay/replay_sqrt_nonunit_crt_precondition.py --self-test --write-json"
+      ]
+    },
+    {
+      "path": "problem_86_modular_sqrt_nonunit_crt_precondition_gate/workstreams/P086-W01-sqrt-nonunit-crt-precondition-replay/sqrt_nonunit_crt_precondition_replay.json",
+      "sha256": "3c1f045faabe2fd1545801049015485d2c5be71cd35bf84a5233f5253a9a944a",
+      "description": "Compact JSON replay report with 44 generated rows, zero classification mismatches, and row-level CRT/gcd evidence.",
+      "source_paths": [
+        "problem_86_modular_sqrt_nonunit_crt_precondition_gate/workstreams/P086-W01-sqrt-nonunit-crt-precondition-replay/replay_sqrt_nonunit_crt_precondition.py"
+      ],
+      "commands": [
+        "python3 problem_86_modular_sqrt_nonunit_crt_precondition_gate/workstreams/P086-W01-sqrt-nonunit-crt-precondition-replay/replay_sqrt_nonunit_crt_precondition.py --self-test --write-json",
+        "python3 -m json.tool problem_86_modular_sqrt_nonunit_crt_precondition_gate/workstreams/P086-W01-sqrt-nonunit-crt-precondition-replay/sqrt_nonunit_crt_precondition_replay.json >/dev/null"
+      ]
+    },
+    {
+      "path": "problem_86_modular_sqrt_nonunit_crt_precondition_gate/workstreams/P086-W01-sqrt-nonunit-crt-precondition-replay/SqrtNonunitCrtPreconditionGate.lean",
+      "sha256": "77f17b90e43da5bb0419fe2aad83d560c75b2c29426efa9205bb9aa7c13214a8",
+      "description": "Standalone Lean 4 gcd-precondition certificate for the square-root nonunit boundary, importing only Std.",
+      "source_paths": [
+        "problem_76_nonunit_product_residue_gcd_precondition_gate/workstreams/P076-W01-nonunit-product-residue-gcd-precondition-gate/NonunitProductResidueGcdGate.lean"
+      ],
+      "commands": [
+        "lean problem_86_modular_sqrt_nonunit_crt_precondition_gate/workstreams/P086-W01-sqrt-nonunit-crt-precondition-replay/SqrtNonunitCrtPreconditionGate.lean",
+        "rg -n \"s[o]rry|adm[i]t|ax[i]om|uns[a]fe\" problem_86_modular_sqrt_nonunit_crt_precondition_gate/workstreams/P086-W01-sqrt-nonunit-crt-precondition-replay"
+      ]
+    },
+    {
+      "path": "problem_86_modular_sqrt_nonunit_crt_precondition_gate/workstreams/P086-W01-sqrt-nonunit-crt-precondition-replay/RESULT.md",
+      "sha256": "e9c5d8007e4eedcd9c0490e1ff95bd33d5089233febf404bf5b98fb344d462d7",
+      "description": "Worker result note with commands, assumptions, pass/fail criteria, claim boundaries, and paper effect.",
+      "source_paths": [
+        "problem_86_modular_sqrt_nonunit_crt_precondition_gate/workstreams/P086-W01-sqrt-nonunit-crt-precondition-replay/sqrt_nonunit_crt_precondition_replay.json",
+        "problem_86_modular_sqrt_nonunit_crt_precondition_gate/workstreams/P086-W01-sqrt-nonunit-crt-precondition-replay/SqrtNonunitCrtPreconditionGate.lean"
+      ],
+      "commands": [
+        "python3 problem_86_modular_sqrt_nonunit_crt_precondition_gate/workstreams/P086-W01-sqrt-nonunit-crt-precondition-replay/replay_sqrt_nonunit_crt_precondition.py --self-test --write-json",
+        "lean problem_86_modular_sqrt_nonunit_crt_precondition_gate/workstreams/P086-W01-sqrt-nonunit-crt-precondition-replay/SqrtNonunitCrtPreconditionGate.lean",
+        "python3 -m json.tool problem_86_modular_sqrt_nonunit_crt_precondition_gate/workstreams/P086-W01-sqrt-nonunit-crt-precondition-replay/sqrt_nonunit_crt_precondition_replay.json >/dev/null"
+      ]
+    }
+  ],
+  "created_at": "2026-05-22T12:41:18Z",
+  "updated_at": "2026-05-22T12:50:27Z",
+  "problem": "problem_86"
+}

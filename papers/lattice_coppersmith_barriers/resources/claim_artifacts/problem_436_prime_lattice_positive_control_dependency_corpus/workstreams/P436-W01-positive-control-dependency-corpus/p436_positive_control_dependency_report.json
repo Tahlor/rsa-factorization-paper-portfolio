@@ -1,0 +1,3413 @@
+{
+  "artifact_kind": "toy_positive_control_dependency_corpus",
+  "deletion_controls": [
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-001::delete_relation_stream",
+      "fail_closed_reason": "missing relation_stream",
+      "family": "delete_relation_stream",
+      "source_row_id": "P436-PC-001",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-001::delete_dependency_vector",
+      "fail_closed_reason": "missing dependency_vector",
+      "family": "delete_dependency_vector",
+      "source_row_id": "P436-PC-001",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-001::delete_parity_payload",
+      "fail_closed_reason": "missing relation parity_vector",
+      "family": "delete_parity_payload",
+      "source_row_id": "P436-PC-001",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-001::delete_factorization_payload",
+      "fail_closed_reason": "missing relation factorization",
+      "family": "delete_factorization_payload",
+      "source_row_id": "P436-PC-001",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-001::delete_square_congruence_payload",
+      "fail_closed_reason": "missing aggregate_X",
+      "family": "delete_square_congruence_payload",
+      "source_row_id": "P436-PC-001",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-001::delete_gcd_certificate_payload",
+      "fail_closed_reason": "missing gcd_minus",
+      "family": "delete_gcd_certificate_payload",
+      "source_row_id": "P436-PC-001",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-002::delete_relation_stream",
+      "fail_closed_reason": "missing relation_stream",
+      "family": "delete_relation_stream",
+      "source_row_id": "P436-PC-002",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-002::delete_dependency_vector",
+      "fail_closed_reason": "missing dependency_vector",
+      "family": "delete_dependency_vector",
+      "source_row_id": "P436-PC-002",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-002::delete_parity_payload",
+      "fail_closed_reason": "missing relation parity_vector",
+      "family": "delete_parity_payload",
+      "source_row_id": "P436-PC-002",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-002::delete_factorization_payload",
+      "fail_closed_reason": "missing relation factorization",
+      "family": "delete_factorization_payload",
+      "source_row_id": "P436-PC-002",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-002::delete_square_congruence_payload",
+      "fail_closed_reason": "missing aggregate_X",
+      "family": "delete_square_congruence_payload",
+      "source_row_id": "P436-PC-002",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-002::delete_gcd_certificate_payload",
+      "fail_closed_reason": "missing gcd_minus",
+      "family": "delete_gcd_certificate_payload",
+      "source_row_id": "P436-PC-002",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-003::delete_relation_stream",
+      "fail_closed_reason": "missing relation_stream",
+      "family": "delete_relation_stream",
+      "source_row_id": "P436-PC-003",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-003::delete_dependency_vector",
+      "fail_closed_reason": "missing dependency_vector",
+      "family": "delete_dependency_vector",
+      "source_row_id": "P436-PC-003",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-003::delete_parity_payload",
+      "fail_closed_reason": "missing relation parity_vector",
+      "family": "delete_parity_payload",
+      "source_row_id": "P436-PC-003",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-003::delete_factorization_payload",
+      "fail_closed_reason": "missing relation factorization",
+      "family": "delete_factorization_payload",
+      "source_row_id": "P436-PC-003",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-003::delete_square_congruence_payload",
+      "fail_closed_reason": "missing aggregate_X",
+      "family": "delete_square_congruence_payload",
+      "source_row_id": "P436-PC-003",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-003::delete_gcd_certificate_payload",
+      "fail_closed_reason": "missing gcd_minus",
+      "family": "delete_gcd_certificate_payload",
+      "source_row_id": "P436-PC-003",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-004::delete_relation_stream",
+      "fail_closed_reason": "missing relation_stream",
+      "family": "delete_relation_stream",
+      "source_row_id": "P436-PC-004",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-004::delete_dependency_vector",
+      "fail_closed_reason": "missing dependency_vector",
+      "family": "delete_dependency_vector",
+      "source_row_id": "P436-PC-004",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-004::delete_parity_payload",
+      "fail_closed_reason": "missing relation parity_vector",
+      "family": "delete_parity_payload",
+      "source_row_id": "P436-PC-004",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-004::delete_factorization_payload",
+      "fail_closed_reason": "missing relation factorization",
+      "family": "delete_factorization_payload",
+      "source_row_id": "P436-PC-004",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-004::delete_square_congruence_payload",
+      "fail_closed_reason": "missing aggregate_X",
+      "family": "delete_square_congruence_payload",
+      "source_row_id": "P436-PC-004",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-004::delete_gcd_certificate_payload",
+      "fail_closed_reason": "missing gcd_minus",
+      "family": "delete_gcd_certificate_payload",
+      "source_row_id": "P436-PC-004",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-005::delete_relation_stream",
+      "fail_closed_reason": "missing relation_stream",
+      "family": "delete_relation_stream",
+      "source_row_id": "P436-PC-005",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-005::delete_dependency_vector",
+      "fail_closed_reason": "missing dependency_vector",
+      "family": "delete_dependency_vector",
+      "source_row_id": "P436-PC-005",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-005::delete_parity_payload",
+      "fail_closed_reason": "missing relation parity_vector",
+      "family": "delete_parity_payload",
+      "source_row_id": "P436-PC-005",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-005::delete_factorization_payload",
+      "fail_closed_reason": "missing relation factorization",
+      "family": "delete_factorization_payload",
+      "source_row_id": "P436-PC-005",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-005::delete_square_congruence_payload",
+      "fail_closed_reason": "missing aggregate_X",
+      "family": "delete_square_congruence_payload",
+      "source_row_id": "P436-PC-005",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-005::delete_gcd_certificate_payload",
+      "fail_closed_reason": "missing gcd_minus",
+      "family": "delete_gcd_certificate_payload",
+      "source_row_id": "P436-PC-005",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-006::delete_relation_stream",
+      "fail_closed_reason": "missing relation_stream",
+      "family": "delete_relation_stream",
+      "source_row_id": "P436-PC-006",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-006::delete_dependency_vector",
+      "fail_closed_reason": "missing dependency_vector",
+      "family": "delete_dependency_vector",
+      "source_row_id": "P436-PC-006",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-006::delete_parity_payload",
+      "fail_closed_reason": "missing relation parity_vector",
+      "family": "delete_parity_payload",
+      "source_row_id": "P436-PC-006",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-006::delete_factorization_payload",
+      "fail_closed_reason": "missing relation factorization",
+      "family": "delete_factorization_payload",
+      "source_row_id": "P436-PC-006",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-006::delete_square_congruence_payload",
+      "fail_closed_reason": "missing aggregate_X",
+      "family": "delete_square_congruence_payload",
+      "source_row_id": "P436-PC-006",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-006::delete_gcd_certificate_payload",
+      "fail_closed_reason": "missing gcd_minus",
+      "family": "delete_gcd_certificate_payload",
+      "source_row_id": "P436-PC-006",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-007::delete_relation_stream",
+      "fail_closed_reason": "missing relation_stream",
+      "family": "delete_relation_stream",
+      "source_row_id": "P436-PC-007",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-007::delete_dependency_vector",
+      "fail_closed_reason": "missing dependency_vector",
+      "family": "delete_dependency_vector",
+      "source_row_id": "P436-PC-007",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-007::delete_parity_payload",
+      "fail_closed_reason": "missing relation parity_vector",
+      "family": "delete_parity_payload",
+      "source_row_id": "P436-PC-007",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-007::delete_factorization_payload",
+      "fail_closed_reason": "missing relation factorization",
+      "family": "delete_factorization_payload",
+      "source_row_id": "P436-PC-007",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-007::delete_square_congruence_payload",
+      "fail_closed_reason": "missing aggregate_X",
+      "family": "delete_square_congruence_payload",
+      "source_row_id": "P436-PC-007",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-007::delete_gcd_certificate_payload",
+      "fail_closed_reason": "missing gcd_minus",
+      "family": "delete_gcd_certificate_payload",
+      "source_row_id": "P436-PC-007",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-008::delete_relation_stream",
+      "fail_closed_reason": "missing relation_stream",
+      "family": "delete_relation_stream",
+      "source_row_id": "P436-PC-008",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-008::delete_dependency_vector",
+      "fail_closed_reason": "missing dependency_vector",
+      "family": "delete_dependency_vector",
+      "source_row_id": "P436-PC-008",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-008::delete_parity_payload",
+      "fail_closed_reason": "missing relation parity_vector",
+      "family": "delete_parity_payload",
+      "source_row_id": "P436-PC-008",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-008::delete_factorization_payload",
+      "fail_closed_reason": "missing relation factorization",
+      "family": "delete_factorization_payload",
+      "source_row_id": "P436-PC-008",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-008::delete_square_congruence_payload",
+      "fail_closed_reason": "missing aggregate_X",
+      "family": "delete_square_congruence_payload",
+      "source_row_id": "P436-PC-008",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-008::delete_gcd_certificate_payload",
+      "fail_closed_reason": "missing gcd_minus",
+      "family": "delete_gcd_certificate_payload",
+      "source_row_id": "P436-PC-008",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-009::delete_relation_stream",
+      "fail_closed_reason": "missing relation_stream",
+      "family": "delete_relation_stream",
+      "source_row_id": "P436-PC-009",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-009::delete_dependency_vector",
+      "fail_closed_reason": "missing dependency_vector",
+      "family": "delete_dependency_vector",
+      "source_row_id": "P436-PC-009",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-009::delete_parity_payload",
+      "fail_closed_reason": "missing relation parity_vector",
+      "family": "delete_parity_payload",
+      "source_row_id": "P436-PC-009",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-009::delete_factorization_payload",
+      "fail_closed_reason": "missing relation factorization",
+      "family": "delete_factorization_payload",
+      "source_row_id": "P436-PC-009",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-009::delete_square_congruence_payload",
+      "fail_closed_reason": "missing aggregate_X",
+      "family": "delete_square_congruence_payload",
+      "source_row_id": "P436-PC-009",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-009::delete_gcd_certificate_payload",
+      "fail_closed_reason": "missing gcd_minus",
+      "family": "delete_gcd_certificate_payload",
+      "source_row_id": "P436-PC-009",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-010::delete_relation_stream",
+      "fail_closed_reason": "missing relation_stream",
+      "family": "delete_relation_stream",
+      "source_row_id": "P436-PC-010",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-010::delete_dependency_vector",
+      "fail_closed_reason": "missing dependency_vector",
+      "family": "delete_dependency_vector",
+      "source_row_id": "P436-PC-010",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-010::delete_parity_payload",
+      "fail_closed_reason": "missing relation parity_vector",
+      "family": "delete_parity_payload",
+      "source_row_id": "P436-PC-010",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-010::delete_factorization_payload",
+      "fail_closed_reason": "missing relation factorization",
+      "family": "delete_factorization_payload",
+      "source_row_id": "P436-PC-010",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-010::delete_square_congruence_payload",
+      "fail_closed_reason": "missing aggregate_X",
+      "family": "delete_square_congruence_payload",
+      "source_row_id": "P436-PC-010",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-010::delete_gcd_certificate_payload",
+      "fail_closed_reason": "missing gcd_minus",
+      "family": "delete_gcd_certificate_payload",
+      "source_row_id": "P436-PC-010",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-011::delete_relation_stream",
+      "fail_closed_reason": "missing relation_stream",
+      "family": "delete_relation_stream",
+      "source_row_id": "P436-PC-011",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-011::delete_dependency_vector",
+      "fail_closed_reason": "missing dependency_vector",
+      "family": "delete_dependency_vector",
+      "source_row_id": "P436-PC-011",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-011::delete_parity_payload",
+      "fail_closed_reason": "missing relation parity_vector",
+      "family": "delete_parity_payload",
+      "source_row_id": "P436-PC-011",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-011::delete_factorization_payload",
+      "fail_closed_reason": "missing relation factorization",
+      "family": "delete_factorization_payload",
+      "source_row_id": "P436-PC-011",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-011::delete_square_congruence_payload",
+      "fail_closed_reason": "missing aggregate_X",
+      "family": "delete_square_congruence_payload",
+      "source_row_id": "P436-PC-011",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-011::delete_gcd_certificate_payload",
+      "fail_closed_reason": "missing gcd_minus",
+      "family": "delete_gcd_certificate_payload",
+      "source_row_id": "P436-PC-011",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-012::delete_relation_stream",
+      "fail_closed_reason": "missing relation_stream",
+      "family": "delete_relation_stream",
+      "source_row_id": "P436-PC-012",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-012::delete_dependency_vector",
+      "fail_closed_reason": "missing dependency_vector",
+      "family": "delete_dependency_vector",
+      "source_row_id": "P436-PC-012",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-012::delete_parity_payload",
+      "fail_closed_reason": "missing relation parity_vector",
+      "family": "delete_parity_payload",
+      "source_row_id": "P436-PC-012",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-012::delete_factorization_payload",
+      "fail_closed_reason": "missing relation factorization",
+      "family": "delete_factorization_payload",
+      "source_row_id": "P436-PC-012",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-012::delete_square_congruence_payload",
+      "fail_closed_reason": "missing aggregate_X",
+      "family": "delete_square_congruence_payload",
+      "source_row_id": "P436-PC-012",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-012::delete_gcd_certificate_payload",
+      "fail_closed_reason": "missing gcd_minus",
+      "family": "delete_gcd_certificate_payload",
+      "source_row_id": "P436-PC-012",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-013::delete_relation_stream",
+      "fail_closed_reason": "missing relation_stream",
+      "family": "delete_relation_stream",
+      "source_row_id": "P436-PC-013",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-013::delete_dependency_vector",
+      "fail_closed_reason": "missing dependency_vector",
+      "family": "delete_dependency_vector",
+      "source_row_id": "P436-PC-013",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-013::delete_parity_payload",
+      "fail_closed_reason": "missing relation parity_vector",
+      "family": "delete_parity_payload",
+      "source_row_id": "P436-PC-013",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-013::delete_factorization_payload",
+      "fail_closed_reason": "missing relation factorization",
+      "family": "delete_factorization_payload",
+      "source_row_id": "P436-PC-013",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-013::delete_square_congruence_payload",
+      "fail_closed_reason": "missing aggregate_X",
+      "family": "delete_square_congruence_payload",
+      "source_row_id": "P436-PC-013",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-013::delete_gcd_certificate_payload",
+      "fail_closed_reason": "missing gcd_minus",
+      "family": "delete_gcd_certificate_payload",
+      "source_row_id": "P436-PC-013",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-014::delete_relation_stream",
+      "fail_closed_reason": "missing relation_stream",
+      "family": "delete_relation_stream",
+      "source_row_id": "P436-PC-014",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-014::delete_dependency_vector",
+      "fail_closed_reason": "missing dependency_vector",
+      "family": "delete_dependency_vector",
+      "source_row_id": "P436-PC-014",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-014::delete_parity_payload",
+      "fail_closed_reason": "missing relation parity_vector",
+      "family": "delete_parity_payload",
+      "source_row_id": "P436-PC-014",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-014::delete_factorization_payload",
+      "fail_closed_reason": "missing relation factorization",
+      "family": "delete_factorization_payload",
+      "source_row_id": "P436-PC-014",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-014::delete_square_congruence_payload",
+      "fail_closed_reason": "missing aggregate_X",
+      "family": "delete_square_congruence_payload",
+      "source_row_id": "P436-PC-014",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-014::delete_gcd_certificate_payload",
+      "fail_closed_reason": "missing gcd_minus",
+      "family": "delete_gcd_certificate_payload",
+      "source_row_id": "P436-PC-014",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-015::delete_relation_stream",
+      "fail_closed_reason": "missing relation_stream",
+      "family": "delete_relation_stream",
+      "source_row_id": "P436-PC-015",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-015::delete_dependency_vector",
+      "fail_closed_reason": "missing dependency_vector",
+      "family": "delete_dependency_vector",
+      "source_row_id": "P436-PC-015",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-015::delete_parity_payload",
+      "fail_closed_reason": "missing relation parity_vector",
+      "family": "delete_parity_payload",
+      "source_row_id": "P436-PC-015",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-015::delete_factorization_payload",
+      "fail_closed_reason": "missing relation factorization",
+      "family": "delete_factorization_payload",
+      "source_row_id": "P436-PC-015",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-015::delete_square_congruence_payload",
+      "fail_closed_reason": "missing aggregate_X",
+      "family": "delete_square_congruence_payload",
+      "source_row_id": "P436-PC-015",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-015::delete_gcd_certificate_payload",
+      "fail_closed_reason": "missing gcd_minus",
+      "family": "delete_gcd_certificate_payload",
+      "source_row_id": "P436-PC-015",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-016::delete_relation_stream",
+      "fail_closed_reason": "missing relation_stream",
+      "family": "delete_relation_stream",
+      "source_row_id": "P436-PC-016",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-016::delete_dependency_vector",
+      "fail_closed_reason": "missing dependency_vector",
+      "family": "delete_dependency_vector",
+      "source_row_id": "P436-PC-016",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-016::delete_parity_payload",
+      "fail_closed_reason": "missing relation parity_vector",
+      "family": "delete_parity_payload",
+      "source_row_id": "P436-PC-016",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-016::delete_factorization_payload",
+      "fail_closed_reason": "missing relation factorization",
+      "family": "delete_factorization_payload",
+      "source_row_id": "P436-PC-016",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-016::delete_square_congruence_payload",
+      "fail_closed_reason": "missing aggregate_X",
+      "family": "delete_square_congruence_payload",
+      "source_row_id": "P436-PC-016",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-016::delete_gcd_certificate_payload",
+      "fail_closed_reason": "missing gcd_minus",
+      "family": "delete_gcd_certificate_payload",
+      "source_row_id": "P436-PC-016",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-017::delete_relation_stream",
+      "fail_closed_reason": "missing relation_stream",
+      "family": "delete_relation_stream",
+      "source_row_id": "P436-PC-017",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-017::delete_dependency_vector",
+      "fail_closed_reason": "missing dependency_vector",
+      "family": "delete_dependency_vector",
+      "source_row_id": "P436-PC-017",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-017::delete_parity_payload",
+      "fail_closed_reason": "missing relation parity_vector",
+      "family": "delete_parity_payload",
+      "source_row_id": "P436-PC-017",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-017::delete_factorization_payload",
+      "fail_closed_reason": "missing relation factorization",
+      "family": "delete_factorization_payload",
+      "source_row_id": "P436-PC-017",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-017::delete_square_congruence_payload",
+      "fail_closed_reason": "missing aggregate_X",
+      "family": "delete_square_congruence_payload",
+      "source_row_id": "P436-PC-017",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-017::delete_gcd_certificate_payload",
+      "fail_closed_reason": "missing gcd_minus",
+      "family": "delete_gcd_certificate_payload",
+      "source_row_id": "P436-PC-017",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-018::delete_relation_stream",
+      "fail_closed_reason": "missing relation_stream",
+      "family": "delete_relation_stream",
+      "source_row_id": "P436-PC-018",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-018::delete_dependency_vector",
+      "fail_closed_reason": "missing dependency_vector",
+      "family": "delete_dependency_vector",
+      "source_row_id": "P436-PC-018",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-018::delete_parity_payload",
+      "fail_closed_reason": "missing relation parity_vector",
+      "family": "delete_parity_payload",
+      "source_row_id": "P436-PC-018",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-018::delete_factorization_payload",
+      "fail_closed_reason": "missing relation factorization",
+      "family": "delete_factorization_payload",
+      "source_row_id": "P436-PC-018",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-018::delete_square_congruence_payload",
+      "fail_closed_reason": "missing aggregate_X",
+      "family": "delete_square_congruence_payload",
+      "source_row_id": "P436-PC-018",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-018::delete_gcd_certificate_payload",
+      "fail_closed_reason": "missing gcd_minus",
+      "family": "delete_gcd_certificate_payload",
+      "source_row_id": "P436-PC-018",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-019::delete_relation_stream",
+      "fail_closed_reason": "missing relation_stream",
+      "family": "delete_relation_stream",
+      "source_row_id": "P436-PC-019",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-019::delete_dependency_vector",
+      "fail_closed_reason": "missing dependency_vector",
+      "family": "delete_dependency_vector",
+      "source_row_id": "P436-PC-019",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-019::delete_parity_payload",
+      "fail_closed_reason": "missing relation parity_vector",
+      "family": "delete_parity_payload",
+      "source_row_id": "P436-PC-019",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-019::delete_factorization_payload",
+      "fail_closed_reason": "missing relation factorization",
+      "family": "delete_factorization_payload",
+      "source_row_id": "P436-PC-019",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-019::delete_square_congruence_payload",
+      "fail_closed_reason": "missing aggregate_X",
+      "family": "delete_square_congruence_payload",
+      "source_row_id": "P436-PC-019",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-019::delete_gcd_certificate_payload",
+      "fail_closed_reason": "missing gcd_minus",
+      "family": "delete_gcd_certificate_payload",
+      "source_row_id": "P436-PC-019",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-020::delete_relation_stream",
+      "fail_closed_reason": "missing relation_stream",
+      "family": "delete_relation_stream",
+      "source_row_id": "P436-PC-020",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-020::delete_dependency_vector",
+      "fail_closed_reason": "missing dependency_vector",
+      "family": "delete_dependency_vector",
+      "source_row_id": "P436-PC-020",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-020::delete_parity_payload",
+      "fail_closed_reason": "missing relation parity_vector",
+      "family": "delete_parity_payload",
+      "source_row_id": "P436-PC-020",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-020::delete_factorization_payload",
+      "fail_closed_reason": "missing relation factorization",
+      "family": "delete_factorization_payload",
+      "source_row_id": "P436-PC-020",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-020::delete_square_congruence_payload",
+      "fail_closed_reason": "missing aggregate_X",
+      "family": "delete_square_congruence_payload",
+      "source_row_id": "P436-PC-020",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-020::delete_gcd_certificate_payload",
+      "fail_closed_reason": "missing gcd_minus",
+      "family": "delete_gcd_certificate_payload",
+      "source_row_id": "P436-PC-020",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-021::delete_relation_stream",
+      "fail_closed_reason": "missing relation_stream",
+      "family": "delete_relation_stream",
+      "source_row_id": "P436-PC-021",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-021::delete_dependency_vector",
+      "fail_closed_reason": "missing dependency_vector",
+      "family": "delete_dependency_vector",
+      "source_row_id": "P436-PC-021",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-021::delete_parity_payload",
+      "fail_closed_reason": "missing relation parity_vector",
+      "family": "delete_parity_payload",
+      "source_row_id": "P436-PC-021",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-021::delete_factorization_payload",
+      "fail_closed_reason": "missing relation factorization",
+      "family": "delete_factorization_payload",
+      "source_row_id": "P436-PC-021",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-021::delete_square_congruence_payload",
+      "fail_closed_reason": "missing aggregate_X",
+      "family": "delete_square_congruence_payload",
+      "source_row_id": "P436-PC-021",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-021::delete_gcd_certificate_payload",
+      "fail_closed_reason": "missing gcd_minus",
+      "family": "delete_gcd_certificate_payload",
+      "source_row_id": "P436-PC-021",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-022::delete_relation_stream",
+      "fail_closed_reason": "missing relation_stream",
+      "family": "delete_relation_stream",
+      "source_row_id": "P436-PC-022",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-022::delete_dependency_vector",
+      "fail_closed_reason": "missing dependency_vector",
+      "family": "delete_dependency_vector",
+      "source_row_id": "P436-PC-022",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-022::delete_parity_payload",
+      "fail_closed_reason": "missing relation parity_vector",
+      "family": "delete_parity_payload",
+      "source_row_id": "P436-PC-022",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-022::delete_factorization_payload",
+      "fail_closed_reason": "missing relation factorization",
+      "family": "delete_factorization_payload",
+      "source_row_id": "P436-PC-022",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-022::delete_square_congruence_payload",
+      "fail_closed_reason": "missing aggregate_X",
+      "family": "delete_square_congruence_payload",
+      "source_row_id": "P436-PC-022",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-022::delete_gcd_certificate_payload",
+      "fail_closed_reason": "missing gcd_minus",
+      "family": "delete_gcd_certificate_payload",
+      "source_row_id": "P436-PC-022",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-023::delete_relation_stream",
+      "fail_closed_reason": "missing relation_stream",
+      "family": "delete_relation_stream",
+      "source_row_id": "P436-PC-023",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-023::delete_dependency_vector",
+      "fail_closed_reason": "missing dependency_vector",
+      "family": "delete_dependency_vector",
+      "source_row_id": "P436-PC-023",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-023::delete_parity_payload",
+      "fail_closed_reason": "missing relation parity_vector",
+      "family": "delete_parity_payload",
+      "source_row_id": "P436-PC-023",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-023::delete_factorization_payload",
+      "fail_closed_reason": "missing relation factorization",
+      "family": "delete_factorization_payload",
+      "source_row_id": "P436-PC-023",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-023::delete_square_congruence_payload",
+      "fail_closed_reason": "missing aggregate_X",
+      "family": "delete_square_congruence_payload",
+      "source_row_id": "P436-PC-023",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-023::delete_gcd_certificate_payload",
+      "fail_closed_reason": "missing gcd_minus",
+      "family": "delete_gcd_certificate_payload",
+      "source_row_id": "P436-PC-023",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-024::delete_relation_stream",
+      "fail_closed_reason": "missing relation_stream",
+      "family": "delete_relation_stream",
+      "source_row_id": "P436-PC-024",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-024::delete_dependency_vector",
+      "fail_closed_reason": "missing dependency_vector",
+      "family": "delete_dependency_vector",
+      "source_row_id": "P436-PC-024",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-024::delete_parity_payload",
+      "fail_closed_reason": "missing relation parity_vector",
+      "family": "delete_parity_payload",
+      "source_row_id": "P436-PC-024",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-024::delete_factorization_payload",
+      "fail_closed_reason": "missing relation factorization",
+      "family": "delete_factorization_payload",
+      "source_row_id": "P436-PC-024",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-024::delete_square_congruence_payload",
+      "fail_closed_reason": "missing aggregate_X",
+      "family": "delete_square_congruence_payload",
+      "source_row_id": "P436-PC-024",
+      "verifier_verdict": "fail_closed"
+    },
+    {
+      "accepted_as_factor_evidence": false,
+      "control_id": "P436-PC-024::delete_gcd_certificate_payload",
+      "fail_closed_reason": "missing gcd_minus",
+      "family": "delete_gcd_certificate_payload",
+      "source_row_id": "P436-PC-024",
+      "verifier_verdict": "fail_closed"
+    }
+  ],
+  "deletion_family_counts": {
+    "delete_dependency_vector": 24,
+    "delete_factorization_payload": 24,
+    "delete_gcd_certificate_payload": 24,
+    "delete_parity_payload": 24,
+    "delete_relation_stream": 24,
+    "delete_square_congruence_payload": 24
+  },
+  "duplicate_boundary": {
+    "claim_boundary": "Fixed toy RSA-style semiprime fixtures only; no practical RSA factorization, relation-generation, smoothness-yield, or public-N factor-recovery claim is made.",
+    "comparison": "P434/P375/P387 record public-discovery replay and retained-payload boundaries, while P402/P417 record mutation-denial/fail-closed surfaces. This P436 artifact emits new toy positive-control rows with complete relation streams, dependency vectors, parity and factorization payloads, square-congruence checks, nontrivial gcd certificates, and matched one-field deletion controls.",
+    "status": "nonduplicate_delta_recorded"
+  },
+  "parameters": {
+    "deletion_families": [
+      "delete_relation_stream",
+      "delete_dependency_vector",
+      "delete_parity_payload",
+      "delete_factorization_payload",
+      "delete_square_congruence_payload",
+      "delete_gcd_certificate_payload"
+    ],
+    "factor_base": [
+      2,
+      3,
+      5,
+      7,
+      11,
+      13,
+      17,
+      19,
+      23,
+      29,
+      31,
+      37,
+      41,
+      43
+    ],
+    "generation_policy": "bounded deterministic scan over fixed tiny toy semiprimes only",
+    "rows_per_semiprime": 4,
+    "toy_semiprimes": [
+      {
+        "N": 667,
+        "p": 23,
+        "q": 29
+      },
+      {
+        "N": 1147,
+        "p": 31,
+        "q": 37
+      },
+      {
+        "N": 1763,
+        "p": 41,
+        "q": 43
+      },
+      {
+        "N": 2491,
+        "p": 47,
+        "q": 53
+      },
+      {
+        "N": 3599,
+        "p": 59,
+        "q": 61
+      },
+      {
+        "N": 4757,
+        "p": 67,
+        "q": 71
+      }
+    ]
+  },
+  "positive_control_rows": [
+    {
+      "N": 667,
+      "X2_mod_N": 579,
+      "Y2_mod_N": 579,
+      "aggregate_X": 278,
+      "aggregate_Y": 186,
+      "cofactor": 29,
+      "dependency_vector": [
+        1,
+        1
+      ],
+      "factor_base": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        17,
+        19,
+        23,
+        29,
+        31,
+        37,
+        41,
+        43
+      ],
+      "gcd_minus": 23,
+      "gcd_plus": 29,
+      "p": 23,
+      "q": 29,
+      "relation_stream": [
+        {
+          "factorization": {
+            "2": 1,
+            "31": 1
+          },
+          "parity_vector": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "relation_id": "r0",
+          "residue_mod_N": 62,
+          "x": 27
+        },
+        {
+          "factorization": {
+            "2": 1,
+            "3": 2,
+            "31": 1
+          },
+          "parity_vector": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "relation_id": "r1",
+          "residue_mod_N": 558,
+          "x": 35
+        }
+      ],
+      "row_id": "P436-PC-001",
+      "selected_branch": "minus",
+      "selected_nontrivial_factor": 23,
+      "square_congruence_valid": true,
+      "verifier_verdict": "pass"
+    },
+    {
+      "N": 667,
+      "X2_mod_N": 35,
+      "Y2_mod_N": 35,
+      "aggregate_X": 37,
+      "aggregate_Y": 124,
+      "cofactor": 23,
+      "dependency_vector": [
+        1,
+        1
+      ],
+      "factor_base": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        17,
+        19,
+        23,
+        29,
+        31,
+        37,
+        41,
+        43
+      ],
+      "gcd_minus": 29,
+      "gcd_plus": 23,
+      "p": 23,
+      "q": 29,
+      "relation_stream": [
+        {
+          "factorization": {
+            "2": 1,
+            "31": 1
+          },
+          "parity_vector": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "relation_id": "r0",
+          "residue_mod_N": 62,
+          "x": 27
+        },
+        {
+          "factorization": {
+            "2": 3,
+            "31": 1
+          },
+          "parity_vector": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "relation_id": "r1",
+          "residue_mod_N": 248,
+          "x": 199
+        }
+      ],
+      "row_id": "P436-PC-002",
+      "selected_branch": "minus",
+      "selected_nontrivial_factor": 29,
+      "square_congruence_valid": true,
+      "verifier_verdict": "pass"
+    },
+    {
+      "N": 667,
+      "X2_mod_N": 509,
+      "Y2_mod_N": 509,
+      "aggregate_X": 315,
+      "aggregate_Y": 62,
+      "cofactor": 29,
+      "dependency_vector": [
+        1,
+        1
+      ],
+      "factor_base": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        17,
+        19,
+        23,
+        29,
+        31,
+        37,
+        41,
+        43
+      ],
+      "gcd_minus": 23,
+      "gcd_plus": 29,
+      "p": 23,
+      "q": 29,
+      "relation_stream": [
+        {
+          "factorization": {
+            "2": 1,
+            "31": 1
+          },
+          "parity_vector": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "relation_id": "r0",
+          "residue_mod_N": 62,
+          "x": 27
+        },
+        {
+          "factorization": {
+            "2": 1,
+            "31": 1
+          },
+          "parity_vector": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "relation_id": "r1",
+          "residue_mod_N": 62,
+          "x": 234
+        }
+      ],
+      "row_id": "P436-PC-003",
+      "selected_branch": "minus",
+      "selected_nontrivial_factor": 23,
+      "square_congruence_valid": true,
+      "verifier_verdict": "pass"
+    },
+    {
+      "N": 667,
+      "X2_mod_N": 509,
+      "Y2_mod_N": 509,
+      "aggregate_X": 352,
+      "aggregate_Y": 62,
+      "cofactor": 23,
+      "dependency_vector": [
+        1,
+        1
+      ],
+      "factor_base": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        17,
+        19,
+        23,
+        29,
+        31,
+        37,
+        41,
+        43
+      ],
+      "gcd_minus": 29,
+      "gcd_plus": 23,
+      "p": 23,
+      "q": 29,
+      "relation_stream": [
+        {
+          "factorization": {
+            "2": 1,
+            "31": 1
+          },
+          "parity_vector": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "relation_id": "r0",
+          "residue_mod_N": 62,
+          "x": 27
+        },
+        {
+          "factorization": {
+            "2": 1,
+            "31": 1
+          },
+          "parity_vector": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "relation_id": "r1",
+          "residue_mod_N": 62,
+          "x": 433
+        }
+      ],
+      "row_id": "P436-PC-004",
+      "selected_branch": "minus",
+      "selected_nontrivial_factor": 29,
+      "square_congruence_valid": true,
+      "verifier_verdict": "pass"
+    },
+    {
+      "N": 1147,
+      "X2_mod_N": 847,
+      "Y2_mod_N": 847,
+      "aggregate_X": 358,
+      "aggregate_Y": 234,
+      "cofactor": 37,
+      "dependency_vector": [
+        1,
+        1
+      ],
+      "factor_base": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        17,
+        19,
+        23,
+        29,
+        31,
+        37,
+        41,
+        43
+      ],
+      "gcd_minus": 31,
+      "gcd_plus": 37,
+      "p": 31,
+      "q": 37,
+      "relation_stream": [
+        {
+          "factorization": {
+            "13": 1,
+            "2": 1,
+            "3": 1
+          },
+          "parity_vector": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "relation_id": "r0",
+          "residue_mod_N": 78,
+          "x": 35
+        },
+        {
+          "factorization": {
+            "13": 1,
+            "2": 1,
+            "3": 3
+          },
+          "parity_vector": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "relation_id": "r1",
+          "residue_mod_N": 702,
+          "x": 43
+        }
+      ],
+      "row_id": "P436-PC-005",
+      "selected_branch": "minus",
+      "selected_nontrivial_factor": 31,
+      "square_congruence_valid": true,
+      "verifier_verdict": "pass"
+    },
+    {
+      "N": 1147,
+      "X2_mod_N": 349,
+      "Y2_mod_N": 349,
+      "aggregate_X": 263,
+      "aggregate_Y": 78,
+      "cofactor": 31,
+      "dependency_vector": [
+        1,
+        1
+      ],
+      "factor_base": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        17,
+        19,
+        23,
+        29,
+        31,
+        37,
+        41,
+        43
+      ],
+      "gcd_minus": 37,
+      "gcd_plus": 31,
+      "p": 31,
+      "q": 37,
+      "relation_stream": [
+        {
+          "factorization": {
+            "13": 1,
+            "2": 1,
+            "3": 1
+          },
+          "parity_vector": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "relation_id": "r0",
+          "residue_mod_N": 78,
+          "x": 35
+        },
+        {
+          "factorization": {
+            "13": 1,
+            "2": 1,
+            "3": 1
+          },
+          "parity_vector": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "relation_id": "r1",
+          "residue_mod_N": 78,
+          "x": 368
+        }
+      ],
+      "row_id": "P436-PC-006",
+      "selected_branch": "minus",
+      "selected_nontrivial_factor": 37,
+      "square_congruence_valid": true,
+      "verifier_verdict": "pass"
+    },
+    {
+      "N": 1147,
+      "X2_mod_N": 249,
+      "Y2_mod_N": 249,
+      "aggregate_X": 621,
+      "aggregate_Y": 156,
+      "cofactor": 37,
+      "dependency_vector": [
+        1,
+        1
+      ],
+      "factor_base": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        17,
+        19,
+        23,
+        29,
+        31,
+        37,
+        41,
+        43
+      ],
+      "gcd_minus": 31,
+      "gcd_plus": 37,
+      "p": 31,
+      "q": 37,
+      "relation_stream": [
+        {
+          "factorization": {
+            "13": 1,
+            "2": 1,
+            "3": 1
+          },
+          "parity_vector": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "relation_id": "r0",
+          "residue_mod_N": 78,
+          "x": 35
+        },
+        {
+          "factorization": {
+            "13": 1,
+            "2": 3,
+            "3": 1
+          },
+          "parity_vector": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "relation_id": "r1",
+          "residue_mod_N": 312,
+          "x": 411
+        }
+      ],
+      "row_id": "P436-PC-007",
+      "selected_branch": "minus",
+      "selected_nontrivial_factor": 31,
+      "square_congruence_valid": true,
+      "verifier_verdict": "pass"
+    },
+    {
+      "N": 1147,
+      "X2_mod_N": 249,
+      "Y2_mod_N": 249,
+      "aggregate_X": 526,
+      "aggregate_Y": 156,
+      "cofactor": 31,
+      "dependency_vector": [
+        1,
+        1
+      ],
+      "factor_base": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        17,
+        19,
+        23,
+        29,
+        31,
+        37,
+        41,
+        43
+      ],
+      "gcd_minus": 37,
+      "gcd_plus": 31,
+      "p": 31,
+      "q": 37,
+      "relation_stream": [
+        {
+          "factorization": {
+            "13": 1,
+            "2": 1,
+            "3": 1
+          },
+          "parity_vector": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "relation_id": "r0",
+          "residue_mod_N": 78,
+          "x": 35
+        },
+        {
+          "factorization": {
+            "13": 1,
+            "2": 3,
+            "3": 1
+          },
+          "parity_vector": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "relation_id": "r1",
+          "residue_mod_N": 312,
+          "x": 736
+        }
+      ],
+      "row_id": "P436-PC-008",
+      "selected_branch": "minus",
+      "selected_nontrivial_factor": 37,
+      "square_congruence_valid": true,
+      "verifier_verdict": "pass"
+    },
+    {
+      "N": 1763,
+      "X2_mod_N": 1554,
+      "Y2_mod_N": 1554,
+      "aggregate_X": 351,
+      "aggregate_Y": 638,
+      "cofactor": 43,
+      "dependency_vector": [
+        1,
+        1
+      ],
+      "factor_base": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        17,
+        19,
+        23,
+        29,
+        31,
+        37,
+        41,
+        43
+      ],
+      "gcd_minus": 41,
+      "gcd_plus": 43,
+      "p": 41,
+      "q": 43,
+      "relation_stream": [
+        {
+          "factorization": {
+            "11": 1,
+            "2": 1,
+            "29": 1
+          },
+          "parity_vector": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "relation_id": "r0",
+          "residue_mod_N": 638,
+          "x": 49
+        },
+        {
+          "factorization": {
+            "11": 1,
+            "2": 1,
+            "29": 1
+          },
+          "parity_vector": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "relation_id": "r1",
+          "residue_mod_N": 638,
+          "x": 295
+        }
+      ],
+      "row_id": "P436-PC-009",
+      "selected_branch": "minus",
+      "selected_nontrivial_factor": 41,
+      "square_congruence_valid": true,
+      "verifier_verdict": "pass"
+    },
+    {
+      "N": 1763,
+      "X2_mod_N": 1554,
+      "Y2_mod_N": 1554,
+      "aggregate_X": 1412,
+      "aggregate_Y": 638,
+      "cofactor": 41,
+      "dependency_vector": [
+        1,
+        1
+      ],
+      "factor_base": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        17,
+        19,
+        23,
+        29,
+        31,
+        37,
+        41,
+        43
+      ],
+      "gcd_minus": 43,
+      "gcd_plus": 41,
+      "p": 41,
+      "q": 43,
+      "relation_stream": [
+        {
+          "factorization": {
+            "11": 1,
+            "2": 1,
+            "29": 1
+          },
+          "parity_vector": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "relation_id": "r0",
+          "residue_mod_N": 638,
+          "x": 49
+        },
+        {
+          "factorization": {
+            "11": 1,
+            "2": 1,
+            "29": 1
+          },
+          "parity_vector": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "relation_id": "r1",
+          "residue_mod_N": 638,
+          "x": 1468
+        }
+      ],
+      "row_id": "P436-PC-010",
+      "selected_branch": "minus",
+      "selected_nontrivial_factor": 43,
+      "square_congruence_valid": true,
+      "verifier_verdict": "pass"
+    },
+    {
+      "N": 1763,
+      "X2_mod_N": 748,
+      "Y2_mod_N": 748,
+      "aggregate_X": 836,
+      "aggregate_Y": 148,
+      "cofactor": 41,
+      "dependency_vector": [
+        1,
+        1
+      ],
+      "factor_base": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        17,
+        19,
+        23,
+        29,
+        31,
+        37,
+        41,
+        43
+      ],
+      "gcd_minus": 43,
+      "gcd_plus": 41,
+      "p": 41,
+      "q": 43,
+      "relation_stream": [
+        {
+          "factorization": {
+            "2": 1,
+            "37": 1
+          },
+          "parity_vector": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "relation_id": "r0",
+          "residue_mod_N": 74,
+          "x": 60
+        },
+        {
+          "factorization": {
+            "2": 3,
+            "37": 1
+          },
+          "parity_vector": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "relation_id": "r1",
+          "residue_mod_N": 296,
+          "x": 249
+        }
+      ],
+      "row_id": "P436-PC-011",
+      "selected_branch": "minus",
+      "selected_nontrivial_factor": 43,
+      "square_congruence_valid": true,
+      "verifier_verdict": "pass"
+    },
+    {
+      "N": 1763,
+      "X2_mod_N": 1229,
+      "Y2_mod_N": 1229,
+      "aggregate_X": 1672,
+      "aggregate_Y": 296,
+      "cofactor": 41,
+      "dependency_vector": [
+        1,
+        1
+      ],
+      "factor_base": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        17,
+        19,
+        23,
+        29,
+        31,
+        37,
+        41,
+        43
+      ],
+      "gcd_minus": 43,
+      "gcd_plus": 41,
+      "p": 41,
+      "q": 43,
+      "relation_stream": [
+        {
+          "factorization": {
+            "2": 1,
+            "37": 1
+          },
+          "parity_vector": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "relation_id": "r0",
+          "residue_mod_N": 74,
+          "x": 60
+        },
+        {
+          "factorization": {
+            "2": 5,
+            "37": 1
+          },
+          "parity_vector": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "relation_id": "r1",
+          "residue_mod_N": 1184,
+          "x": 498
+        }
+      ],
+      "row_id": "P436-PC-012",
+      "selected_branch": "minus",
+      "selected_nontrivial_factor": 43,
+      "square_congruence_valid": true,
+      "verifier_verdict": "pass"
+    },
+    {
+      "N": 2491,
+      "X2_mod_N": 1787,
+      "Y2_mod_N": 1787,
+      "aggregate_X": 518,
+      "aggregate_Y": 330,
+      "cofactor": 53,
+      "dependency_vector": [
+        1,
+        1
+      ],
+      "factor_base": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        17,
+        19,
+        23,
+        29,
+        31,
+        37,
+        41,
+        43
+      ],
+      "gcd_minus": 47,
+      "gcd_plus": 53,
+      "p": 47,
+      "q": 53,
+      "relation_stream": [
+        {
+          "factorization": {
+            "11": 1,
+            "2": 1,
+            "5": 1
+          },
+          "parity_vector": [
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "relation_id": "r0",
+          "residue_mod_N": 110,
+          "x": 51
+        },
+        {
+          "factorization": {
+            "11": 1,
+            "2": 1,
+            "3": 2,
+            "5": 1
+          },
+          "parity_vector": [
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "relation_id": "r1",
+          "residue_mod_N": 990,
+          "x": 59
+        }
+      ],
+      "row_id": "P436-PC-013",
+      "selected_branch": "minus",
+      "selected_nontrivial_factor": 47,
+      "square_congruence_valid": true,
+      "verifier_verdict": "pass"
+    },
+    {
+      "N": 2491,
+      "X2_mod_N": 1071,
+      "Y2_mod_N": 1071,
+      "aggregate_X": 485,
+      "aggregate_Y": 220,
+      "cofactor": 47,
+      "dependency_vector": [
+        1,
+        1
+      ],
+      "factor_base": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        17,
+        19,
+        23,
+        29,
+        31,
+        37,
+        41,
+        43
+      ],
+      "gcd_minus": 53,
+      "gcd_plus": 47,
+      "p": 47,
+      "q": 53,
+      "relation_stream": [
+        {
+          "factorization": {
+            "11": 1,
+            "2": 1,
+            "5": 1
+          },
+          "parity_vector": [
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "relation_id": "r0",
+          "residue_mod_N": 110,
+          "x": 51
+        },
+        {
+          "factorization": {
+            "11": 1,
+            "2": 3,
+            "5": 1
+          },
+          "parity_vector": [
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "relation_id": "r1",
+          "residue_mod_N": 440,
+          "x": 791
+        }
+      ],
+      "row_id": "P436-PC-014",
+      "selected_branch": "minus",
+      "selected_nontrivial_factor": 53,
+      "square_congruence_valid": true,
+      "verifier_verdict": "pass"
+    },
+    {
+      "N": 2491,
+      "X2_mod_N": 2136,
+      "Y2_mod_N": 2136,
+      "aggregate_X": 1003,
+      "aggregate_Y": 110,
+      "cofactor": 53,
+      "dependency_vector": [
+        1,
+        1
+      ],
+      "factor_base": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        17,
+        19,
+        23,
+        29,
+        31,
+        37,
+        41,
+        43
+      ],
+      "gcd_minus": 47,
+      "gcd_plus": 53,
+      "p": 47,
+      "q": 53,
+      "relation_stream": [
+        {
+          "factorization": {
+            "11": 1,
+            "2": 1,
+            "5": 1
+          },
+          "parity_vector": [
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "relation_id": "r0",
+          "residue_mod_N": 110,
+          "x": 51
+        },
+        {
+          "factorization": {
+            "11": 1,
+            "2": 1,
+            "5": 1
+          },
+          "parity_vector": [
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "relation_id": "r1",
+          "residue_mod_N": 110,
+          "x": 850
+        }
+      ],
+      "row_id": "P436-PC-015",
+      "selected_branch": "minus",
+      "selected_nontrivial_factor": 47,
+      "square_congruence_valid": true,
+      "verifier_verdict": "pass"
+    },
+    {
+      "N": 2491,
+      "X2_mod_N": 1793,
+      "Y2_mod_N": 1793,
+      "aggregate_X": 1521,
+      "aggregate_Y": 440,
+      "cofactor": 53,
+      "dependency_vector": [
+        1,
+        1
+      ],
+      "factor_base": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        17,
+        19,
+        23,
+        29,
+        31,
+        37,
+        41,
+        43
+      ],
+      "gcd_minus": 47,
+      "gcd_plus": 53,
+      "p": 47,
+      "q": 53,
+      "relation_stream": [
+        {
+          "factorization": {
+            "11": 1,
+            "2": 1,
+            "5": 1
+          },
+          "parity_vector": [
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "relation_id": "r0",
+          "residue_mod_N": 110,
+          "x": 51
+        },
+        {
+          "factorization": {
+            "11": 1,
+            "2": 5,
+            "5": 1
+          },
+          "parity_vector": [
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "relation_id": "r1",
+          "residue_mod_N": 1760,
+          "x": 909
+        }
+      ],
+      "row_id": "P436-PC-016",
+      "selected_branch": "minus",
+      "selected_nontrivial_factor": 47,
+      "square_congruence_valid": true,
+      "verifier_verdict": "pass"
+    },
+    {
+      "N": 3599,
+      "X2_mod_N": 2637,
+      "Y2_mod_N": 2637,
+      "aggregate_X": 1485,
+      "aggregate_Y": 875,
+      "cofactor": 59,
+      "dependency_vector": [
+        1,
+        1
+      ],
+      "factor_base": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        17,
+        19,
+        23,
+        29,
+        31,
+        37,
+        41,
+        43
+      ],
+      "gcd_minus": 61,
+      "gcd_plus": 59,
+      "p": 59,
+      "q": 61,
+      "relation_stream": [
+        {
+          "factorization": {
+            "5": 1,
+            "7": 2
+          },
+          "parity_vector": [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "relation_id": "r0",
+          "residue_mod_N": 245,
+          "x": 62
+        },
+        {
+          "factorization": {
+            "5": 5
+          },
+          "parity_vector": [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "relation_id": "r1",
+          "residue_mod_N": 3125,
+          "x": 82
+        }
+      ],
+      "row_id": "P436-PC-017",
+      "selected_branch": "minus",
+      "selected_nontrivial_factor": 61,
+      "square_congruence_valid": true,
+      "verifier_verdict": "pass"
+    },
+    {
+      "N": 3599,
+      "X2_mod_N": 2441,
+      "Y2_mod_N": 2441,
+      "aggregate_X": 304,
+      "aggregate_Y": 245,
+      "cofactor": 61,
+      "dependency_vector": [
+        1,
+        1
+      ],
+      "factor_base": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        17,
+        19,
+        23,
+        29,
+        31,
+        37,
+        41,
+        43
+      ],
+      "gcd_minus": 59,
+      "gcd_plus": 61,
+      "p": 59,
+      "q": 61,
+      "relation_stream": [
+        {
+          "factorization": {
+            "5": 1,
+            "7": 2
+          },
+          "parity_vector": [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "relation_id": "r0",
+          "residue_mod_N": 245,
+          "x": 62
+        },
+        {
+          "factorization": {
+            "5": 1,
+            "7": 2
+          },
+          "parity_vector": [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "relation_id": "r1",
+          "residue_mod_N": 245,
+          "x": 121
+        }
+      ],
+      "row_id": "P436-PC-018",
+      "selected_branch": "minus",
+      "selected_nontrivial_factor": 59,
+      "square_congruence_valid": true,
+      "verifier_verdict": "pass"
+    },
+    {
+      "N": 3599,
+      "X2_mod_N": 1010,
+      "Y2_mod_N": 1010,
+      "aggregate_X": 1789,
+      "aggregate_Y": 630,
+      "cofactor": 59,
+      "dependency_vector": [
+        1,
+        1
+      ],
+      "factor_base": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        17,
+        19,
+        23,
+        29,
+        31,
+        37,
+        41,
+        43
+      ],
+      "gcd_minus": 61,
+      "gcd_plus": 59,
+      "p": 59,
+      "q": 61,
+      "relation_stream": [
+        {
+          "factorization": {
+            "5": 1,
+            "7": 2
+          },
+          "parity_vector": [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "relation_id": "r0",
+          "residue_mod_N": 245,
+          "x": 62
+        },
+        {
+          "factorization": {
+            "2": 2,
+            "3": 4,
+            "5": 1
+          },
+          "parity_vector": [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "relation_id": "r1",
+          "residue_mod_N": 1620,
+          "x": 203
+        }
+      ],
+      "row_id": "P436-PC-019",
+      "selected_branch": "minus",
+      "selected_nontrivial_factor": 61,
+      "square_congruence_valid": true,
+      "verifier_verdict": "pass"
+    },
+    {
+      "N": 3599,
+      "X2_mod_N": 2566,
+      "Y2_mod_N": 2566,
+      "aggregate_X": 608,
+      "aggregate_Y": 490,
+      "cofactor": 61,
+      "dependency_vector": [
+        1,
+        1
+      ],
+      "factor_base": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        17,
+        19,
+        23,
+        29,
+        31,
+        37,
+        41,
+        43
+      ],
+      "gcd_minus": 59,
+      "gcd_plus": 61,
+      "p": 59,
+      "q": 61,
+      "relation_stream": [
+        {
+          "factorization": {
+            "5": 1,
+            "7": 2
+          },
+          "parity_vector": [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "relation_id": "r0",
+          "residue_mod_N": 245,
+          "x": 62
+        },
+        {
+          "factorization": {
+            "2": 2,
+            "5": 1,
+            "7": 2
+          },
+          "parity_vector": [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "relation_id": "r1",
+          "residue_mod_N": 980,
+          "x": 242
+        }
+      ],
+      "row_id": "P436-PC-020",
+      "selected_branch": "minus",
+      "selected_nontrivial_factor": 59,
+      "square_congruence_valid": true,
+      "verifier_verdict": "pass"
+    },
+    {
+      "N": 4757,
+      "X2_mod_N": 927,
+      "Y2_mod_N": 927,
+      "aggregate_X": 353,
+      "aggregate_Y": 286,
+      "cofactor": 71,
+      "dependency_vector": [
+        1,
+        1
+      ],
+      "factor_base": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        17,
+        19,
+        23,
+        29,
+        31,
+        37,
+        41,
+        43
+      ],
+      "gcd_minus": 67,
+      "gcd_plus": 71,
+      "p": 67,
+      "q": 71,
+      "relation_stream": [
+        {
+          "factorization": {
+            "11": 1,
+            "13": 1
+          },
+          "parity_vector": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "relation_id": "r0",
+          "residue_mod_N": 143,
+          "x": 70
+        },
+        {
+          "factorization": {
+            "11": 1,
+            "13": 1,
+            "2": 2
+          },
+          "parity_vector": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "relation_id": "r1",
+          "residue_mod_N": 572,
+          "x": 73
+        }
+      ],
+      "row_id": "P436-PC-021",
+      "selected_branch": "minus",
+      "selected_nontrivial_factor": 67,
+      "square_congruence_valid": true,
+      "verifier_verdict": "pass"
+    },
+    {
+      "N": 4757,
+      "X2_mod_N": 3708,
+      "Y2_mod_N": 3708,
+      "aggregate_X": 706,
+      "aggregate_Y": 572,
+      "cofactor": 71,
+      "dependency_vector": [
+        1,
+        1
+      ],
+      "factor_base": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        17,
+        19,
+        23,
+        29,
+        31,
+        37,
+        41,
+        43
+      ],
+      "gcd_minus": 67,
+      "gcd_plus": 71,
+      "p": 67,
+      "q": 71,
+      "relation_stream": [
+        {
+          "factorization": {
+            "11": 1,
+            "13": 1
+          },
+          "parity_vector": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "relation_id": "r0",
+          "residue_mod_N": 143,
+          "x": 70
+        },
+        {
+          "factorization": {
+            "11": 1,
+            "13": 1,
+            "2": 4
+          },
+          "parity_vector": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "relation_id": "r1",
+          "residue_mod_N": 2288,
+          "x": 146
+        }
+      ],
+      "row_id": "P436-PC-022",
+      "selected_branch": "minus",
+      "selected_nontrivial_factor": 67,
+      "square_congruence_valid": true,
+      "verifier_verdict": "pass"
+    },
+    {
+      "N": 4757,
+      "X2_mod_N": 2226,
+      "Y2_mod_N": 2226,
+      "aggregate_X": 1496,
+      "aggregate_Y": 715,
+      "cofactor": 67,
+      "dependency_vector": [
+        1,
+        1
+      ],
+      "factor_base": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        17,
+        19,
+        23,
+        29,
+        31,
+        37,
+        41,
+        43
+      ],
+      "gcd_minus": 71,
+      "gcd_plus": 67,
+      "p": 67,
+      "q": 71,
+      "relation_stream": [
+        {
+          "factorization": {
+            "11": 1,
+            "13": 1
+          },
+          "parity_vector": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "relation_id": "r0",
+          "residue_mod_N": 143,
+          "x": 70
+        },
+        {
+          "factorization": {
+            "11": 1,
+            "13": 1,
+            "5": 2
+          },
+          "parity_vector": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "relation_id": "r1",
+          "residue_mod_N": 3575,
+          "x": 2196
+        }
+      ],
+      "row_id": "P436-PC-023",
+      "selected_branch": "minus",
+      "selected_nontrivial_factor": 71,
+      "square_congruence_valid": true,
+      "verifier_verdict": "pass"
+    },
+    {
+      "N": 4757,
+      "X2_mod_N": 3275,
+      "Y2_mod_N": 3275,
+      "aggregate_X": 1849,
+      "aggregate_Y": 429,
+      "cofactor": 67,
+      "dependency_vector": [
+        1,
+        1
+      ],
+      "factor_base": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        17,
+        19,
+        23,
+        29,
+        31,
+        37,
+        41,
+        43
+      ],
+      "gcd_minus": 71,
+      "gcd_plus": 67,
+      "p": 67,
+      "q": 71,
+      "relation_stream": [
+        {
+          "factorization": {
+            "11": 1,
+            "13": 1
+          },
+          "parity_vector": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "relation_id": "r0",
+          "residue_mod_N": 143,
+          "x": 70
+        },
+        {
+          "factorization": {
+            "11": 1,
+            "13": 1,
+            "3": 2
+          },
+          "parity_vector": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "relation_id": "r1",
+          "residue_mod_N": 1287,
+          "x": 2269
+        }
+      ],
+      "row_id": "P436-PC-024",
+      "selected_branch": "minus",
+      "selected_nontrivial_factor": 71,
+      "square_congruence_valid": true,
+      "verifier_verdict": "pass"
+    }
+  ],
+  "schema_version": "p436_positive_control_dependency_corpus_v1",
+  "success_metric_counters": {
+    "deleted_payload_factor_promotions": 0,
+    "dependency_vector_missing_acceptances": 0,
+    "invented_row_identity_count": 0,
+    "parity_payload_missing_acceptances": 0,
+    "relation_stream_missing_acceptances": 0,
+    "unsupported_factor_claims": 0
+  },
+  "summary": {
+    "all_deletion_controls_fail_closed": true,
+    "all_positive_controls_verified": true,
+    "deletion_control_rows": 144,
+    "deletion_family_count": 6,
+    "nontrivial_gcd_certificates": 24,
+    "positive_control_rows": 24
+  },
+  "work_order_id": "P436-W01-positive-control-dependency-corpus"
+}

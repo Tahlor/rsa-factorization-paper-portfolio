@@ -1,0 +1,47 @@
+claims:
+  - id: P028-C01
+    status: lean_checked
+    statement: >-
+      For natural numbers k, N, x, and y, a supplied equality of square residues
+      modulo k*N transfers to the corresponding equality of square residues
+      modulo N.
+    evidence:
+      - problem_28_multiplier_congruence_certificate_transfer/workstreams/P028-W01-kN-to-N-square-congruence-transfer/kN_transfer_certificate.lean
+    theorem_names:
+      - squareCongruenceMulLeftTransfer
+    command: lean problem_28_multiplier_congruence_certificate_transfer/workstreams/P028-W01-kN-to-N-square-congruence-transfer/kN_transfer_certificate.lean
+    boundary: >-
+      This is a supplied-certificate transfer theorem only. It does not assert
+      that useful multipliers k can be found or that multiplier search improves
+      RSA factorization.
+  - id: P028-C02
+    status: lean_checked
+    statement: >-
+      After the k*N-to-N transfer, the copied P011-style minus or plus gcd
+      endpoint certifies a NontrivialFactor of N when the selected gcd branch is
+      strictly between 1 and N.
+    evidence:
+      - problem_28_multiplier_congruence_certificate_transfer/workstreams/P028-W01-kN-to-N-square-congruence-transfer/kN_transfer_certificate.lean
+    theorem_names:
+      - kNTransferGcdMinusFactor
+      - kNTransferGcdPlusFactor
+      - kNTransferGcdMinusExists
+      - kNTransferGcdPlusExists
+    command: lean problem_28_multiplier_congruence_certificate_transfer/workstreams/P028-W01-kN-to-N-square-congruence-transfer/kN_transfer_certificate.lean
+    boundary: >-
+      The branch bounds are explicit premises. The theorem certifies supplied
+      evidence and does not generate relations or discover factors without a
+      nontrivial gcd branch.
+  - id: P028-C03
+    status: cpu_fixture_checked
+    statement: >-
+      The deterministic fixture validator accepts exactly the requested
+      nontrivial and trivial toy transfer cases and rejects the invalid k*N
+      transfer case with reason kN_congruence_failed.
+    evidence:
+      - problem_28_multiplier_congruence_certificate_transfer/workstreams/P028-W01-kN-to-N-square-congruence-transfer/fixtures.json
+      - problem_28_multiplier_congruence_certificate_transfer/workstreams/P028-W01-kN-to-N-square-congruence-transfer/validate_fixtures.py
+    command: python3 problem_28_multiplier_congruence_certificate_transfer/workstreams/P028-W01-kN-to-N-square-congruence-transfer/validate_fixtures.py --self-test
+    boundary: >-
+      Fixture checks are sanity evidence for three tiny cases only and are kept
+      separate from the Lean-checked transfer theorem.

@@ -1,0 +1,106 @@
+claims:
+  - id: P015-C01
+    status: supported
+    statement: >-
+      On the deterministic P015-W01 generated sample set, exact
+      discriminant recovery succeeded for all 15 baseline rows, while the
+      residue, high-bit, and low-bit leakage rows were recorded as candidate
+      exact-D searches with explicit candidate counts, capped testing counts,
+      square-test counts, direct-interval reduction values, and ambiguity
+      flags.
+    scope: >-
+      Generated CPU-local balanced semiprimes only: three samples each at bit
+      sizes 32, 48, 64, 80, and 96, with explicit side information about
+      D=(p+q)^2-4N=(p-q)^2. This claim does not apply to ordinary RSA moduli
+      without that side information and does not claim practical RSA breakage.
+    evidence:
+      - problem_15_discriminant_residue_ambiguity_barrier/workstreams/P015-W01-discriminant-residue-catalogue/discriminant_residue_catalogue_results.json
+      - problem_15_discriminant_residue_ambiguity_barrier/workstreams/P015-W01-discriminant-residue-catalogue/RESULT.md
+      - problem_15_discriminant_residue_ambiguity_barrier/artifacts/manifest.json
+    verification:
+      - python3 problem_15_discriminant_residue_ambiguity_barrier/workstreams/P015-W01-discriminant-residue-catalogue/discriminant_residue_catalogue.py --self-test
+      - python3 problem_15_discriminant_residue_ambiguity_barrier/workstreams/P015-W01-discriminant-residue-catalogue/discriminant_residue_catalogue.py --samples-per-bits 3
+      - python3 -m json.tool problem_15_discriminant_residue_ambiguity_barrier/workstreams/P015-W01-discriminant-residue-catalogue/discriminant_residue_catalogue_results.json >/dev/null
+      - python3 -m json.tool problem_15_discriminant_residue_ambiguity_barrier/artifacts/manifest.json >/dev/null
+    summary:
+      samples: 15
+      rows: 240
+      exact_discriminant_baseline_failures: 0
+      rows_meeting_10x_direct_interval_reduction: 210
+      fixed_sample_ambiguity_witnesses: 195
+      cross_sample_collision_witnesses: 23
+    limitations:
+      - Candidate testing is capped for large candidate spaces; exact candidate-space sizes are recorded arithmetically.
+      - The artifact compares against direct exact-discriminant enumeration and does not establish a Coppersmith advantage.
+  - id: P015-C02
+    status: supported
+    statement: >-
+      The P015-W02 verifier independently checks the P015-W01 catalogue summary,
+      all 15 exact-D baseline recoveries, all 225 non-baseline
+      residue/high-bit/low-bit candidate-space counts and direct-interval
+      reductions, a deterministic 15-row fixed-sample ambiguity certificate
+      subset, and all 10 cross-sample collision examples recorded in the W01
+      ambiguity catalogue.
+    scope: >-
+      Finite generated P015-W01 catalogue only. Exact-D recovery is for fixed N
+      with explicit D and verified square/parity/multiplication conditions.
+      Ambiguity is limited to the selected W02 witnesses and the W01-recorded
+      collision examples. This claim does not apply to ordinary RSA moduli
+      without explicit D side information and does not claim practical RSA
+      breakage, an asymptotic speed-up, Coppersmith applicability, or GNFS
+      relevance.
+    evidence:
+      - problem_15_discriminant_residue_ambiguity_barrier/workstreams/P015-W02-exact-d-proof-and-ambiguity-certificate/exact_d_ambiguity_verifier.py
+      - problem_15_discriminant_residue_ambiguity_barrier/workstreams/P015-W02-exact-d-proof-and-ambiguity-certificate/exact_d_ambiguity_certificate.json
+      - problem_15_discriminant_residue_ambiguity_barrier/workstreams/P015-W02-exact-d-proof-and-ambiguity-certificate/EXACT_D_THEOREM_TARGET.md
+      - problem_15_discriminant_residue_ambiguity_barrier/workstreams/P015-W02-exact-d-proof-and-ambiguity-certificate/RESULT.md
+      - problem_15_discriminant_residue_ambiguity_barrier/artifacts/manifest.json
+    verification:
+      - python3 problem_15_discriminant_residue_ambiguity_barrier/workstreams/P015-W02-exact-d-proof-and-ambiguity-certificate/exact_d_ambiguity_verifier.py --self-test
+      - python3 problem_15_discriminant_residue_ambiguity_barrier/workstreams/P015-W02-exact-d-proof-and-ambiguity-certificate/exact_d_ambiguity_verifier.py --input problem_15_discriminant_residue_ambiguity_barrier/workstreams/P015-W01-discriminant-residue-catalogue/discriminant_residue_catalogue_results.json
+      - python3 -m json.tool problem_15_discriminant_residue_ambiguity_barrier/workstreams/P015-W02-exact-d-proof-and-ambiguity-certificate/exact_d_ambiguity_certificate.json >/dev/null
+      - python3 -m json.tool problem_15_discriminant_residue_ambiguity_barrier/artifacts/manifest.json >/dev/null
+    summary:
+      verified_exact_d_baseline_rows: 15
+      verified_non_baseline_rows: 225
+      selected_fixed_sample_witnesses: 15
+      verified_recorded_cross_sample_collision_examples: 10
+      source_fixed_sample_ambiguity_witnesses: 195
+      source_cross_sample_collision_witnesses: 23
+    limitations:
+      - The certificate records a compact deterministic subset for fixed-sample ambiguity rather than copying all W01 ambiguity rows.
+      - W01 recorded 10 cross-sample collision examples out of 23 total witnesses; W02 verifies all recorded examples, not unrecorded examples.
+      - Lean was not run in this work order.
+  - id: P015-C03
+    status: supported
+    statement: >-
+      The P015-W03 standalone Lean certificate proves the exact-D recovery
+      arithmetic for fixed N under explicit certificate-side hypotheses:
+      from g*g = D, s*s = D + 4*N, g <= s, parity of s-g and s+g, and the
+      recovered halves p=(s-g)/2 and q=(s+g)/2, Lean derives p*q = N.
+    scope: >-
+      Formal arithmetic only, over natural numbers, for fixed N with explicit
+      discriminant-side certificate hypotheses. This claim does not assert
+      that ordinary RSA moduli leak D, does not formalize the finite ambiguity
+      catalogue in Lean, and does not claim practical RSA breakage,
+      asymptotic speed-up, Coppersmith applicability, or GNFS relevance.
+    evidence:
+      - problem_15_discriminant_residue_ambiguity_barrier/workstreams/P015-W03-exact-d-lean-formalization/ExactDRecovery.lean
+      - problem_15_discriminant_residue_ambiguity_barrier/workstreams/P015-W03-exact-d-lean-formalization/RESULT.md
+      - problem_15_discriminant_residue_ambiguity_barrier/artifacts/manifest.json
+    verification:
+      - lean problem_15_discriminant_residue_ambiguity_barrier/workstreams/P015-W03-exact-d-lean-formalization/ExactDRecovery.lean
+      - rg -n "sorry|admit|axiom|unsafe" problem_15_discriminant_residue_ambiguity_barrier/workstreams/P015-W03-exact-d-lean-formalization
+      - python3 -m json.tool problem_15_discriminant_residue_ambiguity_barrier/artifacts/manifest.json >/dev/null
+    summary:
+      lean_version: "Lean 4.29.1"
+      checked_theorems:
+        - P015.double_div_of_mod_eq_zero
+        - P015.nat_square_difference_factor
+        - P015.exact_d_factor_identity
+        - P015.product_from_factor_identity_and_halves
+        - P015.exact_d_recovers_product
+      proof_placeholders_found: 0
+    limitations:
+      - The finite W02 ambiguity certificate remains Python-verified rather than Lean-formalized.
+      - The theorem is certificate-side recovery arithmetic, not a source of discriminant leakage.

@@ -1,0 +1,272 @@
+{
+  "claim_boundary": "Finite replay over retained P028/P034/P069/P087/P148 artifacts and a local P175 permission vocabulary only; no factor recovery, public multiplier discovery, small-root/lattice/GNFS handoff, asymptotic speed-up, GPU/remote compute, or practical RSA break is claimed.",
+  "constructor_counts": {
+    "certificate_offset_normal_form": 51,
+    "factor_pair_offset_transfer": 51,
+    "kN_square_congruence_transfer": 9,
+    "missing_payload": 4,
+    "same_parity_offset_bound": 4,
+    "supplied_multiplier_payload": 4,
+    "transferred_endpoint_certificate": 20,
+    "unsupported_multiplier_endpoint": 2
+  },
+  "constructor_vocabulary": [
+    "supplied_multiplier_payload",
+    "kN_square_congruence_transfer",
+    "factor_pair_offset_transfer",
+    "same_parity_offset_bound",
+    "certificate_offset_normal_form",
+    "missing_payload",
+    "unsupported_multiplier_endpoint",
+    "transferred_endpoint_certificate"
+  ],
+  "fail_closed_guard": {
+    "checked_rules": [
+      "closed constructor vocabulary",
+      "closed permission vocabulary",
+      "expected P148 final verdict counts",
+      "expected P148 endpoint evidence count is zero",
+      "P087 mismatch counts are zero",
+      "denied P175 classes have zero endpoint promotions"
+    ],
+    "denied_class_endpoint_promotions": 0,
+    "p148_endpoint_evidence_rows": 0,
+    "p148_fail_closed_guard_violations": 0,
+    "row_level_unjoinable_rows_denied": 20
+  },
+  "generated_at": "deterministic_no_runtime_timestamp",
+  "input_digests": {
+    "p028_kN_transfer_certificate": "29430fb0ba77f250c7ba309118c0e84d6cb3658ec12e920976b3a6ce02049439",
+    "p034_factor_pair_offset_transfer": "aaa509a46c89eb21a109527ef694ebfcfa7330cca3bc7affad2c8f0a60e0a115",
+    "p069_same_parity_minimum_offset_gate": "9965d379b8a7d0bab2d03cbcef8c556ea63adc3a83c08a206fc65b54c53ca470",
+    "p087_certificate_offset_normal_form_gate": "5ef2694ce0605034ce5cbba29d2f2812974ac45ac481220a7ca0a3b2b5ab1b49",
+    "p087_report": "9980c607cfd600998498c29c8d5de8b87401c1e9bd582989efb174762ee9e47d",
+    "p148_report": "e55bf55101b40d747d8151cb6c1e08f789a875d497d48ee3912a0730bc5578b6"
+  },
+  "input_paths": {
+    "p028_kN_transfer_certificate": "problem_28_multiplier_congruence_certificate_transfer/workstreams/P028-W01-kN-to-N-square-congruence-transfer/kN_transfer_certificate.lean",
+    "p034_factor_pair_offset_transfer": "problem_34_multiplier_fermat_offset_transfer_barrier/workstreams/P034-W01-factor-pair-offset-transfer/factor_pair_offset_transfer.lean",
+    "p069_same_parity_minimum_offset_gate": "problem_69_multiplier_same_parity_minimum_offset_gate/workstreams/P069-W01-same-parity-minimum-offset-gate/same_parity_minimum_offset_gate.lean",
+    "p087_certificate_offset_normal_form_gate": "problem_87_multiplier_certificate_offset_normal_form_gate/workstreams/P087-W01-certificate-offset-normal-form-gate/certificate_offset_normal_form_gate.lean",
+    "p087_report": "problem_87_multiplier_certificate_offset_normal_form_gate/workstreams/P087-W01-certificate-offset-normal-form-gate/certificate_offset_normal_form_report.json",
+    "p148_report": "problem_148_multiplier_payload_source_permission_barrier/workstreams/P148-W01-multiplier-payload-source-permission-linter/multiplier_payload_source_permission_report.json"
+  },
+  "permission_counts": {
+    "allow_transferred_endpoint_certificate": 0,
+    "deny_missing_payload": 4,
+    "deny_offset_only": 102,
+    "deny_parity_only": 4,
+    "deny_row_level_unjoinable": 20,
+    "deny_source_unknown": 4,
+    "deny_supplied_multiplier_only": 9,
+    "deny_unsupported_multiplier_endpoint": 2
+  },
+  "permission_vocabulary": [
+    "allow_transferred_endpoint_certificate",
+    "deny_offset_only",
+    "deny_parity_only",
+    "deny_missing_payload",
+    "deny_source_unknown",
+    "deny_supplied_multiplier_only",
+    "deny_unsupported_multiplier_endpoint",
+    "deny_row_level_unjoinable"
+  ],
+  "predecessor_validation": {
+    "lean_source_scan": {
+      "lean_available": true,
+      "placeholder_token_hits": [],
+      "sources": {
+        "p028_kN_transfer_certificate": {
+          "path": "problem_28_multiplier_congruence_certificate_transfer/workstreams/P028-W01-kN-to-N-square-congruence-transfer/kN_transfer_certificate.lean",
+          "required_names": [
+            "squareCongruenceMulLeftTransfer",
+            "kNTransferGcdMinusFactor",
+            "kNTransferGcdPlusFactor"
+          ],
+          "sha256": "29430fb0ba77f250c7ba309118c0e84d6cb3658ec12e920976b3a6ce02049439"
+        },
+        "p034_factor_pair_offset_transfer": {
+          "path": "problem_34_multiplier_fermat_offset_transfer_barrier/workstreams/P034-W01-factor-pair-offset-transfer/factor_pair_offset_transfer.lean",
+          "required_names": [
+            "SameParityFactorPairWithMidpoint",
+            "supplied_pair_offset_square_gap",
+            "square_gap_induces_factor_pair"
+          ],
+          "sha256": "aaa509a46c89eb21a109527ef694ebfcfa7330cca3bc7affad2c8f0a60e0a115"
+        },
+        "p069_same_parity_minimum_offset_gate": {
+          "path": "problem_69_multiplier_same_parity_minimum_offset_gate/workstreams/P069-W01-same-parity-minimum-offset-gate/same_parity_minimum_offset_gate.lean",
+          "required_names": [
+            "MinimumSameParityMidpoint",
+            "first_success_from_minimum_same_parity_midpoint",
+            "square_row_half_gap_le_midpoint"
+          ],
+          "sha256": "9965d379b8a7d0bab2d03cbcef8c556ea63adc3a83c08a206fc65b54c53ca470"
+        },
+        "p087_certificate_offset_normal_form_gate": {
+          "path": "problem_87_multiplier_certificate_offset_normal_form_gate/workstreams/P087-W01-certificate-offset-normal-form-gate/certificate_offset_normal_form_gate.lean",
+          "required_names": [
+            "FermatOffsetRowAt",
+            "exact_certificate_row_at_offset",
+            "exact_row_induces_same_parity_factor_pair",
+            "exact_certificate_first_success_from_minimum_midpoint"
+          ],
+          "sha256": "5ef2694ce0605034ce5cbba29d2f2812974ac45ac481220a7ca0a3b2b5ab1b49"
+        }
+      }
+    },
+    "p087": {
+      "mismatch_counts": {
+        "p033_emitted_precondition_mismatches": 0,
+        "p033_fixture_mismatches": 0,
+        "p034_p069_join_mismatches": 0,
+        "selected_square_offset_mismatches": 0,
+        "selected_square_pair_mismatches": 0
+      },
+      "row_counts": {
+        "p033_emitted_precondition_rows": 5,
+        "p033_fixture_rows": 12,
+        "p034_p069_joined_rows": 240,
+        "p034_rows": 240,
+        "p069_rows": 240,
+        "selected_p034_p069_rows": 51,
+        "selected_square_found_rows": 51
+      },
+      "verdict_counts": {
+        "accept_offset_fixture_from_p034_p069": 51,
+        "accept_transfer_only_non_fermat": 5,
+        "non_normal_form_scan_cap_exhausted_minimum_offset_recorded": 119,
+        "reject_no_same_parity_no_square_kN_2_mod_4": 70,
+        "reject_source_or_transfer_gate": 7
+      },
+      "zero_mismatch_replay": true
+    },
+    "p148": {
+      "endpoint_evidence_counts": {
+        "false": 20
+      },
+      "fail_closed_guard": {
+        "checked_rules": [
+          "transfer-only rows are never endpoint evidence",
+          "supplied-window rows are never endpoint evidence",
+          "factor-seeded rows are never endpoint evidence",
+          "parity-obstructed rows are never endpoint evidence",
+          "scan-cap-exhausted rows are never endpoint evidence",
+          "source-unknown rows are never endpoint evidence",
+          "row-level-unjoinable rows are never endpoint evidence",
+          "payload_complete_factor_endpoint requires payload completeness, source permission, and row-level join availability"
+        ],
+        "unsupported_multiplier_factor_endpoint_promotions": 0,
+        "violation_count": 0,
+        "violations": []
+      },
+      "final_permission_verdict_counts": {
+        "missing_payload_field": 4,
+        "payload_complete_factor_endpoint": 0,
+        "same_parity_offset_accounting": 4,
+        "source_policy_endpoint_accounting_only": 2,
+        "source_unknown": 4,
+        "supplied_multiplier_only": 4,
+        "unsupported_multiplier_factor_claim": 2
+      },
+      "permission_row_count": 20,
+      "row_level_join_not_available_count": 20
+    }
+  },
+  "problem_id": "problem_175",
+  "replay_rows": [
+    {
+      "claim_boundary": "transfer-only congruence is retained multiplier evidence, not endpoint permission",
+      "endpoint_evidence_promotions": 0,
+      "evidence_class": "transfer_only_square_congruence",
+      "p175_constructor": "kN_square_congruence_transfer",
+      "p175_permission": "deny_supplied_multiplier_only",
+      "predecessor": "P028/P087",
+      "source_count": 5
+    },
+    {
+      "claim_boundary": "factor-pair offset side conditions are accounting evidence only",
+      "endpoint_evidence_promotions": 0,
+      "evidence_class": "exact_offset_fixture",
+      "p175_constructor": "factor_pair_offset_transfer",
+      "p175_permission": "deny_offset_only",
+      "predecessor": "P034/P069/P087",
+      "source_count": 51
+    },
+    {
+      "claim_boundary": "same-parity offset rows do not supply endpoint certificates",
+      "endpoint_evidence_promotions": 0,
+      "evidence_class": "same_parity_offset_accounting",
+      "p175_constructor": "same_parity_offset_bound",
+      "p175_permission": "deny_parity_only",
+      "predecessor": "P069/P148",
+      "source_count": 4
+    },
+    {
+      "claim_boundary": "normal-form offset rows remain offset accounting unless joined to endpoint payload",
+      "endpoint_evidence_promotions": 0,
+      "evidence_class": "certificate_offset_normal_form",
+      "p175_constructor": "certificate_offset_normal_form",
+      "p175_permission": "deny_offset_only",
+      "predecessor": "P087",
+      "source_count": 51
+    },
+    {
+      "claim_boundary": "missing exact payload fields fail closed",
+      "endpoint_evidence_promotions": 0,
+      "evidence_class": "missing_payload_field",
+      "p175_constructor": "missing_payload",
+      "p175_permission": "deny_missing_payload",
+      "predecessor": "P148",
+      "source_count": 4
+    },
+    {
+      "claim_boundary": "unsupported multiplier endpoint claims fail closed",
+      "endpoint_evidence_promotions": 0,
+      "evidence_class": "unsupported_multiplier_factor_claim",
+      "p175_constructor": "unsupported_multiplier_endpoint",
+      "p175_permission": "deny_unsupported_multiplier_endpoint",
+      "predecessor": "P148",
+      "source_count": 2
+    },
+    {
+      "claim_boundary": "unknown source provenance is not endpoint evidence",
+      "endpoint_evidence_promotions": 0,
+      "evidence_class": "source_unknown",
+      "p175_constructor": "kN_square_congruence_transfer",
+      "p175_permission": "deny_source_unknown",
+      "predecessor": "P148",
+      "source_count": 4
+    },
+    {
+      "claim_boundary": "retained supplied multiplier payload alone is not endpoint permission",
+      "endpoint_evidence_promotions": 0,
+      "evidence_class": "supplied_multiplier_only",
+      "p175_constructor": "supplied_multiplier_payload",
+      "p175_permission": "deny_supplied_multiplier_only",
+      "predecessor": "P148",
+      "source_count": 4
+    },
+    {
+      "claim_boundary": "without row-level join availability, endpoint transfer is denied",
+      "endpoint_evidence_promotions": 0,
+      "evidence_class": "row_level_join_not_available",
+      "p175_constructor": "transferred_endpoint_certificate",
+      "p175_permission": "deny_row_level_unjoinable",
+      "predecessor": "P148",
+      "source_count": 20
+    },
+    {
+      "claim_boundary": "allow constructor has zero predecessor rows here; Lean permits only retained payload plus transferred endpoint certificate",
+      "endpoint_evidence_promotions": 0,
+      "evidence_class": "payload_complete_factor_endpoint",
+      "p175_constructor": "transferred_endpoint_certificate",
+      "p175_permission": "allow_transferred_endpoint_certificate",
+      "predecessor": "P148/P175 Lean kernel",
+      "source_count": 0
+    }
+  ],
+  "schema": "p175_multiplier_certificate_transfer_permission_replay_v1",
+  "status": "passed",
+  "work_order_id": "P175-W01-multiplier-certificate-transfer-permission-kernel"
+}

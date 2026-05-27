@@ -1,0 +1,37 @@
+claims:
+  - id: P123-W01-finite-source-boundary-classification
+    status: checked
+    artifact: problem_123_mixed_radix_leakage_public_source_boundary_gate/workstreams/P123-W01-public-source-boundary-classifier/public_source_boundary_verdicts.json
+    scope: >-
+      Finite source-boundary classification over the named P012, P020, P043,
+      P071, and P096 predecessor rows only.
+    verified_facts:
+      total_rows: 1253
+      coverage_counts:
+        P012-W01: 1125
+        P020-W01: 23
+        P043-W01: 12
+        P071-W01: 3
+        P096-W01: 90
+      inherited_zero_checks:
+        p012_w02_mismatch_count: 0
+        p020_summary_mismatch_count: 0
+        p043_expected_boundary_mismatch_count: 0
+        p071_mismatch_count: 0
+        p071_blocker_count: 0
+        p096_overclaim_without_singleton_certificate_count: 0
+      verdict_counts:
+        independent_public_hint: 4
+        phi_intersection_side_information: 92
+        supplied_bit_interval: 18
+        supplied_mixed_radix_residue: 1129
+        unsupported_coppersmith_handoff: 10
+      supplied_family_rows_classified_independent_public_hint: 0
+      rows_claiming_public_n_coppersmith_support: 0
+    excludes:
+      - ordinary public-N leakage
+      - inferred side-channel leakage
+      - Coppersmith or lattice speed-up
+      - root recovery
+      - GNFS relevance
+      - practical RSA break

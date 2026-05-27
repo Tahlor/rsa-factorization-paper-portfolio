@@ -1,0 +1,53 @@
+{
+  "artifacts": [
+    {
+      "artifact": "witness_payload_linter",
+      "command_lines": [
+        "python3 problem_109_coppersmith_readiness_witness_payload_gate/workstreams/P109-W01-witness-payload-linter/p109_witness_payload_linter.py --self-test",
+        "python3 problem_109_coppersmith_readiness_witness_payload_gate/workstreams/P109-W01-witness-payload-linter/p109_witness_payload_linter.py --update-manifest"
+      ],
+      "created_by": "problem_109_worker_1",
+      "input_paths": {
+        "p079_replay": "problem_79_coppersmith_sumset_support_lower_bound_formal_gate/workstreams/P079-W01-support-sumset-lower-bound-formal-gate/support_sumset_replay_result.json",
+        "p085": "problem_85_coppersmith_template_support_readiness_gate/workstreams/P085-W01-coppersmith-template-readiness-linter/coppersmith_template_readiness_verdicts.json",
+        "p097_fixture": "problem_97_coppersmith_readiness_positive_control_fixture_gate/workstreams/P097-W01-positive-control-fixture-gate/p097_positive_control_fixture_report.json"
+      },
+      "output_paths": [
+        "problem_109_coppersmith_readiness_witness_payload_gate/workstreams/P109-W01-witness-payload-linter/p109_witness_payload_linter.py",
+        "problem_109_coppersmith_readiness_witness_payload_gate/workstreams/P109-W01-witness-payload-linter/p109_witness_payload_report.json",
+        "problem_109_coppersmith_readiness_witness_payload_gate/workstreams/P109-W01-witness-payload-linter/p109_required_field_table.csv",
+        "problem_109_coppersmith_readiness_witness_payload_gate/workstreams/P109-W01-witness-payload-linter/RESULT.md"
+      ],
+      "parameters": {
+        "expected_row_counts": {
+          "p079_replay": 7,
+          "p085": 12,
+          "p097_fixture": 7
+        },
+        "fail_closed_missing_payload_verdict": "reject_missing_witness_payload",
+        "ready_verdict": "root_recovery_ready",
+        "required_fields": [
+          "source_label",
+          "support_duplicate_free",
+          "sumset_metrics",
+          "formal_coverage_status",
+          "direct_baseline_comparison",
+          "root_witness_source",
+          "endpoint_certificate"
+        ]
+      },
+      "sha256": {
+        "problem_109_coppersmith_readiness_witness_payload_gate/workstreams/P109-W01-witness-payload-linter/RESULT.md": "94c0f17148b0856c47b7a4882530c1bfee588ae518220ba837226e982d0df76d",
+        "problem_109_coppersmith_readiness_witness_payload_gate/workstreams/P109-W01-witness-payload-linter/p109_required_field_table.csv": "6ca898a3580a4fd020eb1146718b966313f90bb0a59703bf6de017438c49eded",
+        "problem_109_coppersmith_readiness_witness_payload_gate/workstreams/P109-W01-witness-payload-linter/p109_witness_payload_linter.py": "05e9c52914ad3627ae6e96b1f099ee145657daba8e1cfa39f1c14649da376a9f",
+        "problem_109_coppersmith_readiness_witness_payload_gate/workstreams/P109-W01-witness-payload-linter/p109_witness_payload_report.json": "c25d01c985b2f5f15dd5257596a8ab45d1a0b2deb3996e0fabd50517a499e53c",
+        "problem_79_coppersmith_sumset_support_lower_bound_formal_gate/workstreams/P079-W01-support-sumset-lower-bound-formal-gate/support_sumset_replay_result.json": "617e9e3da51c8a37d536681db8ab0156bbbcc7790799426b4f7af548c6da416a",
+        "problem_85_coppersmith_template_support_readiness_gate/workstreams/P085-W01-coppersmith-template-readiness-linter/coppersmith_template_readiness_verdicts.json": "04407371576b3394c6262cca93f11c2c5acb8e3ae8e948d4aed8de5d5e62bb77",
+        "problem_97_coppersmith_readiness_positive_control_fixture_gate/workstreams/P097-W01-positive-control-fixture-gate/p097_positive_control_fixture_report.json": "689426ac0711c245fa03e4b3e929ac8008c596b59c0585a925521721df7af8a6"
+      },
+      "work_order_id": "P109-W01-witness-payload-linter"
+    }
+  ],
+  "created_at": "2026-05-22T21:45:02Z",
+  "problem": "problem_109"
+}

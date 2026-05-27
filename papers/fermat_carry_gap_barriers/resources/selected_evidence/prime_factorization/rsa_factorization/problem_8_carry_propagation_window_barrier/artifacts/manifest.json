@@ -1,0 +1,84 @@
+{
+  "artifacts": [
+    {
+      "path": "problem_8_carry_propagation_window_barrier/workstreams/P008-W01-carry-window-propagation-benchmark/carry_window_benchmark.py",
+      "type": "benchmark_script",
+      "description": "Deterministic CPU-local exact integer implementation of WECP-w carry-window propagation with a self-test.",
+      "created_at": "2026-05-21T18:11:09Z"
+    },
+    {
+      "path": "problem_8_carry_propagation_window_barrier/workstreams/P008-W01-carry-window-propagation-benchmark/carry_window_results.json",
+      "type": "benchmark_results_json",
+      "description": "Full WECP-w result rows for N bit sizes 16, 17, and 18 with windows 1, 2, 3, and 4, plus ambiguity witnesses.",
+      "created_at": "2026-05-21T18:11:09Z"
+    },
+    {
+      "path": "problem_8_carry_propagation_window_barrier/workstreams/P008-W01-carry-window-propagation-benchmark/carry_window_summary.csv",
+      "type": "benchmark_summary_csv",
+      "description": "Compact CSV row table with inferred-bit, contradiction, entropy, runtime, and singleton-agreement metrics.",
+      "created_at": "2026-05-21T18:11:09Z"
+    },
+    {
+      "path": "problem_8_carry_propagation_window_barrier/workstreams/P008-W01-carry-window-propagation-benchmark/RESULT.md",
+      "type": "worker_result",
+      "description": "Worker result note with commands, assumptions, summary table, bounded outcome, and claim boundary.",
+      "created_at": "2026-05-21T18:11:09Z"
+    },
+    {
+      "path": "problem_8_carry_propagation_window_barrier/workstreams/P008-W02-finite-window-ambiguity-note/witness_table.json",
+      "type": "derived_witness_table",
+      "description": "Representative P008-W01 ambiguity witnesses for WECP-w widths 2, 3, and 4 with product columns, boundary carries, and differing factor-bit assignments.",
+      "created_at": "2026-05-21T18:23:31Z"
+    },
+    {
+      "path": "problem_8_carry_propagation_window_barrier/workstreams/P008-W02-finite-window-ambiguity-note/NOTE.md",
+      "type": "proof_analysis_note",
+      "description": "Finite-window ambiguity barrier note tied to the P008-W01 WECP-w rows and extracted witnesses.",
+      "created_at": "2026-05-21T18:23:31Z"
+    },
+    {
+      "path": "problem_8_carry_propagation_window_barrier/workstreams/P008-W02-finite-window-ambiguity-note/RESULT.md",
+      "type": "worker_result",
+      "description": "Worker result note with commands, assumptions, pass/fail criteria, and claim boundary for P008-W02.",
+      "created_at": "2026-05-21T18:23:31Z"
+    },
+    {
+      "path": "problem_8_carry_propagation_window_barrier/workstreams/P008-W03-parametric-ambiguity-family/local_window_family.py",
+      "type": "checker_generator_script",
+      "description": "CPU-local exact integer checker and generator for the P008-W03 WECP-w local ambiguity family.",
+      "created_at": "2026-05-21T18:41:09Z"
+    },
+    {
+      "path": "problem_8_carry_propagation_window_barrier/workstreams/P008-W03-parametric-ambiguity-family/family_table.json",
+      "type": "derived_family_table",
+      "description": "Verified local ambiguity family rows for widths 2 through 10 with product bits, carry sequences, completions, and per-column checks.",
+      "created_at": "2026-05-21T18:41:09Z"
+    },
+    {
+      "path": "problem_8_carry_propagation_window_barrier/workstreams/P008-W03-parametric-ambiguity-family/NOTE.md",
+      "type": "proof_analysis_note",
+      "description": "Hand-checkable proof sketch for the bounded P008-W03 local ambiguity family.",
+      "created_at": "2026-05-21T18:41:09Z"
+    },
+    {
+      "path": "problem_8_carry_propagation_window_barrier/workstreams/P008-W03-parametric-ambiguity-family/RESULT.md",
+      "type": "worker_result",
+      "description": "Worker result note with commands, assumptions, pass/fail criteria, and claim boundary for P008-W03.",
+      "created_at": "2026-05-21T18:41:09Z"
+    },
+    {
+      "path": "problem_8_carry_propagation_window_barrier/workstreams/P008-W04-all-width-local-ambiguity-proof/NOTE.md",
+      "type": "proof_analysis_note",
+      "description": "All-width local ambiguity theorem note for exact WECP-w schoolbook windows, with congruence and carry-recurrence proof.",
+      "created_at": "2026-05-21T18:51:43Z"
+    },
+    {
+      "path": "problem_8_carry_propagation_window_barrier/workstreams/P008-W04-all-width-local-ambiguity-proof/RESULT.md",
+      "type": "worker_result",
+      "description": "Worker result note with commands, assumptions, pass/fail criteria, and claim boundary for P008-W04.",
+      "created_at": "2026-05-21T18:51:43Z"
+    }
+  ],
+  "created_at": "2026-05-21T17:56:25Z",
+  "problem": "problem_8"
+}

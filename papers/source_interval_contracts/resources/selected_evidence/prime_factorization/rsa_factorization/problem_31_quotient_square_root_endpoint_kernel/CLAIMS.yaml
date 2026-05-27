@@ -1,0 +1,56 @@
+claims:
+  - id: P031-C00-source-gap
+    status: scoped_blocker
+    statement: >-
+      P029-W02 Lean-checks quotient-square product endpoints for `p * p` and
+      records a remaining square-root endpoint formalization gap because local
+      Lean 4.29.1 with Std does not expose `Nat.sqrt`.
+    scope: >-
+      Explicit quotient side information already reduced to
+      `floor((2^U*N)/(p*p))` rows. This is a formalization gap around endpoint
+      presentation, not an ordinary-RSA leakage claim, practical break, or new
+      factoring mechanism.
+    evidence:
+      - problem_29_reciprocal_quotient_interval_exactness_theorem/workstreams/P029-W02-quotient-square-interval-exactness/quotient_square_interval_exactness.lean
+      - problem_29_reciprocal_quotient_interval_exactness_theorem/workstreams/P029-W02-quotient-square-interval-exactness/RESULT.md
+      - problem_29_reciprocal_quotient_interval_exactness_theorem/workstreams/P029-W02-quotient-square-interval-exactness/quotient_square_p019_replay.json
+    verification:
+      - lean problem_29_reciprocal_quotient_interval_exactness_theorem/workstreams/P029-W02-quotient-square-interval-exactness/quotient_square_interval_exactness.lean
+      - python3 -m json.tool problem_29_reciprocal_quotient_interval_exactness_theorem/workstreams/P029-W02-quotient-square-interval-exactness/quotient_square_p019_replay.json >/dev/null
+    limitations:
+      - Superseded for the endpoint theorem by P031-C01.
+      - CPU replay is finite P019 catalogue evidence, not a Lean proof of the endpoint theorem.
+  - id: P031-C01-sqrt-free-endpoint-kernel
+    status: checked
+    statement: >-
+      A standalone Lean 4.29.1 certificate proves a local witness-based
+      square-root endpoint kernel over `Nat`: with `RootSpec rlo (L - 1)`,
+      `RootSpec rhi H`, and `0 < L`, the checked product interval
+      `L <= p*p <= H` is equivalent to `rlo + 1 <= p <= rhi`.
+      The certificate also composes this endpoint kernel with the P029
+      quotient-square product theorem shapes for positive `z_min` and for the
+      `z_min = 0` declared-range side case.
+    scope: >-
+      Explicit quotient-square side information already reduced to product
+      bounds on `p*p`. The theorem uses declared local root witnesses and does
+      not construct or depend on a global square-root function.
+    evidence:
+      - problem_31_quotient_square_root_endpoint_kernel/workstreams/P031-W01-sqrt-free-endpoint-kernel/sqrt_free_endpoint_kernel.lean
+      - problem_31_quotient_square_root_endpoint_kernel/workstreams/P031-W01-sqrt-free-endpoint-kernel/RESULT.md
+      - problem_31_quotient_square_root_endpoint_kernel/artifacts/manifest.json
+    verification:
+      - lean problem_31_quotient_square_root_endpoint_kernel/workstreams/P031-W01-sqrt-free-endpoint-kernel/sqrt_free_endpoint_kernel.lean
+      - rg -n "s[o]rry|adm[i]t|ax[i]om|uns[a]fe" problem_31_quotient_square_root_endpoint_kernel/workstreams/P031-W01-sqrt-free-endpoint-kernel
+      - python3 -m json.tool problem_31_quotient_square_root_endpoint_kernel/artifacts/manifest.json >/dev/null
+    theorem_names:
+      - P031.lower_endpoint_exact
+      - P031.upper_endpoint_exact
+      - P031.square_product_interval_endpoint_exact
+      - P031.quotient_square_floor_product_interval_exact
+      - P031.quotient_square_floor_witness_endpoint_exact
+      - P031.quotient_square_floor_zero_lower_range_product_exact
+      - P031.quotient_square_floor_zero_lower_range_witness_exact
+    limitations:
+      - The result is parameterized by square-root witnesses; it does not provide a witness-construction algorithm or a global `Nat.sqrt`.
+      - It does not rerun or broaden the P029/P019 replay catalogue.
+      - It is not an ordinary-RSA leakage claim, practical RSA break, Coppersmith/lattice result, or asymptotic speed-up.

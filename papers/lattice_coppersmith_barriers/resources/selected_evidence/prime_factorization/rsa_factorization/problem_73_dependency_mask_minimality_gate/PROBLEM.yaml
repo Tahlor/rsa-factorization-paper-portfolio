@@ -1,0 +1,62 @@
+problem:
+  id: problem_73
+  title: "Dependency Mask Minimality Gate"
+  slug: dependency_mask_minimality_gate
+  created_at: 2026-05-22T09:25:45Z
+  source_candidate: "candidate_dependency_mask_minimality_gate_20260522T083854Z"
+  contribution_route: "unpublished_formalization"
+  source_type: "self_originated"
+  summary: |-
+    Add a finite supplied-mask minimality gate between rank-threshold relation tables and proof-carrying factor certificates.
+  domain: "formal_methods"
+  field: "formal_methods"
+  progress_mode: "lean_proof"
+  success_metric: |-
+    Lean checks a finite prefix-minimality predicate for one nontrivial fixture or records the exact missing list lemma, and CPU replay reports zero mismatch on selected P036 masks.
+  baseline: |-
+    P061 finite-list dependency certificate kernel, P036 rank-threshold appendix, and P011 proof-carrying factor certificate kernel.
+  selection_score: "8"
+  selection_rationale: |-
+    P061 proves supplied finite-list aggregation; minimality is a distinct claim boundary for rank-threshold tables and remains solver-ready on existing fixtures.
+  first_artifact: |-
+    Define a supplied-mask minimality predicate for finite relation lists and test it on the P036 first-dependency rows before connecting successful masks to P061 aggregate square congruences.
+  claim_boundary: |-
+    Claims are limited to supplied finite relation rows and supplied dependency masks. No relation generation, dependency discovery speed-up, smoothness-yield claim, or practical RSA break is made.
+  stop_condition: |-
+    Stop if minimality requires unstored parity-vector streams or if the only checkable statement is exactly P061's supplied-mask theorem.
+  paper_potential: |-
+    A certificate appendix boundary for square-congruence relation matrices: supplied dependencies factor only after mask validity and optional minimality are checked separately.
+  next_thread_to_tug: |-
+    Use the P036 P014 index-8 dependency row and a deliberately nonminimal mask fixture, then state the finite prefix-minimal predicate in Lean.
+  right_problem_rationale: |-
+    Fits the frontier as exact certificate infrastructure for RSA square-congruence mechanisms.
+  deprecation_check: |-
+    Deprecate if minimality cannot be stated without relation-generation history or if P061's arbitrary finite-list kernel already covers the exact predicate.
+  source_motivation: |-
+    P036 reported first dependency thresholds while P061 formalized supplied-mask aggregation. A finite minimality gate prevents conflating these two certificate types.
+  data_and_compute_plan: |-
+    Lean predicate skeleton plus CPU replay on existing P036/P061 fixtures. No new relation scans, remote compute, GPU work, paid APIs, private credentials, or GNFS tuning.
+  source_paths_or_urls:
+    - problem_61_finite_list_dependency_certificate_kernel/STATUS.md
+    - problem_61_finite_list_dependency_certificate_kernel/workstreams/P061-W01-finite-list-dependency-kernel/finite_list_dependency_kernel.lean
+    - problem_36_relation_matrix_rank_threshold_gate/workstreams/P036-W01-relation-rank-threshold-replay/relation_rank_threshold_report.json
+    - problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W01-factor-certificate-kernel/factor_certificate_kernel.lean
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: "2026-05-22T09:52:16Z"
+  closed_by: "problem_73_manager"
+  close_reason: "success metric met; supplied-mask minimality appendix gate complete"
+  decision_basis: >-
+    Closed by manager review 2026-05-22T09:52:16Z: P073-W01 completed the
+    finite supplied-mask validity/minimality gate with CPU replay reporting
+    zero expected-vs-observed mismatches for the selected P036/P014 and
+    P036/P018 masks plus the deliberately nonminimal toy fixture, and Lean
+    checked the finite predicate/examples with no placeholder-token matches.
+    P073-W02 completed the paper-facing appendix boundary bridge and Lean
+    checked the side-condition-preservation endpoint shape with no
+    placeholder-token matches. No additional narrow RSA-factorization solver
+    order remains without widening into relation generation, dependency
+    discovery, smoothness-yield, GNFS/lattice performance, or practical
+    RSA-break claims.

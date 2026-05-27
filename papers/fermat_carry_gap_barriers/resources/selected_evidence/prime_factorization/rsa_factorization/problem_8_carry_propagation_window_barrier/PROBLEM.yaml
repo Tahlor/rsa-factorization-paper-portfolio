@@ -1,0 +1,59 @@
+problem:
+  id: problem_8
+  title: "Carry-Propagation Window Barrier"
+  slug: carry_propagation_window_barrier
+  created_at: 2026-05-21T17:56:25Z
+  source_candidate: "candidate_carry_propagation_window_barrier_20260521T173740Z"
+  contribution_route: "barrier_result"
+  source_type: "literature"
+  summary: |-
+    Use exact carry-propagation experiments to bound whether local multiplication constraints can expose usable RSA factor side information.
+  domain: "cryptanalysis"
+  field: "cryptanalysis"
+  progress_mode: "empirical_demo"
+  success_metric: |-
+    A reproducible benchmark table for at least three bit sizes and window widths showing either a named propagation rule infers more than 25 percent additional factor bits over the baseline, or a counterexample family proving fixed-window ambiguity persists.
+  baseline: |-
+    The baseline is direct schoolbook carry-SAT or carry-propagation encodings that solve only small or medium semiprimes and do not establish practical RSA breakage.
+  selection_score: "8"
+  selection_rationale: |-
+    Novelty/importance/tractability: narrows SAT-style factoring claims to a checkable carry-window mechanism, matters because such claims are common, and avoids remote solvers or GPUs.
+  first_artifact: |-
+    Generate carry-propagation instances for balanced semiprimes, run deterministic local propagation without external paid solvers, and report benchmark metrics for fixed window width: inferred bit fraction, contradictions, runtime, and unresolved entropy.
+  claim_boundary: |-
+    Claims are limited to exact propagation-depth barriers or small-instance improvements for named encodings; no claim that SAT or carry propagation factors large RSA moduli.
+  stop_condition: |-
+    Stop if bounded-window propagation only reproduces known small-instance behavior and no concise indistinguishability statement emerges.
+  paper_potential: |-
+    A precise barrier note for bounded-window carry propagation in semiprime multiplication, with reproducible traces and optional Lean lemmas.
+  next_thread_to_tug: |-
+    If a bounded window unexpectedly determines long-range bits, translate it into a Coppersmith side-information source; otherwise formalize the finite-window indistinguishability barrier.
+  right_problem_rationale: |-
+    It is RSA-semiprime-specific, starts from CPU-local exact encodings, and can produce a publishable negative result if local carries cannot expose factor bits.
+  deprecation_check: |-
+    This is not generic SAT leaderboard work; it targets a precise RSA multiplication-carry barrier and avoids solver competitions or benchmark administration.
+  source_motivation: |-
+    The frontier snapshot treats SAT and carry-propagation formulations as useful exact encodings and negative baselines rather than direct RSA breaks.
+  data_and_compute_plan: |-
+    CPU-local Python generator for balanced semiprime multiplication constraints at 16-80 bits, with exhaustive propagation traces for small widths and optional Lean theorem skeleton for local indistinguishability of carry windows.
+  source_paths_or_urls:
+    - https://arxiv.org/abs/2506.16799
+    - https://www.nature.com/articles/s41598-022-11687-7
+    - rsa_factorization/RESEARCH_FRONTIER_2026-05-21.md
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  last_manager_review: "2026-05-21T18:58:40Z"
+  closed_at: "2026-05-21T18:58:40Z"
+  close_reason: "route exhausted after completed WECP-w benchmark, finite ambiguity witnesses, and all-width local ambiguity theorem"
+  close_decision_basis: |-
+    P008-W01 through P008-W04 are complete. W01 shows the named WECP-w fixed
+    windows 2, 3, and 4 infer zero additional factor bits over the width-1
+    baseline on generated 16-, 17-, and 18-bit balanced semiprimes. W02
+    extracts representative local ambiguity witnesses for widths 2, 3, and 4.
+    W03 verifies the same local family for widths 2 through 10, and W04 proves
+    it for every integer local width w >= 2. The positive side-information and
+    Coppersmith bridge route remains closed, and no distinct narrow
+    RSA-factorization successor remains without widening beyond the local
+    WECP-w claim boundary.

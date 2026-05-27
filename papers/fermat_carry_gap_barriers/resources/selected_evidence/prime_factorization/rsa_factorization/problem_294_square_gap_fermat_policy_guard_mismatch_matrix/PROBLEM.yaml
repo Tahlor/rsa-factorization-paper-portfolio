@@ -1,0 +1,122 @@
+problem:
+  id: problem_294
+  title: "Square-Gap Fermat Policy Guard Mismatch Matrix"
+  slug: square_gap_fermat_policy_guard_mismatch_matrix
+  created_at: 2026-05-23T21:44:22Z
+  source_candidate: "candidate_square_gap_fermat_policy_guard_mismatch_matrix_20260523T212454Z"
+  contribution_route: "barrier_result"
+  source_type: "self_originated"
+  summary: |-
+    Package the square-gap/Fermat policy guard and independent mismatch into a precise factorization-barrier matrix.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "empirical_demo"
+  success_metric: |-
+    Classify all 126 P230 mutation rows and all 40 data rows in the P269 count matrix with zero unmapped labels, preserve the single P269 fail-closed mismatch as a named blocker, and promote zero policy-only or balance-only rows to endpoint factor evidence.
+  baseline: |-
+    P230 square-gap/Fermat policy mutation suite, P259 Lean guard, and P269 independent verifier with fail-closed mismatch report.
+  selection_score: "8"
+  selection_rationale: |-
+    This keeps a common Fermat-style shortcut claim inside a machine-checkable finite barrier and makes the existing mismatch publishable instead of ambiguous.
+  first_artifact: |-
+    Emit a mismatch-aware count matrix keyed by P230 mutation label and P259 constructor, carrying the P269 fail-closed mismatch as an explicit denied evidence class.
+  claim_boundary: |-
+    Finite square-gap, Fermat-balance policy, endpoint-permission, mutation, Lean-guard, independent-verifier, and mismatch-count rows only; no factor search, no hidden leakage discovery, no Coppersmith/lattice/GNFS execution or tuning, no GPU or remote compute, no paid API, no private credential, no bounty, no leaderboard, and no practical RSA-break claim.
+  stop_condition: |-
+    Stop if the P230/P259/P269 labels cannot be reconciled without changing meanings, if a successor already explains the P269 mismatch, or if progress requires searching new square gaps.
+  paper_potential: |-
+    Appendix potential: square-gap/Fermat policy guard mismatch matrix. A non-specialist abstract can say balance and policy labels are screened as bookkeeping rules; one independent mismatch is carried as a fail-closed blocker, not as evidence of factors.
+  next_thread_to_tug: |-
+    Use P269 count rows as the spine, add P230 mutation families and P259 endpoint-permission constructors, then isolate the P269 failure row as a blocker class.
+  right_problem_rationale: |-
+    Fits semiprime square-gap barrier work and produces a compact first artifact for the four-slot frontier.
+  deprecation_check: |-
+    Deprecate before promotion if P269 already includes a mismatch-explaining publication matrix or if labels require new policy semantics.
+  source_motivation: |-
+    P230 supplies mutation controls for square-gap/Fermat balance policies, P259 formalizes endpoint permission, and P269 independently verifies the guard counts but fails closed on one precise mismatch. The missing candidate is a mismatch-aware barrier matrix that makes clear which policies are bookkeeping and which rows are blockers.
+  data_and_compute_plan: |-
+    CPU-local replay of CSV/JSON reports plus optional Lean compilation of the existing guard; no scans, GPUs, remote accelerators, paid APIs, private credentials, bounties, leaderboards, or GNFS tuning.
+  source_paths_or_urls:
+    - problem_230_square_gap_fermat_balance_policy_mutation_suite/workstreams/P230-W01-policy-mutation-suite/p230_w01_policy_mutation_report.json
+    - problem_230_square_gap_fermat_balance_policy_mutation_suite/workstreams/P230-W01-policy-mutation-suite/p230_w01_mutation_table.csv
+    - problem_230_square_gap_fermat_balance_policy_mutation_suite/workstreams/P230-W02-policy-mutation-independent-verifier/p230_w02_independent_verification_report.json
+    - problem_259_square_gap_fermat_policy_mutation_lean_guard/workstreams/P259-W01-square-gap-fermat-policy-mutation-lean-guard/p259_w01_endpoint_permission_guard.lean
+    - problem_259_square_gap_fermat_policy_mutation_lean_guard/workstreams/P259-W01-square-gap-fermat-policy-mutation-lean-guard/p259_w01_mapped_label_table.csv
+    - problem_259_square_gap_fermat_policy_mutation_lean_guard/workstreams/P259-W01-square-gap-fermat-policy-mutation-lean-guard/p259_w01_policy_guard_report.json
+    - problem_269_square_gap_fermat_policy_guard_independent_verifier/workstreams/P269-W01-p259-policy-guard-independent-verifier/p269_w01_count_matrix.csv
+    - problem_269_square_gap_fermat_policy_guard_independent_verifier/workstreams/P269-W01-p259-policy-guard-independent-verifier/p269_w01_independent_verification_report.json
+  publication_triage:
+    schema_version: publication_triage_v1
+    source: manager_review_20260523T215625Z
+    abstract: |-
+      Problem 294 closed as completed appendix material for the square-gap/Fermat
+      policy-guard evidence chain. Its W01 artifact joined all 126 P230 mutation
+      rows to the 126 P259 rows sourced from P230, reconciled all 40 P269
+      count-matrix rows, and packaged the result as a mismatch-aware barrier
+      matrix. The table records 28 rows with retained endpoint evidence, 87 rows
+      denied as non-endpoint bookkeeping or unsupported claims, and 11
+      fail-closed rows. It also preserves P269's P259-report digest mismatch as
+      a named provenance blocker rather than factor evidence. No factor search,
+      new square-gap discovery, Coppersmith/lattice/GNFS work, or practical RSA
+      break is claimed.
+    what_happened: |-
+      P294-W01 produced a deterministic standard-library generator, compact JSON
+      report, 126-row CSV matrix, RESULT.md, and manifest entry. Manager
+      verification re-ran the self-test and confirmed exactly 126 joined P230/P259
+      rows, zero unmapped mutation ids, zero joined label/verdict/permission
+      mismatches, all 40 P269 count-matrix rows reconciled, and zero policy-only,
+      balance-only, source-only, payload-deleted, aggregate/under-specified,
+      unsupported, or endpoint-rounding-only rows promoted to endpoint factor
+      evidence.
+    why_it_matters: |-
+      The result turns a confusing provenance failure into reusable
+      RSA-factorization barrier evidence: policy-only, balance-only, source-only,
+      payload-deleted, aggregate/under-specified, unsupported, and
+      endpoint-rounding-only square-gap/Fermat labels remain bookkeeping or
+      denial classes. Only retained exact-square, direct-divisibility, or
+      endpoint-payload evidence is allowed as endpoint evidence, and the manifest
+      mismatch is carried explicitly as a fail-closed provenance blocker.
+    stopped_because: |-
+      The scoped artifact was completed and verified. The remaining value is
+      paper integration of the generated mismatch-aware table and claim-boundary
+      wording, not another active solver route.
+    stop_category: goal_achieved
+    stop_label: "closed as completed mismatch-matrix appendix material"
+    recommendation: appendix_or_footnote
+    recommendation_label: "Use as appendix table or footnote"
+    meta_review_score_100: 66
+    novelty_usefulness_score_100: 74
+    progress_score_100: 100
+    confidence_score_100: 86
+    evidence_kind: mixed_evidence
+    evidence_label: "Deterministic CPU-local P230/P259/P269 mismatch-aware matrix plus inherited Lean-checked guard provenance"
+    started_at: "2026-05-23T21:44:22Z"
+    stopped_at: "2026-05-23T21:56:25Z"
+    evidence_paths:
+      - problem_294_square_gap_fermat_policy_guard_mismatch_matrix/work_orders/P294-W01-mismatch-aware-count-matrix.yaml
+      - problem_294_square_gap_fermat_policy_guard_mismatch_matrix/workstreams/P294-W01-mismatch-aware-count-matrix/p294_w01_mismatch_matrix.py
+      - problem_294_square_gap_fermat_policy_guard_mismatch_matrix/workstreams/P294-W01-mismatch-aware-count-matrix/p294_w01_mismatch_aware_report.json
+      - problem_294_square_gap_fermat_policy_guard_mismatch_matrix/workstreams/P294-W01-mismatch-aware-count-matrix/p294_w01_p230_p259_matrix.csv
+      - problem_294_square_gap_fermat_policy_guard_mismatch_matrix/workstreams/P294-W01-mismatch-aware-count-matrix/RESULT.md
+      - problem_294_square_gap_fermat_policy_guard_mismatch_matrix/artifacts/manifest.json
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: "2026-05-23T21:56:25Z"
+  closed_by: "problem_294_manager"
+  close_reason: "P294-W01 completed the scoped mismatch-aware matrix and preserved the P269 digest mismatch fail-closed"
+  close_decision_basis: |-
+    P294-W01 produced the intended rerunnable CPU-local matrix generator, JSON
+    report, 126-row P230/P259 matrix CSV, RESULT.md, and manifest update. The
+    self-test passed with exactly 126 P230 mutation rows joined to 126 P259 rows
+    sourced from P230, zero unmapped ids, zero joined label/verdict/permission
+    mismatches, all 40 P269 count-matrix rows reconciled, 28 endpoint-evidence
+    rows limited to retained exact-square/direct-divisibility/endpoint-payload
+    classes, 87 denied non-endpoint rows, and 11 fail-closed rows. The P269
+    P259-report digest mismatch remains explicit with expected SHA256
+    e7e3b283d5a43c57d41c2ca486b08ebc3e804f6867684d2469d4cd4bc210c678 and actual
+    SHA256 e00b2417129388767bc0221df9cf81db7f70d4b4a84a09991f6d47af8d09184b.
+    No P294 successor work order is opened because the success metric is met and
+    further work would be paper integration rather than a distinct active solver
+    route.

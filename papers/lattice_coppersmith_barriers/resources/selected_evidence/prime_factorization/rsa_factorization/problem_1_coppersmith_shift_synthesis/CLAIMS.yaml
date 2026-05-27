@@ -1,0 +1,81 @@
+claims:
+  - id: P001-C0
+    status: supported
+    statement: "This problem is a closed barrier/classification track with no mathematical factoring claim."
+    evidence:
+      - PROBLEM.yaml
+      - rsa_factorization/RESEARCH_FRONTIER_2026-05-21.md
+    limitations: "No RSA modulus has been factored by this project; reopening requires a new RSA-specific polynomial system or an independent odd-gap residue source."
+  - id: P001-C1
+    status: supported
+    statement: "The P001 scorer produced a six-system manifest with exact monomial footprints and shift counts for known-bit, Fermat, residue-lifted, product-offset, and hybrid side-information RSA polynomial systems."
+    evidence:
+      - artifacts/coppersmith_system_scorer.py --self-test
+      - artifacts/coppersmith_system_manifest.json
+      - artifacts/coppersmith_system_summary.md
+    limitations: "The scorer does not run lattice reduction, prove Coppersmith bounds, recover roots, or factor RSA moduli."
+  - id: P001-C2
+    status: supported
+    statement: "In the generated manifest, the no-leak Fermat/product rewrites are classified as barriers or rewrites without new information, while `low_p_bits_plus_gap_lift_xd` is the only system marked for lattice follow-up."
+    evidence:
+      - artifacts/coppersmith_system_manifest.json
+      - artifacts/coppersmith_system_summary.md
+    limitations: "The follow-up candidate requires side information and is not an arbitrary RSA break."
+  - id: P001-C3
+    status: supported
+    statement: "The P001-W02 second-stage check showed that when the known gap residue modulus `M` divides the known-p low-bit modulus `B`, the hybrid congruence `P*(P+gap0) == N mod M` keeps every candidate `P = p0 + B*x`; in the benchmark, all six power-of-two rows had survivor ratio 1.0."
+    evidence:
+      - artifacts/hybrid_side_info_collapse_results.json
+      - artifacts/hybrid_side_info_collapse_summary.md
+      - workstreams/P001-W02-hybrid-side-info-collapse/RESULT.md
+    limitations: "This only rules out the overlapping power-of-two low-gap hybrid as a useful second-stage lattice target; it does not rule out side-information moduli with components independent of known p bits."
+  - id: P001-C4
+    status: supported
+    statement: "An odd coprime-modulus control pruned candidates to survivor ratios between 0.007568 and 0.007812, confirming that independent residue information can prune but the original power-of-two hybrid cannot."
+    evidence:
+      - artifacts/hybrid_side_info_collapse_results.json
+      - artifacts/hybrid_side_info_collapse_summary.md
+    limitations: "The control is an artificial side-information model and is not evidence of an arbitrary RSA attack."
+  - id: P001-C5
+    status: supported
+    statement: "The P001-W03 classifier records a side-information schema and classifies three gap-modulus models: the retired power-of-two overlap is rejected because M divides B, while the odd and mixed odd-component models retain an independent component M/gcd(B,M)=257 and prune the 64-bit sample to survivor ratio 0.007782."
+    evidence:
+      - artifacts/independent_side_info_moduli.py --self-test
+      - artifacts/independent_side_info_moduli.json
+      - artifacts/independent_side_info_moduli_summary.md
+      - workstreams/P001-W03-independent-side-info-moduli/RESULT.md
+    limitations: "The independent models are conditional side-information schemas requiring an explicit source for the odd gap residue; no lattice reduction was run and no arbitrary RSA factoring claim is made."
+  - id: P001-C6
+    status: supported
+    statement: "A Lean 4 certificate proves the P001-W02/P001-W03 overlap barrier for the side-information filter: if candidate factors are P = p0 + B*x and M divides B, then P is invariant modulo M and the congruence P*(P+gap0) == N mod M has the same truth value for every candidate x as it has at p0."
+    evidence:
+      - lean workstreams/P001-W04-overlap-barrier-lean-certificate/overlap_barrier_certificate.lean
+      - workstreams/P001-W04-overlap-barrier-lean-certificate/RESULT.md
+    limitations: "This is only a modular-invariance certificate for the recorded side-information filter. It is not a Coppersmith recovery theorem and does not factor any RSA modulus."
+  - id: P001-C7
+    status: supported
+    statement: "The P001-W05 public-N source gate found that, under the current known-low-p-bit model B = 2^16, public N plus p mod B does not determine the retained odd gap residue modulo 257 on the generated balanced semiprime samples: each of four modulus-257 rows leaves 129 compatible gap residues."
+    evidence:
+      - artifacts/public_n_odd_gap_source_gate.py --self-test
+      - artifacts/public_n_odd_gap_source_gate.json
+      - artifacts/public_n_odd_gap_source_gate_summary.md
+      - workstreams/P001-W05-public-n-odd-gap-source-gate/RESULT.md
+    limitations: "This is a source-gate ambiguity result for deterministic small samples and the recorded side-information schema. It does not prove a general impossibility theorem, run lattice reduction, recover roots, or factor any RSA modulus."
+  - id: P001-C8
+    status: supported
+    statement: "The P001-W06 proof note and checker formalize the P001-W05 odd-source ambiguity for the recorded information model: for odd m, p mod 2^16 imposes no fixed residue modulo m, so public N plus p mod 2^16 can source (q-p) mod m only if the compatible set {b-a mod m: a*b == N mod m} is a singleton; on the recorded m=257 samples, the checker verifies four rows with 129 compatible gap residues and zero unique true-gap rows."
+    evidence:
+      - workstreams/P001-W06-odd-source-ambiguity-proof-note/odd_source_ambiguity_proof_note.md
+      - workstreams/P001-W06-odd-source-ambiguity-proof-note/odd_source_ambiguity_checker.py --self-test
+      - workstreams/P001-W06-odd-source-ambiguity-proof-note/odd_source_ambiguity_checker_results.json
+      - workstreams/P001-W06-odd-source-ambiguity-proof-note/RESULT.md
+    limitations: "This is only a source-gate barrier for the recorded public-N plus low-p-bit information model and deterministic samples. It is not a broader RSA impossibility theorem, does not run lattice reduction, and does not factor any RSA modulus."
+  - id: P001-C9
+    status: supported
+    statement: "The P001-W07 proof note and checker close the recorded P001-W01 no-leak rewrite partial barrier: for centered_fermat_gap_uv, sqrt_factor_offsets_rs, and residue_lifted_fermat_zv, the variables are restatements of the Fermat midpoint/gap, factor offsets around ceil_sqrt(N), or an explicitly assumed residue lift. On deterministic 32-, 36-, and 40-bit balanced semiprime samples, the checker verifies that candidate reduction arises only from explicit residue side information, Fermat perfect-square testing, or divisibility testing."
+    evidence:
+      - workstreams/P001-W07-no-leak-rewrite-barrier-note/no_leak_rewrite_barrier_note.md
+      - workstreams/P001-W07-no-leak-rewrite-barrier-note/no_leak_rewrite_checker.py --self-test
+      - workstreams/P001-W07-no-leak-rewrite-barrier-note/no_leak_rewrite_checker_results.json
+      - workstreams/P001-W07-no-leak-rewrite-barrier-note/RESULT.md
+    limitations: "This is only a bounded barrier for the three recorded no-leak rewrite systems and deterministic samples. It is not a Coppersmith theorem, does not run lattice reduction, does not recover roots, and does not factor arbitrary RSA semiprimes."

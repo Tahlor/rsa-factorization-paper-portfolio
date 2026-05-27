@@ -1,0 +1,63 @@
+problem:
+  id: problem_66
+  title: "Multi-Modulus Residue Source Composition Gate"
+  slug: multi_modulus_residue_source_composition_gate
+  created_at: 2026-05-22T08:42:40Z
+  source_candidate: "candidate_multi_modulus_residue_source_composition_gate_20260522T083854Z"
+  contribution_route: "barrier_result"
+  source_type: "self_originated"
+  summary: |-
+    Compose explicitly supplied residue sources across coprime moduli while preserving direct enumeration baselines and source labels.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "empirical_demo"
+  success_metric: |-
+    A reproducible benchmark covers at least 96 composed residue rows, reports candidate-count and singleton-source metrics, and records zero CRT recomputation mismatches.
+  baseline: |-
+    P012 mixed-radix leakage semantics, P022 product-residue ambiguity, P056 product-plus-explicit-source gate, and P027 leakage source taxonomy.
+  selection_score: "8"
+  selection_rationale: |-
+    Closed residue tracks handled single-source or single-modulus gates; multi-modulus composition is the precise next boundary before any Coppersmith interpretation.
+  first_artifact: |-
+    Build a reproducible benchmark that composes two or three explicit residue sources over coprime moduli, reports CRT candidate counts, singleton labels, and direct enumeration baselines.
+  claim_boundary: |-
+    Claims are limited to explicitly supplied residue sources across multiple moduli and their direct CRT enumeration baseline. No public-N-only leakage, source inference, Coppersmith handoff, or practical break is claimed.
+  stop_condition: |-
+    Stop if all multi-modulus reductions are exactly direct CRT enumeration with no reusable source-composition statement or if row fields cannot identify explicit sources.
+  paper_potential: |-
+    A source-labelled CRT composition table showing when accumulated explicit residue hints remain direct enumeration and when singleton rows depend on supplied p residues.
+  next_thread_to_tug: |-
+    Start with P056 moduli 7 and 9 using sum_mod_m plus gap_mod_m labels, then compare product-only, one-source, and two-source candidate counts.
+  right_problem_rationale: |-
+    Fits the frontier as a semiprime residue/barrier candidate with exact CPU-local metrics and conservative claim boundaries.
+  deprecation_check: |-
+    Deprecate if the composition table is merely P056 repeated per modulus or if any shrinkage row lacks an explicit nonpublic source label.
+  source_motivation: |-
+    P012, P022, and P056 establish exact semantics for individual residue sources. A composition gate is needed for proposals that stack several explicit residues across coprime moduli.
+  data_and_compute_plan: |-
+    CPU-local CRT composition over stored/source-labelled residue models plus optional Lean theorem target for coprime modulus composition. No new side-channel collection, remote compute, GPU work, paid APIs, private credentials, or GNFS/lattice tuning.
+  source_paths_or_urls:
+    - problem_12_independent_mixed_radix_leakage_thresholds/workstreams/P012-W02-mixed-radix-residue-semantics-barrier/RESULT.md
+    - problem_22_public_residue_pair_entropy_gate/workstreams/P022-W01-residue-pair-entropy-catalogue/residue_pair_entropy_catalogue.json
+    - problem_56_product_plus_sum_residue_source_gate/workstreams/P056-W01-product-plus-sum-residue-source-gate/product_plus_source_gate_report.json
+    - problem_27_leakage_source_taxonomy_gate/workstreams/P027-W01-leakage-source-taxonomy-json/leakage_source_taxonomy_report.json
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: 2026-05-22T09:21:16Z
+  closed_by: "problem_66_manager"
+  close_reason: "bounded barrier route complete; no additional narrow solver successor justified"
+  close_decision_basis: |-
+    W01 completed the deterministic CPU-local multi-modulus explicit-source
+    composition benchmark: 180 rows over six balanced RSA-style semiprime
+    samples, four pairwise-coprime component configurations including two
+    three-component configurations, zero CRT/direct recomposition mismatches,
+    zero product-only phi(M) mismatches, and zero singleton/high-shrinkage rows
+    lacking explicit supplied source labels. W02 added the reusable finite-set
+    CRT source-composition proof note and verifier, again reporting zero
+    CRT/direct-count mismatches, zero product-only phi(M) mismatches, zero
+    true-pair exclusions, and zero singleton/high-shrinkage source-label
+    violations over the W01 JSON rows. The remaining possible work would be a
+    formal proof-system translation or paper packaging, not a distinct
+    CPU-local RSA-factorization solver task inside the current claim boundary.

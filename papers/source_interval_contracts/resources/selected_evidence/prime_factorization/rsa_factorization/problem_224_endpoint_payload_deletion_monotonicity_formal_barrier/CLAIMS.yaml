@@ -1,0 +1,42 @@
+claims:
+  - id: p224_w01_source_coverage_replay
+    status: checked
+    evidence:
+      - workstreams/P224-W01-endpoint-payload-deletion-monotonicity/p224_endpoint_payload_deletion_monotonicity_report.json
+      - workstreams/P224-W01-endpoint-payload-deletion-monotonicity/p224_endpoint_payload_deletion_monotonicity_table.csv
+    claim: >-
+      W01 validates the named P198/P204/P205/P214/P216/P217/P219 predecessor
+      report coverage with zero checked drift, silent drops, invented joins, or
+      unsupported endpoint promotions, emitting 752 rows or source-provided
+      buckets and representing 5,619 predecessor source records.
+    boundary: >-
+      Finite local predecessor artifacts only. P205 is represented as
+      source-provided summary buckets because row-level identity is unavailable
+      in the source report.
+  - id: p224_w01_mutation_controls_denied_after_deletion
+    status: checked
+    evidence:
+      - workstreams/P224-W01-endpoint-payload-deletion-monotonicity/p224_endpoint_payload_deletion_monotonicity_report.json
+    claim: >-
+      Across the P216, P217, and P219 mutation/control inputs, W01 records 247
+      deterministic rows and verifies that no after-deletion row is promoted to
+      endpoint support without a retained endpoint payload, direct divisibility,
+      exact-square endpoint, or certificate-retention constructor.
+    boundary: >-
+      This is a replay fact over existing mutation reports; it does not create
+      new deletion pairs or new factor witnesses.
+  - id: p224_w01_std_only_endpoint_supported_theorems
+    status: checked
+    evidence:
+      - workstreams/P224-W01-endpoint-payload-deletion-monotonicity/p224_endpoint_payload_deletion_monotonicity.lean
+      - workstreams/P224-W01-endpoint-payload-deletion-monotonicity/p224_endpoint_payload_deletion_monotonicity_report.json
+    claim: >-
+      The Std-only Lean file defines the closed P224 constructor vocabulary and
+      proves denial theorems for payload_deleted, private_seeded_only,
+      transfer_only, source_policy_only, provenance_only, branch_only,
+      unsupported_after_deletion, malformed_or_drifted, and
+      unjoined_fail_closed singleton constructors, plus a general denial theorem
+      when no retained endpoint constructor is present.
+    boundary: >-
+      The Lean file proves the closed-vocabulary predicate facts only; it is not
+      a mechanized parser for every predecessor JSON schema.

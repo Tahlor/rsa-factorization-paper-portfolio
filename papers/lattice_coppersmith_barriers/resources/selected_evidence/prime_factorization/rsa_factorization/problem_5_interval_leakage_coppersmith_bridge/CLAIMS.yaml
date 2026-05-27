@@ -1,0 +1,21 @@
+claims:
+  - id: P005-W01-C1
+    status: supported
+    statement: |-
+      In the deterministic P005-W01 catalogue, no named Coppersmith-style proxy
+      for the tested midpoint or gap interval leakage rows clears the problem
+      metric of feasibility plus at least 10x improvement over direct Fermat
+      interval enumeration.
+    evidence:
+      - rsa_factorization/problem_5_interval_leakage_coppersmith_bridge/workstreams/P005-W01-interval-leakage-catalogue/interval_leakage_catalogue_results.json
+      - rsa_factorization/problem_5_interval_leakage_coppersmith_bridge/workstreams/P005-W01-interval-leakage-catalogue/RESULT.md
+      - rsa_factorization/problem_5_interval_leakage_coppersmith_bridge/artifacts/manifest.json
+    scope: |-
+      Applies only to the generated 32, 48, 64, 80, and 96 bit balanced
+      semiprime samples, the `midpoint_a_interval` and `gap_interval` leakage
+      models, half-widths 2^4, 2^8, and 2^12, and the conservative proxy metric
+      implemented by the P005-W01 harness.
+    limitations: |-
+      This is finite CPU-local accounting. It is not a proof against other
+      leakage models, not a completed Coppersmith attack, and not an ordinary
+      RSA factorization claim.

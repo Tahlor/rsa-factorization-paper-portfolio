@@ -1,0 +1,98 @@
+problem:
+  id: problem_746
+  title: "P679 Aggregate-Count Signature Nonpromotion Falsifier"
+  slug: p679_aggregate_count_signature_nonpromotion_falsifier
+  created_at: 2026-05-25T20:51:32Z
+  source_candidate: "candidate_p679_aggregate_count_signature_nonpromotion_falsifier_20260525T204833Z"
+  contribution_route: "barrier_result"
+  source_type: "self_originated"
+  summary: |-
+    Construct aggregate/count-only signatures over accepted P679 package-integrity evidence and verify that cardinality summaries, guard-count vectors, admission-class counts, or row-order-free bags never substitute for row-local package evidence.
+  domain: "cryptanalysis"
+  field: "cryptanalysis"
+  progress_mode: "empirical_demo"
+  success_metric: |-
+    Report records p742_positive_package_count=240, guard_count=6, p745_digest_alias_rows=12280, aggregate_signature_family_count>=4, generated_count_signature_rows>0, count_signature_collision_classes>0, count_signature_admission_count=0, row_order_inference_count=0, aggregate_only_identity_inference_count=0, invented_field_count=0, p744_subset_counter_drift_count=0, predecessor_rows_promoted_as_new_factor_evidence=0, solver_execution_count=0, remote_or_gpu_execution_count=0, unsupported_factor_claims=0, and Lean checks aggregate_count_signature_not_certificate, histogram_collision_not_row_identity, and no_count_signature_factor_claim.
+  baseline: |-
+    P742 package-integrity iff theorem, P743 guard-irredundancy theorem, P744 guard-subset lattice theorem, and P745 digest-alias nonpromotion falsifier.
+  selection_score: "8"
+  selection_rationale: |-
+    The 2026-05-25T20:45 graph shows one dashboard-active slot, zero scheduler-eligible backlog rows, and a completed P679 package-integrity chain through P745. P745 closes digest and truncated-hash aliases, but the graph still lacks a concrete artifact for aggregate/count-only signatures even though P742 names aggregate counts as non-evidence. This candidate gives the high-scoring certificate lane a narrow, machine-checkable negative result: cardinality summaries and histograms can collide or compress evidence, but they never carry the row-local source, payload, identity, admission, validator/source, and no-inference guards required for a proof-carrying factor certificate. It is not another near-neighbor import-denial matrix; the first artifact is a count-signature collision corpus plus Lean nonpromotion skeleton.
+  first_artifact: |-
+    CPU-local aggregate-signature report/CSV plus a Std-only Lean skeleton over P742 package-integrity rows, P744 guard-subset rows, P745 digest-alias counters, and P732 admission rows.
+  claim_boundary: |-
+    Finite aggregate/count-signature nonpromotion test over completed toy RSA-semiprime P679/P011/P732/P742-P745 local artifacts only; no statistical cryptanalysis claim, certificate discovery, factor search, leakage discovery, relation generation, Coppersmith/lattice/GNFS execution, GPU/remote compute, paid APIs, private credentials, bounties, leaderboards, or practical RSA-break claim.
+  stop_condition: |-
+    Stop after one aggregate-signature report.json, aggregate_count_signature_rows.csv, and P679AggregateCountSignatureNonpromotion.lean; stop earlier if a refreshed graph already contains an aggregate/count-signature nonpromotion artifact for P742/P745 package integrity. Also stop if signatures require inferred row identities or invented fields, if any aggregate-only signature becomes admissible factor evidence, or if the task collapses into reprinting P742/P744/P745 tables.
+  paper_potential: |-
+    Appendix or short section for certificate_multiplier_controls: a non-specialist reader can see why aggregate counts and compact histograms are useful audit summaries but cannot replace row-local certificate facts. The result is a falsifiable barrier around an evidence-compression shortcut, not an RSA break.
+  next_thread_to_tug: |-
+    Open W01 for P679 Aggregate-Count Signature Nonpromotion Falsifier: load the 240 accepted P742 packages, the 63 P744 guard-subset rows, the P745 digest-alias report/CSV, and P732 admission rows; compute row-order-free aggregate signatures such as guard-count vectors, admission-class histograms, omitted-guard subset counts, family/source count bags, and digest-alias bucket counts; emit every collision class as aggregate_count_signature_rows.csv, then prove each aggregate-only signature lacks row-local package integrity and cannot be promoted.
+  right_problem_rationale: |-
+    This is a precise RSA-semiprime factor-certificate barrier around replacing row-local P679 package facts with aggregate/count-only summaries, the natural shortcut left after digest aliases were ruled out in P745.
+  deprecation_check: |-
+    Not already solved: P742 states aggregate counts are non-evidence and P745 proves digest/truncated-hash aliases are nonpromotable, but neither emits an aggregate/count-only signature collision corpus or Lean skeleton. Deprecate if a refreshed graph already contains P679 aggregate-count signature nonpromotion, if W01 only reprints P742/P744/P745 counters, if count signatures require row identity inference or invented package fields, or if the route becomes manuscript packaging.
+  source_motivation: |-
+    P742 explicitly classifies aggregate counts, row order, filenames, hashes, schema labels, predecessor prose, and paper-lane context as non-evidence for P679 package integrity. P745 converted the hash/digest portion of that rule into a checked digest-alias corpus, but the 2026-05-25T20:45 graph and duplicate-risk report do not list a count-signature or aggregate-cardinality corpus over the completed P742-P745 package lane.
+  data_and_compute_plan: |-
+    Create workstreams/W01-p679-aggregate-count-signature-nonpromotion-falsifier/build_p679_aggregate_count_nonpromotion.py, then run python3 workstreams/W01-p679-aggregate-count-signature-nonpromotion-falsifier/build_p679_aggregate_count_nonpromotion.py --p742-report problem_742_p679_package_integrity_iff_lean_theorem/workstreams/P742-W01-p679-package-integrity-iff-lean-theorem/report.json --p742-index problem_742_p679_package_integrity_iff_lean_theorem/workstreams/P742-W01-p679-package-integrity-iff-lean-theorem/p679_package_integrity_index.csv --p744-report problem_744_p679_guard_subset_lattice_theorem/workstreams/P744-W01-p679-guard-subset-lattice-theorem/report.json --p744-lattice problem_744_p679_guard_subset_lattice_theorem/workstreams/P744-W01-p679-guard-subset-lattice-theorem/p679_guard_subset_lattice.csv --p745-report problem_745_p679_digest_alias_nonpromotion_falsifier/workstreams/P745-W01-p679-digest-alias-nonpromotion-falsifier/report.json --p745-alias-rows problem_745_p679_digest_alias_nonpromotion_falsifier/workstreams/P745-W01-p679-digest-alias-nonpromotion-falsifier/digest_alias_rows.csv --p732-rows problem_732_p679_original_extension_certificate_admission_surface/workstreams/P732-W01-p679-original-extension-certificate-admission-surface/p679_admission_surface_rows.csv --out-json workstreams/W01-p679-aggregate-count-signature-nonpromotion-falsifier/report.json --out-csv workstreams/W01-p679-aggregate-count-signature-nonpromotion-falsifier/aggregate_count_signature_rows.csv --out-lean workstreams/W01-p679-aggregate-count-signature-nonpromotion-falsifier/P679AggregateCountSignatureNonpromotion.lean; python3 -m json.tool workstreams/W01-p679-aggregate-count-signature-nonpromotion-falsifier/report.json >/tmp/p679_aggregate_count_signature_nonpromotion.json; lean workstreams/W01-p679-aggregate-count-signature-nonpromotion-falsifier/P679AggregateCountSignatureNonpromotion.lean.
+  graph_family: |-
+    other in the generated 2026-05-25T20:55:39Z portfolio graph; assigned paper lane remains certificate_multiplier_controls because W01 consumes the P679/P011/P732/P742-P745 factor-certificate package-integrity spine and is retained only as a P679 aggregate/count-signature nonpromotion artifact.
+  predecessor_spine: |-
+    P011, P643, P679, P722, P723, P729, P730, P731, P732, P733, P734, P735, P736, P737, P738, P739, P740, P741, P742, P743, P744, P745
+  graph_duplicate_check: |-
+    not duplicate after manager review at 2026-05-25T20:53:14Z and follow-up graph refresh check at 2026-05-25T20:55:39Z: the current graph indexes P746 as active/other and flags duplicate pressure, while the assigned objective lane is certificate_multiplier_controls. The duplicate-risk text for P746 says W01 must not reprint P742 package rows, P744 subset rows, P745 digest-alias rows, or P732 admission rows. The certificate_multiplier_controls context pack and research-direction priority keep the retained paper lane certificate-specific, and no graph/research-direction search found an existing aggregate/count-only signature collision corpus or Lean skeleton over P742/P745 P679 packages. W01's retained delta is row-order-free aggregate/count signatures and collision classes that fail closed as non-evidence.
+  graph_new_artifact_delta: |-
+    New aggregate_count_signature_rows.csv/report and Lean skeleton showing guard-count vectors, admission-class histograms, row-order-free bags, and digest-alias bucket counts collide across packages but remain non-evidence and never promote to P679 admissible factor-certificate packages.
+  source_paths_or_urls:
+    - agent_system.yaml
+    - agent_scheduler/RESEARCH_AGENT_SYSTEM.md
+    - agent_scheduler/PROBLEM_SELECTION_STANDARDS.md
+    - agent_scheduler/prompts/researcher_turn.md
+    - ../reports/portfolio_graph/portfolio_graph.md
+    - ../reports/portfolio_graph/duplicate_risk_report.md
+    - ../reports/portfolio_graph/watch_status.json
+    - ../reports/research_directions/research_directions.md
+    - ../reports/research_directions/archive_index.md
+    - ../reports/research_directions/research_directions.json
+    - ../reports/research_directions/papers/certificate_multiplier_controls.md
+    - problem_732_p679_original_extension_certificate_admission_surface/workstreams/P732-W01-p679-original-extension-certificate-admission-surface/p679_admission_surface_rows.csv
+    - problem_742_p679_package_integrity_iff_lean_theorem/workstreams/P742-W01-p679-package-integrity-iff-lean-theorem/report.json
+    - problem_742_p679_package_integrity_iff_lean_theorem/workstreams/P742-W01-p679-package-integrity-iff-lean-theorem/p679_package_integrity_index.csv
+    - problem_743_p679_package_integrity_guard_irredundancy_theorem/workstreams/P743-W01-p679-package-integrity-guard-irredundancy-theorem/report.json
+    - problem_744_p679_guard_subset_lattice_theorem/workstreams/P744-W01-p679-guard-subset-lattice-theorem/report.json
+    - problem_744_p679_guard_subset_lattice_theorem/workstreams/P744-W01-p679-guard-subset-lattice-theorem/p679_guard_subset_lattice.csv
+    - problem_745_p679_digest_alias_nonpromotion_falsifier/workstreams/P745-W01-p679-digest-alias-nonpromotion-falsifier/report.json
+    - problem_745_p679_digest_alias_nonpromotion_falsifier/workstreams/P745-W01-p679-digest-alias-nonpromotion-falsifier/digest_alias_rows.csv
+    - problem_745_p679_digest_alias_nonpromotion_falsifier/workstreams/P745-W01-p679-digest-alias-nonpromotion-falsifier/P679DigestAliasNonpromotion.lean
+  manager_decision: continue_current_paper_lane
+  manager_action: retain_independent
+  main_search_effort: priority
+  manager_decision_at: "2026-05-25T20:53:14Z"
+  publication_triage:
+    schema_version: publication_triage_v1
+    source: manager_review
+    abstract: |-
+      W01 built a checked aggregate/count-signature nonpromotion artifact for the certificate_multiplier_controls paper lane. The artifact emits 74 row-order-free aggregate/count signature rows covering guard-count vectors, admission-class histograms, package-class bags, family/source count bags, omitted-guard subset counts, and digest-alias bucket counts. It records 240 P742 positive packages, six row-local guards, 12280 P745 digest-alias rows, seven signature kinds, 61 collision classes, zero count-signature admissions, zero inference or invented-field counters, zero solver/search/remote/GPU counters, and zero unsupported factor claims.
+    what_happened: "Worker W01 compared the graph and research-direction context, found no archive/supporting/cite-only blocker for the retained work order, then built and validated report.json, aggregate_count_signature_rows.csv, P679AggregateCountSignatureNonpromotion.lean, RESULT.md, and manifest state from the named P742/P744/P745/P732 inputs."
+    why_it_matters: |-
+      Appendix or short section for certificate_multiplier_controls: a non-specialist reader can see why aggregate counts and compact histograms are useful audit summaries but cannot replace row-local certificate facts. The result is a falsifiable barrier around an evidence-compression shortcut, not an RSA break.
+    stopped_because: "Bounded W01 complete: aggregate/count-only signatures were checked as nonpromoting evidence, and no W02 is open without a future graph-backed nonduplicate artifact delta."
+    stop_category: goal_achieved
+    stop_label: "aggregate/count-signature nonpromotion corpus complete"
+    recommendation: appendix_or_footnote
+    recommendation_label: "Use as appendix/short section"
+    meta_review_score_100: 70
+    novelty_usefulness_score_100: 80
+    progress_score_100: 100
+    confidence_score_100: 78
+    evidence_kind: mixed_evidence
+    evidence_label: "JSON/CSV/Lean aggregate-count nonpromotion evidence"
+    started_at: "2026-05-25T20:51:32Z"
+    stopped_at: "2026-05-25T21:02:54Z"
+
+status:
+  lifecycle: complete
+  manager_review_required: false
+  active_work_order: ""
+  last_completed_work_order: P746-W01-p679-aggregate-count-signature-nonpromotion-falsifier

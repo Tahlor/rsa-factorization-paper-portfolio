@@ -1,0 +1,62 @@
+problem:
+  id: problem_80
+  title: "Discriminant Square-Candidate Cardinality Lean Gate"
+  slug: discriminant_square_candidate_cardinality_lean_gate
+  created_at: 2026-05-22T11:02:30Z
+  source_candidate: "candidate_discriminant_square_candidate_cardinality_lean_gate_20260522T093912Z"
+  contribution_route: "unpublished_formalization"
+  source_type: "self_originated"
+  summary: |-
+    Check the finite ambiguity cardinality behind discriminant square-candidate rows.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "lean_proof"
+  success_metric: |-
+    Lean checks one finite candidate-membership/cardinality lemma or records the exact missing finite-set lemma, and CPU replay verifies at least 30 P064 candidate-count rows with zero mismatches.
+  baseline: |-
+    P015 exact-D Lean recovery and P064 finite discriminant lower-bound table over P058 rows.
+  selection_score: "8"
+  selection_rationale: |-
+    Novelty: moves from exact-D recovery to ambiguity cardinality under congruence classes. Importance: discriminant hints are often overstated as near-factor certificates. Tractability: first target is a finite modulus row with stored counts and simple square predicates.
+  first_artifact: |-
+    Prove or block a Lean finite-cardinality skeleton for discriminant candidates in one small modulus class and replay selected P064 rows to check candidate-count fields.
+  claim_boundary: |-
+    Claims are limited to explicitly supplied discriminant or p+q residue side information and finite candidate counts. No public-N-only leakage, Coppersmith handoff, large-modulus theorem, GNFS relevance, or practical RSA break is claimed.
+  stop_condition: |-
+    Stop if the theorem collapses to the identity D=s^2-4N with no cardinality statement, or if P064 rows do not retain enough candidate-count data.
+  paper_potential: |-
+    Publishable as a narrow RSA semiprime factorization-barrier note if the first artifact turns the sourced ambiguity or certificate boundary into reproducible CPU evidence or a Lean-checkable statement.
+  next_thread_to_tug: |-
+    Prove or block a Lean finite-cardinality skeleton for discriminant candidates in one small modulus class and replay selected P064 rows to check candidate-count fields.
+  right_problem_rationale: |-
+    Fits the frontier as a precise discriminant-side factorization-barrier theorem target.
+  deprecation_check: |-
+    Stop if the theorem collapses to the identity D=s^2-4N with no cardinality statement, or if P064 rows do not retain enough candidate-count data.
+  source_motivation: |-
+    P015 formalized exact-D recovery and P064 grouped supplied sum-residue lower bounds, but future discriminant-residue proposals need a checked cardinality boundary for square-candidate ambiguity rather than another table.
+  data_and_compute_plan: |-
+    Lean finite-set skeleton plus CPU replay of stored JSON; no new broad sweep, remote compute, GPU work, paid APIs, private credentials, or lattice/GNFS tuning.
+  source_paths_or_urls:
+    - problem_15_discriminant_residue_ambiguity_barrier/STATUS.md
+    - problem_15_discriminant_residue_ambiguity_barrier/workstreams/P015-W03-exact-d-lean-formalization/ExactDRecovery.lean
+    - problem_64_sum_residue_discriminant_lower_bound_gate/STATUS.md
+    - problem_64_sum_residue_discriminant_lower_bound_gate/workstreams/P064-W01-sum-residue-discriminant-lower-bound-table/sum_residue_discriminant_lower_bound_report.json
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: "2026-05-22T11:13:42Z"
+  closed_by: "problem_80_manager"
+  close_reason: "success metric met; congruence-candidate Lean/replay gate complete"
+  close_decision_basis: |-
+    P080-W01 produced the intended CPU/Lean gate for the finite congruence-candidate
+    accounting behind the P064 discriminant-candidate rows. The standalone Lean
+    file checks supplied-first representative enumeration lemmas with no
+    placeholder or unsafe-token matches, and the replay covers 30 stored P058/P064
+    rows for M = 105 and M = 256 with zero row mismatches and zero grouped-summary
+    mismatches. The workstream also records the exact remaining proof-infrastructure
+    blocker for the stronger filtered Finset cardinality theorem and confirms that
+    the stored count is congruence-only, not square-filtered. No narrow successor is
+    opened because proving the stronger Finset bridge would be proof-infrastructure
+    cleanup rather than a new RSA-factorization-specific route, while square-filtered
+    or public-N-only claims are unsupported by the source fields.

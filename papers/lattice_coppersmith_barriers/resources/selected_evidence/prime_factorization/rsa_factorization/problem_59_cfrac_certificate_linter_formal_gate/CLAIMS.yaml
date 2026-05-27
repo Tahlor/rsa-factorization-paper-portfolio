@@ -1,0 +1,106 @@
+claims:
+  - id: P059-manager-scope-20260522
+    status: manager_scoped
+    statement: >-
+      P059 is scoped to finite validation of supplied CFRAC square-congruence
+      dependency certificates for RSA-style toy semiprimes, using P014-W03
+      malformed compact rows, P014-W04 corrected no-denominator rows, and the
+      P011-W02 supplied-certificate boundary as source evidence.
+    evidence:
+      - problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W03-cfrac-certificate-check/RESULT.md
+      - problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W04-cfrac-y-construction-correction/RESULT.md
+      - problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/CERTIFICATE_FORMAT.md
+      - problem_59_cfrac_certificate_linter_formal_gate/manager_reviews/20260522T075408Z_manager_review.md
+    limitations:
+      - No new factor-generation method is claimed.
+      - No asymptotic CFRAC improvement, GNFS claim, large-RSA claim, or practical RSA break is claimed.
+      - This manager-scoped claim is superseded by the checked W01/W02 claims for artifact evidence.
+  - id: P059-W01-fixture-linter-20260522
+    status: checked
+    statement: >-
+      The P059-W01 CPU-local linter replay validates the finite compact fixture
+      table in `cfrac_certificate_linter_fixtures.json`: six supplied
+      square-congruence gcd certificate rows are accepted, ten malformed or
+      trivial rows are rejected, and expected-vs-observed outcome/reason-code
+      mismatches are zero.
+    evidence:
+      - problem_59_cfrac_certificate_linter_formal_gate/workstreams/P059-W01-cfrac-certificate-linter-fixtures/cfrac_certificate_linter.py
+      - problem_59_cfrac_certificate_linter_formal_gate/workstreams/P059-W01-cfrac-certificate-linter-fixtures/cfrac_certificate_linter_fixtures.json
+      - problem_59_cfrac_certificate_linter_formal_gate/workstreams/P059-W01-cfrac-certificate-linter-fixtures/cfrac_certificate_linter_result.json
+      - problem_59_cfrac_certificate_linter_formal_gate/workstreams/P059-W01-cfrac-certificate-linter-fixtures/RESULT.md
+    checked_commands:
+      - python3 problem_59_cfrac_certificate_linter_formal_gate/workstreams/P059-W01-cfrac-certificate-linter-fixtures/cfrac_certificate_linter.py --refresh-fixtures --self-test
+      - python3 problem_59_cfrac_certificate_linter_formal_gate/workstreams/P059-W01-cfrac-certificate-linter-fixtures/cfrac_certificate_linter.py --self-test
+    limitations:
+      - The claim applies only to the 16 named rows in the P059-W01 fixture JSON.
+      - The linter validates supplied certificate fields only; it does not certify how dependencies were generated.
+      - W01 by itself is CPU-local replay evidence; W02 carries the separate checked Lean predicate evidence.
+      - No CFRAC speedup, asymptotic improvement, GNFS claim, large-RSA claim, or practical RSA break is claimed.
+  - id: P059-W02-lean-predicate-20260522
+    status: checked
+    statement: >-
+      The P059-W02 standalone Lean file locally checks a finite supplied
+      square-congruence certificate predicate requiring residue equality modulo
+      N, branch gcd recomputation, declared-d equality, and strict 1 < d < N
+      bounds. The checked examples cover all six W01 accepted Lean-ready rows
+      and representative rejected rows for square-congruence mismatch,
+      strict-bounds failure, and declared-gcd mismatch.
+    evidence:
+      - problem_59_cfrac_certificate_linter_formal_gate/workstreams/P059-W02-lean-supplied-certificate-predicate/supplied_certificate_predicate.lean
+      - problem_59_cfrac_certificate_linter_formal_gate/workstreams/P059-W02-lean-supplied-certificate-predicate/emit_fixture_coverage.py
+      - problem_59_cfrac_certificate_linter_formal_gate/workstreams/P059-W02-lean-supplied-certificate-predicate/fixture_coverage.md
+      - problem_59_cfrac_certificate_linter_formal_gate/workstreams/P059-W02-lean-supplied-certificate-predicate/RESULT.md
+    checked_commands:
+      - lean problem_59_cfrac_certificate_linter_formal_gate/workstreams/P059-W02-lean-supplied-certificate-predicate/supplied_certificate_predicate.lean
+      - rg -n "s[o]rry|adm[i]t|ax[i]om|uns[a]fe" problem_59_cfrac_certificate_linter_formal_gate/workstreams/P059-W02-lean-supplied-certificate-predicate
+      - python3 problem_59_cfrac_certificate_linter_formal_gate/workstreams/P059-W02-lean-supplied-certificate-predicate/emit_fixture_coverage.py --self-test
+    theorem_names:
+      accepted_examples:
+        - w04_compact_repair_32_0_sample_0_accepts
+        - w04_compact_repair_32_0_sample_2_accepts
+        - w04_corrected_certificate_0_32_0_accepts
+        - w04_corrected_certificate_16334_40_0_accepts
+        - w04_corrected_certificate_19051_48_0_accepts
+        - w04_corrected_certificate_19570_56_0_accepts
+      reject_examples:
+        - w03_original_malformed_32_0_sample_0_square_mismatch
+        - w03_original_malformed_32_0_sample_0_not_accepted
+        - w03_original_malformed_32_1_sample_0_square_mismatch
+        - w03_original_malformed_32_1_sample_0_not_accepted
+        - w04_compact_trivial_32_0_sample_1_strict_bounds_reject
+        - w04_compact_trivial_32_0_sample_1_not_accepted
+        - deliberate_declared_gcd_mismatch_reject
+        - deliberate_declared_gcd_mismatch_not_accepted
+        - deliberate_failed_strict_bounds_reject
+        - deliberate_failed_strict_bounds_not_accepted
+      p011_style_bridges:
+        - acceptedMinusFactor
+        - acceptedPlusFactor
+    limitations:
+      - The claim applies only to named finite P059-W01 fixture rows mapped in the W02 artifacts.
+      - The Lean predicate validates supplied certificate fields only; it does not certify how dependencies were generated.
+      - Missing-field and bad-branch rejects remain schema-boundary rows because the compact Lean predicate is typed over present natural-number fields and a two-branch type.
+      - No CFRAC speedup, asymptotic improvement, GNFS claim, large-RSA claim, or practical RSA break is claimed.
+  - id: P059-manager-closure-20260522
+    status: closed
+    statement: >-
+      Manager audit closed P059 as a bounded finite CFRAC supplied-certificate
+      linter formal gate: W01 supplies the checked CPU fixture/reason-code
+      replay, W02 supplies the checked Lean accepted-predicate skeleton and
+      finite theorem-shaped examples, and no narrow successor remains inside
+      the RSA-specific claim boundary.
+    evidence:
+      - problem_59_cfrac_certificate_linter_formal_gate/workstreams/P059-W01-cfrac-certificate-linter-fixtures/RESULT.md
+      - problem_59_cfrac_certificate_linter_formal_gate/workstreams/P059-W02-lean-supplied-certificate-predicate/RESULT.md
+      - problem_59_cfrac_certificate_linter_formal_gate/workstreams/P059-W02-lean-supplied-certificate-predicate/fixture_coverage.md
+      - problem_59_cfrac_certificate_linter_formal_gate/manager_reviews/20260522T081211Z_manager_review.md
+    checked_commands:
+      - python3 problem_59_cfrac_certificate_linter_formal_gate/workstreams/P059-W01-cfrac-certificate-linter-fixtures/cfrac_certificate_linter.py --self-test
+      - lean problem_59_cfrac_certificate_linter_formal_gate/workstreams/P059-W02-lean-supplied-certificate-predicate/supplied_certificate_predicate.lean
+      - rg -n "s[o]rry|adm[i]t|ax[i]om|uns[a]fe" problem_59_cfrac_certificate_linter_formal_gate/workstreams/P059-W02-lean-supplied-certificate-predicate
+      - python3 problem_59_cfrac_certificate_linter_formal_gate/workstreams/P059-W02-lean-supplied-certificate-predicate/emit_fixture_coverage.py --self-test
+      - python3 -m json.tool problem_59_cfrac_certificate_linter_formal_gate/artifacts/manifest.json >/dev/null
+    limitations:
+      - Closure is limited to finite supplied-certificate validation for the named P059 fixture rows.
+      - The artifacts do not generate relations, certify dependency discovery, improve CFRAC, or prove arbitrary certificate generality.
+      - No GNFS, lattice, Coppersmith, large-RSA, or practical RSA-break claim is made.

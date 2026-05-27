@@ -1,0 +1,90 @@
+problem:
+  id: problem_244
+  title: "Cross-Family Endpoint Constructor Minimality Audit"
+  slug: cross_family_endpoint_constructor_minimality_audit
+  created_at: 2026-05-23T07:35:38Z
+  source_candidate: "candidate_cross_family_endpoint_constructor_minimality_audit_20260523T071539Z"
+  contribution_route: "barrier_result"
+  source_type: "self_originated"
+  summary: |-
+    Audit whether the cross-family endpoint schema has minimal positive constructors for supported factor claims.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "empirical_demo"
+  success_metric: |-
+    For every P236 supported constructor bucket, produce a deletion row; report zero unsupported promotions after removing the last positive constructor, zero ambiguous positive-constructor names, and zero joins that silently drop P224/P227/P232/P237 source rows.
+  baseline: |-
+    P224 endpoint deletion monotonicity, P227 endpoint evidence refresh, P232 factor-certificate guard, P236 endpoint schema core, and P237 residue dictionary.
+  selection_score: "8"
+  selection_rationale: |-
+    P236 gives a reusable endpoint schema, but minimality of its positive constructors is a separate audit question. The result would clarify which endpoint labels are truly necessary and which are redundant aliases.
+  first_artifact: |-
+    Emit a constructor-minimality audit that removes each positive constructor class from P236-supported rows and checks whether the resulting row is denied or explicitly covered by another retained positive constructor.
+  claim_boundary: |-
+    Finite retained endpoint-schema, constructor-table, deletion-monotonicity, factor-certificate, residue-dictionary, direct-divisibility, nontrivial-gcd, exact-square, and endpoint-payload rows only; no factor search, residue enumeration, relation generation, GNFS tuning, GPU or remote compute, paid API, private credential, bounty, leaderboard, or practical RSA break.
+  stop_condition: |-
+    Stop if P236 constructor rows cannot be joined to P224/P227/P232/P237 labels, if P236 already includes a minimality audit, or if progress requires inventing new endpoint families.
+  paper_potential: |-
+    Section potential: endpoint-constructor minimality audit. A non-specialist abstract can say the paper's endpoint schema supports factor claims only through a small set of positive evidence constructors; deleting the last such constructor must make the claim fail.
+  next_thread_to_tug: |-
+    Use P236's constructor table as the spine, join P224/P227/P232/P237 evidence classes, and run one deletion check per positive-constructor bucket.
+  right_problem_rationale: |-
+    Fits exact-certificate and endpoint-schema barrier work with a compact CPU-local first artifact.
+  deprecation_check: |-
+    Deprecate before promotion if P236 already records positive-constructor minimality rather than just schema support.
+  source_motivation: |-
+    P224 proved deletion monotonicity over endpoint payloads, P227 refreshed cross-family evidence, P232 and P237 supply family-specific positive cases, and P236 centralizes endpoint constructors. Minimality across those sources remains a precise verifier-boundary question.
+  data_and_compute_plan: |-
+    CPU-local JSON/CSV replay and small generated table; no arithmetic search, GPUs, paid APIs, private credentials, bounties, leaderboards, remote accelerators, or GNFS tuning.
+  source_paths_or_urls:
+    - problem_224_endpoint_payload_deletion_monotonicity_formal_barrier/workstreams/P224-W01-endpoint-payload-deletion-monotonicity/p224_endpoint_payload_deletion_monotonicity_report.json
+    - problem_227_cross_family_endpoint_evidence_triage_refresh/workstreams/P227-W01-cross-family-endpoint-evidence-refresh-matrix/p227_cross_family_endpoint_evidence_refresh_report.json
+    - problem_232_factor_certificate_mutation_lean_guard/workstreams/P232-W01-factor-certificate-mutation-lean-guard/mutation_guard_report.json
+    - problem_236_cross_family_endpoint_schema_lean_core/workstreams/P236-W01-cross-family-endpoint-schema-lean-core/p236_constructor_table.csv
+    - problem_236_cross_family_endpoint_schema_lean_core/workstreams/P236-W01-cross-family-endpoint-schema-lean-core/p236_endpoint_schema_report.json
+    - problem_237_modular_sqrt_residue_reason_code_dictionary_formalization/workstreams/P237-W01-reason-code-dictionary-lean-skeleton/p237_reason_code_dictionary_report.json
+  publication_triage:
+    schema_version: publication_triage_v1
+    source: manager_closure_20260523T074709Z
+    abstract: |-
+      P244 completed a deterministic CPU-local constructor-minimality audit over the fixed P236 cross-family endpoint schema. W01 covered all 53 P236-supported endpoint buckets, emitted 111 deletion rows, and verified that deleting the last retained positive constructor never leaves a supported public RSA-style factor endpoint claim. Rows remained supported only in the 10 cases where another retained accepted constructor still remained in the same original bucket. The result preserves exact P224/P227/P232/P237 guard-source coverage and claims no factor search, public-N recovery, asymptotic speed-up, or practical RSA break.
+    what_happened: "W01 completed a rerunnable pure-Python audit, JSON report, 111-row deletion table, manifest entry, and supported finite claims. The self-test passed with zero ambiguous positive-constructor names, zero unsupported post-deletion promotions, and zero silent source drops for P224/P227/P232/P237."
+    why_it_matters: |-
+      The audit gives reviewer-facing evidence that endpoint-schema support is not being inflated by redundant aliases, source-only bookkeeping, blocker labels, or unsupported endpoint labels. Within the retained finite RSA-style endpoint artifacts, public factor-endpoint support requires an actual retained positive constructor.
+    stopped_because: "The declared finite route is complete: W01 met the deletion-minimality success metric over every P236-supported bucket and preserved the required predecessor guard coverage. A W02 would be optional manuscript packaging rather than a solver blocker."
+    stop_category: goal_achieved
+    stop_label: "constructor-minimality audit complete"
+    recommendation: section_in_publication
+    recommendation_label: "Use as a bounded endpoint-schema barrier section"
+    meta_review_score_100: 78
+    novelty_usefulness_score_100: 82
+    progress_score_100: 100
+    confidence_score_100: 88
+    evidence_kind: empirical_evaluation
+    evidence_label: "W01 deterministic deletion audit over 53 P236-supported buckets and 111 deletion rows"
+    started_at: "2026-05-23T07:35:38Z"
+    stopped_at: "2026-05-23T07:47:09Z"
+    evidence_paths:
+      - problem_244_cross_family_endpoint_constructor_minimality_audit/workstreams/P244-W01-cross-family-constructor-minimality-audit/p244_constructor_minimality_audit.py
+      - problem_244_cross_family_endpoint_constructor_minimality_audit/workstreams/P244-W01-cross-family-constructor-minimality-audit/p244_constructor_minimality_report.json
+      - problem_244_cross_family_endpoint_constructor_minimality_audit/workstreams/P244-W01-cross-family-constructor-minimality-audit/p244_deletion_table.csv
+      - problem_244_cross_family_endpoint_constructor_minimality_audit/workstreams/P244-W01-cross-family-constructor-minimality-audit/RESULT.md
+      - problem_244_cross_family_endpoint_constructor_minimality_audit/artifacts/manifest.json
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: "2026-05-23T07:47:09Z"
+  closed_by: "problem_244_manager"
+  close_reason: "bounded constructor-minimality audit completed"
+  decision_basis: >-
+    Closed by manager review 2026-05-23T07:47:09Z: P244-W01 covered all 53
+    P236-supported endpoint buckets with 58 single-constructor deletion rows
+    and 53 all-positive-deleted rows. The self-test reported 101 rows denied
+    after the last retained positive constructor was deleted and 10 rows still
+    supported only because another retained accepted constructor remained in
+    the same bucket, with zero ambiguous positive-constructor names, zero
+    unsupported post-deletion promotions, and zero silent source drops for
+    P224/P227/P232/P237. No W02 is opened because additional table prose would
+    be manuscript packaging, not a blocker in the finite RSA endpoint-schema
+    barrier route.

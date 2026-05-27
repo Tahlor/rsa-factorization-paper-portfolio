@@ -1,0 +1,55 @@
+claims:
+  - id: P695-C1
+    status: supported
+    statement: >-
+      The checked P695-W01 artifact defines a finite Coppersmith/square-gap
+      common exact-witness interface over named local P643/P666/P676/P679
+      artifacts. It accepts 48 retained positives across two families only when
+      row-local retained exact payload, product or certificate payload, source
+      identity, row identity, no-inference guard, and explicit P679/P011 linkage
+      are present.
+    evidence:
+      - problem_695_coppersmith_square_gap_exact_witness_common_interface/workstreams/P695-W01-coppersmith-square-gap-exact-witness-common-interface/report.json
+      - problem_695_coppersmith_square_gap_exact_witness_common_interface/workstreams/P695-W01-coppersmith-square-gap-exact-witness-common-interface/coppersmith_square_gap_common_rows.csv
+      - problem_695_coppersmith_square_gap_exact_witness_common_interface/workstreams/P695-W01-coppersmith-square-gap-exact-witness-common-interface/CoppersmithSquareGapExactWitnessInterface.lean
+    counters:
+      exact_witness_family_count: 2
+      retained_positive_count: 48
+      coppersmith_retained_positive_controls: 24
+      square_gap_retained_positive_controls: 24
+      p011_witness_link_count: 48
+      accepted_rows_missing_common_field_count: 0
+    boundary: >-
+      Finite local toy RSA-semiprime certificate-interface evidence only; no
+      root recovery, square-gap search, Fermat scan, factor search,
+      Coppersmith/lattice/GNFS execution, or practical RSA-break claim.
+  - id: P695-C2
+    status: supported
+    statement: >-
+      The P695-W01 interface denies 617 P666/P676 summary, shortcut, context,
+      mutation, or blocker rows and records zero acceptances from root labels,
+      gap summaries, theorem labels, graph adjacency, filenames, hashes, row
+      order, aggregate counts, adjacent P685/P690 proximity, invented fields,
+      inferred fields, duplicate predecessor-row promotion, or P679 row
+      promotion.
+    evidence:
+      - problem_695_coppersmith_square_gap_exact_witness_common_interface/workstreams/P695-W01-coppersmith-square-gap-exact-witness-common-interface/report.json
+      - problem_695_coppersmith_square_gap_exact_witness_common_interface/workstreams/P695-W01-coppersmith-square-gap-exact-witness-common-interface/RESULT.md
+    counters:
+      summary_negative_controls: 617
+      root_label_or_gap_summary_acceptance_count: 0
+      theorem_label_only_acceptances: 0
+      graph_adjacency_acceptances: 0
+      filename_hash_or_row_order_acceptances: 0
+      aggregate_count_acceptances: 0
+      p685_or_p690_proximity_acceptances: 0
+      invented_payload_count: 0
+      invented_source_identity_count: 0
+      invented_row_identity_count: 0
+      invented_witness_link_count: 0
+      field_inference_count: 0
+      duplicate_predecessor_rows_promoted: 0
+      p679_rows_promoted_as_new_evidence: 0
+    boundary: >-
+      Denial claim is limited to rows emitted by the named local predecessor
+      artifacts and the finite P695 normalization predicate.

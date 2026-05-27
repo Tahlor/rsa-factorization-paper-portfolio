@@ -1,0 +1,63 @@
+problem:
+  id: problem_55
+  title: "Close-Prime Square-Method Fermat Gate"
+  slug: close_prime_square_method_fermat_gate
+  created_at: 2026-05-22T07:23:55Z
+  source_candidate: "candidate_close_prime_square_method_fermat_gate_20260522T063837Z"
+  contribution_route: "barrier_result"
+  source_type: "literature"
+  summary: |-
+    Gate close-prime square-method factorization claims against exact Fermat first-success certificates and balanced-gap lower bounds.
+  domain: "cryptanalysis"
+  field: "cryptanalysis"
+  progress_mode: "empirical_demo"
+  success_metric: |-
+    A reproducible benchmark report covers at least five close-prime gap families and shows either a predeclared strict reduction over Fermat offsets with certificates, or zero reduction with exact baseline evidence.
+  baseline: |-
+    P009, P013, and P025 exact Fermat first-success and balanced-gap lower-bound results.
+  selection_score: "9"
+  selection_rationale: |-
+    It keeps literature-inspired square-method work bounded to a falsifiable CPU-local gate rather than a practical-break claim.
+  first_artifact: |-
+    Implement a deterministic close-prime family generator and compare any stated square update rule against exact Fermat first-success offsets and P025 lower bounds.
+  claim_boundary: |-
+    Claims are limited to deterministic close-prime toy semiprime families and exact Fermat baseline comparisons. No average-case RSA claim, prime-distribution assumption, or practical RSA-scale success is allowed.
+  stop_condition: |-
+    Stop if the square update rule cannot be specified independently of knowing p or q, or if it matches Fermat offsets on all predeclared toy families.
+  paper_potential: |-
+    A careful gate for close-prime square-method proposals, either documenting a strict toy improvement over Fermat or proving collapse to the exact offset baseline.
+  next_thread_to_tug: |-
+    Encode only the claimed local square update rule from the frontier pointer, then compare it to exact Fermat offsets before adding variants.
+  right_problem_rationale: |-
+    Fits the frontier as a semiprime-specific square-gap barrier with a CPU-local first artifact and conservative stop condition.
+  deprecation_check: |-
+    Deprecate if the work turns into generic close-prime benchmarking or if no update rule survives the exact Fermat baseline.
+  source_motivation: |-
+    The frontier notes a 2025 square-based close-prime preprint, while P009/P013/P025 already provide exact Fermat first-success semantics and lower-bound certificates.
+  data_and_compute_plan: |-
+    CPU-local generation of deliberately close-prime toy semiprimes and exact Fermat-offset replay. No remote accelerators, bounties, paid APIs, private credentials, GNFS tuning, or broad prime-distribution experiments.
+  source_paths_or_urls:
+    - RESEARCH_FRONTIER_2026-05-21.md
+    - problem_9_fermat_gap_interval_density_barrier/STATUS.md
+    - problem_13_fermat_first_success_minimal_pair_certificate/STATUS.md
+    - problem_25_balanced_gap_fermat_offset_lower_bound/STATUS.md
+    - https://arxiv.org/abs/2506.17233
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: 2026-05-22T07:38:34Z
+  closed_by: "problem_55_manager"
+  close_reason: "route exhausted; tested square-method gate is Fermat-equivalent with no strict public x-scan reduction"
+  close_decision_basis: |-
+    P055-W01 produced a deterministic CPU-local checker/report over five
+    close-prime prime semiprime toy families. Every row satisfies
+    A * A == N + h * h, has zero certificate failures, and passes the
+    P025-style lower-bound check. The tested recurrence
+    D_k = (ceil_sqrt(N) + k)^2 - N first succeeds exactly at
+    k = A - ceil_sqrt(N) on all rows, matching inclusive Fermat replay.
+    The predeclared public predictive x-scan does not seed from p, q, h,
+    factor intervals, or recovered factors and gives zero strict
+    candidate-count reductions over inclusive Fermat replay. No strict
+    certified reduction survived the gate, and no hidden-factor-dependent mode
+    is promoted.

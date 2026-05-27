@@ -1,0 +1,104 @@
+problem:
+  id: problem_618
+  title: "Multiplier Retained Direct-GCD Proof-Carrying Bridge"
+  slug: multiplier_retained_direct_gcd_proof_carrying_bridge
+  created_at: 2026-05-24T21:28:48Z
+  source_candidate: "candidate_multiplier_retained_direct_gcd_proof_carrying_bridge_20260524T211507Z"
+  contribution_route: "unpublished_formalization"
+  source_type: "self_originated"
+  summary: |-
+    Bridge retained multiplier direct-GCD/product certificate controls into P011 proof-carrying fixtures while rejecting branch-summary, source-union, cross-component, and imported payload controls.
+  domain: "formal_methods"
+  field: "formal_methods"
+  progress_mode: "lean_proof"
+  success_metric: |-
+    Lean checks the generated fixture file; report counters include p465_complete_payload_rows=216, p465_nontrivial_gcd_branch_count=288, p523_collision_class_count=36, p523_classes_with_distinct_direct_gcd_outcomes=36, p523_witness_rows=36, p535_complete_certificate_controls=18, p579_source_union_import_rows=19440, p611_matrix_rows=288, p011_generated_multiplier_fixtures>=18, branch_summary_controls_rejected=36, source_union_controls_rejected=19440, cross_component_controls_rejected>=918, invalid_fixture_output_count=0, multiplier_search_count=0, factor_search_count=0, and unsupported_factor_claims=0.
+  baseline: |-
+    P011 proof-carrying factor-certificate kernel; P465 multiplier offset/GCD branch-collision grid; P523 multiplier branch-collision class surface; P535 factor-certificate cross-component swap negative control; P551 branch-collision intra-class payload swap; P579 branch-certificate source-union separation; P611 branch-collision source-union import denial.
+  selection_score: "8"
+  selection_rationale: |-
+    Selected as another non-matrix candidate because the multiplier family is highly duplicate-sensitive around P611/P579. The route creates a bounded proof-carrying artifact and has clear fail-closed controls from the existing graph.
+  first_artifact: |-
+    A CPU-local adapter report and generated Lean fixture file that maps retained P465/P523 multiplier direct-GCD/product controls into P011 direct-product certificates and rejects branch-summary/source-union/cross-component controls.
+  claim_boundary: |-
+    Finite toy multiplier retained-certificate bridge only; no public multiplier discovery, multiplier search, factor search, Coppersmith/lattice/GNFS work, GPU, remote compute, paid APIs, bounties, leaderboards, or practical RSA-break claim.
+  stop_condition: |-
+    Stop after one checked adapter/emitter and Lean fixture surface, or earlier if W01 replays P523/P535/P551/P579/P611 tables, accepts branch-summary or source-union controls, invents direct-GCD payloads, runs multiplier search, or only packages prose.
+  paper_potential: |-
+    Section potential: a multiplier certificate bridge that tells non-specialists which multiplier-derived rows can be checked as supplied direct-GCD/product certificates and why branch summaries or source-union labels alone are not factor evidence.
+  next_thread_to_tug: |-
+    Open W01 for Multiplier Retained Direct-GCD Proof-Carrying Bridge: validate retained direct-GCD/product certificate rows, emit P011-compatible Lean fixtures, and reject branch-summary, source-union, and cross-component controls.
+  right_problem_rationale: |-
+    This fits the RSA frontier because it turns retained multiplier certificate evidence into a formal proof-carrying boundary, rather than extending duplicate branch-summary matrices or doing governance-only audit work.
+  deprecation_check: |-
+    Not already solved in the 2026-05-24T21:15:05+00:00 graph: P611/P579/P551 cover multiplier import-denial and source-union surfaces, P535 covers cross-component negative controls, and P011 supplies the generic kernel, but no node emits a retained multiplier direct-GCD/product to P011 proof-carrying bridge. Deprecate if W01 only republishes existing matrices, theorem labels, or prose.
+  source_motivation: |-
+    P523 records 36 multiplier branch-collision classes with distinct direct-GCD outcomes, 432 source rows, 36 witness rows, and zero multiplier or factor search. P535 records complete certificate controls and cross-component negative controls. P579 and P611 record source-union/import-denial barriers with zero accepted imports. The graph does not show retained multiplier direct-GCD/product controls emitted through the P011 proof-carrying certificate kernel.
+  data_and_compute_plan: |-
+    Run python3 workstreams/W01-multiplier-retained-direct-gcd-proof-carrying-bridge/build_multiplier_p011_bridge.py --p011-kernel problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W01-factor-certificate-kernel/factor_certificate_kernel.lean --p011-validator problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/validate_certificates.py --p011-emitter problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W03-json-to-lean-fixture-emitter/emit_lean_fixtures.py --p465-rows problem_465_multiplier_offset_gcd_branch_collision_grid/workstreams/P465-W01-branch-collision-grid/p465_branch_collision_grid_rows.csv --p465-report problem_465_multiplier_offset_gcd_branch_collision_grid/workstreams/P465-W01-branch-collision-grid/p465_branch_collision_grid_report.json --p523-report problem_523_multiplier_branch_collision_class_lean_surface/workstreams/P523-W01-multiplier-branch-collision-class-lean-surface/p523_multiplier_branch_collision_class_report.json --p523-witness problem_523_multiplier_branch_collision_class_lean_surface/workstreams/P523-W01-multiplier-branch-collision-class-lean-surface/p523_multiplier_branch_collision_class_witnesses.json --p535-report problem_535_factor_certificate_cross_component_swap_negative_control/workstreams/P535-W01-factor-certificate-cross-component-swap-negative-control/p535_cross_component_swap_report.json --p579-report problem_579_multiplier_branch_certificate_source_union_separation_lean_surface/workstreams/P579-W01-multiplier-branch-certificate-source-union-separation-lean-surface/p579_branch_certificate_source_union_separation_report.json --p611-report problem_611_multiplier_branch_collision_source_union_import_denial_lean_surface/workstreams/P611-W01-multiplier-branch-collision-source-union-import-denial-lean-surface/p611_branch_collision_source_union_import_denial_report.json --out-fixtures workstreams/W01-multiplier-retained-direct-gcd-proof-carrying-bridge/multiplier_p011_direct_product_fixtures.json --out-lean workstreams/W01-multiplier-retained-direct-gcd-proof-carrying-bridge/generated_multiplier_p011_fixtures.lean --json workstreams/W01-multiplier-retained-direct-gcd-proof-carrying-bridge/report.json; lean workstreams/W01-multiplier-retained-direct-gcd-proof-carrying-bridge/generated_multiplier_p011_fixtures.lean; python3 -m json.tool workstreams/W01-multiplier-retained-direct-gcd-proof-carrying-bridge/report.json >/tmp/multiplier_p011_bridge_report_check.json.
+  graph_family: |-
+    multiplier_factor_certificate
+  predecessor_spine: |-
+    P011, P148, P216, P360, P465, P523, P535, P551, P579, P611
+  graph_duplicate_check: |-
+    Manager close review 2026-05-24T21:44:28Z compared the local predecessor spine and artifact delta against the refreshed 2026-05-24T21:43:06+00:00 portfolio graph, duplicate-risk report, and watch status. The refreshed graph now includes P618 as dashboard-active and flags duplicate pressure: W01 is useful only as the retained P465/P523 direct-GCD/product payload to P011 bridge, not as P523/P535/P579/P611 row replay. That nonduplicate delta is complete in W01: 288 retained P465/P523 direct-product fixtures were emitted and Lean-checked, while P523 branch summaries, P535 cross-component controls, P579 source-union rows, and P611 imported-payload/source-union rows were rejected before emission. No refreshed graph node shows a further nonduplicate multiplier proof-carrying gap for this problem, so follow-on solver work would be duplicate packaging.
+  graph_new_artifact_delta: |-
+    New adapter, P011 fixture JSON, and generated Lean fixture surface converting retained P465/P523 multiplier direct-GCD/product controls into P011-compatible direct-product certificates while rejecting branch-summary, source-union, and cross-component controls.
+  source_paths_or_urls:
+    - agent_system.yaml
+    - agent_scheduler/RESEARCH_AGENT_SYSTEM.md
+    - agent_scheduler/PROBLEM_SELECTION_STANDARDS.md
+    - agent_scheduler/prompts/researcher_turn.md
+    - ../reports/portfolio_graph/portfolio_graph.md
+    - ../reports/portfolio_graph/duplicate_risk_report.md
+    - ../reports/portfolio_graph/watch_status.json
+    - problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W01-factor-certificate-kernel/factor_certificate_kernel.lean
+    - problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/CERTIFICATE_FORMAT.md
+    - problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/validate_certificates.py
+    - problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W03-json-to-lean-fixture-emitter/emit_lean_fixtures.py
+    - problem_465_multiplier_offset_gcd_branch_collision_grid/workstreams/P465-W01-branch-collision-grid/p465_branch_collision_grid_rows.csv
+    - problem_465_multiplier_offset_gcd_branch_collision_grid/workstreams/P465-W01-branch-collision-grid/p465_branch_collision_grid_report.json
+    - problem_523_multiplier_branch_collision_class_lean_surface/workstreams/P523-W01-multiplier-branch-collision-class-lean-surface/p523_multiplier_branch_collision_class_report.json
+    - problem_523_multiplier_branch_collision_class_lean_surface/workstreams/P523-W01-multiplier-branch-collision-class-lean-surface/p523_multiplier_branch_collision_class_witnesses.json
+    - problem_535_factor_certificate_cross_component_swap_negative_control/workstreams/P535-W01-factor-certificate-cross-component-swap-negative-control/p535_cross_component_swap_report.json
+    - problem_551_multiplier_branch_collision_intra_class_payload_swap_lean_surface/workstreams/P551-W01-multiplier-branch-collision-intra-class-payload-swap-lean-surface/p551_intra_class_payload_swap_report.json
+    - problem_579_multiplier_branch_certificate_source_union_separation_lean_surface/workstreams/P579-W01-multiplier-branch-certificate-source-union-separation-lean-surface/p579_branch_certificate_source_union_separation_report.json
+    - problem_611_multiplier_branch_collision_source_union_import_denial_lean_surface/workstreams/P611-W01-multiplier-branch-collision-source-union-import-denial-lean-surface/p611_branch_collision_source_union_import_denial_report.json
+  publication_triage:
+    schema_version: publication_triage_v1
+    source: manager_close_review
+    abstract: |-
+      The W01 artifact checked a narrow multiplier certificate bridge. It emits
+      exactly 288 retained P465/P523 direct-GCD/product branches as P011
+      direct-product factor-certificate fixtures using row-local payloads only,
+      and rejects branch-summary, source-union, cross-component, and
+      imported-payload/source-union controls before Lean emission. This verifies
+      supplied toy certificates only; it is not multiplier discovery or factor
+      search.
+    what_happened: "Worker W01 built the CPU-local adapter/emitter, P011 fixture JSON, generated Lean surface, JSON report, RESULT.md, and manifest-ready artifact set. Lean checked the generated P465/P523-to-P011 fixture file, and the P011 validator accepted all 288 generated JSON cases."
+    why_it_matters: |-
+      Section potential: a multiplier certificate bridge that tells non-specialists which multiplier-derived rows can be checked as supplied direct-GCD/product certificates and why branch summaries or source-union labels alone are not factor evidence.
+    stopped_because: "Manager close review found that W01 satisfies the declared stop condition and the refreshed graph/duplicate-risk report leaves no nonduplicate follow-on solver gap; additional work here would replay P523/P535/P579/P611 controls or package prose."
+    stop_category: goal_achieved
+    stop_label: "closed after checked retained-direct-GCD bridge"
+    recommendation: section_in_publication
+    recommendation_label: "Use as a bounded multiplier certificate bridge section"
+    meta_review_score_100: 78
+    novelty_usefulness_score_100: 82
+    progress_score_100: 82
+    confidence_score_100: 80
+    evidence_kind: mixed_evidence
+    evidence_label: "Lean-checked P011 fixture bridge plus counter-checked control rejection"
+    started_at: "2026-05-24T21:28:48Z"
+    stopped_at: "2026-05-24T21:44:28Z"
+    reviewed_at: "2026-05-24T21:44:28Z"
+    latest_manager_review: problem_618_multiplier_retained_direct_gcd_proof_carrying_bridge/manager_reviews/20260524T214428Z_close_review.md
+    last_completed_work_order: P618-W01-multiplier-retained-direct-gcd-proof-carrying-bridge
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  last_completed_work_order: "P618-W01-multiplier-retained-direct-gcd-proof-carrying-bridge"
+  closed_at: "2026-05-24T21:44:28Z"
+  close_decision_basis: |-
+    W01 met the success metric and the refreshed 2026-05-24T21:43:06+00:00 graph/duplicate-risk report shows P618's only nonduplicate value is the completed retained P465/P523 direct-GCD/product to P011 bridge. No new work order was opened because the remaining nearby multiplier surfaces are duplicate-boundary controls or publication packaging.

@@ -1,0 +1,107 @@
+{
+  "artifacts": [
+    {
+      "artifact_type": "independent_cfrac_deletion_verifier",
+      "commands": [
+        "python3 problem_252_cfrac_retention_deletion_independent_verifier/workstreams/P252-W01-independent-cfrac-deletion-verifier/p252_independent_cfrac_deletion_verifier.py --self-test",
+        "python3 problem_252_cfrac_retention_deletion_independent_verifier/workstreams/P252-W01-independent-cfrac-deletion-verifier/p252_independent_cfrac_deletion_verifier.py --self-test --update-manifest",
+        "python3 -m json.tool problem_252_cfrac_retention_deletion_independent_verifier/workstreams/P252-W01-independent-cfrac-deletion-verifier/p252_independent_cfrac_deletion_report.json >/dev/null",
+        "python3 -m json.tool problem_252_cfrac_retention_deletion_independent_verifier/artifacts/manifest.json >/dev/null",
+        "lean problem_240_cfrac_retention_deletion_lean_guard/workstreams/P240-W01-cfrac-retention-deletion-lean-guard/p240_cfrac_retention_deletion_guard.lean",
+        "rg -n \"s[o]rry|adm[i]t|ax[i]om|const[a]nt|uns[a]fe\" problem_240_cfrac_retention_deletion_lean_guard/workstreams/P240-W01-cfrac-retention-deletion-lean-guard/p240_cfrac_retention_deletion_guard.lean"
+      ],
+      "guard_counters": {
+        "count_drift": 0,
+        "deleted_row_promotions": 0,
+        "deletion_implication_violations": 0,
+        "invalid_json": 0,
+        "json_csv_mismatches": 0,
+        "lean_failed": 0,
+        "lean_unavailable": 0,
+        "manifest_consistency": 0,
+        "missing_inputs": 0,
+        "missing_p214_sources": 0,
+        "proof_placeholder_hits": 0,
+        "silent_drops": 0,
+        "theorem_name_misses": 0,
+        "unknown_labels_or_verdicts": 0,
+        "unstable_row_identity": 0
+      },
+      "input_paths": [
+        "problem_214_cfrac_certificate_retention_endpoint_boundary/workstreams/P214-W01-cfrac-endpoint-retention-boundary-table/p214_cfrac_endpoint_boundary_report.json",
+        "problem_214_cfrac_certificate_retention_endpoint_boundary/workstreams/P214-W01-cfrac-endpoint-retention-boundary-table/p214_cfrac_endpoint_boundary_table.csv",
+        "problem_214_cfrac_certificate_retention_endpoint_boundary/workstreams/P214-W01-cfrac-endpoint-retention-boundary-table/p214_cfrac_endpoint_boundary_gate.lean",
+        "problem_240_cfrac_retention_deletion_lean_guard/workstreams/P240-W01-cfrac-retention-deletion-lean-guard/p240_cfrac_retention_deletion_guard_report.json",
+        "problem_240_cfrac_retention_deletion_lean_guard/workstreams/P240-W01-cfrac-retention-deletion-lean-guard/p240_cfrac_retention_deletion_guard_table.csv",
+        "problem_240_cfrac_retention_deletion_lean_guard/workstreams/P240-W01-cfrac-retention-deletion-lean-guard/p240_cfrac_retention_deletion_guard.lean"
+      ],
+      "input_sha256": {
+        "problem_214_cfrac_certificate_retention_endpoint_boundary/workstreams/P214-W01-cfrac-endpoint-retention-boundary-table/p214_cfrac_endpoint_boundary_gate.lean": "ce9339a5e4555df4ec5376a0f3f212bb655998913f821f64292e7a1e4d319b6b",
+        "problem_214_cfrac_certificate_retention_endpoint_boundary/workstreams/P214-W01-cfrac-endpoint-retention-boundary-table/p214_cfrac_endpoint_boundary_report.json": "01cce46ffeaf6cfb2bf157db4b3cef6c7a8b1643b26f7d7e67d76dc172d39585",
+        "problem_214_cfrac_certificate_retention_endpoint_boundary/workstreams/P214-W01-cfrac-endpoint-retention-boundary-table/p214_cfrac_endpoint_boundary_table.csv": "97fe78c72cb7e9169fbb780d33765ed8af3f5f22d6672c63136907d406f42adb",
+        "problem_240_cfrac_retention_deletion_lean_guard/workstreams/P240-W01-cfrac-retention-deletion-lean-guard/p240_cfrac_retention_deletion_guard.lean": "6482ce987c72ce0ccaca885c4e4c39f43406c1e7654f456ae8a0731b5c9308bf",
+        "problem_240_cfrac_retention_deletion_lean_guard/workstreams/P240-W01-cfrac-retention-deletion-lean-guard/p240_cfrac_retention_deletion_guard_report.json": "9af7ec640ebd883c701136044f2237d260482601ad9e24ed8ab7428be60c3031",
+        "problem_240_cfrac_retention_deletion_lean_guard/workstreams/P240-W01-cfrac-retention-deletion-lean-guard/p240_cfrac_retention_deletion_guard_table.csv": "86b0c7dcaabdbc526a7b38039672274c4c67e97bdcce6bf6794b1c5c2a1b9f24"
+      },
+      "lean_command": "lean problem_240_cfrac_retention_deletion_lean_guard/workstreams/P240-W01-cfrac-retention-deletion-lean-guard/p240_cfrac_retention_deletion_guard.lean",
+      "lean_status": "passed",
+      "manifest_consistency": 0,
+      "output_paths": [
+        "problem_252_cfrac_retention_deletion_independent_verifier/workstreams/P252-W01-independent-cfrac-deletion-verifier/p252_independent_cfrac_deletion_report.json",
+        "problem_252_cfrac_retention_deletion_independent_verifier/workstreams/P252-W01-independent-cfrac-deletion-verifier/p252_reconciliation_table.csv",
+        "problem_252_cfrac_retention_deletion_independent_verifier/workstreams/P252-W01-independent-cfrac-deletion-verifier/p252_p240_lean_status_summary.json",
+        "problem_252_cfrac_retention_deletion_independent_verifier/workstreams/P252-W01-independent-cfrac-deletion-verifier/RESULT.md"
+      ],
+      "output_sha256": {
+        "problem_252_cfrac_retention_deletion_independent_verifier/workstreams/P252-W01-independent-cfrac-deletion-verifier/RESULT.md": "193288ae054f79585329437fdccf8756baba8fae1556c25d626c7847fd1bfc71",
+        "problem_252_cfrac_retention_deletion_independent_verifier/workstreams/P252-W01-independent-cfrac-deletion-verifier/p252_independent_cfrac_deletion_report.json": "95517f15553565d958f682fa7f55e5d89c22b9264a89f6b27d4d99686c73232a",
+        "problem_252_cfrac_retention_deletion_independent_verifier/workstreams/P252-W01-independent-cfrac-deletion-verifier/p252_p240_lean_status_summary.json": "286c7e22327549937f13d9107ac992d3f46e264e6cba489d19aeaace683d0367",
+        "problem_252_cfrac_retention_deletion_independent_verifier/workstreams/P252-W01-independent-cfrac-deletion-verifier/p252_reconciliation_table.csv": "3e0fa944f7818d4066cac0a0a693328a5d183c3e0082e77f47eb229858d97fc9"
+      },
+      "placeholder_scan_status": "passed",
+      "predecessor_counts": {
+        "p214": {
+          "accepted_predecessor_endpoint_rows": 0,
+          "duplicate_source_identities": 0,
+          "final_verdict_counts": {
+            "unjoined_fail_closed": 3,
+            "unsupported_cfrac_endpoint": 114
+          },
+          "json_csv_mismatches": 0,
+          "source_family_counts": {
+            "P108_retained_convergent_field": 43,
+            "P185_positive_constructor_absence": 74
+          },
+          "total_boundary_rows": 117
+        },
+        "p240": {
+          "deletion_row_count": 47,
+          "final_mutation_verdict_counts": {
+            "unsupported_cfrac_endpoint": 47
+          },
+          "json_csv_mismatches": [],
+          "mutation_counts_by_kind": {
+            "certificate_deleted": 4,
+            "recurrence_deleted": 43
+          },
+          "source_misses": []
+        }
+      },
+      "recomputed_counts": {
+        "denial_reason_counts": {
+          "certificate_deleted": 4,
+          "recurrence_deleted": 43
+        },
+        "final_verdict_counts": {
+          "unsupported_cfrac_endpoint": 47
+        },
+        "public_claim_supported_rows": 0
+      },
+      "self_test_status": "passed",
+      "theorem_name_check_status": "passed",
+      "work_order_id": "P252-W01-independent-cfrac-deletion-verifier"
+    }
+  ],
+  "created_at": "2026-05-23T08:21:58Z",
+  "problem": "problem_252"
+}

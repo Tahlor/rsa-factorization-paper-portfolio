@@ -1,0 +1,230 @@
+{
+  "generated_at_utc": "2026-05-22T09:40:54Z",
+  "predicate": {
+    "prefix_minimality": "A valid supplied mask is prefix-minimal when no earlier proper prefix of the supplied relation list has any zero-parity dependency and no proper nonempty submask of the supplied mask has xor zero.",
+    "scope": "finite supplied relation rows and masks only; no relation generation or dependency discovery claim",
+    "validity": "A supplied mask is valid when it is nonempty and the xor/sum over GF(2) of selected parity vectors is zero."
+  },
+  "rows": [
+    {
+      "comparisons": {
+        "N_match": true,
+        "cofactor_match": true,
+        "dependency_size_match": true,
+        "factor_match": true,
+        "factor_times_cofactor_match": true,
+        "gcd_side_match": true,
+        "minimality_observed": true,
+        "relation_index_match": true,
+        "relation_indices_match": true,
+        "source_index_match": true,
+        "square_congruence_match": true
+      },
+      "expected": {
+        "N": 2386591561,
+        "cofactor": 50129,
+        "dependency_size": 2,
+        "factor": 47609,
+        "factor_times_cofactor_valid": true,
+        "first_dependency_index": 8,
+        "first_dependency_relation_indices": [
+          6,
+          8
+        ],
+        "first_dependency_source_index": 31,
+        "gcd_side": "minus",
+        "square_congruence_valid": true
+      },
+      "mismatches": [],
+      "observed": {
+        "N": 2386591561,
+        "certificate": {
+          "cofactor": 50129,
+          "factor": 47609,
+          "factor_times_cofactor_valid": true,
+          "gcd_side": "minus",
+          "minus_gcd": 47609,
+          "plus_gcd": 50129,
+          "square_congruence_valid": true,
+          "x_mod_N": 781904,
+          "x_square_mod_N": 406425600,
+          "y_mod_N": 20160,
+          "y_square_mod_N": 406425600
+        },
+        "cofactor": 50129,
+        "dependency_size": 2,
+        "factor": 47609,
+        "factor_base_bound": 97,
+        "factor_times_cofactor_valid": true,
+        "first_dependency_index": 8,
+        "first_dependency_relation_indices": [
+          6,
+          8
+        ],
+        "first_dependency_source_index": 31,
+        "gate": {
+          "earlier_prefix_dependency_witness": null,
+          "minimal": true,
+          "no_earlier_prefix_dependency": true,
+          "no_proper_nonempty_submask_dependency": true,
+          "parity_xor": 0,
+          "predicate": "valid nonempty supplied mask with xor zero; prefix-minimal iff no earlier proper prefix has any zero-parity dependency and no proper nonempty submask of the supplied mask has xor zero",
+          "proper_submask_dependency_witness": null,
+          "valid": true
+        },
+        "gcd_side": "minus",
+        "parity_vectors": {
+          "6": 2,
+          "8": 2
+        },
+        "square_congruence_valid": true
+      },
+      "row_id": "32-0",
+      "source": "P036/P014"
+    },
+    {
+      "comparisons": {
+        "N_match": true,
+        "cofactor_match": true,
+        "dependency_size_match": true,
+        "factor_match": true,
+        "factor_times_cofactor_match": true,
+        "gcd_side_match": true,
+        "minimality_observed": true,
+        "relation_index_match": true,
+        "relation_indices_match": true,
+        "source_index_match": true,
+        "square_congruence_match": true
+      },
+      "expected": {
+        "N": 3297186733,
+        "cofactor": null,
+        "dependency_size": 4,
+        "factor": null,
+        "factor_times_cofactor_valid": false,
+        "first_dependency_index": 32,
+        "first_dependency_relation_indices": [
+          0,
+          14,
+          23,
+          32
+        ],
+        "first_dependency_source_index": 2269,
+        "gcd_side": null,
+        "square_congruence_valid": true
+      },
+      "mismatches": [],
+      "observed": {
+        "N": 3297186733,
+        "certificate": {
+          "cofactor": null,
+          "factor": null,
+          "factor_times_cofactor_valid": false,
+          "gcd_side": null,
+          "minus_gcd": 3297186733,
+          "plus_gcd": 1,
+          "square_congruence_valid": true,
+          "x_mod_N": 238837180,
+          "x_square_mod_N": 1861761522,
+          "y_mod_N": 238837180,
+          "y_square_mod_N": 1861761522
+        },
+        "cofactor": null,
+        "dependency_size": 4,
+        "factor": null,
+        "factor_base_bound": 257,
+        "factor_times_cofactor_valid": false,
+        "first_dependency_index": 32,
+        "first_dependency_relation_indices": [
+          0,
+          14,
+          23,
+          32
+        ],
+        "first_dependency_source_index": 2269,
+        "gate": {
+          "earlier_prefix_dependency_witness": null,
+          "minimal": true,
+          "no_earlier_prefix_dependency": true,
+          "no_proper_nonempty_submask_dependency": true,
+          "parity_xor": 0,
+          "predicate": "valid nonempty supplied mask with xor zero; prefix-minimal iff no earlier proper prefix has any zero-parity dependency and no proper nonempty submask of the supplied mask has xor zero",
+          "proper_submask_dependency_witness": null,
+          "valid": true
+        },
+        "gcd_side": null,
+        "parity_vectors": {
+          "0": 140737488355367,
+          "14": 4294967306,
+          "23": 141733924907,
+          "32": 140874927312902
+        },
+        "seed": 127568658439408634045928125149209496284,
+        "square_congruence_valid": true
+      },
+      "row_id": "32:0:uniform_residue_blake2b",
+      "source": "P036/P018"
+    },
+    {
+      "comparisons": {
+        "minimal_match": true,
+        "submask_witness_match": true,
+        "valid_match": true
+      },
+      "expected": {
+        "minimal": false,
+        "rejection_reason": "proper nonempty submask [0, 1] is already zero-parity; the earlier prefix ending at relation 1 is also dependent",
+        "valid": true
+      },
+      "mismatches": [],
+      "observed": {
+        "gate": {
+          "earlier_prefix_dependency_witness": {
+            "relation_index": 1,
+            "relation_indices": [
+              0,
+              1
+            ]
+          },
+          "minimal": false,
+          "no_earlier_prefix_dependency": false,
+          "no_proper_nonempty_submask_dependency": false,
+          "parity_xor": 0,
+          "predicate": "valid nonempty supplied mask with xor zero; prefix-minimal iff no earlier proper prefix has any zero-parity dependency and no proper nonempty submask of the supplied mask has xor zero",
+          "proper_submask_dependency_witness": [
+            0,
+            1
+          ],
+          "valid": true
+        }
+      },
+      "parity_vectors": [
+        1,
+        1,
+        2,
+        2
+      ],
+      "row_id": "toy-valid-nonminimal",
+      "source": "explicit-toy-fixture",
+      "supplied_mask_relation_indices": [
+        0,
+        1,
+        2,
+        3
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "source_paths": [
+    "problem_36_relation_matrix_rank_threshold_gate/workstreams/P036-W01-relation-rank-threshold-replay/relation_rank_threshold_report.json",
+    "problem_36_relation_matrix_rank_threshold_gate/workstreams/P036-W01-relation-rank-threshold-replay/relation_rank_threshold_replay.py"
+  ],
+  "summary": {
+    "claim_boundary": "Named finite P036/P073 supplied-mask fixtures only.",
+    "expected_vs_observed_mismatch_count": 0,
+    "p036_claimed_rows": 2,
+    "predicate_failure_rows": [],
+    "toy_nonminimal_rows": 1
+  },
+  "work_order_id": "P073-W01-supplied-mask-minimality-gate"
+}

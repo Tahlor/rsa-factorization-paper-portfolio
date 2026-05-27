@@ -1,0 +1,309 @@
+\documentclass[11pt]{article}
+
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+
+\title{Fermat, Square-Gap, Carry, and Mixed-Radix Barriers}
+\author{Local artifact synthesis}
+\date{May 2026}
+
+\newtheorem{definition}{Definition}
+\newtheorem{lemma}{Lemma}
+\newtheorem{claim}{Claim}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+This manuscript packages a local evidence lane about RSA-style semiprimes.
+The lane contains finite Lean certificates, deterministic replay tables, and
+policy guards for Fermat search, square-gap filters, multiplication-carry
+windows, supplied prime bits, and mixed-radix residues.  The conservative
+conclusion is negative: these structures are useful audit predicates, but in
+the checked artifacts they do not by themselves cross the threshold from
+public modulus data to factor recovery.  Positive statements are limited to
+the named local proofs and replay tables.  We do not claim a practical RSA
+break, a new factoring algorithm, hidden leakage in ordinary RSA moduli, an
+asymptotic speedup, or a Coppersmith/lattice result beyond the cited
+artifacts.
+\end{abstract}
+
+\section{Purpose and Boundary}
+
+Fermat's factorization writes an odd composite integer as a difference of
+squares.  If \(N=pq\) with odd \(p\le q\), then
+\[
+  N = A^2-B^2,\qquad A=\frac{p+q}{2},\quad B=\frac{q-p}{2}.
+\]
+Starting from \(s=\lceil\sqrt N\rceil\), Fermat's method tests whether
+\((s+i)^2-N\) is a square.  It succeeds when \(s+i=A\), and it is fast only
+when \(A-\lceil\sqrt N\rceil\) is small.  This classical close-prime
+phenomenon is standard background; for example, public expositions of Fermat
+factorization emphasize that the method is effective when the factors are
+very close and slows quickly outside that regime \cite{bernstein_facthacks,
+gupta_paul_fermat}.
+
+The local project studied variants that might seem to improve this picture:
+residue filters on the square gap, adaptive transcript filters, carry-window
+constraints from schoolbook multiplication, supplied low bits or mixed-radix
+residues, and public multipliers \(kN\) that might move a product nearer to a
+square.  The paper assignment for this folder is to assemble those artifacts
+as a boundary result.  The operative source model is therefore strict:
+public data are functions of \(N\), while supplied data such as a gap residue,
+a factor residue, an endpoint witness, or a retained factor certificate are
+side information.  The manuscript promotes only claims that have explicit
+paths in \texttt{source\_audit.md}.
+
+\section{Definitions}
+
+\begin{definition}[RSA-style semiprime]
+In this paper an RSA-style semiprime is an odd integer \(N=pq\) generated in
+the local fixtures from two odd factors intended to model balanced RSA prime
+factors.  Fixture rows are examples only.  They are not a distributional
+statement about production RSA keys.
+\end{definition}
+
+\begin{definition}[Public, supplied, and retained evidence]
+A public predicate is computed from \(N\) and fixed public parameters.  A
+supplied predicate uses information that is not derived from \(N\) alone, such
+as \(p\bmod m\), \(q-p\bmod m\), a factor interval, or an endpoint witness.  A
+retained certificate is a record whose payload directly checks a factor
+relation or endpoint relation after the fact.  The distinction matters because
+standard partial-key-exposure attacks become powerful only after enough
+independent secret information is available.  The relevant background is the
+LLL lattice-reduction method \cite{lll_1982}, Coppersmith's small-root
+theorems \cite{coppersmith_1996_univariate,coppersmith_1997}, and their
+partial-key-exposure applications \cite{boneh_durfee_frankel_1998,
+blomer_may_2003}.
+\end{definition}
+
+\begin{definition}[Square-gap row]
+For a scan value \(a\ge\lceil\sqrt N\rceil\), the square-gap row is the
+equation \(a^2-N=b^2\).  A successful row gives the factor pair
+\((a-b)(a+b)=N\).  A square-gap filter may reject candidate values of \(a\),
+but a public filter that preserves all true rows must still be evaluated
+against the density and endpoint accounting of its survivor set.
+\end{definition}
+
+\section{The Basic Fermat Identity}
+
+\begin{lemma}[Difference-of-squares factorization]
+If \(a,b,N\in\mathbb{N}\), \(b\le a\), and \(a^2=N+b^2\), then
+\[
+  N=(a-b)(a+b).
+\]
+Conversely, if \(N=pq\) with odd \(p\le q\), then the midpoint and half-gap
+\(A=(p+q)/2\), \(B=(q-p)/2\) satisfy \(A^2=N+B^2\).
+\end{lemma}
+
+\begin{proof}
+The first statement is the algebraic identity \(a^2-b^2=(a-b)(a+b)\).  For
+the converse, substitute \(A\) and \(B\) and expand:
+\[
+  A^2-B^2 =
+  \frac{(p+q)^2-(q-p)^2}{4}=pq=N.
+\]
+The Lean artifacts referenced below encode finite versions of these
+identities and their endpoint consequences.
+\end{proof}
+
+\section{Evidence Contract}
+
+The local lane has 141 linked problem records, of which the handoff selected
+35 records for this paper: 11 preserved results, 14 negative results, and 10
+archive references.  The strongest claims are not empirical claims about all
+RSA moduli.  They are local contracts of the following form:
+
+\begin{itemize}[leftmargin=*]
+  \item a named Lean file checks a finite theorem surface with no promoted
+  placeholder;
+  \item a deterministic Python replay reproduces a named retained table with
+  zero mismatches; or
+  \item a policy guard denies unsupported promotions from public predicates or
+  source-only rows to endpoint factor evidence.
+\end{itemize}
+
+Table~\ref{tab:core} lists the main promoted records.  The exact evidence
+paths and verification commands are in \texttt{source\_audit.md}.
+
+\begin{table}[ht]
+\centering
+\small
+\begin{tabular}{p{0.11\linewidth}p{0.20\linewidth}p{0.23\linewidth}p{0.34\linewidth}}
+\toprule
+Node & Family & Evidence type & Promoted use \\
+\midrule
+P011 & carry/mixed-radix & Lean and JSON fixtures & verify supplied factor certificates \\
+P025 & Fermat/square-gap & Lean and fixtures & lower bound Fermat offset under gap hypotheses \\
+P012 & carry/mixed-radix & deterministic replay & classify supplied mixed-radix residues \\
+P034 & Fermat/multiplier & Lean and replay & transfer supplied factor-pair offsets \\
+P092/P174 & Fermat windows & replay and Lean & deny public-window-only strict reductions \\
+P152/P259 & source policy & replay and Lean & close finite endpoint-permission vocabularies \\
+P222/P295 & supplied bits & replay and Lean & deny source-only rows without retained payload \\
+P006/P016 & residues/lifts & replay and Lean/notes & collapse tested public filters to density barriers \\
+P008/P021 & carry chains & Lean/replay & local ambiguity and branch-growth barriers \\
+\bottomrule
+\end{tabular}
+\caption{Promoted local records and their role in the paper.}
+\label{tab:core}
+\end{table}
+
+\section{Fermat and Square-Gap Barriers}
+
+The P025 artifact is the central positive Fermat lower-bound result.  It
+checks, in Lean, that if \(q=p+2g\), \(N=pq\), \(A\) is the midpoint,
+\(s\) is a ceil-square-root witness, \(m\le A\), \(A\le B\), and
+\(2Bm\le g^2\), then \(m\le A-s\).  The fixture table supplies deterministic
+32-, 48-, 64-, and 80-bit toy rows where the identity, ceil-square-root
+witness, lower-bound inequality, exact first success, and no-earlier-square
+checks all pass.
+
+This is useful because it separates two ideas that are often conflated.  A
+near-square certificate is strong when the half-gap is already small or when a
+valid endpoint is supplied.  But P025 does not discover the endpoint from
+public \(N\); it proves that explicit gap and balance hypotheses imply a scan
+offset lower bound.  P013 complements this by checking a finite first-success
+minimal-pair certificate, so the exact Fermat endpoint can be audited without
+promoting a broad random-prime-gap statement.
+
+The negative records enforce the same boundary.  P055 replayed close-prime
+square-method rows and found the tested recurrence to be Fermat-equivalent:
+the first success occurred exactly at \(A-\lceil\sqrt N\rceil\), and the
+predeclared public \(x\)-scan gave no strict candidate-count reduction over
+inclusive Fermat replay.  P092 and P174 normalize Fermat window endpoints:
+public windows, rounding policies, adaptive labels, supplied labels, and
+factor-seeded labels are not promoted unless they are cross-checked to exact
+close-prime first-success evidence.  P259 then packages the same discipline
+as a finite policy guard over 11,891 retained rows or mutations.
+
+\section{Residue and Lift Filters}
+
+Square-gap residue filters can remove many candidate scan values.  The local
+question is whether they do more than fixed periodic density pruning.  P006
+tested bounded adaptive residue transcripts with transcript length at most 4
+and modulus products \(105\), \(1155\), and \(15015\).  Its 504 benchmark rows
+and 504 periodicity audits did not find a zero-false-negative adaptive
+selector beating the fixed full-modulus baseline by the predeclared factor.
+The stricter veto policies pruned more only by rejecting true Fermat
+candidates.
+
+P016 studied modular square-root lift trees for the equation
+\[
+  a^2 = N+g^2.
+\]
+Across the named bounded grid, the true midpoint residue was retained, all
+final-level rows had ambiguity witnesses, and no row met the zero-false-
+negative plus ten-times-beyond-density branch-collapse gate.  These artifacts
+support a narrow conclusion: the tested public residue and lift predicates are
+audit tools and finite ambiguity examples, not independent sources of the
+Fermat midpoint or gap.
+
+\section{Carry Windows and Mixed Radices}
+
+The carry-window lane studies the multiplication equation \(pq=N\) column by
+column.  P008 proves a local ambiguity family for exact schoolbook windows of
+all widths \(w\ge2\).  In the tested WECP-\(w\) implementation, fixed local
+windows did not expose the required additional factor-bit fraction, and the
+representative witnesses show two compatible local completions.  P021 then
+tests a public global carry-prefix successor.  Small 24- and 32-bit rows
+complete exactly, but 40- and 48-bit rows hit a live-state cutoff after early
+doubling, with no nonpublic forced-bit fraction before the balanced top-bit
+constraint can reduce the branches.
+
+The mixed-radix lane is similar in spirit.  P012 deliberately grants supplied
+odd-modulus side information: \(q-p\bmod m\), \(p+q\bmod m\), or the control
+case \(p\bmod m\), together with \(p\bmod 2^k\).  Its W01 table has 1,125 rows
+over bit sizes 32 through 96, five low-bit sizes, five odd moduli, and three
+source types.  The W02 semantics replay recomputes the CRT candidate classes
+for all 1,125 rows with zero mismatches:
+\[
+  r^2+\ell r-N\equiv0\pmod m
+  \quad\text{for supplied } q-p\equiv\ell\pmod m,
+\]
+and
+\[
+  r^2-\ell r+N\equiv0\pmod m
+  \quad\text{for supplied } p+q\equiv\ell\pmod m.
+\]
+The conclusion is not an impossibility theorem for all leakage.  It is a
+checked semantics barrier for the recorded grid: these supplied residues
+define finite CRT candidate classes, and the local Coppersmith proxy did not
+justify a follow-up lattice attack.
+
+P123, P222, and P295 prevent a common overclaim.  Supplied mixed-radix rows,
+supplied-bit interval rows, and mixed \(p\)-bit/\(\varphi\) rows are not
+independent public-\(N\) Coppersmith hints merely because they can be written
+as congruences.  P222 compacts named predecessor artifacts into a closed
+constructor bridge and promotes only retained endpoint payload or singleton
+direct-divisibility rows.  P295 checks the deletion-minimality variant:
+source-only rows without retained endpoint evidence remain denied.
+
+\section{Multipliers and Proof-Carrying Certificates}
+
+Public multipliers are another plausible route: choose a factor-independent
+\(k\) so that \(kN\) is closer to a square.  P017 tested bounded public
+multiplier families and did not find a row clearing the predeclared
+ten-times-fewer-offsets plus gcd-recovered-factor gate.  P034 then turned the
+retained rows into a clearer boundary.  For a supplied target \(T=uv\) with
+same-parity pair \(v=u+2B\) and midpoint \(A=u+B\), the Lean artifact checks
+that \(A^2=T+B^2\), that a ceil-square-root witness \(s\le A\) gives scan
+offset \(A-s\), and that an explicit no-earlier-square premise makes this the
+first Fermat success.  The replay of 240 retained P017 rows records zero
+mismatches in near-square score, first-offset disposition, gcd branches, and
+mod-4 skip disposition.
+
+P011 is the positive certificate kernel used to keep retained evidence honest.
+It verifies supplied square-congruence gcd certificates and direct
+divisor-product certificates in Lean, with toy examples for \(N=15\) and
+\(N=21\).  The JSON validator and emitter are CPU-local prechecks; the
+promoted evidence is only the Lean-checked kernel and generated Lean fixtures.
+This is valuable infrastructure, but it is explicitly a verifier of supplied
+relations, not a generator of relations or factors.
+
+\section{Synthesis}
+
+The selected local artifacts point to one repeated pattern.  When the input
+includes a real endpoint, a retained payload, a direct divisibility witness, or
+enough explicitly supplied residue information, the resulting claim can often
+be checked cleanly.  When the input is only public \(N\) plus a bounded public
+predicate, the checked results stay within density pruning, finite ambiguity,
+branch growth, or fail-closed source-policy guards.
+
+This paper therefore promotes the following claim.
+
+\begin{claim}[Local barrier synthesis]
+Inside the recorded RSA-style semiprime artifacts selected for this paper,
+near-square structure, square-gap residues, carry-window constraints,
+supplied-bit rows, mixed-radix residues, and public multipliers provide useful
+audit predicates and certificate checks.  The checked local assumptions do not
+turn those predicates into a public-\(N\) factoring method, a hidden leakage
+source, an asymptotic speedup, or a practical RSA break.
+\end{claim}
+
+The claim is intentionally modest.  It is a packaging of local proof and replay
+evidence, not a general theorem about all possible factoring algorithms.  It
+also does not weaken the standard literature on partial key exposure: if
+enough independent secret information is genuinely supplied, lattice methods
+can be decisive \cite{coppersmith_1997,boneh_durfee_frankel_1998,
+blomer_may_2003}.  The local contribution is the audited separation between
+public predicates, supplied side information, and retained endpoint payloads.
+
+\section{Reproducibility}
+
+The folder contains three audit layers.  First, \texttt{source\_audit.md}
+maps each promoted local claim to exact paths under the original evidence root
+\texttt{/home/ubuntu/Projects/prime\_factorization}.  Second,
+\texttt{proofs/proof\_summary.md} explains which Lean and replay artifacts
+carry the mathematical weight.  Third, \texttt{demos/check\_audit\_paths.py}
+checks that every citation key used in this manuscript appears in
+\texttt{references.bib} and that audited local paths exist on this machine.
+The proof-assistant citations are to local Lean artifacts; Lean itself is
+standard infrastructure \cite{lean4}.
+
+\bibliographystyle{alpha}
+\bibliography{references}
+
+\end{document}

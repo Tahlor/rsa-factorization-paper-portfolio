@@ -1,0 +1,50 @@
+problem:
+  id: problem_6
+  title: "Adaptive Square-Gap Filter Barrier"
+  slug: adaptive_square_gap_filter_barrier
+  created_at: 2026-05-21T17:40:59Z
+  source_candidate: "candidate_adaptive_square_gap_filter_barrier_20260521T173740Z"
+  contribution_route: "barrier_result"
+  source_type: "self_originated"
+  summary: |-
+    Test and bound adaptive residue filters for Fermat square-gap search after the fixed-predicate barrier was closed.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "empirical_demo"
+  success_metric: |-
+    A reproducible benchmark result demonstrating at least 10x excess pruning over the fixed-predicate baseline with zero missed factors on 40-160 bit balanced samples, or a Lean-ready periodic-transcript barrier showing no excess is possible for the bounded class.
+  baseline: |-
+    P002-W02 through P002-W04 prove fixed-predicate a mod M filters have only period-density pruning; the baseline is the completed fixed-predicate square-gap barrier.
+  selection_score: "9"
+  selection_rationale: |-
+    Novelty/importance/tractability: adaptive transcript filters are the next natural class after fixed predicates, they could matter if they find structure beyond density, and small transcript spaces are CPU-checkable.
+  first_artifact: |-
+    Create a reproducible benchmark for adaptive square-gap filters with transcript length t <= 4 and modulus products <= 15015, reporting pruning ratio, false-negative count, runtime, and comparison to the fixed-predicate density theorem.
+  claim_boundary: |-
+    Claims are limited to adaptive transcript classes that either exceed the fixed-predicate baseline on named semiprime distributions or are proved equivalent to fixed predicates; no asymptotic factoring speedup may be claimed from small data alone.
+  stop_condition: |-
+    Stop if every adaptive predicate reduces to the fixed period-density baseline within measurement error and the transcript-to-period proof covers the tested class.
+  paper_potential: |-
+    A negative or positive note on adaptive residue filters for Fermat square-gap search, positioned after the fixed-predicate barrier.
+  next_thread_to_tug: |-
+    If adaptive filters exceed the fixed baseline without false negatives, extract the minimal transcript invariant; if not, formalize the periodic-transcript barrier.
+  right_problem_rationale: |-
+    It is a precise RSA/Fermat barrier candidate that reuses the strongest current proof baseline while asking a new falsifiable question.
+  deprecation_check: |-
+    This is not another fixed-residue sweep; it directly tests a new adaptive square-gap mechanism and has a proof/barrier endpoint for RSA-style Fermat refinements.
+  source_motivation: |-
+    The square-gap active track closed fixed predicates; its status explicitly says a future mechanism must use information beyond a fixed predicate on a mod M.
+  data_and_compute_plan: |-
+    CPU-only Python harness extending the existing square-gap benchmark to adaptive predicates that inspect bounded previous residues; optional Lean lemma for transcript-to-period reduction when the predicate is ultimately periodic.
+  source_paths_or_urls:
+    - rsa_factorization/problem_2_square_gap_residue_filters/STATUS.md
+    - rsa_factorization/problem_2_square_gap_residue_filters/workstreams/P002-W05-fixed-predicate-barrier-writeup/fixed_predicate_barrier_note.md
+    - https://arxiv.org/abs/2506.17233
+    - rsa_factorization/RESEARCH_FRONTIER_2026-05-21.md
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: "2026-05-21T18:10:24Z"
+  closed_by: "problem_6_manager"
+  decision_basis: "Closed by manager review 2026-05-21T18:10:24Z: P006-W01 is complete with 504 benchmark rows and 504 verified periodicity audits; no zero-false-negative adaptive selector beat the P002 fixed modulus-product QR baseline by 10x, and all selector false negatives were zero while veto-only pruning rejected true candidates. P006-W02 is complete with a Lean-checked abstract periodic-transcript barrier and no sorry/admit, proving last-t rules over period-M observations reduce after warmup to fixed periodic predicates with P002-style count bounds. The problem stop condition is met for the bounded periodic-observation transcript route, and no distinct solver-ready adaptive mechanism is recorded."

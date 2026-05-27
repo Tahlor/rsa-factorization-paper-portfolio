@@ -1,0 +1,60 @@
+problem:
+  id: problem_43
+  title: "Supplied Prime-Bits Coppersmith Boundary"
+  slug: supplied_prime_bits_coppersmith_boundary
+  created_at: 2026-05-22T06:22:18Z
+  source_candidate: "candidate_supplied_prime_bits_coppersmith_boundary_20260522T053806Z"
+  contribution_route: "unpublished_formalization"
+  source_type: "self_originated"
+  summary: |-
+    Define the exact source boundary for supplied prime-bit Coppersmith templates so public rewrites do not masquerade as independent small-root inputs.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "empirical_demo"
+  success_metric: |-
+    A reproducible JSON audit classifies at least 12 supplied-bit and public-rewrite templates with zero expected-boundary mismatches and names a direct-enumeration baseline for every nonpublic source.
+  baseline: |-
+    P024 Coppersmith template source audit, P020 source-independence normal form, and P027 leakage taxonomy.
+  selection_score: "8"
+  selection_rationale: |-
+    It gives managers a concrete gate for future small-root proposals while staying tied to explicit leakage sources.
+  first_artifact: |-
+    Create a JSON audit row set for supplied top-bit, bottom-bit, and mixed-bit prime templates, recording independent source fields, polynomial shape, root bounds, and direct enumeration counts.
+  claim_boundary: |-
+    Claims are limited to explicit supplied high-bit or low-bit prime leakage templates and their direct-enumeration baseline. No public-N-only Coppersmith success, lattice feasibility claim, or practical RSA break is claimed.
+  stop_condition: |-
+    Stop if every supplied-bit row is already covered by existing taxonomy classes and no new solver-ready template boundary remains.
+  paper_potential: |-
+    A methods note distinguishing supplied-bit RSA Coppersmith examples from public-N algebraic rewrites, with direct baselines for each source model.
+  next_thread_to_tug: |-
+    Seed the audit with P020/P024 rejected public rewrites and add only templates whose source field explicitly names supplied prime bits.
+  right_problem_rationale: |-
+    Fits the frontier as Coppersmith barrier infrastructure that starts from exact source accounting rather than routine LLL/BKZ tuning.
+  deprecation_check: |-
+    Deprecate if all rows are already classified by P024/P027 with no distinct supplied-bit boundary, or if work turns into routine lattice tuning.
+  source_motivation: |-
+    The frontier cites automated multivariate Coppersmith work, while P020/P024/P027 repeatedly reject public rewrites lacking independent source data. A supplied-prime-bit boundary keeps legitimate Coppersmith examples separate from no-leak templates.
+  data_and_compute_plan: |-
+    CPU-local symbolic template normalization and tiny deterministic root checks; optional Lean skeleton for source classification. No BKZ sweeps, GPU work, paid APIs, or remote accelerators.
+  source_paths_or_urls:
+    - RESEARCH_FRONTIER_2026-05-21.md
+    - problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json
+    - problem_24_coppersmith_template_source_audit/STATUS.md
+    - problem_27_leakage_source_taxonomy_gate/workstreams/P027-W01-leakage-source-taxonomy-json/leakage_source_taxonomy_report.json
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: 2026-05-22T06:48:40Z
+  closed_by: "problem_43_manager"
+  close_reason: "success metric met; supplied-prime-bit boundary audit complete"
+  close_decision_basis: |-
+    P043-W01 produced the requested deterministic CPU-local supplied-prime-bit
+    Coppersmith boundary audit with 12 rows, zero expected-boundary mismatches,
+    direct-enumeration baselines for all seven supplied-bit/nonpublic rows, and
+    five public-N rewrite controls rejected before lattice interpretation. The
+    finite table is distinct from P024's 9-row predecessor audit, but every
+    observed class is already expressible in the P027 taxonomy and the report
+    recommends no lattice work. The route is closed as source/accounting
+    boundary infrastructure with no public-N-only leakage, lattice feasibility,
+    root-recovery theorem, RSA factorization, or practical RSA-break claim.

@@ -1,0 +1,81 @@
+problem:
+  id: problem_142
+  title: "Prime-Lattice Replay-Field Formal Obligation Gate"
+  slug: prime_lattice_replay_field_formal_obligation_gate
+  created_at: 2026-05-23T00:09:26Z
+  source_candidate: "candidate_prime_lattice_replay_field_formal_obligation_gate_20260522T234633Z"
+  contribution_route: "unpublished_formalization"
+  source_type: "self_originated"
+  summary: |-
+    Formalize why aggregate lattice/CVP relation rows cannot be endpoint certificates without replay fields and nontrivial payloads.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "lean_proof"
+  success_metric: |-
+    Classify all P124 endpoint-boundary verdict rows with zero drift against P113/P110, and Lean-check that aggregate_only_no_endpoint and endpoint_payload_without_lattice_replay labels cannot imply factor-certificate status.
+  baseline: |-
+    P035 adapted P003 finite-gate rows, P036 rank-threshold replay, P094 retained-field completeness, P110 relation-payload join, P113 retention-failure certificate, and P124 prime-lattice endpoint-boundary linter.
+  selection_score: "9"
+  selection_rationale: |-
+    This candidate is a precise lattice/CVP barrier for the frontier: it does not benchmark solvers, it states exactly what retained fields are missing before aggregate relation evidence can support a factor endpoint.
+  first_artifact: |-
+    Build a finite Lean predicate and CPU fixture table from P035/P036/P094/P110/P113/P124 labels for aggregate_only_no_endpoint, retained_rank_threshold_replay, endpoint_payload_without_lattice_replay, replayable_dependency_endpoint, and unsupported_lattice_factor_claim.
+  claim_boundary: |-
+    Finite retained toy RSA-style relation/lattice/CVP evidence only; no new relation discovery, CVP solver claim, smoothness-yield improvement, lattice reduction benchmark, GNFS handoff, GPU/remote compute, or practical RSA break.
+  stop_condition: |-
+    Stop if P124 already proves the exact endpoint-obligation predicate or if row source labels cannot be joined without invented provenance.
+  paper_potential: |-
+    Section potential: a lattice/CVP evidence-boundary theorem and table. The non-specialist abstract can say aggregate relation evidence may support an audit, but it does not prove a factor unless replay fields and a nontrivial endpoint payload are both present.
+  next_thread_to_tug: |-
+    Turn the P124 verdict vocabulary into Lean constructors and prove a fail-closed endpoint-permission theorem over those constructors.
+  right_problem_rationale: |-
+    Fits preferred lattice/CVP verifier-boundary and exact-certificate tracks while staying CPU-local and formalizable.
+  deprecation_check: |-
+    Deprecate before promotion if P124 already contains the exact formal replay-field obligation predicate, if row provenance is insufficient, or if a worker would need to discover or reduce new relations.
+  source_motivation: |-
+    P124 closed the empirical aggregate endpoint-boundary table after P113 and P110; a formal finite predicate would preserve the strongest reusable claim without re-opening relation generation.
+  data_and_compute_plan: |-
+    CPU-local JSON replay and Std-only Lean finite predicate; no lattice benchmarks, GPU, remote accelerator, paid API, private credentials, bounties, leaderboards, or routine GNFS tuning.
+  source_paths_or_urls:
+    - problem_35_prime_lattice_relation_scarcity_formal_gate/workstreams/P035-W01-p003-finite-gate-adapter/adapted_p003_rows.json
+    - problem_36_relation_matrix_rank_threshold_gate/workstreams/P036-W01-relation-rank-threshold-replay/relation_rank_threshold_report.json
+    - problem_94_relation_source_field_completeness_gate/workstreams/P094-W01-source-field-completeness-linter/source_field_completeness_report.json
+    - problem_110_relation_dependency_replay_payload_join_gate/workstreams/P110-W01-relation-payload-join-linter/relation_payload_join_report.json
+    - problem_113_prime_lattice_relation_retention_failure_certificate_gate/workstreams/P113-W01-retention-failure-certificate/retention_failure_certificate_report.json
+    - problem_124_prime_lattice_aggregate_endpoint_boundary_gate/workstreams/P124-W01-prime-lattice-endpoint-boundary-linter/prime_lattice_endpoint_boundary_verdicts.json
+  publication_triage:
+    schema_version: publication_triage_v1
+    source: manager_review_20260523T002139Z
+    abstract: |-
+      P142 formalized the P124 endpoint-boundary vocabulary as a finite
+      replay-field permission gate. The completed artifact replays all 61 P124
+      rows, records zero inherited drift, zero boundary guard failures, and zero
+      unsupported lattice-factor claim promotions, then Lean-checks that
+      aggregate-only, replay-only, endpoint-without-replay, and unsupported
+      lattice-factor labels cannot be factor certificates under the finite P142
+      predicate. The three positive rows are permission examples only: each
+      requires same-row replay plus an accepted nontrivial endpoint payload, and
+      none is promoted to a practical RSA break or new lattice/CVP solver claim.
+    what_happened: "P142-W01 completed the intended CPU-local fixture emitter and Std-only Lean finite permission gate over the P124 endpoint-boundary table."
+    why_it_matters: |-
+      This gives the prime-lattice/CVP evidence chain a checkable endpoint
+      obligation: aggregate relation evidence can support an audit, but it does
+      not become a factor certificate unless replay provenance and a
+      nontrivial endpoint payload are present on the same retained row.
+    stopped_because: "The stated formal-obligation success metric was achieved; remaining work is paper integration, not another solver work order."
+    stop_category: goal_achieved
+    stop_label: "finite replay-field formal gate complete"
+    recommendation: section_in_publication
+    recommendation_label: "Use as a lattice/CVP endpoint-obligation section"
+    meta_review_score_100: 82
+    novelty_usefulness_score_100: 90
+    progress_score_100: 100
+    confidence_score_100: 86
+    evidence_kind: formal_verification
+    evidence_label: "61-row replay fixture plus Std-only Lean finite permission theorem"
+    started_at: "2026-05-23T00:09:26Z"
+    stopped_at: "2026-05-23T00:21:39Z"
+
+status:
+  lifecycle: closed
+  manager_review_required: false

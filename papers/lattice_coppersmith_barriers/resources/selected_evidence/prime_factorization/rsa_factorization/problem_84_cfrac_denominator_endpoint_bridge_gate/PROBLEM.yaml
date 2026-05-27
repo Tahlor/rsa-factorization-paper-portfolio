@@ -1,0 +1,69 @@
+problem:
+  id: problem_84
+  title: "CFRAC Denominator-Endpoint Bridge Gate"
+  slug: cfrac_denominator_endpoint_bridge_gate
+  created_at: 2026-05-22T12:41:18Z
+  source_candidate: "candidate_cfrac_denominator_endpoint_bridge_gate_20260522T113946Z"
+  contribution_route: "unpublished_formalization"
+  source_type: "self_originated"
+  summary: |-
+    Bridge denominator-free CFRAC aggregate certificates to nontrivial endpoint classification.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "lean_proof"
+  success_metric: |-
+    Combined replay accepts at least one denominator-free nontrivial endpoint and rejects at least one trivial or invalid endpoint with zero reason-code mismatches; Lean checks or precisely blocks one bridge lemma.
+  baseline: |-
+    P072 denominator-free CFRAC aggregate proof gate, P082 square-congruence endpoint classifier, P059 CFRAC certificate linter, and P061 finite-list dependency kernel.
+  selection_score: "8"
+  selection_rationale: |-
+    Recent certificate gates are complete individually; the bridge would make their composition explicit and reusable.
+  first_artifact: |-
+    Replay one valid and one invalid denominator-free CFRAC aggregate row through a combined endpoint classifier, with a Lean skeleton for the bridge if imports allow it.
+  claim_boundary: |-
+    Claims are limited to supplied CFRAC-style relation certificates and endpoint classification. No relation generation, smoothness-yield improvement, denominator trick, GNFS tuning, or practical RSA break is claimed.
+  stop_condition: |-
+    Stop if imports cannot be composed and CPU replay adds no information beyond existing P072/P082 results, or if no valid/invalid paired fixtures are available.
+  paper_potential: |-
+    Publishable as a certificate-pipeline appendix if it gives a single replayable gate from CFRAC aggregate rows to factor endpoints.
+  next_thread_to_tug: |-
+    Compose the P072 denominator-free aggregate predicate with P082 endpoint reason codes and emit a two-row acceptance/rejection fixture table.
+  right_problem_rationale: |-
+    Fits the frontier as exact certificate infrastructure for RSA square-congruence mechanisms.
+  deprecation_check: |-
+    Deprecate before promotion if an active or closed problem already covers this exact gate, if the first artifact cannot remain CPU-local or Lean-checkable, or if the claim would require bounties, leaderboards, routine GNFS tuning, GPU/remote acceleration, paid APIs, private credentials, or a practical RSA-break assertion beyond the stated boundary.
+  source_motivation: |-
+    P072 fixed the denominator-free aggregate identity while P082 separated valid square congruences from nontrivial factor endpoints. A bridge gate would prevent CFRAC-style certificates from skipping the endpoint boundary.
+  data_and_compute_plan: |-
+    CPU fixture replay and Lean import/proof skeleton over existing denominator-free and endpoint classifiers; no new relation scans, remote compute, GPU work, paid APIs, private credentials, or GNFS tuning.
+  source_paths_or_urls:
+    - problem_72_cfrac_denominator_free_equivalence_gate/workstreams/P072-W01-denominator-free-equivalence-gate/denominator_free_aggregate.lean
+    - problem_72_cfrac_denominator_free_equivalence_gate/workstreams/P072-W01-denominator-free-equivalence-gate/p072_denominator_free_gate_result.json
+    - problem_82_square_congruence_trivial_endpoint_boundary/workstreams/P082-W01-square-congruence-endpoint-classifier/square_endpoint_classifier.lean
+    - problem_82_square_congruence_trivial_endpoint_boundary/workstreams/P082-W01-square-congruence-endpoint-classifier/square_endpoint_replay_report.json
+    - problem_59_cfrac_certificate_linter_formal_gate/STATUS.md
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: "2026-05-22T13:00:35Z"
+  closed_by: "problem_84_manager"
+  close_reason: "success metric met; denominator-endpoint bridge replay and appendix package complete"
+  close_decision_basis: |-
+    P084-W01 met the original success metric by replaying one valid and one
+    invalid P072 denominator-free CFRAC aggregate row through a combined
+    square-congruence and endpoint classifier with zero mismatches, and by
+    Lean-checking the finite supplied-fixture endpoint bridge theorem names
+    `p084_w01_denominator_free_square_congruence`,
+    `p084_w01_denominator_free_minus_nontrivial_endpoint`, and
+    `p084_w01_denominator_free_minus_nontrivial_factor`. P084-W02 then
+    packaged the result into a paper-facing appendix note and a fail-closed
+    machine-readable table verifier that checks exactly two W01 rows and zero
+    mismatches against the W01 report. Manager verification on
+    2026-05-22T13:00:35Z re-ran the W01 CPU replay, W01 Lean check, W02 table
+    verifier, JSON validations, placeholder-token scan, and manifest SHA256
+    coverage check successfully. No narrow successor remains inside the P084
+    claim boundary: another Lean/import task would only restate the W01 finite
+    theorem, and further work would widen into relation generation, dependency
+    discovery, smoothness-yield claims, GNFS/lattice/Coppersmith tuning, remote
+    compute, paid/private resources, or practical RSA-break assertions.

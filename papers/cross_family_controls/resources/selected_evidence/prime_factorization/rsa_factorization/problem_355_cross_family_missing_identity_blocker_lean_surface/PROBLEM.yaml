@@ -1,0 +1,121 @@
+problem:
+  id: problem_355
+  title: "Cross-Family Missing-Identity Blocker Lean Surface"
+  slug: cross_family_missing_identity_blocker_lean_surface
+  created_at: 2026-05-24T01:24:27Z
+  source_candidate: "candidate_cross_family_missing_identity_blocker_lean_surface_20260524T010109Z"
+  contribution_route: "unpublished_formalization"
+  source_type: "self_originated"
+  summary: |-
+    Formalize cross-family missing-identity blocker classes in Lean.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "lean_proof"
+  success_metric: |-
+    Represent all 28 P330 rows and 112 P342 nonexact cells, preserve 0 exact attachments, 8 ambiguous fail-closed cells, 104 missing fail-closed cells, and prove zero unsupported factor-evidence promotions from nonexact attachments.
+  baseline: |-
+    P342 blocker taxonomy, P330 cross-family boundary replay, P320 endpoint-mutation fanout barrier, P321 missing join-key certificate, and P333 aggregate join-gap certificate.
+  selection_score: "8"
+  selection_rationale: |-
+    Important for publication synthesis because it blocks accidental aggregation across families. Non-specialist triage: no exact identity key means no combined factorization evidence, even if multiple RSA-adjacent tables mention similar endpoints.
+  first_artifact: |-
+    A Lean skeleton over P342 blocker classes proving that nonexact cross-family attachments cannot promote factor evidence without an exact identity key.
+  claim_boundary: |-
+    Finite cross-family endpoint-publication rows, nonexact attachment cells, missing identity joins, endpoint fanout blockers, projection join keys, and aggregate Coppersmith joins only. No factor search, endpoint discovery, Coppersmith execution, lattice/GNFS work, remote/GPU compute, paid/private resource, bounty, leaderboard, or practical RSA-break claim is in scope.
+  stop_condition: |-
+    Stop if P342 row keys cannot be represented without inventing joins, if nonexact counts drift, or if progress would require new cross-family identity discovery.
+  paper_potential: |-
+    Section potential: cross-family missing-identity blocker Lean surface. It would let a paper state, in checked form, that evidence families do not combine unless an exact identity key exists; otherwise every attachment remains a named fail-closed blocker.
+  next_thread_to_tug: |-
+    Use P342's 112 nonexact cells and blocker classes as constructors, with P330 row counts and P320/P321/P333 source links as evidence annotations.
+  right_problem_rationale: |-
+    Fits precise cross-family factorization-barrier consolidation with a Lean-checkable first artifact.
+  deprecation_check: |-
+    Deprecate if P342 is reopened with the same Lean blocker-class theorem surface.
+  source_motivation: |-
+    P342 preserves P330's 28 rows, 0 exact attachments, 8 ambiguous cells, 104 missing cells, 112 nonexact cells, and 0 unsupported factor-evidence promotions.
+  data_and_compute_plan: |-
+    CPU-local taxonomy replay plus a Std-only Lean skeleton for blocker-class constructors; no new joins or source discovery.
+  source_paths_or_urls:
+    - problem_342_cross_family_missing_identity_blocker_taxonomy/workstreams/P342-W01-cross-family-missing-identity-blocker-taxonomy/p342_cross_family_missing_identity_blocker_taxonomy_report.json
+    - problem_342_cross_family_missing_identity_blocker_taxonomy/workstreams/P342-W01-cross-family-missing-identity-blocker-taxonomy/p342_cross_family_missing_identity_blocker_taxonomy.csv
+    - problem_330_cross_family_endpoint_publication_boundary_independent_replay/workstreams/P330-W01-cross-family-boundary-replay/p330_cross_family_boundary_replay_report.json
+    - problem_320_endpoint_mutation_fail_closed_fanout_key_barrier/workstreams/P320-W01-fail-closed-fanout-key-barrier/p320_fail_closed_fanout_key_barrier_report.json
+    - problem_321_multi_modulus_projection_missing_join_key_certificate/workstreams/P321-W01-missing-join-key-certificate/p321_missing_join_key_certificate_report.json
+    - problem_333_coppersmith_aggregate_join_gap_fail_closed_certificate/workstreams/P333-W01-aggregate-join-gap-certificate/p333_aggregate_join_gap_certificate_report.json
+  publication_triage:
+    schema_version: publication_triage_v1
+    source: manager_closure_20260524T013636Z
+    abstract: |-
+      P355 completed a problem-owned Lean surface over the already completed
+      P342 cross-family missing-identity blocker taxonomy. The P355 replay
+      preserved 28 P342/P330 rows and 112 nonexact attachment cells, split into
+      8 ambiguous fail-closed cells and 104 missing fail-closed cells, with 0
+      exact attachments, 0 invented joins, and 0 unsupported factor-evidence
+      promotions. The Std-only Lean file checks locally and proves that the
+      represented nonexact identity-key statuses and blocker classes do not
+      satisfy the promotion predicate without an exact identity key. This is
+      section-level formal boundary evidence, not factor recovery or a
+      practical RSA-break claim.
+    what_happened: |-
+      P355-W01 completed the planned CPU-local replay, JSON report,
+      constructor count table, Std-only Lean file, manifest update, and RESULT
+      note. Manager verification reran the Lean check, self-test, JSON
+      validations, and proof-escape scan. The route is now closed because the
+      declared finite success metric is met and another solver work order would
+      only repackage the same checked boundary for manuscript integration.
+    why_it_matters: |-
+      Section potential: cross-family missing-identity blocker Lean surface. It would let a paper state, in checked form, that evidence families do not combine unless an exact identity key exists; otherwise every attachment remains a named fail-closed blocker.
+    stopped_because: |-
+      The declared finite formalization metric is met: all 28 P342/P330 rows
+      and all 112 nonexact attachment cells are represented by source-count
+      evidence, the replay preserves 0 exact attachments, 0 invented joins, and
+      0 unsupported factor-evidence promotions, and the Lean surface proves the
+      no-promotion guard for represented nonexact blocker constructors. No W02
+      is opened because the remaining useful work is paper integration, not a
+      distinct claim-bounded RSA-factorization solver task.
+    stop_category: goal_achieved
+    stop_label: "finite Lean no-promotion surface complete"
+    recommendation: section_in_publication
+    recommendation_label: "Use as section-level cross-family blocker theorem surface"
+    meta_review_score_100: 72
+    novelty_usefulness_score_100: 80
+    progress_score_100: 100
+    confidence_score_100: 86
+    evidence_kind: formal_verification
+    evidence_label: "CPU-local replay plus Std-only Lean no-promotion surface"
+    started_at: "2026-05-24T01:24:27Z"
+    stopped_at: "2026-05-24T01:36:36Z"
+    evidence_paths:
+      - problem_355_cross_family_missing_identity_blocker_lean_surface/workstreams/P355-W01-cross-family-missing-identity-blocker-lean-surface/p355_cross_family_missing_identity_blocker_lean_surface.py
+      - problem_355_cross_family_missing_identity_blocker_lean_surface/workstreams/P355-W01-cross-family-missing-identity-blocker-lean-surface/p355_cross_family_missing_identity_blocker_lean_surface_report.json
+      - problem_355_cross_family_missing_identity_blocker_lean_surface/workstreams/P355-W01-cross-family-missing-identity-blocker-lean-surface/p355_constructor_count_table.csv
+      - problem_355_cross_family_missing_identity_blocker_lean_surface/workstreams/P355-W01-cross-family-missing-identity-blocker-lean-surface/P355CrossFamilyMissingIdentityBlockerLeanSurface.lean
+      - problem_355_cross_family_missing_identity_blocker_lean_surface/workstreams/P355-W01-cross-family-missing-identity-blocker-lean-surface/RESULT.md
+      - problem_355_cross_family_missing_identity_blocker_lean_surface/artifacts/manifest.json
+      - problem_342_cross_family_missing_identity_blocker_taxonomy/workstreams/P342-W01-cross-family-missing-identity-blocker-taxonomy/p342_cross_family_missing_identity_blocker_taxonomy_report.json
+      - problem_342_cross_family_missing_identity_blocker_taxonomy/workstreams/P342-W01-cross-family-missing-identity-blocker-taxonomy/p342_cross_family_missing_identity_blocker_taxonomy.csv
+      - problem_330_cross_family_endpoint_publication_boundary_independent_replay/workstreams/P330-W01-cross-family-boundary-replay/p330_cross_family_boundary_replay_report.json
+      - problem_320_endpoint_mutation_fail_closed_fanout_key_barrier/workstreams/P320-W01-fail-closed-fanout-key-barrier/p320_fail_closed_fanout_key_barrier_report.json
+      - problem_321_multi_modulus_projection_missing_join_key_certificate/workstreams/P321-W01-missing-join-key-certificate/p321_missing_join_key_certificate_report.json
+      - problem_333_coppersmith_aggregate_join_gap_fail_closed_certificate/workstreams/P333-W01-aggregate-join-gap-certificate/p333_aggregate_join_gap_certificate_report.json
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: "2026-05-24T01:36:36Z"
+  closed_by: "problem_355_manager"
+  close_reason: "success metric met; cross-family missing-identity blocker Lean surface complete"
+  close_decision_basis: |-
+    P355-W01 met the declared finite formalization metric with a rerunnable
+    CPU-local checker, JSON report, constructor count table, Std-only Lean
+    file, updated manifest, and RESULT note. Manager verification reran the
+    Lean check, self-test, JSON validations, and proof-escape scan. The
+    artifact preserves 28 P342/P330 rows, 112 nonexact attachment cells, 8
+    ambiguous fail-closed cells, 104 missing fail-closed cells, 0 exact
+    attachments, 0 invented joins, and 0 unsupported factor-evidence
+    promotions. The Lean theorem surface proves the represented nonexact
+    identity-key statuses and blocker classes cannot satisfy the promotion
+    predicate without an exact identity key. No P355-W02 is opened because a
+    successor would be manuscript packaging or duplicate replay rather than a
+    distinct RSA-factorization solver artifact.

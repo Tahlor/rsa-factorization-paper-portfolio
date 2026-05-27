@@ -1,0 +1,58 @@
+problem:
+  id: problem_31
+  title: "Quotient Square-Root Endpoint Kernel"
+  slug: quotient_square_root_endpoint_kernel
+  created_at: 2026-05-22T04:40:52Z
+  source_candidate: "candidate_quotient_square_root_endpoint_kernel_20260522T043731Z"
+  contribution_route: "unpublished_formalization"
+  source_type: "self_originated"
+  summary: |-
+    Close the remaining P029 quotient-leakage formalization gap by proving the direct p-interval endpoint from checked p*p bounds.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "lean_proof"
+  success_metric: |-
+    Lean checks a no-sorry quotient endpoint theorem and the existing P029 replay reports zero mismatches for the 396 P019 quotient rows under the theorem's interval convention.
+  baseline: |-
+    P029 reciprocal and quotient product-bound Lean checks, with P019 direct interval enumeration replay.
+  selection_score: "9"
+  selection_rationale: |-
+    It is narrow, source-backed, and can be completed without new computation or broader leakage intake.
+  first_artifact: |-
+    Draft a Lean-compatible sqrt-free endpoint theorem converting P029 quotient product bounds on p*p into exact p interval bounds using a local monotone-square lemma.
+  claim_boundary: |-
+    Claims are limited to exact endpoint formalization for explicit quotient leakage rows already reduced to direct intervals. No Coppersmith advantage, ordinary RSA leakage, or new factoring mechanism is claimed.
+  stop_condition: |-
+    Stop if P029 already contains an equivalent checked endpoint after import, or if the proof expands beyond a compact monotone-square lemma and becomes general library engineering.
+  paper_potential: |-
+    A polished formal appendix showing quotient leakage reduces exactly to direct interval enumeration, including the endpoint step omitted by P029.
+  next_thread_to_tug: |-
+    Inspect P029-W02 theorem names and replace the missing Nat.sqrt endpoint with a monotone square interval lemma over Nat.
+  right_problem_rationale: |-
+    Fits the frontier as a precise Lean-checkable factorization-barrier candidate that starts from a known proof gap.
+  deprecation_check: |-
+    Deprecate if the square-root endpoint is an immediate local API import with no reusable theorem, or if it requires a broad mathlib migration unrelated to RSA certificates.
+  source_motivation: |-
+    P029 closed after proving quotient product endpoints and replaying all P019 quotient rows, but recorded that the square-root endpoint theorem remained unchecked because local Lean Std lacked Nat.sqrt. A local monotone-square endpoint can make the barrier complete.
+  data_and_compute_plan: |-
+    Lean-only or CPU-local helper proof work over natural-number inequalities and a local square-root abstraction. No lattice reduction, external APIs, or expanded benchmark sweeps.
+  source_paths_or_urls:
+    - problem_29_reciprocal_quotient_interval_exactness_theorem/STATUS.md
+    - problem_29_reciprocal_quotient_interval_exactness_theorem/workstreams/P029-W02-quotient-square-interval-exactness/quotient_square_interval_exactness.lean
+    - problem_29_reciprocal_quotient_interval_exactness_theorem/workstreams/P029-W02-quotient-square-interval-exactness/RESULT.md
+    - problem_19_reciprocal_quotient_leakage_barrier/workstreams/P019-W01-reciprocal-quotient-leakage-catalogue/reciprocal_quotient_catalogue.json
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: 2026-05-22T04:51:42Z
+  closed_by: "problem_31_manager"
+  close_reason: "success metric met; sqrt-free quotient endpoint kernel route complete"
+  close_decision_basis: |-
+    P031-W01 Lean-checks the local witness-based endpoint theorem that converts checked
+    quotient-square product bounds `L <= p*p <= H` into exact `p` endpoints without
+    relying on `Nat.sqrt`, and composes it with the P029 positive-`z_min` and
+    `z_min = 0` theorem shapes. P029-W02 already supplies the quotient product-bound
+    Lean checks and a zero-mismatch replay for all 396 matching P019 quotient rows.
+    No further solver work is justified inside this problem; remaining appendix
+    packaging is paper polish, not a distinct RSA-factorization route.

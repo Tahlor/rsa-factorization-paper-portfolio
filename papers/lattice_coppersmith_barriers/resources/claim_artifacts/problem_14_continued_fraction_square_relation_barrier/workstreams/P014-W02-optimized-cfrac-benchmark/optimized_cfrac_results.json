@@ -1,0 +1,334 @@
+{
+  "aggregates": {
+    "by_bit_size": {
+      "32": {
+        "bit_size": 32,
+        "convergents_tested": 200000,
+        "dependency_count": 32629,
+        "gcd_verified_nontrivial_factor_recoveries": 4,
+        "p003_rel_per_100k": 9.67,
+        "p004_rel_per_100k": 6.922,
+        "relations_found": 32651,
+        "relations_per_100k_convergents": 16325.5,
+        "runtime_seconds": 1.2645219389814883,
+        "sample_count": 2,
+        "smoothness_rate": 0.163255,
+        "stricter_baseline_rel_per_100k": 9.67,
+        "three_x_target_met": true,
+        "three_x_target_rel_per_100k": 29.009999999999998
+      },
+      "40": {
+        "bit_size": 40,
+        "convergents_tested": 200000,
+        "dependency_count": 5491,
+        "gcd_verified_nontrivial_factor_recoveries": 0,
+        "p003_rel_per_100k": 1.128,
+        "p004_rel_per_100k": 0.675,
+        "relations_found": 5512,
+        "relations_per_100k_convergents": 2756.0,
+        "runtime_seconds": 0.6347905799048021,
+        "sample_count": 2,
+        "smoothness_rate": 0.02756,
+        "stricter_baseline_rel_per_100k": 1.128,
+        "three_x_target_met": true,
+        "three_x_target_rel_per_100k": 3.3839999999999995
+      },
+      "48": {
+        "bit_size": 48,
+        "convergents_tested": 200000,
+        "dependency_count": 1090,
+        "gcd_verified_nontrivial_factor_recoveries": 0,
+        "p003_rel_per_100k": 0.174,
+        "p004_rel_per_100k": 0.169,
+        "relations_found": 1113,
+        "relations_per_100k_convergents": 556.5,
+        "runtime_seconds": 0.5162435519741848,
+        "sample_count": 2,
+        "smoothness_rate": 0.005565,
+        "stricter_baseline_rel_per_100k": 0.174,
+        "three_x_target_met": true,
+        "three_x_target_rel_per_100k": 0.522
+      },
+      "56": {
+        "bit_size": 56,
+        "convergents_tested": 200000,
+        "dependency_count": 446,
+        "gcd_verified_nontrivial_factor_recoveries": 0,
+        "p003_rel_per_100k": 0.0,
+        "p004_rel_per_100k": 0.0,
+        "relations_found": 469,
+        "relations_per_100k_convergents": 234.5,
+        "runtime_seconds": 0.5025372980162501,
+        "sample_count": 2,
+        "smoothness_rate": 0.002345,
+        "stricter_baseline_rel_per_100k": 0.0,
+        "three_x_target_met": true,
+        "three_x_target_rel_per_100k": 0.0
+      }
+    },
+    "comparison_baselines": {
+      "P003_W02_rel_per_100k": {
+        "32": 9.67,
+        "40": 1.128,
+        "48": 0.174,
+        "56": 0.0
+      },
+      "P004_W01_rel_per_100k": {
+        "32": 6.922,
+        "40": 0.675,
+        "48": 0.169,
+        "56": 0.0
+      }
+    },
+    "three_x_adjacent_gate": {
+      "definition": "P014 relation yield must be at least 3x the stricter of P003-W02 and P004-W01 at two adjacent bit sizes; when both baselines are zero, a positive P014 yield is required.",
+      "met": true,
+      "passing_adjacent_pairs": [
+        [
+          32,
+          40
+        ],
+        [
+          40,
+          48
+        ],
+        [
+          48,
+          56
+        ]
+      ]
+    }
+  },
+  "claim_boundary": "CPU-local CFRAC-style relation-yield benchmark on deterministic 32-56 bit balanced semiprimes; not a practical RSA break, asymptotic claim, GNFS result, or hidden-factor parameter selection.",
+  "generated_at_utc": "2026-05-21T22:42:34Z",
+  "parameters": {
+    "bits": [
+      32,
+      40,
+      48,
+      56
+    ],
+    "convergent_cap": 100000,
+    "dependency_method": "Incremental GF(2) elimination stores an exact accumulator per basis combination: x mod N, b-product mod N, signed residual exponents, dependency size, and first/last convergent index.",
+    "factor_base": [
+      2,
+      3,
+      5,
+      7,
+      11,
+      13,
+      17,
+      19,
+      23,
+      29,
+      31,
+      37,
+      41,
+      43,
+      47,
+      53,
+      59,
+      61,
+      67,
+      71,
+      73,
+      79,
+      83,
+      89,
+      97
+    ],
+    "factor_base_bound": 97,
+    "private_factor_policy": "Private p,q are used only for deterministic semiprime generation and post-hoc verification of recovered gcd factors; convergents, factor base, caps, dependencies, and stopping decisions use public N only.",
+    "samples_per_bits": 2,
+    "seed": 20260521
+  },
+  "rows": [
+    {
+      "N": 2386591561,
+      "bit_size": 32,
+      "cap_skip_reason": null,
+      "convergent_cap": 100000,
+      "convergents_tested": 100000,
+      "dependency_count": 22825,
+      "dependency_verification_failures": {},
+      "factor_recovery_sample": [
+        {
+          "cofactor": 50129,
+          "dependency_size": 8,
+          "factor": 47609,
+          "first_convergent_index": 7,
+          "gcd_side": "plus",
+          "last_convergent_index": 39673,
+          "x_mod_N": 2162071595,
+          "y_mod_N": 2097791289
+        },
+        {
+          "cofactor": 50129,
+          "dependency_size": 10,
+          "factor": 47609,
+          "first_convergent_index": 7,
+          "gcd_side": "plus",
+          "last_convergent_index": 53947,
+          "x_mod_N": 1864461850,
+          "y_mod_N": 114263408
+        },
+        {
+          "cofactor": 50129,
+          "dependency_size": 8,
+          "factor": 47609,
+          "first_convergent_index": 7,
+          "gcd_side": "plus",
+          "last_convergent_index": 83117,
+          "x_mod_N": 384597134,
+          "y_mod_N": 972402193
+        }
+      ],
+      "gcd_verified_nontrivial_factor_recoveries": 3,
+      "public_factor_base_bound": 97,
+      "public_factor_base_size": 25,
+      "relations_found": 22836,
+      "relations_per_100k_convergents": 22836.0,
+      "runtime_seconds": 0.783033243031241,
+      "sample_id": "32-0",
+      "smoothness_rate": 0.22836
+    },
+    {
+      "N": 2954349899,
+      "bit_size": 32,
+      "cap_skip_reason": null,
+      "convergent_cap": 100000,
+      "convergents_tested": 100000,
+      "dependency_count": 9804,
+      "dependency_verification_failures": {},
+      "factor_recovery_sample": [
+        {
+          "cofactor": 62477,
+          "dependency_size": 14,
+          "factor": 47287,
+          "first_convergent_index": 4,
+          "gcd_side": "minus",
+          "last_convergent_index": 2466,
+          "x_mod_N": 753930672,
+          "y_mod_N": 1263258949
+        }
+      ],
+      "gcd_verified_nontrivial_factor_recoveries": 1,
+      "public_factor_base_bound": 97,
+      "public_factor_base_size": 25,
+      "relations_found": 9815,
+      "relations_per_100k_convergents": 9815.0,
+      "runtime_seconds": 0.48148869595024735,
+      "sample_id": "32-1",
+      "smoothness_rate": 0.09815
+    },
+    {
+      "N": 777661721203,
+      "bit_size": 40,
+      "cap_skip_reason": null,
+      "convergent_cap": 100000,
+      "convergents_tested": 100000,
+      "dependency_count": 2302,
+      "dependency_verification_failures": {},
+      "factor_recovery_sample": [],
+      "gcd_verified_nontrivial_factor_recoveries": 0,
+      "public_factor_base_bound": 97,
+      "public_factor_base_size": 25,
+      "relations_found": 2311,
+      "relations_per_100k_convergents": 2311.0,
+      "runtime_seconds": 0.303925996995531,
+      "sample_id": "40-0",
+      "smoothness_rate": 0.02311
+    },
+    {
+      "N": 782681517701,
+      "bit_size": 40,
+      "cap_skip_reason": null,
+      "convergent_cap": 100000,
+      "convergents_tested": 100000,
+      "dependency_count": 3189,
+      "dependency_verification_failures": {},
+      "factor_recovery_sample": [],
+      "gcd_verified_nontrivial_factor_recoveries": 0,
+      "public_factor_base_bound": 97,
+      "public_factor_base_size": 25,
+      "relations_found": 3201,
+      "relations_per_100k_convergents": 3201.0,
+      "runtime_seconds": 0.3308645829092711,
+      "sample_id": "40-1",
+      "smoothness_rate": 0.03201
+    },
+    {
+      "N": 201823560963383,
+      "bit_size": 48,
+      "cap_skip_reason": null,
+      "convergent_cap": 100000,
+      "convergents_tested": 100000,
+      "dependency_count": 647,
+      "dependency_verification_failures": {},
+      "factor_recovery_sample": [],
+      "gcd_verified_nontrivial_factor_recoveries": 0,
+      "public_factor_base_bound": 97,
+      "public_factor_base_size": 25,
+      "relations_found": 660,
+      "relations_per_100k_convergents": 660.0,
+      "runtime_seconds": 0.2624815129674971,
+      "sample_id": "48-0",
+      "smoothness_rate": 0.0066
+    },
+    {
+      "N": 223179227116877,
+      "bit_size": 48,
+      "cap_skip_reason": null,
+      "convergent_cap": 100000,
+      "convergents_tested": 100000,
+      "dependency_count": 443,
+      "dependency_verification_failures": {},
+      "factor_recovery_sample": [],
+      "gcd_verified_nontrivial_factor_recoveries": 0,
+      "public_factor_base_bound": 97,
+      "public_factor_base_size": 25,
+      "relations_found": 453,
+      "relations_per_100k_convergents": 453.0,
+      "runtime_seconds": 0.2537620390066877,
+      "sample_id": "48-1",
+      "smoothness_rate": 0.00453
+    },
+    {
+      "N": 36969417508919171,
+      "bit_size": 56,
+      "cap_skip_reason": null,
+      "convergent_cap": 100000,
+      "convergents_tested": 100000,
+      "dependency_count": 77,
+      "dependency_verification_failures": {},
+      "factor_recovery_sample": [],
+      "gcd_verified_nontrivial_factor_recoveries": 0,
+      "public_factor_base_bound": 97,
+      "public_factor_base_size": 25,
+      "relations_found": 86,
+      "relations_per_100k_convergents": 86.0,
+      "runtime_seconds": 0.24500660400371999,
+      "sample_id": "56-0",
+      "smoothness_rate": 0.00086
+    },
+    {
+      "N": 42034592908711019,
+      "bit_size": 56,
+      "cap_skip_reason": null,
+      "convergent_cap": 100000,
+      "convergents_tested": 100000,
+      "dependency_count": 369,
+      "dependency_verification_failures": {},
+      "factor_recovery_sample": [],
+      "gcd_verified_nontrivial_factor_recoveries": 0,
+      "public_factor_base_bound": 97,
+      "public_factor_base_size": 25,
+      "relations_found": 383,
+      "relations_per_100k_convergents": 383.0,
+      "runtime_seconds": 0.25753069401253015,
+      "sample_id": "56-1",
+      "smoothness_rate": 0.00383
+    }
+  ],
+  "work_order_id": "P014-W02-optimized-cfrac-benchmark"
+}

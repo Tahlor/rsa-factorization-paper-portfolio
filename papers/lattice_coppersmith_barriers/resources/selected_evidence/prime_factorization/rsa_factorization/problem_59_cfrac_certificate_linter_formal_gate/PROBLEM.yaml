@@ -1,0 +1,51 @@
+problem:
+  id: problem_59
+  title: "CFRAC Certificate Linter Formal Gate"
+  slug: cfrac_certificate_linter_formal_gate
+  created_at: 2026-05-22T07:52:55Z
+  source_candidate: "candidate_cfrac_certificate_linter_formal_gate_20260522T063837Z"
+  contribution_route: "unpublished_formalization"
+  source_type: "self_originated"
+  summary: |-
+    Package the finite accept/reject rules that keep malformed continued-fraction square-congruence certificates from being overclaimed as RSA factorizations.
+  domain: "formal_methods"
+  field: "formal_methods"
+  progress_mode: "lean_proof"
+  success_metric: |-
+    Lean proof skeleton states the accepted certificate predicate and CPU replay produces a reproducible result table that accepts all corrected P014 sample rows, rejects every known invalid row, and reports zero reason-code mismatches.
+  baseline: |-
+    P014 corrected certificate replay plus P011 certificate-format validation.
+  selection_score: "10"
+  selection_rationale: |-
+    A single false-positive certificate class can pollute many future RSA relation claims, and this candidate converts it into a checkable barrier.
+  first_artifact: |-
+    Create a Lean-ready certificate-linter fixture table containing P014 invalid compact examples, corrected examples, and deliberately malformed dependency rows with reason codes.
+  claim_boundary: |-
+    Claims are limited to finite certificate validation rules for supplied square-congruence dependencies. No relation-generation, asymptotic speed-up, or factoring-speed claim is made.
+  stop_condition: |-
+    Stop if P014/P011 already provide an equivalent reusable linter after import, or if the validation rules cannot be stated without generator-independent finite certificate assumptions.
+  paper_potential: |-
+    Short reproducibility appendix on finite square-congruence certificate hygiene for toy RSA semiprime relation experiments.
+  next_thread_to_tug: |-
+    Extract one invalid P014 compact row and one corrected W04 row into a minimal accept/reject fixture before adding broader examples.
+  right_problem_rationale: |-
+    Fits the four-slot frontier as precise certificate infrastructure around RSA semiprime square-congruence factoring mechanisms.
+  deprecation_check: |-
+    Deprecate if the result is merely paper packaging or if it cannot directly support a barrier/formalization route for finite factor certificates.
+  source_motivation: |-
+    P014-W03 rejected malformed compact CFRAC certificates and P014-W04 corrected the no-denominator y construction. Future square-congruence relation work needs a reusable finite linter before any factor claim is accepted.
+  data_and_compute_plan: |-
+    CPU-local fixture replay plus a small Lean predicate skeleton. No external services, accelerators, paid APIs, private credentials, remote accelerators, GNFS tuning, or relation-generator sweeps.
+  source_paths_or_urls:
+    - problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W03-cfrac-certificate-check/RESULT.md
+    - problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W04-cfrac-y-construction-correction/RESULT.md
+    - problem_14_continued_fraction_square_relation_barrier/workstreams/P014-W04-cfrac-y-construction-correction/cfrac_y_correction_result.json
+    - problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/CERTIFICATE_FORMAT.md
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: "2026-05-22T08:12:11Z"
+  closed_by: "problem_59_manager"
+  close_reason: "success metric met; finite CFRAC certificate linter formal gate complete"
+  decision_basis: "Closed by manager review 2026-05-22T08:12:11Z: P059-W01 produced a deterministic CPU-local supplied-certificate linter over 16 named P014/P011 fixture rows with six accepts, ten rejects, and zero expected-vs-observed outcome/reason-code mismatches. P059-W02 locally checked a standalone Lean predicate skeleton for the accepted supplied-certificate boundary, covering square-congruence residue equality, P011-style branch gcd recomputation, declared-d equality, and strict 1 < d < N nontriviality. The W02 coverage emitter maps all 16 W01 rows, with all six accepted Lean-ready rows covered by checked theorem-shaped examples and schema-only malformed rows explicitly kept at the JSON boundary. No narrow successor remains without widening into relation generation, CFRAC performance, arbitrary-row generality, or paper-only polishing."

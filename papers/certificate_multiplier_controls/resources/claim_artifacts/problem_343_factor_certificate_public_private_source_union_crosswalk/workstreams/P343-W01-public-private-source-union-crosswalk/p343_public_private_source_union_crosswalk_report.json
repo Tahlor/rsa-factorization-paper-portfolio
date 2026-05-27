@@ -1,0 +1,165 @@
+{
+  "claim_boundary": "Finite CPU-local crosswalk over named local P328/P314/P262/P232/P216 factor-certificate mutation artifacts only; no factor discovery, new certificate generation, hidden source discovery, relation generation, public-N factor recovery, asymptotic speed-up, Coppersmith/lattice/GNFS progress, GPU or remote compute relevance, paid API use, private credentials, bounties, leaderboards, or practical RSA breakage is claimed.",
+  "fail_closed_counts": {
+    "by_reason": {
+      "invalid_certificate_mutation": 27,
+      "payload_deleted": 3,
+      "private_control_only": 6,
+      "unsupported_certificate_claim": 3
+    },
+    "extra_p314_ids": [],
+    "missing_p314_ids": []
+  },
+  "failures": [],
+  "generated_at": "deterministic_no_runtime_timestamp",
+  "guard_checks": {
+    "p314_report_agreement_counts": {
+      "duplicate_row_ids": 0,
+      "extra_row_ids": 0,
+      "invented_joins_or_source_paths": 0,
+      "missing_row_ids": 0,
+      "p272_p290_guard_disagreements": 0,
+      "theorem_name_gaps": 0,
+      "unmapped_p272_constructors": 0,
+      "unsupported_or_control_public_factor_evidence_promotions": 0
+    },
+    "p314_unsupported_or_control_public_factor_evidence_promotions": 0,
+    "p328_report_guard_totals": {
+      "p216": {
+        "invented_factor_evidence": 0,
+        "private_seeded_only_public_discovery": 0,
+        "public_claims_without_endpoint_payload": 0,
+        "schema_invalid_acceptances": 0,
+        "silent_drops": 0,
+        "unknown_taxonomy_labels": 0,
+        "unsupported_public_claims_accepted": 0
+      },
+      "p232": {
+        "invented_factor_evidence": 0,
+        "private_seeded_only_public_discovery": 0,
+        "public_claims_without_endpoint_payload": 0,
+        "schema_invalid_acceptances": 0,
+        "silent_drops": 0,
+        "unknown_taxonomy_labels": 0,
+        "unsupported_public_claims_accepted": 0
+      },
+      "p232_computed": {
+        "endpoint_missing_public_promotions": 0,
+        "invented_factor_evidence": 0,
+        "private_seeded_only_promotions": 0,
+        "schema_invalid_promotions": 0,
+        "silent_drops": 0,
+        "unknown_taxonomy_labels": 0,
+        "unsupported_public_claim_promotions": 0
+      }
+    },
+    "p328_report_row_counts": {
+      "mismatch_items": 0,
+      "p216_rows": 42,
+      "p232_rows": 42,
+      "p262_rows": 42,
+      "p314_rows_checked_for_supersession": 42,
+      "row_drift_items": 0,
+      "theorem_index_rows": 42,
+      "theorem_name_gap_rows": 0,
+      "unsupported_or_control_public_promotions": 0
+    },
+    "p328_unsupported_private_malformed_missing_payload_public_promotions": 0
+  },
+  "input_paths": {
+    "p314_report": "problem_314_factor_certificate_source_union_theorem_surface_matrix/workstreams/P314-W01-theorem-surface-matrix/p314_theorem_surface_report.json",
+    "p314_table": "problem_314_factor_certificate_source_union_theorem_surface_matrix/workstreams/P314-W01-theorem-surface-matrix/p314_theorem_surface_matrix.csv",
+    "p328_report": "problem_328_factor_certificate_public_private_control_theorem_index/workstreams/P328-W01-public-private-control-theorem-index/p328_public_private_control_theorem_index_report.json",
+    "p328_table": "problem_328_factor_certificate_public_private_control_theorem_index/workstreams/P328-W01-public-private-control-theorem-index/p328_public_private_control_theorem_index.csv"
+  },
+  "output_paths": {
+    "crosswalk_csv": "problem_343_factor_certificate_public_private_source_union_crosswalk/workstreams/P343-W01-public-private-source-union-crosswalk/p343_public_private_source_union_crosswalk.csv",
+    "report": "problem_343_factor_certificate_public_private_source_union_crosswalk/workstreams/P343-W01-public-private-source-union-crosswalk/p343_public_private_source_union_crosswalk_report.json",
+    "result": "problem_343_factor_certificate_public_private_source_union_crosswalk/workstreams/P343-W01-public-private-source-union-crosswalk/RESULT.md",
+    "summary": "problem_343_factor_certificate_public_private_source_union_crosswalk/workstreams/P343-W01-public-private-source-union-crosswalk/p343_public_private_source_union_crosswalk_summary.md",
+    "verifier": "problem_343_factor_certificate_public_private_source_union_crosswalk/workstreams/P343-W01-public-private-source-union-crosswalk/p343_public_private_source_union_crosswalk.py"
+  },
+  "predecessor_report_statuses": {
+    "p314_report": "passed",
+    "p328_report": "passed"
+  },
+  "problem_id": "problem_343",
+  "public_payload_counts": {
+    "final_denied_or_fail_closed_count": 39,
+    "final_public_payload_count": 3,
+    "final_public_payload_ids": [
+      "mut_006",
+      "mut_017",
+      "mut_028"
+    ],
+    "p314_public_certificate_payload_count": 3,
+    "p314_public_certificate_payload_ids": [
+      "mut_006",
+      "mut_017",
+      "mut_028"
+    ],
+    "p328_retained_public_payload_count": 3,
+    "p328_retained_public_payload_ids": [
+      "mut_006",
+      "mut_017",
+      "mut_028"
+    ]
+  },
+  "row_counts": {
+    "crosswalk_rows": 42,
+    "extra_p314_ids": 0,
+    "invented_or_missing_source_paths": 0,
+    "missing_p314_ids": 0,
+    "p314_duplicate_ids": 0,
+    "p314_rows": 42,
+    "p328_duplicate_ids": 0,
+    "p328_rows": 42,
+    "theorem_name_gap_rows": 0
+  },
+  "schema": "p343_public_private_source_union_crosswalk_report_v1",
+  "self_test": {
+    "checks": {
+      "deterministic_output": true,
+      "expected_p314_allowed_denied_counts": true,
+      "expected_p328_guard_totals": true,
+      "expected_row_counts": true,
+      "fail_closed_handling_for_absent_keys": true,
+      "json_csv_parseability": true,
+      "manifest_consistency": "not_run_without_update_manifest",
+      "public_payload_agreement": true
+    },
+    "status": "passed"
+  },
+  "status": "passed",
+  "status_counts": {
+    "join_status": {
+      "joined": 42
+    },
+    "p314_accepted_denied_status": {
+      "allowed": 3,
+      "denied": 39
+    },
+    "p314_guard_verdict": {
+      "allowed": 3,
+      "denied": 39
+    },
+    "p328_p216_verdict": {
+      "public_discovery": 3,
+      "rejected_endpoint_payload_missing": 3,
+      "rejected_private_seeded_only": 6,
+      "rejected_schema_invalid": 27,
+      "rejected_unsupported_public_claim": 3
+    },
+    "p328_p232_verdict": {
+      "public_discovery": 3,
+      "rejected_endpoint_payload_missing": 3,
+      "rejected_private_seeded_only": 6,
+      "rejected_schema_invalid": 27,
+      "rejected_unsupported_public_claim": 3
+    },
+    "p328_p262_status": {
+      "passed": 42
+    }
+  },
+  "work_order_id": "P343-W01-public-private-source-union-crosswalk"
+}

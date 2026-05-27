@@ -1,0 +1,99 @@
+problem:
+  id: problem_287
+  title: "Prime-Lattice Replay Field Minimality Crosscheck"
+  slug: prime_lattice_replay_field_minimality_crosscheck
+  created_at: 2026-05-23T21:19:18Z
+  source_candidate: "candidate_prime_lattice_replay_field_minimality_crosscheck_20260523T205310Z"
+  contribution_route: "barrier_result"
+  source_type: "self_originated"
+  summary: |-
+    Cross-check prime-lattice endpoint mutation fields against the closed minimality classifier.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "empirical_demo"
+  success_metric: |-
+    Join all P264 reconciliation rows to P275 classifier rows with zero unmapped labels, zero count drift, and zero lattice-metadata-only rows promoted to endpoint factor evidence.
+  baseline: |-
+    P228 endpoint mutation permission suite, P250 prime-lattice mutation Lean guard, P264 independent verifier, and closed P275 minimality classifier.
+  selection_score: "8"
+  selection_rationale: |-
+    This candidate keeps lattice/CVP claims inside a verifier boundary and gives managers a precise table for future lattice-flavored proposals.
+  first_artifact: |-
+    Emit a cross-check table mapping each P228/P264 replay field into P250 guard constructors and P275 minimality classes, with lattice_metadata_only rows denied.
+  claim_boundary: |-
+    Finite prime-lattice replay-field, endpoint-mutation, Lean-guard, independent-verifier, and minimality-classifier rows only; no lattice reduction, CVP/SVP solving, relation generation, factor search, GNFS tuning, GPU or remote compute, paid API, private credential, bounty, leaderboard, or practical RSA break.
+  stop_condition: |-
+    Stop if P275 already includes the P228/P264 cross-check, if row labels cannot be joined exactly, or if progress requires running a lattice solver.
+  paper_potential: |-
+    Appendix potential: prime-lattice replay-field minimality. A non-specialist abstract can say lattice-shaped metadata remains metadata unless a retained endpoint payload exists, and the closed classifier is checked against independent replay rows.
+  next_thread_to_tug: |-
+    Use the P264 reconciliation table as the spine and attach P228 field names, P250 constructors, and P275 class labels.
+  right_problem_rationale: |-
+    Fits lattice/CVP factoring-claim verifier boundaries with a CPU-local first artifact.
+  deprecation_check: |-
+    Deprecate before promotion if P275 already records this exact independent replay-field cross-check.
+  source_motivation: |-
+    P228, P250, P264, and P275 trace prime-lattice mutation fields through a guard and minimality classifier. A cross-check can isolate exactly which replay fields are non-evidence without doing any lattice or CVP search.
+  data_and_compute_plan: |-
+    CPU-local table join and report generation only; no lattice reduction, GPUs, remote accelerators, paid APIs, private credentials, bounties, leaderboards, or GNFS tuning.
+  source_paths_or_urls:
+    - problem_228_prime_lattice_endpoint_mutation_permission_suite/workstreams/P228-W01-endpoint-mutation-permission-suite/endpoint_mutation_permission_suite_report.json
+    - problem_228_prime_lattice_endpoint_mutation_permission_suite/workstreams/P228-W01-endpoint-mutation-permission-suite/endpoint_mutation_permission_suite_summary.md
+    - problem_250_prime_lattice_mutation_lean_guard/workstreams/P250-W01-prime-lattice-mutation-lean-guard/p250_prime_lattice_mutation_guard.lean
+    - problem_250_prime_lattice_mutation_lean_guard/workstreams/P250-W01-prime-lattice-mutation-lean-guard/prime_lattice_mutation_guard_report.json
+    - problem_264_prime_lattice_mutation_independent_verifier/workstreams/P264-W01-prime-lattice-mutation-independent-verifier/p264_independent_verifier_report.json
+    - problem_264_prime_lattice_mutation_independent_verifier/workstreams/P264-W01-prime-lattice-mutation-independent-verifier/p264_reconciliation_table.csv
+    - problem_275_prime_lattice_endpoint_mutation_minimality_classifier/workstreams/P275-W01-prime-lattice-endpoint-mutation-minimality-classifier/p275_minimality_classifier_report.json
+    - problem_275_prime_lattice_endpoint_mutation_minimality_classifier/workstreams/P275-W01-prime-lattice-endpoint-mutation-minimality-classifier/p275_minimality_classifier_table.csv
+  publication_triage:
+    schema_version: publication_triage_v1
+    source: manager_closure_20260523T213012Z
+    abstract: |-
+      P287 packages a finite crosscheck for prime-lattice replay fields: all
+      156 P264 reconciliation rows join exactly once to P275 minimality rows,
+      every P228/P264 mutation label maps to the P250 Lean guard
+      constructor/theorem surface, and the six forbidden or metadata-only
+      labels have zero endpoint-permission and zero factor-certificate
+      promotions. The result is appendix-scale barrier evidence: lattice-shaped
+      metadata remains metadata unless retained endpoint payload and replay
+      evidence already exist in finite predecessor positive controls.
+    what_happened: "W01 built a deterministic CPU-local crosschecker, JSON report, label CSV, row CSV, manifest entry, and RESULT.md over the named P228/P250/P264/P275 artifacts."
+    why_it_matters: |-
+      Lattice/CVP-flavored factorization proposals often smuggle metadata, replay fields, or unsupported endpoint labels into evidence language. A compact crosswalk can make the guard boundary inspectable: metadata-only rows stay denied, retained positive controls stay finite predecessor controls, and no row is promoted into a practical RSA-break claim.
+    stopped_because: "The declared finite crosscheck is complete: rerun self-test passes, report/table outputs parse, manifest evidence is present, and the only remaining Lean-stub idea is optional theorem-surface packaging rather than required evidence for the P287 claim."
+    stop_category: goal_achieved
+    stop_label: "finite replay-field minimality crosscheck complete"
+    recommendation: appendix_or_footnote
+    recommendation_label: "Appendix/footnote; no active solver backlog"
+    meta_review_score_100: 72
+    novelty_usefulness_score_100: 72
+    progress_score_100: 100
+    confidence_score_100: 84
+    evidence_kind: empirical_evaluation
+    evidence_label: "Deterministic finite table-join and theorem-surface crosscheck"
+    started_at: "2026-05-23T21:19:18Z"
+    stopped_at: "2026-05-23T21:30:12Z"
+    evidence_paths:
+      - problem_287_prime_lattice_replay_field_minimality_crosscheck/workstreams/P287-W01-replay-field-minimality-crosscheck/p287_replay_field_minimality_crosscheck.py
+      - problem_287_prime_lattice_replay_field_minimality_crosscheck/workstreams/P287-W01-replay-field-minimality-crosscheck/p287_replay_field_minimality_crosscheck_report.json
+      - problem_287_prime_lattice_replay_field_minimality_crosscheck/workstreams/P287-W01-replay-field-minimality-crosscheck/p287_label_crosswalk.csv
+      - problem_287_prime_lattice_replay_field_minimality_crosscheck/workstreams/P287-W01-replay-field-minimality-crosscheck/p287_row_crosswalk.csv
+      - problem_287_prime_lattice_replay_field_minimality_crosscheck/workstreams/P287-W01-replay-field-minimality-crosscheck/RESULT.md
+      - problem_287_prime_lattice_replay_field_minimality_crosscheck/artifacts/manifest.json
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: "2026-05-23T21:30:12Z"
+  closed_by: "problem_287_manager"
+  close_reason: "success metric met; appendix-scale barrier evidence recorded"
+  close_decision_basis: |-
+    P287-W01 covers exactly the declared finite crosscheck. The rerun self-test
+    passes, 156 P264 rows join exactly once to 156 P275 rows, label and
+    minimality counts match P228/P250/P264/P275, P250 constructor and theorem
+    names match the report/Lean surface, and forbidden or metadata-only labels
+    have zero endpoint-permission and zero factor-certificate promotions. No
+    new work order is opened because a P287 Lean stub would only formalize the
+    already checked label-level crosswalk surface; it is not required for the
+    route's finite empirical barrier claim.
+  current_work_order: ""

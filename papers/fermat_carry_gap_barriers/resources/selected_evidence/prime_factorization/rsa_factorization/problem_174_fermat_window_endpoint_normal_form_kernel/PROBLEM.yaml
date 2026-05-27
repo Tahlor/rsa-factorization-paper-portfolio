@@ -1,0 +1,105 @@
+problem:
+  id: problem_174
+  title: "Fermat Window Endpoint Normal-Form Kernel"
+  slug: fermat_window_endpoint_normal_form_kernel
+  created_at: 2026-05-23T02:39:16Z
+  source_candidate: "candidate_fermat_window_endpoint_normal_form_kernel_20260523T020035Z"
+  contribution_route: "unpublished_formalization"
+  source_type: "self_originated"
+  summary: |-
+    Unify Fermat first-success, window-source, and rounding-policy gates into a Lean endpoint normal form for close-prime claims.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "lean_proof"
+  success_metric: |-
+    Replay P055/P078/P090/P092/P111/P152 reports and representative P009/P013/P025 Lean fixtures with zero inherited drift; Lean must reject public_window_only and rounding_policy_only constructors from endpoint permission unless exact close-prime first-success evidence is retained.
+  baseline: |-
+    P009 Fermat gap lower bound, P013 minimal-pair certificate, P025 balanced-gap lower bound, P055 close-prime gate, P078 first-success Lean replay, P090 public-window source classifier, P092 policy normal form, P111 rounding endpoint policy, and P152 source-policy Lean bridge.
+  selection_score: "9"
+  selection_rationale: |-
+    Close-prime methods are semiprime-specific and understandable. The useful frontier task is a proof-level endpoint normal form, not another scan.
+  first_artifact: |-
+    Build a Lean normal form and CPU replay for exact_close_prime_endpoint, first_success_certificate, balanced_gap_lower_bound, public_window_only, rounding_policy_only, adaptive_source_only, and unsupported_fermat_endpoint_claim constructors.
+  claim_boundary: |-
+    Finite Fermat/close-prime window, first-success, balance, and source-policy rows only; no broad Fermat scans, hidden close-prime oracle, public close-prime detector claim, Coppersmith/lattice/GNFS handoff, GPU or remote compute, paid API, private credential, bounty, leaderboard, or practical RSA break.
+  stop_condition: |-
+    Stop if P152 already proves the endpoint normal form, if row alignment would require invented source fields, or if the work becomes a benchmark sweep.
+  paper_potential: |-
+    Section potential: a close-prime endpoint theorem. A non-specialist abstract can say Fermat succeeds exactly when the close-prime endpoint condition is met; public windows and rounding policies alone do not discover factors.
+  next_thread_to_tug: |-
+    Compose P078/P152 Lean statements with P090/P111 source-policy rows and P009/P013 exact first-success side conditions.
+  right_problem_rationale: |-
+    Fits semiprime square-gap/Fermat barrier work and can start from exact Lean proof skeletons.
+  deprecation_check: |-
+    Deprecate before promotion if P152 already includes the combined first-success/window endpoint theorem, or if only table repackaging remains.
+  source_motivation: |-
+    P152 closed a source-policy bridge, while P078/P013/P009 capture exact first-success behavior. A normal form would preserve the public-facing boundary for close-prime RSA claims.
+  data_and_compute_plan: |-
+    CPU-local JSON replay plus Std-only Lean; no broad sweeps, GPUs, paid APIs, private credentials, bounties, leaderboards, remote accelerators, or GNFS tuning.
+  source_paths_or_urls:
+    - problem_9_fermat_gap_interval_density_barrier/workstreams/P009-W01-fermat-step-gap-lower-bound/fermat_step_gap_certificate.lean
+    - problem_13_fermat_first_success_minimal_pair_certificate/workstreams/P013-W01-minimal-pair-fermat-certificate/minimal_pair_fermat_certificate.lean
+    - problem_25_balanced_gap_fermat_offset_lower_bound/workstreams/P025-W01-balanced-gap-offset-lower-bound/balanced_gap_offset_lower_bound.lean
+    - problem_55_close_prime_square_method_fermat_gate/workstreams/P055-W01-close-prime-square-method-fermat-gate/close_prime_square_gate_report.json
+    - problem_78_close_prime_square_method_first_success_lean_gate/workstreams/P078-W01-close-prime-first-success-lean-replay/close_prime_recurrence_first_success.lean
+    - problem_90_close_prime_public_window_source_gate/workstreams/P090-W01-public-window-source-classifier/public_window_source_classifier_report.json
+    - problem_92_public_fermat_window_policy_normal_form_gate/workstreams/P092-W01-policy-normal-form-gate/policy_normal_form.lean
+    - problem_111_fermat_window_rounding_endpoint_policy_gate/workstreams/P111-W01-rounding-endpoint-policy-linter/rounding_endpoint_linter_report.json
+    - problem_152_square_gap_source_policy_lean_bridge/workstreams/P152-W01-source-policy-lean-bridge/source_policy_permission_theorem.lean
+  publication_triage:
+    schema_version: publication_triage_v1
+    source: manager_closure_20260523T025058Z
+    abstract: |-
+      Problem 174 closed after W01 built the finite Fermat endpoint normal-form
+      kernel. The CPU replay consumes all 5 retained P078 rows, all 25 retained
+      P090 rows, and the checked P111 aggregate rounding-policy report row,
+      representing 405 generated endpoint-rounding variants, with zero inherited
+      drift counters. The compact table permits 15 exact close-prime
+      first-success endpoint/certificate rows and denies public-window-only,
+      rounding-policy-only, adaptive/supplied/factor-seeded, balanced-gap
+      lower-bound-only, and unsupported Fermat endpoint constructors. The
+      Std-only Lean bridge checks that endpoint permission is equivalent to
+      retained exact close-prime first-success evidence for this constructor
+      vocabulary. No public close-prime detector, broad Fermat scan, speed-up,
+      Coppersmith/lattice/GNFS progress, or practical RSA break is claimed.
+    what_happened: "P174-W01 completed a deterministic CPU replay, JSON report, compact summary table, manifest entry, and Std-only Lean bridge. Fresh manager checks re-ran the replay self-test, JSON parse checks, Lean checker, manifest parse, and forbidden proof-token scan."
+    why_it_matters: |-
+      A checked normal form would turn several close-prime/Fermat gate results into a reusable section claim: Fermat succeeds when the exact close-prime first-success endpoint evidence is retained, while public windows and rounding policies alone do not discover RSA factors.
+    stopped_because: "The declared finite endpoint normal form is complete: W01 conserves the retained P078/P090/P111 evidence, denies every non-endpoint constructor class, checks the Lean equivalence locally, and leaves no RSA-local next solver step beyond manuscript packaging or optional table expansion."
+    stop_category: goal_achieved
+    stop_label: "finite Fermat endpoint normal-form kernel complete"
+    recommendation: section_in_publication
+    recommendation_label: "Use as a section claim for close-prime Fermat endpoint boundaries"
+    meta_review_score_100: 72
+    novelty_usefulness_score_100: 90
+    progress_score_100: 100
+    confidence_score_100: 88
+    evidence_kind: mixed_evidence
+    evidence_label: "CPU-local P078/P090/P111 replay plus Std-only Lean endpoint normal-form bridge"
+    started_at: "2026-05-23T02:39:16Z"
+    stopped_at: "2026-05-23T02:50:58Z"
+    evidence_paths:
+      - problem_174_fermat_window_endpoint_normal_form_kernel/workstreams/P174-W01-fermat-endpoint-normal-form-lean-bridge/fermat_endpoint_normal_form_replay.py
+      - problem_174_fermat_window_endpoint_normal_form_kernel/workstreams/P174-W01-fermat-endpoint-normal-form-lean-bridge/fermat_endpoint_normal_form_report.json
+      - problem_174_fermat_window_endpoint_normal_form_kernel/workstreams/P174-W01-fermat-endpoint-normal-form-lean-bridge/fermat_endpoint_normal_form_summary.md
+      - problem_174_fermat_window_endpoint_normal_form_kernel/workstreams/P174-W01-fermat-endpoint-normal-form-lean-bridge/fermat_endpoint_normal_form_bridge.lean
+      - problem_174_fermat_window_endpoint_normal_form_kernel/workstreams/P174-W01-fermat-endpoint-normal-form-lean-bridge/RESULT.md
+      - problem_174_fermat_window_endpoint_normal_form_kernel/artifacts/manifest.json
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: "2026-05-23T02:50:58Z"
+  closed_by: "problem_174_manager"
+  close_reason: "success metric met; finite Fermat endpoint normal-form kernel complete"
+  close_decision_basis: |-
+    P174-W01 covers all retained P078 rows, all retained P090 rows, and the
+    checked P111 aggregate rounding-policy report row with zero inherited drift
+    counters. The replay permits only exact close-prime first-success endpoint
+    evidence and denies public-window-only, rounding-policy-only,
+    adaptive/supplied/factor-seeded, balanced-gap-lower-bound-only, and
+    unsupported endpoint constructors. The replay self-test, JSON parse checks,
+    Lean check, manifest parse, and forbidden proof-token scan passed. No new
+    solver order is opened because further useful work is manuscript packaging
+    or optional P111 per-variant table expansion, not a new RSA-factorization
+    mechanism or sharper barrier.

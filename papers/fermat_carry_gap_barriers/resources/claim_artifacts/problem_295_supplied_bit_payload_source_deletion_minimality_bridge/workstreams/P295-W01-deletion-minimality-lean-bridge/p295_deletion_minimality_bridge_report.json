@@ -1,0 +1,146 @@
+{
+  "claim_boundary": "Finite local P235/P249/P270 supplied-bit payload-source rows only; no public-N factor recovery, leaked-bit discovery, hidden-source discovery, Coppersmith/lattice/GNFS progress, asymptotic speed-up, GPU or remote compute relevance, paid API use, private credentials, bounties, leaderboards, or practical RSA breakage.",
+  "commands_run": [
+    "lean problem_295_supplied_bit_payload_source_deletion_minimality_bridge/workstreams/P295-W01-deletion-minimality-lean-bridge/p295_deletion_minimality_bridge.lean",
+    "python3 problem_295_supplied_bit_payload_source_deletion_minimality_bridge/workstreams/P295-W01-deletion-minimality-lean-bridge/p295_deletion_minimality_replay.py --self-test",
+    "python3 problem_295_supplied_bit_payload_source_deletion_minimality_bridge/workstreams/P295-W01-deletion-minimality-lean-bridge/p295_deletion_minimality_replay.py --self-test --update-manifest",
+    "python3 -m json.tool problem_295_supplied_bit_payload_source_deletion_minimality_bridge/workstreams/P295-W01-deletion-minimality-lean-bridge/p295_deletion_minimality_bridge_report.json >/dev/null",
+    "python3 -m json.tool problem_295_supplied_bit_payload_source_deletion_minimality_bridge/artifacts/manifest.json >/dev/null"
+  ],
+  "duplicate_or_supersession_check": {
+    "basis": "P249 checks a guard over P249 constructor names and P270 reconciles P235/P249 rows independently; neither predecessor emits the P295 constructor vocabulary, P295 bridge table, or P295 deletion-minimality theorem names.",
+    "checked_against": [
+      "problem_249_supplied_bit_payload_source_lean_guard/workstreams/P249-W01-supplied-bit-payload-source-lean-guard/p249_supplied_bit_payload_source_guard_report.json",
+      "problem_249_supplied_bit_payload_source_lean_guard/workstreams/P249-W01-supplied-bit-payload-source-lean-guard/p249_payload_source_endpoint_mapping.csv",
+      "problem_249_supplied_bit_payload_source_lean_guard/workstreams/P249-W01-supplied-bit-payload-source-lean-guard/p249_endpoint_guard.lean",
+      "problem_270_supplied_bit_payload_source_independent_verifier/workstreams/P270-W01-supplied-bit-payload-source-independent-verifier/p270_supplied_bit_payload_source_independent_verifier_report.json",
+      "problem_270_supplied_bit_payload_source_independent_verifier/workstreams/P270-W01-supplied-bit-payload-source-independent-verifier/p270_supplied_bit_payload_source_reconciliation_table.csv"
+    ],
+    "status": "not_duplicate"
+  },
+  "errors": [],
+  "guard_counters": {
+    "invented_endpoint_payload_fields": 0,
+    "invented_row_joins": 0,
+    "invented_source_paths": 0,
+    "missing_or_duplicate_ids": 0,
+    "negative_control_endpoint_support": 0,
+    "permission_mismatches": 0,
+    "retained_positive_controls": 1,
+    "row_drift": 0,
+    "theorem_name_drift": 0,
+    "unmapped_labels": 0
+  },
+  "input_paths": {
+    "p235_report": "problem_235_supplied_bit_payload_source_mutation_suite/workstreams/P235-W01-supplied-bit-payload-source-mutation-suite/supplied_bit_payload_source_mutation_report.json",
+    "p235_table": "problem_235_supplied_bit_payload_source_mutation_suite/workstreams/P235-W01-supplied-bit-payload-source-mutation-suite/supplied_bit_payload_source_mutation_table.csv",
+    "p249_lean": "problem_249_supplied_bit_payload_source_lean_guard/workstreams/P249-W01-supplied-bit-payload-source-lean-guard/p249_endpoint_guard.lean",
+    "p249_mapping_table": "problem_249_supplied_bit_payload_source_lean_guard/workstreams/P249-W01-supplied-bit-payload-source-lean-guard/p249_payload_source_endpoint_mapping.csv",
+    "p249_report": "problem_249_supplied_bit_payload_source_lean_guard/workstreams/P249-W01-supplied-bit-payload-source-lean-guard/p249_supplied_bit_payload_source_guard_report.json",
+    "p270_reconciliation_table": "problem_270_supplied_bit_payload_source_independent_verifier/workstreams/P270-W01-supplied-bit-payload-source-independent-verifier/p270_supplied_bit_payload_source_reconciliation_table.csv",
+    "p270_report": "problem_270_supplied_bit_payload_source_independent_verifier/workstreams/P270-W01-supplied-bit-payload-source-independent-verifier/p270_supplied_bit_payload_source_independent_verifier_report.json"
+  },
+  "input_sha256": {
+    "p235_report": "0b63de06146e765aac3fa51ebcfa6a82edbf04d2ff95566f53dca7b274f7c48d",
+    "p235_table": "ceb3e2cc58de9331b09fbf17408abe165c924a72b1ea095d1ff38d5fe933f2e6",
+    "p249_lean": "11ce6736a3c8f16df6d07d15b6e534a608cf4189c6c56f610035c6ad8821ce3b",
+    "p249_mapping_table": "a723a776ac3d9c38939860c7fd799731701aeeca8c11c5aaecbe4f62d744dd0e",
+    "p249_report": "b81c6a5054dd3cf612b97f6e84186997c9b7eea9cec5bcd936a0fa824d476548",
+    "p270_reconciliation_table": "d30dc04200858f244fa15928d43a931d46c0f986dbb21075ea2b2ab2d5fbae76",
+    "p270_report": "51cb340f3b66602fa94530dd95dc5c169e8b322f4e39d5908eb6963d702e12b4"
+  },
+  "label_counts": {
+    "endpoint_payload_deleted": 1,
+    "independent_source_denied": 5,
+    "mixed_radix_source_only": 10,
+    "public_source_only": 7,
+    "singleton_direct_divisibility_retained": 1,
+    "supplied_source_retained": 23,
+    "unsupported_supplied_bit_claim": 4
+  },
+  "lean": {
+    "blocker": "",
+    "command": "lean problem_295_supplied_bit_payload_source_deletion_minimality_bridge/workstreams/P295-W01-deletion-minimality-lean-bridge/p295_deletion_minimality_bridge.lean",
+    "import_lines": [
+      "import Std"
+    ],
+    "proof_escape_scan": {
+      "hit_count": 0,
+      "status": "pass"
+    },
+    "returncode": 0,
+    "status": "checked",
+    "theorem_names": [
+      "endpoint_bridge_support_requires_retained_evidence",
+      "endpoint_bridge_support_requires_no_closed_negative",
+      "supplied_bits_only_without_retained_evidence_denied",
+      "mixed_radix_source_only_without_retained_evidence_denied",
+      "endpoint_payload_deleted_without_retained_evidence_denied",
+      "unsupported_supplied_bit_endpoint_without_retained_evidence_denied",
+      "closed_negative_constructor_forces_denial",
+      "retained_singleton_direct_divisibility_control_supported",
+      "retained_endpoint_payload_without_closed_negative_supported",
+      "singleton_direct_divisibility_without_closed_negative_supported"
+    ]
+  },
+  "output_paths": {
+    "bridge_table": "problem_295_supplied_bit_payload_source_deletion_minimality_bridge/workstreams/P295-W01-deletion-minimality-lean-bridge/p295_deletion_minimality_bridge_table.csv",
+    "json_report": "problem_295_supplied_bit_payload_source_deletion_minimality_bridge/workstreams/P295-W01-deletion-minimality-lean-bridge/p295_deletion_minimality_bridge_report.json",
+    "lean_file": "problem_295_supplied_bit_payload_source_deletion_minimality_bridge/workstreams/P295-W01-deletion-minimality-lean-bridge/p295_deletion_minimality_bridge.lean",
+    "result_md": "problem_295_supplied_bit_payload_source_deletion_minimality_bridge/workstreams/P295-W01-deletion-minimality-lean-bridge/RESULT.md",
+    "script": "problem_295_supplied_bit_payload_source_deletion_minimality_bridge/workstreams/P295-W01-deletion-minimality-lean-bridge/p295_deletion_minimality_replay.py"
+  },
+  "output_sha256": {
+    "bridge_table": "1e76475ce52903d3a7f394d1fed71cb503490eb1e297b6b0f9fca257a255391e",
+    "lean_file": "9f532dc475e000ad5aa3fa75ce1a55514aa52350b1dbf19a6dff6a3b740fa51c",
+    "result_md": "a6b842df6219538a98079118a4670228700a131e0384678ff83a2e5a0411715f",
+    "script": "4a7a73901c8b2da0e0507773e2908c0f121a8b638ebde19bfa5eca612770893a"
+  },
+  "p295_constructor_counts": {
+    "endpoint_payload_deleted": 1,
+    "explicit_prime_bit_source": 24,
+    "mixed_radix_source_only": 10,
+    "retained_endpoint_payload": 1,
+    "supplied_bits_only": 12,
+    "unsupported_supplied_bit_endpoint": 4
+  },
+  "p295_constructor_vocabulary": [
+    "supplied_bits_only",
+    "mixed_radix_source_only",
+    "endpoint_payload_deleted",
+    "retained_endpoint_payload",
+    "explicit_prime_bit_source",
+    "unsupported_supplied_bit_endpoint"
+  ],
+  "problem_id": "problem_295",
+  "schema_version": "p295_deletion_minimality_bridge_v1",
+  "self_test": {
+    "checks": [
+      "source availability",
+      "exact predecessor counts",
+      "closed labels and bridge constructors",
+      "all 51 P270 rows represented",
+      "zero row drift",
+      "zero unmapped labels",
+      "zero negative-control endpoint support",
+      "one retained positive control",
+      "deterministic output",
+      "JSON/CSV parseability",
+      "Lean command availability and proof status",
+      "proof escape scan"
+    ],
+    "status": "passed"
+  },
+  "source_coverage": {
+    "p235_report_rows": 51,
+    "p235_table_rows": 51,
+    "p249_mapping_rows": 51,
+    "p270_reconciliation_rows": 51,
+    "represented_row_ids_exact": true
+  },
+  "verdict_counts": {
+    "deny": 50,
+    "support": 1
+  },
+  "work_order_id": "P295-W01-deletion-minimality-lean-bridge"
+}

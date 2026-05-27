@@ -1,0 +1,49 @@
+claims:
+  - id: P294-W01-C1
+    status: checked
+    evidence_kind: mixed_replay_and_provenance_barrier
+    artifact: problem_294_square_gap_fermat_policy_guard_mismatch_matrix/workstreams/P294-W01-mismatch-aware-count-matrix/p294_w01_mismatch_aware_report.json
+    statement: |-
+      The P294 W01 generator parses the named retained P230, P259, and P269
+      local artifacts directly and emits a mismatch-aware matrix with exactly
+      126 joined P230/P259 mutation rows, zero unmapped P230 mutation ids, zero
+      joined label/verdict/permission mismatches, and all 40 P269 count-matrix
+      rows reconciled against P269 JSON aggregate counts. The generated matrix
+      records zero policy-only, balance-only, source-only, payload-deleted,
+      aggregate/under-specified, unsupported, or endpoint-rounding-only rows as
+      endpoint factor evidence; its 28 endpoint-evidence rows are limited to
+      retained exact-square, direct-divisibility, or endpoint-payload classes.
+      The P269 P259-report manifest digest mismatch is preserved as a
+      fail-closed provenance blocker with expected SHA256
+      e7e3b283d5a43c57d41c2ca486b08ebc3e804f6867684d2469d4cd4bc210c678 and
+      actual SHA256
+      e00b2417129388767bc0221df9cf81db7f70d4b4a84a09991f6d47af8d09184b.
+    evidence:
+      - problem_294_square_gap_fermat_policy_guard_mismatch_matrix/workstreams/P294-W01-mismatch-aware-count-matrix/p294_w01_mismatch_matrix.py
+      - problem_294_square_gap_fermat_policy_guard_mismatch_matrix/workstreams/P294-W01-mismatch-aware-count-matrix/p294_w01_mismatch_aware_report.json
+      - problem_294_square_gap_fermat_policy_guard_mismatch_matrix/workstreams/P294-W01-mismatch-aware-count-matrix/p294_w01_p230_p259_matrix.csv
+      - problem_294_square_gap_fermat_policy_guard_mismatch_matrix/workstreams/P294-W01-mismatch-aware-count-matrix/RESULT.md
+      - problem_294_square_gap_fermat_policy_guard_mismatch_matrix/artifacts/manifest.json
+    verification:
+      self_test: python3 problem_294_square_gap_fermat_policy_guard_mismatch_matrix/workstreams/P294-W01-mismatch-aware-count-matrix/p294_w01_mismatch_matrix.py --self-test
+      manifest_update_self_test: python3 problem_294_square_gap_fermat_policy_guard_mismatch_matrix/workstreams/P294-W01-mismatch-aware-count-matrix/p294_w01_mismatch_matrix.py --self-test --update-manifest
+      report_json_parse: python3 -m json.tool problem_294_square_gap_fermat_policy_guard_mismatch_matrix/workstreams/P294-W01-mismatch-aware-count-matrix/p294_w01_mismatch_aware_report.json >/dev/null
+      manifest_json_parse: python3 -m json.tool problem_294_square_gap_fermat_policy_guard_mismatch_matrix/artifacts/manifest.json >/dev/null
+    exact_facts:
+      p230_mutation_rows: 126
+      p259_total_rows: 11891
+      p259_p230_rows: 126
+      p269_count_matrix_rows: 40
+      endpoint_factor_evidence_rows: 28
+      nonendpoint_denied_rows: 87
+      fail_closed_rows: 11
+      forbidden_endpoint_evidence_promotions: 0
+      p259_report_digest_gate_status: mismatch
+    boundary: |-
+      Finite CPU-local replay over named retained square-gap/Fermat policy,
+      endpoint-permission, and independent count-matrix artifacts only. The
+      result does not assert factor recovery, new square-gap discovery,
+      public-N factoring, asymptotic speed-up, Coppersmith/lattice/GNFS
+      progress, GPU or remote-compute relevance, paid API use, private
+      credentials, bounties, leaderboard results, routine tuning, or practical
+      RSA breakage.

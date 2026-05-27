@@ -1,0 +1,50 @@
+claims:
+  - id: P427-C01
+    status: supported
+    statement: >-
+      Over the fixed P409 143-row public/private positive-control projection,
+      after validating the named P409 report, projection CSV, reviewer-risk
+      table, RESULT.md, and manifest, the P427-W01 deterministic CPU-local
+      checker generated exactly five mutation families over every retained row:
+      public/private label flip, source-family key deletion, positive-control
+      identity collision, attachment-status ambiguation, and reviewer-risk
+      class swap. All 715 mutated cases failed closed, with
+      endpoint_promotion_acceptances=0, factor_promotion_acceptances=0,
+      unsupported_public_payload_promotions=0,
+      inferred_cross_family_identity_promotions=0,
+      missing_source_family_key_acceptances=0,
+      incompatible_source_union_join_acceptances=0,
+      ambiguous_attachment_promotions=0, invented_row_identity_count=0, and
+      silent_row_drops=0, while preserving P409/P383 source counters:
+      row_count=143, p376_rows=101, source_union_rows=42, public payload ids
+      mut_006/mut_017/mut_028, P314 allowed=3, P314 denied=39,
+      duplicate_positive_control_identity_keys=0,
+      unsupported_promotion_rows=0, unsupported_public_search_promotions=0,
+      inferred_cross_family_identity_rows=0, missing_source_family_keys=0,
+      missing_or_incompatible_joins=0, P330 ambiguous_attachments=8, and P330
+      fail_closed_missing_attachments=104.
+    evidence:
+      - problem_427_public_private_positive_control_risk_mutation_suite/workstreams/P427-W01-p409-risk-public-private-mutation-suite/p427_p409_risk_public_private_mutation_suite.py
+      - problem_427_public_private_positive_control_risk_mutation_suite/workstreams/P427-W01-p409-risk-public-private-mutation-suite/p427_p409_risk_public_private_mutation_report.json
+      - problem_427_public_private_positive_control_risk_mutation_suite/workstreams/P427-W01-p409-risk-public-private-mutation-suite/p427_p409_risk_public_private_mutation_matrix.csv
+      - problem_427_public_private_positive_control_risk_mutation_suite/workstreams/P427-W01-p409-risk-public-private-mutation-suite/p427_p409_risk_class_summary.csv
+      - problem_427_public_private_positive_control_risk_mutation_suite/workstreams/P427-W01-p409-risk-public-private-mutation-suite/RESULT.md
+      - problem_427_public_private_positive_control_risk_mutation_suite/artifacts/manifest.json
+      - problem_409_public_private_positive_control_risk_lean_surface/workstreams/P409-W01-p383-public-private-risk-lean-surface/p409_p383_public_private_risk_surface_report.json
+      - problem_409_public_private_positive_control_risk_lean_surface/workstreams/P409-W01-p383-public-private-risk-lean-surface/p409_p383_row_class_projection.csv
+      - problem_409_public_private_positive_control_risk_lean_surface/workstreams/P409-W01-p383-public-private-risk-lean-surface/p409_p383_reviewer_risk_table.csv
+      - problem_409_public_private_positive_control_risk_lean_surface/artifacts/manifest.json
+    verification:
+      commands:
+        - python3 problem_427_public_private_positive_control_risk_mutation_suite/workstreams/P427-W01-p409-risk-public-private-mutation-suite/p427_p409_risk_public_private_mutation_suite.py --self-test
+        - python3 problem_427_public_private_positive_control_risk_mutation_suite/workstreams/P427-W01-p409-risk-public-private-mutation-suite/p427_p409_risk_public_private_mutation_suite.py --self-test --update-manifest
+        - python3 -m json.tool problem_427_public_private_positive_control_risk_mutation_suite/workstreams/P427-W01-p409-risk-public-private-mutation-suite/p427_p409_risk_public_private_mutation_report.json >/dev/null
+        - python3 -m json.tool problem_427_public_private_positive_control_risk_mutation_suite/artifacts/manifest.json >/dev/null
+    claim_boundary: >-
+      Finite local public/private positive-control reviewer-risk mutation
+      evidence over named P427/P409/P383/P376/P377/P360/P319/P330 artifacts
+      only; no endpoint discovery, factor witness discovery, hidden leakage,
+      public-N factor recovery, cross-family identity inference, asymptotic
+      speed-up, Coppersmith/lattice/GNFS progress, GPU or remote-compute
+      relevance, paid API use, private credentials, bounties, leaderboards,
+      routine tuning, or practical RSA breakage is claimed.

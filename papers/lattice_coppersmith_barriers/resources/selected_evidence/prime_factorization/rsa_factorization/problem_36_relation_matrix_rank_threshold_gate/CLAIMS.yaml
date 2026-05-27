@@ -1,0 +1,68 @@
+claims:
+  - id: P036-C01-rank-threshold-replay
+    status: supported
+    statement: >-
+      The P036-W01 CPU replay reconstructs GF(2) parity rows for three named
+      source-budget rows and records their finite rank-threshold outcomes:
+      P014 `32-0` crosses its first dependency at relation index 8 after
+      convergent index 31 with final rank 11 over parity dimension 26; P018
+      `32:0:uniform_residue_blake2b` crosses its first dependency at relation
+      index 32 after public candidate index 2269 with final rank 54 over
+      dimension 56; and P018 `56:0:fermat_midpoint_offsets` scans 11 relations
+      with final rank 11 and no dependency threshold.
+    evidence:
+      - problem_36_relation_matrix_rank_threshold_gate/workstreams/P036-W01-relation-rank-threshold-replay/relation_rank_threshold_replay.py
+      - problem_36_relation_matrix_rank_threshold_gate/workstreams/P036-W01-relation-rank-threshold-replay/relation_rank_threshold_report.json
+      - problem_36_relation_matrix_rank_threshold_gate/workstreams/P036-W01-relation-rank-threshold-replay/RESULT.md
+    verification:
+      - python3 problem_36_relation_matrix_rank_threshold_gate/workstreams/P036-W01-relation-rank-threshold-replay/relation_rank_threshold_replay.py --self-test
+      - python3 problem_36_relation_matrix_rank_threshold_gate/workstreams/P036-W01-relation-rank-threshold-replay/relation_rank_threshold_replay.py
+      - python3 -m json.tool problem_36_relation_matrix_rank_threshold_gate/workstreams/P036-W01-relation-rank-threshold-replay/relation_rank_threshold_report.json >/dev/null
+    scope: >-
+      Finite CPU-local replay of named source rows only. The P014 row uses
+      factor-base bound 97 and the W04 corrected no-denominator y construction;
+      the P018 rows use factor-base bound 257 and candidate budget 20000.
+    boundary: >-
+      This is not a practical RSA break, a new relation generator, an
+      asymptotic smoothness or speed-up claim, a GNFS/lattice result, or an
+      arbitrary finite-list Lean theorem.
+
+  - id: P036-C02-p014-first-dependency-certificate
+    status: supported
+    statement: >-
+      For P014 `32-0`, the first replayed dependency produces a checked
+      square-congruence gcd certificate with N = 2386591561, factor 47609, and
+      cofactor 50129.
+    evidence:
+      - problem_36_relation_matrix_rank_threshold_gate/workstreams/P036-W01-relation-rank-threshold-replay/relation_rank_threshold_report.json
+      - problem_36_relation_matrix_rank_threshold_gate/workstreams/P036-W01-relation-rank-threshold-replay/RESULT.md
+    checked_certificate:
+      row: "32-0"
+      N: 2386591561
+      square_congruence_valid: true
+      gcd_side: minus
+      factor: 47609
+      cofactor: 50129
+      factor_times_cofactor_valid: true
+    boundary: >-
+      This certificate claim applies only to the named finite P014 toy row and
+      dependency. It does not imply practical RSA breakage or new relation
+      generation.
+
+  - id: P036-C03-p018-certificate-separation
+    status: supported
+    statement: >-
+      In the selected P018 public-source replays, relation-count evidence is
+      separated from certificate evidence: the 32-bit uniform row's first
+      dependency is square-congruent but gcd-trivial, and the 56-bit Fermat
+      midpoint row does not reach a dependency threshold within the source
+      candidate budget.
+    evidence:
+      - problem_36_relation_matrix_rank_threshold_gate/workstreams/P036-W01-relation-rank-threshold-replay/relation_rank_threshold_report.json
+      - problem_36_relation_matrix_rank_threshold_gate/workstreams/P036-W01-relation-rank-threshold-replay/RESULT.md
+    scope: >-
+      Applies only to P018 `32:0:uniform_residue_blake2b` and
+      `56:0:fermat_midpoint_offsets` under W01/W02 parameters.
+    boundary: >-
+      This is finite negative/limit evidence for the selected rows, not a claim
+      about all P018 rows or all public relation streams.

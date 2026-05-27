@@ -1,0 +1,115 @@
+{
+  "artifacts": [
+    {
+      "command_lines": [
+        "python3 problem_299_factor_certificate_minimality_publication_rollup/workstreams/P299-W01-publication-rollup-source-union-table/p299_publication_rollup_source_union_verifier.py --self-test --update-manifest"
+      ],
+      "duplicate_or_supersession_assessment": {
+        "against_p290": "not a duplicate; P290 supplies source-union/dictionary coverage, but it does not carry P285 minimality classes or P285 publication_rollup_bucket counts in the joined row spine. P299 adds the bounded publication rollup table over the same local predecessor artifacts.",
+        "manager_recommendation": "continue as appendix/section material unless the manager decides this bounded rollup is sufficient to close P299"
+      },
+      "id": "P299-W01-publication-rollup-source-union-table",
+      "input_paths": {
+        "p272_lean": {
+          "path": "problem_272_factor_certificate_source_union_lean_guard/workstreams/P272-W01-factor-certificate-source-union-lean-guard/P272SourceUnionGuard.lean",
+          "sha256": "cbd4dbab7654aebdec34cf4ef62e68d995387aa7564a6b0c851dea86d0f7be8a"
+        },
+        "p272_report": {
+          "path": "problem_272_factor_certificate_source_union_lean_guard/workstreams/P272-W01-factor-certificate-source-union-lean-guard/p272_source_union_guard_report.json",
+          "sha256": "a2d7f4008a3892c03d4fbc2e3f58e0103429376ea26bb648302dcd119295a4ff"
+        },
+        "p272_table": {
+          "path": "problem_272_factor_certificate_source_union_lean_guard/workstreams/P272-W01-factor-certificate-source-union-lean-guard/p272_source_union_guard_table.csv",
+          "sha256": "b6b8e7a11ead24f13f57ff1ced5138698da439f24883fdff5bc6cf205b80c732"
+        },
+        "p285_report": {
+          "path": "problem_285_factor_certificate_mutation_guard_independent_minimality_table/workstreams/P285-W01-factor-certificate-minimality-table/p285_factor_certificate_minimality_report.json",
+          "sha256": "6c61f36467b978ec8562123566a4e917671d88637425802a606f8ee1829847c6"
+        },
+        "p285_table": {
+          "path": "problem_285_factor_certificate_mutation_guard_independent_minimality_table/workstreams/P285-W01-factor-certificate-minimality-table/p285_factor_certificate_minimality_table.csv",
+          "sha256": "aab2b6c0f19b19a247911c9dbcd772105bf14502585efcddc2dae45f24766507"
+        },
+        "p290_report": {
+          "path": "problem_290_factor_certificate_dictionary_source_union_coverage_audit/workstreams/P290-W01-source-union-coverage-matrix/p290_source_union_coverage_report.json",
+          "sha256": "b1dcd7d0a736f452c456a78a52a7996a80e452e0be307149ad21a4613ac8639a"
+        },
+        "p290_table": {
+          "path": "problem_290_factor_certificate_dictionary_source_union_coverage_audit/workstreams/P290-W01-source-union-coverage-matrix/p290_source_union_coverage_matrix.csv",
+          "sha256": "6456343541eee5586775a67395e66d05b55c42266fda13008f5cf54394941959"
+        }
+      },
+      "kind": "deterministic_cpu_local_publication_rollup",
+      "output_paths": {
+        "manifest": {
+          "path": "problem_299_factor_certificate_minimality_publication_rollup/artifacts/manifest.json"
+        },
+        "report": {
+          "path": "problem_299_factor_certificate_minimality_publication_rollup/workstreams/P299-W01-publication-rollup-source-union-table/p299_publication_rollup_source_union_report.json",
+          "sha256": "b0494913f56194001a2b14d1268e16fbfcdbe57dce5c67edf36d14b4fd70aad2"
+        },
+        "result": {
+          "path": "problem_299_factor_certificate_minimality_publication_rollup/workstreams/P299-W01-publication-rollup-source-union-table/RESULT.md",
+          "sha256": "66d4e9d14b70d8ca68e6b3ec65440251d20cc425cf18d520f9168326408da725"
+        },
+        "rollup_table": {
+          "path": "problem_299_factor_certificate_minimality_publication_rollup/workstreams/P299-W01-publication-rollup-source-union-table/p299_publication_rollup_source_union_table.csv",
+          "sha256": "e234e04c6e42f163f911c9dac0cdba9362555318089b654e1846f43193ab2b6e"
+        },
+        "summary": {
+          "path": "problem_299_factor_certificate_minimality_publication_rollup/workstreams/P299-W01-publication-rollup-source-union-table/p299_publication_rollup_source_union_summary.md",
+          "sha256": "40ab568e5362a4847e1bc9d9b9bd2f9085171c906425127edbeafe0240e53ac9"
+        },
+        "verifier": {
+          "path": "problem_299_factor_certificate_minimality_publication_rollup/workstreams/P299-W01-publication-rollup-source-union-table/p299_publication_rollup_source_union_verifier.py",
+          "sha256": "1242ee467c94e2d37b20c5a9d4a73720fce68ecc87a4f25cc69452b76ecdd4dc"
+        }
+      },
+      "p272_joined_guard_verdict_counts": {
+        "allowed": 3,
+        "denied": 39
+      },
+      "p285_class_counts": {
+        "payload_deleted_control": 3,
+        "positive_control_retained_payload": 3,
+        "private_control_only": 6,
+        "schema_invalid_or_malformed_control": 27,
+        "unsupported_certificate_claim": 3
+      },
+      "p285_publication_rollup_counts": {
+        "not_public_factor_evidence": 39,
+        "public_certificate_payload": 3
+      },
+      "p290_joined_coverage_counts": {
+        "allowed": 3,
+        "denied": 39
+      },
+      "represented_row_counts": {
+        "p272_bucket_records_summarized_not_joined": 5,
+        "p272_joined_row_records": 42,
+        "p285_spine_rows": 42,
+        "p290_bucket_records_summarized_not_joined": 5,
+        "p290_joined_row_records": 42,
+        "rollup_table_rows": 42
+      },
+      "self_test_status": "passed",
+      "status": "passed",
+      "work_order_id": "P299-W01-publication-rollup-source-union-table",
+      "zero_drift_counters": {
+        "extra_p272_row_ids": 0,
+        "extra_p290_row_ids": 0,
+        "missing_p285_ids_in_p272": 0,
+        "missing_p285_ids_in_p290": 0,
+        "p272_invented_source_paths": 0,
+        "p272_p290_constructor_mismatches": 0,
+        "p272_p290_evidence_path_mismatches": 0,
+        "p272_p290_fail_closed_reason_mismatches": 0,
+        "p272_p290_verdict_mismatches": 0,
+        "p285_p272_evidence_path_mismatches": 0,
+        "p290_invented_source_paths": 0
+      }
+    }
+  ],
+  "created_at": "2026-05-23T22:00:31Z",
+  "problem": "problem_299"
+}

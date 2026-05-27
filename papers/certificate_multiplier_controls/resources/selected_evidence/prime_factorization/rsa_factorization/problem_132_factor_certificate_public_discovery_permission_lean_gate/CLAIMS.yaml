@@ -1,0 +1,48 @@
+claims:
+  - id: P132-W01-CPU-join-retained-row-coverage
+    status: checked
+    evidence_kind: cpu_replay
+    statement: >-
+      P132-W01 joined 4 P011 fixture rows, all 10 P091 payload-normal-form
+      rows, all 23 P102 provenance rows, and all 176 P115 source-family rows
+      with zero expected-outcome drift, zero joined-row mismatches, and zero
+      inherited unsupported public-discovery rows.
+    evidence:
+      - problem_132_factor_certificate_public_discovery_permission_lean_gate/workstreams/P132-W01-public-discovery-permission-lean-gate/public_discovery_permission_join.py
+      - problem_132_factor_certificate_public_discovery_permission_lean_gate/workstreams/P132-W01-public-discovery-permission-lean-gate/public_discovery_permission_report.json
+      - problem_132_factor_certificate_public_discovery_permission_lean_gate/workstreams/P132-W01-public-discovery-permission-lean-gate/public_discovery_permission_summary.csv
+    command: >-
+      python3 problem_132_factor_certificate_public_discovery_permission_lean_gate/workstreams/P132-W01-public-discovery-permission-lean-gate/public_discovery_permission_join.py --self-test --update-manifest
+    boundary: >-
+      Finite retained local rows only; no claim of public-N factor recovery,
+      hidden leakage, relation generation, asymptotic speed-up, or practical
+      RSA breakage.
+  - id: P132-W01-Lean-public-discovery-permission-gate
+    status: checked
+    evidence_kind: formal_verification
+    statement: >-
+      The Lean predicate `PublicDiscoveryPermission` requires an accepted row,
+      a public-candidate payload shape, and a provenance/source label that
+      permits public discovery. Checked fixture theorems reject
+      factor-seeded verification-only, verification-only accepted, malformed
+      or rejected, explicit side-information endpoint, and transfer-only labels
+      from public-discovery permission.
+    checked_theorems:
+      - publicDiscoveryPermission_requires_payload_and_provenance
+      - factor_seeded_verification_only_rejected
+      - verification_only_accepted_certificate_rejected
+      - malformed_or_rejected_certificate_rejected
+      - explicit_side_information_endpoint_rejected
+      - transfer_only_rejected
+      - p011_direct_product_verification_only_rejected
+      - p011_square_certificate_verification_only_rejected
+      - p102_factor_seeded_direct_payload_rejected
+      - p091_malformed_direct_product_rejected
+      - retained_square_endpoint_public_discovery_permitted
+    evidence:
+      - problem_132_factor_certificate_public_discovery_permission_lean_gate/workstreams/P132-W01-public-discovery-permission-lean-gate/PublicDiscoveryPermissionGate.lean
+    command: >-
+      lean problem_132_factor_certificate_public_discovery_permission_lean_gate/workstreams/P132-W01-public-discovery-permission-lean-gate/PublicDiscoveryPermissionGate.lean
+    boundary: >-
+      Predicate-level permission over finite retained labels only; this does
+      not prove factor discovery or validity beyond the named retained rows.

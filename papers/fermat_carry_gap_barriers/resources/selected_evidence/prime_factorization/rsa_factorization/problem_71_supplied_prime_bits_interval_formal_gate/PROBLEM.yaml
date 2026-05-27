@@ -1,0 +1,63 @@
+problem:
+  id: problem_71
+  title: "Supplied Prime-Bits Interval Formal Gate"
+  slug: supplied_prime_bits_interval_formal_gate
+  created_at: 2026-05-22T09:22:45Z
+  source_candidate: "candidate_supplied_prime_bits_interval_formal_gate_20260522T083854Z"
+  contribution_route: "unpublished_formalization"
+  source_type: "self_originated"
+  summary: |-
+    Turn supplied prime-bit audit rows into a checked interval-baseline gate before any Coppersmith interpretation is allowed.
+  domain: "formal_methods"
+  field: "formal_methods"
+  progress_mode: "lean_proof"
+  success_metric: |-
+    Lean checks at least two supplied-bit interval lemmas and CPU replay produces a reproducible benchmark table with zero direct-baseline mismatches for at least three selected audit rows.
+  baseline: |-
+    P037/P038/P042/P043 supplied-prime-bit boundary audits and P024/P020 public-rewrite source classifiers.
+  selection_score: "9"
+  selection_rationale: |-
+    The completed supplied-bit audits are duplicate-heavy but contain reusable source discipline that is not yet a compact theorem target.
+  first_artifact: |-
+    Create a Lean-ready bit-interval predicate for supplied high and low p bits, plus a JSON replay selecting one high-bit, one low-bit, and one mixed-bit row from the completed audits.
+  claim_boundary: |-
+    Claims are limited to explicitly supplied high, low, or mixed bits of one prime factor and their direct p-interval enumeration baseline. No public-N-only leakage, LLL/BKZ success, root-recovery theorem, or practical RSA break is claimed.
+  stop_condition: |-
+    Stop if the proof target collapses to a row-format check with no reusable bit-bound lemma or if any needed row field is missing from existing artifacts.
+  paper_potential: |-
+    A formal appendix boundary for supplied-prime-bit Coppersmith intake: supplied bit predicates first reduce to exact direct p-interval baselines.
+  next_thread_to_tug: |-
+    Extract one P043 low-bit row and one P038 high-bit row, prove the corresponding interval containment lemma, and compare against the recorded direct baseline count.
+  right_problem_rationale: |-
+    Fits the frontier as Coppersmith-adjacent RSA semiprime leakage formalization with a Lean-checkable first artifact.
+  deprecation_check: |-
+    Deprecate if all rows are already covered by existing prose and no checked bit-interval lemma is possible without importing hidden factor data.
+  source_motivation: |-
+    Multiple supplied-prime-bit routes closed after finite audits found no baseline-beating lattice target. A formal interval gate would preserve the exact source boundary for future Coppersmith proposals.
+  data_and_compute_plan: |-
+    Lean skeleton over bit-prefix/suffix interval predicates plus CPU replay of existing supplied-bit audit rows. No lattice reduction, remote compute, GPU work, paid APIs, private credentials, or GNFS tuning.
+  source_paths_or_urls:
+    - problem_43_supplied_prime_bits_coppersmith_boundary/STATUS.md
+    - problem_43_supplied_prime_bits_coppersmith_boundary/workstreams/P043-W01-supplied-prime-bit-boundary-audit/supplied_prime_bit_boundary_audit_report.json
+    - problem_38_supplied_prime_bits_coppersmith_boundary/STATUS.md
+    - problem_24_coppersmith_template_source_audit/workstreams/P024-W01-template-source-audit-table/template_source_audit_report.json
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: "2026-05-22T10:02:47Z"
+  closed_by: "problem_71_manager"
+  close_reason: "success metric met; supplied-prime-bit interval appendix gate complete"
+  decision_basis: >-
+    Closed by manager review 2026-05-22T10:02:47Z: P071-W01 produced a
+    checked compact Lean supplied-bit interval/residue gate and a CPU-local
+    replay of three selected supplied-prime-bit audit rows with zero
+    direct-baseline mismatches and zero missing-field blockers. P071-W02
+    produced checked row-width Lean fixtures and an appendix bridge table for
+    the same selected rows, keeping P038 supplied values symbolic where source
+    reports retain widths and formulas but not concrete values. Manager
+    verification reran the W01 and W02 Lean checks, replay, JSON checks,
+    placeholder scan, and manifest digest comparison. No additional narrow
+    RSA-factorization solver order remains without widening into
+    Coppersmith/lattice recovery, public-N-only leakage, root recovery,
+    practical factorization, or editorial-only work.

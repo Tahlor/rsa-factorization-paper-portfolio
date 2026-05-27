@@ -1,0 +1,61 @@
+claims:
+  - id: P287-C01
+    status: verified
+    kind: finite_negative_crosscheck
+    work_order_id: P287-W01-replay-field-minimality-crosscheck
+    summary: >-
+      The P287 W01 crosschecker joins all 156 P264 reconciliation rows exactly
+      once to the P275 minimality classifier rows, matches the closed
+      P228/P250/P264/P275 mutation-label counts and P250 theorem surface, and
+      observes zero endpoint-permission or factor-certificate promotions for
+      the six forbidden or metadata-only labels.
+    evidence:
+      - problem_287_prime_lattice_replay_field_minimality_crosscheck/workstreams/P287-W01-replay-field-minimality-crosscheck/p287_replay_field_minimality_crosscheck_report.json
+      - problem_287_prime_lattice_replay_field_minimality_crosscheck/workstreams/P287-W01-replay-field-minimality-crosscheck/p287_label_crosswalk.csv
+      - problem_287_prime_lattice_replay_field_minimality_crosscheck/workstreams/P287-W01-replay-field-minimality-crosscheck/p287_row_crosswalk.csv
+      - problem_228_prime_lattice_endpoint_mutation_permission_suite/workstreams/P228-W01-endpoint-mutation-permission-suite/endpoint_mutation_permission_suite_report.json
+      - problem_250_prime_lattice_mutation_lean_guard/workstreams/P250-W01-prime-lattice-mutation-lean-guard/prime_lattice_mutation_guard_report.json
+      - problem_250_prime_lattice_mutation_lean_guard/workstreams/P250-W01-prime-lattice-mutation-lean-guard/p250_prime_lattice_mutation_guard.lean
+      - problem_264_prime_lattice_mutation_independent_verifier/workstreams/P264-W01-prime-lattice-mutation-independent-verifier/p264_reconciliation_table.csv
+      - problem_275_prime_lattice_endpoint_mutation_minimality_classifier/workstreams/P275-W01-prime-lattice-endpoint-mutation-minimality-classifier/p275_minimality_classifier_table.csv
+    counts:
+      row_count: 156
+      unique_mutation_ids: 156
+      label_counts:
+        aggregate_only: 41
+        endpoint_payload_deleted: 10
+        nontrivial_gcd_endpoint: 4
+        rank_threshold_only: 8
+        relation_scarcity_blocker: 76
+        replay_field_missing: 8
+        replayable_relation_endpoint: 3
+        unsupported_lattice_endpoint: 6
+      minimality_class_counts:
+        endpoint_deleted: 10
+        permission_denied: 8
+        relation_retained: 7
+        relation_source_only: 125
+        unsupported_prime_lattice_claim: 6
+    forbidden_promotion_counts:
+      aggregate_only:
+        endpoint_permission_promotions: 0
+        factor_certificate_promotions: 0
+      endpoint_payload_deleted:
+        endpoint_permission_promotions: 0
+        factor_certificate_promotions: 0
+      rank_threshold_only:
+        endpoint_permission_promotions: 0
+        factor_certificate_promotions: 0
+      relation_scarcity_blocker:
+        endpoint_permission_promotions: 0
+        factor_certificate_promotions: 0
+      replay_field_missing:
+        endpoint_permission_promotions: 0
+        factor_certificate_promotions: 0
+      unsupported_lattice_endpoint:
+        endpoint_permission_promotions: 0
+        factor_certificate_promotions: 0
+    boundary: >-
+      Finite local crosscheck only; no new relation evidence, endpoint
+      evidence, replay fields, factor witness, public-N factor recovery,
+      lattice/CVP/SVP result, asymptotic speed-up, or practical RSA-break claim.

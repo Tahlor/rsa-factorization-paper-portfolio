@@ -1,0 +1,60 @@
+claims:
+  - id: P203-W01-C1
+    status: supported
+    statement: >-
+      The P203-W01 CPU-local checker maps the retained P163, P169, and P190
+      predecessor endpoint/provenance labels into the closed P203 constructor
+      vocabulary with P163 7 fixture rows, P169 3,281 rows, and P190 2,641
+      P172 rows represented in 42 groups, while recording zero silent drops,
+      zero inherited drift, and zero denied-constructor promotions.
+    evidence:
+      - problem_203_interval_endpoint_provenance_lean_compaction/workstreams/P203-W01-interval-endpoint-provenance-lean-compaction/interval_endpoint_provenance_compaction_report.json
+      - problem_203_interval_endpoint_provenance_lean_compaction/workstreams/P203-W01-interval-endpoint-provenance-lean-compaction/interval_endpoint_constructor_table.md
+      - problem_203_interval_endpoint_provenance_lean_compaction/artifacts/manifest.json
+      - problem_169_interval_width_endpoint_provenance_regression/workstreams/P169-W01-interval-width-endpoint-provenance-regression/p169_interval_width_endpoint_provenance_report.json
+      - problem_190_supplied_prime_bit_endpoint_permission_compaction/workstreams/P190-W01-supplied-source-endpoint-compaction/endpoint_permission_compaction_report.json
+    scope: >-
+      Finite source-local compaction over named local predecessor artifacts
+      only; row identities are not joined across predecessor reports.
+    excludes: >-
+      Hidden leakage discovery, factor recovery, prime enumeration, interval
+      search, Coppersmith/lattice/GNFS progress, GPU or remote compute, paid
+      APIs, private credentials, bounty or leaderboard results, routine
+      parameter tuning, and broader asymptotic claims.
+  - id: P203-W01-C2
+    status: supported
+    statement: >-
+      The Std-only Lean predicate `P203.EndpointPermissionAllowed` admits only
+      `singletonDirectDivisibility`, `endpointPayloadPresent`, and
+      `sourceProvenancePresent`, and the checked theorem family denies
+      positive-width, source-only, supplied-closed-interval,
+      finite-candidate-set, missing-payload, unsupported, and unjoined
+      constructors as endpoint permission.
+    evidence:
+      - problem_203_interval_endpoint_provenance_lean_compaction/workstreams/P203-W01-interval-endpoint-provenance-lean-compaction/IntervalEndpointProvenanceCompaction.lean
+      - problem_203_interval_endpoint_provenance_lean_compaction/workstreams/P203-W01-interval-endpoint-provenance-lean-compaction/interval_endpoint_provenance_compaction_report.json
+      - problem_203_interval_endpoint_provenance_lean_compaction/artifacts/manifest.json
+    theorem_names:
+      - P203.acceptedEvidence_implies_permission
+      - P203.permission_requires_allowed_constructor
+      - P203.positiveWidthDenied_rejects_endpoint_permission
+      - P203.sourceOnlyDenied_rejects_endpoint_permission
+      - P203.suppliedClosedInterval_rejects_endpoint_permission
+      - P203.finiteCandidateSet_rejects_endpoint_permission
+      - P203.missingPayload_rejects_endpoint_permission
+      - P203.unsupportedIntervalEndpoint_rejects_endpoint_permission
+      - P203.unjoinedFailClosed_rejects_endpoint_permission
+      - P203.singletonDirectDivisibility_accepts_endpoint_permission
+      - P203.endpointPayloadPresent_accepts_endpoint_permission
+      - P203.sourceProvenancePresent_accepts_endpoint_permission
+      - P203.singletonDirectEvidence_accepts
+      - P203.endpointPayloadEvidence_accepts
+      - P203.sourceProvenanceEvidence_accepts
+    scope: >-
+      Formal constructor-level endpoint-permission compaction only; the Lean
+      file does not formalize row-level JSON parsing or prove factor recovery.
+    excludes: >-
+      Hidden leakage discovery, factor recovery, prime enumeration, interval
+      search, Coppersmith/lattice/GNFS progress, GPU or remote compute, paid
+      APIs, private credentials, bounty or leaderboard results, routine
+      parameter tuning, and broader asymptotic claims.

@@ -1,0 +1,109 @@
+{
+  "artifacts": [
+    {
+      "blocker_drift_counts": {
+        "inherited_drift_or_silent_drop_failures": 0,
+        "unmapped_p259_constructors": 0,
+        "unmapped_p259_permissions": 0,
+        "unmapped_predecessor_labels": 0,
+        "validation_failures": 0
+      },
+      "command_lines": [
+        "lean problem_259_square_gap_fermat_policy_mutation_lean_guard/workstreams/P259-W01-square-gap-fermat-policy-mutation-lean-guard/p259_w01_endpoint_permission_guard.lean",
+        "rg -n \"s[o]rry|adm[i]t|ax[i]om|uns[a]fe\" problem_259_square_gap_fermat_policy_mutation_lean_guard/workstreams/P259-W01-square-gap-fermat-policy-mutation-lean-guard",
+        "python3 problem_259_square_gap_fermat_policy_mutation_lean_guard/workstreams/P259-W01-square-gap-fermat-policy-mutation-lean-guard/p259_w01_policy_replay.py --self-test",
+        "python3 problem_259_square_gap_fermat_policy_mutation_lean_guard/workstreams/P259-W01-square-gap-fermat-policy-mutation-lean-guard/p259_w01_policy_replay.py --self-test --update-manifest"
+      ],
+      "created_at": "deterministic_no_runtime_timestamp",
+      "id": "P259-W01-square-gap-fermat-policy-mutation-lean-guard",
+      "input_paths": {
+        "P174": "problem_174_fermat_window_endpoint_normal_form_kernel/workstreams/P174-W01-fermat-endpoint-normal-form-lean-bridge/fermat_endpoint_normal_form_report.json",
+        "P179": "problem_179_square_gap_balance_source_endpoint_regression/workstreams/P179-W01-cross-source-endpoint-regression/p179_w01_endpoint_regression_report.json",
+        "P187": "problem_187_fermat_rounding_policy_row_level_endpoint_audit/workstreams/P187-W01-row-level-endpoint-audit/p187_w01_row_level_endpoint_audit_report.json",
+        "P211": "problem_211_square_gap_fermat_balance_policy_union/workstreams/P211-W01-policy-union-replay/p211_w01_policy_union_report.json",
+        "P230": "problem_230_square_gap_fermat_balance_policy_mutation_suite/workstreams/P230-W01-policy-mutation-suite/p230_w01_policy_mutation_report.json",
+        "P230_CSV": "problem_230_square_gap_fermat_balance_policy_mutation_suite/workstreams/P230-W01-policy-mutation-suite/p230_w01_mutation_table.csv"
+      },
+      "input_sha256": {
+        "P174": "139b1193fce34bb8e6ab39ae2e151c05d8228e047c5be019f1d5bc6ceac46620",
+        "P179": "09cc4958884aa7131304f56a999f958ad4b72dc1ca9e357f956a2e32958a6737",
+        "P187": "b294b0970b53531481e966cd91b2cc2db0f2eb0fcc65126501da17da1032be06",
+        "P211": "43c51c5b62cc197bd212f27adde88f168c7d50687efaf466c768065f266746da",
+        "P230": "b0a823978b6c564a425d4b15e8d44116c624a45b4aa3a75cc3e78f2d20372ce1",
+        "P230_CSV": "003d387ac7bd27a4863d6e54911d51a5c038ecf0292f20555dc3778464bed077"
+      },
+      "kind": "cpu_local_replay_and_lean_guard",
+      "lean": {
+        "placeholder_scan": "passed",
+        "status": "checked",
+        "theorem_names": [
+          "balance_ratio_only_denied",
+          "fermat_window_rounding_policy_only_denied",
+          "aggregate_under_specified_denied",
+          "source_only_denied",
+          "payload_deleted_denied",
+          "unsupported_square_gap_claim_denied",
+          "allowed_permission_implies_retained_positive_evidence"
+        ]
+      },
+      "output_paths": {
+        "checker": "problem_259_square_gap_fermat_policy_mutation_lean_guard/workstreams/P259-W01-square-gap-fermat-policy-mutation-lean-guard/p259_w01_policy_replay.py",
+        "lean_guard": "problem_259_square_gap_fermat_policy_mutation_lean_guard/workstreams/P259-W01-square-gap-fermat-policy-mutation-lean-guard/p259_w01_endpoint_permission_guard.lean",
+        "mapped_label_table": "problem_259_square_gap_fermat_policy_mutation_lean_guard/workstreams/P259-W01-square-gap-fermat-policy-mutation-lean-guard/p259_w01_mapped_label_table.csv",
+        "report": "problem_259_square_gap_fermat_policy_mutation_lean_guard/workstreams/P259-W01-square-gap-fermat-policy-mutation-lean-guard/p259_w01_policy_guard_report.json",
+        "result": "problem_259_square_gap_fermat_policy_mutation_lean_guard/workstreams/P259-W01-square-gap-fermat-policy-mutation-lean-guard/RESULT.md"
+      },
+      "output_sha256": {
+        "checker": "d22f1363318256f047003d2408dab0038c11935abd223b4a0f31ad17a7bbb1d1",
+        "lean_guard": "98374e7744d56e11e66067efca5821a70f14b031d512082a5d4b5dfe92d476a8",
+        "mapped_label_table": "7723552f5e5d675aa389d05bcf3c2e1fbf9eec07d57c0c431a85a937368ed10b",
+        "report": "e7e3b283d5a43c57d41c2ca486b08ebc3e804f6867684d2469d4cd4bc210c678",
+        "result": "7c4a452db068e3abded8072b2033cbecbf77ad0eaf6882e60c229f7585c6aa62"
+      },
+      "p259_constructor_counts": {
+        "aggregate_under_specified": 23,
+        "balance_ratio_only": 2747,
+        "direct_divisibility_endpoint": 268,
+        "endpoint_payload_present": 368,
+        "exact_square_endpoint": 307,
+        "fermat_window_rounding_policy_only": 494,
+        "payload_deleted": 28,
+        "source_only": 7630,
+        "unsupported_square_gap_claim": 26
+      },
+      "p259_permission_counts": {
+        "allow_direct_divisibility_endpoint": 268,
+        "allow_endpoint_payload_present": 368,
+        "allow_exact_square_endpoint": 307,
+        "deny_aggregate_under_specified": 23,
+        "deny_balance_ratio_only": 2747,
+        "deny_fermat_window_rounding_policy_only": 494,
+        "deny_payload_deleted": 28,
+        "deny_source_only": 7630,
+        "deny_unsupported_square_gap_claim": 26
+      },
+      "positive_evidence_counts": {
+        "direct_divisibility_or_first_success": 268,
+        "endpoint_payload": 368,
+        "exact_square": 307
+      },
+      "predecessor_coverage_counts": {
+        "P174_rows": 33,
+        "P179_rows_or_aggregate_units": 2534,
+        "P187_normalized_rows": 2972,
+        "P211_compact_rows": 6226,
+        "P230_csv_mutations": 126,
+        "P230_mutations": 126,
+        "total_mapped_units": 11891
+      },
+      "promotion_checks": {
+        "allowed_without_positive_evidence_or_positive_denied": 0,
+        "denied_constructor_promotions": 0,
+        "policy_source_payload_aggregate_unsupported_promotions": 0
+      },
+      "self_test_status": "passed"
+    }
+  ],
+  "created_at": "2026-05-23T08:54:00Z",
+  "problem": "problem_259"
+}

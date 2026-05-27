@@ -1,0 +1,16 @@
+claims:
+  - id: P027-C01
+    status: supported
+    statement: >-
+      The W01 checker deterministically routes 40 named RSA leakage-source
+      templates from P001, P010, P012, P019, and P020 to conservative taxonomy
+      classes, recommended baselines, and stop rules with zero expected/observed
+      mismatches.
+    evidence:
+      - problem_27_leakage_source_taxonomy_gate/workstreams/P027-W01-leakage-source-taxonomy-json/leakage_source_taxonomy.py
+      - problem_27_leakage_source_taxonomy_gate/workstreams/P027-W01-leakage-source-taxonomy-json/leakage_source_taxonomy_report.json
+      - problem_27_leakage_source_taxonomy_gate/workstreams/P027-W01-leakage-source-taxonomy-json/RESULT.md
+    boundary: >-
+      Taxonomy and baseline-selection evidence only; no new factoring
+      algorithm, Coppersmith recovery theorem, lattice success, ordinary-RSA
+      leakage claim, asymptotic speedup, or practical RSA break is claimed.

@@ -1,0 +1,12 @@
+{
+  "lean_command": "lean problem_240_cfrac_retention_deletion_lean_guard/workstreams/P240-W01-cfrac-retention-deletion-lean-guard/p240_cfrac_retention_deletion_guard.lean",
+  "lean_file": "problem_240_cfrac_retention_deletion_lean_guard/workstreams/P240-W01-cfrac-retention-deletion-lean-guard/p240_cfrac_retention_deletion_guard.lean",
+  "lean_returncode": 0,
+  "lean_status": "passed",
+  "missing_reported_theorems": [],
+  "placeholder_hits": [],
+  "placeholder_scan_status": "passed",
+  "reported_theorem_count": 18,
+  "source_theorem_count": 18,
+  "theorem_name_check_status": "passed"
+}

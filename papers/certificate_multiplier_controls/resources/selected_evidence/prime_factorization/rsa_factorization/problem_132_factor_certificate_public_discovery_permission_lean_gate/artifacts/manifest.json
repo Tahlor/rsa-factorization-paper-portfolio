@@ -1,0 +1,178 @@
+{
+  "artifacts": [
+    {
+      "kind": "cpu_join_script",
+      "path": "problem_132_factor_certificate_public_discovery_permission_lean_gate/workstreams/P132-W01-public-discovery-permission-lean-gate/public_discovery_permission_join.py",
+      "sha256": "f7f18e517a6736cdcba11ac067cc38106be91022bcf68bd8b4a36b070d2fdffe",
+      "work_order_id": "P132-W01-public-discovery-permission-lean-gate"
+    },
+    {
+      "kind": "json_report",
+      "path": "problem_132_factor_certificate_public_discovery_permission_lean_gate/workstreams/P132-W01-public-discovery-permission-lean-gate/public_discovery_permission_report.json",
+      "sha256": "23d75d8279cb7e658cd493d93cdd22f75f25b2196c6e78eb2723ae5f5a73fbb2",
+      "work_order_id": "P132-W01-public-discovery-permission-lean-gate"
+    },
+    {
+      "kind": "summary_table",
+      "path": "problem_132_factor_certificate_public_discovery_permission_lean_gate/workstreams/P132-W01-public-discovery-permission-lean-gate/public_discovery_permission_summary.csv",
+      "sha256": "423365cecb9e6c136bda08376a6dfc36cce81c4800bffc619b95f146e0555e4f",
+      "work_order_id": "P132-W01-public-discovery-permission-lean-gate"
+    },
+    {
+      "kind": "lean_permission_gate",
+      "path": "problem_132_factor_certificate_public_discovery_permission_lean_gate/workstreams/P132-W01-public-discovery-permission-lean-gate/PublicDiscoveryPermissionGate.lean",
+      "sha256": "ca42d9f01c2c383f37ed38130d0cc3a1639f47fffea86f53e1376306353842e7",
+      "work_order_id": "P132-W01-public-discovery-permission-lean-gate"
+    },
+    {
+      "kind": "workstream_result",
+      "path": "problem_132_factor_certificate_public_discovery_permission_lean_gate/workstreams/P132-W01-public-discovery-permission-lean-gate/RESULT.md",
+      "sha256": "799672bcb673543d565a6f57583cf8cf037928a288e6316f20fd535ad091f10a",
+      "work_order_id": "P132-W01-public-discovery-permission-lean-gate"
+    }
+  ],
+  "created_at": "2026-05-22T23:29:32Z",
+  "p132_w01": {
+    "command_lines": [
+      "python3 problem_132_factor_certificate_public_discovery_permission_lean_gate/workstreams/P132-W01-public-discovery-permission-lean-gate/public_discovery_permission_join.py --self-test --update-manifest",
+      "lean problem_132_factor_certificate_public_discovery_permission_lean_gate/workstreams/P132-W01-public-discovery-permission-lean-gate/PublicDiscoveryPermissionGate.lean",
+      "python3 -m json.tool problem_132_factor_certificate_public_discovery_permission_lean_gate/workstreams/P132-W01-public-discovery-permission-lean-gate/public_discovery_permission_report.json >/dev/null",
+      "python3 -m json.tool problem_132_factor_certificate_public_discovery_permission_lean_gate/artifacts/manifest.json >/dev/null"
+    ],
+    "drift_totals": {
+      "expected_outcome_drift_total": 0,
+      "p091_total_mismatches": 0,
+      "p102_expected_outcome_drift_total": 0,
+      "p102_mismatch_total": 0,
+      "p115_inherited_outcome_drift_total": 0,
+      "p115_unsupported_public_discovery_total": 0
+    },
+    "input_paths": [
+      {
+        "key": "p011_kernel",
+        "path": "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W01-factor-certificate-kernel/factor_certificate_kernel.lean",
+        "sha256": "0f963e56e2f796c56315dc8de3c9e48a9d109583af4dfaa6e336367d7dc3e902"
+      },
+      {
+        "key": "p011_valid",
+        "path": "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/valid_certificates.json",
+        "sha256": "02a66682f2f2d8d9c89726f070557a6bdcdb4b6673252dc857c68bd8181c317d"
+      },
+      {
+        "key": "p011_invalid",
+        "path": "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/invalid_certificates.json",
+        "sha256": "c1337ebb88fcec969414968557c081860c6acf77b591932a9703bb23dba35e0a"
+      },
+      {
+        "key": "p011_validator",
+        "path": "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/validate_certificates.py",
+        "sha256": "8b0591c0474137554fd53c546641c0f422726bad698ca39540cab3806c08704f"
+      },
+      {
+        "key": "p091_report",
+        "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/validation_report.json",
+        "sha256": "a6e83b3ae6ca36bfe7fbc6ec12025c2e222667648051a931c8c26483b9e59b27"
+      },
+      {
+        "key": "p091_fixtures",
+        "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/fixtures.json",
+        "sha256": "02b5960a8ed5c29829ff7362413c7615b44061d98445b7e2d290b20110ac9586"
+      },
+      {
+        "key": "p091_lean",
+        "path": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/SharedFactorPayload.lean",
+        "sha256": "9f7094943505e066483255f0a9ee7e692bace9362550338233d9227e32f19d6c"
+      },
+      {
+        "key": "p102_report",
+        "path": "problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W01-factor-seeded-provenance-linter/provenance_linter_report.json",
+        "sha256": "e5b842a9f9976853561bd1d2ef17b1b530299fd22e9eb8691ef3cd9449c6e650"
+      },
+      {
+        "key": "p115_report",
+        "path": "problem_115_certificate_source_family_public_discovery_contract_gate/workstreams/P115-W01-certificate-source-family-public-discovery-linter/certificate_source_family_public_discovery_report.json",
+        "sha256": "b63fbde1d824169bfac10702911bf681f2166ab6e8b7ed0f8c1d64e8bfda4a28"
+      },
+      {
+        "key": "p115_summary",
+        "path": "problem_115_certificate_source_family_public_discovery_contract_gate/workstreams/P115-W01-certificate-source-family-public-discovery-linter/certificate_source_family_public_discovery_summary.csv",
+        "sha256": "df307454bfb46343b7ca5e5c4789950f3d4dea639004de7a12c4cde31a80e555"
+      },
+      {
+        "key": "p115_labels",
+        "path": "problem_115_certificate_source_family_public_discovery_contract_gate/workstreams/P115-W01-certificate-source-family-public-discovery-linter/source_family_public_discovery_labels.md",
+        "sha256": "6a1997bc865ac4fcd7ad9108ed7657ebec2152a5a80f7eafbf89e5e479bf7b65"
+      }
+    ],
+    "lean_command_status": {
+      "blocker": null,
+      "command": "lean problem_132_factor_certificate_public_discovery_permission_lean_gate/workstreams/P132-W01-public-discovery-permission-lean-gate/PublicDiscoveryPermissionGate.lean",
+      "path": "problem_132_factor_certificate_public_discovery_permission_lean_gate/workstreams/P132-W01-public-discovery-permission-lean-gate/PublicDiscoveryPermissionGate.lean",
+      "promoted_theorems": [
+        "publicDiscoveryPermission_requires_payload_and_provenance",
+        "factor_seeded_verification_only_rejected",
+        "verification_only_accepted_certificate_rejected",
+        "malformed_or_rejected_certificate_rejected",
+        "explicit_side_information_endpoint_rejected",
+        "transfer_only_rejected",
+        "p011_direct_product_verification_only_rejected",
+        "p011_square_certificate_verification_only_rejected",
+        "p102_factor_seeded_direct_payload_rejected",
+        "p091_malformed_direct_product_rejected",
+        "retained_square_endpoint_public_discovery_permitted"
+      ],
+      "returncode": 0,
+      "status": "checked",
+      "stderr": "",
+      "stdout": ""
+    },
+    "output_paths": [
+      {
+        "kind": "cpu_join_script",
+        "path": "problem_132_factor_certificate_public_discovery_permission_lean_gate/workstreams/P132-W01-public-discovery-permission-lean-gate/public_discovery_permission_join.py",
+        "sha256": "f7f18e517a6736cdcba11ac067cc38106be91022bcf68bd8b4a36b070d2fdffe",
+        "work_order_id": "P132-W01-public-discovery-permission-lean-gate"
+      },
+      {
+        "kind": "json_report",
+        "path": "problem_132_factor_certificate_public_discovery_permission_lean_gate/workstreams/P132-W01-public-discovery-permission-lean-gate/public_discovery_permission_report.json",
+        "sha256": "23d75d8279cb7e658cd493d93cdd22f75f25b2196c6e78eb2723ae5f5a73fbb2",
+        "work_order_id": "P132-W01-public-discovery-permission-lean-gate"
+      },
+      {
+        "kind": "summary_table",
+        "path": "problem_132_factor_certificate_public_discovery_permission_lean_gate/workstreams/P132-W01-public-discovery-permission-lean-gate/public_discovery_permission_summary.csv",
+        "sha256": "423365cecb9e6c136bda08376a6dfc36cce81c4800bffc619b95f146e0555e4f",
+        "work_order_id": "P132-W01-public-discovery-permission-lean-gate"
+      },
+      {
+        "kind": "lean_permission_gate",
+        "path": "problem_132_factor_certificate_public_discovery_permission_lean_gate/workstreams/P132-W01-public-discovery-permission-lean-gate/PublicDiscoveryPermissionGate.lean",
+        "sha256": "ca42d9f01c2c383f37ed38130d0cc3a1639f47fffea86f53e1376306353842e7",
+        "work_order_id": "P132-W01-public-discovery-permission-lean-gate"
+      },
+      {
+        "kind": "workstream_result",
+        "path": "problem_132_factor_certificate_public_discovery_permission_lean_gate/workstreams/P132-W01-public-discovery-permission-lean-gate/RESULT.md",
+        "sha256": "799672bcb673543d565a6f57583cf8cf037928a288e6316f20fd535ad091f10a",
+        "work_order_id": "P132-W01-public-discovery-permission-lean-gate"
+      }
+    ],
+    "permission_label_counts": {
+      "explicit_side_information_endpoint": 92,
+      "factor_seeded_verification_only": 5,
+      "malformed_or_rejected_certificate": 80,
+      "retained_public_discovery_endpoint": 2,
+      "transfer_only": 10,
+      "verification_only_accepted_certificate": 24
+    },
+    "row_counts": {
+      "P011.fixture_rows": 4,
+      "P091.validation_rows": 10,
+      "P102.provenance_rows": 23,
+      "P115.source_family_rows": 176
+    },
+    "work_order_id": "P132-W01-public-discovery-permission-lean-gate"
+  },
+  "problem": "problem_132"
+}

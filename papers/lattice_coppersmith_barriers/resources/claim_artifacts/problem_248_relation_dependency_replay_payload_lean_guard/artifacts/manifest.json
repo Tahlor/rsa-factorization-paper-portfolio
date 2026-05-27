@@ -1,0 +1,175 @@
+{
+  "artifacts": [
+    {
+      "commands": [
+        "lean problem_248_relation_dependency_replay_payload_lean_guard/workstreams/P248-W01-relation-dependency-replay-payload-lean-guard/replay_payload_guard.lean",
+        "python3 problem_248_relation_dependency_replay_payload_lean_guard/workstreams/P248-W01-relation-dependency-replay-payload-lean-guard/p248_replay_payload_guard.py --self-test",
+        "python3 problem_248_relation_dependency_replay_payload_lean_guard/workstreams/P248-W01-relation-dependency-replay-payload-lean-guard/p248_replay_payload_guard.py --self-test --update-manifest",
+        "python3 -m json.tool problem_248_relation_dependency_replay_payload_lean_guard/workstreams/P248-W01-relation-dependency-replay-payload-lean-guard/p248_replay_payload_guard_report.json >/dev/null",
+        "python3 -m json.tool problem_248_relation_dependency_replay_payload_lean_guard/artifacts/manifest.json >/dev/null"
+      ],
+      "constructor_permission_counts": {
+        "constructor_counts": {
+          "p198": {
+            "aggregate_only_dependency": 0,
+            "aggregate_only_public_discovery": 99,
+            "discovered_dependency": 0,
+            "endpoint_payload_missing": 202,
+            "endpoint_payload_present": 19,
+            "public_discovery_payload_endpoint": 1,
+            "public_discovery_provenance": 3,
+            "replayable_dependency": 0,
+            "replayable_dependency_without_public_discovery": 2,
+            "source_drift_or_unknown": 0,
+            "supplied_dependency_mask": 16,
+            "unsupported_dependency_endpoint": 3
+          },
+          "p236_constructor_row_counts": {
+            "blocker_reason_present": 381,
+            "certificate_retained": 21,
+            "direct_divisibility": 12,
+            "endpoint_payload_present": 148,
+            "exact_square_endpoint": 81,
+            "malformed_or_drifted": 30,
+            "nontrivial_gcd_endpoint": 1136,
+            "payload_deleted": 238,
+            "source_only": 9736,
+            "unsupported_public_factor_claim": 989
+          }
+        },
+        "permission_counts": {
+          "p198": {
+            "allow_public_discovery_payload_endpoint": 1,
+            "deny_public_discovery_payload_endpoint": 344
+          },
+          "p234": {
+            "accept_retained_replay_payload_endpoint": 36,
+            "deny_dependency_mask_only": 959,
+            "deny_endpoint_payload_only": 959,
+            "deny_payload_join_missing": 991,
+            "deny_public_discovery_only": 959,
+            "deny_replay_field_missing": 2809,
+            "deny_unsupported_dependency_claim": 959
+          },
+          "p236_verdict_row_counts": {
+            "schema_denied": 11138,
+            "schema_supported": 1374
+          }
+        }
+      },
+      "guard_counters": {
+        "denied_row_endpoint_promotions": 0,
+        "inherited_drift": 0,
+        "invented_provenance_rows": 0,
+        "malformed_mutation_rows": 0,
+        "p198_endpoint_payload_only_promotions": 0,
+        "p198_supplied_mask_promotions": 0,
+        "p236_unsupported_public_factor_promotions": 0,
+        "retained_replay_payload_acceptances": 36,
+        "silent_drops": 0,
+        "unmapped_mutation_labels": 0
+      },
+      "id": "P248-W01-relation-dependency-replay-payload-lean-guard",
+      "input_paths": {
+        "p110_report": "problem_110_relation_dependency_replay_payload_join_gate/workstreams/P110-W01-relation-payload-join-linter/relation_payload_join_report.json",
+        "p198_lean": "problem_198_dependency_public_discovery_payload_lean_bridge/workstreams/P198-W01-public-discovery-payload-lean-bridge/public_discovery_payload_bridge.lean",
+        "p198_report": "problem_198_dependency_public_discovery_payload_lean_bridge/workstreams/P198-W01-public-discovery-payload-lean-bridge/p198_public_discovery_payload_bridge_report.json",
+        "p234_report": "problem_234_relation_dependency_replay_payload_mutation_suite/workstreams/P234-W01-replay-payload-mutation-suite/p234_replay_payload_mutation_report.json",
+        "p234_table": "problem_234_relation_dependency_replay_payload_mutation_suite/workstreams/P234-W01-replay-payload-mutation-suite/p234_replay_payload_mutation_table.csv",
+        "p236_lean": "problem_236_cross_family_endpoint_schema_lean_core/workstreams/P236-W01-cross-family-endpoint-schema-lean-core/p236_endpoint_schema_core.lean",
+        "p236_report": "problem_236_cross_family_endpoint_schema_lean_core/workstreams/P236-W01-cross-family-endpoint-schema-lean-core/p236_endpoint_schema_report.json"
+      },
+      "lean": {
+        "checked_files": [
+          "problem_248_relation_dependency_replay_payload_lean_guard/workstreams/P248-W01-relation-dependency-replay-payload-lean-guard/replay_payload_guard.lean"
+        ],
+        "checker_command": "lean problem_248_relation_dependency_replay_payload_lean_guard/workstreams/P248-W01-relation-dependency-replay-payload-lean-guard/replay_payload_guard.lean",
+        "escape_scan": "passed",
+        "imports": [
+          "Std"
+        ],
+        "path": "problem_248_relation_dependency_replay_payload_lean_guard/workstreams/P248-W01-relation-dependency-replay-payload-lean-guard/replay_payload_guard.lean",
+        "theorem_names": [
+          "replay_payload_guard_supported_iff",
+          "retained_endpoint_payload_supported",
+          "direct_divisibility_supported",
+          "exact_square_endpoint_supported",
+          "nontrivial_gcd_endpoint_supported",
+          "endpoint_payload_present_p236_supported",
+          "certificate_retained_supported",
+          "replay_field_missing_denied",
+          "payload_join_missing_denied",
+          "dependency_mask_only_denied",
+          "public_discovery_only_denied",
+          "endpoint_payload_only_denied",
+          "unsupported_dependency_claim_denied",
+          "malformed_or_drifted_denied",
+          "p248_constructor_vocabulary_witness_length"
+        ]
+      },
+      "mutation_family_counts": {
+        "dependency_mask_only": 959,
+        "endpoint_payload_present": 959,
+        "payload_join_missing": 959,
+        "payload_join_retained": 959,
+        "public_discovery_present": 959,
+        "replay_field_missing": 959,
+        "replay_field_retained": 959,
+        "unsupported_dependency_claim": 959
+      },
+      "output_paths": {
+        "json_report": "problem_248_relation_dependency_replay_payload_lean_guard/workstreams/P248-W01-relation-dependency-replay-payload-lean-guard/p248_replay_payload_guard_report.json",
+        "lean_file": "problem_248_relation_dependency_replay_payload_lean_guard/workstreams/P248-W01-relation-dependency-replay-payload-lean-guard/replay_payload_guard.lean",
+        "result": "problem_248_relation_dependency_replay_payload_lean_guard/workstreams/P248-W01-relation-dependency-replay-payload-lean-guard/RESULT.md",
+        "script": "problem_248_relation_dependency_replay_payload_lean_guard/workstreams/P248-W01-relation-dependency-replay-payload-lean-guard/p248_replay_payload_guard.py",
+        "summary_csv": "problem_248_relation_dependency_replay_payload_lean_guard/workstreams/P248-W01-relation-dependency-replay-payload-lean-guard/p248_replay_payload_guard_summary.csv"
+      },
+      "p198_p236_comparison": {
+        "p198_role": "public-discovery payload bridge; one allowed public-discovery payload endpoint and endpoint-payload-only rows denied",
+        "p236_role": "cross-family endpoint constructor schema with accepted endpoint constructors and denied deletion/source/blocker/unsupported/drift constructors",
+        "p248_adds": "P234 replay-field and payload-join deletion mutation families over the retained predecessor row spine, mapped into the endpoint guard boundary"
+      },
+      "predecessor_coverage_counts": {
+        "P110": 7,
+        "P144": 67,
+        "P165": 128,
+        "P166": 67,
+        "P184": 345,
+        "P198": 345
+      },
+      "problem": "problem_248",
+      "self_test_status": "passed",
+      "sha256": {
+        "inputs": {
+          "problem_110_relation_dependency_replay_payload_join_gate/workstreams/P110-W01-relation-payload-join-linter/relation_payload_join_report.json": "02f63f2d47de310c7a9577084f09e020fd6c424b320729a22b2fdef2fb9417c0",
+          "problem_198_dependency_public_discovery_payload_lean_bridge/workstreams/P198-W01-public-discovery-payload-lean-bridge/p198_public_discovery_payload_bridge_report.json": "1ae9935967c87cc8e75f301da65cc9edee8ed35801722a21991ca00ba9dfaa05",
+          "problem_198_dependency_public_discovery_payload_lean_bridge/workstreams/P198-W01-public-discovery-payload-lean-bridge/public_discovery_payload_bridge.lean": "a95903dab4c537b628ab9194660de0833ef8fd11dafb7c99ba460a4c66f4b002",
+          "problem_234_relation_dependency_replay_payload_mutation_suite/workstreams/P234-W01-replay-payload-mutation-suite/p234_replay_payload_mutation_report.json": "3a854d03ea7a6e42ea1ef6ab23f575cf024fd34e65c6f66d3ed41cb677c614a2",
+          "problem_234_relation_dependency_replay_payload_mutation_suite/workstreams/P234-W01-replay-payload-mutation-suite/p234_replay_payload_mutation_table.csv": "ef0dea1f1619c89ef42f440bc9ac3b53900d694f88b28377f2726ca7deec42d7",
+          "problem_236_cross_family_endpoint_schema_lean_core/workstreams/P236-W01-cross-family-endpoint-schema-lean-core/p236_endpoint_schema_core.lean": "235d580f84c0c854907bed9103ed1a91943a5b615ac8a73508d2b2dd49fbea08",
+          "problem_236_cross_family_endpoint_schema_lean_core/workstreams/P236-W01-cross-family-endpoint-schema-lean-core/p236_endpoint_schema_report.json": "f59c29c7d08cb0a3f2abd5c4755730da17000091a33a4417bcca0aef2df927c5"
+        },
+        "outputs": {
+          "problem_248_relation_dependency_replay_payload_lean_guard/workstreams/P248-W01-relation-dependency-replay-payload-lean-guard/RESULT.md": "234af43566ca048d212cb493b8ad8a82eeab0363c65d9d0ee43fc7d7b7310a0b",
+          "problem_248_relation_dependency_replay_payload_lean_guard/workstreams/P248-W01-relation-dependency-replay-payload-lean-guard/p248_replay_payload_guard.py": "07faa789544cb329e2f7ffd415cc1379473bcf31d61254fb7b19edd3ffe4c0bb",
+          "problem_248_relation_dependency_replay_payload_lean_guard/workstreams/P248-W01-relation-dependency-replay-payload-lean-guard/p248_replay_payload_guard_report.json": "fce5f56981343bd87e6e041851c2f61194d97c6fc806a09f653db843949d4d6d",
+          "problem_248_relation_dependency_replay_payload_lean_guard/workstreams/P248-W01-relation-dependency-replay-payload-lean-guard/p248_replay_payload_guard_summary.csv": "467cca14a565ba71df5fa883195fd03809792d152ca78ff80428dec3fd257892",
+          "problem_248_relation_dependency_replay_payload_lean_guard/workstreams/P248-W01-relation-dependency-replay-payload-lean-guard/replay_payload_guard.lean": "c702f11e56ad761b43e6685677a0cb82e048ab2f8374c785f278071acde28a65"
+        }
+      },
+      "status": "passed",
+      "verdict_counts": {
+        "accept_retained_replay_payload_endpoint": 36,
+        "deny_dependency_mask_only": 959,
+        "deny_endpoint_payload_only": 959,
+        "deny_payload_join_missing": 991,
+        "deny_public_discovery_only": 959,
+        "deny_replay_field_missing": 2809,
+        "deny_unsupported_dependency_claim": 959
+      },
+      "work_order_id": "P248-W01-relation-dependency-replay-payload-lean-guard"
+    }
+  ],
+  "created_at": "2026-05-23T07:53:42Z",
+  "problem": "problem_248"
+}

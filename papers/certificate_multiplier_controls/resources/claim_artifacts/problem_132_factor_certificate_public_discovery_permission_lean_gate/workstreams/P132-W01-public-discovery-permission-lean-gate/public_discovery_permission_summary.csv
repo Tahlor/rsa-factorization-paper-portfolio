@@ -1,0 +1,6 @@
+section,row_count,permission_label_counts,public_discovery_permission_total,expected_outcome_drift_total,mismatch_total
+P011.fixture_rows,4,,,,
+P091.validation_rows,10,,,,
+P102.provenance_rows,23,,,,
+P115.source_family_rows,176,,,,
+all_joined_rows,213,"{""explicit_side_information_endpoint"": 92, ""factor_seeded_verification_only"": 5, ""malformed_or_rejected_certificate"": 80, ""retained_public_discovery_endpoint"": 2, ""transfer_only"": 10, ""verification_only_accepted_certificate"": 24}",2,0,0

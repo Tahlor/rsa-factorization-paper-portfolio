@@ -1,0 +1,86 @@
+problem:
+  id: problem_102
+  title: "Factor-Seeded Certificate Provenance Gate"
+  slug: factor_seeded_certificate_provenance_gate
+  created_at: 2026-05-22T21:14:46Z
+  source_candidate: "candidate_factor_seeded_certificate_provenance_gate_20260522T164158Z"
+  contribution_route: "barrier_result"
+  source_type: "self_originated"
+  summary: |-
+    Separate factor-verification certificates from factor-discovery evidence when a payload or control row already contains p, q, a divisor, or a factor-derived endpoint.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "empirical_demo"
+  success_metric: |-
+    Classify all five P090 factor-seeded controls, all 10 P091 payload fixtures, and representative P011/P030 accepted and rejected certificates with zero expected-outcome drift; no row containing p/q/direct divisor fields may be labelled as discovery evidence unless its claim is explicitly verification-only.
+  baseline: |-
+    P091 factor-certificate payload normal form, P011 proof-carrying certificate kernel, P030 phi/lambda bridge certificate, P090 close-prime source classifier, and P087 multiplier certificate offset normal form.
+  selection_score: "8"
+  selection_rationale: |-
+    Novelty: treats factor-seeded rows as a first-class provenance class across certificate and search-control artifacts. Importance: RSA factorization claims often conflate verification of a supplied factor with discovery of that factor. Tractability: the needed rows are small JSON/Lean-backed fixtures and the first artifact is a deterministic local linter.
+  first_artifact: |-
+    Build a CPU-local provenance linter over P090 factor-seeded controls, P091 normal-form payload fixtures, and P011/P030 certificate fixtures that labels each accepted row as verification-only, independent relation endpoint, explicit side-information certificate, or public-search evidence.
+  claim_boundary: |-
+    Claims are limited to provenance labels for supplied finite RSA-style semiprime certificate and control rows. No factor generation, relation discovery, dependency discovery, hidden leakage detection, algorithmic speed-up, GNFS/Coppersmith/lattice tuning, or practical RSA break is claimed.
+  stop_condition: |-
+    Stop if selected artifacts do not expose enough fields to distinguish factor-seeded verification from independent evidence, if the linter duplicates P091 arithmetic validation without provenance reason codes, or if no machine-readable report is emitted.
+  paper_potential: |-
+    Short note potential: Provide a fail-closed provenance classifier for proof-carrying factor certificates and factor-seeded controls. For a non-specialist, the paper would explain that checking a supplied divisor is valuable verification evidence but does not by itself show a mechanism for discovering factors.
+  next_thread_to_tug: |-
+    Define provenance reason codes, map P090/P091/P011/P030 fixture fields into those codes, and emit a compact report with expected verification-only versus discovery-evidence labels.
+  right_problem_rationale: |-
+    Fits the frontier as a precise certificate-boundary barrier that protects RSA semiprime factoring claims from circular factor-seeded evidence.
+  deprecation_check: |-
+    Deprecate before promotion if an active or closed problem already covers this exact gate, if the first artifact cannot remain CPU-local or Lean-checkable, or if the claim would require bounties, leaderboards, routine GNFS tuning, GPU/remote acceleration, paid APIs, private credentials, or a practical RSA-break assertion beyond the stated boundary.
+  source_motivation: |-
+    P091 validates finite factor-certificate payloads, while P090 records five factor-seeded controls rejected from supported close-prime claims. A provenance gate would connect those lessons so future candidates can use supplied factors as verification certificates without treating them as factor-discovery evidence.
+  data_and_compute_plan: |-
+    CPU-local JSON fixture linter plus optional small proof predicate over supplied-source labels; no remote compute, GPU, paid APIs, private credentials, broad relation search, Coppersmith/GNFS tuning, or bounties.
+  source_paths_or_urls:
+    - problem_91_factor_certificate_payload_normal_form_gate/STATUS.md
+    - problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/fixtures.json
+    - problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/validation_report.json
+    - problem_90_close_prime_public_window_source_gate/workstreams/P090-W01-public-window-source-classifier/public_window_source_classifier_report.json
+    - problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/valid_certificates.json
+    - problem_30_totient_carmichael_leak_certificate_boundary/workstreams/P030-W01-phi-lambda-bridge-certificate/fixtures.json
+    - problem_87_multiplier_certificate_offset_normal_form_gate/STATUS.md
+  publication_triage:
+    schema_version: publication_triage_v1
+    source: manager_review_20260522T213532Z
+    abstract: |-
+      Problem 102 produced a finite CPU-local provenance linter and a paper-facing table package for 23 retained RSA-style certificate/control rows. The W01 report covers five P090 factor-seeded controls, ten P091 factor-certificate payload fixtures, three accepted P011 certificate fixtures plus one rejected direct-product fixture, and four P030 phi/lambda bridge fixtures. W02 packages the same rows into a Markdown table and compact JSON guard summary. The artifacts preserve all upstream expected outcomes and record zero provenance mismatches and zero factor-bearing rows labelled as public-search evidence. The result is a bounded provenance barrier: supplied factors and factor-derived endpoints can verify certificates, but they are not discovery evidence for factoring public N.
+    what_happened: "W01 completed a deterministic provenance linter for named P090/P091/P011/P030 fixtures and W02 mechanically packaged the 23-row report as a paper-facing table; manager replay passed on 2026-05-22."
+    why_it_matters: |-
+      RSA factorization artifacts often need supplied divisors for verification, but a supplied divisor is not evidence that the factor was discovered from public N. A fail-closed provenance linter could make that boundary reusable across proof-carrying certificates, exact-D leak certificates, and factor-seeded control rows.
+    stopped_because: "The finite provenance route reached its scoped artifact set: W01 created the linter and W02 created the table package. A further source-family pass would broaden the finite claim rather than resolve a blocker."
+    stop_category: goal_achieved
+    stop_label: "closed after bounded table package"
+    recommendation: section_in_publication
+    recommendation_label: "Use as a bounded short-note section or appendix table"
+    meta_review_score_100: 78
+    novelty_usefulness_score_100: 78
+    progress_score_100: 86
+    confidence_score_100: 82
+    evidence_kind: empirical_evaluation
+    evidence_label: "W01 linter report plus W02 table package over 23 finite rows; manager replay passed with zero mismatches"
+    started_at: "2026-05-22T21:14:46Z"
+    stopped_at: "2026-05-22T21:35:32Z"
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: "2026-05-22T21:35:32Z"
+  closed_by: "problem_102_manager"
+  close_reason: "bounded provenance linter and paper table package completed"
+  decision_basis: >-
+    Closed by manager review 2026-05-22T21:35:32Z: P102-W01 classified
+    23 named retained RSA-style certificate/control rows from P090, P091,
+    P011, and P030 with zero upstream expected-outcome drift, zero P102
+    provenance mismatches, and zero factor-bearing rows labelled as public
+    search evidence. P102-W02 mechanically packaged the W01 report into a
+    23-row paper-facing Markdown table and compact JSON guard summary with the
+    same zero-drift and zero-unsupported-public-search totals. No
+    non-speculative successor remains inside this finite provenance route
+    without broadening into new source-family selection, factor discovery,
+    relation discovery, hidden leakage detection, Coppersmith/lattice/GNFS
+    tuning, remote compute, or practical RSA-break claims.

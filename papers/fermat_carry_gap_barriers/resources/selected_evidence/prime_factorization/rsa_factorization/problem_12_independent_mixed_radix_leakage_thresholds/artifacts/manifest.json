@@ -1,0 +1,112 @@
+{
+  "artifacts": [
+    {
+      "path": "problem_12_independent_mixed_radix_leakage_thresholds/workstreams/P012-W01-independent-mixed-radix-threshold-catalogue/mixed_radix_threshold_catalogue.py",
+      "sha256": "cc203aa0c0dcab88ea25ca095927962294f165f3e1f040d4dfbba516af69de84",
+      "type": "script"
+    },
+    {
+      "path": "problem_12_independent_mixed_radix_leakage_thresholds/workstreams/P012-W01-independent-mixed-radix-threshold-catalogue/mixed_radix_threshold_results.json",
+      "sha256": "37f4ef898829e1dbcaf79b5bca539d69d0f19907b6af8e3565460977d4b7d7ae",
+      "type": "benchmark_result"
+    },
+    {
+      "path": "problem_12_independent_mixed_radix_leakage_thresholds/workstreams/P012-W01-independent-mixed-radix-threshold-catalogue/mixed_radix_threshold_selftest.json",
+      "sha256": "1e91101116b287840a9119a98c04bc6cb881d8e7eaa13f4e42051d59683ba7bf",
+      "type": "self_test_result"
+    },
+    {
+      "path": "problem_12_independent_mixed_radix_leakage_thresholds/workstreams/P012-W01-independent-mixed-radix-threshold-catalogue/RESULT.md",
+      "sha256": "1b2171a2c1a862c8e85803244cd42947f7ecaf91f3fa6334fafdd19f2acac908",
+      "type": "workstream_result"
+    },
+    {
+      "path": "problem_12_independent_mixed_radix_leakage_thresholds/workstreams/P012-W02-mixed-radix-residue-semantics-barrier/PROOF_NOTE.md",
+      "sha256": "751d49b8e2d9e38dcbd847ccb753a0a3dd1d85467c783828d37afabe3966114f",
+      "type": "proof_note"
+    },
+    {
+      "path": "problem_12_independent_mixed_radix_leakage_thresholds/workstreams/P012-W02-mixed-radix-residue-semantics-barrier/RESULT.md",
+      "sha256": "339a54df0342db9948b54cf68b3ccca4747df4999db79fc01c41852b3a82bf35",
+      "type": "workstream_result"
+    },
+    {
+      "path": "problem_12_independent_mixed_radix_leakage_thresholds/workstreams/P012-W02-mixed-radix-residue-semantics-barrier/mixed_radix_semantics_check.py",
+      "sha256": "3e13d70f2719fc30cd08b13e9292da7a5d88cfc8637693de106e5faad77e79dd",
+      "type": "script"
+    },
+    {
+      "path": "problem_12_independent_mixed_radix_leakage_thresholds/workstreams/P012-W02-mixed-radix-residue-semantics-barrier/mixed_radix_semantics_check.json",
+      "sha256": "65b4c69ff4eda91ba18ba873ec5c3509cfb6dab7210b8fff5747d76ede220aeb",
+      "type": "verification_result"
+    }
+  ],
+  "created_at": "2026-05-21T18:42:52Z",
+  "problem": "problem_12",
+  "updated_at": "2026-05-21T19:30:00Z",
+  "work_orders": [
+    {
+      "command_lines": [
+        "python3 problem_12_independent_mixed_radix_leakage_thresholds/workstreams/P012-W01-independent-mixed-radix-threshold-catalogue/mixed_radix_threshold_catalogue.py --self-test",
+        "python3 problem_12_independent_mixed_radix_leakage_thresholds/workstreams/P012-W01-independent-mixed-radix-threshold-catalogue/mixed_radix_threshold_catalogue.py --samples-per-bits 3",
+        "python3 -m json.tool problem_12_independent_mixed_radix_leakage_thresholds/workstreams/P012-W01-independent-mixed-radix-threshold-catalogue/mixed_radix_threshold_results.json >/dev/null"
+      ],
+      "id": "P012-W01-independent-mixed-radix-threshold-catalogue",
+      "sample_parameters": {
+        "bit_sizes": [
+          32,
+          48,
+          64,
+          80,
+          96
+        ],
+        "enumeration_cap": 200000,
+        "k_policy": "sorted unique {0, floor(p_bits/4), floor(p_bits/2), floor(3*p_bits/4), p_bits}",
+        "odd_moduli": [
+          3,
+          5,
+          17,
+          257,
+          65537
+        ],
+        "samples_per_bits": 3,
+        "seed": 20260521184848,
+        "source_types": [
+          "gap_mod_m",
+          "sum_mod_m",
+          "p_mod_m_control"
+        ]
+      }
+    },
+    {
+      "command_lines": [
+        "python3 problem_12_independent_mixed_radix_leakage_thresholds/workstreams/P012-W02-mixed-radix-residue-semantics-barrier/mixed_radix_semantics_check.py",
+        "python3 -m json.tool problem_12_independent_mixed_radix_leakage_thresholds/workstreams/P012-W02-mixed-radix-residue-semantics-barrier/mixed_radix_semantics_check.json >/dev/null"
+      ],
+      "id": "P012-W02-mixed-radix-residue-semantics-barrier",
+      "verification_summary": {
+        "bit_sizes": [
+          32,
+          48,
+          64,
+          80,
+          96
+        ],
+        "mismatch_count": 0,
+        "odd_moduli": [
+          3,
+          5,
+          17,
+          257,
+          65537
+        ],
+        "row_count": 1125,
+        "source_type_coverage": {
+          "gap_mod_m": 375,
+          "p_mod_m_control": 375,
+          "sum_mod_m": 375
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+claims:
+  - id: P142-C01-replay-field-permission-fixture
+    status: supported_finite_replay
+    source: P142-W01-replay-field-obligation-lean-gate
+    statement: >-
+      The P142-W01 fixture emitter replayed the P124 endpoint-boundary verdict
+      table and classified exactly 61 finite rows under the required P142
+      permission vocabulary. The checked fixture records 41
+      aggregate_only_no_endpoint rows as factor_certificate_denied, six
+      retained_rank_threshold_replay rows as replay_only_denied, eight
+      endpoint_payload_without_lattice_replay rows as
+      endpoint_without_replay_denied, three replayable_dependency_endpoint rows
+      as replayable_endpoint_allowed, and three
+      unsupported_lattice_factor_claim rows as unsupported_claim_denied.
+    scope: >-
+      Finite retained P124 endpoint-boundary rows and named local predecessor
+      artifacts only; the positive label is a finite permission predicate, not
+      an arithmetic factorization theorem.
+    evidence:
+      - workstreams/P142-W01-replay-field-obligation-lean-gate/replay_field_obligation_fixture.py
+      - workstreams/P142-W01-replay-field-obligation-lean-gate/replay_field_obligation_report.json
+      - workstreams/P142-W01-replay-field-obligation-lean-gate/replay_field_obligation_summary.csv
+      - workstreams/P142-W01-replay-field-obligation-lean-gate/RESULT.md
+      - artifacts/manifest.json
+    verification:
+      command: >-
+        python3 problem_142_prime_lattice_replay_field_formal_obligation_gate/workstreams/P142-W01-replay-field-obligation-lean-gate/replay_field_obligation_fixture.py --self-test
+      status: passed
+      emitted_rows: 61
+      inherited_drift_total: 0
+      boundary_guard_failures: 0
+      unsupported_lattice_factor_claim_promotions: 0
+      p124_verdict_counts:
+        aggregate_only_no_endpoint: 41
+        retained_rank_threshold_replay: 6
+        endpoint_payload_without_lattice_replay: 8
+        replayable_dependency_endpoint: 3
+        unsupported_lattice_factor_claim: 3
+      p142_permission_counts:
+        factor_certificate_denied: 41
+        replay_only_denied: 6
+        endpoint_without_replay_denied: 8
+        replayable_endpoint_allowed: 3
+        unsupported_claim_denied: 3
+    non_claims:
+      - practical RSA breakage
+      - new relation discovery
+      - strict all-recorded dependency replay
+      - arithmetic factorization theorem
+      - smoothness-yield improvement
+      - CVP, lattice, BKZ, LLL, Coppersmith, or GNFS progress
+      - asymptotic speed-up
+      - GPU, remote accelerator, paid API, private credential, or external factor database evidence
+  - id: P142-C02-std-only-permission-theorems
+    status: supported_formal
+    source: P142-W01-replay-field-obligation-lean-gate
+    statement: >-
+      The Std-only Lean file defines finite P124 verdict and P142 permission
+      constructors plus FactorCertificateAllowed, and proves that
+      aggregate_only_no_endpoint, retained_rank_threshold_replay,
+      endpoint_payload_without_lattice_replay, and
+      unsupported_lattice_factor_claim are denied by the finite permission
+      predicate.
+    scope: >-
+      Finite constructor-level theorem over the P124/P142 vocabulary only.
+    evidence:
+      - workstreams/P142-W01-replay-field-obligation-lean-gate/replay_field_obligation_gate.lean
+      - workstreams/P142-W01-replay-field-obligation-lean-gate/RESULT.md
+    verification:
+      command: >-
+        lean problem_142_prime_lattice_replay_field_formal_obligation_gate/workstreams/P142-W01-replay-field-obligation-lean-gate/replay_field_obligation_gate.lean
+      status: passed
+      theorem_names:
+        - P142ReplayFieldObligation.aggregateOnlyNoEndpoint_denied
+        - P142ReplayFieldObligation.retainedRankThresholdReplay_denied
+        - P142ReplayFieldObligation.endpointPayloadWithoutLatticeReplay_denied
+        - P142ReplayFieldObligation.unsupportedLatticeFactorClaim_denied
+        - P142ReplayFieldObligation.deniedVerdicts_not_factor_certificates
+        - P142ReplayFieldObligation.replayableDependencyEndpoint_permission
+        - P142ReplayFieldObligation.replayableDependencyEndpoint_finite_permission_example
+      imports:
+        - Std
+      placeholders_or_forbidden_declarations: 0
+    non_claims:
+      - general lattice/CVP impossibility theorem
+      - proof that any row factors a named RSA modulus
+      - practical RSA breakage
+      - solver benchmark or asymptotic claim

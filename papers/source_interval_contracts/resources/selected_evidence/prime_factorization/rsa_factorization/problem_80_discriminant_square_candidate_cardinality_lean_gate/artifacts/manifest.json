@@ -1,0 +1,49 @@
+{
+  "artifacts": [
+    {
+      "path": "problem_80_discriminant_square_candidate_cardinality_lean_gate/workstreams/P080-W01-congruence-cardinality-lean-and-30-row-replay/CongruenceCandidateCount.lean",
+      "sha256": "c7beed94ffb544c9e6d18fcbdb23f07820fe5cd28881026e79d295e6216d52a5",
+      "kind": "lean",
+      "command": "lean problem_80_discriminant_square_candidate_cardinality_lean_gate/workstreams/P080-W01-congruence-cardinality-lean-and-30-row-replay/CongruenceCandidateCount.lean",
+      "parameters": {
+        "theorem_scope": "explicit first in-range representative; list enumeration length and membership/congruence validity",
+        "full_filtered_interval_cardinality_claimed": false
+      }
+    },
+    {
+      "path": "problem_80_discriminant_square_candidate_cardinality_lean_gate/workstreams/P080-W01-congruence-cardinality-lean-and-30-row-replay/replay_congruence_counts.py",
+      "sha256": "9245bd637f3c65d60f50e604bbeca483bd167bed156fef4fa06be97ccabe0c87",
+      "kind": "script",
+      "command": "python3 problem_80_discriminant_square_candidate_cardinality_lean_gate/workstreams/P080-W01-congruence-cardinality-lean-and-30-row-replay/replay_congruence_counts.py --self-test",
+      "parameters": {
+        "target_moduli": [105, 256],
+        "source_rows": "P058 stored rows",
+        "grouped_comparison": "P064 grouped_by_modulus for target_moduli"
+      }
+    },
+    {
+      "path": "problem_80_discriminant_square_candidate_cardinality_lean_gate/workstreams/P080-W01-congruence-cardinality-lean-and-30-row-replay/p080_w01_replay_report.json",
+      "sha256": "0560a45faa9e97061dee02785e1c8607237af693c3165e4cf0c50db6c1ee4002",
+      "kind": "report",
+      "command": "python3 -m json.tool problem_80_discriminant_square_candidate_cardinality_lean_gate/workstreams/P080-W01-congruence-cardinality-lean-and-30-row-replay/p080_w01_replay_report.json >/dev/null",
+      "parameters": {
+        "row_count": 30,
+        "row_mismatch_count": 0,
+        "p064_group_mismatch_count": 0,
+        "candidate_count_semantics": "congruence count only; not square-filtered"
+      }
+    },
+    {
+      "path": "problem_80_discriminant_square_candidate_cardinality_lean_gate/workstreams/P080-W01-congruence-cardinality-lean-and-30-row-replay/RESULT.md",
+      "sha256": "f33f9852aa48256a62e4a9f1f67a4f7e4f19af61b4be304599fed41f8dda1737",
+      "kind": "result_note",
+      "command": "manual review note",
+      "parameters": {
+        "claim_boundary": "explicit side information and finite congruence-candidate counts only"
+      }
+    }
+  ],
+  "created_at": "2026-05-22T11:02:30Z",
+  "updated_at": "2026-05-22T11:05:40Z",
+  "problem": "problem_80"
+}

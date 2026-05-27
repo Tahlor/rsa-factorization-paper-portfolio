@@ -1,0 +1,515 @@
+{
+  "claim_boundary": "Candidate-discriminant ambiguity under explicit residue side information only; no ordinary RSA leakage, factoring method, or multiple factor-pair claim.",
+  "family": {
+    "bit_sizes": [
+      32,
+      48,
+      64,
+      80,
+      96
+    ],
+    "minimum_recomputed_congruence_count": 67104768,
+    "modulus": 16,
+    "row_count": 15
+  },
+  "selection": {
+    "ranked_moduli": [
+      {
+        "distinct_bit_sizes": 5,
+        "minimum_candidate_space_size": 67104768,
+        "modulus": 16,
+        "row_count": 15
+      },
+      {
+        "distinct_bit_sizes": 5,
+        "minimum_candidate_space_size": 16776192,
+        "modulus": 64,
+        "row_count": 15
+      },
+      {
+        "distinct_bit_sizes": 5,
+        "minimum_candidate_space_size": 10225488,
+        "modulus": 105,
+        "row_count": 15
+      },
+      {
+        "distinct_bit_sizes": 5,
+        "minimum_candidate_space_size": 4194048,
+        "modulus": 256,
+        "row_count": 15
+      },
+      {
+        "distinct_bit_sizes": 5,
+        "minimum_candidate_space_size": 929590,
+        "modulus": 1155,
+        "row_count": 15
+      }
+    ],
+    "selection_rule": "Filter residue rows with modulus > 1, candidate_space_size > 1, and multiple_candidate_d_for_fixed_sample=true; rank by (distinct bit sizes, row count, minimum candidate_space_size, modulus).",
+    "selection_score": {
+      "distinct_bit_sizes": 5,
+      "minimum_candidate_space_size": 67104768,
+      "modulus": 16,
+      "row_count": 15
+    }
+  },
+  "source": {
+    "p015_work_order_id": "P015-W01-discriminant-residue-catalogue",
+    "path": "problem_15_discriminant_residue_ambiguity_barrier/workstreams/P015-W01-discriminant-residue-catalogue/discriminant_residue_catalogue_results.json",
+    "sha256": "fb3bbb4ecd46c48887397eb915edb10214fda3ea383efe96947feebb61ec4ce5"
+  },
+  "verified_predicate": "For each selected row, at least two natural numbers D in [L,H] satisfy D % M = residue; counts are recomputed exactly from L,H,M,r.",
+  "witnesses": [
+    {
+      "factor_pair_status": "not asserted; candidates are verified only as interval members satisfying D % M = residue",
+      "public_sample_context": {
+        "N": 3649380487,
+        "candidate_d_bounds": {
+          "high": 1073676289,
+          "low": 0
+        },
+        "exact_D": 84162276
+      },
+      "recomputed_congruence_count": 67104768,
+      "residue_predicate": {
+        "modulus": 16,
+        "residue": 4
+      },
+      "source_candidate_examples_prefix": [
+        4,
+        20
+      ],
+      "source_candidate_space_size": 67104768,
+      "source_row": {
+        "bit_size": 32,
+        "leakage_model": "residue",
+        "sample_id": "b32_s1"
+      },
+      "witness_candidate_D_values": [
+        4,
+        20
+      ]
+    },
+    {
+      "factor_pair_status": "not asserted; candidates are verified only as interval members satisfying D % M = residue",
+      "public_sample_context": {
+        "N": 2751731527,
+        "candidate_d_bounds": {
+          "high": 1073676289,
+          "low": 0
+        },
+        "exact_D": 341288676
+      },
+      "recomputed_congruence_count": 67104768,
+      "residue_predicate": {
+        "modulus": 16,
+        "residue": 4
+      },
+      "source_candidate_examples_prefix": [
+        4,
+        20
+      ],
+      "source_candidate_space_size": 67104768,
+      "source_row": {
+        "bit_size": 32,
+        "leakage_model": "residue",
+        "sample_id": "b32_s2"
+      },
+      "witness_candidate_D_values": [
+        4,
+        20
+      ]
+    },
+    {
+      "factor_pair_status": "not asserted; candidates are verified only as interval members satisfying D % M = residue",
+      "public_sample_context": {
+        "N": 2252973017,
+        "candidate_d_bounds": {
+          "high": 1073676289,
+          "low": 0
+        },
+        "exact_D": 334743616
+      },
+      "recomputed_congruence_count": 67104769,
+      "residue_predicate": {
+        "modulus": 16,
+        "residue": 0
+      },
+      "source_candidate_examples_prefix": [
+        0,
+        16
+      ],
+      "source_candidate_space_size": 67104769,
+      "source_row": {
+        "bit_size": 32,
+        "leakage_model": "residue",
+        "sample_id": "b32_s3"
+      },
+      "witness_candidate_D_values": [
+        0,
+        16
+      ]
+    },
+    {
+      "factor_pair_status": "not asserted; candidates are verified only as interval members satisfying D % M = residue",
+      "public_sample_context": {
+        "N": 203419015766767,
+        "candidate_d_bounds": {
+          "high": 70368727400449,
+          "low": 0
+        },
+        "exact_D": 2147883700356
+      },
+      "recomputed_congruence_count": 4398045462528,
+      "residue_predicate": {
+        "modulus": 16,
+        "residue": 4
+      },
+      "source_candidate_examples_prefix": [
+        4,
+        20
+      ],
+      "source_candidate_space_size": 4398045462528,
+      "source_row": {
+        "bit_size": 48,
+        "leakage_model": "residue",
+        "sample_id": "b48_s1"
+      },
+      "witness_candidate_D_values": [
+        4,
+        20
+      ]
+    },
+    {
+      "factor_pair_status": "not asserted; candidates are verified only as interval members satisfying D % M = residue",
+      "public_sample_context": {
+        "N": 204080863576691,
+        "candidate_d_bounds": {
+          "high": 70368727400449,
+          "low": 0
+        },
+        "exact_D": 8302431383236
+      },
+      "recomputed_congruence_count": 4398045462528,
+      "residue_predicate": {
+        "modulus": 16,
+        "residue": 4
+      },
+      "source_candidate_examples_prefix": [
+        4,
+        20
+      ],
+      "source_candidate_space_size": 4398045462528,
+      "source_row": {
+        "bit_size": 48,
+        "leakage_model": "residue",
+        "sample_id": "b48_s2"
+      },
+      "witness_candidate_D_values": [
+        4,
+        20
+      ]
+    },
+    {
+      "factor_pair_status": "not asserted; candidates are verified only as interval members satisfying D % M = residue",
+      "public_sample_context": {
+        "N": 192713793529421,
+        "candidate_d_bounds": {
+          "high": 70368727400449,
+          "low": 0
+        },
+        "exact_D": 8936488444816
+      },
+      "recomputed_congruence_count": 4398045462529,
+      "residue_predicate": {
+        "modulus": 16,
+        "residue": 0
+      },
+      "source_candidate_examples_prefix": [
+        0,
+        16
+      ],
+      "source_candidate_space_size": 4398045462529,
+      "source_row": {
+        "bit_size": 48,
+        "leakage_model": "residue",
+        "sample_id": "b48_s3"
+      },
+      "witness_candidate_D_values": [
+        0,
+        16
+      ]
+    },
+    {
+      "factor_pair_status": "not asserted; candidates are verified only as interval members satisfying D % M = residue",
+      "public_sample_context": {
+        "N": 11884727261650824913,
+        "candidate_d_bounds": {
+          "high": 4611686014132420609,
+          "low": 0
+        },
+        "exact_D": 1692385852661305344
+      },
+      "recomputed_congruence_count": 288230375883276289,
+      "residue_predicate": {
+        "modulus": 16,
+        "residue": 0
+      },
+      "source_candidate_examples_prefix": [
+        0,
+        16
+      ],
+      "source_candidate_space_size": 288230375883276289,
+      "source_row": {
+        "bit_size": 64,
+        "leakage_model": "residue",
+        "sample_id": "b64_s1"
+      },
+      "witness_candidate_D_values": [
+        0,
+        16
+      ]
+    },
+    {
+      "factor_pair_status": "not asserted; candidates are verified only as interval members satisfying D % M = residue",
+      "public_sample_context": {
+        "N": 9873232375652594491,
+        "candidate_d_bounds": {
+          "high": 4611686014132420609,
+          "low": 0
+        },
+        "exact_D": 882258509153268900
+      },
+      "recomputed_congruence_count": 288230375883276288,
+      "residue_predicate": {
+        "modulus": 16,
+        "residue": 4
+      },
+      "source_candidate_examples_prefix": [
+        4,
+        20
+      ],
+      "source_candidate_space_size": 288230375883276288,
+      "source_row": {
+        "bit_size": 64,
+        "leakage_model": "residue",
+        "sample_id": "b64_s2"
+      },
+      "witness_candidate_D_values": [
+        4,
+        20
+      ]
+    },
+    {
+      "factor_pair_status": "not asserted; candidates are verified only as interval members satisfying D % M = residue",
+      "public_sample_context": {
+        "N": 9476676087404008789,
+        "candidate_d_bounds": {
+          "high": 4611686014132420609,
+          "low": 0
+        },
+        "exact_D": 3999468769639027344
+      },
+      "recomputed_congruence_count": 288230375883276289,
+      "residue_predicate": {
+        "modulus": 16,
+        "residue": 0
+      },
+      "source_candidate_examples_prefix": [
+        0,
+        16
+      ],
+      "source_candidate_space_size": 288230375883276289,
+      "source_row": {
+        "bit_size": 64,
+        "leakage_model": "residue",
+        "sample_id": "b64_s3"
+      },
+      "witness_candidate_D_values": [
+        0,
+        16
+      ]
+    },
+    {
+      "factor_pair_status": "not asserted; candidates are verified only as interval members satisfying D % M = residue",
+      "public_sample_context": {
+        "N": 617328287636922694783393,
+        "candidate_d_bounds": {
+          "high": 302231454902557782048769,
+          "low": 0
+        },
+        "exact_D": 3488978528845288706304
+      },
+      "recomputed_congruence_count": 18889465931409861378049,
+      "residue_predicate": {
+        "modulus": 16,
+        "residue": 0
+      },
+      "source_candidate_examples_prefix": [
+        0,
+        16
+      ],
+      "source_candidate_space_size": 18889465931409861378049,
+      "source_row": {
+        "bit_size": 80,
+        "leakage_model": "residue",
+        "sample_id": "b80_s1"
+      },
+      "witness_candidate_D_values": [
+        0,
+        16
+      ]
+    },
+    {
+      "factor_pair_status": "not asserted; candidates are verified only as interval members satisfying D % M = residue",
+      "public_sample_context": {
+        "N": 651671996826832765768969,
+        "candidate_d_bounds": {
+          "high": 302231454902557782048769,
+          "low": 0
+        },
+        "exact_D": 94002001232439526689024
+      },
+      "recomputed_congruence_count": 18889465931409861378049,
+      "residue_predicate": {
+        "modulus": 16,
+        "residue": 0
+      },
+      "source_candidate_examples_prefix": [
+        0,
+        16
+      ],
+      "source_candidate_space_size": 18889465931409861378049,
+      "source_row": {
+        "bit_size": 80,
+        "leakage_model": "residue",
+        "sample_id": "b80_s2"
+      },
+      "witness_candidate_D_values": [
+        0,
+        16
+      ]
+    },
+    {
+      "factor_pair_status": "not asserted; candidates are verified only as interval members satisfying D % M = residue",
+      "public_sample_context": {
+        "N": 711018119591154703919027,
+        "candidate_d_bounds": {
+          "high": 302231454902557782048769,
+          "low": 0
+        },
+        "exact_D": 164864465494186951776196
+      },
+      "recomputed_congruence_count": 18889465931409861378048,
+      "residue_predicate": {
+        "modulus": 16,
+        "residue": 4
+      },
+      "source_candidate_examples_prefix": [
+        4,
+        20
+      ],
+      "source_candidate_space_size": 18889465931409861378048,
+      "source_row": {
+        "bit_size": 80,
+        "leakage_model": "residue",
+        "sample_id": "b80_s3"
+      },
+      "witness_candidate_D_values": [
+        4,
+        20
+      ]
+    },
+    {
+      "factor_pair_status": "not asserted; candidates are verified only as interval members satisfying D % M = residue",
+      "public_sample_context": {
+        "N": 45940083770499531928534397729,
+        "candidate_d_bounds": {
+          "high": 19807040628565802923409276929,
+          "low": 0
+        },
+        "exact_D": 7566137799361813360101611584
+      },
+      "recomputed_congruence_count": 1237940039285362682713079809,
+      "residue_predicate": {
+        "modulus": 16,
+        "residue": 0
+      },
+      "source_candidate_examples_prefix": [
+        0,
+        16
+      ],
+      "source_candidate_space_size": 1237940039285362682713079809,
+      "source_row": {
+        "bit_size": 96,
+        "leakage_model": "residue",
+        "sample_id": "b96_s1"
+      },
+      "witness_candidate_D_values": [
+        0,
+        16
+      ]
+    },
+    {
+      "factor_pair_status": "not asserted; candidates are verified only as interval members satisfying D % M = residue",
+      "public_sample_context": {
+        "N": 40114442233912723058937780097,
+        "candidate_d_bounds": {
+          "high": 19807040628565802923409276929,
+          "low": 0
+        },
+        "exact_D": 9702308473459469604244892736
+      },
+      "recomputed_congruence_count": 1237940039285362682713079809,
+      "residue_predicate": {
+        "modulus": 16,
+        "residue": 0
+      },
+      "source_candidate_examples_prefix": [
+        0,
+        16
+      ],
+      "source_candidate_space_size": 1237940039285362682713079809,
+      "source_row": {
+        "bit_size": 96,
+        "leakage_model": "residue",
+        "sample_id": "b96_s2"
+      },
+      "witness_candidate_D_values": [
+        0,
+        16
+      ]
+    },
+    {
+      "factor_pair_status": "not asserted; candidates are verified only as interval members satisfying D % M = residue",
+      "public_sample_context": {
+        "N": 41538160795636840001696909311,
+        "candidate_d_bounds": {
+          "high": 19807040628565802923409276929,
+          "low": 0
+        },
+        "exact_D": 1543620096868362140043116100
+      },
+      "recomputed_congruence_count": 1237940039285362682713079808,
+      "residue_predicate": {
+        "modulus": 16,
+        "residue": 4
+      },
+      "source_candidate_examples_prefix": [
+        4,
+        20
+      ],
+      "source_candidate_space_size": 1237940039285362682713079808,
+      "source_row": {
+        "bit_size": 96,
+        "leakage_model": "residue",
+        "sample_id": "b96_s3"
+      },
+      "witness_candidate_D_values": [
+        4,
+        20
+      ]
+    }
+  ],
+  "work_order_id": "P026-W01-residue-ambiguity-family"
+}

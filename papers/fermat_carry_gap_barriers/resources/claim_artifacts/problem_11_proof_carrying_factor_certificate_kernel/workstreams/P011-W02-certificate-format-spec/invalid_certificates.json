@@ -1,0 +1,26 @@
+{
+  "fixture_set": "invalid_certificates",
+  "cases": [
+    {
+      "name": "bad_direct_product_mismatched_product",
+      "expected": "reject",
+      "expected_error_contains": "product_equality.d_times_e",
+      "certificate": {
+        "format": "p011-factor-certificate-v1",
+        "variant": "direct_product",
+        "N": 21,
+        "d": 5,
+        "e": 7,
+        "product_equality": {
+          "d_times_e": 21,
+          "N": 21
+        },
+        "strict_bounds": {
+          "one_lt_d": true,
+          "d_lt_N": true
+        }
+      }
+    }
+  ]
+}
+

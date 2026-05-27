@@ -1,0 +1,121 @@
+{
+  "artifacts": [
+    {
+      "aggregate_counts": {
+        "direct_baseline_label": {
+          "Keep only as a declared-independent-source control; require provenance before algorithmic promotion.": 1,
+          "P020-W03 direct residue-class enumeration": 1,
+          "Reject as P001/P020 public-product rewrite; compare only against Fermat-square or divisibility testing.": 1,
+          "Use direct interval or candidate enumeration induced by the supplied truncation/approximation.": 1,
+          "balanced_product_rewrite": 1,
+          "declared-residue direct enumeration requirement": 1,
+          "direct Fermat/midpoint offset enumeration": 1,
+          "fermat_rewrite": 1,
+          "hybrid_side_information": 1,
+          "known_partial_prime_bits": 2,
+          "square_gap_residue_filter": 1
+        },
+        "p024_present": {
+          "False": 3,
+          "True": 9
+        },
+        "p079_covered": {
+          "False": 5,
+          "True": 7
+        },
+        "readiness_verdict": {
+          "control_declared_source_only": 3,
+          "reject_direct_baseline_dominated": 2,
+          "reject_public_rewrite": 5,
+          "reject_redundant_source": 2
+        },
+        "reason_codes": {
+          "direct_baseline_control_only": 3,
+          "direct_baseline_dominated": 2,
+          "direct_baseline_present_classification_only": 7,
+          "formal_p079_covered": 7,
+          "formal_p079_missing": 5,
+          "source_declared_nonpublic": 5,
+          "source_public_product_rewrite": 5,
+          "source_redundant_or_overlapping_declared_leak": 2,
+          "support_finite_nonempty_duplicate_free": 12
+        },
+        "source_class_or_taxonomy": {
+          "explicit_leak_system": 2,
+          "independent_small_root_input": 3,
+          "overlapping_or_redundant_leak": 2,
+          "public_product_rewrite": 5
+        }
+      },
+      "claim_boundary": "Finite source/support/direct-baseline readiness classification for named Coppersmith-style rows only; no LLL/BKZ success, root recovery, lattice follow-up, ordinary-RSA leakage, practical RSA break, or factorization is claimed.",
+      "command_lines": [
+        "python3 problem_85_coppersmith_template_support_readiness_gate/workstreams/P085-W01-coppersmith-template-readiness-linter/coppersmith_template_readiness_linter.py --self-test",
+        "python3 problem_85_coppersmith_template_support_readiness_gate/workstreams/P085-W01-coppersmith-template-readiness-linter/coppersmith_template_readiness_linter.py --update-manifest",
+        "python3 -m json.tool problem_85_coppersmith_template_support_readiness_gate/workstreams/P085-W01-coppersmith-template-readiness-linter/coppersmith_template_readiness_verdicts.json >/dev/null",
+        "python3 -m json.tool problem_85_coppersmith_template_support_readiness_gate/artifacts/manifest.json >/dev/null"
+      ],
+      "id": "P085-W01-coppersmith-template-readiness-linter",
+      "outputs": [
+        {
+          "path": "problem_85_coppersmith_template_support_readiness_gate/workstreams/P085-W01-coppersmith-template-readiness-linter/coppersmith_template_readiness_linter.py",
+          "sha256": "b668475e7dcf52206fa15823418190ef13b2c4c09ec8ceb7124e35c830b92ca7"
+        },
+        {
+          "path": "problem_85_coppersmith_template_support_readiness_gate/workstreams/P085-W01-coppersmith-template-readiness-linter/coppersmith_template_readiness_verdicts.json",
+          "sha256": "04407371576b3394c6262cca93f11c2c5acb8e3ae8e948d4aed8de5d5e62bb77"
+        },
+        {
+          "path": "problem_85_coppersmith_template_support_readiness_gate/workstreams/P085-W01-coppersmith-template-readiness-linter/coppersmith_template_readiness_summary.csv",
+          "sha256": "b6a71fbd9b7bcb107cefdd213b12242bb2cc8eb6ca7baa61602fa100286e4979"
+        },
+        {
+          "path": "problem_85_coppersmith_template_support_readiness_gate/workstreams/P085-W01-coppersmith-template-readiness-linter/RESULT.md",
+          "sha256": "4d53541e4c3a782e7e8d8b09c14163e0c20051555f0d6942692dfb67e1800b62"
+        }
+      ],
+      "parameters": {
+        "input_paths": {
+          "p024": "problem_24_coppersmith_template_source_audit/workstreams/P024-W01-template-source-audit-table/template_source_audit_report.json",
+          "p057": "problem_57_coppersmith_sumset_monomial_budget_gate/workstreams/P057-W01-sumset-monomial-budget-audit/sumset_monomial_budget_audit_report.json",
+          "p079": "problem_79_coppersmith_sumset_support_lower_bound_formal_gate/workstreams/P079-W01-support-sumset-lower-bound-formal-gate/support_sumset_replay_result.json"
+        },
+        "join_key": "name",
+        "reason_code_vocabulary": [
+          "direct_baseline_control_only",
+          "direct_baseline_dominated",
+          "direct_baseline_missing",
+          "direct_baseline_present_classification_only",
+          "formal_p079_covered",
+          "formal_p079_missing",
+          "source_declared_nonpublic",
+          "source_missing_or_unknown",
+          "source_public_product_rewrite",
+          "source_redundant_or_overlapping_declared_leak",
+          "support_duplicate_or_count_mismatch",
+          "support_finite_nonempty_duplicate_free",
+          "support_missing_or_empty"
+        ],
+        "verdict_vocabulary": [
+          "reject_public_rewrite",
+          "reject_redundant_source",
+          "reject_direct_baseline_dominated",
+          "control_declared_source_only",
+          "reject_missing_formal_coverage",
+          "reject_missing_direct_baseline",
+          "ready_for_narrow_followup"
+        ]
+      },
+      "row_counts": {
+        "p024_rows": 9,
+        "p024_rows_joined_to_p057": 9,
+        "p057_rows": 12,
+        "p079_rows": 7,
+        "p079_rows_joined_to_p057": 7,
+        "verdict_rows": 12
+      },
+      "type": "coppersmith_template_readiness_linter"
+    }
+  ],
+  "created_at": "2026-05-22T12:41:18Z",
+  "problem": "problem_85"
+}

@@ -1,0 +1,87 @@
+problem:
+  id: problem_92
+  title: "Public Fermat Window Policy Normal-Form Gate"
+  slug: public_fermat_window_policy_normal_form_gate
+  created_at: 2026-05-22T16:49:28Z
+  source_candidate: "candidate_public_fermat_window_policy_normal_form_gate_20260522T164158Z"
+  contribution_route: "unpublished_formalization"
+  source_type: "self_originated"
+  summary: |-
+    Classify close-prime square-method windows by whether their endpoints are public functions of N or supplied gap knowledge.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "lean_proof"
+  success_metric: |-
+    A CPU report classifies all 25 P090 rows plus at least 12 generated policy specs with zero endpoint-source mismatches and zero strict-reduction claims for public-only windows; success additionally requires a Lean-checked normal-form lemma or a precise Lean blocker.
+  baseline: |-
+    P090 close-prime public-window source classifier, P055 close-prime square-method Fermat gate, P078 first-success Lean replay, P013 Fermat first-success certificate, and P025 balanced-gap offset lower bound.
+  selection_score: "8"
+  selection_rationale: |-
+    Novelty: moves from row-level close-prime source labels to a reusable endpoint-policy contract. Importance: close-prime square-method proposals often hide supplied gap knowledge in window endpoints. Tractability: the first artifact is a finite JSON policy replay plus a small Lean skeleton over interval/window definitions.
+  first_artifact: |-
+    Define a compact policy-spec format for close-prime square-method window endpoints, replay the P090/P055 rows plus generated public/supplied controls, and optionally Lean-check a normal-form lemma that a public inclusive Fermat window is not a strict close-prime improvement without an explicitly supplied endpoint source.
+  claim_boundary: |-
+    Claims are limited to finite window-policy source classification and a theorem-shaped normal form for supplied versus public endpoints. No average-case RSA theorem, public close-prime detector, prime-distribution assumption, GNFS/Coppersmith/lattice work, or practical RSA break is claimed.
+  stop_condition: |-
+    Stop if policy endpoints cannot be represented without using hidden p/q or gap data, if the artifact only repeats P090 row labels without a reusable policy spec, or if generated controls require distributional prime assumptions.
+  paper_potential: |-
+    Short note potential: State a reusable normal form for close-prime square-method window claims, separating public endpoint policies from supplied gap/window knowledge. The result would be publication-triage friendly because it has a concrete replay table, a proof-shaped boundary, and a clear negative claim: public-only windows cannot be counted as strict close-prime recovery unless the endpoint policy itself is a new public mechanism.
+  next_thread_to_tug: |-
+    Draft the endpoint-policy fields, replay the P090 classifier report, add generated public-only and supplied-gap controls, and try a Lean lemma for inclusive Fermat-window containment.
+  right_problem_rationale: |-
+    Fits the frontier as a precise source-boundary barrier around close-prime square-method factorization claims after P090 closed the stored-row classifier.
+  deprecation_check: |-
+    Deprecate before promotion if an active or closed problem already covers this exact gate, if the first artifact cannot remain CPU-local or Lean-checkable, or if the claim would require bounties, leaderboards, routine GNFS tuning, GPU/remote acceleration, paid APIs, private credentials, or a practical RSA-break assertion beyond the stated boundary.
+  source_motivation: |-
+    P090 closed the stored P055 source-label gate and explicitly noted that any successor needs a new independently specified public window policy. This candidate tests that next boundary at the policy-spec level before any close-prime window route is promoted.
+  data_and_compute_plan: |-
+    CPU-local JSON replay and a small Lean skeleton over local artifacts only; no remote compute, GPU work, paid APIs, private credentials, broad prime sampling, Coppersmith/lattice work, or GNFS tuning.
+  source_paths_or_urls:
+    - problem_90_close_prime_public_window_source_gate/STATUS.md
+    - problem_90_close_prime_public_window_source_gate/workstreams/P090-W01-public-window-source-classifier/public_window_source_classifier_report.json
+    - problem_55_close_prime_square_method_fermat_gate/workstreams/P055-W01-close-prime-square-method-fermat-gate/close_prime_square_gate_report.json
+    - problem_78_close_prime_square_method_first_success_lean_gate/workstreams/P078-W01-close-prime-first-success-lean-replay/close_prime_recurrence_first_success.lean
+    - problem_25_balanced_gap_fermat_offset_lower_bound/workstreams/P025-W01-balanced-gap-offset-lower-bound/balanced_gap_offset_lower_bound.lean
+  publication_triage:
+    schema_version: publication_triage_v1
+    source: manager_close_review
+    abstract: |-
+      Problem 92 closed after W01 turned the P090 close-prime row-level source-label gate into a reusable endpoint-policy normal form. The checked CPU replay normalizes all 25 P090 records plus 20 deterministic generated policy specs, with zero endpoint-source mismatches, zero public-only strict-reduction flags, zero supplied-window public-recovery records, and zero factor-seeded supported public claims. A small Lean theorem also checks the interval-count fact that an inclusive Fermat prefix is not a strict candidate-count reduction under inclusive Fermat accounting. The result is finite policy-gate evidence, not a public close-prime factoring method.
+    what_happened: "W01 completed and manager verification re-ran the CPU replay, JSON validation, Lean check, forbidden-token scan, and manifest SHA256 coverage check successfully."
+    why_it_matters: |-
+      Close-prime square-method proposals can accidentally hide supplied gap or factor information in their window endpoints. This gate gives reviewers a concrete normal form: public windows stay public functions of N and predeclared metadata, supplied windows are labelled as side information, and factor-seeded windows are rejected from public recovery claims.
+    stopped_because: "The recorded success metric was met, and no narrow successor remains without either specifying a genuinely new public endpoint policy or widening beyond the finite close-prime Fermat-window source-boundary claim."
+    stop_category: goal_achieved
+    stop_label: "success metric met"
+    recommendation: section_in_publication
+    recommendation_label: "Use as a section-level normal-form gate"
+    meta_review_score_100: 82
+    novelty_usefulness_score_100: 80
+    progress_score_100: 90
+    confidence_score_100: 88
+    evidence_kind: mixed_evidence
+    evidence_label: "CPU policy replay plus Lean interval-count normal-form lemma"
+    started_at: "2026-05-22T16:49:28Z"
+    stopped_at: "2026-05-22T17:04:09Z"
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: "2026-05-22T17:04:09Z"
+  closed_by: "problem_92_manager"
+  close_reason: "success metric met; policy normal-form gate complete"
+  close_decision_basis: |-
+    P092-W01 met the problem success metric by normalizing all 25 P090
+    source-label records plus 20 deterministic generated endpoint-policy specs
+    into a compact policy normal form with zero endpoint-source mismatches,
+    zero public-only strict-reduction flags, zero supplied-window public-recovery
+    records, and zero factor-seeded supported public claims. The standalone
+    Lean file checks `inclusive_fermat_prefix_not_strict_reduction`, a local
+    interval-count lemma showing that an inclusive Fermat prefix is not a strict
+    candidate-count reduction under inclusive Fermat accounting. Manager
+    verification on 2026-05-22T17:04:09Z re-ran the replay self-test, JSON
+    validations, Lean check, forbidden-token scan, and manifest SHA256 coverage
+    check successfully. No narrow successor remains inside the P092 claim
+    boundary without a newly specified public endpoint policy or scope widening
+    into unsupported benchmarking, source generation, Coppersmith/lattice/GNFS,
+    remote compute, paid/private resources, or practical RSA-break assertions.

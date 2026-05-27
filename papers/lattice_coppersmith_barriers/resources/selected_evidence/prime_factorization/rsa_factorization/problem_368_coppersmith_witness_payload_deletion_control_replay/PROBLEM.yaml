@@ -1,0 +1,85 @@
+problem:
+  id: problem_368
+  title: "Coppersmith Witness-Payload Deletion Control Replay"
+  slug: coppersmith_witness_payload_deletion_control_replay
+  created_at: 2026-05-24T02:13:19Z
+  source_candidate: "candidate_coppersmith_witness_payload_deletion_control_replay_20260524T020300Z"
+  contribution_route: "barrier_result"
+  source_type: "self_originated"
+  summary: |-
+    Replay Coppersmith witness-payload deletion controls as a no-root-recovery barrier.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "empirical_demo"
+  success_metric: |-
+    Recompute P298/P308 family rows and P243/P257/P266 deletion/minimality verdicts, preserve zero root-recovery-ready rows, zero endpoint-ready rows, zero retained witness-payload-positive unsupported rows, and zero Coppersmith-execution counters.
+  baseline: |-
+    P243 deletion controls, P257 Lean guard, P266 independent verifier, P298 family index, P308 no-root-recovery matrix, and P349 aggregate join-gap surface.
+  selection_score: "8"
+  selection_rationale: |-
+    Good barrier candidate because it reinforces the exact witness-payload prerequisite. Non-specialist triage: Coppersmith-shaped rows are not attacks when the root witness payload is absent or deleted.
+  first_artifact: |-
+    A second-implementation replay report over P243/P257/P266/P298/P308 comparing P349 only for final aggregate no-root-recovery consistency.
+  claim_boundary: |-
+    Finite Coppersmith template, witness-payload, deletion-control, family-index, no-root-recovery, endpoint-readiness, and theorem-label rows only. No Coppersmith execution, lattice reduction, root search, factor recovery, GNFS tuning, GPU/remote compute, paid/private resources, bounties, leaderboards, or practical RSA-break claim is in scope.
+  stop_condition: |-
+    Stop if P243/P257/P266/P298/P308 row identities cannot be replayed without importing P349, if readiness counters drift, or if progress requires running Coppersmith/lattice algorithms.
+  paper_potential: |-
+    Appendix potential: Coppersmith witness-payload deletion replay. It would provide an independent count table showing that deleted or missing witness payloads cannot be promoted to root-recovery readiness.
+  next_thread_to_tug: |-
+    Rebuild deletion-control verdicts from P243/P257/P266, join them to P298/P308 family rows, and keep P349 as held-out aggregate comparison.
+  right_problem_rationale: |-
+    Fits preferred Coppersmith barrier tracks with a CPU-local first artifact.
+  deprecation_check: |-
+    Deprecate if P349 is extended with deletion-control independent replay coverage.
+  source_motivation: |-
+    P349 closed the aggregate join-gap surface, while P243/P257/P266/P298/P308 contain the deletion-control chain that explains why missing witness payloads do not become Coppersmith root-recovery evidence.
+  data_and_compute_plan: |-
+    CPU-local CSV/JSON/Lean-source reconciliation; no polynomial construction or reduction.
+  source_paths_or_urls:
+    - problem_243_coppersmith_witness_payload_deletion_controls/workstreams/P243-W01-witness-payload-deletion-controls/p243_witness_payload_deletion_report.json
+    - problem_257_coppersmith_witness_payload_minimality_lean_guard/workstreams/P257-W01-coppersmith-witness-payload-minimality-lean-guard/P257CoppersmithWitnessPayloadMinimalityGuard.lean
+    - problem_266_coppersmith_witness_minimality_independent_verifier/workstreams/P266-W01-coppersmith-witness-minimality-independent-verifier/p266_coppersmith_witness_minimality_independent_report.json
+    - problem_298_coppersmith_witness_payload_deletion_family_index/workstreams/P298-W01-coppersmith-witness-payload-family-index/p298_coppersmith_witness_payload_family_index_report.json
+    - problem_308_coppersmith_witness_payload_no_root_recovery_matrix/workstreams/P308-W01-p298-spined-no-root-recovery-matrix/p308_no_root_recovery_matrix_report.json
+    - problem_349_coppersmith_aggregate_join_gap_lean_surface/workstreams/P349-W01-aggregate-join-gap-lean-surface/p349_aggregate_join_gap_lean_surface_report.json
+  publication_triage:
+    schema_version: publication_triage_v1
+    source: manager_closure_20260524T024040Z
+    abstract: |-
+      Problem 368 completed a deterministic CPU-local replay of the Coppersmith witness-payload deletion-control chain. The checker independently reconciles 4,098 P243/P257/P266 mutation rows and 14 P298/P308 family rows representing 4,098 joined rows, with zero endpoint-ready rows, zero root-recovery-ready rows, zero retained witness-payload-positive unsupported rows, zero Coppersmith executions, and zero unsupported P368 promotions. P349 was used only as a held-out aggregate comparison and agreed. This is a bounded barrier result: deleted or missing witness payload rows remain fail-closed in the named finite chain, but no root recovery, lattice/Coppersmith execution success, factor recovery, asymptotic speedup, GNFS progress, or practical RSA break is claimed.
+    what_happened: "P368-W01 completed and passed its self-test: 4,098 mutation rows and 14 family rows were replayed, all readiness/execution/promotion counters stayed zero, the manifest was updated, and CLAIMS.yaml now contains one bounded supported negative replay claim."
+    why_it_matters: |-
+      The artifact makes the Coppersmith witness-payload prerequisite concrete for non-specialists: Coppersmith-shaped bookkeeping rows are not attacks when the explicit root witness or endpoint payload is absent or deleted.
+    stopped_because: "The finite success metric was met and the remaining value is packaging the result as appendix material; no narrower P368 solver follow-up is needed without introducing new witness payloads or running out-of-scope Coppersmith/lattice/root-search code."
+    stop_category: goal_achieved
+    stop_label: "success metric met; route closed as bounded replay barrier"
+    recommendation: appendix_or_footnote
+    recommendation_label: "Use as witness-payload deletion-control appendix"
+    meta_review_score_100: 72
+    novelty_usefulness_score_100: 78
+    progress_score_100: 90
+    confidence_score_100: 84
+    evidence_kind: empirical_evaluation
+    evidence_label: "Deterministic CPU replay over P243/P257/P266/P298/P308 with held-out P349 aggregate agreement"
+    started_at: "2026-05-24T02:13:19Z"
+    stopped_at: "2026-05-24T02:40:40Z"
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: "2026-05-24T02:40:40Z"
+  closed_by: "problem_368_manager"
+  close_reason: "success metric met; witness-payload deletion-control replay complete"
+  close_decision_basis: |-
+    P368-W01 passed the CPU-local self-test and updated the manifest. It
+    independently reconciles the named P243/P257/P266 deletion-control chain
+    over 4,098 common mutation rows and the named P298/P308 family/no-root
+    recovery chain over 14 family rows representing 4,098 joined rows, using
+    P349 only as a held-out aggregate comparison. The supported counters are
+    zero endpoint-ready rows, zero root-recovery-ready rows, zero retained
+    witness-payload-positive unsupported rows, zero Coppersmith executions, and
+    zero unsupported P368 promotions. No second work order is opened because
+    the current finite replay route is complete; further progress would require
+    a new concrete witness-payload source or out-of-scope Coppersmith/lattice,
+    root-search, factor-recovery, GNFS, GPU, remote, paid, or private workflows.

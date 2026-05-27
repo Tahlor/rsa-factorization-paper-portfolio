@@ -1,0 +1,49 @@
+problem:
+  id: problem_81
+  title: "Factor Interval Intersection Normal-Form Gate"
+  slug: factor_interval_intersection_normal_form_gate
+  created_at: 2026-05-22T11:15:33Z
+  source_candidate: "candidate_factor_interval_intersection_normal_form_gate_20260522T093912Z"
+  contribution_route: "unpublished_formalization"
+  source_type: "self_originated"
+  summary: |-
+    Normalize explicit side-information routes that reduce to intersecting p intervals.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "lean_proof"
+  success_metric: |-
+    Lean checks one interval-intersection containment lemma and CPU replay covers at least 80 mixed interval rows with zero containment and endpoint mismatches.
+  baseline: |-
+    P005 interval leakage baseline, P063 reciprocal/quotient interval kernels, P067 supplied balance-ratio table, and P068 phi-interval boundary.
+  selection_score: "8"
+  selection_rationale: |-
+    Novelty: abstracts the repeated direct-interval endpoint into a reusable normal-form gate. Importance: it prevents explicit leakage routes from being promoted as new factorization mechanisms when they are only interval intersection. Tractability: closed integer intervals and divisibility checks are simple CPU and Lean targets.
+  first_artifact: |-
+    State a Lean skeleton for intersecting two closed integer p-intervals under p*q=N and replay a small catalogue from P063/P067/P068-style interval sources.
+  claim_boundary: |-
+    Claims are limited to explicitly supplied factor-interval records and direct enumeration consequences. No public-N-only leakage, Coppersmith handoff, side-channel discovery, GNFS relevance, or practical RSA break is claimed.
+  stop_condition: |-
+    Stop if all source rows already share identical intervals, if no reusable normal-form statement survives, or if replay requires hidden p/q fields not carried by artifacts.
+  paper_potential: |-
+    Publishable as a narrow RSA semiprime factorization-barrier note if the first artifact turns the sourced ambiguity or certificate boundary into reproducible CPU evidence or a Lean-checkable statement.
+  next_thread_to_tug: |-
+    State a Lean skeleton for intersecting two closed integer p-intervals under p*q=N and replay a small catalogue from P063/P067/P068-style interval sources.
+  right_problem_rationale: |-
+    Fits the frontier as shared barrier infrastructure for explicit side-information proposals.
+  deprecation_check: |-
+    Stop if all source rows already share identical intervals, if no reusable normal-form statement survives, or if replay requires hidden p/q fields not carried by artifacts.
+  source_motivation: |-
+    Many closed tracks reduce explicit side information to p-intervals before direct enumeration. A shared normal form would give managers a reusable gate for future factorization-barrier candidates that merely intersect supplied intervals.
+  data_and_compute_plan: |-
+    CPU-local exact arithmetic and a small Lean interval theorem; no broad sampling, remote compute, GPU work, paid APIs, private credentials, or lattice/GNFS tuning.
+  source_paths_or_urls:
+    - problem_5_interval_leakage_coppersmith_bridge/STATUS.md
+    - problem_63_reciprocal_quotient_interval_composition_kernel/STATUS.md
+    - problem_67_supplied_balance_ratio_fermat_lower_bound/STATUS.md
+    - problem_68_approx_phi_interval_lean_boundary/STATUS.md
+
+status:
+  lifecycle: "closed"
+  manager_review_required: false
+  active_work_order: ""
+  finalized_for_publication_at: "2026-05-26T06:40:39Z"

@@ -1,0 +1,77 @@
+claims:
+  - id: P257-W01-finite-witness-payload-minimality-lean-guard
+    status: verified
+    evidence_kind: mixed_cpu_replay_and_std_only_lean
+    scope: >-
+      Finite Coppersmith witness/payload minimality guard over the named local
+      P168/P176/P192/P243 artifacts only.
+    statement: >-
+      The P257 W01 checker replays the named P168, P176, P192, and P243
+      artifacts with exact predecessor counters, maps all 4098 P243
+      mutation/control rows into the closed P257 vocabulary with zero unmapped
+      labels, observes zero endpoint-ready and zero root-recovery-ready rows
+      after mapping, and the Std-only Lean guard proves denied standalone
+      labels are not endpoint/root-recovery evidence while allowed evidence
+      requires both explicit endpoint-certificate and root-recovery-ready
+      witness evidence.
+    evidence:
+      script: problem_257_coppersmith_witness_payload_minimality_lean_guard/workstreams/P257-W01-coppersmith-witness-payload-minimality-lean-guard/p257_coppersmith_witness_payload_minimality_replay.py
+      report: problem_257_coppersmith_witness_payload_minimality_lean_guard/workstreams/P257-W01-coppersmith-witness-payload-minimality-lean-guard/p257_coppersmith_witness_payload_minimality_report.json
+      mapped_label_table: problem_257_coppersmith_witness_payload_minimality_lean_guard/workstreams/P257-W01-coppersmith-witness-payload-minimality-lean-guard/p257_mapped_label_table.csv
+      lean_file: problem_257_coppersmith_witness_payload_minimality_lean_guard/workstreams/P257-W01-coppersmith-witness-payload-minimality-lean-guard/P257CoppersmithWitnessPayloadMinimalityGuard.lean
+      result: problem_257_coppersmith_witness_payload_minimality_lean_guard/workstreams/P257-W01-coppersmith-witness-payload-minimality-lean-guard/RESULT.md
+      manifest: problem_257_coppersmith_witness_payload_minimality_lean_guard/artifacts/manifest.json
+      predecessor_artifacts:
+        - problem_168_coppersmith_no_leak_rewrite_normal_form/workstreams/P168-W01-coppersmith-no-leak-normal-form-replay/no_leak_normal_form_report.json
+        - problem_176_coppersmith_witness_support_minimality_matrix/workstreams/P176-W01-coppersmith-witness-support-minimality-matrix/coppersmith_witness_support_minimality_report.json
+        - problem_192_coppersmith_no_leak_witness_denial_lean_ladder/workstreams/P192-W01-no-leak-witness-denial-lean-ladder/p192_no_leak_witness_denial_report.json
+        - problem_192_coppersmith_no_leak_witness_denial_lean_ladder/workstreams/P192-W01-no-leak-witness-denial-lean-ladder/P192NoLeakWitnessDenialLadder.lean
+        - problem_243_coppersmith_witness_payload_deletion_controls/workstreams/P243-W01-witness-payload-deletion-controls/p243_witness_payload_deletion_report.json
+        - problem_243_coppersmith_witness_payload_deletion_controls/workstreams/P243-W01-witness-payload-deletion-controls/p243_witness_payload_deletion_mutations.csv
+    theorem_names:
+      - P257.no_leak_rewrite_only_denied_endpoint
+      - P257.no_leak_rewrite_only_denied_root
+      - P257.template_source_declared_denied_endpoint
+      - P257.template_source_declared_denied_root
+      - P257.monomial_budget_only_denied_endpoint
+      - P257.monomial_budget_only_denied_root
+      - P257.witness_source_declared_denied_endpoint
+      - P257.witness_source_declared_denied_root
+      - P257.explicit_witness_deleted_denied_endpoint
+      - P257.explicit_witness_deleted_denied_root
+      - P257.endpoint_payload_deleted_denied_endpoint
+      - P257.endpoint_payload_deleted_denied_root
+      - P257.unsupported_coppersmith_public_claim_denied_endpoint
+      - P257.unsupported_coppersmith_public_claim_denied_root
+      - P257.denied_standalone_label_not_endpoint_evidence
+      - P257.denied_standalone_label_not_root_recovery_evidence
+      - P257.endpoint_evidence_requires_endpoint_certificate
+      - P257.endpoint_evidence_requires_root_recovery_witness
+      - P257.root_recovery_evidence_requires_endpoint_certificate
+      - P257.root_recovery_evidence_requires_root_recovery_witness
+      - P257.endpoint_evidence_allowed_iff_both_retained
+      - P257.root_recovery_evidence_allowed_iff_both_retained
+    verification:
+      commands:
+        - python3 problem_257_coppersmith_witness_payload_minimality_lean_guard/workstreams/P257-W01-coppersmith-witness-payload-minimality-lean-guard/p257_coppersmith_witness_payload_minimality_replay.py --self-test
+        - python3 problem_257_coppersmith_witness_payload_minimality_lean_guard/workstreams/P257-W01-coppersmith-witness-payload-minimality-lean-guard/p257_coppersmith_witness_payload_minimality_replay.py --self-test --update-manifest
+        - lean problem_257_coppersmith_witness_payload_minimality_lean_guard/workstreams/P257-W01-coppersmith-witness-payload-minimality-lean-guard/P257CoppersmithWitnessPayloadMinimalityGuard.lean
+        - rg -n "s[o]rry|adm[i]t|ax[i]om|uns[a]fe" problem_257_coppersmith_witness_payload_minimality_lean_guard/workstreams/P257-W01-coppersmith-witness-payload-minimality-lean-guard
+        - python3 -m json.tool problem_257_coppersmith_witness_payload_minimality_lean_guard/workstreams/P257-W01-coppersmith-witness-payload-minimality-lean-guard/p257_coppersmith_witness_payload_minimality_report.json >/dev/null
+        - python3 -m json.tool problem_257_coppersmith_witness_payload_minimality_lean_guard/artifacts/manifest.json >/dev/null
+      observed_counters:
+        p168_emitted_rows: 243
+        p176_emitted_rows: 644
+        p192_emitted_rows: 644
+        p243_source_rows: 1531
+        p243_mutation_rows: 4098
+        unmapped_label_count: 0
+        endpoint_ready_rows_after_mapping: 0
+        root_recovery_ready_rows_after_mapping: 0
+        unsupported_label_promotions: 0
+    limits: >-
+      No claim of hidden leakage, public-N factor recovery, Coppersmith
+      execution or theorem progress, lattice reduction success, GNFS relevance,
+      asymptotic speed-up, GPU or remote compute relevance, paid API use,
+      private credentials, bounties, leaderboard results, or practical RSA
+      breakage.

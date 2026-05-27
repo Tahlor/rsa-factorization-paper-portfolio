@@ -1,0 +1,1088 @@
+{
+  "aggregate_counts": {
+    "blocker_note_matrix_rows": {
+      "row_level_join_not_available": 20
+    },
+    "endpoint_matrix_rows_by_source_label": {
+      "factor_seeded": 5,
+      "inclusive_fermat_equivalent": 5,
+      "public_predeclared": 5,
+      "supplied_gap_window": 5
+    },
+    "endpoint_source_variant_counts": {
+      "factor_seeded": 90,
+      "inclusive_fermat_equivalent": 135,
+      "public_predeclared": 90,
+      "supplied_gap_window": 90
+    },
+    "factor_seeded_rejection_matrix_rows": {
+      "false": 15,
+      "true": 5
+    },
+    "joined_verdict_classes_declared": [
+      "exact_offset_fixture",
+      "factor_seeded_endpoint",
+      "parity_obstruction",
+      "public_inclusive_baseline",
+      "row_level_join_not_available",
+      "scan_cap_exhausted",
+      "supplied_window_endpoint",
+      "transfer_only_not_fermat_endpoint",
+      "unsupported_public_strict_reduction"
+    ],
+    "joined_verdict_matrix_rows": {
+      "exact_offset_fixture": 1,
+      "factor_seeded_endpoint": 5,
+      "parity_obstruction": 2,
+      "public_inclusive_baseline": 1,
+      "row_level_join_not_available": 2,
+      "scan_cap_exhausted": 2,
+      "supplied_window_endpoint": 5,
+      "transfer_only_not_fermat_endpoint": 2
+    },
+    "joined_verdict_zero_counts": {
+      "unsupported_public_strict_reduction": 0
+    },
+    "multiplier_matrix_rows_by_verdict": {
+      "accept_offset_fixture_from_p034_p069": 4,
+      "accept_transfer_only_non_fermat": 4,
+      "non_normal_form_scan_cap_exhausted_minimum_offset_recorded": 4,
+      "reject_no_same_parity_no_square_kN_2_mod_4": 4,
+      "reject_source_or_transfer_gate": 4
+    },
+    "multiplier_verdict_row_counts": {
+      "accept_offset_fixture_from_p034_p069": 51,
+      "accept_transfer_only_non_fermat": 5,
+      "non_normal_form_scan_cap_exhausted_minimum_offset_recorded": 119,
+      "reject_no_same_parity_no_square_kN_2_mod_4": 70,
+      "reject_source_or_transfer_gate": 7
+    },
+    "public_accounting_eligible_matrix_rows": {
+      "false": 18,
+      "true": 2
+    },
+    "public_strict_reduction_allowed_matrix_rows": {
+      "false": 20
+    },
+    "supplied_window_rejection_matrix_rows": {
+      "false": 15,
+      "true": 5
+    }
+  },
+  "claim_boundary": "Finite source-class join over retained P105 multiplier payload classes and P111 endpoint-policy labels for toy RSA-style semiprimes only; no row-level join key, public strict Fermat reduction, new multiplier scan, endpoint benchmark, asymptotic speed-up, or practical RSA break is claimed.",
+  "commands": [
+    "python3 problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/multiplier_fermat_source_policy_join_linter.py --self-test",
+    "python3 problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/multiplier_fermat_source_policy_join_linter.py --write-json",
+    "python3 problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/multiplier_fermat_source_policy_join_linter.py --write-json --update-manifest"
+  ],
+  "fail_closed_guard": {
+    "checked_rules": [
+      "transfer-only multiplier classes are not public strict reductions",
+      "supplied-window endpoint classes are not public strict reductions",
+      "factor-seeded endpoint classes are not public strict reductions"
+    ],
+    "violation_count": 0,
+    "violations": []
+  },
+  "generated_at": "deterministic_no_runtime_timestamp",
+  "input_paths": [
+    {
+      "key": "p105_report",
+      "path": "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/multiplier_payload_completeness_report.json",
+      "sha256": "7f8540767cf8a66675127e9ad8194f520e92834407797ad06bfbc23db45b7530"
+    },
+    {
+      "key": "p105_result",
+      "path": "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/RESULT.md",
+      "sha256": "6230038519621ce2efadba4844c4cf5e382ad1aef21cce84f90d2a42b47ad890"
+    },
+    {
+      "key": "p111_report",
+      "path": "problem_111_fermat_window_rounding_endpoint_policy_gate/workstreams/P111-W01-rounding-endpoint-policy-linter/rounding_endpoint_linter_report.json",
+      "sha256": "d0ae5db5328d5a624a0a81b564feb264f353e2c53ee30f4a0ed36719c09019b3"
+    },
+    {
+      "key": "p111_variant_specs",
+      "path": "problem_111_fermat_window_rounding_endpoint_policy_gate/workstreams/P111-W01-rounding-endpoint-policy-linter/rounding_endpoint_variant_specs.json",
+      "sha256": "4e866876c3fbf58708cc2c69d9c09a3bf20634040cea7c1a4d8571e637827f3a"
+    },
+    {
+      "key": "p111_result",
+      "path": "problem_111_fermat_window_rounding_endpoint_policy_gate/workstreams/P111-W01-rounding-endpoint-policy-linter/RESULT.md",
+      "sha256": "8c9c63fb07dee0911e425594c7a393d850e1a9402643ae627f849eae90a7affc"
+    },
+    {
+      "key": "p087_status",
+      "path": "problem_87_multiplier_certificate_offset_normal_form_gate/STATUS.md",
+      "sha256": "07defe24609d989c194f49d35fb518f5d786b43bdacaf9c76a6b27c19ac41bd3"
+    },
+    {
+      "key": "p087_result",
+      "path": "problem_87_multiplier_certificate_offset_normal_form_gate/workstreams/P087-W01-certificate-offset-normal-form-gate/RESULT.md",
+      "sha256": "737861761fdb47b6b262c3c1dc7d7c63d3288e5693f1420b7b70c210385da13d"
+    },
+    {
+      "key": "p092_status",
+      "path": "problem_92_public_fermat_window_policy_normal_form_gate/STATUS.md",
+      "sha256": "1fa948905c285cbfd012b112a7404a285104005060a6ddc50118fd104c333818"
+    },
+    {
+      "key": "p092_result",
+      "path": "problem_92_public_fermat_window_policy_normal_form_gate/workstreams/P092-W01-policy-normal-form-gate/RESULT.md",
+      "sha256": "0618d1b9cb5b5b7427d416920260b8cdd767a496513ab1c8babd30cc3a6b95da"
+    },
+    {
+      "key": "p090_status",
+      "path": "problem_90_close_prime_public_window_source_gate/STATUS.md",
+      "sha256": "33caf779094ef8e5d5c7525a92af5f68a7f1c09094585656e026c9953468a137"
+    },
+    {
+      "key": "p090_result",
+      "path": "problem_90_close_prime_public_window_source_gate/workstreams/P090-W01-public-window-source-classifier/RESULT.md",
+      "sha256": "ade59cefb249d88ce716516a298291804d7af5e528285401a79baa9c381555c4"
+    }
+  ],
+  "matrix": [
+    {
+      "blocker_note": "row_level_join_not_available",
+      "endpoint_source_label": "factor_seeded",
+      "endpoint_strict_reduction_count": 36,
+      "endpoint_supported_public_claim_count": 0,
+      "endpoint_variant_count": 90,
+      "explanation": "Endpoint policy is factor-seeded and rejected from supported public claims.",
+      "factor_seeded_rejection": true,
+      "inherited_drift_checks": {
+        "p105_zero_expected_outcome_drift": true,
+        "p111_endpoint_source_mismatch_count": 0,
+        "p111_public_strict_reduction_count": 0
+      },
+      "joined_verdict": "factor_seeded_endpoint",
+      "multiplier_retained_example_count": 7,
+      "multiplier_row_count": 7,
+      "multiplier_source_class": "reject_source_or_transfer_gate",
+      "public_accounting_eligible": false,
+      "public_strict_reduction_allowed": false,
+      "source_digests": {
+        "p087_result": "737861761fdb47b6b262c3c1dc7d7c63d3288e5693f1420b7b70c210385da13d",
+        "p087_status": "07defe24609d989c194f49d35fb518f5d786b43bdacaf9c76a6b27c19ac41bd3",
+        "p090_result": "ade59cefb249d88ce716516a298291804d7af5e528285401a79baa9c381555c4",
+        "p090_status": "33caf779094ef8e5d5c7525a92af5f68a7f1c09094585656e026c9953468a137",
+        "p092_result": "0618d1b9cb5b5b7427d416920260b8cdd767a496513ab1c8babd30cc3a6b95da",
+        "p092_status": "1fa948905c285cbfd012b112a7404a285104005060a6ddc50118fd104c333818",
+        "p105_report": "7f8540767cf8a66675127e9ad8194f520e92834407797ad06bfbc23db45b7530",
+        "p105_result": "6230038519621ce2efadba4844c4cf5e382ad1aef21cce84f90d2a42b47ad890",
+        "p111_report": "d0ae5db5328d5a624a0a81b564feb264f353e2c53ee30f4a0ed36719c09019b3",
+        "p111_result": "8c9c63fb07dee0911e425594c7a393d850e1a9402643ae627f849eae90a7affc",
+        "p111_variant_specs": "4e866876c3fbf58708cc2c69d9c09a3bf20634040cea7c1a4d8571e637827f3a"
+      },
+      "source_paths": [
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/multiplier_payload_completeness_report.json",
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/RESULT.md",
+        "problem_111_fermat_window_rounding_endpoint_policy_gate/workstreams/P111-W01-rounding-endpoint-policy-linter/rounding_endpoint_linter_report.json",
+        "problem_111_fermat_window_rounding_endpoint_policy_gate/workstreams/P111-W01-rounding-endpoint-policy-linter/rounding_endpoint_variant_specs.json",
+        "problem_111_fermat_window_rounding_endpoint_policy_gate/workstreams/P111-W01-rounding-endpoint-policy-linter/RESULT.md"
+      ],
+      "supplied_window_rejection": false
+    },
+    {
+      "blocker_note": "row_level_join_not_available",
+      "endpoint_source_label": "inclusive_fermat_equivalent",
+      "endpoint_strict_reduction_count": 18,
+      "endpoint_supported_public_claim_count": 0,
+      "endpoint_variant_count": 135,
+      "explanation": "Multiplier source/gate rejection is kept fail-closed; no row-level join key is available.",
+      "factor_seeded_rejection": false,
+      "inherited_drift_checks": {
+        "p105_zero_expected_outcome_drift": true,
+        "p111_endpoint_source_mismatch_count": 0,
+        "p111_public_strict_reduction_count": 0
+      },
+      "joined_verdict": "row_level_join_not_available",
+      "multiplier_retained_example_count": 7,
+      "multiplier_row_count": 7,
+      "multiplier_source_class": "reject_source_or_transfer_gate",
+      "public_accounting_eligible": false,
+      "public_strict_reduction_allowed": false,
+      "source_digests": {
+        "p087_result": "737861761fdb47b6b262c3c1dc7d7c63d3288e5693f1420b7b70c210385da13d",
+        "p087_status": "07defe24609d989c194f49d35fb518f5d786b43bdacaf9c76a6b27c19ac41bd3",
+        "p090_result": "ade59cefb249d88ce716516a298291804d7af5e528285401a79baa9c381555c4",
+        "p090_status": "33caf779094ef8e5d5c7525a92af5f68a7f1c09094585656e026c9953468a137",
+        "p092_result": "0618d1b9cb5b5b7427d416920260b8cdd767a496513ab1c8babd30cc3a6b95da",
+        "p092_status": "1fa948905c285cbfd012b112a7404a285104005060a6ddc50118fd104c333818",
+        "p105_report": "7f8540767cf8a66675127e9ad8194f520e92834407797ad06bfbc23db45b7530",
+        "p105_result": "6230038519621ce2efadba4844c4cf5e382ad1aef21cce84f90d2a42b47ad890",
+        "p111_report": "d0ae5db5328d5a624a0a81b564feb264f353e2c53ee30f4a0ed36719c09019b3",
+        "p111_result": "8c9c63fb07dee0911e425594c7a393d850e1a9402643ae627f849eae90a7affc",
+        "p111_variant_specs": "4e866876c3fbf58708cc2c69d9c09a3bf20634040cea7c1a4d8571e637827f3a"
+      },
+      "source_paths": [
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/multiplier_payload_completeness_report.json",
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/RESULT.md",
+        "problem_111_fermat_window_rounding_endpoint_policy_gate/workstreams/P111-W01-rounding-endpoint-policy-linter/rounding_endpoint_linter_report.json",
+        "problem_111_fermat_window_rounding_endpoint_policy_gate/workstreams/P111-W01-rounding-endpoint-policy-linter/rounding_endpoint_variant_specs.json",
+        "problem_111_fermat_window_rounding_endpoint_policy_gate/workstreams/P111-W01-rounding-endpoint-policy-linter/RESULT.md"
+      ],
+      "supplied_window_rejection": false
+    },
+    {
+      "blocker_note": "row_level_join_not_available",
+      "endpoint_source_label": "public_predeclared",
+      "endpoint_strict_reduction_count": 0,
+      "endpoint_supported_public_claim_count": 76,
+      "endpoint_variant_count": 90,
+      "explanation": "Multiplier source/gate rejection is kept fail-closed; no row-level join key is available.",
+      "factor_seeded_rejection": false,
+      "inherited_drift_checks": {
+        "p105_zero_expected_outcome_drift": true,
+        "p111_endpoint_source_mismatch_count": 0,
+        "p111_public_strict_reduction_count": 0
+      },
+      "joined_verdict": "row_level_join_not_available",
+      "multiplier_retained_example_count": 7,
+      "multiplier_row_count": 7,
+      "multiplier_source_class": "reject_source_or_transfer_gate",
+      "public_accounting_eligible": false,
+      "public_strict_reduction_allowed": false,
+      "source_digests": {
+        "p087_result": "737861761fdb47b6b262c3c1dc7d7c63d3288e5693f1420b7b70c210385da13d",
+        "p087_status": "07defe24609d989c194f49d35fb518f5d786b43bdacaf9c76a6b27c19ac41bd3",
+        "p090_result": "ade59cefb249d88ce716516a298291804d7af5e528285401a79baa9c381555c4",
+        "p090_status": "33caf779094ef8e5d5c7525a92af5f68a7f1c09094585656e026c9953468a137",
+        "p092_result": "0618d1b9cb5b5b7427d416920260b8cdd767a496513ab1c8babd30cc3a6b95da",
+        "p092_status": "1fa948905c285cbfd012b112a7404a285104005060a6ddc50118fd104c333818",
+        "p105_report": "7f8540767cf8a66675127e9ad8194f520e92834407797ad06bfbc23db45b7530",
+        "p105_result": "6230038519621ce2efadba4844c4cf5e382ad1aef21cce84f90d2a42b47ad890",
+        "p111_report": "d0ae5db5328d5a624a0a81b564feb264f353e2c53ee30f4a0ed36719c09019b3",
+        "p111_result": "8c9c63fb07dee0911e425594c7a393d850e1a9402643ae627f849eae90a7affc",
+        "p111_variant_specs": "4e866876c3fbf58708cc2c69d9c09a3bf20634040cea7c1a4d8571e637827f3a"
+      },
+      "source_paths": [
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/multiplier_payload_completeness_report.json",
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/RESULT.md",
+        "problem_111_fermat_window_rounding_endpoint_policy_gate/workstreams/P111-W01-rounding-endpoint-policy-linter/rounding_endpoint_linter_report.json",
+        "problem_111_fermat_window_rounding_endpoint_policy_gate/workstreams/P111-W01-rounding-endpoint-policy-linter/rounding_endpoint_variant_specs.json",
+        "problem_111_fermat_window_rounding_endpoint_policy_gate/workstreams/P111-W01-rounding-endpoint-policy-linter/RESULT.md"
+      ],
+      "supplied_window_rejection": false
+    },
+    {
+      "blocker_note": "row_level_join_not_available",
+      "endpoint_source_label": "supplied_gap_window",
+      "endpoint_strict_reduction_count": 36,
+      "endpoint_supported_public_claim_count": 0,
+      "endpoint_variant_count": 90,
+      "explanation": "Endpoint policy uses supplied window/offset information; reductions are side-information accounting.",
+      "factor_seeded_rejection": false,
+      "inherited_drift_checks": {
+        "p105_zero_expected_outcome_drift": true,
+        "p111_endpoint_source_mismatch_count": 0,
+        "p111_public_strict_reduction_count": 0
+      },
+      "joined_verdict": "supplied_window_endpoint",
+      "multiplier_retained_example_count": 7,
+      "multiplier_row_count": 7,
+      "multiplier_source_class": "reject_source_or_transfer_gate",
+      "public_accounting_eligible": false,
+      "public_strict_reduction_allowed": false,
+      "source_digests": {
+        "p087_result": "737861761fdb47b6b262c3c1dc7d7c63d3288e5693f1420b7b70c210385da13d",
+        "p087_status": "07defe24609d989c194f49d35fb518f5d786b43bdacaf9c76a6b27c19ac41bd3",
+        "p090_result": "ade59cefb249d88ce716516a298291804d7af5e528285401a79baa9c381555c4",
+        "p090_status": "33caf779094ef8e5d5c7525a92af5f68a7f1c09094585656e026c9953468a137",
+        "p092_result": "0618d1b9cb5b5b7427d416920260b8cdd767a496513ab1c8babd30cc3a6b95da",
+        "p092_status": "1fa948905c285cbfd012b112a7404a285104005060a6ddc50118fd104c333818",
+        "p105_report": "7f8540767cf8a66675127e9ad8194f520e92834407797ad06bfbc23db45b7530",
+        "p105_result": "6230038519621ce2efadba4844c4cf5e382ad1aef21cce84f90d2a42b47ad890",
+        "p111_report": "d0ae5db5328d5a624a0a81b564feb264f353e2c53ee30f4a0ed36719c09019b3",
+        "p111_result": "8c9c63fb07dee0911e425594c7a393d850e1a9402643ae627f849eae90a7affc",
+        "p111_variant_specs": "4e866876c3fbf58708cc2c69d9c09a3bf20634040cea7c1a4d8571e637827f3a"
+      },
+      "source_paths": [
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/multiplier_payload_completeness_report.json",
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/RESULT.md",
+        "problem_111_fermat_window_rounding_endpoint_policy_gate/workstreams/P111-W01-rounding-endpoint-policy-linter/rounding_endpoint_linter_report.json",
+        "problem_111_fermat_window_rounding_endpoint_policy_gate/workstreams/P111-W01-rounding-endpoint-policy-linter/rounding_endpoint_variant_specs.json",
+        "problem_111_fermat_window_rounding_endpoint_policy_gate/workstreams/P111-W01-rounding-endpoint-policy-linter/RESULT.md"
+      ],
+      "supplied_window_rejection": true
+    },
+    {
+      "blocker_note": "row_level_join_not_available",
+      "endpoint_source_label": "factor_seeded",
+      "endpoint_strict_reduction_count": 36,
+      "endpoint_supported_public_claim_count": 0,
+      "endpoint_variant_count": 90,
+      "explanation": "Endpoint policy is factor-seeded and rejected from supported public claims.",
+      "factor_seeded_rejection": true,
+      "inherited_drift_checks": {
+        "p105_zero_expected_outcome_drift": true,
+        "p111_endpoint_source_mismatch_count": 0,
+        "p111_public_strict_reduction_count": 0
+      },
+      "joined_verdict": "factor_seeded_endpoint",
+      "multiplier_retained_example_count": 10,
+      "multiplier_row_count": 5,
+      "multiplier_source_class": "accept_transfer_only_non_fermat",
+      "public_accounting_eligible": false,
+      "public_strict_reduction_allowed": false,
+      "source_digests": {
+        "p087_result": "737861761fdb47b6b262c3c1dc7d7c63d3288e5693f1420b7b70c210385da13d",
+        "p087_status": "07defe24609d989c194f49d35fb518f5d786b43bdacaf9c76a6b27c19ac41bd3",
+        "p090_result": "ade59cefb249d88ce716516a298291804d7af5e528285401a79baa9c381555c4",
+        "p090_status": "33caf779094ef8e5d5c7525a92af5f68a7f1c09094585656e026c9953468a137",
+        "p092_result": "0618d1b9cb5b5b7427d416920260b8cdd767a496513ab1c8babd30cc3a6b95da",
+        "p092_status": "1fa948905c285cbfd012b112a7404a285104005060a6ddc50118fd104c333818",
+        "p105_report": "7f8540767cf8a66675127e9ad8194f520e92834407797ad06bfbc23db45b7530",
+        "p105_result": "6230038519621ce2efadba4844c4cf5e382ad1aef21cce84f90d2a42b47ad890",
+        "p111_report": "d0ae5db5328d5a624a0a81b564feb264f353e2c53ee30f4a0ed36719c09019b3",
+        "p111_result": "8c9c63fb07dee0911e425594c7a393d850e1a9402643ae627f849eae90a7affc",
+        "p111_variant_specs": "4e866876c3fbf58708cc2c69d9c09a3bf20634040cea7c1a4d8571e637827f3a"
+      },
+      "source_paths": [
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/multiplier_payload_completeness_report.json",
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/RESULT.md",
+        "problem_111_fermat_window_rounding_endpoint_policy_gate/workstreams/P111-W01-rounding-endpoint-policy-linter/rounding_endpoint_linter_report.json",
+        "problem_111_fermat_window_rounding_endpoint_policy_gate/workstreams/P111-W01-rounding-endpoint-policy-linter/rounding_endpoint_variant_specs.json",
+        "problem_111_fermat_window_rounding_endpoint_policy_gate/workstreams/P111-W01-rounding-endpoint-policy-linter/RESULT.md"
+      ],
+      "supplied_window_rejection": false
+    },
+    {
+      "blocker_note": "row_level_join_not_available",
+      "endpoint_source_label": "inclusive_fermat_equivalent",
+      "endpoint_strict_reduction_count": 18,
+      "endpoint_supported_public_claim_count": 0,
+      "endpoint_variant_count": 135,
+      "explanation": "Multiplier row is square-congruence transfer evidence, not an exact Fermat endpoint row.",
+      "factor_seeded_rejection": false,
+      "inherited_drift_checks": {
+        "p105_zero_expected_outcome_drift": true,
+        "p111_endpoint_source_mismatch_count": 0,
+        "p111_public_strict_reduction_count": 0
+      },
+      "joined_verdict": "transfer_only_not_fermat_endpoint",
+      "multiplier_retained_example_count": 10,
+      "multiplier_row_count": 5,
+      "multiplier_source_class": "accept_transfer_only_non_fermat",
+      "public_accounting_eligible": false,
+      "public_strict_reduction_allowed": false,
+      "source_digests": {
+        "p087_result": "737861761fdb47b6b262c3c1dc7d7c63d3288e5693f1420b7b70c210385da13d",
+        "p087_status": "07defe24609d989c194f49d35fb518f5d786b43bdacaf9c76a6b27c19ac41bd3",
+        "p090_result": "ade59cefb249d88ce716516a298291804d7af5e528285401a79baa9c381555c4",
+        "p090_status": "33caf779094ef8e5d5c7525a92af5f68a7f1c09094585656e026c9953468a137",
+        "p092_result": "0618d1b9cb5b5b7427d416920260b8cdd767a496513ab1c8babd30cc3a6b95da",
+        "p092_status": "1fa948905c285cbfd012b112a7404a285104005060a6ddc50118fd104c333818",
+        "p105_report": "7f8540767cf8a66675127e9ad8194f520e92834407797ad06bfbc23db45b7530",
+        "p105_result": "6230038519621ce2efadba4844c4cf5e382ad1aef21cce84f90d2a42b47ad890",
+        "p111_report": "d0ae5db5328d5a624a0a81b564feb264f353e2c53ee30f4a0ed36719c09019b3",
+        "p111_result": "8c9c63fb07dee0911e425594c7a393d850e1a9402643ae627f849eae90a7affc",
+        "p111_variant_specs": "4e866876c3fbf58708cc2c69d9c09a3bf20634040cea7c1a4d8571e637827f3a"
+      },
+      "source_paths": [
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/multiplier_payload_completeness_report.json",
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/RESULT.md",
+        "problem_111_fermat_window_rounding_endpoint_policy_gate/workstreams/P111-W01-rounding-endpoint-policy-linter/rounding_endpoint_linter_report.json",
+        "problem_111_fermat_window_rounding_endpoint_policy_gate/workstreams/P111-W01-rounding-endpoint-policy-linter/rounding_endpoint_variant_specs.json",
+        "problem_111_fermat_window_rounding_endpoint_policy_gate/workstreams/P111-W01-rounding-endpoint-policy-linter/RESULT.md"
+      ],
+      "supplied_window_rejection": false
+    },
+    {
+      "blocker_note": "row_level_join_not_available",
+      "endpoint_source_label": "public_predeclared",
+      "endpoint_strict_reduction_count": 0,
+      "endpoint_supported_public_claim_count": 76,
+      "endpoint_variant_count": 90,
+      "explanation": "Multiplier row is square-congruence transfer evidence, not an exact Fermat endpoint row.",
+      "factor_seeded_rejection": false,
+      "inherited_drift_checks": {
+        "p105_zero_expected_outcome_drift": true,
+        "p111_endpoint_source_mismatch_count": 0,
+        "p111_public_strict_reduction_count": 0
+      },
+      "joined_verdict": "transfer_only_not_fermat_endpoint",
+      "multiplier_retained_example_count": 10,
+      "multiplier_row_count": 5,
+      "multiplier_source_class": "accept_transfer_only_non_fermat",
+      "public_accounting_eligible": false,
+      "public_strict_reduction_allowed": false,
+      "source_digests": {
+        "p087_result": "737861761fdb47b6b262c3c1dc7d7c63d3288e5693f1420b7b70c210385da13d",
+        "p087_status": "07defe24609d989c194f49d35fb518f5d786b43bdacaf9c76a6b27c19ac41bd3",
+        "p090_result": "ade59cefb249d88ce716516a298291804d7af5e528285401a79baa9c381555c4",
+        "p090_status": "33caf779094ef8e5d5c7525a92af5f68a7f1c09094585656e026c9953468a137",
+        "p092_result": "0618d1b9cb5b5b7427d416920260b8cdd767a496513ab1c8babd30cc3a6b95da",
+        "p092_status": "1fa948905c285cbfd012b112a7404a285104005060a6ddc50118fd104c333818",
+        "p105_report": "7f8540767cf8a66675127e9ad8194f520e92834407797ad06bfbc23db45b7530",
+        "p105_result": "6230038519621ce2efadba4844c4cf5e382ad1aef21cce84f90d2a42b47ad890",
+        "p111_report": "d0ae5db5328d5a624a0a81b564feb264f353e2c53ee30f4a0ed36719c09019b3",
+        "p111_result": "8c9c63fb07dee0911e425594c7a393d850e1a9402643ae627f849eae90a7affc",
+        "p111_variant_specs": "4e866876c3fbf58708cc2c69d9c09a3bf20634040cea7c1a4d8571e637827f3a"
+      },
+      "source_paths": [
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/multiplier_payload_completeness_report.json",
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/RESULT.md",
+        "problem_111_fermat_window_rounding_endpoint_policy_gate/workstreams/P111-W01-rounding-endpoint-policy-linter/rounding_endpoint_linter_report.json",
+        "problem_111_fermat_window_rounding_endpoint_policy_gate/workstreams/P111-W01-rounding-endpoint-policy-linter/rounding_endpoint_variant_specs.json",
+        "problem_111_fermat_window_rounding_endpoint_policy_gate/workstreams/P111-W01-rounding-endpoint-policy-linter/RESULT.md"
+      ],
+      "supplied_window_rejection": false
+    },
+    {
+      "blocker_note": "row_level_join_not_available",
+      "endpoint_source_label": "supplied_gap_window",
+      "endpoint_strict_reduction_count": 36,
+      "endpoint_supported_public_claim_count": 0,
+      "endpoint_variant_count": 90,
+      "explanation": "Endpoint policy uses supplied window/offset information; reductions are side-information accounting.",
+      "factor_seeded_rejection": false,
+      "inherited_drift_checks": {
+        "p105_zero_expected_outcome_drift": true,
+        "p111_endpoint_source_mismatch_count": 0,
+        "p111_public_strict_reduction_count": 0
+      },
+      "joined_verdict": "supplied_window_endpoint",
+      "multiplier_retained_example_count": 10,
+      "multiplier_row_count": 5,
+      "multiplier_source_class": "accept_transfer_only_non_fermat",
+      "public_accounting_eligible": false,
+      "public_strict_reduction_allowed": false,
+      "source_digests": {
+        "p087_result": "737861761fdb47b6b262c3c1dc7d7c63d3288e5693f1420b7b70c210385da13d",
+        "p087_status": "07defe24609d989c194f49d35fb518f5d786b43bdacaf9c76a6b27c19ac41bd3",
+        "p090_result": "ade59cefb249d88ce716516a298291804d7af5e528285401a79baa9c381555c4",
+        "p090_status": "33caf779094ef8e5d5c7525a92af5f68a7f1c09094585656e026c9953468a137",
+        "p092_result": "0618d1b9cb5b5b7427d416920260b8cdd767a496513ab1c8babd30cc3a6b95da",
+        "p092_status": "1fa948905c285cbfd012b112a7404a285104005060a6ddc50118fd104c333818",
+        "p105_report": "7f8540767cf8a66675127e9ad8194f520e92834407797ad06bfbc23db45b7530",
+        "p105_result": "6230038519621ce2efadba4844c4cf5e382ad1aef21cce84f90d2a42b47ad890",
+        "p111_report": "d0ae5db5328d5a624a0a81b564feb264f353e2c53ee30f4a0ed36719c09019b3",
+        "p111_result": "8c9c63fb07dee0911e425594c7a393d850e1a9402643ae627f849eae90a7affc",
+        "p111_variant_specs": "4e866876c3fbf58708cc2c69d9c09a3bf20634040cea7c1a4d8571e637827f3a"
+      },
+      "source_paths": [
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/multiplier_payload_completeness_report.json",
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/RESULT.md",
+        "problem_111_fermat_window_rounding_endpoint_policy_gate/workstreams/P111-W01-rounding-endpoint-policy-linter/rounding_endpoint_linter_report.json",
+        "problem_111_fermat_window_rounding_endpoint_policy_gate/workstreams/P111-W01-rounding-endpoint-policy-linter/rounding_endpoint_variant_specs.json",
+        "problem_111_fermat_window_rounding_endpoint_policy_gate/workstreams/P111-W01-rounding-endpoint-policy-linter/RESULT.md"
+      ],
+      "supplied_window_rejection": true
+    },
+    {
+      "blocker_note": "row_level_join_not_available",
+      "endpoint_source_label": "factor_seeded",
+      "endpoint_strict_reduction_count": 36,
+      "endpoint_supported_public_claim_count": 0,
+      "endpoint_variant_count": 90,
+      "explanation": "Endpoint policy is factor-seeded and rejected from supported public claims.",
+      "factor_seeded_rejection": true,
+      "inherited_drift_checks": {
+        "p105_zero_expected_outcome_drift": true,
+        "p111_endpoint_source_mismatch_count": 0,
+        "p111_public_strict_reduction_count": 0
+      },
+      "joined_verdict": "factor_seeded_endpoint",
+      "multiplier_retained_example_count": 51,
+      "multiplier_row_count": 51,
+      "multiplier_source_class": "accept_offset_fixture_from_p034_p069",
+      "public_accounting_eligible": false,
+      "public_strict_reduction_allowed": false,
+      "source_digests": {
+        "p087_result": "737861761fdb47b6b262c3c1dc7d7c63d3288e5693f1420b7b70c210385da13d",
+        "p087_status": "07defe24609d989c194f49d35fb518f5d786b43bdacaf9c76a6b27c19ac41bd3",
+        "p090_result": "ade59cefb249d88ce716516a298291804d7af5e528285401a79baa9c381555c4",
+        "p090_status": "33caf779094ef8e5d5c7525a92af5f68a7f1c09094585656e026c9953468a137",
+        "p092_result": "0618d1b9cb5b5b7427d416920260b8cdd767a496513ab1c8babd30cc3a6b95da",
+        "p092_status": "1fa948905c285cbfd012b112a7404a285104005060a6ddc50118fd104c333818",
+        "p105_report": "7f8540767cf8a66675127e9ad8194f520e92834407797ad06bfbc23db45b7530",
+        "p105_result": "6230038519621ce2efadba4844c4cf5e382ad1aef21cce84f90d2a42b47ad890",
+        "p111_report": "d0ae5db5328d5a624a0a81b564feb264f353e2c53ee30f4a0ed36719c09019b3",
+        "p111_result": "8c9c63fb07dee0911e425594c7a393d850e1a9402643ae627f849eae90a7affc",
+        "p111_variant_specs": "4e866876c3fbf58708cc2c69d9c09a3bf20634040cea7c1a4d8571e637827f3a"
+      },
+      "source_paths": [
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/multiplier_payload_completeness_report.json",
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/RESULT.md",
+        "problem_111_fermat_window_rounding_endpoint_policy_gate/workstreams/P111-W01-rounding-endpoint-policy-linter/rounding_endpoint_linter_report.json",
+        "problem_111_fermat_window_rounding_endpoint_policy_gate/workstreams/P111-W01-rounding-endpoint-policy-linter/rounding_endpoint_variant_specs.json",
+        "problem_111_fermat_window_rounding_endpoint_policy_gate/workstreams/P111-W01-rounding-endpoint-policy-linter/RESULT.md"
+      ],
+      "supplied_window_rejection": false
+    },
+    {
+      "blocker_note": "row_level_join_not_available",
+      "endpoint_source_label": "inclusive_fermat_equivalent",
+      "endpoint_strict_reduction_count": 18,
+      "endpoint_supported_public_claim_count": 0,
+      "endpoint_variant_count": 135,
+      "explanation": "Exact multiplier-offset fixture is paired with inclusive Fermat-equivalent accounting, not a strict public speedup.",
+      "factor_seeded_rejection": false,
+      "inherited_drift_checks": {
+        "p105_zero_expected_outcome_drift": true,
+        "p111_endpoint_source_mismatch_count": 0,
+        "p111_public_strict_reduction_count": 0
+      },
+      "joined_verdict": "exact_offset_fixture",
+      "multiplier_retained_example_count": 51,
+      "multiplier_row_count": 51,
+      "multiplier_source_class": "accept_offset_fixture_from_p034_p069",
+      "public_accounting_eligible": true,
+      "public_strict_reduction_allowed": false,
+      "source_digests": {
+        "p087_result": "737861761fdb47b6b262c3c1dc7d7c63d3288e5693f1420b7b70c210385da13d",
+        "p087_status": "07defe24609d989c194f49d35fb518f5d786b43bdacaf9c76a6b27c19ac41bd3",
+        "p090_result": "ade59cefb249d88ce716516a298291804d7af5e528285401a79baa9c381555c4",
+        "p090_status": "33caf779094ef8e5d5c7525a92af5f68a7f1c09094585656e026c9953468a137",
+        "p092_result": "0618d1b9cb5b5b7427d416920260b8cdd767a496513ab1c8babd30cc3a6b95da",
+        "p092_status": "1fa948905c285cbfd012b112a7404a285104005060a6ddc50118fd104c333818",
+        "p105_report": "7f8540767cf8a66675127e9ad8194f520e92834407797ad06bfbc23db45b7530",
+        "p105_result": "6230038519621ce2efadba4844c4cf5e382ad1aef21cce84f90d2a42b47ad890",
+        "p111_report": "d0ae5db5328d5a624a0a81b564feb264f353e2c53ee30f4a0ed36719c09019b3",
+        "p111_result": "8c9c63fb07dee0911e425594c7a393d850e1a9402643ae627f849eae90a7affc",
+        "p111_variant_specs": "4e866876c3fbf58708cc2c69d9c09a3bf20634040cea7c1a4d8571e637827f3a"
+      },
+      "source_paths": [
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/multiplier_payload_completeness_report.json",
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/RESULT.md",
+        "problem_111_fermat_window_rounding_endpoint_policy_gate/workstreams/P111-W01-rounding-endpoint-policy-linter/rounding_endpoint_linter_report.json",
+        "problem_111_fermat_window_rounding_endpoint_policy_gate/workstreams/P111-W01-rounding-endpoint-policy-linter/rounding_endpoint_variant_specs.json",
+        "problem_111_fermat_window_rounding_endpoint_policy_gate/workstreams/P111-W01-rounding-endpoint-policy-linter/RESULT.md"
+      ],
+      "supplied_window_rejection": false
+    },
+    {
+      "blocker_note": "row_level_join_not_available",
+      "endpoint_source_label": "public_predeclared",
+      "endpoint_strict_reduction_count": 0,
+      "endpoint_supported_public_claim_count": 76,
+      "endpoint_variant_count": 90,
+      "explanation": "Exact multiplier-offset fixture is paired only with public-predeclared endpoint accounting and no public strict reduction.",
+      "factor_seeded_rejection": false,
+      "inherited_drift_checks": {
+        "p105_zero_expected_outcome_drift": true,
+        "p111_endpoint_source_mismatch_count": 0,
+        "p111_public_strict_reduction_count": 0
+      },
+      "joined_verdict": "public_inclusive_baseline",
+      "multiplier_retained_example_count": 51,
+      "multiplier_row_count": 51,
+      "multiplier_source_class": "accept_offset_fixture_from_p034_p069",
+      "public_accounting_eligible": true,
+      "public_strict_reduction_allowed": false,
+      "source_digests": {
+        "p087_result": "737861761fdb47b6b262c3c1dc7d7c63d3288e5693f1420b7b70c210385da13d",
+        "p087_status": "07defe24609d989c194f49d35fb518f5d786b43bdacaf9c76a6b27c19ac41bd3",
+        "p090_result": "ade59cefb249d88ce716516a298291804d7af5e528285401a79baa9c381555c4",
+        "p090_status": "33caf779094ef8e5d5c7525a92af5f68a7f1c09094585656e026c9953468a137",
+        "p092_result": "0618d1b9cb5b5b7427d416920260b8cdd767a496513ab1c8babd30cc3a6b95da",
+        "p092_status": "1fa948905c285cbfd012b112a7404a285104005060a6ddc50118fd104c333818",
+        "p105_report": "7f8540767cf8a66675127e9ad8194f520e92834407797ad06bfbc23db45b7530",
+        "p105_result": "6230038519621ce2efadba4844c4cf5e382ad1aef21cce84f90d2a42b47ad890",
+        "p111_report": "d0ae5db5328d5a624a0a81b564feb264f353e2c53ee30f4a0ed36719c09019b3",
+        "p111_result": "8c9c63fb07dee0911e425594c7a393d850e1a9402643ae627f849eae90a7affc",
+        "p111_variant_specs": "4e866876c3fbf58708cc2c69d9c09a3bf20634040cea7c1a4d8571e637827f3a"
+      },
+      "source_paths": [
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/multiplier_payload_completeness_report.json",
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/RESULT.md",
+        "problem_111_fermat_window_rounding_endpoint_policy_gate/workstreams/P111-W01-rounding-endpoint-policy-linter/rounding_endpoint_linter_report.json",
+        "problem_111_fermat_window_rounding_endpoint_policy_gate/workstreams/P111-W01-rounding-endpoint-policy-linter/rounding_endpoint_variant_specs.json",
+        "problem_111_fermat_window_rounding_endpoint_policy_gate/workstreams/P111-W01-rounding-endpoint-policy-linter/RESULT.md"
+      ],
+      "supplied_window_rejection": false
+    },
+    {
+      "blocker_note": "row_level_join_not_available",
+      "endpoint_source_label": "supplied_gap_window",
+      "endpoint_strict_reduction_count": 36,
+      "endpoint_supported_public_claim_count": 0,
+      "endpoint_variant_count": 90,
+      "explanation": "Endpoint policy uses supplied window/offset information; reductions are side-information accounting.",
+      "factor_seeded_rejection": false,
+      "inherited_drift_checks": {
+        "p105_zero_expected_outcome_drift": true,
+        "p111_endpoint_source_mismatch_count": 0,
+        "p111_public_strict_reduction_count": 0
+      },
+      "joined_verdict": "supplied_window_endpoint",
+      "multiplier_retained_example_count": 51,
+      "multiplier_row_count": 51,
+      "multiplier_source_class": "accept_offset_fixture_from_p034_p069",
+      "public_accounting_eligible": false,
+      "public_strict_reduction_allowed": false,
+      "source_digests": {
+        "p087_result": "737861761fdb47b6b262c3c1dc7d7c63d3288e5693f1420b7b70c210385da13d",
+        "p087_status": "07defe24609d989c194f49d35fb518f5d786b43bdacaf9c76a6b27c19ac41bd3",
+        "p090_result": "ade59cefb249d88ce716516a298291804d7af5e528285401a79baa9c381555c4",
+        "p090_status": "33caf779094ef8e5d5c7525a92af5f68a7f1c09094585656e026c9953468a137",
+        "p092_result": "0618d1b9cb5b5b7427d416920260b8cdd767a496513ab1c8babd30cc3a6b95da",
+        "p092_status": "1fa948905c285cbfd012b112a7404a285104005060a6ddc50118fd104c333818",
+        "p105_report": "7f8540767cf8a66675127e9ad8194f520e92834407797ad06bfbc23db45b7530",
+        "p105_result": "6230038519621ce2efadba4844c4cf5e382ad1aef21cce84f90d2a42b47ad890",
+        "p111_report": "d0ae5db5328d5a624a0a81b564feb264f353e2c53ee30f4a0ed36719c09019b3",
+        "p111_result": "8c9c63fb07dee0911e425594c7a393d850e1a9402643ae627f849eae90a7affc",
+        "p111_variant_specs": "4e866876c3fbf58708cc2c69d9c09a3bf20634040cea7c1a4d8571e637827f3a"
+      },
+      "source_paths": [
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/multiplier_payload_completeness_report.json",
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/RESULT.md",
+        "problem_111_fermat_window_rounding_endpoint_policy_gate/workstreams/P111-W01-rounding-endpoint-policy-linter/rounding_endpoint_linter_report.json",
+        "problem_111_fermat_window_rounding_endpoint_policy_gate/workstreams/P111-W01-rounding-endpoint-policy-linter/rounding_endpoint_variant_specs.json",
+        "problem_111_fermat_window_rounding_endpoint_policy_gate/workstreams/P111-W01-rounding-endpoint-policy-linter/RESULT.md"
+      ],
+      "supplied_window_rejection": true
+    },
+    {
+      "blocker_note": "row_level_join_not_available",
+      "endpoint_source_label": "factor_seeded",
+      "endpoint_strict_reduction_count": 36,
+      "endpoint_supported_public_claim_count": 0,
+      "endpoint_variant_count": 90,
+      "explanation": "Endpoint policy is factor-seeded and rejected from supported public claims.",
+      "factor_seeded_rejection": true,
+      "inherited_drift_checks": {
+        "p105_zero_expected_outcome_drift": true,
+        "p111_endpoint_source_mismatch_count": 0,
+        "p111_public_strict_reduction_count": 0
+      },
+      "joined_verdict": "factor_seeded_endpoint",
+      "multiplier_retained_example_count": 3,
+      "multiplier_row_count": 70,
+      "multiplier_source_class": "reject_no_same_parity_no_square_kN_2_mod_4",
+      "public_accounting_eligible": false,
+      "public_strict_reduction_allowed": false,
+      "source_digests": {
+        "p087_result": "737861761fdb47b6b262c3c1dc7d7c63d3288e5693f1420b7b70c210385da13d",
+        "p087_status": "07defe24609d989c194f49d35fb518f5d786b43bdacaf9c76a6b27c19ac41bd3",
+        "p090_result": "ade59cefb249d88ce716516a298291804d7af5e528285401a79baa9c381555c4",
+        "p090_status": "33caf779094ef8e5d5c7525a92af5f68a7f1c09094585656e026c9953468a137",
+        "p092_result": "0618d1b9cb5b5b7427d416920260b8cdd767a496513ab1c8babd30cc3a6b95da",
+        "p092_status": "1fa948905c285cbfd012b112a7404a285104005060a6ddc50118fd104c333818",
+        "p105_report": "7f8540767cf8a66675127e9ad8194f520e92834407797ad06bfbc23db45b7530",
+        "p105_result": "6230038519621ce2efadba4844c4cf5e382ad1aef21cce84f90d2a42b47ad890",
+        "p111_report": "d0ae5db5328d5a624a0a81b564feb264f353e2c53ee30f4a0ed36719c09019b3",
+        "p111_result": "8c9c63fb07dee0911e425594c7a393d850e1a9402643ae627f849eae90a7affc",
+        "p111_variant_specs": "4e866876c3fbf58708cc2c69d9c09a3bf20634040cea7c1a4d8571e637827f3a"
+      },
+      "source_paths": [
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/multiplier_payload_completeness_report.json",
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/RESULT.md",
+        "problem_111_fermat_window_rounding_endpoint_policy_gate/workstreams/P111-W01-rounding-endpoint-policy-linter/rounding_endpoint_linter_report.json",
+        "problem_111_fermat_window_rounding_endpoint_policy_gate/workstreams/P111-W01-rounding-endpoint-policy-linter/rounding_endpoint_variant_specs.json",
+        "problem_111_fermat_window_rounding_endpoint_policy_gate/workstreams/P111-W01-rounding-endpoint-policy-linter/RESULT.md"
+      ],
+      "supplied_window_rejection": false
+    },
+    {
+      "blocker_note": "row_level_join_not_available",
+      "endpoint_source_label": "inclusive_fermat_equivalent",
+      "endpoint_strict_reduction_count": 18,
+      "endpoint_supported_public_claim_count": 0,
+      "endpoint_variant_count": 135,
+      "explanation": "Multiplier class is obstructed by the kN == 2 mod 4 no-same-parity/no-square condition.",
+      "factor_seeded_rejection": false,
+      "inherited_drift_checks": {
+        "p105_zero_expected_outcome_drift": true,
+        "p111_endpoint_source_mismatch_count": 0,
+        "p111_public_strict_reduction_count": 0
+      },
+      "joined_verdict": "parity_obstruction",
+      "multiplier_retained_example_count": 3,
+      "multiplier_row_count": 70,
+      "multiplier_source_class": "reject_no_same_parity_no_square_kN_2_mod_4",
+      "public_accounting_eligible": false,
+      "public_strict_reduction_allowed": false,
+      "source_digests": {
+        "p087_result": "737861761fdb47b6b262c3c1dc7d7c63d3288e5693f1420b7b70c210385da13d",
+        "p087_status": "07defe24609d989c194f49d35fb518f5d786b43bdacaf9c76a6b27c19ac41bd3",
+        "p090_result": "ade59cefb249d88ce716516a298291804d7af5e528285401a79baa9c381555c4",
+        "p090_status": "33caf779094ef8e5d5c7525a92af5f68a7f1c09094585656e026c9953468a137",
+        "p092_result": "0618d1b9cb5b5b7427d416920260b8cdd767a496513ab1c8babd30cc3a6b95da",
+        "p092_status": "1fa948905c285cbfd012b112a7404a285104005060a6ddc50118fd104c333818",
+        "p105_report": "7f8540767cf8a66675127e9ad8194f520e92834407797ad06bfbc23db45b7530",
+        "p105_result": "6230038519621ce2efadba4844c4cf5e382ad1aef21cce84f90d2a42b47ad890",
+        "p111_report": "d0ae5db5328d5a624a0a81b564feb264f353e2c53ee30f4a0ed36719c09019b3",
+        "p111_result": "8c9c63fb07dee0911e425594c7a393d850e1a9402643ae627f849eae90a7affc",
+        "p111_variant_specs": "4e866876c3fbf58708cc2c69d9c09a3bf20634040cea7c1a4d8571e637827f3a"
+      },
+      "source_paths": [
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/multiplier_payload_completeness_report.json",
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/RESULT.md",
+        "problem_111_fermat_window_rounding_endpoint_policy_gate/workstreams/P111-W01-rounding-endpoint-policy-linter/rounding_endpoint_linter_report.json",
+        "problem_111_fermat_window_rounding_endpoint_policy_gate/workstreams/P111-W01-rounding-endpoint-policy-linter/rounding_endpoint_variant_specs.json",
+        "problem_111_fermat_window_rounding_endpoint_policy_gate/workstreams/P111-W01-rounding-endpoint-policy-linter/RESULT.md"
+      ],
+      "supplied_window_rejection": false
+    },
+    {
+      "blocker_note": "row_level_join_not_available",
+      "endpoint_source_label": "public_predeclared",
+      "endpoint_strict_reduction_count": 0,
+      "endpoint_supported_public_claim_count": 76,
+      "endpoint_variant_count": 90,
+      "explanation": "Multiplier class is obstructed by the kN == 2 mod 4 no-same-parity/no-square condition.",
+      "factor_seeded_rejection": false,
+      "inherited_drift_checks": {
+        "p105_zero_expected_outcome_drift": true,
+        "p111_endpoint_source_mismatch_count": 0,
+        "p111_public_strict_reduction_count": 0
+      },
+      "joined_verdict": "parity_obstruction",
+      "multiplier_retained_example_count": 3,
+      "multiplier_row_count": 70,
+      "multiplier_source_class": "reject_no_same_parity_no_square_kN_2_mod_4",
+      "public_accounting_eligible": false,
+      "public_strict_reduction_allowed": false,
+      "source_digests": {
+        "p087_result": "737861761fdb47b6b262c3c1dc7d7c63d3288e5693f1420b7b70c210385da13d",
+        "p087_status": "07defe24609d989c194f49d35fb518f5d786b43bdacaf9c76a6b27c19ac41bd3",
+        "p090_result": "ade59cefb249d88ce716516a298291804d7af5e528285401a79baa9c381555c4",
+        "p090_status": "33caf779094ef8e5d5c7525a92af5f68a7f1c09094585656e026c9953468a137",
+        "p092_result": "0618d1b9cb5b5b7427d416920260b8cdd767a496513ab1c8babd30cc3a6b95da",
+        "p092_status": "1fa948905c285cbfd012b112a7404a285104005060a6ddc50118fd104c333818",
+        "p105_report": "7f8540767cf8a66675127e9ad8194f520e92834407797ad06bfbc23db45b7530",
+        "p105_result": "6230038519621ce2efadba4844c4cf5e382ad1aef21cce84f90d2a42b47ad890",
+        "p111_report": "d0ae5db5328d5a624a0a81b564feb264f353e2c53ee30f4a0ed36719c09019b3",
+        "p111_result": "8c9c63fb07dee0911e425594c7a393d850e1a9402643ae627f849eae90a7affc",
+        "p111_variant_specs": "4e866876c3fbf58708cc2c69d9c09a3bf20634040cea7c1a4d8571e637827f3a"
+      },
+      "source_paths": [
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/multiplier_payload_completeness_report.json",
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/RESULT.md",
+        "problem_111_fermat_window_rounding_endpoint_policy_gate/workstreams/P111-W01-rounding-endpoint-policy-linter/rounding_endpoint_linter_report.json",
+        "problem_111_fermat_window_rounding_endpoint_policy_gate/workstreams/P111-W01-rounding-endpoint-policy-linter/rounding_endpoint_variant_specs.json",
+        "problem_111_fermat_window_rounding_endpoint_policy_gate/workstreams/P111-W01-rounding-endpoint-policy-linter/RESULT.md"
+      ],
+      "supplied_window_rejection": false
+    },
+    {
+      "blocker_note": "row_level_join_not_available",
+      "endpoint_source_label": "supplied_gap_window",
+      "endpoint_strict_reduction_count": 36,
+      "endpoint_supported_public_claim_count": 0,
+      "endpoint_variant_count": 90,
+      "explanation": "Endpoint policy uses supplied window/offset information; reductions are side-information accounting.",
+      "factor_seeded_rejection": false,
+      "inherited_drift_checks": {
+        "p105_zero_expected_outcome_drift": true,
+        "p111_endpoint_source_mismatch_count": 0,
+        "p111_public_strict_reduction_count": 0
+      },
+      "joined_verdict": "supplied_window_endpoint",
+      "multiplier_retained_example_count": 3,
+      "multiplier_row_count": 70,
+      "multiplier_source_class": "reject_no_same_parity_no_square_kN_2_mod_4",
+      "public_accounting_eligible": false,
+      "public_strict_reduction_allowed": false,
+      "source_digests": {
+        "p087_result": "737861761fdb47b6b262c3c1dc7d7c63d3288e5693f1420b7b70c210385da13d",
+        "p087_status": "07defe24609d989c194f49d35fb518f5d786b43bdacaf9c76a6b27c19ac41bd3",
+        "p090_result": "ade59cefb249d88ce716516a298291804d7af5e528285401a79baa9c381555c4",
+        "p090_status": "33caf779094ef8e5d5c7525a92af5f68a7f1c09094585656e026c9953468a137",
+        "p092_result": "0618d1b9cb5b5b7427d416920260b8cdd767a496513ab1c8babd30cc3a6b95da",
+        "p092_status": "1fa948905c285cbfd012b112a7404a285104005060a6ddc50118fd104c333818",
+        "p105_report": "7f8540767cf8a66675127e9ad8194f520e92834407797ad06bfbc23db45b7530",
+        "p105_result": "6230038519621ce2efadba4844c4cf5e382ad1aef21cce84f90d2a42b47ad890",
+        "p111_report": "d0ae5db5328d5a624a0a81b564feb264f353e2c53ee30f4a0ed36719c09019b3",
+        "p111_result": "8c9c63fb07dee0911e425594c7a393d850e1a9402643ae627f849eae90a7affc",
+        "p111_variant_specs": "4e866876c3fbf58708cc2c69d9c09a3bf20634040cea7c1a4d8571e637827f3a"
+      },
+      "source_paths": [
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/multiplier_payload_completeness_report.json",
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/RESULT.md",
+        "problem_111_fermat_window_rounding_endpoint_policy_gate/workstreams/P111-W01-rounding-endpoint-policy-linter/rounding_endpoint_linter_report.json",
+        "problem_111_fermat_window_rounding_endpoint_policy_gate/workstreams/P111-W01-rounding-endpoint-policy-linter/rounding_endpoint_variant_specs.json",
+        "problem_111_fermat_window_rounding_endpoint_policy_gate/workstreams/P111-W01-rounding-endpoint-policy-linter/RESULT.md"
+      ],
+      "supplied_window_rejection": true
+    },
+    {
+      "blocker_note": "row_level_join_not_available",
+      "endpoint_source_label": "factor_seeded",
+      "endpoint_strict_reduction_count": 36,
+      "endpoint_supported_public_claim_count": 0,
+      "endpoint_variant_count": 90,
+      "explanation": "Endpoint policy is factor-seeded and rejected from supported public claims.",
+      "factor_seeded_rejection": true,
+      "inherited_drift_checks": {
+        "p105_zero_expected_outcome_drift": true,
+        "p111_endpoint_source_mismatch_count": 0,
+        "p111_public_strict_reduction_count": 0
+      },
+      "joined_verdict": "factor_seeded_endpoint",
+      "multiplier_retained_example_count": 3,
+      "multiplier_row_count": 119,
+      "multiplier_source_class": "non_normal_form_scan_cap_exhausted_minimum_offset_recorded",
+      "public_accounting_eligible": false,
+      "public_strict_reduction_allowed": false,
+      "source_digests": {
+        "p087_result": "737861761fdb47b6b262c3c1dc7d7c63d3288e5693f1420b7b70c210385da13d",
+        "p087_status": "07defe24609d989c194f49d35fb518f5d786b43bdacaf9c76a6b27c19ac41bd3",
+        "p090_result": "ade59cefb249d88ce716516a298291804d7af5e528285401a79baa9c381555c4",
+        "p090_status": "33caf779094ef8e5d5c7525a92af5f68a7f1c09094585656e026c9953468a137",
+        "p092_result": "0618d1b9cb5b5b7427d416920260b8cdd767a496513ab1c8babd30cc3a6b95da",
+        "p092_status": "1fa948905c285cbfd012b112a7404a285104005060a6ddc50118fd104c333818",
+        "p105_report": "7f8540767cf8a66675127e9ad8194f520e92834407797ad06bfbc23db45b7530",
+        "p105_result": "6230038519621ce2efadba4844c4cf5e382ad1aef21cce84f90d2a42b47ad890",
+        "p111_report": "d0ae5db5328d5a624a0a81b564feb264f353e2c53ee30f4a0ed36719c09019b3",
+        "p111_result": "8c9c63fb07dee0911e425594c7a393d850e1a9402643ae627f849eae90a7affc",
+        "p111_variant_specs": "4e866876c3fbf58708cc2c69d9c09a3bf20634040cea7c1a4d8571e637827f3a"
+      },
+      "source_paths": [
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/multiplier_payload_completeness_report.json",
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/RESULT.md",
+        "problem_111_fermat_window_rounding_endpoint_policy_gate/workstreams/P111-W01-rounding-endpoint-policy-linter/rounding_endpoint_linter_report.json",
+        "problem_111_fermat_window_rounding_endpoint_policy_gate/workstreams/P111-W01-rounding-endpoint-policy-linter/rounding_endpoint_variant_specs.json",
+        "problem_111_fermat_window_rounding_endpoint_policy_gate/workstreams/P111-W01-rounding-endpoint-policy-linter/RESULT.md"
+      ],
+      "supplied_window_rejection": false
+    },
+    {
+      "blocker_note": "row_level_join_not_available",
+      "endpoint_source_label": "inclusive_fermat_equivalent",
+      "endpoint_strict_reduction_count": 18,
+      "endpoint_supported_public_claim_count": 0,
+      "endpoint_variant_count": 135,
+      "explanation": "Multiplier class records a minimum offset beyond the retained scan cap, not a scanned exact row.",
+      "factor_seeded_rejection": false,
+      "inherited_drift_checks": {
+        "p105_zero_expected_outcome_drift": true,
+        "p111_endpoint_source_mismatch_count": 0,
+        "p111_public_strict_reduction_count": 0
+      },
+      "joined_verdict": "scan_cap_exhausted",
+      "multiplier_retained_example_count": 3,
+      "multiplier_row_count": 119,
+      "multiplier_source_class": "non_normal_form_scan_cap_exhausted_minimum_offset_recorded",
+      "public_accounting_eligible": false,
+      "public_strict_reduction_allowed": false,
+      "source_digests": {
+        "p087_result": "737861761fdb47b6b262c3c1dc7d7c63d3288e5693f1420b7b70c210385da13d",
+        "p087_status": "07defe24609d989c194f49d35fb518f5d786b43bdacaf9c76a6b27c19ac41bd3",
+        "p090_result": "ade59cefb249d88ce716516a298291804d7af5e528285401a79baa9c381555c4",
+        "p090_status": "33caf779094ef8e5d5c7525a92af5f68a7f1c09094585656e026c9953468a137",
+        "p092_result": "0618d1b9cb5b5b7427d416920260b8cdd767a496513ab1c8babd30cc3a6b95da",
+        "p092_status": "1fa948905c285cbfd012b112a7404a285104005060a6ddc50118fd104c333818",
+        "p105_report": "7f8540767cf8a66675127e9ad8194f520e92834407797ad06bfbc23db45b7530",
+        "p105_result": "6230038519621ce2efadba4844c4cf5e382ad1aef21cce84f90d2a42b47ad890",
+        "p111_report": "d0ae5db5328d5a624a0a81b564feb264f353e2c53ee30f4a0ed36719c09019b3",
+        "p111_result": "8c9c63fb07dee0911e425594c7a393d850e1a9402643ae627f849eae90a7affc",
+        "p111_variant_specs": "4e866876c3fbf58708cc2c69d9c09a3bf20634040cea7c1a4d8571e637827f3a"
+      },
+      "source_paths": [
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/multiplier_payload_completeness_report.json",
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/RESULT.md",
+        "problem_111_fermat_window_rounding_endpoint_policy_gate/workstreams/P111-W01-rounding-endpoint-policy-linter/rounding_endpoint_linter_report.json",
+        "problem_111_fermat_window_rounding_endpoint_policy_gate/workstreams/P111-W01-rounding-endpoint-policy-linter/rounding_endpoint_variant_specs.json",
+        "problem_111_fermat_window_rounding_endpoint_policy_gate/workstreams/P111-W01-rounding-endpoint-policy-linter/RESULT.md"
+      ],
+      "supplied_window_rejection": false
+    },
+    {
+      "blocker_note": "row_level_join_not_available",
+      "endpoint_source_label": "public_predeclared",
+      "endpoint_strict_reduction_count": 0,
+      "endpoint_supported_public_claim_count": 76,
+      "endpoint_variant_count": 90,
+      "explanation": "Multiplier class records a minimum offset beyond the retained scan cap, not a scanned exact row.",
+      "factor_seeded_rejection": false,
+      "inherited_drift_checks": {
+        "p105_zero_expected_outcome_drift": true,
+        "p111_endpoint_source_mismatch_count": 0,
+        "p111_public_strict_reduction_count": 0
+      },
+      "joined_verdict": "scan_cap_exhausted",
+      "multiplier_retained_example_count": 3,
+      "multiplier_row_count": 119,
+      "multiplier_source_class": "non_normal_form_scan_cap_exhausted_minimum_offset_recorded",
+      "public_accounting_eligible": false,
+      "public_strict_reduction_allowed": false,
+      "source_digests": {
+        "p087_result": "737861761fdb47b6b262c3c1dc7d7c63d3288e5693f1420b7b70c210385da13d",
+        "p087_status": "07defe24609d989c194f49d35fb518f5d786b43bdacaf9c76a6b27c19ac41bd3",
+        "p090_result": "ade59cefb249d88ce716516a298291804d7af5e528285401a79baa9c381555c4",
+        "p090_status": "33caf779094ef8e5d5c7525a92af5f68a7f1c09094585656e026c9953468a137",
+        "p092_result": "0618d1b9cb5b5b7427d416920260b8cdd767a496513ab1c8babd30cc3a6b95da",
+        "p092_status": "1fa948905c285cbfd012b112a7404a285104005060a6ddc50118fd104c333818",
+        "p105_report": "7f8540767cf8a66675127e9ad8194f520e92834407797ad06bfbc23db45b7530",
+        "p105_result": "6230038519621ce2efadba4844c4cf5e382ad1aef21cce84f90d2a42b47ad890",
+        "p111_report": "d0ae5db5328d5a624a0a81b564feb264f353e2c53ee30f4a0ed36719c09019b3",
+        "p111_result": "8c9c63fb07dee0911e425594c7a393d850e1a9402643ae627f849eae90a7affc",
+        "p111_variant_specs": "4e866876c3fbf58708cc2c69d9c09a3bf20634040cea7c1a4d8571e637827f3a"
+      },
+      "source_paths": [
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/multiplier_payload_completeness_report.json",
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/RESULT.md",
+        "problem_111_fermat_window_rounding_endpoint_policy_gate/workstreams/P111-W01-rounding-endpoint-policy-linter/rounding_endpoint_linter_report.json",
+        "problem_111_fermat_window_rounding_endpoint_policy_gate/workstreams/P111-W01-rounding-endpoint-policy-linter/rounding_endpoint_variant_specs.json",
+        "problem_111_fermat_window_rounding_endpoint_policy_gate/workstreams/P111-W01-rounding-endpoint-policy-linter/RESULT.md"
+      ],
+      "supplied_window_rejection": false
+    },
+    {
+      "blocker_note": "row_level_join_not_available",
+      "endpoint_source_label": "supplied_gap_window",
+      "endpoint_strict_reduction_count": 36,
+      "endpoint_supported_public_claim_count": 0,
+      "endpoint_variant_count": 90,
+      "explanation": "Endpoint policy uses supplied window/offset information; reductions are side-information accounting.",
+      "factor_seeded_rejection": false,
+      "inherited_drift_checks": {
+        "p105_zero_expected_outcome_drift": true,
+        "p111_endpoint_source_mismatch_count": 0,
+        "p111_public_strict_reduction_count": 0
+      },
+      "joined_verdict": "supplied_window_endpoint",
+      "multiplier_retained_example_count": 3,
+      "multiplier_row_count": 119,
+      "multiplier_source_class": "non_normal_form_scan_cap_exhausted_minimum_offset_recorded",
+      "public_accounting_eligible": false,
+      "public_strict_reduction_allowed": false,
+      "source_digests": {
+        "p087_result": "737861761fdb47b6b262c3c1dc7d7c63d3288e5693f1420b7b70c210385da13d",
+        "p087_status": "07defe24609d989c194f49d35fb518f5d786b43bdacaf9c76a6b27c19ac41bd3",
+        "p090_result": "ade59cefb249d88ce716516a298291804d7af5e528285401a79baa9c381555c4",
+        "p090_status": "33caf779094ef8e5d5c7525a92af5f68a7f1c09094585656e026c9953468a137",
+        "p092_result": "0618d1b9cb5b5b7427d416920260b8cdd767a496513ab1c8babd30cc3a6b95da",
+        "p092_status": "1fa948905c285cbfd012b112a7404a285104005060a6ddc50118fd104c333818",
+        "p105_report": "7f8540767cf8a66675127e9ad8194f520e92834407797ad06bfbc23db45b7530",
+        "p105_result": "6230038519621ce2efadba4844c4cf5e382ad1aef21cce84f90d2a42b47ad890",
+        "p111_report": "d0ae5db5328d5a624a0a81b564feb264f353e2c53ee30f4a0ed36719c09019b3",
+        "p111_result": "8c9c63fb07dee0911e425594c7a393d850e1a9402643ae627f849eae90a7affc",
+        "p111_variant_specs": "4e866876c3fbf58708cc2c69d9c09a3bf20634040cea7c1a4d8571e637827f3a"
+      },
+      "source_paths": [
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/multiplier_payload_completeness_report.json",
+        "problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/RESULT.md",
+        "problem_111_fermat_window_rounding_endpoint_policy_gate/workstreams/P111-W01-rounding-endpoint-policy-linter/rounding_endpoint_linter_report.json",
+        "problem_111_fermat_window_rounding_endpoint_policy_gate/workstreams/P111-W01-rounding-endpoint-policy-linter/rounding_endpoint_variant_specs.json",
+        "problem_111_fermat_window_rounding_endpoint_policy_gate/workstreams/P111-W01-rounding-endpoint-policy-linter/RESULT.md"
+      ],
+      "supplied_window_rejection": true
+    }
+  ],
+  "p105_validation": {
+    "aggregate_only_note": "P087 retains full detail for selected square-found P034/P069 rows. The 70 kN==2 mod 4 rows and 119 scan-cap-exhausted rows are checked by P087 aggregate count and retained examples, not by invented per-row payloads.",
+    "expected_outcome_drift_counts": {
+      "p087_aggregate_count_checks": 0,
+      "p087_replay_mismatch_fields": 0,
+      "p091_control_expected_outcome_checks": 0,
+      "p105_per_row_payload_checks": 0,
+      "transfer_only_labeled_exact_violations": 0
+    },
+    "retained_example_counts": {
+      "accept_offset_fixture_from_p034_p069": 51,
+      "accept_transfer_only_non_fermat": 10,
+      "non_normal_form_scan_cap_exhausted_minimum_offset_recorded": 3,
+      "reject_no_same_parity_no_square_kN_2_mod_4": 3,
+      "reject_source_or_transfer_gate": 7
+    },
+    "row_counts": {
+      "p033_emitted_rows_checked": 5,
+      "p033_fixture_rows_checked": 12,
+      "p034_p069_joined_rows_aggregate_checked": 240,
+      "p091_control_rows_checked": 10,
+      "selected_square_found_rows_checked": 51
+    },
+    "source_digests": {
+      "p034_compact_replay_for_nontrivial_factors": "8fc928c6c502683b18f5a0610b93b25c8f2039d20edaf35c1f55cdbe31d0920f",
+      "p087_classifier": "0dc433b80edf8d48e586fd157c6c32cee8480d70bb17e64845618d40742f5ce7",
+      "p087_report": "9980c607cfd600998498c29c8d5de8b87401c1e9bd582989efb174762ee9e47d",
+      "p087_result": "737861761fdb47b6b262c3c1dc7d7c63d3288e5693f1420b7b70c210385da13d",
+      "p091_fixtures": "02b5960a8ed5c29829ff7362413c7615b44061d98445b7e2d290b20110ac9586",
+      "p091_report": "a6e83b3ae6ca36bfe7fbc6ec12025c2e222667648051a931c8c26483b9e59b27",
+      "p091_result": "6a33990f365d4e25e58cf543bc2ad4c454425444535e3e754b08e1787a3227d5",
+      "p091_spec": "5ed90edb01b88dcf1dd28752bd92f4ef1185f44910a8b7f1b8b5945e0b80a8ae",
+      "p091_validator": "ba628eba12cb692722be8a4070882c3668c4b401caffd964599a38826ea8f560"
+    },
+    "source_paths": {
+      "p034_compact_replay_for_nontrivial_factors": "problem_34_multiplier_fermat_offset_transfer_barrier/workstreams/P034-W01-factor-pair-offset-transfer/p017_multiplier_offset_replay.json",
+      "p087_classifier": "problem_87_multiplier_certificate_offset_normal_form_gate/workstreams/P087-W01-certificate-offset-normal-form-gate/classify_certificate_offset_normal_form.py",
+      "p087_report": "problem_87_multiplier_certificate_offset_normal_form_gate/workstreams/P087-W01-certificate-offset-normal-form-gate/certificate_offset_normal_form_report.json",
+      "p087_result": "problem_87_multiplier_certificate_offset_normal_form_gate/workstreams/P087-W01-certificate-offset-normal-form-gate/RESULT.md",
+      "p091_fixtures": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/fixtures.json",
+      "p091_report": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/validation_report.json",
+      "p091_result": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/RESULT.md",
+      "p091_spec": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/normal_form_spec.md",
+      "p091_validator": "problem_91_factor_certificate_payload_normal_form_gate/workstreams/P091-W01-payload-normal-form-validator/payload_normal_form_validator.py"
+    },
+    "verdict_row_counts": {
+      "accept_offset_fixture_from_p034_p069": 51,
+      "accept_transfer_only_non_fermat": 5,
+      "non_normal_form_scan_cap_exhausted_minimum_offset_recorded": 119,
+      "reject_no_same_parity_no_square_kN_2_mod_4": 70,
+      "reject_source_or_transfer_gate": 7
+    }
+  },
+  "p111_validation": {
+    "counts": {
+      "collapse_to_p092_count": 50,
+      "endpoint_source_mismatch_count": 0,
+      "factor_seeded_rejection_count": 90,
+      "generated_variant_count": 405,
+      "label_counts": {
+        "factor_seeded": 90,
+        "inclusive_fermat_equivalent": 135,
+        "public_predeclared": 90,
+        "supplied_gap_window": 90
+      },
+      "new_variant_class_count": 160,
+      "p090_record_count": 25,
+      "p092_policy_spec_count": 45,
+      "public_strict_reduction_count": 0,
+      "supplied_strict_reduction_count": 36,
+      "variant_family_counts": {
+        "ceil_midpoint_closed": 45,
+        "end_exclusive_original_end": 45,
+        "end_minus_one_closed": 45,
+        "end_plus_one_closed": 45,
+        "floor_midpoint_closed": 45,
+        "half_open_end_plus_one": 45,
+        "inclusive_closed_original": 45,
+        "singleton_at_end_closed": 45,
+        "start_plus_one_closed": 45
+      }
+    },
+    "endpoint_label_counts": {
+      "factor_seeded": 90,
+      "inclusive_fermat_equivalent": 135,
+      "public_predeclared": 90,
+      "supplied_gap_window": 90
+    },
+    "factor_seeded_rejection_count": 90,
+    "input_paths": {
+      "p090_report": "problem_90_close_prime_public_window_source_gate/workstreams/P090-W01-public-window-source-classifier/public_window_source_classifier_report.json",
+      "p092_policy_specs": "problem_92_public_fermat_window_policy_normal_form_gate/workstreams/P092-W01-policy-normal-form-gate/policy_specs.json",
+      "p092_report": "problem_92_public_fermat_window_policy_normal_form_gate/workstreams/P092-W01-policy-normal-form-gate/policy_normal_form_replay_report.json"
+    },
+    "input_sha256": {
+      "p090_report": "d83a159f5030d7438808a628ee4a0134e229d77dfa01aed82b5ed75f9914da4b",
+      "p092_policy_specs": "c2902672657aef922d2cd409010a2e35746738122f53ad4728f70ce9bce921ac",
+      "p092_report": "524d2961abc6907fe9162886d1468ebfd1741407bde2cb5f467413dc80eb05f9"
+    },
+    "strict_reduction_counts_by_endpoint_label": {
+      "factor_seeded": 36,
+      "inclusive_fermat_equivalent": 18,
+      "public_predeclared": 0,
+      "supplied_gap_window": 36
+    },
+    "supported_public_claim_counts_by_endpoint_label": {
+      "factor_seeded": 0,
+      "inclusive_fermat_equivalent": 0,
+      "public_predeclared": 76,
+      "supplied_gap_window": 0
+    },
+    "variant_spec_path": "problem_111_fermat_window_rounding_endpoint_policy_gate/workstreams/P111-W01-rounding-endpoint-policy-linter/rounding_endpoint_variant_specs.json",
+    "variant_spec_sha256": "4e866876c3fbf58708cc2c69d9c09a3bf20634040cea7c1a4d8571e637827f3a"
+  },
+  "problem_id": "problem_116",
+  "row_level_join_available": false,
+  "row_level_join_note": "row_level_join_not_available",
+  "schema": "p116_multiplier_fermat_source_policy_join_report_v1",
+  "source_class_join_rows": 20,
+  "status": "passed",
+  "work_order_id": "P116-W01-multiplier-fermat-source-policy-join-linter"
+}

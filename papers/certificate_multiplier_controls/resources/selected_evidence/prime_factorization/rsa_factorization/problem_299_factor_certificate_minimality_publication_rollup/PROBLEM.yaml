@@ -1,0 +1,79 @@
+problem:
+  id: problem_299
+  title: "Factor-Certificate Minimality Publication Rollup"
+  slug: factor_certificate_minimality_publication_rollup
+  created_at: 2026-05-23T22:00:31Z
+  source_candidate: "candidate_factor_certificate_minimality_publication_rollup_20260523T214807Z"
+  contribution_route: "barrier_result"
+  source_type: "self_originated"
+  summary: |-
+    Roll up factor-certificate minimality classes into a publication-facing source-union table.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "empirical_demo"
+  success_metric: |-
+    Preserve all P285 row_counts, p285_class_counts, verdict_counts, drift_checks, and publication_rollup_counts with zero failures, zero unsupported public-discovery promotions, and exact joins to P272/P290 coverage labels.
+  baseline: |-
+    P285 factor-certificate mutation guard independent minimality table, P262 independent verifier, P272 source-union guard, and P290 dictionary/source-union audit.
+  selection_score: "8"
+  selection_rationale: |-
+    This candidate is a compact follow-on to recent certificate work and would make certificate claim boundaries easier for managers to seed into publication triage.
+  first_artifact: |-
+    Emit a publication rollup table that joins P285 class/verdict counts to P272 source-union and P290 dictionary/source-union coverage labels.
+  claim_boundary: |-
+    Finite factor-certificate mutation, minimality, source-union, dictionary, verdict, and publication-rollup rows only; no new certificate generation, no factor search, no hidden leakage discovery, no Coppersmith/lattice/GNFS execution or tuning, no GPU or remote compute, no paid API, no private credential, no bounty, no leaderboard, and no practical RSA-break claim.
+  stop_condition: |-
+    Stop if P290 already contains the P285 publication rollup, if verdict classes cannot be joined exactly, or if progress requires creating or validating new factor certificates.
+  paper_potential: |-
+    Appendix potential: factor-certificate minimality publication rollup. A non-specialist abstract can say factor certificates are accepted only when they carry public endpoint evidence, while private/control/source-only certificate metadata is denied by a source-union guard.
+  next_thread_to_tug: |-
+    Start from P285 publication_rollup_counts and row_counts, then attach P272 source-union verdicts and P290 dictionary coverage classes.
+  right_problem_rationale: |-
+    Fits exact-certificate boundary work and can start from a small CPU-local rollup table.
+  deprecation_check: |-
+    Deprecate before promotion if P290 fully covers P285 class counts and publication rollup in the same table.
+  source_motivation: |-
+    P285 records class counts, drift checks, verdict counts, and publication rollup counts. Joining those counts to P272 and P290 would make the factor-certificate boundary citeable without adding new certificate facts.
+  data_and_compute_plan: |-
+    CPU-local JSON/CSV rollup over existing factor-certificate minimality reports; no certificate generation or factoring.
+  source_paths_or_urls:
+    - problem_262_factor_certificate_mutation_guard_independent_verifier/workstreams/P262-W01-factor-certificate-mutation-guard-independent-verifier/p262_factor_certificate_mutation_guard_independent_verifier_report.json
+    - problem_272_factor_certificate_source_union_lean_guard/workstreams/P272-W01-factor-certificate-source-union-lean-guard/P272SourceUnionGuard.lean
+    - problem_272_factor_certificate_source_union_lean_guard/workstreams/P272-W01-factor-certificate-source-union-lean-guard/p272_source_union_guard_report.json
+    - problem_272_factor_certificate_source_union_lean_guard/workstreams/P272-W01-factor-certificate-source-union-lean-guard/p272_source_union_guard_table.csv
+    - problem_285_factor_certificate_mutation_guard_independent_minimality_table/workstreams/P285-W01-factor-certificate-minimality-table/p285_factor_certificate_minimality_report.json
+    - problem_285_factor_certificate_mutation_guard_independent_minimality_table/workstreams/P285-W01-factor-certificate-minimality-table/p285_factor_certificate_minimality_table.csv
+    - problem_290_factor_certificate_dictionary_source_union_coverage_audit/workstreams/P290-W01-source-union-coverage-matrix/p290_source_union_coverage_report.json
+    - problem_290_factor_certificate_dictionary_source_union_coverage_audit/workstreams/P290-W01-source-union-coverage-matrix/p290_source_union_coverage_matrix.csv
+  publication_triage:
+    schema_version: publication_triage_v1
+    source: manager_closure_review
+    abstract: |-
+      P299 W01 produced a deterministic CPU-local publication rollup over the
+      named P285, P272, and P290 factor-certificate boundary artifacts. The
+      checked table uses the 42 P285 mutation ids as the row spine, joins each
+      row to row-level P272 source-union guard verdicts and P290 coverage labels,
+      preserves P285 class and publication counts exactly, and records zero
+      unsupported/control promotions to public factor evidence. No new
+      certificate generation or factor search is in scope.
+    what_happened: "The W01 worker verifier passed, emitted a 42-row rollup table/report/summary, updated the manifest, and added checked claim P299-W01-C1; manager review closed the route as achieved appendix material."
+    why_it_matters: |-
+      The route would make the factor-certificate claim boundary easier to cite: public certificate payload rows remain separated from schema-invalid, private/control-only, payload-deleted, and unsupported certificate-claim rows, with source-union guard and dictionary coverage attached as provenance.
+    stopped_because: "The bounded publication rollup objective is complete: exact P285/P272/P290 joins passed, P285 counts were preserved, P290 did not supersede the joined P285 publication rollup, and a broader follow-up would widen beyond citation packaging."
+    stop_category: goal_achieved
+    stop_label: "Closed after W01 passed exact publication-rollup checks"
+    recommendation: appendix_or_footnote
+    recommendation_label: "Use as appendix support for factor-certificate source-boundary claims"
+    meta_review_score_100: 68
+    novelty_usefulness_score_100: 76
+    progress_score_100: 100
+    confidence_score_100: 82
+    evidence_kind: empirical_evaluation
+    evidence_label: "Checked finite CPU-local rollup table and verifier"
+    started_at: "2026-05-23T22:00:31Z"
+    stopped_at: "2026-05-23T22:11:44Z"
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  active_work_order: ""

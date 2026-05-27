@@ -1,0 +1,37 @@
+{
+  "artifacts": [
+    {
+      "artifact_type": "supplied_prime_bit_boundary_audit",
+      "command_lines": [
+        "python3 problem_43_supplied_prime_bits_coppersmith_boundary/workstreams/P043-W01-supplied-prime-bit-boundary-audit/build_supplied_prime_bit_boundary_audit.py --self-test",
+        "python3 problem_43_supplied_prime_bits_coppersmith_boundary/workstreams/P043-W01-supplied-prime-bit-boundary-audit/build_supplied_prime_bit_boundary_audit.py --update-manifest"
+      ],
+      "created_or_updated_at": "2026-05-22T06:31:00Z",
+      "output_paths": [
+        "problem_43_supplied_prime_bits_coppersmith_boundary/workstreams/P043-W01-supplied-prime-bit-boundary-audit/build_supplied_prime_bit_boundary_audit.py",
+        "problem_43_supplied_prime_bits_coppersmith_boundary/workstreams/P043-W01-supplied-prime-bit-boundary-audit/supplied_prime_bit_boundary_audit_report.json",
+        "problem_43_supplied_prime_bits_coppersmith_boundary/workstreams/P043-W01-supplied-prime-bit-boundary-audit/RESULT.md"
+      ],
+      "parameters": {
+        "fail_closed_checks": [
+          "P020-W01 mismatch_count == 0",
+          "all P020-W01 rows match expected class",
+          "P024-W01 inherited P020 rows match expected class",
+          "P027-W01 mismatch_count == 0",
+          "every nonpublic supplied-bit row has direct_enumeration_baseline"
+        ],
+        "included_public_rewrite_controls_minimum": 4,
+        "minimum_rows": 12,
+        "prime_bits_demo_width": 32
+      },
+      "sha256": {
+        "problem_43_supplied_prime_bits_coppersmith_boundary/workstreams/P043-W01-supplied-prime-bit-boundary-audit/RESULT.md": "c41414eb722e0f32dace46c7d9c7cb71ca5ecbaa5bb13ca796baf749c9a0240d",
+        "problem_43_supplied_prime_bits_coppersmith_boundary/workstreams/P043-W01-supplied-prime-bit-boundary-audit/build_supplied_prime_bit_boundary_audit.py": "d09aff39aaaf97b10205088642039a848563b0ec315cb004fd4ae00882945405",
+        "problem_43_supplied_prime_bits_coppersmith_boundary/workstreams/P043-W01-supplied-prime-bit-boundary-audit/supplied_prime_bit_boundary_audit_report.json": "35176e4f62cb6115c200b6250e05129f19ddcfed7f0efddcc6d831d5fd836383"
+      },
+      "work_order_id": "P043-W01-supplied-prime-bit-boundary-audit"
+    }
+  ],
+  "created_at": "2026-05-22T06:22:18Z",
+  "problem": "problem_43"
+}

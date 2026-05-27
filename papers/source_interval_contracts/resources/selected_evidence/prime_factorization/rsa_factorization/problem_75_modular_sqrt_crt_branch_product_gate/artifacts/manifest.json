@@ -1,0 +1,53 @@
+{
+  "artifacts": [
+    {
+      "path": "problem_75_modular_sqrt_crt_branch_product_gate/workstreams/P075-W01-crt-composed-branch-product-gate/replay_crt_composed_branch_product_gate.py",
+      "sha256": "da54395b4da02a49fb3eee1468bb3ee402ddd66b6928d1c23dece1a42f502543",
+      "type": "cpu_replay_script"
+    },
+    {
+      "path": "problem_75_modular_sqrt_crt_branch_product_gate/workstreams/P075-W01-crt-composed-branch-product-gate/crt_composed_branch_product_replay.json",
+      "sha256": "047937a6721aa1d769821503650de33c4899d452189579c56c3b5c178865f224",
+      "type": "replay_result_json"
+    },
+    {
+      "path": "problem_75_modular_sqrt_crt_branch_product_gate/workstreams/P075-W01-crt-composed-branch-product-gate/crt_composed_branch_product_gate.lean",
+      "sha256": "0dc365fe2bccf67c248a8d596406f99b10df3e0fead27b16d695c7ef1567ac6f",
+      "type": "lean_finite_gate"
+    },
+    {
+      "path": "problem_75_modular_sqrt_crt_branch_product_gate/workstreams/P075-W01-crt-composed-branch-product-gate/RESULT.md",
+      "sha256": "93d104ca585298c83af1ac3d92a84a966f0c329879523725dc23af21e88b404d",
+      "type": "worker_result"
+    },
+    {
+      "path": "problem_75_modular_sqrt_crt_branch_product_gate/workstreams/P075-W02-crt-public-predicate-product-lemma/crt_public_predicate_product_lemma.lean",
+      "sha256": "446f5c3918b014e3c373a1a9bb77c2fb64b85349a8863cff0924f63480323a1a",
+      "type": "lean_crt_product_predicate_lemma"
+    },
+    {
+      "path": "problem_75_modular_sqrt_crt_branch_product_gate/workstreams/P075-W02-crt-public-predicate-product-lemma/RESULT.md",
+      "sha256": "86a409385925575f42dd6a93438894ef4ba3c3ff4de76691dbed238a38f55cc8",
+      "type": "worker_result"
+    }
+  ],
+  "commands": [
+    "python3 problem_75_modular_sqrt_crt_branch_product_gate/workstreams/P075-W01-crt-composed-branch-product-gate/replay_crt_composed_branch_product_gate.py --self-test",
+    "lean problem_75_modular_sqrt_crt_branch_product_gate/workstreams/P075-W01-crt-composed-branch-product-gate/crt_composed_branch_product_gate.lean",
+    "rg -n \"s[o]rry|adm[i]t|ax[i]om|uns[a]fe\" problem_75_modular_sqrt_crt_branch_product_gate/workstreams/P075-W01-crt-composed-branch-product-gate",
+    "python3 -m json.tool problem_75_modular_sqrt_crt_branch_product_gate/workstreams/P075-W01-crt-composed-branch-product-gate/crt_composed_branch_product_replay.json >/dev/null",
+    "lean problem_75_modular_sqrt_crt_branch_product_gate/workstreams/P075-W02-crt-public-predicate-product-lemma/crt_public_predicate_product_lemma.lean",
+    "rg -n \"s[o]rry|adm[i]t|ax[i]om|uns[a]fe\" problem_75_modular_sqrt_crt_branch_product_gate/workstreams/P075-W02-crt-public-predicate-product-lemma",
+    "python3 -m json.tool problem_75_modular_sqrt_crt_branch_product_gate/artifacts/manifest.json >/dev/null"
+  ],
+  "created_at": "2026-05-22T10:47:42Z",
+  "problem": "problem_75",
+  "source_paths": [
+    "problem_16_modular_square_root_lift_gate/workstreams/P016-W02-final-row-ambiguity-certificate/final_row_ambiguity_certificate.json",
+    "problem_62_modular_sqrt_lift_ambiguity_lean_gate/workstreams/P062-W01-final-row-ambiguity-lean-gate/coverage_table.md",
+    "problem_62_modular_sqrt_lift_ambiguity_lean_gate/workstreams/P062-W01-final-row-ambiguity-lean-gate/final_row_public_predicate_witnesses.lean",
+    "problem_62_modular_sqrt_lift_ambiguity_lean_gate/workstreams/P062-W01-final-row-ambiguity-lean-gate/replay_summary.json"
+  ],
+  "updated_at": "2026-05-22T11:11:33Z",
+  "work_order_id": "P075-W02-crt-public-predicate-product-lemma"
+}

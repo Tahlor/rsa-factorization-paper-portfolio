@@ -1,0 +1,75 @@
+claims:
+  - id: P010-W01-C01
+    status: verified_empirical
+    statement: >-
+      The P010-W01 deterministic CPU benchmark generated 15 balanced
+      RSA-style semiprime samples across N bit sizes 32, 48, 64, 80, and 96,
+      and recorded 450 rows covering p+q, phi(N), and |p-q| under high-bit
+      and low-bit truncation at the configured known-bit grid.
+    evidence:
+      - problem_10_symmetric_leakage_thresholds/workstreams/P010-W01-symmetric-leakage-threshold-catalogue/symmetric_leakage_threshold_results.json
+      - problem_10_symmetric_leakage_thresholds/workstreams/P010-W01-symmetric-leakage-threshold-catalogue/RESULT.md
+    verification:
+      - python3 problem_10_symmetric_leakage_thresholds/workstreams/P010-W01-symmetric-leakage-threshold-catalogue/symmetric_leakage_threshold_catalogue.py --self-test
+      - python3 problem_10_symmetric_leakage_thresholds/workstreams/P010-W01-symmetric-leakage-threshold-catalogue/symmetric_leakage_threshold_catalogue.py --samples-per-bits 3
+      - python3 -m json.tool problem_10_symmetric_leakage_thresholds/workstreams/P010-W01-symmetric-leakage-threshold-catalogue/symmetric_leakage_threshold_results.json >/dev/null
+    scope: >-
+      Empirical small-sample catalogue only; claims are limited to the named
+      symmetric leakage encodings and generated 32-96 bit samples.
+    caveats:
+      - Capped rows are direct-enumeration search-cost barriers, not failed exact-leak equivalence.
+      - Collision witnesses are across distinct same-size generated samples, not fixed-N factorization ambiguity.
+      - No ordinary RSA or practical breakage claim is supported.
+  - id: P010-W01-C02
+    status: verified_negative_empirical
+    statement: >-
+      In the generated 450-row catalogue, every direct exact-discriminant
+      baseline row recovered and no row marked the Coppersmith-style accounting
+      proxy as mathematically justified for follow-up shift synthesis.
+    evidence:
+      - problem_10_symmetric_leakage_thresholds/workstreams/P010-W01-symmetric-leakage-threshold-catalogue/symmetric_leakage_threshold_results.json
+      - problem_10_symmetric_leakage_thresholds/workstreams/P010-W01-symmetric-leakage-threshold-catalogue/RESULT.md
+    scope: >-
+      Accounting-only proxy comparison in this work order; this is not a proof
+      that no Coppersmith formulation exists.
+    caveats:
+      - No Lean proof work or Coppersmith shift synthesis was performed in P010-W01.
+  - id: P010-W02-C01
+    status: verified_proof_note
+    statement: >-
+      For a fixed RSA-style semiprime N, exact candidates for p+q, phi(N),
+      and |p-q| are factor-equivalent when the note's square-discriminant,
+      parity, positivity, and product checks accept; phi(N) is first converted
+      to s=N-phi(N)+1, and |p-q| is first converted through
+      s^2=|p-q|^2+4N.
+    evidence:
+      - problem_10_symmetric_leakage_thresholds/workstreams/P010-W02-exact-leak-semantics-proof-note/exact_leak_semantics_note.md
+      - problem_10_symmetric_leakage_thresholds/workstreams/P010-W02-exact-leak-semantics-proof-note/RESULT.md
+    verification:
+      - hand-check the propositions in exact_leak_semantics_note.md
+      - python3 -m json.tool problem_10_symmetric_leakage_thresholds/workstreams/P010-W01-symmetric-leakage-threshold-catalogue/symmetric_leakage_threshold_results.json >/dev/null
+    scope: >-
+      Fixed-N exact symmetric leakage semantics only; this is a
+      hand-checkable proof note, not a machine-checked theorem or ordinary RSA
+      attack.
+    caveats:
+      - No Lean proof work was performed in P010-W02.
+      - Truncated leakage still requires searching exact leak candidates.
+  - id: P010-W02-C02
+    status: verified_definitional
+    statement: >-
+      Under the P010-W01 semantics, high-bit truncation defines an interval of
+      exact leak candidates after fixing the known prefix, and low-bit
+      truncation defines a residue class modulo 2^k over exact leak candidates,
+      each intersected with the P010-W01 feasibility window
+      0 <= candidate < 2^total_leak_bits.
+    evidence:
+      - problem_10_symmetric_leakage_thresholds/workstreams/P010-W02-exact-leak-semantics-proof-note/exact_leak_semantics_note.md
+      - problem_10_symmetric_leakage_thresholds/workstreams/P010-W01-symmetric-leakage-threshold-catalogue/symmetric_leakage_threshold_results.json
+    verification:
+      - python3 -m json.tool problem_10_symmetric_leakage_thresholds/workstreams/P010-W01-symmetric-leakage-threshold-catalogue/symmetric_leakage_threshold_results.json >/dev/null
+    scope: >-
+      Candidate-space semantics for the named P010-W01 leakage encodings only.
+    caveats:
+      - Collision witnesses are side-channel collisions across distinct generated same-size samples, not fixed-N factorization ambiguity.
+      - No P010 artifact justifies Coppersmith shift synthesis.

@@ -1,0 +1,40 @@
+claims:
+  - id: P409-W01-p383-risk-no-overpromotion
+    status: checked
+    statement: >-
+      Over the fixed local P383 W01/W02 public/private positive-control join
+      artifacts, P409-W01 validates the exact 143-row audit surface, preserves
+      P376 rows=101, source-union rows=42, public payload ids
+      mut_006/mut_017/mut_028, P314 allowed=3 and denied=39, duplicate
+      positive-control identity keys=0, unsupported promotion rows=0,
+      unsupported public-search promotions=0, inferred cross-family identities=0,
+      missing source-family keys=0, missing/incompatible joins=0, P330
+      ambiguous attachments=8, and P330 fail-closed missing attachments=104.
+      It represents the six P383 W02 reviewer-risk classes and its Std-only Lean
+      surface proves that valid P409 rows cannot promote endpoint or factor
+      evidence, ambiguous/missing attachments remain fail-closed, and public
+      payload permission alone is not factor evidence.
+    evidence:
+      - problem_409_public_private_positive_control_risk_lean_surface/workstreams/P409-W01-p383-public-private-risk-lean-surface/p409_p383_public_private_risk_surface_report.json
+      - problem_409_public_private_positive_control_risk_lean_surface/workstreams/P409-W01-p383-public-private-risk-lean-surface/p409_p383_reviewer_risk_table.csv
+      - problem_409_public_private_positive_control_risk_lean_surface/workstreams/P409-W01-p383-public-private-risk-lean-surface/p409_p383_row_class_projection.csv
+      - problem_409_public_private_positive_control_risk_lean_surface/workstreams/P409-W01-p383-public-private-risk-lean-surface/P409PublicPrivateRiskSurface.lean
+      - problem_409_public_private_positive_control_risk_lean_surface/workstreams/P409-W01-p383-public-private-risk-lean-surface/RESULT.md
+      - problem_383_cross_family_public_private_positive_control_join_audit/workstreams/P383-W01-public-private-positive-control-join-audit/p383_public_private_positive_control_join_audit_report.json
+      - problem_383_cross_family_public_private_positive_control_join_audit/workstreams/P383-W01-public-private-positive-control-join-audit/p383_public_private_positive_control_join_audit.csv
+      - problem_383_cross_family_public_private_positive_control_join_audit/workstreams/P383-W02-independent-join-replay-review/p383_w02_independent_join_replay_review_summary.json
+      - problem_383_cross_family_public_private_positive_control_join_audit/workstreams/P383-W02-independent-join-replay-review/p383_w02_reviewer_risk_table.md
+    verified_by:
+      - python3 problem_409_public_private_positive_control_risk_lean_surface/workstreams/P409-W01-p383-public-private-risk-lean-surface/p409_p383_public_private_risk_surface.py --self-test
+      - python3 problem_409_public_private_positive_control_risk_lean_surface/workstreams/P409-W01-p383-public-private-risk-lean-surface/p409_p383_public_private_risk_surface.py --self-test --update-manifest
+      - lean problem_409_public_private_positive_control_risk_lean_surface/workstreams/P409-W01-p383-public-private-risk-lean-surface/P409PublicPrivateRiskSurface.lean
+      - rg -n "s[o]rry|adm[i]t|ax[i]om|const[a]nt|uns[a]fe" problem_409_public_private_positive_control_risk_lean_surface/workstreams/P409-W01-p383-public-private-risk-lean-surface
+      - python3 -m json.tool problem_409_public_private_positive_control_risk_lean_surface/workstreams/P409-W01-p383-public-private-risk-lean-surface/p409_p383_public_private_risk_surface_report.json
+      - python3 -m json.tool problem_409_public_private_positive_control_risk_lean_surface/artifacts/manifest.json
+    boundaries: >-
+      Finite local P383 public/private positive-control reviewer-risk evidence
+      only. This claim does not assert endpoint discovery, factor recovery,
+      hidden leakage, relation generation, public-N factoring, asymptotic
+      speed-up, Coppersmith/lattice/GNFS progress, GPU or remote compute
+      relevance, paid/private resource use, bounties, leaderboards, routine
+      tuning, or practical RSA breakage.

@@ -1,0 +1,66 @@
+claims:
+  - id: P121-W01-finite-witness-contract-table
+    status: supported
+    evidence_kind: empirical_replay
+    statement: >-
+      The P121-W01 CPU-local linter emitted a finite witness-contract verdict
+      table covering 12 P085 historical readiness rows, 7 P097 fixture rows, 7
+      P079 support replay rows, and 56 retained P020/P024/P043/P057 source
+      rows.
+    evidence:
+      - problem_121_coppersmith_source_support_witness_contract_gate/workstreams/P121-W01-source-support-witness-contract-linter/p121_witness_contract_verdicts.json
+      - problem_121_coppersmith_source_support_witness_contract_gate/workstreams/P121-W01-source-support-witness-contract-linter/p121_witness_contract_summary.csv
+      - problem_121_coppersmith_source_support_witness_contract_gate/workstreams/P121-W01-source-support-witness-contract-linter/RESULT.md
+    checked_counts:
+      p085_rows_emitted: 12
+      p097_fixture_rows_emitted: 7
+      p079_replay_rows_emitted: 7
+      retained_source_rows_emitted: 56
+      retained_source_rows_joined: 36
+      retained_source_rows_unjoined: 20
+    boundary: >-
+      Finite row-level contract classification only. No lattice reduction,
+      Coppersmith root recovery, ordinary public-N leakage, practical
+      factorization, or RSA break is claimed.
+  - id: P121-W01-inherited-contract-gates-zero
+    status: supported
+    evidence_kind: empirical_replay
+    statement: >-
+      Before emitting final P121 verdicts, the linter verified the required
+      inherited checks: P057 P020 and P027 mismatch counts are 0, P079 metric
+      mismatch count is 0, P085 fail-closed pass is true, P097 historical drift
+      is 0, and P097 fixture expected-vs-observed mismatches are 0.
+    evidence:
+      - problem_121_coppersmith_source_support_witness_contract_gate/workstreams/P121-W01-source-support-witness-contract-linter/p121_witness_contract_verdicts.json
+      - problem_121_coppersmith_source_support_witness_contract_gate/artifacts/manifest.json
+    checked_counts:
+      p057_p020_w01_mismatch_count: 0
+      p057_p027_w01_mismatch_count: 0
+      p079_metric_mismatch_count: 0
+      p085_fail_closed_pass: true
+      p097_historical_drift: 0
+      p097_fixture_expected_observed_mismatches: 0
+    boundary: >-
+      Input-artifact consistency checks for the named reports only; P079 Lean
+      theorem names are treated as inherited metadata and no Lean proof check is
+      performed.
+  - id: P121-W01-no-witness-payload-promotions
+    status: supported
+    evidence_kind: empirical_replay
+    statement: >-
+      In the generated P121-W01 table, zero rows contain explicit witness
+      payload fields, zero rows contain endpoint certificate fields, and zero
+      source/support-only rows are classified as
+      positive_control_with_witness_payload.
+    evidence:
+      - problem_121_coppersmith_source_support_witness_contract_gate/workstreams/P121-W01-source-support-witness-contract-linter/p121_witness_contract_verdicts.json
+      - problem_121_coppersmith_source_support_witness_contract_gate/workstreams/P121-W01-source-support-witness-contract-linter/RESULT.md
+    checked_counts:
+      witness_payload_present_rows: 0
+      endpoint_certificate_present_rows: 0
+      positive_control_with_witness_payload_rows: 0
+      source_or_support_only_rows_marked_witness_ready: 0
+    boundary: >-
+      This is a finite absence-of-fields result for the loaded reports and
+      fixtures. It is not a statement about any uninspected Coppersmith
+      template, hidden leakage source, or RSA instance.

@@ -1,0 +1,578 @@
+{
+  "attachment_counters": {
+    "aggregate": {
+      "ambiguous_attachments": 8,
+      "exact_attachments": 0,
+      "fail_closed_missing_attachments": 104,
+      "invented_joins": 0,
+      "source_predecessor_drift": 0,
+      "unsupported_factor_evidence_promotions": 0
+    },
+    "by_family": {
+      "P311": {
+        "ambiguous_attachments": 1,
+        "exact_attachments": 0,
+        "fail_closed_missing_attachments": 27
+      },
+      "P314": {
+        "ambiguous_attachments": 6,
+        "exact_attachments": 0,
+        "fail_closed_missing_attachments": 22
+      },
+      "P315": {
+        "ambiguous_attachments": 0,
+        "exact_attachments": 0,
+        "fail_closed_missing_attachments": 28
+      },
+      "P323": {
+        "ambiguous_attachments": 1,
+        "exact_attachments": 0,
+        "fail_closed_missing_attachments": 27
+      }
+    }
+  },
+  "boundary_table_row_count": 28,
+  "checks": [
+    {
+      "name": "p319_report_exists",
+      "observed": "problem_319_cross_family_endpoint_evidence_publication_spine/workstreams/P319-W01-publication-spine-index/p319_publication_spine_report.json",
+      "status": "passed"
+    },
+    {
+      "name": "p319_table_exists",
+      "observed": "problem_319_cross_family_endpoint_evidence_publication_spine/workstreams/P319-W01-publication-spine-index/p319_publication_spine_table.csv",
+      "status": "passed"
+    },
+    {
+      "name": "p319_w02_report_exists",
+      "observed": "problem_319_cross_family_endpoint_evidence_publication_spine/workstreams/P319-W02-independent-spine-replay-audit/p319_w02_independent_spine_replay_audit_report.json",
+      "status": "passed"
+    },
+    {
+      "name": "p314_report_exists",
+      "observed": "problem_314_factor_certificate_source_union_theorem_surface_matrix/workstreams/P314-W01-theorem-surface-matrix/p314_theorem_surface_report.json",
+      "status": "passed"
+    },
+    {
+      "name": "p314_table_exists",
+      "observed": "problem_314_factor_certificate_source_union_theorem_surface_matrix/workstreams/P314-W01-theorem-surface-matrix/p314_theorem_surface_matrix.csv",
+      "status": "passed"
+    },
+    {
+      "name": "p311_report_exists",
+      "observed": "problem_311_modular_sqrt_residue_reason_deletion_constructor_table/workstreams/P311-W01-residue-reason-deletion-constructor-table/p311_residue_reason_deletion_constructor_report.json",
+      "status": "passed"
+    },
+    {
+      "name": "p311_rows_exists",
+      "observed": "problem_311_modular_sqrt_residue_reason_deletion_constructor_table/workstreams/P311-W01-residue-reason-deletion-constructor-table/p311_constructor_rows.csv",
+      "status": "passed"
+    },
+    {
+      "name": "p311_summary_exists",
+      "observed": "problem_311_modular_sqrt_residue_reason_deletion_constructor_table/workstreams/P311-W01-residue-reason-deletion-constructor-table/p311_constructor_summary.csv",
+      "status": "passed"
+    },
+    {
+      "name": "p315_report_exists",
+      "observed": "problem_315_prime_lattice_forbidden_label_endpoint_skeleton/workstreams/P315-W01-forbidden-label-endpoint-skeleton/p315_forbidden_label_endpoint_report.json",
+      "status": "passed"
+    },
+    {
+      "name": "p315_table_exists",
+      "observed": "problem_315_prime_lattice_forbidden_label_endpoint_skeleton/workstreams/P315-W01-forbidden-label-endpoint-skeleton/p315_label_endpoint_skeleton_table.csv",
+      "status": "passed"
+    },
+    {
+      "name": "p323_report_exists",
+      "observed": "problem_323_product_sum_residue_reason_index_theorem_boundary/workstreams/P323-W01-reason-index-theorem-boundary/p323_reason_index_theorem_boundary_report.json",
+      "status": "passed"
+    },
+    {
+      "name": "p323_table_exists",
+      "observed": "problem_323_product_sum_residue_reason_index_theorem_boundary/workstreams/P323-W01-reason-index-theorem-boundary/p323_theorem_boundary_table.csv",
+      "status": "passed"
+    },
+    {
+      "name": "p323_note_exists",
+      "observed": "problem_323_product_sum_residue_reason_index_theorem_boundary/workstreams/P323-W01-reason-index-theorem-boundary/p323_theorem_boundary_proof_note.md",
+      "status": "passed"
+    },
+    {
+      "expected": "passed",
+      "name": "p319_w01_status",
+      "observed": "passed",
+      "status": "passed"
+    },
+    {
+      "expected": "passed",
+      "name": "p319_w01_self_test_status",
+      "observed": "passed",
+      "status": "passed"
+    },
+    {
+      "expected": 28,
+      "name": "p319_table_row_count",
+      "observed": 28,
+      "status": "passed"
+    },
+    {
+      "expected": 28,
+      "name": "p319_report_spine_row_count",
+      "observed": 28,
+      "status": "passed"
+    },
+    {
+      "expected": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "name": "p319_row_index_set",
+      "observed": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "status": "passed"
+    },
+    {
+      "expected": 0,
+      "name": "p319_invented_join_count",
+      "observed": 0,
+      "status": "passed"
+    },
+    {
+      "expected": 23,
+      "name": "p319_p291_exact_join_rows",
+      "observed": 23,
+      "status": "passed"
+    },
+    {
+      "expected": 1,
+      "name": "p319_p306_exact_join_rows",
+      "observed": 1,
+      "status": "passed"
+    },
+    {
+      "expected": 2,
+      "name": "p319_p304_exact_constructor_join_rows",
+      "observed": 2,
+      "status": "passed"
+    },
+    {
+      "expected": 0,
+      "name": "p319_aggregate_unsupported_promotions",
+      "observed": 0,
+      "status": "passed"
+    },
+    {
+      "expected": "passed",
+      "name": "p319_w02_status",
+      "observed": "passed",
+      "status": "passed"
+    },
+    {
+      "expected": [],
+      "name": "p319_w02_failed_checks",
+      "observed": [],
+      "status": "passed"
+    },
+    {
+      "expected": "passed",
+      "name": "p314_status",
+      "observed": "passed",
+      "status": "passed"
+    },
+    {
+      "expected": "passed",
+      "name": "p314_self_test_status",
+      "observed": "passed",
+      "status": "passed"
+    },
+    {
+      "expected": 42,
+      "name": "p314_report_row_count",
+      "observed": 42,
+      "status": "passed"
+    },
+    {
+      "expected": 42,
+      "name": "p314_table_row_count",
+      "observed": 42,
+      "status": "passed"
+    },
+    {
+      "expected": 0,
+      "name": "p314_invented_joins_or_source_paths",
+      "observed": 0,
+      "status": "passed"
+    },
+    {
+      "expected": 0,
+      "name": "p314_unsupported_or_control_public_factor_evidence_promotions",
+      "observed": 0,
+      "status": "passed"
+    },
+    {
+      "expected": "passed",
+      "name": "p311_status",
+      "observed": "passed",
+      "status": "passed"
+    },
+    {
+      "expected": "passed",
+      "name": "p311_self_test_status",
+      "observed": "passed",
+      "status": "passed"
+    },
+    {
+      "expected": 173,
+      "name": "p311_report_combined_rows",
+      "observed": 173,
+      "status": "passed"
+    },
+    {
+      "expected": 173,
+      "name": "p311_table_row_count",
+      "observed": 173,
+      "status": "passed"
+    },
+    {
+      "expected": 8,
+      "name": "p311_summary_group_count",
+      "observed": 8,
+      "status": "passed"
+    },
+    {
+      "name": "p311_zero_counter_checks_all_zero",
+      "observed": {
+        "p260_accepted_after_deletion_counters": {
+          "endpoint_payload_deleted": 0,
+          "exact_square_endpoint_deleted": 0,
+          "join_key_projection_only": 0,
+          "modular_sqrt_branch_only": 0,
+          "nonunit_gcd_endpoint_deleted": 0,
+          "public_product_multiplicity_only": 0,
+          "residue_contract_precondition": 0,
+          "unsupported_residue_claim": 0
+        },
+        "p260_retained_positive_exception_counters": {
+          "endpoint_payload_deleted": 0,
+          "exact_square_endpoint_deleted": 0,
+          "join_key_projection_only": 0,
+          "modular_sqrt_branch_only": 0,
+          "nonunit_gcd_endpoint_deleted": 0,
+          "public_product_multiplicity_only": 0,
+          "residue_contract_precondition": 0,
+          "unsupported_residue_claim": 0
+        },
+        "p273_accepted_after_deletion_or_control_row_count": 0,
+        "silent_source_drop_count": 0,
+        "unknown_label_count": 0,
+        "unmapped_label_count": 0,
+        "unsupported_endpoint_promotion_count": 0
+      },
+      "status": "passed"
+    },
+    {
+      "expected": "passed",
+      "name": "p315_status",
+      "observed": "passed",
+      "status": "passed"
+    },
+    {
+      "expected": 156,
+      "name": "p315_report_row_count",
+      "observed": 156,
+      "status": "passed"
+    },
+    {
+      "expected": 8,
+      "name": "p315_table_label_count",
+      "observed": 8,
+      "status": "passed"
+    },
+    {
+      "expected": [],
+      "name": "p315_report_checks_all_passed",
+      "observed": [],
+      "status": "passed"
+    },
+    {
+      "expected": true,
+      "name": "p315_forbidden_labels_zero_endpoint_and_factor_promotions",
+      "observed": true,
+      "status": "passed"
+    },
+    {
+      "expected": "passed",
+      "name": "p323_status",
+      "observed": "passed",
+      "status": "passed"
+    },
+    {
+      "expected": true,
+      "name": "p323_self_test_passed",
+      "observed": true,
+      "status": "passed"
+    },
+    {
+      "expected": 9,
+      "name": "p323_table_row_count",
+      "observed": 9,
+      "status": "passed"
+    },
+    {
+      "expected": [],
+      "name": "p323_validation_errors",
+      "observed": [],
+      "status": "passed"
+    },
+    {
+      "name": "p323_no_promotion_counters_all_zero",
+      "observed": {
+        "denied_or_bookkeeping_rows_with_retained_positive_status": 0,
+        "endpoint_promotions_without_retained_positive_evidence": 0,
+        "retained_endpoint_rows_without_retained_positive_status": 0
+      },
+      "status": "passed"
+    }
+  ],
+  "claim_boundary": "Finite CPU-local publication-boundary bookkeeping over named P319/P314/P311/P315/P323 artifacts only; no factor recovery, hidden leakage, new endpoint discovery, asymptotic speed-up, Coppersmith/lattice/GNFS progress, GPU/remote compute relevance, paid API use, private credentials, bounties, leaderboards, routine tuning, or practical RSA-break claim.",
+  "failed_checks": [],
+  "input_paths": {
+    "p311_report": "problem_311_modular_sqrt_residue_reason_deletion_constructor_table/workstreams/P311-W01-residue-reason-deletion-constructor-table/p311_residue_reason_deletion_constructor_report.json",
+    "p311_rows": "problem_311_modular_sqrt_residue_reason_deletion_constructor_table/workstreams/P311-W01-residue-reason-deletion-constructor-table/p311_constructor_rows.csv",
+    "p311_summary": "problem_311_modular_sqrt_residue_reason_deletion_constructor_table/workstreams/P311-W01-residue-reason-deletion-constructor-table/p311_constructor_summary.csv",
+    "p314_report": "problem_314_factor_certificate_source_union_theorem_surface_matrix/workstreams/P314-W01-theorem-surface-matrix/p314_theorem_surface_report.json",
+    "p314_table": "problem_314_factor_certificate_source_union_theorem_surface_matrix/workstreams/P314-W01-theorem-surface-matrix/p314_theorem_surface_matrix.csv",
+    "p315_report": "problem_315_prime_lattice_forbidden_label_endpoint_skeleton/workstreams/P315-W01-forbidden-label-endpoint-skeleton/p315_forbidden_label_endpoint_report.json",
+    "p315_table": "problem_315_prime_lattice_forbidden_label_endpoint_skeleton/workstreams/P315-W01-forbidden-label-endpoint-skeleton/p315_label_endpoint_skeleton_table.csv",
+    "p319_report": "problem_319_cross_family_endpoint_evidence_publication_spine/workstreams/P319-W01-publication-spine-index/p319_publication_spine_report.json",
+    "p319_table": "problem_319_cross_family_endpoint_evidence_publication_spine/workstreams/P319-W01-publication-spine-index/p319_publication_spine_table.csv",
+    "p319_w02_report": "problem_319_cross_family_endpoint_evidence_publication_spine/workstreams/P319-W02-independent-spine-replay-audit/p319_w02_independent_spine_replay_audit_report.json",
+    "p323_note": "problem_323_product_sum_residue_reason_index_theorem_boundary/workstreams/P323-W01-reason-index-theorem-boundary/p323_theorem_boundary_proof_note.md",
+    "p323_report": "problem_323_product_sum_residue_reason_index_theorem_boundary/workstreams/P323-W01-reason-index-theorem-boundary/p323_reason_index_theorem_boundary_report.json",
+    "p323_table": "problem_323_product_sum_residue_reason_index_theorem_boundary/workstreams/P323-W01-reason-index-theorem-boundary/p323_theorem_boundary_table.csv"
+  },
+  "input_sha256": {
+    "p311_report": "6a1a37354f7bc42f2fe57277f8a29efa61a84d46458ff5fbfe98d46bb3e584ba",
+    "p311_rows": "8f7d5a9773d0ae221b4e91d7189bb1045633b038554484e8c50358bbbfe468c6",
+    "p311_summary": "674d5cfd83d24eaff7a02d6e927736541490946a81cc7c6e83dc71aea1e6a1f8",
+    "p314_report": "41658183dbc351d7719ef46b135b96687929f3764d7d68a84814dc15518063f7",
+    "p314_table": "ec9c23082b9cf59929e268a9ed67317b174198e2625be4b19f2a4b914cd8e5c2",
+    "p315_report": "6c79b6c6d3d51de615f0404f04b11d0e3f4aa5ae5b08f87048a5e7dbd7294b56",
+    "p315_table": "6682eac67867a62bde604090e45f7348b43d3d165301cde869246219383da21b",
+    "p319_report": "7803beb12010951e174d6b4f57f06d406dc2bf975cd9bbdde0a9c464388462dc",
+    "p319_table": "7f30d960fa7d6ac1c8e5b4f8b68e772b8e9eb28180892910bab96425c57bc6b9",
+    "p319_w02_report": "032d42eb5606f44c7e8934de0efeb7b11c9f49d9f65327aa1bb5528969bc27d3",
+    "p323_note": "7679b1f0579fd01070866a343b9467964860815550e6f0a778d5422a51da52ce",
+    "p323_report": "aaa824a15173f35f264181e3063ae1f59cdd46977d08f4c77d6952059673299c",
+    "p323_table": "860f8e0d10f860a3307e0aca75701233b2fdca15d744ffa698c9abf37b9c795c"
+  },
+  "output_paths": {
+    "boundary_note": "problem_330_cross_family_endpoint_publication_boundary_independent_replay/workstreams/P330-W01-cross-family-boundary-replay/p330_cross_family_boundary_note.md",
+    "boundary_table": "problem_330_cross_family_endpoint_publication_boundary_independent_replay/workstreams/P330-W01-cross-family-boundary-replay/p330_cross_family_boundary_table.csv",
+    "manifest": "problem_330_cross_family_endpoint_publication_boundary_independent_replay/artifacts/manifest.json",
+    "report": "problem_330_cross_family_endpoint_publication_boundary_independent_replay/workstreams/P330-W01-cross-family-boundary-replay/p330_cross_family_boundary_replay_report.json",
+    "result": "problem_330_cross_family_endpoint_publication_boundary_independent_replay/workstreams/P330-W01-cross-family-boundary-replay/RESULT.md",
+    "script": "problem_330_cross_family_endpoint_publication_boundary_independent_replay/workstreams/P330-W01-cross-family-boundary-replay/p330_cross_family_boundary_replay.py"
+  },
+  "predecessor_facts": {
+    "p311": {
+      "core_counts": {
+        "combined_p286_rows": 173,
+        "p237_dictionary_rows": 18,
+        "p260_grouped_mutation_rows": 155,
+        "summary_groups": 8
+      },
+      "no_promotion_counters": {
+        "p260_accepted_after_deletion_counters": {
+          "endpoint_payload_deleted": 0,
+          "exact_square_endpoint_deleted": 0,
+          "join_key_projection_only": 0,
+          "modular_sqrt_branch_only": 0,
+          "nonunit_gcd_endpoint_deleted": 0,
+          "public_product_multiplicity_only": 0,
+          "residue_contract_precondition": 0,
+          "unsupported_residue_claim": 0
+        },
+        "p260_retained_positive_exception_counters": {
+          "endpoint_payload_deleted": 0,
+          "exact_square_endpoint_deleted": 0,
+          "join_key_projection_only": 0,
+          "modular_sqrt_branch_only": 0,
+          "nonunit_gcd_endpoint_deleted": 0,
+          "public_product_multiplicity_only": 0,
+          "residue_contract_precondition": 0,
+          "unsupported_residue_claim": 0
+        },
+        "p273_accepted_after_deletion_or_control_row_count": 0,
+        "silent_source_drop_count": 0,
+        "unknown_label_count": 0,
+        "unmapped_label_count": 0,
+        "unsupported_endpoint_promotion_count": 0
+      },
+      "row_count": 173,
+      "self_test_status": "passed",
+      "status": "passed",
+      "summary_groups": 8
+    },
+    "p314": {
+      "core_counts": {
+        "p272_bucket_records_summarized_not_joined": 5,
+        "p290_bucket_records_summarized_not_joined": 5,
+        "p299_spine_rows": 42,
+        "theorem_surface_rows": 42
+      },
+      "no_promotion_counters": {
+        "duplicate_row_ids": 0,
+        "extra_row_ids": 0,
+        "invented_joins_or_source_paths": 0,
+        "missing_row_ids": 0,
+        "p272_p290_guard_disagreements": 0,
+        "theorem_name_gaps": 0,
+        "unmapped_p272_constructors": 0,
+        "unsupported_or_control_public_factor_evidence_promotions": 0
+      },
+      "row_count": 42,
+      "self_test_status": "passed",
+      "status": "passed"
+    },
+    "p315": {
+      "forbidden_labels_zero_promotion_check": {
+        "name": "forbidden_labels_zero_endpoint_and_factor_promotions",
+        "observed": {
+          "aggregate_only": {
+            "endpoint_permission_promotions": 0,
+            "factor_certificate_promotions": 0
+          },
+          "endpoint_payload_deleted": {
+            "endpoint_permission_promotions": 0,
+            "factor_certificate_promotions": 0
+          },
+          "rank_threshold_only": {
+            "endpoint_permission_promotions": 0,
+            "factor_certificate_promotions": 0
+          },
+          "relation_scarcity_blocker": {
+            "endpoint_permission_promotions": 0,
+            "factor_certificate_promotions": 0
+          },
+          "replay_field_missing": {
+            "endpoint_permission_promotions": 0,
+            "factor_certificate_promotions": 0
+          },
+          "unsupported_lattice_endpoint": {
+            "endpoint_permission_promotions": 0,
+            "factor_certificate_promotions": 0
+          }
+        },
+        "passed": true
+      },
+      "label_counts": {
+        "aggregate_only": 41,
+        "endpoint_payload_deleted": 10,
+        "nontrivial_gcd_endpoint": 4,
+        "rank_threshold_only": 8,
+        "relation_scarcity_blocker": 76,
+        "replay_field_missing": 8,
+        "replayable_relation_endpoint": 3,
+        "unsupported_lattice_endpoint": 6
+      },
+      "row_count": 156,
+      "status": "passed"
+    },
+    "p319": {
+      "aggregate_unsupported_promotions": 0,
+      "invented_join_count": 0,
+      "p291_exact_join_rows": 23,
+      "p304_exact_constructor_join_rows": 2,
+      "p306_exact_join_rows": 1,
+      "row_count": 28,
+      "row_indexes": "0..27",
+      "w02_failed_checks": []
+    },
+    "p323": {
+      "core_counts": {
+        "extra_p265_rows": 0,
+        "joined_mutation_ids": 928,
+        "missing_p265_rows": 0,
+        "p292_appendix_rows": 928,
+        "p292_unique_p276_mutation_ids": 928,
+        "reason_index_rows_including_zero_count_family": 9,
+        "represented_source_count": 2032
+      },
+      "no_promotion_counters": {
+        "denied_or_bookkeeping_rows_with_retained_positive_status": 0,
+        "endpoint_promotions_without_retained_positive_evidence": 0,
+        "retained_endpoint_rows_without_retained_positive_status": 0
+      },
+      "row_count": 9,
+      "self_test_passed": true,
+      "status": "passed"
+    }
+  },
+  "problem_id": "problem_330",
+  "schema": "p330_cross_family_boundary_replay_report_v1",
+  "self_test": {
+    "hard_gates": {
+      "invented_joins": 0,
+      "unsupported_factor_evidence_promotions": 0
+    },
+    "status": "passed"
+  },
+  "status": "passed",
+  "work_order_id": "P330-W01-cross-family-boundary-replay"
+}

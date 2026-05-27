@@ -1,0 +1,121 @@
+{
+  "artifacts": [
+    {
+      "commands": [
+        "python3 problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_absence_audit.py --self-test",
+        "python3 problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_absence_audit.py --self-test --update-manifest"
+      ],
+      "guard_counters": {
+        "denominator_free_only_rows_promoted": 0,
+        "drifted_rows_promoted": 0,
+        "endpoint_bridge_only_rows_promoted": 0,
+        "inherited_drift_rows_promoted": 0,
+        "malformed_or_rejected_rows_promoted": 0,
+        "missing_obligation_rows_promoted": 0,
+        "missing_payload_rows_promoted": 0,
+        "recurrence_not_ready_rows_promoted": 0,
+        "silent_drops": 0,
+        "supplied_certificate_only_rows_promoted": 0,
+        "synthetic_positives_misreported_as_retained": 0,
+        "total_retained_positive_constructor_rows": 0,
+        "unjoined_rows_promoted": 0
+      },
+      "input_paths": {
+        "P120": "problem_120_cfrac_certificate_endpoint_source_contract_gate/workstreams/P120-W01-cfrac-certificate-endpoint-source-contract-linter/cfrac_source_contract_report.json",
+        "P136": "problem_136_cfrac_source_contract_lean_permission_gate/workstreams/P136-W01-cfrac-source-contract-lean-permission-gate/p136_cfrac_permission_report.json",
+        "P143": "problem_143_cfrac_recurrence_field_formal_permission_gate/workstreams/P143-W01-recurrence-field-permission-lean-gate/p143_recurrence_field_permission_report.json",
+        "P155": "problem_155_cfrac_certificate_source_kernel/workstreams/P155-W01-cfrac-certificate-source-kernel/p155_cfrac_public_endpoint_report.json"
+      },
+      "join_accounting": {
+        "explicit_unjoined_fail_closed_rows": 3,
+        "joined_p120_p136_p143_row_ids": 71,
+        "matrix_rows": 74,
+        "p155_retained_rows_matched": 6,
+        "p155_retained_rows_unmatched": 0,
+        "p155_synthetic_contract_rows": 2,
+        "p155_synthetic_positive_contract_rows": 1,
+        "silent_drops": 0
+      },
+      "output_paths": [
+        "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_absence_report.json",
+        "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_prerequisite_matrix.csv",
+        "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_positive_constructor_absence_proof_note.md",
+        "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_absence_audit.py",
+        "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/RESULT.md"
+      ],
+      "predecessor_coverage": {
+        "P120_label_counts": {
+          "denominator_free_aggregate_only": 2,
+          "endpoint_bridge_factor": 2,
+          "malformed_certificate": 25,
+          "recurrence_replay_missing_fields": 28,
+          "supplied_certificate_endpoint": 14
+        },
+        "P120_rows": 71,
+        "P136_explicit_endpoint_payload_allowed_rows": 4,
+        "P136_permission_counts": {
+          "aggregate_only_denied": 2,
+          "bridge_only_denied": 2,
+          "endpoint_certificate_allowed": 4,
+          "malformed_denied": 35,
+          "recurrence_missing_denied": 28
+        },
+        "P136_rows": 71,
+        "P143_layer_counts": {
+          "P108-W01": 43,
+          "P120-W01": 71
+        },
+        "P143_ready_rows": 0,
+        "P143_rows": 114,
+        "P155_retained_predecessor_rows_accepted": 0,
+        "P155_rows": 8,
+        "P155_synthetic_positive_contracts": 1,
+        "P155_verdict_counts": {
+          "denominator_aggregate_not_endpoint": 1,
+          "endpoint_bridge_needs_certificate_boundary": 1,
+          "malformed_or_rejected_certificate": 1,
+          "recurrence_fields_missing": 1,
+          "supplied_certificate_missing_public_source": 3,
+          "valid_public_factor_endpoint": 1
+        }
+      },
+      "prerequisite_counts": {
+        "certificate_boundary": 4,
+        "clean_provenance": 36,
+        "denominator_free_aggregate": 3,
+        "endpoint_payload_retained": 4,
+        "positive_constructor_instantiated": 0,
+        "recurrence_field_ready": 0,
+        "source_obligations_retained": 0,
+        "supplied_square_congruence_certificate": 14,
+        "synthetic_positive_constructor": 0,
+        "unjoined_fail_closed": 3,
+        "unsupported_cfrac_endpoint": 74
+      },
+      "proof_note_status": "markdown_proof_note_only",
+      "sha256": {
+        "problem_120_cfrac_certificate_endpoint_source_contract_gate/workstreams/P120-W01-cfrac-certificate-endpoint-source-contract-linter/cfrac_source_contract_report.json": "1e79aa7a76979623611b0cc3eb9706e571fdcddfe6999586caf46e8a3ffcc1d4",
+        "problem_136_cfrac_source_contract_lean_permission_gate/workstreams/P136-W01-cfrac-source-contract-lean-permission-gate/p136_cfrac_permission_report.json": "41525a2dcae982f5cc5e03bd51b6eb765fdb8119e84d80b74293e01c9028ad5a",
+        "problem_143_cfrac_recurrence_field_formal_permission_gate/workstreams/P143-W01-recurrence-field-permission-lean-gate/p143_recurrence_field_permission_report.json": "3aedc5d50af23cc444b4426b996b0ff8222eadffb7f25780599f74edfc41b240",
+        "problem_155_cfrac_certificate_source_kernel/workstreams/P155-W01-cfrac-certificate-source-kernel/p155_cfrac_public_endpoint_report.json": "5b0226ceafc89c14fdb27b269a6229791ad19bb72ffa94e7c8c8872eb29b9ff4",
+        "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/RESULT.md": "3bebf4b33d70a83258d95e09614d4d8eb5db289747a270bd6f5301dd0d3a3092",
+        "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_absence_audit.py": "d461d7c6d65b64e340637763eb151f011100d2574b2436988221fad6bf81ef51",
+        "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_absence_report.json": "bed7cfd46cbdbaeffd0a78bbddf61e54d06f6a1c703357c1bfd42ccb0af6c4c9",
+        "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_prerequisite_matrix.csv": "2d9ab2587548d1a695c3ab61d7cd6acd6e4edf5f16eb8a2687b1b30d65b4c606",
+        "problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_positive_constructor_absence_proof_note.md": "4333b01a74841fcbac2dc9ec71857657cb2a3f7ebabdb78f80385b35fd9949c3"
+      },
+      "status": "complete",
+      "type": "cfrac_positive_constructor_absence_audit",
+      "verdict_counts": {
+        "positive_constructor_instantiated": 0,
+        "synthetic_positive_constructor": 0,
+        "unjoined_fail_closed": 3,
+        "unsupported_cfrac_endpoint": 71
+      },
+      "work_order_id": "P185-W01-cfrac-positive-constructor-absence-audit"
+    }
+  ],
+  "created_at": "2026-05-23T03:24:35Z",
+  "problem": "problem_185",
+  "updated_at": "2026-05-23T03:33:04.163478Z"
+}

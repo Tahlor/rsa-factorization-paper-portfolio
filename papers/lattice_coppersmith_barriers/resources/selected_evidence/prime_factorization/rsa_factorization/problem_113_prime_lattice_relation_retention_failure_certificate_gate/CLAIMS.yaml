@@ -1,0 +1,54 @@
+claims:
+  - id: P113-W01-finite-retention-classification
+    status: checked
+    evidence:
+      - problem_113_prime_lattice_relation_retention_failure_certificate_gate/workstreams/P113-W01-retention-failure-certificate/retention_failure_certificate_report.json
+      - problem_113_prime_lattice_relation_retention_failure_certificate_gate/workstreams/P113-W01-retention-failure-certificate/retention_failure_certificate_table.md
+      - problem_113_prime_lattice_relation_retention_failure_certificate_gate/artifacts/manifest.json
+    statement: >-
+      The W01 linter classifies all 40 P035 adapted P003 rows as
+      aggregate_only_relation_yield, with zero P018-comparable rows, zero P018
+      finite-gate rows, and zero inherited mismatch drift.
+    boundary: >-
+      Finite retained-field classification for named toy semiprime artifacts
+      only. This is not a relation-generation, smoothness-yield, dependency
+      discovery, asymptotic factorization, or practical RSA-break claim.
+    checked_counts:
+      p035_rows_covered: 40
+      relation_yield_comparable_rows: 0
+      p018_finite_gate_rows: 0
+      mismatches: 0
+  - id: P113-W01-rank-threshold-retention-boundary
+    status: checked
+    evidence:
+      - problem_113_prime_lattice_relation_retention_failure_certificate_gate/workstreams/P113-W01-retention-failure-certificate/retention_failure_certificate_report.json
+      - problem_113_prime_lattice_relation_retention_failure_certificate_gate/workstreams/P113-W01-retention-failure-certificate/RESULT.md
+    statement: >-
+      The W01 linter classifies all 3 P036 rank-threshold rows as supporting
+      named_row_rank_threshold_replay while supporting zero strict recorded-row
+      rank replays and zero strict square-congruence/gcd endpoint certificate
+      replays from retained fields.
+    boundary: >-
+      The classification records source-field blockers only; it does not
+      refute the underlying mathematics or claim a new factorization method.
+    checked_counts:
+      p036_rows_covered: 3
+      named_rank_threshold_replay_rows: 3
+      strict_recorded_row_rank_replay_rows: 0
+      endpoint_certificate_rows: 0
+      mismatches: 0
+  - id: P113-W01-p094-cross-check
+    status: checked
+    evidence:
+      - problem_113_prime_lattice_relation_retention_failure_certificate_gate/workstreams/P113-W01-retention-failure-certificate/retention_failure_certificate_report.json
+    statement: >-
+      The W01 linter reuses all 5 P094 source-artifact classifications with
+      zero expected-vs-observed mismatches; P094 does not fully subsume W01
+      because it does not emit the 40 adapted P003/P035 rows as P113 row-level
+      certificate records.
+    boundary: >-
+      This is a source-field cross-check over existing local classifications,
+      not an expanded literature survey or new replay experiment.
+    checked_counts:
+      p094_classifications_covered: 5
+      mismatches: 0

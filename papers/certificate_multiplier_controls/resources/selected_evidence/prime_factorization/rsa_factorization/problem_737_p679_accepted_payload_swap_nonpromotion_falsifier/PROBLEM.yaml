@@ -1,0 +1,103 @@
+problem:
+  id: problem_737
+  title: "P679 Accepted Payload-Swap Nonpromotion Falsifier"
+  slug: p679_accepted_payload_swap_nonpromotion_falsifier
+  created_at: 2026-05-25T13:57:46Z
+  source_candidate: "candidate_p679_accepted_payload_swap_nonpromotion_falsifier_20260525T135136Z"
+  contribution_route: "barrier_result"
+  source_type: "self_originated"
+  summary: |-
+    Swap witness/payload packages among already-admissible P679 original and extension rows and verify that no non-self accepted-payload swap remains admissible certificate evidence.
+  domain: "cryptanalysis"
+  field: "cryptanalysis"
+  progress_mode: "empirical_demo"
+  success_metric: |-
+    Report records accepted_original_rows=136, accepted_extension_rows=104, accepted_payload_packages=240, generated_nonself_payload_swap_mutations=57360, payload_swap_admission_count=0, p011_validator_acceptance_after_payload_swap_count=0, original_class_misclassification_count=0, extension_class_misclassification_count=0, invented_payload_field_count=0, inferred_row_identity_count=0, predecessor_rows_promoted_as_new_factor_evidence=0, solver_execution_count=0, remote_or_gpu_execution_count=0, unsupported_factor_claims=0, and Lean checks representative payload-swap-implies-denial lemmas.
+  baseline: |-
+    P722 accepted witness validator replay, P729 original partition, P730 extension partition, P731/P733 required-field deletion falsifiers, P732 original-extension admission surface, P734 key-collision falsifier, P735 denied source-splice falsifier, and P736 accepted source-swap falsifier.
+  selection_score: "8"
+  selection_rationale: |-
+    The active frontier has one live dashboard slot and the backlog had no scheduler-eligible candidate rows after P733-P736 were promoted. The refreshed graph keeps the certificate-control lane as the highest-scoring active paper lane and shows concrete mutation coverage for deletion, key collision, denied-source splicing, and accepted-source swapping, but not accepted witness/payload transfer. This candidate is a bounded falsifiable negative result rather than another near-neighbor import-denial matrix: it asks whether accepted certificate payloads are transferable across rows and records a machine-checkable denial corpus if they are not.
+  first_artifact: |-
+    CPU-local accepted-row witness/payload-swap mutation report/CSV plus Std-only Lean skeleton over the 240 P732 admissible original and extension rows.
+  claim_boundary: |-
+    Finite accepted-row witness/payload mutation test over completed toy RSA-semiprime P722, P729, P730, P732, and P736 artifacts only; no new witness construction, certificate discovery, factor search, relation generation, Coppersmith/lattice/GNFS execution, GPU/remote compute, or practical RSA-break claim.
+  stop_condition: |-
+    Stop after one accepted-payload-swap report/CSV/Lean skeleton, or earlier if a refreshed graph already contains this accepted-to-accepted witness/payload nonpromotion corpus; also stop if any non-self payload swap remains admissible, if mutations require invented payload fields or inferred row identities, or if the route reduces to restating P732/P736 prose.
+  paper_potential: |-
+    Appendix-scale negative result for the certificate_multiplier_controls lane: even valid P679 certificate payloads remain row-local evidence. A non-specialist reader can see that an accepted witness/payload cannot be moved to a neighboring accepted row to manufacture RSA factor evidence; the result supports the paper's no-private-inference and fail-closed source-control thesis.
+  next_thread_to_tug: |-
+    W01 is complete. No successor solver work order is open unless a refreshed graph records a genuinely new nonduplicate certificate_multiplier_controls artifact delta.
+  right_problem_rationale: |-
+    This is a precise RSA-semiprime factor-certificate barrier around a plausible shortcut: using a valid accepted row's witness/payload package to authenticate a different accepted row without same-row certificate agreement.
+  deprecation_check: |-
+    Not already solved: P731/P733 delete required fields, P734 mutates keys, P735 borrows accepted source packages onto denied rows, and P736 swaps source packages among accepted rows; none emits an accepted-to-accepted witness/payload swap corpus. Deprecate if W01 only restates P732/P736 counters, if swapped payload packages require invented witness fields or inferred identities, if a refreshed graph already contains this accepted-payload transfer falsifier, or if the work becomes certificate-lane prose packaging.
+  source_motivation: |-
+    P732 admits original and extension rows only when row-local source, identity, witness/payload, validator acceptance, and no-inference conditions agree. P736 shows source packages cannot be swapped among accepted rows; the generated 2026-05-25T13:47 graph does not contain the analogous accepted-row witness/payload transfer falsifier.
+  data_and_compute_plan: |-
+    Create workstreams/W01-p679-accepted-payload-swap-nonpromotion-falsifier/build_p679_accepted_payload_swap.py, then run python3 workstreams/W01-p679-accepted-payload-swap-nonpromotion-falsifier/build_p679_accepted_payload_swap.py --p722-report problem_722_p679_accepted_witness_validator_replay_manifest/workstreams/P722-W01-p679-accepted-witness-validator-replay/report.json --p722-rows problem_722_p679_accepted_witness_validator_replay_manifest/workstreams/P722-W01-p679-accepted-witness-validator-replay/p679_validator_replay_rows.csv --p729-rows problem_729_p679_certificate_boundary_partition_theorem/workstreams/P729-W01-p679-certificate-boundary-partition-theorem/p679_certificate_boundary_partition_rows.csv --p730-rows problem_730_p679_family_adapter_extension_partition/workstreams/P730-W01-p679-family-adapter-extension-partition/extension_partition_rows.csv --p732-report problem_732_p679_original_extension_certificate_admission_surface/workstreams/P732-W01-p679-original-extension-certificate-admission-surface/report.json --p732-rows problem_732_p679_original_extension_certificate_admission_surface/workstreams/P732-W01-p679-original-extension-certificate-admission-surface/p679_admission_surface_rows.csv --p736-report problem_736_p679_accepted_source_swap_nonpromotion_falsifier/workstreams/P736-W01-p679-accepted-source-swap-nonpromotion-falsifier/report.json --out-json workstreams/W01-p679-accepted-payload-swap-nonpromotion-falsifier/report.json --out-csv workstreams/W01-p679-accepted-payload-swap-nonpromotion-falsifier/accepted_payload_swap_rows.csv --out-lean workstreams/W01-p679-accepted-payload-swap-nonpromotion-falsifier/P679AcceptedPayloadSwap.lean; python3 -m json.tool workstreams/W01-p679-accepted-payload-swap-nonpromotion-falsifier/report.json >/tmp/p679_accepted_payload_swap.json; lean workstreams/W01-p679-accepted-payload-swap-nonpromotion-falsifier/P679AcceptedPayloadSwap.lean.
+  paper_lane: certificate_multiplier_controls
+  manager_decision: continue_current_paper_lane
+  manager_action: retain_independent
+  main_search_effort: priority
+  manager_decision_at: "2026-05-25T13:59:08Z"
+  graph_family: |-
+    multiplier_factor_certificate
+  predecessor_spine: |-
+    P011, P643, P679, P722, P729, P730, P731, P732, P733, P734, P735, P736
+  graph_duplicate_check: |-
+    not duplicate: the 2026-05-25T13:47 graph includes deletion, key-collision, denied-source-splice, and accepted-source-swap artifacts through P736, but no accepted-to-accepted witness/payload package swap corpus or Lean no-promotion theorem.
+  graph_new_artifact_delta: |-
+    New accepted-row payload-swap mutation corpus showing that an admissible original or extension P679 row stops being admissible when its row-local witness/payload package is replaced by a different accepted row's witness/payload package.
+  source_paths_or_urls:
+    - agent_system.yaml
+    - agent_scheduler/RESEARCH_AGENT_SYSTEM.md
+    - agent_scheduler/PROBLEM_SELECTION_STANDARDS.md
+    - agent_scheduler/prompts/researcher_turn.md
+    - ../reports/portfolio_graph/portfolio_graph.md
+    - ../reports/portfolio_graph/duplicate_risk_report.md
+    - ../reports/portfolio_graph/watch_status.json
+    - ../reports/research_directions/research_directions.md
+    - ../reports/research_directions/archive_index.md
+    - ../reports/research_directions/research_directions.json
+    - ../reports/research_directions/papers/certificate_multiplier_controls.md
+    - problem_722_p679_accepted_witness_validator_replay_manifest/workstreams/P722-W01-p679-accepted-witness-validator-replay/report.json
+    - problem_722_p679_accepted_witness_validator_replay_manifest/workstreams/P722-W01-p679-accepted-witness-validator-replay/p679_validator_replay_rows.csv
+    - problem_729_p679_certificate_boundary_partition_theorem/workstreams/P729-W01-p679-certificate-boundary-partition-theorem/report.json
+    - problem_729_p679_certificate_boundary_partition_theorem/workstreams/P729-W01-p679-certificate-boundary-partition-theorem/p679_certificate_boundary_partition_rows.csv
+    - problem_730_p679_family_adapter_extension_partition/workstreams/P730-W01-p679-family-adapter-extension-partition/report.json
+    - problem_730_p679_family_adapter_extension_partition/workstreams/P730-W01-p679-family-adapter-extension-partition/extension_partition_rows.csv
+    - problem_732_p679_original_extension_certificate_admission_surface/workstreams/P732-W01-p679-original-extension-certificate-admission-surface/report.json
+    - problem_732_p679_original_extension_certificate_admission_surface/workstreams/P732-W01-p679-original-extension-certificate-admission-surface/p679_admission_surface_rows.csv
+    - problem_733_p679_original_required_field_deletion_falsifier/workstreams/P733-W01-p679-original-required-field-deletion-falsifier/report.json
+    - problem_734_p679_admission_key_collision_falsifier/workstreams/P734-W01-p679-admission-key-collision-falsifier/report.json
+    - problem_735_p679_denied_source_splice_nonpromotion_falsifier/workstreams/P735-W01-p679-denied-source-splice-nonpromotion-falsifier/report.json
+    - problem_736_p679_accepted_source_swap_nonpromotion_falsifier/workstreams/P736-W01-p679-accepted-source-swap-nonpromotion-falsifier/report.json
+  publication_triage:
+    schema_version: publication_triage_v1
+    source: worker_result
+    abstract: |-
+      W01 completed an accepted-row payload-swap falsifier in the certificate_multiplier_controls lane. The artifact tests whether a valid P679 witness/payload package from one already-admissible original or extension row can authenticate a different accepted row. Across 57,360 ordered nonself swaps over 240 accepted payload packages, no mutation remains admissible certificate evidence and no P011 validator acceptance is promoted after swap. The route is RSA-factorization specific and negative-result bounded; it does not claim factor recovery, new witness construction, or practical RSA breakage.
+    what_happened: |-
+      The worker built `workstreams/P737-W01-p679-accepted-payload-swap-nonpromotion-falsifier/` with `build_p679_accepted_payload_swap.py`, `report.json`, `accepted_payload_swap_rows.csv`, `P679AcceptedPayloadSwap.lean`, and `RESULT.md`. The builder parsed the named P722, P729, P730, and P732 inputs, checked P733/P734/P735/P736 reports as duplicate-sensitive controls, selected exactly 136 original accepted and 104 extension accepted P732 rows, and generated all 240*239 ordered nonself payload swaps. The report records zero payload-swap admissions, zero P011 validator acceptances after swap, zero original/extension class misclassifications, zero invented payload fields, zero inferred row identities, zero predecessor-row promotions, zero solver/search executions, and zero unsupported factor claims.
+    why_it_matters: |-
+      Appendix-scale negative result for the certificate_multiplier_controls lane: even valid P679 certificate payloads remain row-local evidence. A non-specialist reader can see that an accepted witness/payload cannot be moved to a neighboring accepted row to manufacture RSA factor evidence; the result supports the paper's no-private-inference and fail-closed source-control thesis.
+    stopped_because: "The bounded W01 payload-swap mutation corpus completed with no admissions or unsupported promotions; further solver work would require a future graph-backed nonduplicate delta."
+    stop_category: goal_achieved
+    stop_label: "accepted payload-swap nonpromotion corpus complete"
+    recommendation: appendix_or_footnote
+    recommendation_label: "Use W01 as certificate-control appendix evidence"
+    meta_review_score_100: 78
+    novelty_usefulness_score_100: 80
+    progress_score_100: 100
+    confidence_score_100: 82
+    evidence_kind: mixed_evidence
+    evidence_label: "CPU-local mutation corpus plus Std-only Lean skeleton"
+    started_at: "2026-05-25T13:57:46Z"
+    stopped_at: "2026-05-25T14:03:31Z"
+
+status:
+  lifecycle: complete
+  manager_review_required: false
+  active_work_order: ""
+  last_completed_work_order: P737-W01-p679-accepted-payload-swap-nonpromotion-falsifier

@@ -1,0 +1,63 @@
+problem:
+  id: problem_30
+  title: "Totient-Carmichael Leak Certificate Boundary"
+  slug: totient_carmichael_leak_certificate_boundary
+  created_at: 2026-05-22T04:07:12Z
+  source_candidate: "candidate_totient_carmichael_leak_certificate_boundary_20260522T033704Z"
+  contribution_route: "unpublished_formalization"
+  source_type: "self_originated"
+  summary: |-
+    Formalize how explicitly supplied phi(N) or lambda(N) data becomes an exact discriminant and factor certificate, while excluding any ordinary public-N leakage claim.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "lean_proof"
+  success_metric: |-
+    Lean checks an exact phi(N)-to-factor or lambda(N)-to-factor theorem for odd semiprime hypotheses, and CPU fixtures cover valid and invalid leak records.
+  baseline: |-
+    P010 exact-leak semantics, P015 exact discriminant recovery, and P011 factor-certificate kernel.
+  selection_score: "8"
+  selection_rationale: |-
+    Useful as a reusable boundary while keeping the claim conservative and source-explicit.
+  first_artifact: |-
+    Build a proof note and Lean skeleton showing how supplied phi(N) or lambda(N), with semiprime side conditions, reduces to an exact discriminant square check and nontrivial factor certificate.
+  claim_boundary: |-
+    Claims are limited to explicitly supplied phi(N), lambda(N), or equivalent discriminant data. The candidate does not claim ordinary RSA exposes these values.
+  stop_condition: |-
+    Stop if P010/P015 already provide the exact theorem after import, or if lambda(N) case splits exceed a compact semiprime certificate kernel.
+  paper_potential: |-
+    A formal certificate boundary that separates catastrophic explicit leaks from unsupported RSA factorization claims.
+  next_thread_to_tug: |-
+    Start with the phi(N) identity, import the exact-D recovery statement shape, and only then decide whether lambda(N) remains compact enough.
+  right_problem_rationale: |-
+    Fits the frontier as an exact factor-certificate formalization for RSA semiprimes.
+  deprecation_check: |-
+    Deprecate if it duplicates P015's exact-D theorem without a new phi/lambda bridge or if it drifts into unrelated side-channel collection.
+  source_motivation: |-
+    P010 records exact symmetric leak semantics and P015 formalizes exact discriminant recovery. Explicit phi(N) or lambda(N) leaks are catastrophic but should be framed as supplied-certificate boundaries, not ordinary RSA leakage.
+  data_and_compute_plan: |-
+    Lean-first arithmetic proof with small deterministic JSON fixtures. No side-channel collection, secret material, paid services, or remote execution.
+  source_paths_or_urls:
+    - problem_10_symmetric_leakage_thresholds/STATUS.md
+    - problem_15_discriminant_residue_ambiguity_barrier/workstreams/P015-W03-exact-d-lean-formalization/ExactDRecovery.lean
+    - problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W01-factor-certificate-kernel/factor_certificate_kernel.lean
+    - problem_15_discriminant_residue_ambiguity_barrier/workstreams/P015-W02-exact-d-proof-and-ambiguity-certificate/EXACT_D_THEOREM_TARGET.md
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: 2026-05-22T05:06:47Z
+  closed_by: "problem_30_manager"
+  close_reason: "success metric met; bounded supplied phi/lambda certificate boundary complete"
+  close_decision_basis: |-
+    W01 Lean-checks the supplied-phi bridge theorem and the certified
+    lambda-with-cofactor bridge theorem for fixed-N certificate records, with
+    no proof placeholder markers under the manager scan. Its CPU fixture
+    validator covers the valid phi, valid lambda-with-cofactor, invalid
+    non-square-discriminant, and invalid factor-side-condition records with
+    records=4, accepted=2, rejected=2, and mismatches=0. W02 integrates those
+    checked theorem names and the exact four-row fixture table into a compact
+    paper-facing boundary note. Bare lambda without a supplied cofactor is
+    recorded as outside the checked certificate boundary rather than queued as
+    a new P30 route. No ordinary public-N leakage, side-channel, private-key
+    recovery, Coppersmith/lattice, GNFS, GPU, remote-compute, paid-API,
+    private-credential, or practical RSA-break follow-up is supported.

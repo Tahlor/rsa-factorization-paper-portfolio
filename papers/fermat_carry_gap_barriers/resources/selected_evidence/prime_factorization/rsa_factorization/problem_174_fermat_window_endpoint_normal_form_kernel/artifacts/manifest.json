@@ -1,0 +1,133 @@
+{
+  "artifacts": [
+    {
+      "command_lines": [
+        "python3 problem_174_fermat_window_endpoint_normal_form_kernel/workstreams/P174-W01-fermat-endpoint-normal-form-lean-bridge/fermat_endpoint_normal_form_replay.py --self-test",
+        "python3 problem_174_fermat_window_endpoint_normal_form_kernel/workstreams/P174-W01-fermat-endpoint-normal-form-lean-bridge/fermat_endpoint_normal_form_replay.py --self-test --update-manifest",
+        "python3 -m json.tool problem_174_fermat_window_endpoint_normal_form_kernel/workstreams/P174-W01-fermat-endpoint-normal-form-lean-bridge/fermat_endpoint_normal_form_report.json >/dev/null",
+        "python3 -m json.tool problem_174_fermat_window_endpoint_normal_form_kernel/artifacts/manifest.json >/dev/null",
+        "lean problem_174_fermat_window_endpoint_normal_form_kernel/workstreams/P174-W01-fermat-endpoint-normal-form-lean-bridge/fermat_endpoint_normal_form_bridge.lean",
+        "rg -n \"s[o]rry|adm[i]t|ax[i]om|uns[a]fe\" problem_174_fermat_window_endpoint_normal_form_kernel/workstreams/P174-W01-fermat-endpoint-normal-form-lean-bridge"
+      ],
+      "constructor_counts": {
+        "adaptive_source_only": 10,
+        "balanced_gap_lower_bound": 1,
+        "exact_close_prime_endpoint": 5,
+        "first_success_certificate": 10,
+        "public_window_only": 5,
+        "rounding_policy_only": 405,
+        "unsupported_fermat_endpoint_claim": 1
+      },
+      "final_verdict_counts": {
+        "allow_exact_close_prime_first_success": 15,
+        "deny_adaptive_source_only": 10,
+        "deny_balanced_gap_lower_bound_only": 1,
+        "deny_public_window_only": 5,
+        "deny_rounding_policy_only": 405,
+        "deny_unsupported_fermat_endpoint_claim": 1
+      },
+      "input_paths": {
+        "p025_balanced_gap_fixture": "problem_25_balanced_gap_fermat_offset_lower_bound/workstreams/P025-W01-balanced-gap-offset-lower-bound/balanced_gap_offset_lower_bound.lean",
+        "p078_lean": "problem_78_close_prime_square_method_first_success_lean_gate/workstreams/P078-W01-close-prime-first-success-lean-replay/close_prime_recurrence_first_success.lean",
+        "p078_report": "problem_78_close_prime_square_method_first_success_lean_gate/workstreams/P078-W01-close-prime-first-success-lean-replay/p055_replay_report.json",
+        "p090_report": "problem_90_close_prime_public_window_source_gate/workstreams/P090-W01-public-window-source-classifier/public_window_source_classifier_report.json",
+        "p111_report": "problem_111_fermat_window_rounding_endpoint_policy_gate/workstreams/P111-W01-rounding-endpoint-policy-linter/rounding_endpoint_linter_report.json"
+      },
+      "input_sha256": {
+        "p025_balanced_gap_fixture": "9305991d0e5b2fc25cc2a7455535b8acaabffc0aa84c04c83c3576954a6af4a4",
+        "p078_lean": "f4e0e4be1afe5e0609f7825393ba9885051c31bb2fad4d6d6042382adc8e5075",
+        "p078_report": "dabf9c5887f2781f12cc218b202a14c44446f04f7e5c563712315a06941193f6",
+        "p090_report": "d83a159f5030d7438808a628ee4a0134e229d77dfa01aed82b5ed75f9914da4b",
+        "p111_report": "d0ae5db5328d5a624a0a81b564feb264f353e2c53ee30f4a0ed36719c09019b3"
+      },
+      "lean": {
+        "artifact_path": "problem_174_fermat_window_endpoint_normal_form_kernel/workstreams/P174-W01-fermat-endpoint-normal-form-lean-bridge/fermat_endpoint_normal_form_bridge.lean",
+        "status": "checked",
+        "theorem_names": [
+          "endpointPermission_iff_exact_close_prime_first_success_evidence",
+          "public_window_only_denied",
+          "rounding_policy_only_denied",
+          "adaptive_source_only_denied",
+          "balanced_gap_lower_bound_only_denied",
+          "unsupported_fermat_endpoint_claim_denied"
+        ],
+        "verification_note": "lean_checked_and_bridge_text_scan_clean"
+      },
+      "parameters": {
+        "closed_constructor_vocabulary": [
+          "exact_close_prime_endpoint",
+          "first_success_certificate",
+          "balanced_gap_lower_bound",
+          "public_window_only",
+          "rounding_policy_only",
+          "adaptive_source_only",
+          "unsupported_fermat_endpoint_claim"
+        ],
+        "closed_final_verdict_vocabulary": [
+          "allow_exact_close_prime_first_success",
+          "deny_balanced_gap_lower_bound_only",
+          "deny_public_window_only",
+          "deny_rounding_policy_only",
+          "deny_adaptive_source_only",
+          "deny_unsupported_fermat_endpoint_claim"
+        ],
+        "p111_generated_variant_count_consumed_as_aggregate": 405,
+        "permission_constructors": [
+          "exact_close_prime_endpoint",
+          "first_success_certificate"
+        ]
+      },
+      "paths": [
+        "problem_174_fermat_window_endpoint_normal_form_kernel/workstreams/P174-W01-fermat-endpoint-normal-form-lean-bridge/fermat_endpoint_normal_form_replay.py",
+        "problem_174_fermat_window_endpoint_normal_form_kernel/workstreams/P174-W01-fermat-endpoint-normal-form-lean-bridge/fermat_endpoint_normal_form_report.json",
+        "problem_174_fermat_window_endpoint_normal_form_kernel/workstreams/P174-W01-fermat-endpoint-normal-form-lean-bridge/fermat_endpoint_normal_form_summary.md",
+        "problem_174_fermat_window_endpoint_normal_form_kernel/workstreams/P174-W01-fermat-endpoint-normal-form-lean-bridge/fermat_endpoint_normal_form_bridge.lean",
+        "problem_174_fermat_window_endpoint_normal_form_kernel/workstreams/P174-W01-fermat-endpoint-normal-form-lean-bridge/RESULT.md"
+      ],
+      "sha256": {
+        "problem_174_fermat_window_endpoint_normal_form_kernel/workstreams/P174-W01-fermat-endpoint-normal-form-lean-bridge/RESULT.md": "cffb5f74dd0fd8ff5574a0ca6b5da87ef830f73ddc97b5d14d3bdb8d342c08d8",
+        "problem_174_fermat_window_endpoint_normal_form_kernel/workstreams/P174-W01-fermat-endpoint-normal-form-lean-bridge/fermat_endpoint_normal_form_bridge.lean": "61bd3c83fc6977b91b06c359d23c0d1b0dbef015850f7ad99a6aad4f413d59a6",
+        "problem_174_fermat_window_endpoint_normal_form_kernel/workstreams/P174-W01-fermat-endpoint-normal-form-lean-bridge/fermat_endpoint_normal_form_replay.py": "1e59cc89ea6d0f020b4ebbd3a6e4e73fdf8daa1619a525f0b14dec3027dc4ec3",
+        "problem_174_fermat_window_endpoint_normal_form_kernel/workstreams/P174-W01-fermat-endpoint-normal-form-lean-bridge/fermat_endpoint_normal_form_report.json": "139b1193fce34bb8e6ab39ae2e151c05d8228e047c5be019f1d5bc6ceac46620",
+        "problem_174_fermat_window_endpoint_normal_form_kernel/workstreams/P174-W01-fermat-endpoint-normal-form-lean-bridge/fermat_endpoint_normal_form_summary.md": "07b83776f59d820858ad807aab8802e154778711209ac7ec8b5996a905f73697"
+      },
+      "source_row_counts": {
+        "fail_closed_guard_rows": 2,
+        "p078_rows": 5,
+        "p090_records": 25,
+        "p111_aggregate_reports": 1
+      },
+      "status": "passed",
+      "work_order_id": "P174-W01-fermat-endpoint-normal-form-lean-bridge"
+    }
+  ],
+  "created_at": "2026-05-23T02:39:16Z",
+  "last_report_counts": {
+    "constructor_counts": {
+      "adaptive_source_only": 10,
+      "balanced_gap_lower_bound": 1,
+      "exact_close_prime_endpoint": 5,
+      "first_success_certificate": 10,
+      "public_window_only": 5,
+      "rounding_policy_only": 405,
+      "unsupported_fermat_endpoint_claim": 1
+    },
+    "final_verdict_counts": {
+      "allow_exact_close_prime_first_success": 15,
+      "deny_adaptive_source_only": 10,
+      "deny_balanced_gap_lower_bound_only": 1,
+      "deny_public_window_only": 5,
+      "deny_rounding_policy_only": 405,
+      "deny_unsupported_fermat_endpoint_claim": 1
+    },
+    "source_row_counts": {
+      "fail_closed_guard_rows": 2,
+      "p078_rows": 5,
+      "p090_records": 25,
+      "p111_aggregate_reports": 1
+    }
+  },
+  "last_report_status": "passed",
+  "problem": "problem_174",
+  "updated_at": "2026-05-23T02:42:18Z"
+}

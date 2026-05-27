@@ -1,0 +1,132 @@
+{
+  "artifacts": [
+    {
+      "command": "python3 problem_66_multi_modulus_residue_source_composition_gate/workstreams/P066-W01-multi-modulus-residue-source-composition-gate/multi_modulus_source_composition_gate.py --update-manifest",
+      "description": "Deterministic multi-modulus explicit residue-source CRT composition checker and report.",
+      "outputs": [
+        {
+          "bytes": 24568,
+          "path": "problem_66_multi_modulus_residue_source_composition_gate/workstreams/P066-W01-multi-modulus-residue-source-composition-gate/multi_modulus_source_composition_gate.py",
+          "sha256": "d86baee66e9d6c149f55e232fac462b2019bf42596f6979e3223736e73e6d74b"
+        },
+        {
+          "bytes": 648613,
+          "path": "problem_66_multi_modulus_residue_source_composition_gate/workstreams/P066-W01-multi-modulus-residue-source-composition-gate/multi_modulus_source_composition_report.json",
+          "sha256": "518ea29f165650161781543cdf00dc3825e0a3f5cadf6b98ac8f8176aa016722"
+        },
+        {
+          "bytes": 3344,
+          "path": "problem_66_multi_modulus_residue_source_composition_gate/workstreams/P066-W01-multi-modulus-residue-source-composition-gate/summary_table.md",
+          "sha256": "f145b672b385f14e9318d4a42137b92a203c6c65cf549dd5b2b0ec5ba821ddd8"
+        },
+        {
+          "bytes": 3806,
+          "path": "problem_66_multi_modulus_residue_source_composition_gate/workstreams/P066-W01-multi-modulus-residue-source-composition-gate/RESULT.md",
+          "sha256": "dfe46b6e141b10a25efc1c8b692e5cc916e567981a474221c1c4e075e30b614a"
+        }
+      ],
+      "parameters": {
+        "bit_sizes": [
+          32,
+          48,
+          64
+        ],
+        "configurations": [
+          [
+            7,
+            9
+          ],
+          [
+            5,
+            11
+          ],
+          [
+            7,
+            11,
+            13
+          ],
+          [
+            5,
+            9,
+            13
+          ]
+        ],
+        "high_shrinkage_ratio": 0.25,
+        "samples_per_bit_size": 2,
+        "seed": 6601
+      },
+      "work_order_id": "P066-W01-multi-modulus-residue-source-composition-gate"
+    },
+    {
+      "command": "python3 problem_66_multi_modulus_residue_source_composition_gate/workstreams/P066-W02-finite-crt-source-composition-proof-note/verify_w01_finite_crt_source_composition.py --update-manifest",
+      "description": "Finite CRT source-composition proof note and W01 JSON row verifier.",
+      "outputs": [
+        {
+          "bytes": 3832,
+          "path": "problem_66_multi_modulus_residue_source_composition_gate/workstreams/P066-W02-finite-crt-source-composition-proof-note/PROOF_NOTE.md",
+          "sha256": "1488de3a9e170041f2f4cb2c8f99d36ff10874a160d22b3a378216790f92401f"
+        },
+        {
+          "bytes": 17434,
+          "path": "problem_66_multi_modulus_residue_source_composition_gate/workstreams/P066-W02-finite-crt-source-composition-proof-note/verify_w01_finite_crt_source_composition.py",
+          "sha256": "39cb7a549a06fc2884451f3b7795ea40d14807ffb624b0a2a5217624d43d1c74"
+        },
+        {
+          "bytes": 2005,
+          "path": "problem_66_multi_modulus_residue_source_composition_gate/workstreams/P066-W02-finite-crt-source-composition-proof-note/w01_finite_crt_source_composition_verification.json",
+          "sha256": "37d8b594c1cc130c47e8e9b721d3518b28e38a544d7f52cf8525e4b0ee82bf4c"
+        },
+        {
+          "bytes": 3618,
+          "path": "problem_66_multi_modulus_residue_source_composition_gate/workstreams/P066-W02-finite-crt-source-composition-proof-note/RESULT.md",
+          "sha256": "4a229ca72e9c50049d68b2a90d9372841bbe53425ddb9d30f53e0fd8c7806abf"
+        }
+      ],
+      "parameters": {
+        "high_shrinkage_ratio": 0.25,
+        "required_row_fields": [
+          "N",
+          "baseline_label",
+          "component_moduli",
+          "component_rows",
+          "configuration",
+          "crt_composed_count",
+          "family",
+          "high_shrinkage",
+          "mismatch_count",
+          "p",
+          "product_modulus",
+          "product_only_direct_count",
+          "q",
+          "sample_id",
+          "singleton",
+          "source_assignment",
+          "source_filtered_direct_count",
+          "source_label",
+          "source_labels",
+          "true_pair",
+          "true_pair_inclusion",
+          "verification"
+        ],
+        "w01_report": "problem_66_multi_modulus_residue_source_composition_gate/workstreams/P066-W01-multi-modulus-residue-source-composition-gate/multi_modulus_source_composition_report.json"
+      },
+      "w01_input_digests": {
+        "problem_66_multi_modulus_residue_source_composition_gate/workstreams/P066-W01-multi-modulus-residue-source-composition-gate/RESULT.md": {
+          "bytes": 3806,
+          "sha256": "dfe46b6e141b10a25efc1c8b692e5cc916e567981a474221c1c4e075e30b614a"
+        },
+        "problem_66_multi_modulus_residue_source_composition_gate/workstreams/P066-W01-multi-modulus-residue-source-composition-gate/multi_modulus_source_composition_gate.py": {
+          "bytes": 24568,
+          "sha256": "d86baee66e9d6c149f55e232fac462b2019bf42596f6979e3223736e73e6d74b"
+        },
+        "problem_66_multi_modulus_residue_source_composition_gate/workstreams/P066-W01-multi-modulus-residue-source-composition-gate/multi_modulus_source_composition_report.json": {
+          "bytes": 648613,
+          "sha256": "518ea29f165650161781543cdf00dc3825e0a3f5cadf6b98ac8f8176aa016722"
+        }
+      },
+      "work_order_id": "P066-W02-finite-crt-source-composition-proof-note"
+    }
+  ],
+  "created_at": "2026-05-22T08:42:40Z",
+  "problem": "problem_66"
+}

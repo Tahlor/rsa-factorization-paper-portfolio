@@ -1,0 +1,80 @@
+claims:
+  - id: P020-C01-finite-source-gate-zero-mismatch
+    status: supported_by_artifact
+    statement: >-
+      The P020-W01 classifier classifies the recorded finite set of 23 RSA
+      Coppersmith-style templates into public-product rewrites,
+      overlapping/redundant leaks, explicit leak systems, or independent
+      small-root inputs with zero mismatches against the documented expected
+      classes.
+    evidence:
+      - workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json
+      - workstreams/P020-W01-source-independence-normal-form-classifier/RESULT.md
+    scope_limits:
+      - Finite template-set classification only.
+      - No lattice reduction, Coppersmith recovery theorem, root recovery, RSA
+        factorization, or ordinary-RSA leakage claim is made.
+  - id: P020-C02-no-leak-rewrite-witnesses
+    status: supported_by_artifact
+    statement: >-
+      In the W01 report, every no-leak template classified as a public-product
+      rewrite has a rewrite witness tying it to a public product, Fermat-square,
+      or RSA identity restatement.
+    evidence:
+      - workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json
+      - workstreams/P020-W01-source-independence-normal-form-classifier/NORMAL_FORM_NOTE.md
+    scope_limits:
+      - Applies only to the no-leak templates included in W01.
+      - Does not prove a general impossibility theorem for all Coppersmith
+        formulations.
+  - id: P020-C03-explicit-leaks-not-public
+    status: supported_by_artifact
+    statement: >-
+      The W01 classifier treats exact or truncated midpoint, gap, p+q, phi(N),
+      |p-q|, and discriminant-style symbols as declared side information rather
+      than as public information derived from N alone.
+    evidence:
+      - workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json
+    scope_limits:
+      - This is a source-boundary classification, not a benchmark against
+        direct enumeration and not a claim of Coppersmith usefulness.
+  - id: P020-C04-residue-rho-accounting-gate
+    status: supported_by_artifact
+    statement: >-
+      For the W01 row `residue_lifted_fermat_with_external_rho`, the W02
+      artifact verifies the declared `rho_mod_105` source boundary, expands
+      `(C+rho+105z)^2-v^2-N`, and finds that direct enumeration restricted to
+      the declared residue class beats raw Fermat offset enumeration by at
+      least 98.58333333333333x on the deterministic 32, 48, 64, 80, and
+      96-bit balanced odd semiprime samples.
+    evidence:
+      - workstreams/P020-W02-residue-rho-monomial-accounting/residue_rho_monomial_accounting_report.json
+      - workstreams/P020-W02-residue-rho-monomial-accounting/RESULT.md
+    scope_limits:
+      - Applies only to the named W01 external-residue row and deterministic
+        sample generator used in W02.
+      - Treats `rho_mod_105` as an external hypothesis, not as public
+        information derived from `N`.
+      - Does not run lattice reduction, synthesize Coppersmith shifts, recover
+        roots, factor RSA moduli, or prove a Coppersmith recovery theorem.
+  - id: P020-C05-shift-accounting-barrier
+    status: supported_by_artifact
+    statement: >-
+      For the same W01/W02 row `residue_lifted_fermat_with_external_rho`,
+      P020-W03 verifies the source boundary and finds that no row in the
+      bounded fixed-rho shift grid `m in {1,2,3}`, `t_z in {0,1,2,3}`,
+      `t_v in {0,1,2,3}` gives a stricter accounting target than W02 direct
+      residue-class enumeration under the recorded weighted-bound and
+      Hadamard-style proxy comparison rule.
+    evidence:
+      - workstreams/P020-W03-shift-accounting-vs-residue-enumeration/shift_accounting_vs_residue_enumeration_report.json
+      - workstreams/P020-W03-shift-accounting-vs-residue-enumeration/RESULT.md
+    scope_limits:
+      - Applies only to the named external-residue row and deterministic W02
+        sample set.
+      - Treats `rho_mod_105` as an external hypothesis, not as public
+        information derived from `N`.
+      - The pass/fail rule is accounting-only and does not prove a general
+        Coppersmith impossibility theorem.
+      - Does not run lattice reduction, recover roots, factor RSA moduli, or
+        make an ordinary-RSA leakage claim.

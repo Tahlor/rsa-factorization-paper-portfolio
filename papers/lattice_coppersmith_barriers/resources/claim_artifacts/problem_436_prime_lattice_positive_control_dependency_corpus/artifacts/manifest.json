@@ -1,0 +1,121 @@
+{
+  "artifacts": [
+    {
+      "command_lines": [
+        "python3 problem_436_prime_lattice_positive_control_dependency_corpus/workstreams/P436-W01-positive-control-dependency-corpus/p436_positive_control_dependency_corpus.py --self-test",
+        "python3 problem_436_prime_lattice_positive_control_dependency_corpus/workstreams/P436-W01-positive-control-dependency-corpus/p436_positive_control_dependency_corpus.py --update-manifest",
+        "python3 -m json.tool problem_436_prime_lattice_positive_control_dependency_corpus/workstreams/P436-W01-positive-control-dependency-corpus/p436_positive_control_dependency_report.json >/dev/null",
+        "python3 -m json.tool problem_436_prime_lattice_positive_control_dependency_corpus/artifacts/manifest.json >/dev/null"
+      ],
+      "id": "P436-W01-positive-control-dependency-corpus",
+      "input_paths": [
+        "problem_436_prime_lattice_positive_control_dependency_corpus/PROBLEM.yaml",
+        "problem_436_prime_lattice_positive_control_dependency_corpus/STATUS.md",
+        "problem_436_prime_lattice_positive_control_dependency_corpus/HANDOFF.md",
+        "problem_436_prime_lattice_positive_control_dependency_corpus/CLAIMS.yaml",
+        "problem_436_prime_lattice_positive_control_dependency_corpus/PAPER_PLAN.md",
+        "problem_436_prime_lattice_positive_control_dependency_corpus/WORKING_PAPER.md",
+        "problem_436_prime_lattice_positive_control_dependency_corpus/DEAD_END_LEDGER.md",
+        "problem_436_prime_lattice_positive_control_dependency_corpus/work_orders/P436-W01-positive-control-dependency-corpus.yaml",
+        "../reports/portfolio_graph/portfolio_graph.md",
+        "../reports/portfolio_graph/duplicate_risk_report.md",
+        "../reports/portfolio_graph/watch_status.json"
+      ],
+      "kind": "toy_positive_control_dependency_corpus",
+      "output_paths": [
+        "problem_436_prime_lattice_positive_control_dependency_corpus/workstreams/P436-W01-positive-control-dependency-corpus/p436_positive_control_dependency_corpus.py",
+        "problem_436_prime_lattice_positive_control_dependency_corpus/workstreams/P436-W01-positive-control-dependency-corpus/p436_positive_control_dependency_report.json",
+        "problem_436_prime_lattice_positive_control_dependency_corpus/workstreams/P436-W01-positive-control-dependency-corpus/p436_positive_control_corpus.csv",
+        "problem_436_prime_lattice_positive_control_dependency_corpus/workstreams/P436-W01-positive-control-dependency-corpus/p436_deletion_controls.csv",
+        "problem_436_prime_lattice_positive_control_dependency_corpus/workstreams/P436-W01-positive-control-dependency-corpus/RESULT.md"
+      ],
+      "parameters": {
+        "deletion_families": [
+          "delete_relation_stream",
+          "delete_dependency_vector",
+          "delete_parity_payload",
+          "delete_factorization_payload",
+          "delete_square_congruence_payload",
+          "delete_gcd_certificate_payload"
+        ],
+        "factor_base": [
+          2,
+          3,
+          5,
+          7,
+          11,
+          13,
+          17,
+          19,
+          23,
+          29,
+          31,
+          37,
+          41,
+          43
+        ],
+        "generation_policy": "bounded deterministic scan over fixed tiny toy semiprimes only",
+        "rows_per_semiprime": 4,
+        "toy_semiprimes": [
+          {
+            "N": 667,
+            "p": 23,
+            "q": 29
+          },
+          {
+            "N": 1147,
+            "p": 31,
+            "q": 37
+          },
+          {
+            "N": 1763,
+            "p": 41,
+            "q": 43
+          },
+          {
+            "N": 2491,
+            "p": 47,
+            "q": 53
+          },
+          {
+            "N": 3599,
+            "p": 59,
+            "q": 61
+          },
+          {
+            "N": 4757,
+            "p": 67,
+            "q": 71
+          }
+        ]
+      },
+      "sha256": {
+        "problem_436_prime_lattice_positive_control_dependency_corpus/workstreams/P436-W01-positive-control-dependency-corpus/RESULT.md": "bea8cd1ff85e3fa53fde230f57c6bfbc2e14a20e018a5045b3033342a6c761b8",
+        "problem_436_prime_lattice_positive_control_dependency_corpus/workstreams/P436-W01-positive-control-dependency-corpus/p436_deletion_controls.csv": "835a80cd09bcafcc28819d94cb3b9d2d37bc3b37c7aa9084bd8ef8511dfabd45",
+        "problem_436_prime_lattice_positive_control_dependency_corpus/workstreams/P436-W01-positive-control-dependency-corpus/p436_positive_control_corpus.csv": "a988b4f21f2ef412e9a2dbf6d53337496600373e1df56220e7dba11f66567d1e",
+        "problem_436_prime_lattice_positive_control_dependency_corpus/workstreams/P436-W01-positive-control-dependency-corpus/p436_positive_control_dependency_corpus.py": "c574ecdf19116ecd07eda0bd64bb61402c7b78553417bd3d554f6266f36b407d",
+        "problem_436_prime_lattice_positive_control_dependency_corpus/workstreams/P436-W01-positive-control-dependency-corpus/p436_positive_control_dependency_report.json": "bc9c5d8abe43de403853f3b54eaed99bafba93f60a150b40b058de97cb4f8004"
+      },
+      "status": "verified",
+      "success_metric_counters": {
+        "deleted_payload_factor_promotions": 0,
+        "dependency_vector_missing_acceptances": 0,
+        "invented_row_identity_count": 0,
+        "parity_payload_missing_acceptances": 0,
+        "relation_stream_missing_acceptances": 0,
+        "unsupported_factor_claims": 0
+      },
+      "summary": {
+        "all_deletion_controls_fail_closed": true,
+        "all_positive_controls_verified": true,
+        "deletion_control_rows": 144,
+        "deletion_family_count": 6,
+        "nontrivial_gcd_certificates": 24,
+        "positive_control_rows": 24
+      }
+    }
+  ],
+  "created_at": "2026-05-24T07:01:57Z",
+  "problem": "problem_436",
+  "updated_at": "2026-05-24T07:06:52Z"
+}

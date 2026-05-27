@@ -1,0 +1,193 @@
+{
+  "artifacts": [
+    {
+      "blocker": null,
+      "claim_boundary": "Finite verification of retained P217 JSON/CSV rows, P217 manifest digests, and named P129/P153/P167/P191/P203 predecessor coverage fields only. This does not assert hidden phi leakage, interval generation, factor recovery, asymptotic speed-up, Coppersmith/lattice/GNFS progress, or practical RSA breakage.",
+      "classification_counts": {
+        "endpoint_payload_present": 5,
+        "payload_deleted": 5,
+        "provenance_only": 2,
+        "singleton_endpoint": 9,
+        "source_or_balance_only": 11,
+        "unsupported_interval_claim": 2,
+        "width_positive": 11
+      },
+      "classification_mapping": {
+        "approximate_phi_positive_width": "width_positive",
+        "approximate_phi_singleton": "singleton_endpoint",
+        "balance_ratio_source_only": "source_or_balance_only",
+        "direct_divisibility": "singleton_endpoint",
+        "endpoint_payload_present": "endpoint_payload_present",
+        "fermat_context_only": "source_or_balance_only",
+        "missing_singleton_or_payload": "payload_deleted",
+        "provenance_only": "provenance_only",
+        "source_provenance_present": "provenance_only",
+        "unsupported_phi_balance_endpoint": "unsupported_interval_claim"
+      },
+      "command_lines": [
+        "python3 problem_242_approx_phi_balance_interval_mutation_independent_verifier/workstreams/P242-W01-p217-mutation-independent-verifier/p242_p217_independent_verifier.py --self-test",
+        "python3 problem_242_approx_phi_balance_interval_mutation_independent_verifier/workstreams/P242-W01-p217-mutation-independent-verifier/p242_p217_independent_verifier.py --self-test --update-manifest",
+        "python3 -m json.tool problem_242_approx_phi_balance_interval_mutation_independent_verifier/workstreams/P242-W01-p217-mutation-independent-verifier/p242_p217_independent_verification_report.json >/dev/null",
+        "python3 -m json.tool problem_242_approx_phi_balance_interval_mutation_independent_verifier/artifacts/manifest.json >/dev/null"
+      ],
+      "denied_allowed_row_totals": {
+        "endpoint_allowed_rows": 15,
+        "endpoint_denied_rows": 30
+      },
+      "digest_status": "passed",
+      "endpoint_permission_counts": {
+        "false": 30,
+        "true": 15
+      },
+      "guard_counters": {
+        "accepted_endpoint_rows_without_retained_singleton_direct_payload_or_provenance_evidence": 0,
+        "approximate_phi_positive_width_promotions": 0,
+        "balance_ratio_source_only_promotions": 0,
+        "fermat_context_only_promotions": 0,
+        "inherited_drift": 0,
+        "missing_singleton_or_payload_promotions": 0,
+        "provenance_only_promotions": 0,
+        "silent_drops": 0,
+        "unsupported_phi_balance_endpoint_promotions": 0
+      },
+      "id": "P242-W01-p217-mutation-independent-verifier",
+      "input_paths": [
+        {
+          "key": "p217_json_report",
+          "path": "problem_217_approx_phi_balance_interval_mutation_suite/workstreams/P217-W01-approx-phi-balance-interval-mutation-suite/approx_phi_balance_interval_mutation_report.json",
+          "sha256": "75b568c03744f10e96ad820be8f5c185640bc3e50dc1426298242f21e86abc96"
+        },
+        {
+          "key": "p217_mutation_table",
+          "path": "problem_217_approx_phi_balance_interval_mutation_suite/workstreams/P217-W01-approx-phi-balance-interval-mutation-suite/mutation_table.csv",
+          "sha256": "21fca7e6d58e17f77f1f6973227c2ee05e9e9cf8690a5293d0b5f9b3f8d5e6f3"
+        },
+        {
+          "key": "p217_manifest",
+          "path": "problem_217_approx_phi_balance_interval_mutation_suite/artifacts/manifest.json",
+          "sha256": "064923731316bc68beeacf8bd9587ecab30de1a8c134ec9b027b280f473f4836"
+        }
+      ],
+      "kind": "independent_p217_mutation_verifier",
+      "mutation_count": 45,
+      "mutation_counts_by_label": {
+        "approximate_phi_positive_width": 11,
+        "approximate_phi_singleton": 4,
+        "balance_ratio_source_only": 7,
+        "direct_divisibility": 5,
+        "endpoint_payload_present": 5,
+        "fermat_context_only": 4,
+        "missing_singleton_or_payload": 5,
+        "provenance_only": 1,
+        "source_provenance_present": 1,
+        "unsupported_phi_balance_endpoint": 2
+      },
+      "mutation_counts_by_source": {
+        "P129": 13,
+        "P153": 6,
+        "P167": 9,
+        "P191": 10,
+        "P203": 7
+      },
+      "output_paths": [
+        {
+          "key": "verifier_script",
+          "path": "problem_242_approx_phi_balance_interval_mutation_independent_verifier/workstreams/P242-W01-p217-mutation-independent-verifier/p242_p217_independent_verifier.py",
+          "sha256": "7fc0981c4924303f0bfc820601cf2e2c4810ac913174baa1e8e764f668efdeaf"
+        },
+        {
+          "key": "json_report",
+          "path": "problem_242_approx_phi_balance_interval_mutation_independent_verifier/workstreams/P242-W01-p217-mutation-independent-verifier/p242_p217_independent_verification_report.json",
+          "sha256": "6855092876d6128f17adb248ae7077113b8a685b385c6b60d9d2dd8dac88c03c"
+        },
+        {
+          "key": "classification_table",
+          "path": "problem_242_approx_phi_balance_interval_mutation_independent_verifier/workstreams/P242-W01-p217-mutation-independent-verifier/p242_p217_row_classification_table.csv",
+          "sha256": "49d5085e873c55178e242fc09c49a22d1aee802c5493ee30d36c19155f6c6111"
+        },
+        {
+          "key": "result",
+          "path": "problem_242_approx_phi_balance_interval_mutation_independent_verifier/workstreams/P242-W01-p217-mutation-independent-verifier/RESULT.md",
+          "sha256": "185eb0bbfc04895a83754c590b9023ac10df9175e0076d9722e641ce528073be"
+        }
+      ],
+      "p217_output_digest_checks": [
+        {
+          "computed_sha256": "a5ee8fbf83e91f905cf9efab1ca7a838d98d35b3a5e3c490d1e3f8743f1abc72",
+          "key": "replay_script",
+          "matched": true,
+          "path": "problem_217_approx_phi_balance_interval_mutation_suite/workstreams/P217-W01-approx-phi-balance-interval-mutation-suite/approx_phi_balance_interval_mutation_suite.py",
+          "recorded_sha256": "a5ee8fbf83e91f905cf9efab1ca7a838d98d35b3a5e3c490d1e3f8743f1abc72"
+        },
+        {
+          "computed_sha256": "75b568c03744f10e96ad820be8f5c185640bc3e50dc1426298242f21e86abc96",
+          "key": "json_report",
+          "matched": true,
+          "path": "problem_217_approx_phi_balance_interval_mutation_suite/workstreams/P217-W01-approx-phi-balance-interval-mutation-suite/approx_phi_balance_interval_mutation_report.json",
+          "recorded_sha256": "75b568c03744f10e96ad820be8f5c185640bc3e50dc1426298242f21e86abc96"
+        },
+        {
+          "computed_sha256": "21fca7e6d58e17f77f1f6973227c2ee05e9e9cf8690a5293d0b5f9b3f8d5e6f3",
+          "key": "mutation_table",
+          "matched": true,
+          "path": "problem_217_approx_phi_balance_interval_mutation_suite/workstreams/P217-W01-approx-phi-balance-interval-mutation-suite/mutation_table.csv",
+          "recorded_sha256": "21fca7e6d58e17f77f1f6973227c2ee05e9e9cf8690a5293d0b5f9b3f8d5e6f3"
+        },
+        {
+          "computed_sha256": "c774801447dd7e7a47d3a086873c68ca0d242587bb56f4dc68ea76e21abfad15",
+          "key": "result",
+          "matched": true,
+          "path": "problem_217_approx_phi_balance_interval_mutation_suite/workstreams/P217-W01-approx-phi-balance-interval-mutation-suite/RESULT.md",
+          "recorded_sha256": "c774801447dd7e7a47d3a086873c68ca0d242587bb56f4dc68ea76e21abfad15"
+        }
+      ],
+      "predecessor_coverage_status": "passed",
+      "predecessor_input_paths": [
+        {
+          "computed_sha256": "1207fa32a9610b680ac1c61d640abddbf56b76ad5c4336df612d54b6829494f1",
+          "key": "P129",
+          "manifest_sha256": "1207fa32a9610b680ac1c61d640abddbf56b76ad5c4336df612d54b6829494f1",
+          "matched": true,
+          "path": "problem_129_balance_ratio_phi_fermat_endpoint_boundary/workstreams/P129-W01-balance-phi-endpoint-boundary-linter/balance_phi_endpoint_boundary_report.json",
+          "recorded_sha256": "1207fa32a9610b680ac1c61d640abddbf56b76ad5c4336df612d54b6829494f1"
+        },
+        {
+          "computed_sha256": "e0f55d45f109bb8721a4abbfe77c08eb277a7376efbdf821d0def735ec74cb18",
+          "key": "P153",
+          "manifest_sha256": "e0f55d45f109bb8721a4abbfe77c08eb277a7376efbdf821d0def735ec74cb18",
+          "matched": true,
+          "path": "problem_153_approx_phi_singleton_permission_bridge/workstreams/P153-W01-approx-phi-singleton-permission-bridge/approx_phi_singleton_permission_bridge_report.json",
+          "recorded_sha256": "e0f55d45f109bb8721a4abbfe77c08eb277a7376efbdf821d0def735ec74cb18"
+        },
+        {
+          "computed_sha256": "f3a51365f7e39d1e674c753c16c22e582c99b7a00d3742938a69aaffefb16030",
+          "key": "P167",
+          "manifest_sha256": "f3a51365f7e39d1e674c753c16c22e582c99b7a00d3742938a69aaffefb16030",
+          "matched": true,
+          "path": "problem_167_approx_phi_width_endpoint_regression/workstreams/P167-W01-cross-source-endpoint-regression/cross_source_endpoint_regression_report.json",
+          "recorded_sha256": "f3a51365f7e39d1e674c753c16c22e582c99b7a00d3742938a69aaffefb16030"
+        },
+        {
+          "computed_sha256": "ef98fd21e1476ed75ecbe29d3a9beff5db39ef8c2b199158c1f60b50cb5c5e1f",
+          "key": "P191",
+          "manifest_sha256": "ef98fd21e1476ed75ecbe29d3a9beff5db39ef8c2b199158c1f60b50cb5c5e1f",
+          "matched": true,
+          "path": "problem_191_approx_phi_width_regression_lean_bridge/workstreams/P191-W01-approx-phi-width-regression-lean-bridge/approx_phi_width_regression_bridge_report.json",
+          "recorded_sha256": "ef98fd21e1476ed75ecbe29d3a9beff5db39ef8c2b199158c1f60b50cb5c5e1f"
+        },
+        {
+          "computed_sha256": "7b0b5677ba9368da045a9a7f73c4fbbe74c31025a7918c1966d41ef98bb1e853",
+          "key": "P203",
+          "manifest_sha256": "7b0b5677ba9368da045a9a7f73c4fbbe74c31025a7918c1966d41ef98bb1e853",
+          "matched": true,
+          "path": "problem_203_interval_endpoint_provenance_lean_compaction/workstreams/P203-W01-interval-endpoint-provenance-lean-compaction/interval_endpoint_provenance_compaction_report.json",
+          "recorded_sha256": "7b0b5677ba9368da045a9a7f73c4fbbe74c31025a7918c1966d41ef98bb1e853"
+        }
+      ],
+      "problem_id": "problem_242",
+      "self_test_status": "passed"
+    }
+  ],
+  "created_at": "2026-05-23T07:23:49Z",
+  "problem": "problem_242"
+}

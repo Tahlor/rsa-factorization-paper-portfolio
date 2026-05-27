@@ -1,0 +1,10 @@
+# Status
+
+Current State: Closed by manager review 2026-05-21T17:39:10Z after rechecking the P001-W06 and P001-W07 self-tests and JSON evidence. P001-W01 through P001-W07 are complete, all recorded work orders are closed, and no P001-W08 is issued. The no-leak rewrite barrier note and checker consolidate the P001-W01 classifications for `centered_fermat_gap_uv`, `residue_lifted_fermat_zv`, and `sqrt_factor_offsets_rs`. The checker reads the P001-W01 manifest entries, generates deterministic balanced semiprime samples at 32, 36, and 40 bits, and verifies that the recorded rewrites only restate the Fermat midpoint/gap or factor offsets. Candidate reduction appears only from explicit residue side information, Fermat perfect-square testing, or divisibility testing.
+
+Strongest supported claim: P001-W04 gives a Lean-checked modular-invariance certificate for the fully overlapped side-information filter. P001-W06 adds a proof-note and exact-checker source-gate barrier for public `N` plus `p mod 2^16`. P001-W07 closes the recorded no-leak rewrite partial barrier: the three P001-W01 Fermat/product rewrites do not by themselves beat known partial-information baselines or factor arbitrary RSA semiprimes. These support only barrier/classification/source-gate claims, not practical RSA breakage.
+
+Next Action: None for this closed problem. Reopen only if a future researcher or manager supplies either a new RSA-specific polynomial system with variables, bounds, equations, and a CPU-local success metric, or an independent source for an odd component of `(q-p) mod m`. Do not promote the P001-W01 no-leak rewrites or the odd-component schemas from public `N` plus `p mod 2^16` alone.
+
+Blocker:
+The odd-component schemas from P001-W03 remain conditional: P001-W06 verified that public `N` plus `p mod 2^16` leaves multiple compatible residues modulo 257 on the recorded samples, and no independent source for `(q-p) mod m_odd` has been recorded. P001-W07 also records that the no-leak Fermat/product rewrites are barrier cases unless separate information or a different polynomial system is supplied.

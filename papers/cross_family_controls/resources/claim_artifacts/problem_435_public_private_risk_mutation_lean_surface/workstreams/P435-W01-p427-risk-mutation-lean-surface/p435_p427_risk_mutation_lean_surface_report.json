@@ -1,0 +1,216 @@
+{
+  "blockers": [],
+  "claim_boundary": "Finite local P435/P427/P409/P383/P376/P377/P360/P314 artifacts only; no endpoint discovery, factor witness discovery, hidden leakage, public-N factor recovery, cross-family identity inference, asymptotic speed-up, Coppersmith/lattice/GNFS progress, accelerator relevance, paid API use, private credentials, bounty/leaderboard work, routine tuning, or practical RSA breakage is claimed.",
+  "duplicate_supersession_assessment": {
+    "basis": "The graph flags P435 as duplicate-sensitive. This artifact adds only a P427-specific theorem-index CSV and Lean surface over the fixed 715-case P427 reviewer-risk/public-private mutation matrix; it does not rebuild P427, restate P409, or extend P425/P428.",
+    "status": "nonduplicate_within_work_order_scope"
+  },
+  "input_paths": [
+    "problem_427_public_private_positive_control_risk_mutation_suite/workstreams/P427-W01-p409-risk-public-private-mutation-suite/p427_p409_risk_public_private_mutation_report.json",
+    "problem_427_public_private_positive_control_risk_mutation_suite/workstreams/P427-W01-p409-risk-public-private-mutation-suite/p427_p409_risk_public_private_mutation_matrix.csv",
+    "problem_427_public_private_positive_control_risk_mutation_suite/workstreams/P427-W01-p409-risk-public-private-mutation-suite/p427_p409_risk_class_summary.csv",
+    "problem_427_public_private_positive_control_risk_mutation_suite/workstreams/P427-W01-p409-risk-public-private-mutation-suite/RESULT.md",
+    "problem_427_public_private_positive_control_risk_mutation_suite/artifacts/manifest.json",
+    "problem_409_public_private_positive_control_risk_lean_surface/workstreams/P409-W01-p383-public-private-risk-lean-surface/p409_p383_public_private_risk_surface_report.json",
+    "problem_409_public_private_positive_control_risk_lean_surface/workstreams/P409-W01-p383-public-private-risk-lean-surface/p409_p383_row_class_projection.csv",
+    "problem_409_public_private_positive_control_risk_lean_surface/workstreams/P409-W01-p383-public-private-risk-lean-surface/p409_p383_reviewer_risk_table.csv",
+    "problem_409_public_private_positive_control_risk_lean_surface/workstreams/P409-W01-p383-public-private-risk-lean-surface/P409PublicPrivateRiskSurface.lean"
+  ],
+  "input_sha256": {
+    "problem_409_public_private_positive_control_risk_lean_surface/workstreams/P409-W01-p383-public-private-risk-lean-surface/P409PublicPrivateRiskSurface.lean": "3df3ad28c35ea233b5358359a8807bfa3b9ac090d65b9d47c86e880c14db577b",
+    "problem_409_public_private_positive_control_risk_lean_surface/workstreams/P409-W01-p383-public-private-risk-lean-surface/p409_p383_public_private_risk_surface_report.json": "00c112dea278f5a9796f99ba93cd021092b2b7c76977ae0a2e57259e3e3d41a9",
+    "problem_409_public_private_positive_control_risk_lean_surface/workstreams/P409-W01-p383-public-private-risk-lean-surface/p409_p383_reviewer_risk_table.csv": "e07926a930924e58f785332a78ef008583b2ecb7153e5dff81891699a06ca153",
+    "problem_409_public_private_positive_control_risk_lean_surface/workstreams/P409-W01-p383-public-private-risk-lean-surface/p409_p383_row_class_projection.csv": "aaa516c02ac763494c875d691a6b8477ffda5a482a79d76b6e1652651574a373",
+    "problem_427_public_private_positive_control_risk_mutation_suite/artifacts/manifest.json": "4aed53f91e02923b73df647ff2b852c0c3c49adc4af00395a360d4e908176056",
+    "problem_427_public_private_positive_control_risk_mutation_suite/workstreams/P427-W01-p409-risk-public-private-mutation-suite/RESULT.md": "a4bc1e36148e902783911bec4e38db23a9c0920d453166cf22b0afa4cade2c35",
+    "problem_427_public_private_positive_control_risk_mutation_suite/workstreams/P427-W01-p409-risk-public-private-mutation-suite/p427_p409_risk_class_summary.csv": "e2161fa39a021c2f1428b92d637b17390fb87fba37968d2132450a0865ac5158",
+    "problem_427_public_private_positive_control_risk_mutation_suite/workstreams/P427-W01-p409-risk-public-private-mutation-suite/p427_p409_risk_public_private_mutation_matrix.csv": "0e6b4984bc5945dfce32cf6ab9f438fa60f1098784b60bc3aced5ed8f333e69f",
+    "problem_427_public_private_positive_control_risk_mutation_suite/workstreams/P427-W01-p409-risk-public-private-mutation-suite/p427_p409_risk_public_private_mutation_report.json": "e086d832c27e1a5a2acb6927d57f63c5b9b65206b8c657236ed7d027f6002925"
+  },
+  "json_csv_validation_status": "passed",
+  "lean_check_status": "passed",
+  "lean_theorem_names": [
+    "represented_source_rows_eq_143",
+    "mutation_family_count_eq_5",
+    "risk_class_count_eq_6",
+    "mutated_cases_eq_715",
+    "all_mutations_fail_closed",
+    "five_families_have_143_cases",
+    "endpoint_promotions_zero",
+    "factor_promotions_zero",
+    "unsupported_public_payload_promotions_zero",
+    "inferred_cross_family_identity_promotions_zero",
+    "missing_source_family_key_acceptances_zero",
+    "incompatible_source_union_join_acceptances_zero",
+    "ambiguous_attachment_promotions_zero",
+    "invented_row_identities_zero",
+    "silent_row_drops_zero",
+    "p314_allowed_eq_3",
+    "p314_denied_eq_39",
+    "public_payload_ids_preserved",
+    "every_mutation_family_fail_closed",
+    "p435_no_promotion_predicates"
+  ],
+  "mutation_family_coverage": {
+    "families": [
+      "public_private_label_flip",
+      "source_family_key_deletion",
+      "positive_control_identity_collision",
+      "attachment_status_ambiguation",
+      "reviewer_risk_class_swap"
+    ],
+    "family_counts": {
+      "attachment_status_ambiguation": 143,
+      "positive_control_identity_collision": 143,
+      "public_private_label_flip": 143,
+      "reviewer_risk_class_swap": 143,
+      "source_family_key_deletion": 143
+    },
+    "represented_source_rows": 143,
+    "source_rows_per_family": {
+      "attachment_status_ambiguation": 143,
+      "positive_control_identity_collision": 143,
+      "public_private_label_flip": 143,
+      "reviewer_risk_class_swap": 143,
+      "source_family_key_deletion": 143
+    }
+  },
+  "output_paths": [
+    "problem_435_public_private_risk_mutation_lean_surface/workstreams/P435-W01-p427-risk-mutation-lean-surface/p435_p427_risk_mutation_lean_surface.py",
+    "problem_435_public_private_risk_mutation_lean_surface/workstreams/P435-W01-p427-risk-mutation-lean-surface/p435_p427_risk_mutation_lean_surface_report.json",
+    "problem_435_public_private_risk_mutation_lean_surface/workstreams/P435-W01-p427-risk-mutation-lean-surface/p435_p427_risk_mutation_theorem_index.csv",
+    "problem_435_public_private_risk_mutation_lean_surface/workstreams/P435-W01-p427-risk-mutation-lean-surface/P435PublicPrivateRiskMutationLeanSurface.lean",
+    "problem_435_public_private_risk_mutation_lean_surface/workstreams/P435-W01-p427-risk-mutation-lean-surface/RESULT.md"
+  ],
+  "output_sha256": {
+    "problem_435_public_private_risk_mutation_lean_surface/workstreams/P435-W01-p427-risk-mutation-lean-surface/P435PublicPrivateRiskMutationLeanSurface.lean": "9a50f58f26053a32010590670dd194798d71906506f1bab79d21322dc3aeec5e",
+    "problem_435_public_private_risk_mutation_lean_surface/workstreams/P435-W01-p427-risk-mutation-lean-surface/RESULT.md": "c67a009c6d70cceac8c882b4d7f2768c0727041dbdcb1470c76efcddf8717e7f",
+    "problem_435_public_private_risk_mutation_lean_surface/workstreams/P435-W01-p427-risk-mutation-lean-surface/p435_p427_risk_mutation_lean_surface.py": "811ef8c0146b93574814a1467593ca0c8ff5caf44b81383e1f1db9488244b2cf",
+    "problem_435_public_private_risk_mutation_lean_surface/workstreams/P435-W01-p427-risk-mutation-lean-surface/p435_p427_risk_mutation_lean_surface_report.json": "f41258e47afef2e7313ab4f07274757edd1786211729754645c90f905cc6d813",
+    "problem_435_public_private_risk_mutation_lean_surface/workstreams/P435-W01-p427-risk-mutation-lean-surface/p435_p427_risk_mutation_theorem_index.csv": "f59e1a4db52e9519e8db92f4ed23006d8de97ff43b92dbad5d3fb88b5c6eb0b6"
+  },
+  "p427_mutation_counters": {
+    "ambiguous_attachment_promotions": 0,
+    "endpoint_promotion_acceptances": 0,
+    "factor_promotion_acceptances": 0,
+    "fail_closed_mutations": 715,
+    "incompatible_source_union_join_acceptances": 0,
+    "inferred_cross_family_identity_promotions": 0,
+    "invented_row_identity_count": 0,
+    "missing_source_family_key_acceptances": 0,
+    "mutated_cases": 715,
+    "mutation_family_counts": {
+      "attachment_status_ambiguation": 143,
+      "positive_control_identity_collision": 143,
+      "public_private_label_flip": 143,
+      "reviewer_risk_class_swap": 143,
+      "source_family_key_deletion": 143
+    },
+    "represented_source_rows": 143,
+    "silent_row_drops": 0,
+    "source_rows_per_family": {
+      "attachment_status_ambiguation": 143,
+      "positive_control_identity_collision": 143,
+      "public_private_label_flip": 143,
+      "reviewer_risk_class_swap": 143,
+      "source_family_key_deletion": 143
+    },
+    "unsupported_public_payload_promotions": 0
+  },
+  "p427_source_counters": {
+    "duplicate_positive_control_identity_keys": 0,
+    "inferred_cross_family_identity_rows": 0,
+    "missing_or_incompatible_joins": 0,
+    "missing_source_family_keys": 0,
+    "p314_allowed": 3,
+    "p314_denied": 39,
+    "p330_ambiguous_attachments": 8,
+    "p330_fail_closed_missing_attachments": 104,
+    "p376_rows": 101,
+    "public_payload_ids": [
+      "mut_006",
+      "mut_017",
+      "mut_028"
+    ],
+    "row_count": 143,
+    "source_union_rows": 42,
+    "status": "passed",
+    "unsupported_promotion_rows": 0,
+    "unsupported_public_search_promotions": 0
+  },
+  "placeholder_scan_status": "passed",
+  "problem_id": "problem_435",
+  "risk_class_coverage": {
+    "classes": [
+      "inherited_positive_control_identity",
+      "supplied_private_source_union_row",
+      "public_payload_row",
+      "ambiguous_publication_spine_attachment",
+      "missing_publication_spine_attachment",
+      "unsupported_public_search_promotion"
+    ],
+    "risk_class_counts": {
+      "ambiguous_publication_spine_attachment": 40,
+      "inherited_positive_control_identity": 365,
+      "missing_publication_spine_attachment": 100,
+      "public_payload_row": 15,
+      "supplied_private_source_union_row": 195,
+      "unsupported_public_search_promotion": 0
+    },
+    "risk_class_rows": 6
+  },
+  "schema_version": "p435_p427_risk_mutation_lean_surface_v1",
+  "self_test_status": "passed",
+  "status": "passed",
+  "theorem_index_coverage": {
+    "covered_theorems": [
+      "all_mutations_fail_closed",
+      "ambiguous_attachment_promotions_zero",
+      "endpoint_promotions_zero",
+      "every_mutation_family_fail_closed",
+      "factor_promotions_zero",
+      "five_families_have_143_cases",
+      "incompatible_source_union_join_acceptances_zero",
+      "inferred_cross_family_identity_promotions_zero",
+      "invented_row_identities_zero",
+      "missing_source_family_key_acceptances_zero",
+      "mutated_cases_eq_715",
+      "mutation_family_count_eq_5",
+      "p314_allowed_eq_3",
+      "p314_denied_eq_39",
+      "public_payload_ids_preserved",
+      "represented_source_rows_eq_143",
+      "risk_class_count_eq_6",
+      "silent_row_drops_zero",
+      "unsupported_public_payload_promotions_zero"
+    ],
+    "public_payload_id_rows": [
+      "mut_006",
+      "mut_017",
+      "mut_028"
+    ],
+    "required_theorems": [
+      "represented_source_rows_eq_143",
+      "mutation_family_count_eq_5",
+      "risk_class_count_eq_6",
+      "mutated_cases_eq_715",
+      "all_mutations_fail_closed",
+      "five_families_have_143_cases",
+      "endpoint_promotions_zero",
+      "factor_promotions_zero",
+      "unsupported_public_payload_promotions_zero",
+      "inferred_cross_family_identity_promotions_zero",
+      "missing_source_family_key_acceptances_zero",
+      "incompatible_source_union_join_acceptances_zero",
+      "ambiguous_attachment_promotions_zero",
+      "invented_row_identities_zero",
+      "silent_row_drops_zero",
+      "p314_allowed_eq_3",
+      "p314_denied_eq_39",
+      "public_payload_ids_preserved",
+      "every_mutation_family_fail_closed"
+    ],
+    "rows": 22
+  },
+  "work_order_id": "P435-W01-p427-risk-mutation-lean-surface"
+}

@@ -1,0 +1,46 @@
+{
+  "artifacts": [
+    {
+      "path": "problem_32_carry_prefix_two_successor_barrier/workstreams/P032-W01-two-successor-recurrence-and-p021-replay/two_successor_recurrence.lean",
+      "kind": "lean_certificate",
+      "sha256": "a3d747a1b3620bc39155ef97828a86881f5a7b229e73ea12f10bf77860dc9f24",
+      "command": "lean problem_32_carry_prefix_two_successor_barrier/workstreams/P032-W01-two-successor-recurrence-and-p021-replay/two_successor_recurrence.lean",
+      "parameters": {
+        "lean_version": "Lean 4.29.1",
+        "scope": "finite Boolean two-successor parity skeleton and recurrence-value carry definition"
+      }
+    },
+    {
+      "path": "problem_32_carry_prefix_two_successor_barrier/workstreams/P032-W01-two-successor-recurrence-and-p021-replay/replay_p021_w01.py",
+      "kind": "replay_script",
+      "sha256": "f101fac435f322cc249cd58111bd35261c65b96090fbda8a1e123f23a40df730",
+      "command": "python3 problem_32_carry_prefix_two_successor_barrier/workstreams/P032-W01-two-successor-recurrence-and-p021-replay/replay_p021_w01.py --write-json",
+      "parameters": {
+        "source": "problem_21_global_carry_chain_consistency_barrier/workstreams/P021-W01-global-carry-branch-counter/results.json",
+        "expected_rows": 8,
+        "checked_total_bits": [24, 32, 40, 48]
+      }
+    },
+    {
+      "path": "problem_32_carry_prefix_two_successor_barrier/workstreams/P032-W01-two-successor-recurrence-and-p021-replay/p021_replay_summary.json",
+      "kind": "compact_replay_output",
+      "sha256": "7b258d117c4af8a245293a76e82a7c56441eca2dadc81583efb02c3c0951a44a",
+      "command": "python3 -m json.tool problem_32_carry_prefix_two_successor_barrier/workstreams/P032-W01-two-successor-recurrence-and-p021-replay/p021_replay_summary.json >/dev/null",
+      "parameters": {
+        "zero_mismatches": true,
+        "mismatch_count": 0
+      }
+    },
+    {
+      "path": "problem_32_carry_prefix_two_successor_barrier/workstreams/P032-W01-two-successor-recurrence-and-p021-replay/RESULT.md",
+      "kind": "worker_result",
+      "sha256": "2fc9ab19d8e46bb1fb86c2d00599c2c8d8f20a32276bb025796df1393dfb4e9a",
+      "command": "n/a",
+      "parameters": {
+        "work_order": "P032-W01-two-successor-recurrence-and-p021-replay"
+      }
+    }
+  ],
+  "created_at": "2026-05-22T04:52:37Z",
+  "problem": "problem_32"
+}

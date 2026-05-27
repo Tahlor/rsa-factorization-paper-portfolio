@@ -1,0 +1,120 @@
+problem:
+  id: problem_219
+  title: "Multiplier Certificate Transfer Payload Mutation Suite"
+  slug: multiplier_certificate_transfer_payload_mutation_suite
+  created_at: 2026-05-23T05:46:27Z
+  source_candidate: "candidate_multiplier_certificate_transfer_payload_mutation_suite_20260523T051939Z"
+  contribution_route: "barrier_result"
+  source_type: "self_originated"
+  summary: |-
+    Stress-test multiplier certificate transfer permission by mutating retained payload and source fields.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "empirical_demo"
+  success_metric: |-
+    Generate at least 30 deterministic payload/source mutations from P204 retained rows; report zero transfer_only or source_policy_only acceptances, zero exact-square rows without payload_complete, and zero endpoint promotions without exact_square_endpoint or endpoint_certificate_present.
+  baseline: |-
+    P105 multiplier certificate payload completeness, P116 multiplier/Fermat source-policy join, P148 multiplier payload-source permission barrier, P175 multiplier certificate transfer permission kernel, P188 multiplier offset payload-source matrix, and P204 multiplier certificate transfer source union.
+  selection_score: "8"
+  selection_rationale: |-
+    P204 closed the source union, but a small mutation suite would make the denial rule harder to regress and more publication-friendly as a verifier boundary.
+  first_artifact: |-
+    Emit a mutation-suite report with multiplier_certificate_payload, fermat_offset_payload, transfer_only, source_policy_only, payload_complete, exact_square_endpoint, endpoint_certificate_present, and unsupported_multiplier_endpoint labels.
+  claim_boundary: |-
+    Finite retained multiplier-certificate, Fermat-offset, transfer-permission, source-policy, payload-completeness, exact-square, endpoint-certificate, and direct-divisibility rows only; no multiplier search, public near-square detector, Coppersmith/lattice/GNFS handoff, GPU or remote compute, paid API, private credential, bounty, leaderboard, or practical RSA break.
+  stop_condition: |-
+    Stop if P204 already contains mutation controls, if retained rows cannot be mutated without inventing sources, or if progress requires new multiplier enumeration.
+  paper_potential: |-
+    Appendix potential: a multiplier certificate mutation suite. A non-specialist abstract can say multiplier and Fermat-offset records support factor claims only when exact-square or endpoint-certificate payloads are retained; transfer-only and source-policy-only records remain bookkeeping, not public factor evidence.
+  next_thread_to_tug: |-
+    Use P204 constructor rows as seeds, then remove or perturb payload/source fields to test whether P105/P116/P148/P175/P188 rules still deny transfer-only rows.
+  right_problem_rationale: |-
+    Fits exact-certificate and Fermat/multiplier endpoint barriers with CPU-local replay only.
+  deprecation_check: |-
+    Deprecate before promotion if P204 already includes transfer-only/source-policy-only mutation controls rather than just source-union constructors.
+  source_motivation: |-
+    P105 checked payload completeness, P116 joined multiplier and Fermat source policies, P148 checked payload-source permission, P175 formalized transfer permission, P188 produced a payload-source matrix, and P204 unified the source constructors. Mutations can verify that missing payloads remain denied.
+  data_and_compute_plan: |-
+    CPU-local JSON fixture mutation and replay; no multiplier enumeration, Fermat scan, GPUs, paid APIs, private credentials, bounties, leaderboards, remote accelerators, or GNFS tuning.
+  source_paths_or_urls:
+    - problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/multiplier_payload_completeness_report.json
+    - problem_116_multiplier_fermat_offset_source_policy_join_gate/workstreams/P116-W01-multiplier-fermat-source-policy-join-linter/multiplier_fermat_source_policy_join_report.json
+    - problem_148_multiplier_payload_source_permission_barrier/workstreams/P148-W01-multiplier-payload-source-permission-linter/multiplier_payload_source_permission_report.json
+    - problem_175_multiplier_certificate_transfer_permission_kernel/workstreams/P175-W01-multiplier-certificate-transfer-permission-kernel/p175_permission_replay_report.json
+    - problem_188_multiplier_offset_payload_source_matrix/workstreams/P188-W01-multiplier-offset-payload-source-matrix/multiplier_offset_payload_source_matrix_report.json
+    - problem_204_multiplier_certificate_transfer_source_union/workstreams/P204-W01-multiplier-certificate-source-union-lean-bridge/p204_endpoint_source_report.json
+    - problem_204_multiplier_certificate_transfer_source_union/workstreams/P204-W01-multiplier-certificate-source-union-lean-bridge/p204_endpoint_source_bridge.lean
+  publication_triage:
+    schema_version: publication_triage_v1
+    source: manager_closure_20260523T060010Z
+    abstract: |-
+      Problem 219 produced a deterministic CPU-local mutation suite for the P204
+      multiplier-certificate endpoint/source boundary. W01 generated 160
+      payload/source mutations from the 20 retained P204 rows across eight
+      required mutation families: removed retained payload evidence, removed
+      endpoint-certificate evidence, erased source paths or digests, forced
+      transfer-only bookkeeping, forced source-policy-only bookkeeping, forced
+      unsupported multiplier endpoints, set exact-square endpoints without
+      endpoint certificates, and set endpoint certificates without retained
+      payload or exact-square evidence. The replay recorded zero transfer-only
+      acceptances, zero source-policy-only acceptances, zero exact-square rows
+      without payload completeness, zero endpoint promotions, and zero endpoint
+      promotions without exact-square or endpoint-certificate evidence. This is
+      finite regression evidence for a fail-closed RSA-certificate boundary, not
+      a factoring method.
+    what_happened: |-
+      P219-W01 completed the planned mutation-suite artifact, emitted a
+      rerunnable Python checker, JSON report, CSV mutation table, RESULT note,
+      and manifest entry, and manager verification re-ran the self-test and JSON
+      parse checks. The route is closed because the declared finite success
+      metric is met and no narrower RSA-factorization solver follow-up remains.
+    why_it_matters: |-
+      The mutation suite makes the multiplier-certificate evidence boundary
+      harder to regress: transfer permission, source policy, offsets, and
+      payload labels remain bookkeeping unless retained endpoint payload or
+      exact-square evidence, explicit endpoint-certificate evidence, and source
+      evidence are all present.
+    stopped_because: |-
+      The success metric is complete: W01 generated more than the requested 30
+      deterministic mutations and all required denial and endpoint-promotion
+      counters are zero. Further work would be paper packaging or a restatement
+      of the checked finite classifier, not a distinct narrow solver task.
+    stop_category: goal_achieved
+    stop_label: "finite payload/source mutation suite complete"
+    recommendation: appendix_or_footnote
+    recommendation_label: "Use as appendix/footnote regression evidence"
+    meta_review_score_100: 64
+    novelty_usefulness_score_100: 66
+    progress_score_100: 100
+    confidence_score_100: 88
+    evidence_kind: empirical_evaluation
+    evidence_label: "CPU-local 160-mutation replay over retained P204 rows with zero required guard violations"
+    started_at: "2026-05-23T05:46:27Z"
+    stopped_at: "2026-05-23T06:00:10Z"
+    evidence_paths:
+      - problem_219_multiplier_certificate_transfer_payload_mutation_suite/workstreams/P219-W01-p204-payload-source-mutation-suite/p219_payload_source_mutation_suite.py
+      - problem_219_multiplier_certificate_transfer_payload_mutation_suite/workstreams/P219-W01-p204-payload-source-mutation-suite/p219_payload_source_mutation_report.json
+      - problem_219_multiplier_certificate_transfer_payload_mutation_suite/workstreams/P219-W01-p204-payload-source-mutation-suite/p219_payload_source_mutation_table.csv
+      - problem_219_multiplier_certificate_transfer_payload_mutation_suite/workstreams/P219-W01-p204-payload-source-mutation-suite/RESULT.md
+      - problem_219_multiplier_certificate_transfer_payload_mutation_suite/artifacts/manifest.json
+      - problem_204_multiplier_certificate_transfer_source_union/workstreams/P204-W01-multiplier-certificate-source-union-lean-bridge/p204_endpoint_source_report.json
+      - problem_204_multiplier_certificate_transfer_source_union/workstreams/P204-W01-multiplier-certificate-source-union-lean-bridge/RESULT.md
+      - problem_204_multiplier_certificate_transfer_source_union/workstreams/P204-W01-multiplier-certificate-source-union-lean-bridge/p204_endpoint_source_bridge.lean
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: "2026-05-23T06:00:10Z"
+  closed_by: "problem_219_manager"
+  close_reason: "success metric met; finite payload/source mutation suite recorded"
+  close_decision_basis: |-
+    P219-W01 met the finite mutation-suite metric by generating 160
+    deterministic mutations from 20 retained P204 rows across all eight required
+    mutation families. The checked report and re-run self-test record zero
+    transfer-only acceptances, zero source-policy-only acceptances, zero
+    exact-square rows without payload_complete, zero endpoint promotions, zero
+    endpoint promotions without exact_square_endpoint or
+    endpoint_certificate_present evidence, and zero expected/actual replay
+    mismatches. No P219-W02 is opened because the remaining work would be
+    appendix packaging of the checked classifier rather than a new
+    claim-bounded RSA-factorization solver task.

@@ -1,0 +1,714 @@
+{
+  "classifications": [
+    {
+      "artifact_summary": {
+        "rows": {
+          "nested_row_keys": {},
+          "row_count": 24,
+          "row_keys": [
+            "N",
+            "bit_size",
+            "candidate_budget",
+            "candidates_tested",
+            "capped_or_skipped_reason",
+            "certificate_count_capped",
+            "certificates",
+            "dependency_count",
+            "distribution",
+            "factor_base_bound",
+            "factor_base_size",
+            "nontrivial_gcd_count",
+            "relation_count",
+            "relation_yield_per_100k",
+            "runtime_seconds",
+            "sample_id",
+            "seed"
+          ]
+        },
+        "top_level_keys": [
+          "aggregates",
+          "baseline_comparison",
+          "generated_at_utc",
+          "parameters",
+          "rows",
+          "sample_public_values",
+          "workstream_id"
+        ]
+      },
+      "claim_checks": {
+        "aggregate_only_relation_yield": {
+          "evidence": [
+            "rows[] retain N, budget, factor-base, relation/dependency/gcd counts",
+            "top-level aggregates retained"
+          ],
+          "missing_fields": [],
+          "pass": true
+        },
+        "named_row_rank_threshold_replay": {
+          "evidence": [
+            "rows present but named replay fields incomplete"
+          ],
+          "missing_fields": [
+            "dependency_size",
+            "final_rank",
+            "first_dependency_index",
+            "first_dependency_relation_indices",
+            "first_dependency_source_index",
+            "parity_dimension",
+            "relations_scanned",
+            "sample_or_row_id",
+            "source_budget",
+            "source_budget_type",
+            "source_id",
+            "square_congruence_valid",
+            "threshold_note"
+          ],
+          "pass": false
+        },
+        "strict_recorded_row_rank_replay": {
+          "evidence": [
+            "rows[] count=24"
+          ],
+          "missing_fields": [
+            "dependency masks or full relation-index lists for recorded stream",
+            "ordered relation stream",
+            "per-relation exponent vector or GF(2) parity vector",
+            "per-relation residual/y endpoint",
+            "per-relation source index/label",
+            "per-relation x endpoint",
+            "sign convention tied to retained parity vectors"
+          ],
+          "pass": false
+        },
+        "strict_square_congruence_gcd_certificate": {
+          "evidence": [
+            "aggregate x/y certificate summaries retained",
+            "gcd endpoint summaries retained",
+            "factor/cofactor fields retained",
+            "factor_base_bound retained, but not ordered factor-base/parity data"
+          ],
+          "missing_fields": [
+            "dependency mask or relation indices producing aggregate",
+            "factor-base metadata sufficient for selected aggregate",
+            "retained exponent/parity vectors with sign convention",
+            "retained relation rows with x/residual endpoints"
+          ],
+          "pass": false
+        },
+        "supplied_dependency_mask_minimality": {
+          "evidence": [
+            "P073 JSON rows present"
+          ],
+          "missing_fields": [
+            "dependency mask or relation-index list",
+            "expected",
+            "gate validity/minimality object",
+            "mismatches",
+            "observed",
+            "parity vectors",
+            "row_id",
+            "source"
+          ],
+          "pass": false
+        },
+        "supplied_finite_list_dependency_endpoint": {
+          "evidence": [],
+          "missing_fields": [
+            "Lean/text supplied finite-list endpoint"
+          ],
+          "pass": false
+        }
+      },
+      "expected_boundary": "Aggregate-only for strict replay: retained rows record counts and capped certificate summaries, not the all-recorded relation stream.",
+      "expected_label": "aggregate_only_relation_yield",
+      "expected_vs_observed_mismatch": false,
+      "id": "P018_W01_results",
+      "observed_label": "aggregate_only_relation_yield",
+      "path": "problem_18_public_relation_yield_null_model/workstreams/P018-W01-public-relation-yield-null-model/public_relation_yield_null_model_results.json",
+      "primary_missing_fields": [],
+      "sha256": "cf8672fd66f031e5498e9c4fde20f4af37a416f004e6dd6fd479c426fe687630",
+      "strict_replay_missing_fields": {
+        "strict_recorded_row_rank_replay": [
+          "dependency masks or full relation-index lists for recorded stream",
+          "ordered relation stream",
+          "per-relation exponent vector or GF(2) parity vector",
+          "per-relation residual/y endpoint",
+          "per-relation source index/label",
+          "per-relation x endpoint",
+          "sign convention tied to retained parity vectors"
+        ],
+        "strict_square_congruence_gcd_certificate": [
+          "dependency mask or relation indices producing aggregate",
+          "factor-base metadata sufficient for selected aggregate",
+          "retained exponent/parity vectors with sign convention",
+          "retained relation rows with x/residual endpoints"
+        ]
+      }
+    },
+    {
+      "artifact_summary": {
+        "rows": {
+          "nested_row_keys": {
+            "certificate": [
+              "cofactor",
+              "factor",
+              "factor_times_cofactor_valid",
+              "gcd_side",
+              "minus_gcd",
+              "plus_gcd",
+              "square_congruence_valid",
+              "x_mod_N",
+              "x_square_mod_N",
+              "y_mod_N",
+              "y_square_mod_N"
+            ]
+          },
+          "row_count": 3,
+          "row_keys": [
+            "N",
+            "bit_size",
+            "certificate",
+            "cofactor",
+            "dependency_count_replayed",
+            "dependency_size",
+            "distribution",
+            "factor",
+            "factor_base_bound",
+            "factor_times_cofactor_valid",
+            "final_rank",
+            "first_dependency_index",
+            "first_dependency_relation_indices",
+            "first_dependency_source_index",
+            "gcd_side",
+            "parity_dimension",
+            "recorded_dependencies",
+            "recorded_relations",
+            "relations_scanned",
+            "sample_or_row_id",
+            "seed",
+            "source_budget",
+            "source_budget_type",
+            "source_id",
+            "square_congruence_valid",
+            "threshold_crossing_without_nontrivial_certificate",
+            "threshold_note"
+          ]
+        },
+        "top_level_keys": [
+          "generated_at_utc",
+          "parameters",
+          "rows",
+          "schema_version",
+          "source_paths",
+          "summary",
+          "work_order_id"
+        ]
+      },
+      "claim_checks": {
+        "aggregate_only_relation_yield": {
+          "evidence": [
+            "rows present but aggregate fields incomplete"
+          ],
+          "missing_fields": [
+            "aggregates",
+            "candidate_budget",
+            "candidates_tested",
+            "dependency_count",
+            "factor_base_size",
+            "nontrivial_gcd_count",
+            "relation_count",
+            "relation_yield_per_100k"
+          ],
+          "pass": false
+        },
+        "named_row_rank_threshold_replay": {
+          "evidence": [
+            "rows[] retain source_id/sample_or_row_id and rank-threshold endpoints",
+            "dependency fields are present even when null for no-threshold rows"
+          ],
+          "missing_fields": [],
+          "pass": true
+        },
+        "strict_recorded_row_rank_replay": {
+          "evidence": [
+            "rows[] count=3",
+            "named dependency relation indices retained"
+          ],
+          "missing_fields": [
+            "ordered relation stream",
+            "per-relation exponent vector or GF(2) parity vector",
+            "per-relation residual/y endpoint",
+            "per-relation source index/label",
+            "per-relation x endpoint",
+            "sign convention tied to retained parity vectors"
+          ],
+          "pass": false
+        },
+        "strict_square_congruence_gcd_certificate": {
+          "evidence": [
+            "first_dependency_relation_indices retained",
+            "aggregate x/y certificate summaries retained",
+            "gcd endpoint summaries retained",
+            "factor/cofactor fields retained",
+            "factor_base_bound retained, but not ordered factor-base/parity data"
+          ],
+          "missing_fields": [
+            "factor-base metadata sufficient for selected aggregate",
+            "retained exponent/parity vectors with sign convention",
+            "retained relation rows with x/residual endpoints"
+          ],
+          "pass": false
+        },
+        "supplied_dependency_mask_minimality": {
+          "evidence": [
+            "P073 JSON rows present"
+          ],
+          "missing_fields": [
+            "dependency mask or relation-index list",
+            "expected",
+            "gate validity/minimality object",
+            "mismatches",
+            "observed",
+            "parity vectors",
+            "row_id",
+            "source"
+          ],
+          "pass": false
+        },
+        "supplied_finite_list_dependency_endpoint": {
+          "evidence": [],
+          "missing_fields": [
+            "Lean/text supplied finite-list endpoint"
+          ],
+          "pass": false
+        }
+      },
+      "expected_boundary": "Bounded named-row rank-threshold replay report, not an all-recorded P018 row-stream replay.",
+      "expected_label": "named_row_rank_threshold_replay",
+      "expected_vs_observed_mismatch": false,
+      "id": "P036_W01_report",
+      "observed_label": "named_row_rank_threshold_replay",
+      "path": "problem_36_relation_matrix_rank_threshold_gate/workstreams/P036-W01-relation-rank-threshold-replay/relation_rank_threshold_report.json",
+      "primary_missing_fields": [],
+      "sha256": "6f460cf89ed218bc9293328bcce60af67c35d2c31bf52fb93dfa83d2d18af670",
+      "strict_replay_missing_fields": {
+        "strict_recorded_row_rank_replay": [
+          "ordered relation stream",
+          "per-relation exponent vector or GF(2) parity vector",
+          "per-relation residual/y endpoint",
+          "per-relation source index/label",
+          "per-relation x endpoint",
+          "sign convention tied to retained parity vectors"
+        ],
+        "strict_square_congruence_gcd_certificate": [
+          "factor-base metadata sufficient for selected aggregate",
+          "retained exponent/parity vectors with sign convention",
+          "retained relation rows with x/residual endpoints"
+        ]
+      }
+    },
+    {
+      "artifact_summary": {
+        "line_count": 211,
+        "text_bytes": 8003
+      },
+      "claim_checks": {
+        "aggregate_only_relation_yield": {
+          "evidence": [],
+          "missing_fields": [
+            "rows[] aggregate table"
+          ],
+          "pass": false
+        },
+        "named_row_rank_threshold_replay": {
+          "evidence": [],
+          "missing_fields": [
+            "rows[] named replay report"
+          ],
+          "pass": false
+        },
+        "strict_recorded_row_rank_replay": {
+          "evidence": [],
+          "missing_fields": [
+            "dependency masks or full relation-index lists for recorded stream",
+            "ordered relation stream",
+            "per-relation exponent vector or GF(2) parity vector",
+            "per-relation residual/y endpoint",
+            "per-relation source index/label",
+            "per-relation x endpoint",
+            "sign convention tied to retained parity vectors"
+          ],
+          "pass": false
+        },
+        "strict_square_congruence_gcd_certificate": {
+          "evidence": [
+            "supplied finite relation rows with x/y endpoints retained",
+            "aggregate product endpoints retained",
+            "gcd endpoint theorems retained"
+          ],
+          "missing_fields": [
+            "dependency mask or relation indices producing aggregate",
+            "factor-base metadata sufficient for selected aggregate",
+            "factor/cofactor certificate fields",
+            "retained exponent/parity vectors with sign convention"
+          ],
+          "pass": false
+        },
+        "supplied_dependency_mask_minimality": {
+          "evidence": [],
+          "missing_fields": [
+            "P036/P014 named row",
+            "P036/P018 named row",
+            "fixture table",
+            "supplied finite-mask boundary",
+            "toy supplied mask row"
+          ],
+          "pass": false
+        },
+        "supplied_finite_list_dependency_endpoint": {
+          "evidence": [
+            "finite supplied relation list",
+            "per-row x endpoint",
+            "per-row y/residual endpoint",
+            "per-row relation predicate",
+            "aggregate x product",
+            "aggregate y product",
+            "dependency-square witness",
+            "square-congruence endpoint",
+            "gcd minus endpoint",
+            "gcd plus endpoint",
+            "N endpoint"
+          ],
+          "missing_fields": [],
+          "pass": true
+        }
+      },
+      "expected_boundary": "Supplied finite-list endpoint over explicit rows and supplied aggregate square-root/gcd obligations.",
+      "expected_label": "supplied_finite_list_dependency_endpoint",
+      "expected_vs_observed_mismatch": false,
+      "id": "P061_W01_lean",
+      "observed_label": "supplied_finite_list_dependency_endpoint",
+      "path": "problem_61_finite_list_dependency_certificate_kernel/workstreams/P061-W01-finite-list-dependency-kernel/finite_list_dependency_kernel.lean",
+      "primary_missing_fields": [],
+      "sha256": "fb0c170143ef60106c73371b9f21d3643676d2e7a9c17422402b36503fdb8f9f",
+      "strict_replay_missing_fields": {
+        "strict_recorded_row_rank_replay": [
+          "dependency masks or full relation-index lists for recorded stream",
+          "ordered relation stream",
+          "per-relation exponent vector or GF(2) parity vector",
+          "per-relation residual/y endpoint",
+          "per-relation source index/label",
+          "per-relation x endpoint",
+          "sign convention tied to retained parity vectors"
+        ],
+        "strict_square_congruence_gcd_certificate": [
+          "dependency mask or relation indices producing aggregate",
+          "factor-base metadata sufficient for selected aggregate",
+          "factor/cofactor certificate fields",
+          "retained exponent/parity vectors with sign convention"
+        ]
+      }
+    },
+    {
+      "artifact_summary": {
+        "rows": {
+          "nested_row_keys": {
+            "comparisons": [
+              "N_match",
+              "cofactor_match",
+              "dependency_size_match",
+              "factor_match",
+              "factor_times_cofactor_match",
+              "gcd_side_match",
+              "minimal_match",
+              "minimality_observed",
+              "relation_index_match",
+              "relation_indices_match",
+              "source_index_match",
+              "square_congruence_match",
+              "submask_witness_match",
+              "valid_match"
+            ],
+            "expected": [
+              "N",
+              "cofactor",
+              "dependency_size",
+              "factor",
+              "factor_times_cofactor_valid",
+              "first_dependency_index",
+              "first_dependency_relation_indices",
+              "first_dependency_source_index",
+              "gcd_side",
+              "minimal",
+              "rejection_reason",
+              "square_congruence_valid",
+              "valid"
+            ],
+            "observed": [
+              "N",
+              "certificate",
+              "cofactor",
+              "dependency_size",
+              "factor",
+              "factor_base_bound",
+              "factor_times_cofactor_valid",
+              "first_dependency_index",
+              "first_dependency_relation_indices",
+              "first_dependency_source_index",
+              "gate",
+              "gcd_side",
+              "parity_vectors",
+              "seed",
+              "square_congruence_valid"
+            ]
+          },
+          "row_count": 3,
+          "row_keys": [
+            "comparisons",
+            "expected",
+            "mismatches",
+            "observed",
+            "parity_vectors",
+            "row_id",
+            "source",
+            "supplied_mask_relation_indices"
+          ]
+        },
+        "top_level_keys": [
+          "generated_at_utc",
+          "predicate",
+          "rows",
+          "schema_version",
+          "source_paths",
+          "summary",
+          "work_order_id"
+        ]
+      },
+      "claim_checks": {
+        "aggregate_only_relation_yield": {
+          "evidence": [
+            "rows present but aggregate fields incomplete"
+          ],
+          "missing_fields": [
+            "N",
+            "aggregates",
+            "bit_size",
+            "candidate_budget",
+            "candidates_tested",
+            "dependency_count",
+            "factor_base_bound",
+            "factor_base_size",
+            "nontrivial_gcd_count",
+            "relation_count",
+            "relation_yield_per_100k"
+          ],
+          "pass": false
+        },
+        "named_row_rank_threshold_replay": {
+          "evidence": [
+            "rows present but named replay fields incomplete"
+          ],
+          "missing_fields": [
+            "N",
+            "dependency_size",
+            "factor_base_bound",
+            "final_rank",
+            "first_dependency_index",
+            "first_dependency_relation_indices",
+            "first_dependency_source_index",
+            "parity_dimension",
+            "relations_scanned",
+            "sample_or_row_id",
+            "source_budget",
+            "source_budget_type",
+            "source_id",
+            "square_congruence_valid",
+            "threshold_note"
+          ],
+          "pass": false
+        },
+        "strict_recorded_row_rank_replay": {
+          "evidence": [
+            "rows[] count=3",
+            "named dependency relation indices retained"
+          ],
+          "missing_fields": [
+            "ordered relation stream",
+            "per-relation exponent vector or GF(2) parity vector",
+            "per-relation residual/y endpoint",
+            "per-relation source index/label",
+            "per-relation x endpoint",
+            "sign convention tied to retained parity vectors"
+          ],
+          "pass": false
+        },
+        "strict_square_congruence_gcd_certificate": {
+          "evidence": [
+            "first_dependency_relation_indices retained",
+            "aggregate x/y certificate summaries retained",
+            "gcd endpoint summaries retained"
+          ],
+          "missing_fields": [
+            "factor-base metadata sufficient for selected aggregate",
+            "factor/cofactor certificate fields",
+            "retained exponent/parity vectors with sign convention",
+            "retained relation rows with x/residual endpoints"
+          ],
+          "pass": false
+        },
+        "supplied_dependency_mask_minimality": {
+          "evidence": [
+            "rows[] retain row_id/source and expected-vs-observed fixtures",
+            "observed.gate retains validity/minimality predicates",
+            "selected parity vectors and mask/relation indices retained"
+          ],
+          "missing_fields": [],
+          "pass": true
+        },
+        "supplied_finite_list_dependency_endpoint": {
+          "evidence": [],
+          "missing_fields": [
+            "Lean/text supplied finite-list endpoint"
+          ],
+          "pass": false
+        }
+      },
+      "expected_boundary": "Supplied-mask/minimality fixture over named rows and supplied parity vectors.",
+      "expected_label": "supplied_dependency_mask_minimality",
+      "expected_vs_observed_mismatch": false,
+      "id": "P073_W01_report",
+      "observed_label": "supplied_dependency_mask_minimality",
+      "path": "problem_73_dependency_mask_minimality_gate/workstreams/P073-W01-supplied-mask-minimality-gate/supplied_mask_minimality_report.json",
+      "primary_missing_fields": [],
+      "sha256": "5e5cbbeb0d1a74e27b84a17250d6c56104be797a04f1edc603ff8af4d285cd61",
+      "strict_replay_missing_fields": {
+        "strict_recorded_row_rank_replay": [
+          "ordered relation stream",
+          "per-relation exponent vector or GF(2) parity vector",
+          "per-relation residual/y endpoint",
+          "per-relation source index/label",
+          "per-relation x endpoint",
+          "sign convention tied to retained parity vectors"
+        ],
+        "strict_square_congruence_gcd_certificate": [
+          "factor-base metadata sufficient for selected aggregate",
+          "factor/cofactor certificate fields",
+          "retained exponent/parity vectors with sign convention",
+          "retained relation rows with x/residual endpoints"
+        ]
+      }
+    },
+    {
+      "artifact_summary": {
+        "line_count": 58,
+        "text_bytes": 3366
+      },
+      "claim_checks": {
+        "aggregate_only_relation_yield": {
+          "evidence": [],
+          "missing_fields": [
+            "rows[] aggregate table"
+          ],
+          "pass": false
+        },
+        "named_row_rank_threshold_replay": {
+          "evidence": [],
+          "missing_fields": [
+            "rows[] named replay report"
+          ],
+          "pass": false
+        },
+        "strict_recorded_row_rank_replay": {
+          "evidence": [],
+          "missing_fields": [
+            "dependency masks or full relation-index lists for recorded stream",
+            "ordered relation stream",
+            "per-relation exponent vector or GF(2) parity vector",
+            "per-relation residual/y endpoint",
+            "per-relation source index/label",
+            "per-relation x endpoint",
+            "sign convention tied to retained parity vectors"
+          ],
+          "pass": false
+        },
+        "strict_square_congruence_gcd_certificate": {
+          "evidence": [],
+          "missing_fields": [
+            "aggregate x/y square-root endpoints",
+            "dependency mask or relation indices producing aggregate",
+            "factor-base metadata sufficient for selected aggregate",
+            "factor/cofactor certificate fields",
+            "gcd plus/minus endpoints",
+            "retained exponent/parity vectors with sign convention",
+            "retained relation rows with x/residual endpoints"
+          ],
+          "pass": false
+        },
+        "supplied_dependency_mask_minimality": {
+          "evidence": [
+            "fixture table",
+            "P036/P014 named row",
+            "P036/P018 named row",
+            "toy supplied mask row",
+            "supplied finite-mask boundary"
+          ],
+          "missing_fields": [],
+          "pass": true
+        },
+        "supplied_finite_list_dependency_endpoint": {
+          "evidence": [],
+          "missing_fields": [
+            "N endpoint",
+            "aggregate x product",
+            "aggregate y product",
+            "dependency-square witness",
+            "finite supplied relation list",
+            "gcd minus endpoint",
+            "gcd plus endpoint",
+            "per-row relation predicate",
+            "per-row x endpoint",
+            "per-row y/residual endpoint",
+            "square-congruence endpoint"
+          ],
+          "pass": false
+        }
+      },
+      "expected_boundary": "Paper-facing supplied-mask/minimality bridge note over named fixtures, not a relation-generation or strict certificate replay.",
+      "expected_label": "supplied_dependency_mask_minimality",
+      "expected_vs_observed_mismatch": false,
+      "id": "P073_W02_bridge_note",
+      "observed_label": "supplied_dependency_mask_minimality",
+      "path": "problem_73_dependency_mask_minimality_gate/workstreams/P073-W02-appendix-boundary-bridge/appendix_boundary_bridge.md",
+      "primary_missing_fields": [],
+      "sha256": "57cbe23933fa72d922fdc65eae64b708722a2353404828858a2f9437d0d6723d",
+      "strict_replay_missing_fields": {
+        "strict_recorded_row_rank_replay": [
+          "dependency masks or full relation-index lists for recorded stream",
+          "ordered relation stream",
+          "per-relation exponent vector or GF(2) parity vector",
+          "per-relation residual/y endpoint",
+          "per-relation source index/label",
+          "per-relation x endpoint",
+          "sign convention tied to retained parity vectors"
+        ],
+        "strict_square_congruence_gcd_certificate": [
+          "aggregate x/y square-root endpoints",
+          "dependency mask or relation indices producing aggregate",
+          "factor-base metadata sufficient for selected aggregate",
+          "factor/cofactor certificate fields",
+          "gcd plus/minus endpoints",
+          "retained exponent/parity vectors with sign convention",
+          "retained relation rows with x/residual endpoints"
+        ]
+      }
+    }
+  ],
+  "expected_vs_observed_mismatch_count": 0,
+  "linter_boundary": "Classifies retained source fields in named artifacts only; no relation generation, source-code recomputation, smoothness-yield claim, dependency-discovery claim, GNFS/lattice claim, or practical RSA-break claim is made.",
+  "problem_id": "problem_94",
+  "required_field_table_path": "problem_94_relation_source_field_completeness_gate/workstreams/P094-W01-source-field-completeness-linter/required_field_table.json",
+  "schema_version": 1,
+  "source_artifact_count": 5,
+  "status": "pass",
+  "work_order_id": "P094-W01-source-field-completeness-linter"
+}

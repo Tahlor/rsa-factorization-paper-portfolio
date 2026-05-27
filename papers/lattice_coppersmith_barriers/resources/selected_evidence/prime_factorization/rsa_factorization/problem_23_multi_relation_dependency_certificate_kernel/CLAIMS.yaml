@@ -1,0 +1,32 @@
+claims:
+  - id: P023-W01-lean-two-relation-product-congruence
+    status: verified
+    evidence_type: lean
+    evidence:
+      path: problem_23_multi_relation_dependency_certificate_kernel/workstreams/P023-W01-lean-two-relation-dependency-kernel/two_relation_dependency_kernel.lean
+      command: lean problem_23_multi_relation_dependency_certificate_kernel/workstreams/P023-W01-lean-two-relation-dependency-kernel/two_relation_dependency_kernel.lean
+    statement: >-
+      For two supplied relation rows satisfying x_i^2 = y_i mod N and a supplied
+      square root aggregateY of y1*y2 mod N, the kernel derives the aggregate
+      square congruence for aggregateX = x1*x2 and can feed that congruence to
+      P011-style plus/minus gcd endpoints. If the selected gcd is strictly
+      between 1 and N, Lean certifies a NontrivialFactor; explicit trivial-one
+      and trivial-N plus/minus branch certificates are also represented.
+    boundaries:
+      - Verification only; relation generation is out of scope.
+      - The theorem is for exactly two relation rows, not an arbitrary finite list.
+      - No practical RSA breakage, asymptotic speed-up, GNFS/lattice result, or relation-yield claim is asserted.
+  - id: P023-W01-fixture-validator-three-cases
+    status: verified
+    evidence_type: cpu_validator
+    evidence:
+      path: problem_23_multi_relation_dependency_certificate_kernel/workstreams/P023-W01-lean-two-relation-dependency-kernel/validate_two_relation_fixtures.py
+      fixtures: problem_23_multi_relation_dependency_certificate_kernel/workstreams/P023-W01-lean-two-relation-dependency-kernel/two_relation_fixtures.json
+      command: python3 problem_23_multi_relation_dependency_certificate_kernel/workstreams/P023-W01-lean-two-relation-dependency-kernel/validate_two_relation_fixtures.py --self-test
+    statement: >-
+      The deterministic CPU validator accepts one nontrivial-gcd toy dependency,
+      accepts one trivial-gcd toy dependency, and rejects one invalid dependency
+      with reason dependency_square_mismatch.
+    boundaries:
+      - The validator is a precheck for compact toy fixtures, not a proof of the Lean theorem.
+      - The fixture schema records proof-carrying fields separately from descriptive expected-output fields.

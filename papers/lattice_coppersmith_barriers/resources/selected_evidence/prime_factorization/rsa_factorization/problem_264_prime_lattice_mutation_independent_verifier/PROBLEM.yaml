@@ -1,0 +1,90 @@
+problem:
+  id: problem_264
+  title: "Prime-Lattice Mutation Independent Verifier"
+  slug: prime_lattice_mutation_independent_verifier
+  created_at: 2026-05-23T19:45:35Z
+  source_candidate: "candidate_prime_lattice_mutation_independent_verifier_20260523T085626Z"
+  contribution_route: "barrier_result"
+  source_type: "self_originated"
+  summary: |-
+    Independently verify the prime-lattice endpoint mutation Lean guard.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "empirical_demo"
+  success_metric: |-
+    Verify all 156 P228/P250 mutation rows with zero missing joins, zero forbidden-label endpoint-permission promotions, zero forbidden-label factor-certificate promotions, zero unmapped P236 constructors, and exact per-label counts for aggregate_only, replay_field_missing, relation_scarcity_blocker, rank_threshold_only, endpoint_payload_deleted, and unsupported_lattice_endpoint.
+  baseline: |-
+    P124/P142/P170/P193 prime-lattice evidence, P228 endpoint mutation permission suite, P236 endpoint schema, and P250 Lean mutation guard.
+  selection_score: "8"
+  selection_rationale: |-
+    P250 proved denial theorems for P228 labels, but an independent verifier would strengthen the finite barrier by rechecking the row classifications from the saved artifacts.
+  first_artifact: |-
+    Emit an independent verification report that re-parses P228 and P250 rows, recomputes forbidden-label endpoint permission, and checks P236 accepted constructor exceptions.
+  claim_boundary: |-
+    Finite retained prime-lattice replay, aggregate, relation-scarcity, rank-threshold, endpoint-payload, nontrivial-gcd, mutation, schema, and verifier rows only; no lattice reduction, vector search, relation generation, GNFS tuning, GPU or remote compute, paid API, private credential, bounty, leaderboard, or practical RSA break.
+  stop_condition: |-
+    Stop if P228/P250 lack stable mutation identifiers, if an independent verifier already exists, or if progress requires new lattice reductions or relation generation.
+  paper_potential: |-
+    Appendix potential: independent verifier for prime-lattice mutation guards. A non-specialist abstract can say aggregate counts, rank thresholds, and relation scarcity do not factor an RSA semiprime unless retained endpoint evidence remains, and a second checker confirms that boundary.
+  next_thread_to_tug: |-
+    Use P228's 156 mutation rows and P250's Lean guard report to verify forbidden labels and retained endpoint exceptions without importing either worker's checker.
+  right_problem_rationale: |-
+    Fits lattice/CVP verifier-boundary work without doing lattice-heavy computation.
+  deprecation_check: |-
+    Deprecate before promotion if P250 already includes an import-independent verifier for every P228 mutation label and P236 constructor mapping.
+  source_motivation: |-
+    P228 created endpoint mutation controls for prime-lattice claims, P236 supplies the cross-family schema, and P250 formalized forbidden labels in Lean. An import-independent verifier is the next CPU-local evidence upgrade.
+  data_and_compute_plan: |-
+    CPU-local independent verifier over existing P228/P236/P250 JSON/CSV/Lean artifacts; no lattice reduction, relation search, GPUs, paid APIs, private credentials, bounties, leaderboards, remote accelerators, or GNFS tuning.
+  source_paths_or_urls:
+    - problem_228_prime_lattice_endpoint_mutation_permission_suite/workstreams/P228-W01-endpoint-mutation-permission-suite/endpoint_mutation_permission_suite_report.json
+    - problem_228_prime_lattice_endpoint_mutation_permission_suite/workstreams/P228-W01-endpoint-mutation-permission-suite/endpoint_mutation_permission_suite_summary.md
+    - problem_236_cross_family_endpoint_schema_lean_core/workstreams/P236-W01-cross-family-endpoint-schema-lean-core/p236_endpoint_schema_report.json
+    - problem_236_cross_family_endpoint_schema_lean_core/workstreams/P236-W01-cross-family-endpoint-schema-lean-core/p236_constructor_table.csv
+    - problem_250_prime_lattice_mutation_lean_guard/workstreams/P250-W01-prime-lattice-mutation-lean-guard/p250_prime_lattice_mutation_guard.lean
+    - problem_250_prime_lattice_mutation_lean_guard/workstreams/P250-W01-prime-lattice-mutation-lean-guard/prime_lattice_mutation_guard_report.json
+  publication_triage:
+    schema_version: publication_triage_v1
+    source: manager_closure_20260523T195700Z
+    abstract: |-
+      Problem 264 closed after producing a CPU-local, import-independent verifier for the finite prime-lattice mutation guard chain. The verifier parses the named P228 mutation report, P250 guard report/Lean file, and P236 endpoint-schema report/table/Lean file directly, without importing predecessor worker code. It reconciles all 156 P228 mutation rows exactly once, confirms exact label counts, reports zero endpoint-permission and zero factor-certificate promotions for all six forbidden labels, keeps the seven positive-control promotions bounded to finite predecessor evidence, matches the P250 and P236 theorem surfaces to their JSON reports, finds no proof-placeholder tokens, and records local Lean return code 0 for the compact P250/P236 files. This is appendix-grade verifier evidence for a finite RSA-factorization barrier, not factor discovery or a practical RSA break.
+    what_happened: "P264-W01 completed the deterministic independent verifier, JSON report, 156-row reconciliation CSV, manifest entry, RESULT note, and checked finite claim; manager reran the core checks and closed the route as success-metric complete."
+    why_it_matters: |-
+      Prime-lattice replay rows, aggregate counts, relation scarcity, rank thresholds, and deleted endpoint payloads should not be promoted as RSA factor evidence unless retained endpoint evidence remains. A separate checker would reduce reviewer risk for appendix material by confirming that the P250 Lean guard and P228 row classifications agree with the P236 endpoint-constructor boundary.
+    stopped_because: "The declared finite success metric is met: all 156 P228/P250 mutation rows reconcile with zero missing rows, zero duplicate rows, exact per-label counts, zero forbidden-label endpoint-permission promotions, zero forbidden-label factor-certificate promotions, clean P250/P236 Lean theorem-surface and proof-placeholder checks, and local Lean return code 0. No P264-W02 is opened because remaining useful work is manuscript integration rather than a distinct claim-bounded RSA-factorization solver task."
+    stop_category: goal_achieved
+    stop_label: "independent prime-lattice mutation verifier complete"
+    recommendation: appendix_or_footnote
+    recommendation_label: "Use as appendix/footnote prime-lattice mutation verifier"
+    meta_review_score_100: 72
+    novelty_usefulness_score_100: 74
+    progress_score_100: 100
+    confidence_score_100: 88
+    evidence_kind: mixed_evidence
+    evidence_label: "CPU-local independent replay plus P250/P236 Lean-surface checks"
+    started_at: "2026-05-23T19:45:35Z"
+    stopped_at: "2026-05-23T19:57:00Z"
+    evidence_paths:
+      - problem_264_prime_lattice_mutation_independent_verifier/workstreams/P264-W01-prime-lattice-mutation-independent-verifier/p264_independent_verifier.py
+      - problem_264_prime_lattice_mutation_independent_verifier/workstreams/P264-W01-prime-lattice-mutation-independent-verifier/p264_independent_verifier_report.json
+      - problem_264_prime_lattice_mutation_independent_verifier/workstreams/P264-W01-prime-lattice-mutation-independent-verifier/p264_reconciliation_table.csv
+      - problem_264_prime_lattice_mutation_independent_verifier/workstreams/P264-W01-prime-lattice-mutation-independent-verifier/RESULT.md
+      - problem_264_prime_lattice_mutation_independent_verifier/artifacts/manifest.json
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: 2026-05-23T19:57:00Z
+  closed_by: problem_264_manager
+  close_reason: "success metric met; independent prime-lattice mutation verifier recorded"
+  close_decision_basis: |-
+    P264-W01 met the finite independent-verifier metric. The rerunnable
+    standard-library verifier reconciles all 156 P228 mutation rows exactly
+    once to P250 counts and theorem surfaces, with zero missing rows, zero
+    duplicate rows, exact label counts, zero forbidden-label endpoint-permission
+    promotions, zero forbidden-label factor-certificate promotions, P236
+    constructor vocabulary/support checks, clean proof-placeholder scan, and
+    local Lean return code 0 for the compact P250 and P236 Lean files. The route
+    is complete as finite appendix evidence; no further solver work order is
+    opened because remaining useful work is manuscript integration rather than
+    new RSA-factorization evidence.

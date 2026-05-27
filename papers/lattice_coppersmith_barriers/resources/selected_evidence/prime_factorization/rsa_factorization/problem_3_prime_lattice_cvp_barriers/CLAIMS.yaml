@@ -1,0 +1,47 @@
+claims:
+  - id: P003-C0
+    status: supported
+    statement: "This problem is an active research seed with no validated prime-lattice factoring claim yet."
+    evidence:
+      - PROBLEM.yaml
+      - rsa_factorization/RESEARCH_FRONTIER_2026-05-21.md
+    limitations: "No Schnorr/CVP scaling claim is supported by local artifacts yet."
+  - id: P003-C1
+    status: supported
+    statement: "The P003 harness verifies the exact square-congruence-to-factor kernel: if a candidate gives `x^2 == y^2 mod N`, then `gcd(x-y, N)` or `gcd(x+y, N)` is checked for nontrivial factors."
+    evidence:
+      - artifacts/prime_lattice_relation_harness.py --self-test
+      - artifacts/prime_lattice_relation_results.json
+    limitations: "This is certificate verification, not a full Schnorr or CVP implementation."
+  - id: P003-C2
+    status: supported
+    statement: "In the generated benchmark, the prime-product multiplier proxy recovered factors for two 32-bit toy semiprimes, beat the `U=1` baseline on relation count in three samples, and found no dependencies at 40 or 48 bits."
+    evidence:
+      - artifacts/prime_lattice_relation_results.json
+      - artifacts/prime_lattice_relation_summary.md
+    limitations: "The result is tiny-instance evidence and scaling-barrier data only; it does not support practical RSA breakage."
+  - id: P003-C3
+    status: supported
+    statement: "The P003-W02 parameter sweep found relation yield falling from 9.670 per 100k candidates at 32 bits to 1.128 at 40 bits, 0.174 at 48 bits, and 0 at 56 bits; the largest dependency and factor recovery were 40-bit toy semiprimes."
+    evidence:
+      - artifacts/prime_lattice_parameter_sweep_results.json
+      - artifacts/prime_lattice_parameter_sweep_summary.md
+      - workstreams/P003-W02-prime-lattice-parameter-sweep/RESULT.md
+    limitations: "This only covers the bounded multiplier proxy grid, not Schnorr's full lattice construction or broader CVP refinements."
+  - id: P003-C4
+    status: supported
+    statement: "`square_congruence_certificate.lean` checks that if either gcd from a square-congruence candidate is strictly between `1` and `N`, then that gcd is a nontrivial divisor of `N`."
+    evidence:
+      - artifacts/square_congruence_certificate.lean
+      - workstreams/P003-W03-square-congruence-lean-certificate/RESULT.md
+    limitations: "The Lean file verifies the certificate boundary only; it does not prove that the relation search will find such candidates at RSA sizes."
+  - id: P003-C5
+    status: supported
+    statement: "For the bounded prime-product multiplier proxy, the first observed bottleneck is relation scarcity: P003-W02 produced no dependencies at 48 bits and no relations at 56 bits, while the Lean certificate only covers the downstream nontrivial-gcd verifier boundary."
+    evidence:
+      - artifacts/prime_lattice_parameter_sweep_results.json
+      - artifacts/prime_lattice_parameter_sweep_summary.md
+      - artifacts/square_congruence_certificate.lean
+      - workstreams/P003-W04-smoothness-bottleneck-barrier-note/BARRIER_NOTE.md
+      - workstreams/P003-W04-smoothness-bottleneck-barrier-note/RESULT.md
+    limitations: "This is a barrier for the local multiplier proxy grid only; it does not analyze Schnorr's full lattice construction, CVP refinement, or practical RSA-scale factoring."

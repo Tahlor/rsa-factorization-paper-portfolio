@@ -1,0 +1,96 @@
+{
+  "claim_boundary": "Accepted supplied public rows only; relies on P028 theorem targets and does not run Lean in P033-W01.",
+  "rows": [
+    {
+      "N": 15,
+      "branch_theorem_target": "kNTransferGcdMinusFactor",
+      "case": "p028_accepted_nontrivial_minus_branch",
+      "gate_disposition": "accept_branch_ready",
+      "k": 2,
+      "selected_branch_premises": {
+        "factor_branch_ready": true,
+        "gcd_value": 5,
+        "lower_premise": true,
+        "selected_branch": "minus",
+        "upper_premise": true
+      },
+      "source_admissible": true,
+      "theorem_target": "squareCongruenceMulLeftTransfer",
+      "transfer_premise_status": true,
+      "x": 11,
+      "y": 1
+    },
+    {
+      "N": 15,
+      "branch_theorem_target": null,
+      "case": "p028_accepted_transfer_only_trivial_gcd_branches",
+      "gate_disposition": "accept_transfer_only",
+      "k": 2,
+      "selected_branch_premises": null,
+      "source_admissible": true,
+      "theorem_target": "squareCongruenceMulLeftTransfer",
+      "transfer_premise_status": true,
+      "x": 1,
+      "y": 1
+    },
+    {
+      "N": 15,
+      "branch_theorem_target": "kNTransferGcdMinusFactor",
+      "case": "accepted_selected_minus_branch_trivial_gcd",
+      "gate_disposition": "accept_transfer_only",
+      "k": 2,
+      "selected_branch_premises": {
+        "factor_branch_ready": false,
+        "gcd_value": 15,
+        "lower_premise": true,
+        "selected_branch": "minus",
+        "upper_premise": false
+      },
+      "source_admissible": true,
+      "theorem_target": "squareCongruenceMulLeftTransfer",
+      "transfer_premise_status": true,
+      "x": 1,
+      "y": 1
+    },
+    {
+      "N": 15,
+      "branch_theorem_target": "kNTransferGcdPlusFactor",
+      "case": "accepted_selected_plus_branch_trivial_gcd",
+      "gate_disposition": "accept_transfer_only",
+      "k": 2,
+      "selected_branch_premises": {
+        "factor_branch_ready": false,
+        "gcd_value": 1,
+        "lower_premise": false,
+        "selected_branch": "plus",
+        "upper_premise": true
+      },
+      "source_admissible": true,
+      "theorem_target": "squareCongruenceMulLeftTransfer",
+      "transfer_premise_status": true,
+      "x": 1,
+      "y": 1
+    },
+    {
+      "N": 15,
+      "branch_theorem_target": "kNTransferGcdPlusFactor",
+      "case": "accepted_plus_branch_ready_transfer",
+      "gate_disposition": "accept_branch_ready",
+      "k": 2,
+      "selected_branch_premises": {
+        "factor_branch_ready": true,
+        "gcd_value": 5,
+        "lower_premise": true,
+        "selected_branch": "plus",
+        "upper_premise": true
+      },
+      "source_admissible": true,
+      "theorem_target": "squareCongruenceMulLeftTransfer",
+      "transfer_premise_status": true,
+      "x": 19,
+      "y": 1
+    }
+  ],
+  "schema": "P033-W01 Lean-ready precondition metadata",
+  "theorem_target": "squareCongruenceMulLeftTransfer"
+}

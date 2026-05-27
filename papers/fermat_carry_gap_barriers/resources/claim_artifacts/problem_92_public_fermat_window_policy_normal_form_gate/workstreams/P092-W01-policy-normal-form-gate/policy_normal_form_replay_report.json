@@ -1,0 +1,70 @@
+{
+  "bounded_claim_statement": "P092-W01 normalizes all 25 P090 records plus 20 generated policy specs into endpoint-policy fields with zero endpoint-source mismatches and zero public-only strict-reduction flags. Supplied-window reductions are side-information records, and factor-seeded policies are rejected from supported public claims. The result is finite to these records and specs.",
+  "claim_boundary": [
+    "Finite replay over the 25 P090 records plus 20 deterministic generated policy specs only.",
+    "No practical RSA break, public close-prime detector, average-case RSA claim, asymptotic speed-up, GNFS/Coppersmith/lattice claim, GPU claim, or remote-compute claim.",
+    "Supplied-gap/window endpoint reductions are side-information records, not public recovery from N.",
+    "Factor-seeded endpoint policies are rejected from supported public claims.",
+    "The Lean lemma is only a local interval-count normal-form lemma for inclusive Fermat prefixes."
+  ],
+  "command_lines": [
+    "python3 problem_92_public_fermat_window_policy_normal_form_gate/workstreams/P092-W01-policy-normal-form-gate/policy_normal_form_gate.py --self-test",
+    "python3 problem_92_public_fermat_window_policy_normal_form_gate/workstreams/P092-W01-policy-normal-form-gate/policy_normal_form_gate.py --self-test --update-manifest",
+    "python3 -m json.tool problem_92_public_fermat_window_policy_normal_form_gate/workstreams/P092-W01-policy-normal-form-gate/policy_specs.json >/dev/null",
+    "python3 -m json.tool problem_92_public_fermat_window_policy_normal_form_gate/workstreams/P092-W01-policy-normal-form-gate/policy_normal_form_replay_report.json >/dev/null",
+    "python3 -m json.tool problem_92_public_fermat_window_policy_normal_form_gate/artifacts/manifest.json >/dev/null",
+    "lean problem_92_public_fermat_window_policy_normal_form_gate/workstreams/P092-W01-policy-normal-form-gate/policy_normal_form.lean",
+    "rg -n \"s[o]rry|adm[i]t|ax[i]om|uns[a]fe\" problem_92_public_fermat_window_policy_normal_form_gate/workstreams/P092-W01-policy-normal-form-gate"
+  ],
+  "counts": {
+    "endpoint_source_mismatch_count": 0,
+    "factor_seeded_policy_count": 10,
+    "factor_seeded_rejection_count": 10,
+    "factor_seeded_supported_public_claim_count": 0,
+    "generated_label_counts": {
+      "factor_seeded": 5,
+      "inclusive_fermat_equivalent": 5,
+      "public_predeclared": 5,
+      "supplied_gap_window": 5
+    },
+    "generated_policy_spec_count": 20,
+    "p090_baseline_record_count": 5,
+    "p090_control_record_count": 20,
+    "p090_label_counts": {
+      "factor_seeded": 5,
+      "inclusive_fermat_equivalent": 10,
+      "public_predeclared": 5,
+      "supplied_gap_window": 5
+    },
+    "p090_record_count": 25,
+    "public_strict_reduction_count": 0,
+    "supplied_public_recovery_count": 0,
+    "supplied_strict_reduction_count": 6,
+    "total_label_counts": {
+      "factor_seeded": 10,
+      "inclusive_fermat_equivalent": 15,
+      "public_predeclared": 10,
+      "supplied_gap_window": 10
+    },
+    "total_policy_spec_count": 45
+  },
+  "endpoint_source_mismatches": [],
+  "fail_closed_reasons": [],
+  "generated_at": "deterministic_no_runtime_timestamp",
+  "input_paths": {
+    "p055_report": "problem_55_close_prime_square_method_fermat_gate/workstreams/P055-W01-close-prime-square-method-fermat-gate/close_prime_square_gate_report.json",
+    "p078_replay": "problem_78_close_prime_square_method_first_success_lean_gate/workstreams/P078-W01-close-prime-first-success-lean-replay/p055_replay_report.json",
+    "p090_report": "problem_90_close_prime_public_window_source_gate/workstreams/P090-W01-public-window-source-classifier/public_window_source_classifier_report.json"
+  },
+  "input_sha256": {
+    "p055_report": "12e4495cfe37e256d0ad8fba492f97b78f77e940320ae806e6591aab483f2d46",
+    "p078_replay": "dabf9c5887f2781f12cc218b202a14c44446f04f7e5c563712315a06941193f6",
+    "p090_report": "d83a159f5030d7438808a628ee4a0134e229d77dfa01aed82b5ed75f9914da4b"
+  },
+  "lean_artifact_path": "problem_92_public_fermat_window_policy_normal_form_gate/workstreams/P092-W01-policy-normal-form-gate/policy_normal_form.lean",
+  "policy_spec_path": "problem_92_public_fermat_window_policy_normal_form_gate/workstreams/P092-W01-policy-normal-form-gate/policy_specs.json",
+  "policy_spec_sha256": "c2902672657aef922d2cd409010a2e35746738122f53ad4728f70ce9bce921ac",
+  "problem_id": "problem_92",
+  "status": "passed",
+  "work_order_id": "P092-W01-policy-normal-form-gate"
+}

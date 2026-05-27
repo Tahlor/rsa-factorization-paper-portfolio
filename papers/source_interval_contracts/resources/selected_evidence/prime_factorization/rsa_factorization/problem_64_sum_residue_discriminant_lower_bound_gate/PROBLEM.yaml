@@ -1,0 +1,60 @@
+problem:
+  id: problem_64
+  title: "Sum-Residue Discriminant Lower-Bound Gate"
+  slug: sum_residue_discriminant_lower_bound_gate
+  created_at: 2026-05-22T08:42:40Z
+  source_candidate: "candidate_sum_residue_discriminant_lower_bound_gate_20260522T083854Z"
+  contribution_route: "barrier_result"
+  source_type: "self_originated"
+  summary: |-
+    Extract a checked lower-bound gate from supplied p+q residue to discriminant congruence rows instead of promoting another transfer catalogue.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "empirical_demo"
+  success_metric: |-
+    A reproducible benchmark report covers at least 100 stored P058 rows, reports exact grouped lower-bound counts, and records zero recomputation mismatches against the source catalogue.
+  baseline: |-
+    P058 discriminant-sum residue transfer catalogue, P026 discriminant ambiguity lower bound, and P012 mixed-radix sum_mod_m semantics.
+  selection_score: "9"
+  selection_rationale: |-
+    P058 closed with zero positive rows but left a useful lower-bound presentation that can be checked without creating another transfer sweep.
+  first_artifact: |-
+    Build a reproducible benchmark report that groups P058 rows by modulus, records induced D class counts, direct CRT candidate counts, capped rows, and a lower-bound verdict for each modulus family.
+  claim_boundary: |-
+    Claims are limited to explicitly supplied p+q mod M side information and induced D congruence classes. No public-N-only leakage, Coppersmith handoff, or practical factorization claim is made.
+  stop_condition: |-
+    Stop if the grouped lower-bound table cannot be derived from stored P058 rows without rerunning generation or if no modulus family yields a reusable barrier statement.
+  paper_potential: |-
+    A compact negative table for supplied sum residues, showing induced discriminant congruences still leave large direct CRT candidate sets.
+  next_thread_to_tug: |-
+    Use the P058 moduli 105, 256, and 1155 rows to compute a compact lower-bound table before touching smaller moduli.
+  right_problem_rationale: |-
+    Fits the frontier as an RSA semiprime leakage-barrier candidate with a CPU-local first artifact and named baseline.
+  deprecation_check: |-
+    Deprecate if every candidate count is exactly the P058 row table with no new lower-bound summary or if formalization adds only the already stated identity.
+  source_motivation: |-
+    P058 found zero rows beating the direct CRT baseline, while P026 motivates discriminant-side ambiguity. A lower-bound gate turns that negative result into reusable candidate intake evidence.
+  data_and_compute_plan: |-
+    CPU-local exact CRT count replay on existing P058 rows plus optional Lean theorem skeleton for D = s^2 - 4N modulo M. No new leakage collection, remote compute, GPU work, paid APIs, private credentials, or lattice/GNFS tuning.
+  source_paths_or_urls:
+    - problem_58_discriminant_sum_residue_transfer_gate/STATUS.md
+    - problem_58_discriminant_sum_residue_transfer_gate/workstreams/P058-W01-sum-residue-discriminant-transfer-catalogue/sum_residue_discriminant_transfer_catalogue_results.json
+    - problem_26_discriminant_residue_ambiguity_lower_bound/STATUS.md
+    - problem_12_independent_mixed_radix_leakage_thresholds/workstreams/P012-W02-mixed-radix-residue-semantics-barrier/mixed_radix_semantics_check.json
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: 2026-05-22T09:05:59Z
+  closed_by: "problem_64_manager"
+  close_reason: "success metric met; finite lower-bound barrier table complete"
+  close_decision_basis: |-
+    P064-W01 completed the deterministic CPU-local replay over the fixed P058
+    catalogue. The report covers all 165 stored rows and all 11 stored moduli,
+    including the highlighted moduli 105, 256, and 1155. It records zero
+    recomputation mismatch rows, zero recomputation mismatch fields, zero
+    congruence mismatches, and zero rows beating direct CRT by the P058 metric.
+    The grouped table adds the intended lower-bound presentation beyond the
+    P058 transfer catalogue while staying finite to explicit p+q mod M side
+    information. A successor work order would only restate D = s^2 - 4N,
+    package the existing table, or widen beyond the claim boundary.

@@ -1,0 +1,60 @@
+problem:
+  id: problem_45
+  title: "Bare Lambda Cofactor Ambiguity Gate"
+  slug: bare_lambda_cofactor_ambiguity_gate
+  created_at: 2026-05-22T06:45:21Z
+  source_candidate: "candidate_bare_lambda_cofactor_ambiguity_gate_20260522T063837Z"
+  contribution_route: "barrier_result"
+  source_type: "self_originated"
+  summary: |-
+    Test and formalize the boundary between bare lambda(N) side information and P030-style lambda-with-cofactor factor certificates.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "empirical_demo"
+  success_metric: |-
+    A reproducible benchmark catalogue covers at least 100 toy semiprimes with zero arithmetic mismatches and reports either non-singleton cofactor ambiguity witnesses or a Lean-ready certified-cofactor-only boundary.
+  baseline: |-
+    P030 supplied-phi and lambda-with-cofactor bridge certificate plus P015 exact-D recovery.
+  selection_score: "10"
+  selection_rationale: |-
+    It addresses a named P030 blocker without widening into side-channel collection or ordinary RSA leakage claims.
+  first_artifact: |-
+    Generate a deterministic catalogue of small odd semiprimes recording N, lambda(N), true cofactor c=phi/lambda, alternate c candidates passing public discriminant checks, and P030-style accepted/rejected certificate rows.
+  claim_boundary: |-
+    Claims are limited to explicit lambda(N) records, candidate cofactor ambiguity, and certificate requirements for RSA-style semiprimes. It does not claim bare public-N leakage, private-key recovery, or a practical RSA break.
+  stop_condition: |-
+    Stop if the catalogue shows only P030 certified-cofactor rows are meaningful and no reusable bare-lambda ambiguity statement remains.
+  paper_potential: |-
+    A compact boundary table for lambda side information: certified cofactor records factor through exact-D, while bare lambda requires an extra justified cofactor source.
+  next_thread_to_tug: |-
+    Replay the four P030 W01 fixtures, then extend only to generated toy semiprimes with explicit c-candidate reason codes.
+  right_problem_rationale: |-
+    Fits the frontier as a precise leak-certificate barrier around RSA semiprime factor recovery.
+  deprecation_check: |-
+    Deprecate if every accepted statement is exactly P030 with no new ambiguity table, or if the route needs a supplied factor of N rather than lambda-side metadata.
+  source_motivation: |-
+    P030 proves supplied phi(N) and lambda(N) only with a supplied cofactor c satisfying phi=lambda*c, and records bare lambda(N) as outside the checked boundary.
+  data_and_compute_plan: |-
+    CPU-local enumeration of small odd semiprimes and candidate cofactors, plus optional Lean theorem skeleton for the certified case. No remote compute, paid APIs, private credentials, accelerators, or probabilistic large-N factoring runs.
+  source_paths_or_urls:
+    - problem_30_totient_carmichael_leak_certificate_boundary/STATUS.md
+    - problem_30_totient_carmichael_leak_certificate_boundary/workstreams/P030-W01-phi-lambda-bridge-certificate/PhiLambdaBridge.lean
+    - problem_30_totient_carmichael_leak_certificate_boundary/workstreams/P030-W01-phi-lambda-bridge-certificate/results.json
+    - problem_15_discriminant_residue_ambiguity_barrier/workstreams/P015-W03-exact-d-lean-formalization/ExactDRecovery.lean
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: 2026-05-22T07:00:48Z
+  closed_by: "problem_45_manager"
+  close_reason: "route exhausted after finite bare-lambda cofactor catalogue"
+  close_decision_basis: |-
+    P045-W01 met the finite catalogue success metric by replaying the four P030
+    W01 fixtures with zero mismatches, covering 120 generated toy odd
+    semiprimes and 600 generated candidate rows with zero arithmetic
+    mismatches, and recording explicit reason codes and bounded claim limits.
+    The catalogue promoted zero non-P030 bare-lambda rows; accepted generated
+    lambda rows remain exactly supplied-cofactor certificate rows under the
+    P030 boundary. No narrow RSA-factorization successor remains without
+    restating P030, broadening into unsupported bare-lambda recovery, or
+    creating a paper-polishing-only work order.

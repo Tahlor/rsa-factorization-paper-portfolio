@@ -1,0 +1,73 @@
+claims:
+  - id: P016-C01
+    status: supported_by_artifact
+    statement: >-
+      For the P016-W01 deterministic generated grid of six balanced odd
+      semiprimes at 32, 48, and 64 bits and the five named nested modulus
+      families ending at 2^8, 2^10, 3^5, 5^4, and 3^3*5^2, the public
+      predicate r^2 - N being a square modulo M retained the true Fermat
+      midpoint residue in all 192 tested rows, produced ambiguity witnesses in
+      all 30 final-level rows, and produced no row satisfying the 10x
+      beyond-fixed-density branch-collapse gate.
+    scope: >-
+      Bounded to generated RSA-style semiprimes, exact residue enumeration, and
+      the named small modulus chains in P016-W01.
+    evidence:
+      - problem_16_modular_square_root_lift_gate/workstreams/P016-W01-lift-tree-density-enumerator/lift_tree_density_results.json
+      - problem_16_modular_square_root_lift_gate/workstreams/P016-W01-lift-tree-density-enumerator/RESULT.md
+    excluded_claims:
+      - factor recovery
+      - ordinary RSA break
+      - asymptotic speed-up
+      - GNFS comparison
+      - hidden leakage
+      - interval or Coppersmith leakage
+  - id: P016-C02
+    status: manager_interpretation
+    statement: >-
+      The positive modular square-root branch-collapse route is closed for the
+      completed P016-W01 generated grid: the run produced zero candidate rows
+      satisfying both true-midpoint retention and at least 10x pruning beyond
+      the fixed-predicate density baseline.
+    scope: >-
+      Decision is limited to the W01 generated semiprime grid, exact residue
+      enumeration, and the named small modulus chains. It is not an asymptotic
+      impossibility theorem for all moduli.
+    evidence:
+      - problem_16_modular_square_root_lift_gate/workstreams/P016-W01-lift-tree-density-enumerator/lift_tree_density_results.json
+      - problem_16_modular_square_root_lift_gate/workstreams/P016-W01-lift-tree-density-enumerator/RESULT.md
+      - problem_16_modular_square_root_lift_gate/DEAD_END_LEDGER.md
+    excluded_claims:
+      - global no-go theorem
+      - factor recovery
+      - ordinary RSA break
+      - asymptotic speed-up
+      - hidden leakage
+      - interval or Coppersmith leakage
+  - id: P016-C03
+    status: supported_by_artifact
+    statement: >-
+      For exactly the 30 P016-W01 final-level rows, an independent W02
+      verifier recomputed square residues modulo the final modulus M, verified
+      the Fermat identity a*a = N + g*g, confirmed that the true Fermat
+      midpoint residue is allowed, and confirmed that each recorded ambiguity
+      witness is distinct modulo M and also allowed.
+    scope: >-
+      Finite certificate only, bounded to the six generated W01 semiprimes and
+      five final named moduli 2^8, 2^10, 3^5, 5^4, and 3^3*5^2. The claim is
+      only non-uniqueness of the public predicate r^2 - N being a square
+      modulo M on those rows.
+    evidence:
+      - problem_16_modular_square_root_lift_gate/workstreams/P016-W02-final-row-ambiguity-certificate/final_row_ambiguity_verifier.py
+      - problem_16_modular_square_root_lift_gate/workstreams/P016-W02-final-row-ambiguity-certificate/final_row_ambiguity_certificate.json
+      - problem_16_modular_square_root_lift_gate/workstreams/P016-W02-final-row-ambiguity-certificate/FINITE_AMBIGUITY_THEOREM_TARGET.md
+      - problem_16_modular_square_root_lift_gate/workstreams/P016-W02-final-row-ambiguity-certificate/RESULT.md
+    excluded_claims:
+      - factor recovery
+      - ordinary RSA break
+      - asymptotic speed-up
+      - GNFS comparison
+      - hidden leakage
+      - interval leakage
+      - Coppersmith applicability
+      - GPU or remote-compute result

@@ -1,0 +1,31 @@
+claims:
+  - id: P069-C01-minimum-same-parity-first-success
+    status: checked
+    evidence:
+      - problem_69_multiplier_same_parity_minimum_offset_gate/workstreams/P069-W01-same-parity-minimum-offset-gate/same_parity_minimum_offset_gate.lean
+    theorem_names:
+      - square_gap_row_same_parity_factor_pair
+      - no_earlier_square_from_minimum_same_parity_midpoint
+      - first_success_from_minimum_same_parity_midpoint
+    statement: |-
+      For a positive supplied target T, a same-parity factor pair with midpoint
+      A0 is the first Fermat square row from a ceil-square-root witness when A0
+      is minimum among all same-parity factor-pair midpoints of T.
+    boundary: |-
+      This is a certificate theorem over supplied T and quantified factor-pair
+      midpoints. It does not provide a public method for finding useful
+      multipliers or enumerating factor pairs of an unknown RSA modulus.
+  - id: P069-C02-retained-fixture-zero-mismatch-replay
+    status: checked
+    evidence:
+      - problem_69_multiplier_same_parity_minimum_offset_gate/workstreams/P069-W01-same-parity-minimum-offset-gate/replay_same_parity_minimum_offsets.py
+      - problem_69_multiplier_same_parity_minimum_offset_gate/workstreams/P069-W01-same-parity-minimum-offset-gate/same_parity_minimum_offset_replay.json
+    statement: |-
+      CPU replay over the retained P034/P017 toy rows joins 240/240 rows,
+      reports zero minimum-offset mismatches on 51 square-found rows, verifies
+      70 kN == 2 mod 4 no-square rows, and classifies 119 scan-cap rows with
+      exact minimum offsets at least the P017 scan cap.
+    boundary: |-
+      The replay uses P017 toy factors and local factorization of retained
+      small k values. It is fixture auditing only, not public-N-only factoring
+      or multiplier discovery.

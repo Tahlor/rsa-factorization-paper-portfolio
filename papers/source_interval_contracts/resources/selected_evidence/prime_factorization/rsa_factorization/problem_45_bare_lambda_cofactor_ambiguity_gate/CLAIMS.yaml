@@ -1,0 +1,29 @@
+claims:
+  - id: P045-C0-manager-scoped-route
+    status: scoped_not_evidence
+    statement: >-
+      Problem_45 is scoped as a supplied-`lambda(N)` certificate-boundary
+      follow-up to P030, with no promoted claim of bare-lambda factor recovery,
+      public-N leakage, private-key recovery, or practical RSA break.
+    evidence:
+      - problem_30_totient_carmichael_leak_certificate_boundary/workstreams/P030-W01-phi-lambda-bridge-certificate/RESULT.md
+      - problem_45_bare_lambda_cofactor_ambiguity_gate/manager_reviews/20260522T064605Z_manager_review.md
+    limitations:
+      - Superseded as the latest evidence by P045-C1-W01-finite-catalogue-boundary.
+      - No factor recovery from public N or bare lambda(N) alone is supported.
+  - id: P045-C1-W01-finite-catalogue-boundary
+    status: supported_finite_artifact
+    statement: >-
+      P045-W01 replays the four P030 W01 fixture dispositions with zero
+      mismatches, covers 120 generated toy odd semiprimes with zero arithmetic
+      mismatches, and promotes no non-P030 bare-lambda row; accepted generated
+      lambda rows remain supplied-cofactor certificate rows.
+    evidence:
+      - problem_45_bare_lambda_cofactor_ambiguity_gate/workstreams/P045-W01-bare-lambda-cofactor-catalogue/catalogue.json
+      - problem_45_bare_lambda_cofactor_ambiguity_gate/workstreams/P045-W01-bare-lambda-cofactor-catalogue/RESULT.md
+    limitations:
+      - Finite toy-catalogue evidence only.
+      - The accepted generated rows use supplied true cofactors and do not
+        support factor recovery from public N or bare lambda(N) alone.
+      - This does not claim a practical RSA break, private-key recovery,
+        large-N behavior, Coppersmith/lattice speed-up, or GNFS relevance.

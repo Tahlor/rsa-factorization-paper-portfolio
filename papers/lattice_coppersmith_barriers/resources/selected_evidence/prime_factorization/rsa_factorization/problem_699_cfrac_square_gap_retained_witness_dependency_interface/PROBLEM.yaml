@@ -1,0 +1,88 @@
+problem:
+  id: problem_699
+  title: "CFRAC/Square-Gap Retained-Witness Dependency Interface"
+  slug: cfrac_square_gap_retained_witness_dependency_interface
+  created_at: 2026-05-25T04:48:57Z
+  source_candidate: "candidate_cfrac_square_gap_retained_witness_dependency_interface_20260525T044249Z"
+  contribution_route: "unpublished_formalization"
+  source_type: "self_originated"
+  summary: |-
+    Formalize a retained certificate interface connecting CFRAC dependency rows and square-gap exact-witness rows while rejecting dependency digests and gap summaries.
+  domain: "cryptanalysis"
+  field: "cryptanalysis"
+  progress_mode: "lean_proof"
+  success_metric: |-
+    Report covers retained_certificate_family_count=2, cfrac_retained_positive_controls>=12, square_gap_retained_positive_controls>=24, summary_negative_controls>=96, p011_witness_link_count>=36, accepted_rows_missing_common_field_count=0, digest_or_gap_summary_acceptance_count=0, invented_payload_count=0, duplicate_predecessor_rows_promoted=0, solver_execution_count=0, unsupported_factor_claims=0, and Lean checks retained certificate sufficiency plus summary rejection stubs.
+  baseline: |-
+    P671 CFRAC retained certificate boundary theorem, P676 square-gap retained exact-witness boundary theorem, P643 retained field schema, P679 P011 witness checker, P693 CFRAC/multiplier interface, P695 Coppersmith/square-gap interface, and P690 square-gap/phi-lambda interface.
+  selection_score: "8"
+  selection_rationale: |-
+    This fills a graph-visible bridge gap between CFRAC dependency certificates and square-gap exact witnesses. It is frontier-diverse because the first artifact is a retained-certificate theorem skeleton rather than another near-neighbor import-denial or prose package.
+  first_artifact: |-
+    CPU-local report/CSV plus Std-only Lean skeleton over P671/P676/P643/P679 rows defining common retained witness/dependency obligations.
+  claim_boundary: |-
+    Finite CFRAC/square-gap retained-witness interface over completed toy RSA-semiprime artifacts only; no CFRAC relation generation, dependency solving, Fermat scanning, square-gap search, factor search, Coppersmith/lattice/GNFS execution, remote compute, or practical RSA-break claim.
+  stop_condition: |-
+    Stop after one interface artifact, or earlier if a refreshed graph shows the exact P671/P676 predicate already exists, if retained witness/dependency fields must be inferred, or if digest or gap-summary rows validate.
+  paper_potential: |-
+    Appendix potential: a compact cross-family certificate theorem showing that CFRAC dependencies and exact square-gap witnesses require retained row-local evidence before they count as factor-certificate support.
+  next_thread_to_tug: |-
+    Closed after W01. The checked CFRAC/square-gap retained-witness dependency report/CSV/Lean artifact is ready for bounded publication assembly; no W02 is open because the refreshed graph did not expose a genuinely new nonduplicate successor gap.
+  right_problem_rationale: |-
+    It targets a plausible cross-family RSA-semiprime certificate transfer boundary with exact local evidence.
+  deprecation_check: |-
+    Not already solved: P693 and P695 cover adjacent interfaces, but no graph node emits the direct P671/P676 retained witness/dependency predicate. Deprecate if W01 only renames P671/P676 theorem rows, copies P690/P695 bridge structure without a new predicate, invents fields, or becomes prose packaging.
+  source_motivation: |-
+    P671 gives CFRAC retained dependency positives with digest/prefix blockers, and P676 gives square-gap retained exact-witness positives with summary blockers. The graph contains P693 CFRAC/multiplier, P695 Coppersmith/square-gap, and P690 square-gap/phi-lambda, but not a direct CFRAC/square-gap retained-witness interface.
+  data_and_compute_plan: |-
+    Create workstreams/W01-cfrac-square-gap-retained-witness-dependency-interface/build_cfrac_square_gap_interface.py, then run python3 workstreams/W01-cfrac-square-gap-retained-witness-dependency-interface/build_cfrac_square_gap_interface.py --p671-report problem_671_cfrac_retained_certificate_boundary_theorem/workstreams/P671-W01-cfrac-retained-certificate-boundary-theorem/report.json --p671-rows problem_671_cfrac_retained_certificate_boundary_theorem/workstreams/P671-W01-cfrac-retained-certificate-boundary-theorem/cfrac_retained_certificate_boundary_rows.csv --p676-report problem_676_square_gap_retained_exact_witness_boundary_theorem/workstreams/P676-W01-square-gap-retained-exact-witness-boundary-theorem/report.json --p676-rows problem_676_square_gap_retained_exact_witness_boundary_theorem/workstreams/P676-W01-square-gap-retained-exact-witness-boundary-theorem/square_gap_exact_witness_boundary_rows.csv --p643-report problem_643_retained_certificate_minimal_field_schema/workstreams/P643-W01-retained-certificate-minimal-field-schema/report.json --p679-report problem_679_family_boundary_p011_factor_certificate_witness_checker/workstreams/P679-W01-family-boundary-p011-witness-checker/report.json --p679-rows problem_679_family_boundary_p011_factor_certificate_witness_checker/workstreams/P679-W01-family-boundary-p011-witness-checker/p011_witness_rows.csv --out-json workstreams/W01-cfrac-square-gap-retained-witness-dependency-interface/report.json --out-csv workstreams/W01-cfrac-square-gap-retained-witness-dependency-interface/common_retained_rows.csv --out-lean workstreams/W01-cfrac-square-gap-retained-witness-dependency-interface/CfracSquareGapRetainedWitnessInterface.lean; python3 -m json.tool workstreams/W01-cfrac-square-gap-retained-witness-dependency-interface/report.json >/tmp/cfrac_square_gap_interface_check.json; lean workstreams/W01-cfrac-square-gap-retained-witness-dependency-interface/CfracSquareGapRetainedWitnessInterface.lean.
+  graph_family: |-
+    cfrac
+  predecessor_spine: |-
+    P011, P643, P671, P676, P679, P690, P693, P695
+  graph_duplicate_check: |-
+    Manager rechecked 2026-05-25T05:07:45Z against portfolio_graph.md, duplicate_risk_report.md, and watch_status.json generated at 2026-05-25T05:05:00+00:00. The graph lists P699 as dashboard-active in the cfrac family and records edges to P011/P643/P671/P676/P679 plus adjacent P690/P693/P695 context, but duplicate_risk_report.md and watch_status.json do not list P699 among raw active duplicate/supersession alerts. The W01 artifact's delta remains the direct P671/P676 CFRAC/square-gap retained-witness dependency predicate with P643/P679 guards and zero predecessor-row or proximity promotion. Since the one allowed artifact is complete and no new graph-backed successor gap appears, the route is closed rather than kept active.
+  graph_new_artifact_delta: |-
+    New CFRAC/square-gap retained-witness dependency report/CSV/Lean skeleton with digest and gap-summary nonpromotion counters.
+  source_paths_or_urls:
+    - agent_system.yaml
+    - agent_scheduler/RESEARCH_AGENT_SYSTEM.md
+    - agent_scheduler/PROBLEM_SELECTION_STANDARDS.md
+    - agent_scheduler/prompts/researcher_turn.md
+    - ../reports/portfolio_graph/portfolio_graph.md
+    - ../reports/portfolio_graph/duplicate_risk_report.md
+    - ../reports/portfolio_graph/watch_status.json
+    - problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W03-json-to-lean-fixture-emitter/RESULT.md
+    - problem_643_retained_certificate_minimal_field_schema/workstreams/P643-W01-retained-certificate-minimal-field-schema/report.json
+    - problem_671_cfrac_retained_certificate_boundary_theorem/workstreams/P671-W01-cfrac-retained-certificate-boundary-theorem/report.json
+    - problem_671_cfrac_retained_certificate_boundary_theorem/workstreams/P671-W01-cfrac-retained-certificate-boundary-theorem/cfrac_retained_certificate_boundary_rows.csv
+    - problem_676_square_gap_retained_exact_witness_boundary_theorem/workstreams/P676-W01-square-gap-retained-exact-witness-boundary-theorem/report.json
+    - problem_676_square_gap_retained_exact_witness_boundary_theorem/workstreams/P676-W01-square-gap-retained-exact-witness-boundary-theorem/square_gap_exact_witness_boundary_rows.csv
+    - problem_679_family_boundary_p011_factor_certificate_witness_checker/workstreams/P679-W01-family-boundary-p011-witness-checker/report.json
+    - problem_679_family_boundary_p011_factor_certificate_witness_checker/workstreams/P679-W01-family-boundary-p011-witness-checker/p011_witness_rows.csv
+  publication_triage:
+    schema_version: publication_triage_v1
+    source: manager_closure_review
+    abstract: |-
+      P699-W01 produced a finite CFRAC/square-gap retained-witness dependency interface over completed local P671, P676, P643, and P679 artifacts. The checked report/CSV/Std-only Lean skeleton accepts only rows with explicit retained CFRAC dependency/certificate payload or square-gap exact-witness payload, product or factor-certificate payload, source and row identity, P643 retained-field guard evidence, P679/P011 witness linkage, and a no-inference guard. It records zero digest/summary/label/adjacency/proximity acceptance, zero invented or inferred fields, zero predecessor-row promotion, zero solver/search execution, and no practical RSA-break claim.
+    what_happened: "Manager closure review accepted P699-W01 as the single planned report JSON, normalized CSV, Std-only Lean skeleton, RESULT.md, manifest update, and durable claim/paper-state artifact after rechecking the refreshed 2026-05-25T05:05 graph."
+    why_it_matters: |-
+      Appendix potential: a compact cross-family certificate theorem showing that CFRAC dependencies and exact square-gap witnesses require retained row-local evidence before they count as factor-certificate support.
+    stopped_because: "The one approved interface artifact met its counters and Lean/parse gates. The refreshed graph shows no P699 duplicate alert but also no new nonduplicate successor gap; further solver work would likely replay predecessor rows or package adjacent interface theorem surfaces."
+    stop_category: goal_achieved
+    stop_label: "closed after W01 retained-witness dependency interface artifact"
+    recommendation: section_in_publication
+    recommendation_label: "Use as a bounded CFRAC/square-gap certificate-interface section"
+    meta_review_score_100: 80
+    novelty_usefulness_score_100: 72
+    progress_score_100: 100
+    confidence_score_100: 84
+    evidence_kind: mixed_evidence
+    evidence_label: "Checked report/CSV plus Std-only Lean skeleton"
+    started_at: "2026-05-25T04:48:57Z"
+    stopped_at: "2026-05-25T05:07:45Z"
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  last_manager_review_at: "2026-05-25T05:07:45Z"

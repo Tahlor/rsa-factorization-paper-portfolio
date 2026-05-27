@@ -1,0 +1,29 @@
+claims:
+  - id: P677-C1
+    status: supported
+    statement: >-
+      The P677-W01 CPU-local generator produced 4773 odd toy semiprimes up to
+      bound 25000 and selected 48 generated semiprime pairs sharing both a
+      public residue summary token and a public square-gap summary token while
+      retained CRT-lift payloads and exact square-gap witnesses disagree.
+    evidence:
+      - workstreams/P677-W01-residue-square-gap-summary-collision-corpus/report.json
+      - workstreams/P677-W01-residue-square-gap-summary-collision-corpus/residue_square_gap_collision_rows.csv
+    boundary: >-
+      Finite generated toy RSA-semiprime corpus only; no public unknown-N factor
+      recovery, practical RSA break, residue oracle, Fermat scan, square-gap
+      search, solver execution, Coppersmith/lattice/GNFS work, GPU, remote, or
+      paid-resource claim.
+  - id: P677-C2
+    status: supported
+    statement: >-
+      The named P639/P653/P659/P650/P663 predecessor controls parsed with zero
+      missing or unparsable inputs, zero boundary mismatches, and zero promoted
+      predecessor rows; P653 and P650 contributed 24 retained positive controls
+      each.
+    evidence:
+      - workstreams/P677-W01-residue-square-gap-summary-collision-corpus/report.json
+      - workstreams/P677-W01-residue-square-gap-summary-collision-corpus/ResidueSquareGapSummaryCollisionCorpus.lean
+    boundary: >-
+      Predecessor artifacts are controls and duplicate-boundary checks only;
+      their rows are not promoted as new P677 evidence.

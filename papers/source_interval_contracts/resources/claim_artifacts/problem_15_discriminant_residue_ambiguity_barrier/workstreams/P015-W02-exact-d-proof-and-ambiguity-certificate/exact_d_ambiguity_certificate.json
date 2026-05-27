@@ -1,0 +1,1086 @@
+{
+  "cross_sample_collision_examples": [
+    {
+      "key": [
+        32,
+        "high_bits",
+        0,
+        "0:0"
+      ],
+      "row_count": 3,
+      "sample_ids": [
+        "b32_s1",
+        "b32_s2",
+        "b32_s3"
+      ],
+      "source_collision_example_index": 0,
+      "source_row_indices": [
+        6,
+        22,
+        38
+      ],
+      "verification_flags": {
+        "group_has_at_least_two_distinct_samples": true,
+        "recorded_samples_match_recomputed_group": true,
+        "row_count_matches": true,
+        "same_bit_size_leakage_model_and_value": true
+      }
+    },
+    {
+      "key": [
+        32,
+        "low_bits",
+        0,
+        "0:0"
+      ],
+      "row_count": 3,
+      "sample_ids": [
+        "b32_s1",
+        "b32_s2",
+        "b32_s3"
+      ],
+      "source_collision_example_index": 1,
+      "source_row_indices": [
+        11,
+        27,
+        43
+      ],
+      "verification_flags": {
+        "group_has_at_least_two_distinct_samples": true,
+        "recorded_samples_match_recomputed_group": true,
+        "row_count_matches": true,
+        "same_bit_size_leakage_model_and_value": true
+      }
+    },
+    {
+      "key": [
+        32,
+        "low_bits",
+        7,
+        "7:100"
+      ],
+      "row_count": 2,
+      "sample_ids": [
+        "b32_s1",
+        "b32_s2"
+      ],
+      "source_collision_example_index": 2,
+      "source_row_indices": [
+        12,
+        28
+      ],
+      "verification_flags": {
+        "group_has_at_least_two_distinct_samples": true,
+        "recorded_samples_match_recomputed_group": true,
+        "row_count_matches": true,
+        "same_bit_size_leakage_model_and_value": true
+      }
+    },
+    {
+      "key": [
+        32,
+        "residue",
+        16,
+        4
+      ],
+      "row_count": 2,
+      "sample_ids": [
+        "b32_s1",
+        "b32_s2"
+      ],
+      "source_collision_example_index": 3,
+      "source_row_indices": [
+        1,
+        17
+      ],
+      "verification_flags": {
+        "group_has_at_least_two_distinct_samples": true,
+        "recorded_samples_match_recomputed_group": true,
+        "row_count_matches": true,
+        "same_bit_size_leakage_model_and_value": true
+      }
+    },
+    {
+      "key": [
+        32,
+        "residue",
+        256,
+        228
+      ],
+      "row_count": 2,
+      "sample_ids": [
+        "b32_s1",
+        "b32_s2"
+      ],
+      "source_collision_example_index": 4,
+      "source_row_indices": [
+        3,
+        19
+      ],
+      "verification_flags": {
+        "group_has_at_least_two_distinct_samples": true,
+        "recorded_samples_match_recomputed_group": true,
+        "row_count_matches": true,
+        "same_bit_size_leakage_model_and_value": true
+      }
+    },
+    {
+      "key": [
+        32,
+        "residue",
+        64,
+        36
+      ],
+      "row_count": 2,
+      "sample_ids": [
+        "b32_s1",
+        "b32_s2"
+      ],
+      "source_collision_example_index": 5,
+      "source_row_indices": [
+        2,
+        18
+      ],
+      "verification_flags": {
+        "group_has_at_least_two_distinct_samples": true,
+        "recorded_samples_match_recomputed_group": true,
+        "row_count_matches": true,
+        "same_bit_size_leakage_model_and_value": true
+      }
+    },
+    {
+      "key": [
+        48,
+        "high_bits",
+        0,
+        "0:0"
+      ],
+      "row_count": 3,
+      "sample_ids": [
+        "b48_s1",
+        "b48_s2",
+        "b48_s3"
+      ],
+      "source_collision_example_index": 6,
+      "source_row_indices": [
+        54,
+        70,
+        86
+      ],
+      "verification_flags": {
+        "group_has_at_least_two_distinct_samples": true,
+        "recorded_samples_match_recomputed_group": true,
+        "row_count_matches": true,
+        "same_bit_size_leakage_model_and_value": true
+      }
+    },
+    {
+      "key": [
+        48,
+        "low_bits",
+        0,
+        "0:0"
+      ],
+      "row_count": 3,
+      "sample_ids": [
+        "b48_s1",
+        "b48_s2",
+        "b48_s3"
+      ],
+      "source_collision_example_index": 7,
+      "source_row_indices": [
+        59,
+        75,
+        91
+      ],
+      "verification_flags": {
+        "group_has_at_least_two_distinct_samples": true,
+        "recorded_samples_match_recomputed_group": true,
+        "row_count_matches": true,
+        "same_bit_size_leakage_model_and_value": true
+      }
+    },
+    {
+      "key": [
+        48,
+        "residue",
+        16,
+        4
+      ],
+      "row_count": 2,
+      "sample_ids": [
+        "b48_s1",
+        "b48_s2"
+      ],
+      "source_collision_example_index": 8,
+      "source_row_indices": [
+        49,
+        65
+      ],
+      "verification_flags": {
+        "group_has_at_least_two_distinct_samples": true,
+        "recorded_samples_match_recomputed_group": true,
+        "row_count_matches": true,
+        "same_bit_size_leakage_model_and_value": true
+      }
+    },
+    {
+      "key": [
+        48,
+        "residue",
+        64,
+        4
+      ],
+      "row_count": 2,
+      "sample_ids": [
+        "b48_s1",
+        "b48_s2"
+      ],
+      "source_collision_example_index": 9,
+      "source_row_indices": [
+        50,
+        66
+      ],
+      "verification_flags": {
+        "group_has_at_least_two_distinct_samples": true,
+        "recorded_samples_match_recomputed_group": true,
+        "row_count_matches": true,
+        "same_bit_size_leakage_model_and_value": true
+      }
+    }
+  ],
+  "exact_d_baseline_checks": [
+    {
+      "D": 84162276,
+      "bit_size": 32,
+      "recovered_factors": [
+        55997,
+        65171
+      ],
+      "sample_id": "b32_s1",
+      "source_row_index": 0,
+      "sqrt_D": 9174,
+      "sqrt_D_plus_4N": 121168,
+      "verification_flags": {
+        "D_is_square": true,
+        "D_matches_sample": true,
+        "D_plus_4N_is_square": true,
+        "factors_match_sample_record": true,
+        "multiply_to_N": true,
+        "parity_integral": true,
+        "row_factor_valid": true,
+        "row_status_recovered": true
+      }
+    },
+    {
+      "D": 341288676,
+      "bit_size": 32,
+      "recovered_factors": [
+        44027,
+        62501
+      ],
+      "sample_id": "b32_s2",
+      "source_row_index": 16,
+      "sqrt_D": 18474,
+      "sqrt_D_plus_4N": 106528,
+      "verification_flags": {
+        "D_is_square": true,
+        "D_matches_sample": true,
+        "D_plus_4N_is_square": true,
+        "factors_match_sample_record": true,
+        "multiply_to_N": true,
+        "parity_integral": true,
+        "row_factor_valid": true,
+        "row_status_recovered": true
+      }
+    },
+    {
+      "D": 334743616,
+      "bit_size": 32,
+      "recovered_factors": [
+        39191,
+        57487
+      ],
+      "sample_id": "b32_s3",
+      "source_row_index": 32,
+      "sqrt_D": 18296,
+      "sqrt_D_plus_4N": 96678,
+      "verification_flags": {
+        "D_is_square": true,
+        "D_matches_sample": true,
+        "D_plus_4N_is_square": true,
+        "factors_match_sample_record": true,
+        "multiply_to_N": true,
+        "parity_integral": true,
+        "row_factor_valid": true,
+        "row_status_recovered": true
+      }
+    },
+    {
+      "D": 2147883700356,
+      "bit_size": 48,
+      "recovered_factors": [
+        13548533,
+        15014099
+      ],
+      "sample_id": "b48_s1",
+      "source_row_index": 48,
+      "sqrt_D": 1465566,
+      "sqrt_D_plus_4N": 28562632,
+      "verification_flags": {
+        "D_is_square": true,
+        "D_matches_sample": true,
+        "D_plus_4N_is_square": true,
+        "factors_match_sample_record": true,
+        "multiply_to_N": true,
+        "parity_integral": true,
+        "row_factor_valid": true,
+        "row_status_recovered": true
+      }
+    },
+    {
+      "D": 8302431383236,
+      "bit_size": 48,
+      "recovered_factors": [
+        12917453,
+        15798847
+      ],
+      "sample_id": "b48_s2",
+      "source_row_index": 64,
+      "sqrt_D": 2881394,
+      "sqrt_D_plus_4N": 28716300,
+      "verification_flags": {
+        "D_is_square": true,
+        "D_matches_sample": true,
+        "D_plus_4N_is_square": true,
+        "factors_match_sample_record": true,
+        "multiply_to_N": true,
+        "parity_integral": true,
+        "row_factor_valid": true,
+        "row_status_recovered": true
+      }
+    },
+    {
+      "D": 8936488444816,
+      "bit_size": 48,
+      "recovered_factors": [
+        12467677,
+        15457073
+      ],
+      "sample_id": "b48_s3",
+      "source_row_index": 80,
+      "sqrt_D": 2989396,
+      "sqrt_D_plus_4N": 27924750,
+      "verification_flags": {
+        "D_is_square": true,
+        "D_matches_sample": true,
+        "D_plus_4N_is_square": true,
+        "factors_match_sample_record": true,
+        "multiply_to_N": true,
+        "parity_integral": true,
+        "row_factor_valid": true,
+        "row_status_recovered": true
+      }
+    },
+    {
+      "D": 1692385852661305344,
+      "bit_size": 64,
+      "recovered_factors": [
+        2857792151,
+        4158709463
+      ],
+      "sample_id": "b64_s1",
+      "source_row_index": 96,
+      "sqrt_D": 1300917312,
+      "sqrt_D_plus_4N": 7016501614,
+      "verification_flags": {
+        "D_is_square": true,
+        "D_matches_sample": true,
+        "D_plus_4N_is_square": true,
+        "factors_match_sample_record": true,
+        "multiply_to_N": true,
+        "parity_integral": true,
+        "row_factor_valid": true,
+        "row_status_recovered": true
+      }
+    },
+    {
+      "D": 882258509153268900,
+      "bit_size": 64,
+      "recovered_factors": [
+        2707430569,
+        3646716739
+      ],
+      "sample_id": "b64_s2",
+      "source_row_index": 112,
+      "sqrt_D": 939286170,
+      "sqrt_D_plus_4N": 6354147308,
+      "verification_flags": {
+        "D_is_square": true,
+        "D_matches_sample": true,
+        "D_plus_4N_is_square": true,
+        "factors_match_sample_record": true,
+        "multiply_to_N": true,
+        "parity_integral": true,
+        "row_factor_valid": true,
+        "row_status_recovered": true
+      }
+    },
+    {
+      "D": 3999468769639027344,
+      "bit_size": 64,
+      "recovered_factors": [
+        2236815281,
+        4236682469
+      ],
+      "sample_id": "b64_s3",
+      "source_row_index": 128,
+      "sqrt_D": 1999867188,
+      "sqrt_D_plus_4N": 6473497750,
+      "verification_flags": {
+        "D_is_square": true,
+        "D_matches_sample": true,
+        "D_plus_4N_is_square": true,
+        "factors_match_sample_record": true,
+        "multiply_to_N": true,
+        "parity_integral": true,
+        "row_factor_valid": true,
+        "row_status_recovered": true
+      }
+    },
+    {
+      "D": 3488978528845288706304,
+      "bit_size": 80,
+      "recovered_factors": [
+        756723505961,
+        815791081913
+      ],
+      "sample_id": "b80_s1",
+      "source_row_index": 144,
+      "sqrt_D": 59067575952,
+      "sqrt_D_plus_4N": 1572514587874,
+      "verification_flags": {
+        "D_is_square": true,
+        "D_matches_sample": true,
+        "D_plus_4N_is_square": true,
+        "factors_match_sample_record": true,
+        "multiply_to_N": true,
+        "parity_integral": true,
+        "row_factor_valid": true,
+        "row_status_recovered": true
+      }
+    },
+    {
+      "D": 94002001232439526689024,
+      "bit_size": 80,
+      "recovered_factors": [
+        668390078981,
+        974987536949
+      ],
+      "sample_id": "b80_s2",
+      "source_row_index": 160,
+      "sqrt_D": 306597457968,
+      "sqrt_D_plus_4N": 1643377615930,
+      "verification_flags": {
+        "D_is_square": true,
+        "D_matches_sample": true,
+        "D_plus_4N_is_square": true,
+        "factors_match_sample_record": true,
+        "multiply_to_N": true,
+        "parity_integral": true,
+        "row_factor_valid": true,
+        "row_status_recovered": true
+      }
+    },
+    {
+      "D": 164864465494186951776196,
+      "bit_size": 80,
+      "recovered_factors": [
+        664296854017,
+        1070331908531
+      ],
+      "sample_id": "b80_s3",
+      "source_row_index": 176,
+      "sqrt_D": 406035054514,
+      "sqrt_D_plus_4N": 1734628762548,
+      "verification_flags": {
+        "D_is_square": true,
+        "D_matches_sample": true,
+        "D_plus_4N_is_square": true,
+        "factors_match_sample_record": true,
+        "multiply_to_N": true,
+        "parity_integral": true,
+        "row_factor_valid": true,
+        "row_status_recovered": true
+      }
+    },
+    {
+      "D": 7566137799361813360101611584,
+      "bit_size": 96,
+      "recovered_factors": [
+        175212633816139,
+        262196182831811
+      ],
+      "sample_id": "b96_s1",
+      "source_row_index": 192,
+      "sqrt_D": 86983549015672,
+      "sqrt_D_plus_4N": 437408816647950,
+      "verification_flags": {
+        "D_is_square": true,
+        "D_matches_sample": true,
+        "D_plus_4N_is_square": true,
+        "factors_match_sample_record": true,
+        "multiply_to_N": true,
+        "parity_integral": true,
+        "row_factor_valid": true,
+        "row_status_recovered": true
+      }
+    },
+    {
+      "D": 9702308473459469604244892736,
+      "bit_size": 96,
+      "recovered_factors": [
+        157002171219269,
+        255502468038413
+      ],
+      "sample_id": "b96_s2",
+      "source_row_index": 208,
+      "sqrt_D": 98500296819144,
+      "sqrt_D_plus_4N": 412504639257682,
+      "verification_flags": {
+        "D_is_square": true,
+        "D_matches_sample": true,
+        "D_plus_4N_is_square": true,
+        "factors_match_sample_record": true,
+        "multiply_to_N": true,
+        "parity_integral": true,
+        "row_factor_valid": true,
+        "row_status_recovered": true
+      }
+    },
+    {
+      "D": 1543620096868362140043116100,
+      "bit_size": 96,
+      "recovered_factors": [
+        185109205592189,
+        224398136563499
+      ],
+      "sample_id": "b96_s3",
+      "source_row_index": 224,
+      "sqrt_D": 39288930971310,
+      "sqrt_D_plus_4N": 409507342155688,
+      "verification_flags": {
+        "D_is_square": true,
+        "D_matches_sample": true,
+        "D_plus_4N_is_square": true,
+        "factors_match_sample_record": true,
+        "multiply_to_N": true,
+        "parity_integral": true,
+        "row_factor_valid": true,
+        "row_status_recovered": true
+      }
+    }
+  ],
+  "fixed_sample_witnesses": [
+    {
+      "bit_size": 32,
+      "candidate_d_bounds": {
+        "high": 1073676289,
+        "low": 0
+      },
+      "candidate_examples": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "candidate_space_size": 1073676290,
+      "leak_value": "0:0",
+      "leakage_model": "high_bits",
+      "parameters": {
+        "d_bit_length": 27,
+        "known_bits": 0,
+        "known_fraction": 0.0,
+        "leak_value": "0:0",
+        "prefix": 0
+      },
+      "sample_id": "b32_s1",
+      "source_row_index": 6,
+      "verification_flags": {
+        "all_examples_inside_bounds_and_match_leakage": true,
+        "candidate_examples_nonempty": true,
+        "candidate_space_multiple": true
+      }
+    },
+    {
+      "bit_size": 48,
+      "candidate_d_bounds": {
+        "high": 70368727400449,
+        "low": 0
+      },
+      "candidate_examples": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "candidate_space_size": 70368727400450,
+      "leak_value": "0:0",
+      "leakage_model": "high_bits",
+      "parameters": {
+        "d_bit_length": 41,
+        "known_bits": 0,
+        "known_fraction": 0.0,
+        "leak_value": "0:0",
+        "prefix": 0
+      },
+      "sample_id": "b48_s1",
+      "source_row_index": 54,
+      "verification_flags": {
+        "all_examples_inside_bounds_and_match_leakage": true,
+        "candidate_examples_nonempty": true,
+        "candidate_space_multiple": true
+      }
+    },
+    {
+      "bit_size": 64,
+      "candidate_d_bounds": {
+        "high": 4611686014132420609,
+        "low": 0
+      },
+      "candidate_examples": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "candidate_space_size": 4611686014132420610,
+      "leak_value": "0:0",
+      "leakage_model": "high_bits",
+      "parameters": {
+        "d_bit_length": 61,
+        "known_bits": 0,
+        "known_fraction": 0.0,
+        "leak_value": "0:0",
+        "prefix": 0
+      },
+      "sample_id": "b64_s1",
+      "source_row_index": 102,
+      "verification_flags": {
+        "all_examples_inside_bounds_and_match_leakage": true,
+        "candidate_examples_nonempty": true,
+        "candidate_space_multiple": true
+      }
+    },
+    {
+      "bit_size": 80,
+      "candidate_d_bounds": {
+        "high": 302231454902557782048769,
+        "low": 0
+      },
+      "candidate_examples": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "candidate_space_size": 302231454902557782048770,
+      "leak_value": "0:0",
+      "leakage_model": "high_bits",
+      "parameters": {
+        "d_bit_length": 72,
+        "known_bits": 0,
+        "known_fraction": 0.0,
+        "leak_value": "0:0",
+        "prefix": 0
+      },
+      "sample_id": "b80_s1",
+      "source_row_index": 150,
+      "verification_flags": {
+        "all_examples_inside_bounds_and_match_leakage": true,
+        "candidate_examples_nonempty": true,
+        "candidate_space_multiple": true
+      }
+    },
+    {
+      "bit_size": 96,
+      "candidate_d_bounds": {
+        "high": 19807040628565802923409276929,
+        "low": 0
+      },
+      "candidate_examples": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "candidate_space_size": 19807040628565802923409276930,
+      "leak_value": "0:0",
+      "leakage_model": "high_bits",
+      "parameters": {
+        "d_bit_length": 93,
+        "known_bits": 0,
+        "known_fraction": 0.0,
+        "leak_value": "0:0",
+        "prefix": 0
+      },
+      "sample_id": "b96_s1",
+      "source_row_index": 198,
+      "verification_flags": {
+        "all_examples_inside_bounds_and_match_leakage": true,
+        "candidate_examples_nonempty": true,
+        "candidate_space_multiple": true
+      }
+    },
+    {
+      "bit_size": 32,
+      "candidate_d_bounds": {
+        "high": 1073676289,
+        "low": 0
+      },
+      "candidate_examples": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "candidate_space_size": 1073676290,
+      "leak_value": "0:0",
+      "leakage_model": "low_bits",
+      "parameters": {
+        "d_bit_length": 27,
+        "known_bits": 0,
+        "known_fraction": 0.0,
+        "leak_value": "0:0",
+        "modulus": 1,
+        "suffix": 0
+      },
+      "sample_id": "b32_s1",
+      "source_row_index": 11,
+      "verification_flags": {
+        "all_examples_inside_bounds_and_match_leakage": true,
+        "candidate_examples_nonempty": true,
+        "candidate_space_multiple": true
+      }
+    },
+    {
+      "bit_size": 48,
+      "candidate_d_bounds": {
+        "high": 70368727400449,
+        "low": 0
+      },
+      "candidate_examples": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "candidate_space_size": 70368727400450,
+      "leak_value": "0:0",
+      "leakage_model": "low_bits",
+      "parameters": {
+        "d_bit_length": 41,
+        "known_bits": 0,
+        "known_fraction": 0.0,
+        "leak_value": "0:0",
+        "modulus": 1,
+        "suffix": 0
+      },
+      "sample_id": "b48_s1",
+      "source_row_index": 59,
+      "verification_flags": {
+        "all_examples_inside_bounds_and_match_leakage": true,
+        "candidate_examples_nonempty": true,
+        "candidate_space_multiple": true
+      }
+    },
+    {
+      "bit_size": 64,
+      "candidate_d_bounds": {
+        "high": 4611686014132420609,
+        "low": 0
+      },
+      "candidate_examples": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "candidate_space_size": 4611686014132420610,
+      "leak_value": "0:0",
+      "leakage_model": "low_bits",
+      "parameters": {
+        "d_bit_length": 61,
+        "known_bits": 0,
+        "known_fraction": 0.0,
+        "leak_value": "0:0",
+        "modulus": 1,
+        "suffix": 0
+      },
+      "sample_id": "b64_s1",
+      "source_row_index": 107,
+      "verification_flags": {
+        "all_examples_inside_bounds_and_match_leakage": true,
+        "candidate_examples_nonempty": true,
+        "candidate_space_multiple": true
+      }
+    },
+    {
+      "bit_size": 80,
+      "candidate_d_bounds": {
+        "high": 302231454902557782048769,
+        "low": 0
+      },
+      "candidate_examples": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "candidate_space_size": 302231454902557782048770,
+      "leak_value": "0:0",
+      "leakage_model": "low_bits",
+      "parameters": {
+        "d_bit_length": 72,
+        "known_bits": 0,
+        "known_fraction": 0.0,
+        "leak_value": "0:0",
+        "modulus": 1,
+        "suffix": 0
+      },
+      "sample_id": "b80_s1",
+      "source_row_index": 155,
+      "verification_flags": {
+        "all_examples_inside_bounds_and_match_leakage": true,
+        "candidate_examples_nonempty": true,
+        "candidate_space_multiple": true
+      }
+    },
+    {
+      "bit_size": 96,
+      "candidate_d_bounds": {
+        "high": 19807040628565802923409276929,
+        "low": 0
+      },
+      "candidate_examples": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "candidate_space_size": 19807040628565802923409276930,
+      "leak_value": "0:0",
+      "leakage_model": "low_bits",
+      "parameters": {
+        "d_bit_length": 93,
+        "known_bits": 0,
+        "known_fraction": 0.0,
+        "leak_value": "0:0",
+        "modulus": 1,
+        "suffix": 0
+      },
+      "sample_id": "b96_s1",
+      "source_row_index": 203,
+      "verification_flags": {
+        "all_examples_inside_bounds_and_match_leakage": true,
+        "candidate_examples_nonempty": true,
+        "candidate_space_multiple": true
+      }
+    },
+    {
+      "bit_size": 32,
+      "candidate_d_bounds": {
+        "high": 1073676289,
+        "low": 0
+      },
+      "candidate_examples": [
+        4,
+        20,
+        36,
+        52,
+        68
+      ],
+      "candidate_space_size": 67104768,
+      "leak_value": 4,
+      "leakage_model": "residue",
+      "parameters": {
+        "leak_value": 4,
+        "modulus": 16,
+        "residue": 4
+      },
+      "sample_id": "b32_s1",
+      "source_row_index": 1,
+      "verification_flags": {
+        "all_examples_inside_bounds_and_match_leakage": true,
+        "candidate_examples_nonempty": true,
+        "candidate_space_multiple": true
+      }
+    },
+    {
+      "bit_size": 48,
+      "candidate_d_bounds": {
+        "high": 70368727400449,
+        "low": 0
+      },
+      "candidate_examples": [
+        4,
+        20,
+        36,
+        52,
+        68
+      ],
+      "candidate_space_size": 4398045462528,
+      "leak_value": 4,
+      "leakage_model": "residue",
+      "parameters": {
+        "leak_value": 4,
+        "modulus": 16,
+        "residue": 4
+      },
+      "sample_id": "b48_s1",
+      "source_row_index": 49,
+      "verification_flags": {
+        "all_examples_inside_bounds_and_match_leakage": true,
+        "candidate_examples_nonempty": true,
+        "candidate_space_multiple": true
+      }
+    },
+    {
+      "bit_size": 64,
+      "candidate_d_bounds": {
+        "high": 4611686014132420609,
+        "low": 0
+      },
+      "candidate_examples": [
+        0,
+        16,
+        32,
+        48,
+        64
+      ],
+      "candidate_space_size": 288230375883276289,
+      "leak_value": 0,
+      "leakage_model": "residue",
+      "parameters": {
+        "leak_value": 0,
+        "modulus": 16,
+        "residue": 0
+      },
+      "sample_id": "b64_s1",
+      "source_row_index": 97,
+      "verification_flags": {
+        "all_examples_inside_bounds_and_match_leakage": true,
+        "candidate_examples_nonempty": true,
+        "candidate_space_multiple": true
+      }
+    },
+    {
+      "bit_size": 80,
+      "candidate_d_bounds": {
+        "high": 302231454902557782048769,
+        "low": 0
+      },
+      "candidate_examples": [
+        0,
+        16,
+        32,
+        48,
+        64
+      ],
+      "candidate_space_size": 18889465931409861378049,
+      "leak_value": 0,
+      "leakage_model": "residue",
+      "parameters": {
+        "leak_value": 0,
+        "modulus": 16,
+        "residue": 0
+      },
+      "sample_id": "b80_s1",
+      "source_row_index": 145,
+      "verification_flags": {
+        "all_examples_inside_bounds_and_match_leakage": true,
+        "candidate_examples_nonempty": true,
+        "candidate_space_multiple": true
+      }
+    },
+    {
+      "bit_size": 96,
+      "candidate_d_bounds": {
+        "high": 19807040628565802923409276929,
+        "low": 0
+      },
+      "candidate_examples": [
+        0,
+        16,
+        32,
+        48,
+        64
+      ],
+      "candidate_space_size": 1237940039285362682713079809,
+      "leak_value": 0,
+      "leakage_model": "residue",
+      "parameters": {
+        "leak_value": 0,
+        "modulus": 16,
+        "residue": 0
+      },
+      "sample_id": "b96_s1",
+      "source_row_index": 193,
+      "verification_flags": {
+        "all_examples_inside_bounds_and_match_leakage": true,
+        "candidate_examples_nonempty": true,
+        "candidate_space_multiple": true
+      }
+    }
+  ],
+  "metadata": {
+    "excluded_claims": [
+      "ordinary RSA moduli leak D",
+      "practical RSA break",
+      "asymptotic speed-up",
+      "Coppersmith applicability",
+      "GNFS relevance",
+      "GPU or remote-compute result"
+    ],
+    "scope": "finite CPU-local certificate for P015-W01 generated rows; exact-D recovery is for fixed N with explicit D, and ambiguity is bounded to selected W01 residue/high-bit/low-bit witnesses",
+    "selection_rule": "one fixed-sample multiple-candidate witness per leakage model and bit size when available, plus all W01 recorded cross-sample collision examples",
+    "source": "problem_15_discriminant_residue_ambiguity_barrier/workstreams/P015-W01-discriminant-residue-catalogue/discriminant_residue_catalogue_results.json",
+    "work_order_id": "P015-W02-exact-d-proof-and-ambiguity-certificate"
+  },
+  "source_summary_verified": {
+    "baseline_failures": 0,
+    "bit_sizes": [
+      32,
+      48,
+      64,
+      80,
+      96
+    ],
+    "cross_sample_collision_witnesses": 23,
+    "fixed_sample_ambiguity_witnesses": 195,
+    "row_count": 240,
+    "sample_count": 15
+  },
+  "verification_summary": {
+    "all_verification_flags_passed": true,
+    "model_counts": {
+      "high_bits": 75,
+      "low_bits": 75,
+      "residue": 75
+    },
+    "selected_fixed_sample_witnesses": 15,
+    "verified_cross_sample_collision_examples": 10,
+    "verified_exact_d_baseline_rows": 15,
+    "verified_non_baseline_rows": 225
+  }
+}

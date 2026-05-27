@@ -1,0 +1,150 @@
+{
+  "artifacts": [
+    {
+      "blockers": [],
+      "claim_boundary": "Finite denial minimization over completed toy RSA-semiprime P679 and P011 artifacts only. No new factor search, certificate discovery, leakage discovery, Coppersmith/lattice/GNFS execution, GPU, remote compute, paid API, private credential, bounty, leaderboard, or practical RSA-break claim.",
+      "counters": {
+        "accepted_retained_positive_rows": 136,
+        "aggregate_count_acceptance_count": 0,
+        "coppersmith_execution_count": 0,
+        "denial_reason_classes": 12,
+        "denied_row_count": 2625,
+        "duplicate_predecessor_rows_promoted": 0,
+        "factor_search_count": 0,
+        "family_count": 7,
+        "field_inference_count": 0,
+        "filename_hash_or_row_order_acceptance_count": 0,
+        "full_denial_group_count": 1711,
+        "gnfs_execution_count": 0,
+        "graph_adjacency_acceptance_count": 0,
+        "inferred_row_identity_count": 0,
+        "invented_field_count": 0,
+        "invented_product_payload_count": 0,
+        "invented_row_identity_count": 0,
+        "invented_source_identity_count": 0,
+        "invented_witness_link_count": 0,
+        "lattice_reduction_execution_count": 0,
+        "minimal_counterexample_rows": 80,
+        "missing_input_count": 0,
+        "normalized_p679_rows": 2761,
+        "p011_validator_acceptance_count_for_denials": 0,
+        "p664_bridge_link_only_row_count": 160,
+        "p679_rows_promoted_as_new_factor_evidence": 0,
+        "raw_denial_reason_classes": 464,
+        "remote_or_gpu_execution_count": 0,
+        "schema_label_acceptance_count": 0,
+        "solver_execution_count": 0,
+        "summary_negative_or_blocker_count": 2465,
+        "theorem_label_acceptance_count": 0,
+        "unparsable_input_count": 0,
+        "unsupported_factor_claims": 0
+      },
+      "duplicate_boundary": {
+        "duplicate_predecessor_rows_promoted": 0,
+        "nonduplicate_delta": "row-local minimal denial corpus over nonaccepted P679 rows, complementary to P722 accepted-row replay",
+        "p679_rows_promoted_as_new_factor_evidence": 0
+      },
+      "id": "P723-W01-p679-denial-reason-minimal-counterexample-corpus",
+      "input_paths": [
+        "agent_scheduler/RESEARCH_AGENT_SYSTEM.md",
+        "agent_scheduler/PAPER_DEVELOPMENT_PROTOCOL.md",
+        "agent_scheduler/prompts/worker_turn_v2.md",
+        "../reports/portfolio_graph/portfolio_graph.md",
+        "../reports/portfolio_graph/duplicate_risk_report.md",
+        "../reports/portfolio_graph/watch_status.json",
+        "../reports/research_directions/research_directions.md",
+        "../reports/research_directions/archive_index.md",
+        "../reports/research_directions/research_directions.json",
+        "../reports/research_directions/papers/certificate_multiplier_controls.md",
+        "problem_679_family_boundary_p011_factor_certificate_witness_checker/workstreams/P679-W01-family-boundary-p011-witness-checker/report.json",
+        "problem_679_family_boundary_p011_factor_certificate_witness_checker/workstreams/P679-W01-family-boundary-p011-witness-checker/p011_witness_rows.csv",
+        "problem_643_retained_certificate_minimal_field_schema/workstreams/P643-W01-retained-certificate-minimal-field-schema/report.json",
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/validate_certificates.py",
+        "problem_722_p679_accepted_witness_validator_replay_manifest/PROBLEM.yaml",
+        "problem_722_p679_accepted_witness_validator_replay_manifest/work_orders/P722-W01-p679-accepted-witness-validator-replay.yaml"
+      ],
+      "output_paths": [
+        {
+          "path": "problem_723_p679_denial_reason_minimal_counterexample_corpus/workstreams/P723-W01-p679-denial-reason-minimal-counterexample-corpus/build_p679_denial_minimizer.py",
+          "sha256": "5136d6653428555adcbefdcc897a428e968c2cf77fd0284a3e9247a1afa5b03c"
+        },
+        {
+          "path": "problem_723_p679_denial_reason_minimal_counterexample_corpus/workstreams/P723-W01-p679-denial-reason-minimal-counterexample-corpus/report.json",
+          "sha256": "7838ff9c838340a535813bb1277d8fd465da269d330b7db532c7c3bd859f0dde"
+        },
+        {
+          "path": "problem_723_p679_denial_reason_minimal_counterexample_corpus/workstreams/P723-W01-p679-denial-reason-minimal-counterexample-corpus/p679_minimal_denial_rows.csv",
+          "sha256": "805581601213343c528411a4fdb45035760cbce22cf105431727cb7aef195e5c"
+        },
+        {
+          "path": "problem_723_p679_denial_reason_minimal_counterexample_corpus/workstreams/P723-W01-p679-denial-reason-minimal-counterexample-corpus/P679DenialReasonMinimalCounterexamples.lean",
+          "sha256": "039d78dbd1460cb94c5d4fe13013bfba03a791f31c4c547e5e80dd382c19e2e8"
+        },
+        {
+          "path": "problem_723_p679_denial_reason_minimal_counterexample_corpus/workstreams/P723-W01-p679-denial-reason-minimal-counterexample-corpus/RESULT.md",
+          "sha256": "0f5a586a0a2892872bc36e1fc22ce58d8bd8a6f3a5289e2739eea61f4b6d5559"
+        },
+        {
+          "path": "problem_723_p679_denial_reason_minimal_counterexample_corpus/STATUS.md",
+          "sha256": "184d02a58e82258796e8eb82c18d6b41e89c44d772a2af0dd53cc734df73c9a2"
+        },
+        {
+          "path": "problem_723_p679_denial_reason_minimal_counterexample_corpus/CLAIMS.yaml",
+          "sha256": "9cad9adb8c69ed0769d3fd8681ff60934328daf95fffc7db004046d47a045f54"
+        },
+        {
+          "path": "problem_723_p679_denial_reason_minimal_counterexample_corpus/BACKLOG.md",
+          "sha256": "a99d46aa1d6020b9883d7d3b7f9b880bdc54c077247a8e6215dfd954baee86cc"
+        },
+        {
+          "path": "problem_723_p679_denial_reason_minimal_counterexample_corpus/HANDOFF.md",
+          "sha256": "0fac960a9a096afbc8a3432bc9d5a2db1b6ef8f6b972a837e8ea8bfde0db75ca"
+        },
+        {
+          "path": "problem_723_p679_denial_reason_minimal_counterexample_corpus/PAPER_PLAN.md",
+          "sha256": "86e04c1d097f16c42868aeb41b7ac51f28961ae0535b03926728f228b1858d74"
+        },
+        {
+          "path": "problem_723_p679_denial_reason_minimal_counterexample_corpus/WORKING_PAPER.md",
+          "sha256": "c889f099db6631a7fefeb864cd332b79ec129518e0e575fb4a55a25d8c1eb012"
+        },
+        {
+          "path": "problem_723_p679_denial_reason_minimal_counterexample_corpus/DEAD_END_LEDGER.md",
+          "sha256": "0c25ee72318c33c67ca4ada7ac24e36f0eec218d1d0c4aaf93845db9fc803f8f"
+        },
+        {
+          "path": "problem_723_p679_denial_reason_minimal_counterexample_corpus/PROBLEM.yaml",
+          "sha256": "c89f91dbfbd21eb8b882c3fb6900c7a02153ded1437160883189ddc417780b8a"
+        },
+        {
+          "path": "problem_723_p679_denial_reason_minimal_counterexample_corpus/work_orders/P723-W01-p679-denial-reason-minimal-counterexample-corpus.yaml",
+          "sha256": "6e0033bddf6be0b5132680cf904d5590d4ab5131b4310a5d23a7eb4ea1ba14e2"
+        },
+        {
+          "path": "problem_723_p679_denial_reason_minimal_counterexample_corpus/manager_reviews/20260525T080543Z_initial_manager_review.md",
+          "sha256": "39fdc1b8e60eb0cfd6c25894319bfdd0890e55a48b1540bc843560469cf7e85b"
+        },
+        {
+          "path": "problem_723_p679_denial_reason_minimal_counterexample_corpus/manager_reviews/20260525T084424Z_consolidation_review.md",
+          "sha256": "467ed56a429fa9159b67548ad2a0c521af3ef7d0680e595e7d3eac9d8055c497"
+        }
+      ],
+      "publication_effect": "adds mixed JSON/CSV/Lean negative-control evidence for the certificate_multiplier_controls lane",
+      "schema_version": "p723_p679_denial_reason_minimal_counterexample_manifest_v1",
+      "status": "complete",
+      "type": "worker_artifact",
+      "validation": [
+        "python3 build_p679_denial_minimizer.py with the work-order arguments",
+        "python3 -m json.tool report.json",
+        "python3 CSV header/nonempty parse check",
+        "lean P679DenialReasonMinimalCounterexamples.lean",
+        "python3 -m json.tool artifacts/manifest.json",
+        "rg forbidden-token scan over W01 workstream"
+      ]
+    }
+  ],
+  "created_at": "2026-05-25T08:03:20Z",
+  "problem": "problem_723",
+  "updated_at": "2026-05-25T08:44:24Z",
+  "work_order_id": "P723-W01-p679-denial-reason-minimal-counterexample-corpus"
+}

@@ -1,0 +1,137 @@
+{
+  "artifacts": [
+    {
+      "commands": [
+        "python3 problem_244_cross_family_endpoint_constructor_minimality_audit/workstreams/P244-W01-cross-family-constructor-minimality-audit/p244_constructor_minimality_audit.py --self-test --update-manifest"
+      ],
+      "constructor_counts": {
+        "certificate_retained": 7,
+        "direct_divisibility": 5,
+        "endpoint_payload_present": 34,
+        "exact_square_endpoint": 7,
+        "nontrivial_gcd_endpoint": 5
+      },
+      "deletion_row_counts": {
+        "all_positive_constructors_deleted": 53,
+        "single_constructor_deleted": 58,
+        "total": 111
+      },
+      "deletion_verdict_counts": {
+        "denied_after_last_positive_constructor_deleted": 101,
+        "still_supported_by_retained_positive_constructor": 10
+      },
+      "inputs": {
+        "problem_224_endpoint_payload_deletion_monotonicity_formal_barrier/workstreams/P224-W01-endpoint-payload-deletion-monotonicity/p224_endpoint_payload_deletion_monotonicity_report.json": "157ea283ae75feebc125d7c052347f1955ad90da0d7ede04dddec58867d80774",
+        "problem_227_cross_family_endpoint_evidence_triage_refresh/workstreams/P227-W01-cross-family-endpoint-evidence-refresh-matrix/p227_cross_family_endpoint_evidence_refresh_report.json": "dd83bb2b00b9eace35cdb2f1fd277a72f126899a56bf3420254e5d93c0088ea6",
+        "problem_232_factor_certificate_mutation_lean_guard/workstreams/P232-W01-factor-certificate-mutation-lean-guard/mutation_guard_report.json": "f5bf3b50d685491abd89ce30452733278b43550d0cdfc0c1cdfa1340c0add9fa",
+        "problem_236_cross_family_endpoint_schema_lean_core/workstreams/P236-W01-cross-family-endpoint-schema-lean-core/p236_constructor_table.csv": "d2d038c5253a8c2cf99e9e137aa4431a99cef67190d9d71d1ab9a15ae8b61bc5",
+        "problem_236_cross_family_endpoint_schema_lean_core/workstreams/P236-W01-cross-family-endpoint-schema-lean-core/p236_endpoint_schema_report.json": "f59c29c7d08cb0a3f2abd5c4755730da17000091a33a4417bcca0aef2df927c5",
+        "problem_237_modular_sqrt_residue_reason_code_dictionary_formalization/workstreams/P237-W01-reason-code-dictionary-lean-skeleton/p237_reason_code_dictionary_report.json": "b26042c8f897ff9b289caefaccc8b5ffd36302a5d66ceef914dc3cc66e50125d"
+      },
+      "outputs": {
+        "checker": {
+          "path": "problem_244_cross_family_endpoint_constructor_minimality_audit/workstreams/P244-W01-cross-family-constructor-minimality-audit/p244_constructor_minimality_audit.py",
+          "sha256": "d90e50fee3aa3e17882949e1d977f41f2fa638db7961ad427492bb20e91dffb3"
+        },
+        "deletion_table": {
+          "path": "problem_244_cross_family_endpoint_constructor_minimality_audit/workstreams/P244-W01-cross-family-constructor-minimality-audit/p244_deletion_table.csv",
+          "sha256": "2f7795b0fc1c709c58334fb896f6825bdee2604f344392afdb1c17b6854e2998"
+        },
+        "report": {
+          "path": "problem_244_cross_family_endpoint_constructor_minimality_audit/workstreams/P244-W01-cross-family-constructor-minimality-audit/p244_constructor_minimality_report.json",
+          "sha256": "930e811f0b12f75d914b22a352888c9387507e5a21ebc7569df71cfefdcf7090"
+        },
+        "result": {
+          "path": "problem_244_cross_family_endpoint_constructor_minimality_audit/workstreams/P244-W01-cross-family-constructor-minimality-audit/RESULT.md",
+          "sha256": "b01583375fdb4dfd10a26099713f950e8b81a215f4df4a8bbd846719de736828"
+        }
+      },
+      "p236_bucket_counts": {
+        "schema_denied": 155,
+        "schema_supported": 53,
+        "supported_exactly_one_accepted_constructor": 48,
+        "supported_more_than_one_accepted_constructor": 5,
+        "total": 208
+      },
+      "promotion_drop_counters": {
+        "ambiguous_positive_constructor_name_count": 0,
+        "silent_source_drop_counts": {
+          "P224": 0,
+          "P227": 0,
+          "P232": 0,
+          "P237": 0
+        },
+        "unsupported_post_deletion_promotion_count": 0
+      },
+      "schema_version": "p244_constructor_minimality_audit_v1",
+      "self_test_status": "passed",
+      "source_coverage_checks": {
+        "P224": {
+          "row_count": 752,
+          "silent_source_drop_count": 0,
+          "source_record_counts": {
+            "P198": 345,
+            "P204": 20,
+            "P205": 4890,
+            "P214": 117,
+            "P216": 42,
+            "P217": 45,
+            "P219": 160
+          },
+          "unsupported_promotion_count": 0
+        },
+        "P227": {
+          "matrix_row_count": 28,
+          "silent_source_drop_count": 0,
+          "source_counts": {
+            "P208_matrix_rows": 42,
+            "P214_boundary_rows": 117,
+            "P216_mutation_rows": 42,
+            "P217_mutation_rows": 45,
+            "P219_mutation_rows": 160,
+            "P219_retained_P204_rows": 20
+          },
+          "unsupported_promotion_count": 0
+        },
+        "P232": {
+          "mutation_count": 42,
+          "silent_source_drop_count": 0,
+          "unsupported_promotion_count": 0,
+          "verdict_counts": {
+            "public_discovery": 3,
+            "rejected_endpoint_payload_missing": 3,
+            "rejected_private_seeded_only": 6,
+            "rejected_schema_invalid": 27,
+            "rejected_unsupported_public_claim": 3
+          }
+        },
+        "P237": {
+          "dictionary_label_counts": {
+            "direct_divisibility_endpoint": 0,
+            "endpoint_payload_present": 26,
+            "exact_square_endpoint": 30,
+            "modular_sqrt_branch_only": 838,
+            "nonunit_gcd_endpoint": 744,
+            "public_product_multiplicity_only": 1735,
+            "residue_contract_precondition": 2789,
+            "unsupported_residue_endpoint": 378
+          },
+          "permission_counts": {
+            "allow_endpoint_payload_present": 26,
+            "allow_exact_square_endpoint": 30,
+            "allow_nonunit_gcd_endpoint": 744,
+            "deny_modular_sqrt_branch_only": 838,
+            "deny_public_product_multiplicity_only": 1735,
+            "deny_residue_contract_precondition": 2789,
+            "deny_unsupported_residue_endpoint": 378
+          },
+          "silent_source_drop_count": 0,
+          "unsupported_promotion_count": 0
+        }
+      },
+      "work_order_id": "P244-W01-cross-family-constructor-minimality-audit"
+    }
+  ],
+  "created_at": "2026-05-23T07:35:38Z",
+  "problem": "problem_244"
+}

@@ -1,0 +1,61 @@
+problem:
+  id: problem_12
+  title: "Independent Mixed-Radix Leakage Thresholds"
+  slug: independent_mixed_radix_leakage_thresholds
+  created_at: 2026-05-21T18:42:52Z
+  source_candidate: "candidate_independent_mixed_radix_leakage_thresholds_20260521T183808Z"
+  contribution_route: "novel_factorization_route"
+  source_type: "self_originated"
+  summary: |-
+    Quantify when independent mixed-radix side information crosses from ambiguity to useful RSA semiprime recovery.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "empirical_demo"
+  success_metric: |-
+    A reproducible JSON table finds either a non-factor-equivalent mixed-radix threshold whose proxy beats direct enumeration by at least 10x on 48-96 bit samples, or ambiguity/search-cost witnesses proving no such threshold in the tested grid.
+  baseline: |-
+    P001/P007 show public N plus overlapping low-bit data does not provide an independent odd gap source; P010 shows truncated symmetric leaks mostly create search cost rather than new factor equations.
+  selection_score: "9"
+  selection_rationale: |-
+    Novelty/importance/tractability: it avoids reusing closed no-leak routes, tests the exact missing source called out by P001/P007, and has a falsifiable CPU-local metric.
+  first_artifact: |-
+    Build a benchmark varying k, odd modulus m, and residue source type, measuring candidate counts, direct enumeration cost, and Coppersmith proxy feasibility against P001/P007/P010 baselines.
+  claim_boundary: |-
+    Claims apply only to explicitly supplied independent mixed-radix leakage such as p mod 2^k plus gap mod m or p+q residue mod m. No result applies to ordinary RSA without that leakage source.
+  stop_condition: |-
+    Stop if every useful parameter requires enough independent leakage to recover p or p+q by direct enumeration with no Coppersmith advantage, or if results reproduce P007/P010 without a new source boundary.
+  paper_potential: |-
+    A compact threshold catalogue for when independent mixed-radix RSA leakage becomes useful, and when it is merely factor-equivalent precision in disguise.
+  next_thread_to_tug: |-
+    If a non-factor-equivalent threshold appears, hand the exact polynomial/residue system to a Coppersmith slot; otherwise preserve the threshold table as a leakage-source barrier.
+  right_problem_rationale: |-
+    It is RSA-semiprime-specific, starts from CPU-local enumeration, and can produce either a new side-information route or a precise barrier.
+  deprecation_check: |-
+    This is not a repeat of the public-product source gate: it assumes a named independent leakage channel and asks whether that channel is useful before any RSA-break claim.
+  source_motivation: |-
+    The closed Coppersmith and source-gate tracks repeatedly identify independent odd-modulus information as the missing ingredient; the active symmetric-leakage track warns that many leaks are already factor-equivalent.
+  data_and_compute_plan: |-
+    CPU-only exact enumeration over 32-96 bit balanced semiprimes and symbolic Coppersmith/Fermat search-cost accounting. Keep generated tables compact and reproducible; no lattice reduction unless a threshold clears the predeclared gate.
+  source_paths_or_urls:
+    - problem_1_coppersmith_shift_synthesis/STATUS.md
+    - problem_7_independent_odd_gap_source_gate/STATUS.md
+    - problem_10_symmetric_leakage_thresholds/STATUS.md
+    - problem_1_coppersmith_shift_synthesis/artifacts/coppersmith_system_summary.md
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: "2026-05-21T19:34:13Z"
+  closed_by: "problem_12_manager"
+  close_reason: "route exhausted after checked mixed-radix leakage threshold catalogue and residue-semantics barrier"
+  decision_basis: >-
+    Closed by manager review 2026-05-21T19:34:13Z: P012-W01 generated
+    1,125 deterministic CPU-local rows over 32-96 bit balanced RSA-style
+    semiprimes and found zero rows meeting the predeclared at-least-10x
+    Coppersmith follow-up gate over direct enumeration. P012-W02 derived the
+    exact gap_mod_m, sum_mod_m, and p_mod_m_control residue semantics and
+    reproduced all 1,125 W01 rows with zero mismatches as finite CRT candidate
+    classes for p modulo 2^k*m. No non-speculative RSA-factorization successor
+    remains inside the explicit independent mixed-radix leakage claim boundary
+    without widening into unearned Coppersmith/lattice work or ordinary-RSA
+    leakage claims.

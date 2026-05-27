@@ -1,0 +1,88 @@
+problem:
+  id: problem_94
+  title: "Relation Source-Field Completeness Gate"
+  slug: relation_source_field_completeness_gate
+  created_at: 2026-05-22T20:43:14Z
+  source_candidate: "candidate_relation_source_field_completeness_gate_20260522T134034Z"
+  contribution_route: "barrier_result"
+  source_type: "self_originated"
+  summary: |-
+    Define a machine-checkable source-field gate for relation-rank and dependency replay claims.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "empirical_demo"
+  success_metric: |-
+    A reproducible report classifies at least P018, P036, P061, and P073 fixture formats, with zero expected classification mismatches against known manager decisions and a concrete required-field table.
+  baseline: |-
+    P046 strict replay closure, P018 public relation-yield null model, P036 two-row rank-threshold replay, and P061 finite-list dependency kernel.
+  selection_score: "10"
+  selection_rationale: |-
+    Novelty: treats missing relation-stream fields as a formal claim boundary rather than a one-off closure. Importance: square-congruence relation work depends on replayable parity/exponent data. Tractability: JSON field audits and small fixture checks are local and deterministic.
+  first_artifact: |-
+    Build a CPU-local linter over stored relation-yield JSON shapes that classifies whether each row contains enough fields for dependency replay, strict certificate replay, or aggregate-only claims.
+  claim_boundary: |-
+    Claims are limited to artifact source-field completeness for relation/dependency replay. No relation generation, smoothness-yield improvement, dependency discovery speed-up, GNFS tuning, or practical RSA break is claimed.
+  stop_condition: |-
+    Stop if the linter cannot distinguish aggregate summaries from replayable relation rows, or if the result is only documentation without machine-checkable classification output.
+  paper_potential: |-
+    Short note potential: Define a machine-checkable source-field gate for relation-rank and dependency replay claims. For a non-specialist, the contribution is a checklist that distinguishes replayable square-congruence evidence from aggregate summaries that cannot support a factorization certificate.
+  next_thread_to_tug: |-
+    Package the checked W01 required-field table and P018/P036/P061/P073 classifications into a publication-ready table and compact note section without expanding the retained-field claim boundary.
+  right_problem_rationale: |-
+    Fits the frontier as a precise barrier around square-congruence relation claims and verifier boundaries.
+  deprecation_check: |-
+    Deprecate before promotion if an active or closed problem already covers this exact gate, if the first artifact cannot remain CPU-local or Lean-checkable, or if the claim would require bounties, leaderboards, routine GNFS tuning, GPU/remote acceleration, paid APIs, private credentials, or a practical RSA-break assertion beyond the stated boundary.
+  source_motivation: |-
+    P046 closed because P018 aggregate rows lacked per-relation parity/exponent fields for strict replay. A source-field completeness gate would give future relation-yield artifacts a precise acceptance checklist before any rank or dependency claim is promoted.
+  data_and_compute_plan: |-
+    CPU-local JSON linter over stored artifacts only; no new relation scans, remote compute, GPU work, paid APIs, private credentials, lattice sweeps, or GNFS tuning.
+  source_paths_or_urls:
+    - problem_46_all_recorded_p018_rank_replay_gate/STATUS.md
+    - problem_18_public_relation_yield_null_model/STATUS.md
+    - problem_36_relation_matrix_rank_threshold_gate/workstreams/P036-W01-relation-rank-threshold-replay/relation_rank_threshold_report.json
+    - problem_61_finite_list_dependency_certificate_kernel/workstreams/P061-W01-finite-list-dependency-kernel/finite_list_dependency_kernel.lean
+    - problem_73_dependency_mask_minimality_gate/STATUS.md
+  publication_triage:
+    schema_version: publication_triage_v1
+    source: manager_closure_review
+    abstract: |-
+      P094 is complete as a retained-field completeness gate for RSA square-congruence relation/dependency artifacts. A CPU-local linter and required-field table classify what stored artifact fields can support, and the W02 package turns that checked evidence into a paper-facing Markdown/JSON table. The finite covered sources are P018 W01 as aggregate-only relation yield, P036 W01 as bounded named-row rank-threshold replay, P061 W01 as a supplied finite-list dependency endpoint, and P073 W01/W02 as supplied-mask/minimality fixtures, with zero expected-vs-observed mismatches. This is a claim-boundary result, not a factoring advance.
+    what_happened: "P094-W01 completed the deterministic retained-field linter and W02 packaged the checked table for publication; manager verification re-ran the linter self-test and W02 packager, validated JSON outputs, and recorded W02 manifest digests."
+    why_it_matters: |-
+      P046 showed that aggregate relation-yield rows and capped certificate summaries can be useful for finite benchmarks while still being insufficient for strict rank/dependency replay. The checked W01 gate turns that lesson into a reusable acceptance table for future RSA relation artifacts, so rank, dependency, and square-congruence claims are not promoted unless the retained artifact actually contains the fields needed for the claimed replay.
+    stopped_because: |-
+      The predeclared retained-field linter success metric is met and the only
+      narrow follow-up, W02 publication-table packaging, is complete. Further
+      work inside P094 would either restate the table, widen to new source
+      coverage, or leave the claim boundary for relation generation,
+      dependency discovery, smoothness yield, GNFS/lattice work, or practical
+      RSA-break claims.
+    stop_category: goal_achieved
+    stop_label: "retained-field gate and paper table complete"
+    recommendation: section_in_publication
+    recommendation_label: "Use as verifier-boundary section or appendix"
+    meta_review_score_100: 74
+    novelty_usefulness_score_100: 82
+    progress_score_100: 100
+    confidence_score_100: 84
+    evidence_kind: empirical_evaluation
+    evidence_label: "CPU-local retained-field linter and W02 publication table with zero mismatches on P018/P036/P061/P073 fixtures"
+    started_at: "2026-05-22T20:43:14Z"
+    stopped_at: "2026-05-22T21:01:45Z"
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: "2026-05-22T21:01:45Z"
+  closed_by: "problem_94_manager"
+  close_reason: "success metric met; retained-field linter and publication table complete"
+  close_decision_basis: |-
+    P094-W01 met the finite retained-field classification success metric:
+    the linter classifies P018 W01, P036 W01, P061 W01, P073 W01, and the
+    P073 W02 bridge note with expected_vs_observed_mismatch_count = 0 and a
+    concrete required-field table. P094-W02 then packaged the checked W01
+    evidence into Markdown/JSON publication tables preserving the P018/P046
+    strict-replay missing-field boundary. Manager verification on
+    2026-05-22T21:01:45Z re-ran the W01 self-test, regenerated the W02 package,
+    and validated the W01/W02 JSON files and manifest. No narrower successor
+    remains inside P094 without broadening beyond retained-field completeness.

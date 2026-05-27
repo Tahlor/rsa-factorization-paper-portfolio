@@ -1,0 +1,969 @@
+{
+  "artifact": "P042-W01-supplied-prime-bit-boundary-audit",
+  "claim_boundary": "Finite supplied-prime-bit source/accounting audit evidence only; no LLL/BKZ success, Coppersmith recovery theorem, root recovery, RSA factorization, ordinary-RSA leakage, or practical RSA-break claim.",
+  "generated_at": "2026-05-22T06:49:39Z",
+  "input_evidence": {
+    "p020_source_independence_report": "problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json",
+    "p024_template_source_audit_report": "problem_24_coppersmith_template_source_audit/workstreams/P024-W01-template-source-audit-table/template_source_audit_report.json",
+    "p027_leakage_source_taxonomy_report": "problem_27_leakage_source_taxonomy_gate/workstreams/P027-W01-leakage-source-taxonomy-json/leakage_source_taxonomy_report.json"
+  },
+  "problem_id": "problem_42",
+  "rows": [
+    {
+      "claim_limits": "Finite supplied-prime-bit source/accounting audit evidence only; no LLL/BKZ success, Coppersmith recovery theorem, root recovery, RSA factorization, ordinary-RSA leakage, or practical RSA-break claim.",
+      "decision": {
+        "label": "allow_only_as_declared_leak_baseline",
+        "rationale": "Uses declared prime-bit side information; compare only with direct enumeration before any small-root claim."
+      },
+      "declared_external_sources": [
+        {
+          "algebraically_determined_by_public_N": false,
+          "name": "p_top_4_bits",
+          "source": "declared top 4 bits of p"
+        }
+      ],
+      "declared_public_symbols": [
+        "N"
+      ],
+      "direct_enumeration_baseline": {
+        "comparison_result": "baseline is the named direct method; no lattice comparison was run",
+        "count": 3,
+        "count_definition": "number of sample-grid candidates checked by the named baseline",
+        "deterministic_sample": {
+          "N": 41707,
+          "bit_width": 8,
+          "gap_modulus": 16,
+          "known_bits": 4,
+          "p": 179,
+          "q": 233
+        },
+        "enumerated_space": "8-bit prime p candidates with supplied top bits; test N mod p == 0",
+        "kind": "prime-grid divisibility enumeration",
+        "name": "direct_enumerate_p_candidates_with_supplied_top_bits",
+        "notes": "Supplied top bits are explicit external source data."
+      },
+      "direct_enumeration_count": 3,
+      "evidence_paths": [
+        "problem_42_supplied_prime_bits_coppersmith_boundary/workstreams/P042-W01-supplied-prime-bit-boundary-audit/supplied_prime_bit_boundary_report.json",
+        "problem_27_leakage_source_taxonomy_gate/workstreams/P027-W01-leakage-source-taxonomy-json/leakage_source_taxonomy_report.json"
+      ],
+      "expected_source_class": "explicit_prime_bit_leak",
+      "matches_expected_boundary": true,
+      "name": "supplied_top_bits_p_univariate",
+      "origin": "P042_W01_synthetic_supplied_prime_bit_sample",
+      "polynomial_or_equations": [
+        "p = 11*2^4 + x",
+        "p | N"
+      ],
+      "root_bounds": {
+        "bit_width": 8,
+        "x": 16
+      },
+      "source_boundary": {
+        "declared": true,
+        "external_source_count": 1,
+        "treats_supplied_prime_bits_as_external": true
+      },
+      "source_class": "explicit_prime_bit_leak",
+      "template_family": "supplied_high_bits_p",
+      "variables": [
+        "x"
+      ]
+    },
+    {
+      "claim_limits": "Finite supplied-prime-bit source/accounting audit evidence only; no LLL/BKZ success, Coppersmith recovery theorem, root recovery, RSA factorization, ordinary-RSA leakage, or practical RSA-break claim.",
+      "decision": {
+        "label": "allow_only_as_declared_leak_baseline",
+        "rationale": "The residue is not public RSA leakage; it is an explicit supplied source."
+      },
+      "declared_external_sources": [
+        {
+          "algebraically_determined_by_public_N": false,
+          "name": "p_mod_2^4",
+          "source": "declared low 4 bits of p"
+        }
+      ],
+      "declared_public_symbols": [
+        "N"
+      ],
+      "direct_enumeration_baseline": {
+        "comparison_result": "baseline is the named direct method; no lattice comparison was run",
+        "count": 5,
+        "count_definition": "number of sample-grid candidates checked by the named baseline",
+        "deterministic_sample": {
+          "N": 41707,
+          "bit_width": 8,
+          "gap_modulus": 16,
+          "known_bits": 4,
+          "p": 179,
+          "q": 233
+        },
+        "enumerated_space": "8-bit prime p candidates with supplied low bits; test N mod p == 0",
+        "kind": "prime-grid divisibility enumeration",
+        "name": "direct_enumerate_p_candidates_with_supplied_low_bits",
+        "notes": "Matches the P020 explicit leak-system boundary for known low bits."
+      },
+      "direct_enumeration_count": 5,
+      "evidence_paths": [
+        "problem_42_supplied_prime_bits_coppersmith_boundary/workstreams/P042-W01-supplied-prime-bit-boundary-audit/supplied_prime_bit_boundary_report.json",
+        "problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json",
+        "problem_24_coppersmith_template_source_audit/workstreams/P024-W01-template-source-audit-table/template_source_audit_report.json",
+        "problem_27_leakage_source_taxonomy_gate/workstreams/P027-W01-leakage-source-taxonomy-json/leakage_source_taxonomy_report.json"
+      ],
+      "expected_source_class": "explicit_prime_bit_leak",
+      "matches_expected_boundary": true,
+      "name": "supplied_low_bits_p_univariate",
+      "origin": "P020_known_low_bits_p_univariate_adapted_to_P042_sample",
+      "polynomial_or_equations": [
+        "p = 3 + 2^4*x",
+        "p | N"
+      ],
+      "root_bounds": {
+        "x": 16
+      },
+      "source_boundary": {
+        "declared": true,
+        "external_source_count": 1,
+        "treats_supplied_prime_bits_as_external": true
+      },
+      "source_class": "explicit_prime_bit_leak",
+      "template_family": "supplied_low_bits_p",
+      "variables": [
+        "x"
+      ]
+    },
+    {
+      "claim_limits": "Finite supplied-prime-bit source/accounting audit evidence only; no LLL/BKZ success, Coppersmith recovery theorem, root recovery, RSA factorization, ordinary-RSA leakage, or practical RSA-break claim.",
+      "decision": {
+        "label": "allow_only_as_declared_leak_baseline",
+        "rationale": "Uses declared q-bit side information and makes no ordinary-RSA leakage claim."
+      },
+      "declared_external_sources": [
+        {
+          "algebraically_determined_by_public_N": false,
+          "name": "q_top_4_bits",
+          "source": "declared top 4 bits of q"
+        }
+      ],
+      "declared_public_symbols": [
+        "N"
+      ],
+      "direct_enumeration_baseline": {
+        "comparison_result": "baseline is the named direct method; no lattice comparison was run",
+        "count": 4,
+        "count_definition": "number of sample-grid candidates checked by the named baseline",
+        "deterministic_sample": {
+          "N": 41707,
+          "bit_width": 8,
+          "gap_modulus": 16,
+          "known_bits": 4,
+          "p": 179,
+          "q": 233
+        },
+        "enumerated_space": "8-bit prime q candidates with supplied top bits; test N mod q == 0",
+        "kind": "prime-grid divisibility enumeration",
+        "name": "direct_enumerate_q_candidates_with_supplied_top_bits",
+        "notes": "Symmetric q-side supplied-bit row."
+      },
+      "direct_enumeration_count": 4,
+      "evidence_paths": [
+        "problem_42_supplied_prime_bits_coppersmith_boundary/workstreams/P042-W01-supplied-prime-bit-boundary-audit/supplied_prime_bit_boundary_report.json",
+        "problem_27_leakage_source_taxonomy_gate/workstreams/P027-W01-leakage-source-taxonomy-json/leakage_source_taxonomy_report.json"
+      ],
+      "expected_source_class": "explicit_prime_bit_leak",
+      "matches_expected_boundary": true,
+      "name": "supplied_top_bits_q_univariate",
+      "origin": "P042_W01_synthetic_supplied_prime_bit_sample",
+      "polynomial_or_equations": [
+        "q = 14*2^4 + y",
+        "q | N"
+      ],
+      "root_bounds": {
+        "bit_width": 8,
+        "y": 16
+      },
+      "source_boundary": {
+        "declared": true,
+        "external_source_count": 1,
+        "treats_supplied_prime_bits_as_external": true
+      },
+      "source_class": "explicit_prime_bit_leak",
+      "template_family": "supplied_high_bits_q",
+      "variables": [
+        "y"
+      ]
+    },
+    {
+      "claim_limits": "Finite supplied-prime-bit source/accounting audit evidence only; no LLL/BKZ success, Coppersmith recovery theorem, root recovery, RSA factorization, ordinary-RSA leakage, or practical RSA-break claim.",
+      "decision": {
+        "label": "allow_only_as_declared_leak_baseline",
+        "rationale": "The low q bits are explicit external side information."
+      },
+      "declared_external_sources": [
+        {
+          "algebraically_determined_by_public_N": false,
+          "name": "q_mod_2^4",
+          "source": "declared low 4 bits of q"
+        }
+      ],
+      "declared_public_symbols": [
+        "N"
+      ],
+      "direct_enumeration_baseline": {
+        "comparison_result": "baseline is the named direct method; no lattice comparison was run",
+        "count": 2,
+        "count_definition": "number of sample-grid candidates checked by the named baseline",
+        "deterministic_sample": {
+          "N": 41707,
+          "bit_width": 8,
+          "gap_modulus": 16,
+          "known_bits": 4,
+          "p": 179,
+          "q": 233
+        },
+        "enumerated_space": "8-bit prime q candidates with supplied low bits; test N mod q == 0",
+        "kind": "prime-grid divisibility enumeration",
+        "name": "direct_enumerate_q_candidates_with_supplied_low_bits",
+        "notes": "Symmetric q-side low-bit supplied source."
+      },
+      "direct_enumeration_count": 2,
+      "evidence_paths": [
+        "problem_42_supplied_prime_bits_coppersmith_boundary/workstreams/P042-W01-supplied-prime-bit-boundary-audit/supplied_prime_bit_boundary_report.json",
+        "problem_27_leakage_source_taxonomy_gate/workstreams/P027-W01-leakage-source-taxonomy-json/leakage_source_taxonomy_report.json"
+      ],
+      "expected_source_class": "explicit_prime_bit_leak",
+      "matches_expected_boundary": true,
+      "name": "supplied_low_bits_q_univariate",
+      "origin": "P042_W01_synthetic_supplied_prime_bit_sample",
+      "polynomial_or_equations": [
+        "q = 9 + 2^4*y",
+        "q | N"
+      ],
+      "root_bounds": {
+        "y": 16
+      },
+      "source_boundary": {
+        "declared": true,
+        "external_source_count": 1,
+        "treats_supplied_prime_bits_as_external": true
+      },
+      "source_class": "explicit_prime_bit_leak",
+      "template_family": "supplied_low_bits_q",
+      "variables": [
+        "y"
+      ]
+    },
+    {
+      "claim_limits": "Finite supplied-prime-bit source/accounting audit evidence only; no LLL/BKZ success, Coppersmith recovery theorem, root recovery, RSA factorization, ordinary-RSA leakage, or practical RSA-break claim.",
+      "decision": {
+        "label": "allow_only_as_declared_leak_baseline",
+        "rationale": "Both bit fields are declared external prime-bit sources."
+      },
+      "declared_external_sources": [
+        {
+          "algebraically_determined_by_public_N": false,
+          "name": "p_top_4_bits",
+          "source": "declared top 4 bits of p"
+        },
+        {
+          "algebraically_determined_by_public_N": false,
+          "name": "p_mod_2^4",
+          "source": "declared low 4 bits of p"
+        }
+      ],
+      "declared_public_symbols": [
+        "N"
+      ],
+      "direct_enumeration_baseline": {
+        "comparison_result": "baseline is the named direct method; no lattice comparison was run",
+        "count": 1,
+        "count_definition": "number of sample-grid candidates checked by the named baseline",
+        "deterministic_sample": {
+          "N": 41707,
+          "bit_width": 8,
+          "gap_modulus": 16,
+          "known_bits": 4,
+          "p": 179,
+          "q": 233
+        },
+        "enumerated_space": "8-bit prime p candidates satisfying both supplied top and low bits",
+        "kind": "prime-grid divisibility enumeration",
+        "name": "direct_enumerate_p_candidates_with_supplied_top_and_low_bits",
+        "notes": "Mixed bits shrink the direct enumeration space on the tiny sample."
+      },
+      "direct_enumeration_count": 1,
+      "evidence_paths": [
+        "problem_42_supplied_prime_bits_coppersmith_boundary/workstreams/P042-W01-supplied-prime-bit-boundary-audit/supplied_prime_bit_boundary_report.json",
+        "problem_27_leakage_source_taxonomy_gate/workstreams/P027-W01-leakage-source-taxonomy-json/leakage_source_taxonomy_report.json"
+      ],
+      "expected_source_class": "explicit_prime_bit_leak",
+      "matches_expected_boundary": true,
+      "name": "supplied_top_and_low_bits_p_mixed",
+      "origin": "P042_W01_synthetic_supplied_prime_bit_sample",
+      "polynomial_or_equations": [
+        "p = 11*2^4 + x",
+        "x == 3 (mod 2^4)",
+        "p | N"
+      ],
+      "root_bounds": {
+        "x": 16
+      },
+      "source_boundary": {
+        "declared": true,
+        "external_source_count": 2,
+        "treats_supplied_prime_bits_as_external": true
+      },
+      "source_class": "explicit_prime_bit_leak",
+      "template_family": "mixed_high_low_bits_one_prime",
+      "variables": [
+        "x"
+      ]
+    },
+    {
+      "claim_limits": "Finite supplied-prime-bit source/accounting audit evidence only; no LLL/BKZ success, Coppersmith recovery theorem, root recovery, RSA factorization, ordinary-RSA leakage, or practical RSA-break claim.",
+      "decision": {
+        "label": "reject_until_source_deduplicated",
+        "rationale": "Once p low bits and public N are fixed, q low bits modulo the same power of two are redundant for odd p."
+      },
+      "declared_external_sources": [
+        {
+          "algebraically_determined_by_public_N": false,
+          "name": "p_mod_2^4",
+          "source": "declared low 4 bits of p"
+        },
+        {
+          "algebraically_determined_by_public_N": false,
+          "name": "q_mod_2^4",
+          "source": "declared low 4 bits of q",
+          "swallowed_by_public_N_plus_p_low_bits": "q mod 2^4 = N * inverse(p mod 2^4) mod 2^4 for odd p"
+        }
+      ],
+      "declared_public_symbols": [
+        "N"
+      ],
+      "direct_enumeration_baseline": {
+        "comparison_result": "baseline deduplicates the q low-bit residue before any lattice work",
+        "count": 5,
+        "count_definition": "number of sample-grid candidates checked by the named baseline",
+        "deterministic_sample": {
+          "N": 41707,
+          "bit_width": 8,
+          "gap_modulus": 16,
+          "known_bits": 4,
+          "p": 179,
+          "q": 233
+        },
+        "enumerated_space": "p candidates with supplied p low bits; q low bits are checked as redundant under N",
+        "kind": "deduplicated prime-grid divisibility enumeration",
+        "name": "deduplicated_direct_enumerate_p_low_bits_then_public_q_residue",
+        "notes": "Raw pair count is recorded separately; direct count removes the swallowed q residue."
+      },
+      "direct_enumeration_count": 5,
+      "evidence_paths": [
+        "problem_42_supplied_prime_bits_coppersmith_boundary/workstreams/P042-W01-supplied-prime-bit-boundary-audit/supplied_prime_bit_boundary_report.json",
+        "problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json",
+        "problem_24_coppersmith_template_source_audit/workstreams/P024-W01-template-source-audit-table/template_source_audit_report.json",
+        "problem_27_leakage_source_taxonomy_gate/workstreams/P027-W01-leakage-source-taxonomy-json/leakage_source_taxonomy_report.json"
+      ],
+      "expected_source_class": "redundant_overlap",
+      "matches_expected_boundary": true,
+      "name": "supplied_low_bits_both_primes_redundancy_detection",
+      "origin": "P020_known_low_bits_pq_bivariate_adapted_to_P042_sample",
+      "polynomial_or_equations": [
+        "p = 3 + 2^4*x",
+        "q = 9 + 2^4*y",
+        "p*q = N"
+      ],
+      "redundancy_detection": {
+        "deduplicated_count": 5,
+        "raw_pair_count_matching_both_low_residues": 6,
+        "witness": "(41707 * inverse(3, 16)) mod 16 = 9"
+      },
+      "root_bounds": {
+        "x": 16,
+        "y": 16
+      },
+      "source_boundary": {
+        "declared": true,
+        "external_source_count": 2,
+        "treats_supplied_prime_bits_as_external": true
+      },
+      "source_class": "redundant_overlap",
+      "template_family": "supplied_low_bits_both_primes",
+      "variables": [
+        "x",
+        "y"
+      ]
+    },
+    {
+      "claim_limits": "Finite supplied-prime-bit source/accounting audit evidence only; no LLL/BKZ success, Coppersmith recovery theorem, root recovery, RSA factorization, ordinary-RSA leakage, or practical RSA-break claim.",
+      "decision": {
+        "label": "allow_only_as_declared_leak_baseline",
+        "rationale": "The row is admissible only as a declared-source accounting row with direct pair enumeration."
+      },
+      "declared_external_sources": [
+        {
+          "algebraically_determined_by_public_N": false,
+          "name": "p_top_4_bits",
+          "source": "declared top 4 bits of p"
+        },
+        {
+          "algebraically_determined_by_public_N": false,
+          "name": "gap_mod_16",
+          "source": "declared (q-p) mod 16"
+        }
+      ],
+      "declared_public_symbols": [
+        "N"
+      ],
+      "direct_enumeration_baseline": {
+        "comparison_result": "baseline is the named direct method; no lattice comparison was run",
+        "count": 4,
+        "count_definition": "number of sample-grid candidates checked by the named baseline",
+        "deterministic_sample": {
+          "N": 41707,
+          "bit_width": 8,
+          "gap_modulus": 16,
+          "known_bits": 4,
+          "p": 179,
+          "q": 233
+        },
+        "enumerated_space": "8-bit prime pairs with supplied p top bits and supplied gap residue",
+        "kind": "prime-pair grid enumeration",
+        "name": "direct_pair_enumerate_p_top_bits_and_gap_residue",
+        "notes": "The gap residue is explicit side information, not derived from ordinary public N."
+      },
+      "direct_enumeration_count": 4,
+      "evidence_paths": [
+        "problem_42_supplied_prime_bits_coppersmith_boundary/workstreams/P042-W01-supplied-prime-bit-boundary-audit/supplied_prime_bit_boundary_report.json",
+        "problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json",
+        "problem_27_leakage_source_taxonomy_gate/workstreams/P027-W01-leakage-source-taxonomy-json/leakage_source_taxonomy_report.json"
+      ],
+      "expected_source_class": "explicit_prime_bit_leak",
+      "matches_expected_boundary": true,
+      "name": "supplied_top_bits_p_plus_gap_residue_control",
+      "origin": "P042_W01_synthetic_supplied_prime_bit_sample",
+      "polynomial_or_equations": [
+        "p = 11*2^4 + x",
+        "q - p == 6 (mod 16)",
+        "p*q = N"
+      ],
+      "root_bounds": {
+        "d": 16,
+        "x": 16
+      },
+      "source_boundary": {
+        "declared": true,
+        "external_source_count": 2,
+        "treats_supplied_prime_bits_as_external": true
+      },
+      "source_class": "explicit_prime_bit_leak",
+      "template_family": "top_bits_plus_gap_residue",
+      "variables": [
+        "x",
+        "d"
+      ]
+    },
+    {
+      "claim_limits": "Finite supplied-prime-bit source/accounting audit evidence only; no LLL/BKZ success, Coppersmith recovery theorem, root recovery, RSA factorization, ordinary-RSA leakage, or practical RSA-break claim.",
+      "decision": {
+        "label": "allow_only_as_declared_leak_baseline",
+        "rationale": "The row is a supplied-bit source-accounting example, not a public-N rewrite."
+      },
+      "declared_external_sources": [
+        {
+          "algebraically_determined_by_public_N": false,
+          "name": "p_top_4_bits",
+          "source": "declared top 4 bits of p"
+        },
+        {
+          "algebraically_determined_by_public_N": false,
+          "name": "q_top_4_bits",
+          "source": "declared top 4 bits of q"
+        }
+      ],
+      "declared_public_symbols": [
+        "N"
+      ],
+      "direct_enumeration_baseline": {
+        "comparison_result": "baseline is the named direct method; no lattice comparison was run",
+        "count": 12,
+        "count_definition": "number of sample-grid candidates checked by the named baseline",
+        "deterministic_sample": {
+          "N": 41707,
+          "bit_width": 8,
+          "gap_modulus": 16,
+          "known_bits": 4,
+          "p": 179,
+          "q": 233
+        },
+        "enumerated_space": "8-bit prime pairs satisfying both supplied top-bit fields",
+        "kind": "prime-pair grid enumeration",
+        "name": "direct_pair_enumerate_both_supplied_top_bits",
+        "notes": "Both high-bit fields are explicit external sources."
+      },
+      "direct_enumeration_count": 12,
+      "evidence_paths": [
+        "problem_42_supplied_prime_bits_coppersmith_boundary/workstreams/P042-W01-supplied-prime-bit-boundary-audit/supplied_prime_bit_boundary_report.json",
+        "problem_27_leakage_source_taxonomy_gate/workstreams/P027-W01-leakage-source-taxonomy-json/leakage_source_taxonomy_report.json"
+      ],
+      "expected_source_class": "explicit_prime_bit_leak",
+      "matches_expected_boundary": true,
+      "name": "supplied_top_bits_both_primes_pair",
+      "origin": "P042_W01_synthetic_supplied_prime_bit_sample",
+      "polynomial_or_equations": [
+        "p = 11*2^4 + x",
+        "q = 14*2^4 + y",
+        "p*q = N"
+      ],
+      "root_bounds": {
+        "x": 16,
+        "y": 16
+      },
+      "source_boundary": {
+        "declared": true,
+        "external_source_count": 2,
+        "treats_supplied_prime_bits_as_external": true
+      },
+      "source_class": "explicit_prime_bit_leak",
+      "template_family": "supplied_high_bits_both_primes",
+      "variables": [
+        "x",
+        "y"
+      ]
+    },
+    {
+      "claim_limits": "Finite supplied-prime-bit source/accounting audit evidence only; no LLL/BKZ success, Coppersmith recovery theorem, root recovery, RSA factorization, ordinary-RSA leakage, or practical RSA-break claim.",
+      "decision": {
+        "label": "reject_until_source_deduplicated",
+        "rationale": "The gap residue is not counted as an independent source once low p bits and public N determine it."
+      },
+      "declared_external_sources": [
+        {
+          "algebraically_determined_by_public_N": false,
+          "name": "p_mod_2^4",
+          "source": "declared low 4 bits of p"
+        },
+        {
+          "algebraically_determined_by_public_N": false,
+          "name": "gap_mod_16",
+          "source": "declared (q-p) mod 16",
+          "swallowed_by_stronger_declared_leak": "p mod 2^4 and public N determine q-p modulo 16"
+        }
+      ],
+      "declared_public_symbols": [
+        "N"
+      ],
+      "direct_enumeration_baseline": {
+        "comparison_result": "baseline deduplicates overlap before lattice work",
+        "count": 5,
+        "count_definition": "number of sample-grid candidates checked by the named baseline",
+        "deterministic_sample": {
+          "N": 41707,
+          "bit_width": 8,
+          "gap_modulus": 16,
+          "known_bits": 4,
+          "p": 179,
+          "q": 233
+        },
+        "enumerated_space": "p candidates with supplied p low bits; gap residue is checked as a redundant consequence",
+        "kind": "deduplicated prime-grid divisibility enumeration",
+        "name": "deduplicated_direct_enumerate_low_p_bits_then_gap_check",
+        "notes": "P020 classifies the analogous low-p plus gap-mod row as overlapping/redundant."
+      },
+      "direct_enumeration_count": 5,
+      "evidence_paths": [
+        "problem_42_supplied_prime_bits_coppersmith_boundary/workstreams/P042-W01-supplied-prime-bit-boundary-audit/supplied_prime_bit_boundary_report.json",
+        "problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json",
+        "problem_24_coppersmith_template_source_audit/workstreams/P024-W01-template-source-audit-table/template_source_audit_report.json",
+        "problem_27_leakage_source_taxonomy_gate/workstreams/P027-W01-leakage-source-taxonomy-json/leakage_source_taxonomy_report.json"
+      ],
+      "expected_source_class": "redundant_overlap",
+      "matches_expected_boundary": true,
+      "name": "supplied_low_p_bits_plus_gap_mod_redundant_overlap",
+      "origin": "P020_low_p_bits_plus_gap_lift_xd_adapted_to_P042_sample",
+      "polynomial_or_equations": [
+        "p = 3 + 2^4*x",
+        "q-p = 6 + 16*d",
+        "p*q = N"
+      ],
+      "redundancy_detection": {
+        "deduplicated_count": 5,
+        "witness": "q_low = (41707 * inverse(3, 16)) mod 16; (q_low - p_low) mod 16 = 6"
+      },
+      "root_bounds": {
+        "d": 256,
+        "x": 16
+      },
+      "source_boundary": {
+        "declared": true,
+        "external_source_count": 2,
+        "treats_supplied_prime_bits_as_external": true
+      },
+      "source_class": "redundant_overlap",
+      "template_family": "low_bits_plus_gap_residue_overlap",
+      "variables": [
+        "x",
+        "d"
+      ]
+    },
+    {
+      "claim_limits": "Finite supplied-prime-bit source/accounting audit evidence only; no LLL/BKZ success, Coppersmith recovery theorem, root recovery, RSA factorization, ordinary-RSA leakage, or practical RSA-break claim.",
+      "decision": {
+        "label": "reject_public_rewrite_no_independent_source",
+        "rationale": "No declared external source; the equation rewrites the public product identity."
+      },
+      "declared_external_sources": [],
+      "declared_public_symbols": [
+        "N",
+        "C=ceil_sqrt(N)"
+      ],
+      "direct_enumeration_baseline": {
+        "comparison_result": "public rewrite rejected as independent source before lattice work",
+        "count": 2,
+        "count_definition": "number of sample-grid candidates checked by the named baseline",
+        "deterministic_sample": {
+          "N": 41707,
+          "bit_width": 8,
+          "gap_modulus": 16,
+          "known_bits": 4,
+          "p": 179,
+          "q": 233
+        },
+        "enumerated_space": "ceil_sqrt(N)+a public offsets until a square difference is reached",
+        "kind": "public-N Fermat/product enumeration",
+        "name": "public_product_or_fermat_enumeration",
+        "notes": "Inherited P020/P024 rejection witness: substitute r=p-C and t=q-C."
+      },
+      "direct_enumeration_count": 2,
+      "evidence_paths": [
+        "problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json",
+        "problem_24_coppersmith_template_source_audit/workstreams/P024-W01-template-source-audit-table/template_source_audit_report.json",
+        "problem_27_leakage_source_taxonomy_gate/workstreams/P027-W01-leakage-source-taxonomy-json/leakage_source_taxonomy_report.json"
+      ],
+      "expected_source_class": "public_product_rewrite",
+      "matches_expected_boundary": true,
+      "name": "public_sqrt_factor_offsets_control",
+      "origin": "P020_P024_public_rewrite_control",
+      "polynomial_or_equations": [
+        "(C+r)(C+t)-N = 0"
+      ],
+      "rewrite_witness": {
+        "kind": "public-product",
+        "normal_form_reduction": "substitute r=p-C and t=q-C to obtain p*q-N = 0",
+        "rejects_independent_source": true
+      },
+      "root_bounds": {
+        "r": "public offset from ceil_sqrt(N)",
+        "t": "public offset from ceil_sqrt(N)"
+      },
+      "source_boundary": {
+        "declared": true,
+        "external_source_count": 0,
+        "treats_supplied_prime_bits_as_external": false
+      },
+      "source_class": "public_product_rewrite",
+      "template_family": "public_product_rewrite",
+      "variables": [
+        "r",
+        "t"
+      ]
+    },
+    {
+      "claim_limits": "Finite supplied-prime-bit source/accounting audit evidence only; no LLL/BKZ success, Coppersmith recovery theorem, root recovery, RSA factorization, ordinary-RSA leakage, or practical RSA-break claim.",
+      "decision": {
+        "label": "reject_public_rewrite_no_independent_source",
+        "rationale": "No declared external source; this is the public Fermat identity."
+      },
+      "declared_external_sources": [],
+      "declared_public_symbols": [
+        "N",
+        "C=ceil_sqrt(N)"
+      ],
+      "direct_enumeration_baseline": {
+        "comparison_result": "public rewrite rejected as independent source before lattice work",
+        "count": 2,
+        "count_definition": "number of sample-grid candidates checked by the named baseline",
+        "deterministic_sample": {
+          "N": 41707,
+          "bit_width": 8,
+          "gap_modulus": 16,
+          "known_bits": 4,
+          "p": 179,
+          "q": 233
+        },
+        "enumerated_space": "ceil_sqrt(N)+u public offsets until v^2=(C+u)^2-N",
+        "kind": "public-N Fermat enumeration",
+        "name": "public_fermat_square_enumeration",
+        "notes": "Inherited P020/P024 rejection witness: Fermat square identity."
+      },
+      "direct_enumeration_count": 2,
+      "evidence_paths": [
+        "problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json",
+        "problem_24_coppersmith_template_source_audit/workstreams/P024-W01-template-source-audit-table/template_source_audit_report.json",
+        "problem_27_leakage_source_taxonomy_gate/workstreams/P027-W01-leakage-source-taxonomy-json/leakage_source_taxonomy_report.json"
+      ],
+      "expected_source_class": "public_product_rewrite",
+      "matches_expected_boundary": true,
+      "name": "public_centered_fermat_gap_control",
+      "origin": "P020_P024_public_rewrite_control",
+      "polynomial_or_equations": [
+        "(C+u)^2-v^2-N = 0"
+      ],
+      "rewrite_witness": {
+        "kind": "Fermat-square",
+        "normal_form_reduction": "substitute u=(p+q)/2-C and v=(q-p)/2",
+        "rejects_independent_source": true
+      },
+      "root_bounds": {
+        "u": "public midpoint offset",
+        "v": "public half-gap"
+      },
+      "source_boundary": {
+        "declared": true,
+        "external_source_count": 0,
+        "treats_supplied_prime_bits_as_external": false
+      },
+      "source_class": "public_product_rewrite",
+      "template_family": "public_product_rewrite",
+      "variables": [
+        "u",
+        "v"
+      ]
+    },
+    {
+      "claim_limits": "Finite supplied-prime-bit source/accounting audit evidence only; no LLL/BKZ success, Coppersmith recovery theorem, root recovery, RSA factorization, ordinary-RSA leakage, or practical RSA-break claim.",
+      "decision": {
+        "label": "reject_public_rewrite_no_independent_source",
+        "rationale": "A public congruence partition does not provide prime-bit leakage."
+      },
+      "declared_external_sources": [],
+      "declared_public_symbols": [
+        "N",
+        "C=ceil_sqrt(N)",
+        "public residue modulus"
+      ],
+      "direct_enumeration_baseline": {
+        "comparison_result": "public residue lift rejected as independent source before lattice work",
+        "count": 2,
+        "count_definition": "number of sample-grid candidates checked by the named baseline",
+        "deterministic_sample": {
+          "N": 41707,
+          "bit_width": 8,
+          "gap_modulus": 16,
+          "known_bits": 4,
+          "p": 179,
+          "q": 233
+        },
+        "enumerated_space": "public Fermat offsets with a public congruence partition",
+        "kind": "public-N residue-lift/Fermat enumeration",
+        "name": "public_residue_lift_fermat_enumeration",
+        "notes": "Inherited P020/P024 public residue-lift control."
+      },
+      "direct_enumeration_count": 2,
+      "evidence_paths": [
+        "problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json",
+        "problem_24_coppersmith_template_source_audit/workstreams/P024-W01-template-source-audit-table/template_source_audit_report.json",
+        "problem_27_leakage_source_taxonomy_gate/workstreams/P027-W01-leakage-source-taxonomy-json/leakage_source_taxonomy_report.json"
+      ],
+      "expected_source_class": "public_product_rewrite",
+      "matches_expected_boundary": true,
+      "name": "public_residue_lifted_fermat_control",
+      "origin": "P020_P024_public_rewrite_control",
+      "polynomial_or_equations": [
+        "(C + residue + m*z)^2 - v^2 - N = 0"
+      ],
+      "rewrite_witness": {
+        "kind": "public-residue-lifted-Fermat",
+        "normal_form_reduction": "residue-lift notation only partitions public Fermat offsets",
+        "rejects_independent_source": true
+      },
+      "root_bounds": {
+        "v": "public half-gap",
+        "z": "public residue-lift index"
+      },
+      "source_boundary": {
+        "declared": true,
+        "external_source_count": 0,
+        "treats_supplied_prime_bits_as_external": false
+      },
+      "source_class": "public_product_rewrite",
+      "template_family": "public_product_rewrite",
+      "variables": [
+        "z",
+        "v"
+      ]
+    },
+    {
+      "claim_limits": "Finite supplied-prime-bit source/accounting audit evidence only; no LLL/BKZ success, Coppersmith recovery theorem, root recovery, RSA factorization, ordinary-RSA leakage, or practical RSA-break claim.",
+      "decision": {
+        "label": "reject_missing_declared_source",
+        "rationale": "The template needs a prime residue source but declares none; public N alone does not provide p mod 2^k."
+      },
+      "declared_external_sources": [],
+      "declared_public_symbols": [
+        "N",
+        "modulus=2^4"
+      ],
+      "direct_enumeration_baseline": {
+        "comparison_result": "rejected before lattice work; no residue restriction is available",
+        "count": 23,
+        "count_definition": "number of sample-grid candidates checked by the named baseline",
+        "deterministic_sample": {
+          "N": 41707,
+          "bit_width": 8,
+          "gap_modulus": 16,
+          "known_bits": 4,
+          "p": 179,
+          "q": 233
+        },
+        "enumerated_space": "all 8-bit prime candidates because no p residue source is declared",
+        "kind": "fail-closed no-source direct enumeration",
+        "name": "enumerate_all_odd_residue_classes_then_p_candidates",
+        "notes": "This is an explicit no-source residue-lift control, not a public leakage row."
+      },
+      "direct_enumeration_count": 23,
+      "evidence_paths": [
+        "problem_42_supplied_prime_bits_coppersmith_boundary/workstreams/P042-W01-supplied-prime-bit-boundary-audit/supplied_prime_bit_boundary_report.json",
+        "problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json",
+        "problem_27_leakage_source_taxonomy_gate/workstreams/P027-W01-leakage-source-taxonomy-json/leakage_source_taxonomy_report.json"
+      ],
+      "expected_source_class": "declared_independent_source_control",
+      "matches_expected_boundary": true,
+      "name": "rejected_no_source_low_residue_lift_control",
+      "origin": "P042_W01_explicit_negative_control",
+      "polynomial_or_equations": [
+        "p = a + 2^4*x",
+        "a is not supplied and is not determined by public N alone",
+        "p | N"
+      ],
+      "rewrite_witness": {
+        "kind": "missing-source-control",
+        "normal_form_reduction": "without supplied a=p mod 2^k, p=a+2^k*x ranges over all odd residue classes",
+        "rejects_independent_source": true
+      },
+      "root_bounds": {
+        "a": 16,
+        "x": 16
+      },
+      "source_boundary": {
+        "declared": true,
+        "external_source_count": 0,
+        "treats_supplied_prime_bits_as_external": false
+      },
+      "source_class": "declared_independent_source_control",
+      "template_family": "no_source_residue_lift",
+      "variables": [
+        "x"
+      ]
+    },
+    {
+      "claim_limits": "Finite supplied-prime-bit source/accounting audit evidence only; no LLL/BKZ success, Coppersmith recovery theorem, root recovery, RSA factorization, ordinary-RSA leakage, or practical RSA-break claim.",
+      "decision": {
+        "label": "reject_public_rewrite_no_independent_source",
+        "rationale": "The public equation p*q=N is not an independent small-root input."
+      },
+      "declared_external_sources": [],
+      "declared_public_symbols": [
+        "N"
+      ],
+      "direct_enumeration_baseline": {
+        "comparison_result": "baseline only; no supplied source and no lattice comparison",
+        "count": 253,
+        "count_definition": "number of sample-grid candidates checked by the named baseline",
+        "deterministic_sample": {
+          "N": 41707,
+          "bit_width": 8,
+          "gap_modulus": 16,
+          "known_bits": 4,
+          "p": 179,
+          "q": 233
+        },
+        "enumerated_space": "all ordered-by-size 8-bit prime pairs in the deterministic sample grid",
+        "kind": "public-N prime-pair enumeration",
+        "name": "public_prime_pair_product_enumeration",
+        "notes": "Explicit public-product identity control."
+      },
+      "direct_enumeration_count": 253,
+      "evidence_paths": [
+        "problem_20_coppersmith_source_independence_normal_form/workstreams/P020-W01-source-independence-normal-form-classifier/source_independence_report.json",
+        "problem_24_coppersmith_template_source_audit/workstreams/P024-W01-template-source-audit-table/template_source_audit_report.json",
+        "problem_27_leakage_source_taxonomy_gate/workstreams/P027-W01-leakage-source-taxonomy-json/leakage_source_taxonomy_report.json"
+      ],
+      "expected_source_class": "public_product_rewrite",
+      "matches_expected_boundary": true,
+      "name": "public_product_pair_enumeration_control",
+      "origin": "P042_W01_public_N_baseline_control",
+      "polynomial_or_equations": [
+        "p*q-N = 0"
+      ],
+      "rewrite_witness": {
+        "kind": "public-product",
+        "normal_form_reduction": "p*q-N = 0 is the defining public RSA relation",
+        "rejects_independent_source": true
+      },
+      "root_bounds": {
+        "p": "8-bit prime grid in sample",
+        "q": "8-bit prime grid in sample"
+      },
+      "source_boundary": {
+        "declared": true,
+        "external_source_count": 0,
+        "treats_supplied_prime_bits_as_external": false
+      },
+      "source_class": "public_product_rewrite",
+      "template_family": "public_product_rewrite",
+      "variables": [
+        "p",
+        "q"
+      ]
+    }
+  ],
+  "schema": {
+    "fail_closed_checks": [
+      "declared source boundary",
+      "direct enumeration baseline and count",
+      "decision label",
+      "evidence path",
+      "expected-boundary match"
+    ],
+    "required_row_fields": [
+      "name",
+      "origin",
+      "template_family",
+      "declared_public_symbols",
+      "declared_external_sources",
+      "variables",
+      "polynomial_or_equations",
+      "root_bounds",
+      "direct_enumeration_baseline",
+      "direct_enumeration_count",
+      "source_class",
+      "decision",
+      "evidence_paths",
+      "claim_limits"
+    ],
+    "source_classes": [
+      "explicit_prime_bit_leak",
+      "redundant_overlap",
+      "public_product_rewrite",
+      "declared_independent_source_control"
+    ]
+  },
+  "summary": {
+    "class_counts": {
+      "declared_independent_source_control": 1,
+      "explicit_prime_bit_leak": 7,
+      "public_product_rewrite": 4,
+      "redundant_overlap": 2
+    },
+    "close_or_continue": "close_as_supplied_bit_boundary_note",
+    "expected_boundary_mismatch_count": 0,
+    "expected_boundary_mismatches": [],
+    "lattice_work_recommendation": "none",
+    "nonpublic_rows_missing_direct_baseline": [],
+    "public_rewrite_rows_missing_rejection_witness": [],
+    "reason": "All supplied-bit rows remain direct-enumeration/source-accounting rows; no supplied-prime-bit row beats direct enumeration under this audit.",
+    "row_count": 14
+  }
+}

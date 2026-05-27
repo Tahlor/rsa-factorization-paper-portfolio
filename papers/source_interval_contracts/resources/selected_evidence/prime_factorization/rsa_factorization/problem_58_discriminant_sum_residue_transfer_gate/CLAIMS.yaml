@@ -1,0 +1,27 @@
+claims:
+  - id: P058-W01-C01
+    status: supported_by_finite_catalogue
+    statement: >-
+      For the 15 P015 fixture semiprimes and 11 tested moduli in P058-W01,
+      explicitly supplied s = p+q mod M induces D = s^2 - 4N mod M with zero
+      actual-D congruence mismatches across 165 rows.
+    evidence:
+      - problem_58_discriminant_sum_residue_transfer_gate/workstreams/P058-W01-sum-residue-discriminant-transfer-catalogue/sum_residue_discriminant_transfer_catalogue_results.json
+      - problem_58_discriminant_sum_residue_transfer_gate/workstreams/P058-W01-sum-residue-discriminant-transfer-catalogue/RESULT.md
+    limits: >-
+      Explicit side information only; finite fixture catalogue only; no
+      ordinary-RSA public-N leakage or practical factorization claim.
+  - id: P058-W01-C02
+    status: supported_by_finite_catalogue
+    statement: >-
+      In the same 165-row catalogue, no induced discriminant row beats the
+      direct CRT baseline by the predeclared metric: zero rows have a 10x
+      candidate reduction and zero rows have exhaustive exact transfer
+      factor recovery.
+    evidence:
+      - problem_58_discriminant_sum_residue_transfer_gate/workstreams/P058-W01-sum-residue-discriminant-transfer-catalogue/sum_residue_discriminant_transfer_catalogue_results.json
+      - problem_58_discriminant_sum_residue_transfer_gate/workstreams/P058-W01-sum-residue-discriminant-transfer-catalogue/RESULT.md
+    limits: >-
+      The negative result is limited to the tested P015 fixture samples,
+      tested moduli, P015-style discriminant interval, and the direct CRT
+      p-interval baseline recorded in the artifact.

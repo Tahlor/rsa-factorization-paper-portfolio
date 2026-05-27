@@ -1,0 +1,42 @@
+claims:
+- id: P025-C01
+  status: checked
+  type: finite_lean_certificate
+  statement: >-
+    For explicit natural-number factors with q = p + 2*g, N = p*q, Fermat
+    midpoint A, ceil-square-root witness s for N, m <= A, A <= B, and
+    2*B*m <= g*g, the Fermat scan offset satisfies m <= A - s. If p <= q <= B,
+    the required A <= B follows by the checked upper-factor corollary.
+  evidence:
+  - path: problem_25_balanced_gap_fermat_offset_lower_bound/workstreams/P025-W01-balanced-gap-offset-lower-bound/balanced_gap_offset_lower_bound.lean
+    theorem: offset_lower_bound_from_half_gap
+  - path: problem_25_balanced_gap_fermat_offset_lower_bound/workstreams/P025-W01-balanced-gap-offset-lower-bound/balanced_gap_offset_lower_bound.lean
+    theorem: offset_lower_bound_from_upper_factor_bound
+  verification:
+  - command: lean problem_25_balanced_gap_fermat_offset_lower_bound/workstreams/P025-W01-balanced-gap-offset-lower-bound/balanced_gap_offset_lower_bound.lean
+    result: pass
+  - command: rg -n "sorry|admit|axiom|unsafe" problem_25_balanced_gap_fermat_offset_lower_bound/workstreams/P025-W01-balanced-gap-offset-lower-bound
+    result: no_matches
+  boundaries:
+  - Conditional finite arithmetic statement under explicit gap and balance inequalities.
+  - No practical RSA break, average-case RSA claim, prime-gap distribution theorem,
+    Coppersmith/lattice speed-up, or GNFS tuning claim.
+- id: P025-C02
+  status: checked
+  type: cpu_fixture_table
+  statement: >-
+    The W01 fixture generator produced two deterministic generated odd semiprime
+    rows for each total bit size 32, 48, 64, and 80, and every row passed the
+    explicit gap identity, ceil-square-root witness, certificate inequality,
+    lower-bound, exact first-success-at-A, and no-earlier-square checks.
+  evidence:
+  - path: problem_25_balanced_gap_fermat_offset_lower_bound/workstreams/P025-W01-balanced-gap-offset-lower-bound/generate_balanced_gap_fixtures.py
+  - path: problem_25_balanced_gap_fermat_offset_lower_bound/workstreams/P025-W01-balanced-gap-offset-lower-bound/balanced_gap_fixtures.json
+  verification:
+  - command: python3 problem_25_balanced_gap_fermat_offset_lower_bound/workstreams/P025-W01-balanced-gap-offset-lower-bound/generate_balanced_gap_fixtures.py --self-test --write-json
+    result: pass
+  - command: python3 -m json.tool problem_25_balanced_gap_fermat_offset_lower_bound/workstreams/P025-W01-balanced-gap-offset-lower-bound/balanced_gap_fixtures.json >/dev/null
+    result: pass
+  boundaries:
+  - Fixture rows are illustrative finite examples only.
+  - The table does not support average-case, random-prime-gap, or practical factoring claims.

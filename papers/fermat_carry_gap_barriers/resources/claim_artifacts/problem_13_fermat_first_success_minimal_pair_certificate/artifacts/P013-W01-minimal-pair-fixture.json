@@ -1,0 +1,139 @@
+{
+  "case_count": 4,
+  "cases": [
+    {
+      "N": 4101762173,
+      "all_pair_identities_hold": true,
+      "ceil_sqrt_N": 64046,
+      "divisor_pairs": [
+        {
+          "fermat_identity": true,
+          "gap_b": 2050881086,
+          "midpoint_a": 2050881087,
+          "product_is_n": true,
+          "x": 1,
+          "y": 4101762173
+        },
+        {
+          "fermat_identity": true,
+          "gap_b": 506,
+          "midpoint_a": 64047,
+          "product_is_n": true,
+          "x": 63541,
+          "y": 64553
+        }
+      ],
+      "minimal_midpoint_pair": {
+        "gap_b": 506,
+        "midpoint_a": 64047,
+        "x": 63541,
+        "y": 64553
+      },
+      "n_bits": 32,
+      "p": 63541,
+      "q": 64553,
+      "target_bits": 32
+    },
+    {
+      "N": 281424613515209,
+      "all_pair_identities_hold": true,
+      "ceil_sqrt_N": 16775715,
+      "divisor_pairs": [
+        {
+          "fermat_identity": true,
+          "gap_b": 140712306757604,
+          "midpoint_a": 140712306757605,
+          "product_is_n": true,
+          "x": 1,
+          "y": 281424613515209
+        },
+        {
+          "fermat_identity": true,
+          "gap_b": 496,
+          "midpoint_a": 16775715,
+          "product_is_n": true,
+          "x": 16775219,
+          "y": 16776211
+        }
+      ],
+      "minimal_midpoint_pair": {
+        "gap_b": 496,
+        "midpoint_a": 16775715,
+        "x": 16775219,
+        "y": 16776211
+      },
+      "n_bits": 48,
+      "p": 16775219,
+      "q": 16776211,
+      "target_bits": 48
+    },
+    {
+      "N": 18446731240349258179,
+      "all_pair_identities_hold": true,
+      "ceil_sqrt_N": 4294965802,
+      "divisor_pairs": [
+        {
+          "fermat_identity": true,
+          "gap_b": 9223365620174629089,
+          "midpoint_a": 9223365620174629090,
+          "product_is_n": true,
+          "x": 1,
+          "y": 18446731240349258179
+        },
+        {
+          "fermat_identity": true,
+          "gap_b": 495,
+          "midpoint_a": 4294965802,
+          "product_is_n": true,
+          "x": 4294965307,
+          "y": 4294966297
+        }
+      ],
+      "minimal_midpoint_pair": {
+        "gap_b": 495,
+        "midpoint_a": 4294965802,
+        "x": 4294965307,
+        "y": 4294966297
+      },
+      "n_bits": 64,
+      "p": 4294965307,
+      "q": 4294966297,
+      "target_bits": 64
+    },
+    {
+      "N": 1208925816412851316538999,
+      "all_pair_identities_hold": true,
+      "ceil_sqrt_N": 1099511626320,
+      "divisor_pairs": [
+        {
+          "fermat_identity": true,
+          "gap_b": 604462908206425658269499,
+          "midpoint_a": 604462908206425658269500,
+          "product_is_n": true,
+          "x": 1,
+          "y": 1208925816412851316538999
+        },
+        {
+          "fermat_identity": true,
+          "gap_b": 451,
+          "midpoint_a": 1099511626320,
+          "product_is_n": true,
+          "x": 1099511625869,
+          "y": 1099511626771
+        }
+      ],
+      "minimal_midpoint_pair": {
+        "gap_b": 451,
+        "midpoint_a": 1099511626320,
+        "x": 1099511625869,
+        "y": 1099511626771
+      },
+      "n_bits": 80,
+      "p": 1099511625869,
+      "q": 1099511626771,
+      "target_bits": 80
+    }
+  ],
+  "scope": "known generated odd semiprimes only; no unknown-modulus factoring",
+  "work_order": "P013-W01-minimal-pair-fermat-certificate"
+}

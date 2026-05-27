@@ -1,0 +1,218 @@
+{
+  "bucket_rows": [
+    {
+      "bucket_verdict": "public_discovery",
+      "evidence_paths": "problem_216_factor_certificate_public_private_control_mutation_suite/workstreams/P216-W01-factor-certificate-control-mutation-suite/mutation_suite_report.json",
+      "fail_closed_reason": "",
+      "p227_allowed_control_count": 3,
+      "p227_denied_row_count": 0,
+      "p227_family": "P216_factor_certificate_mutation_controls:public_discovery",
+      "p236_bucket_id": "P236-W01:bucket:0144",
+      "p236_mapped_constructors": "endpoint_payload_present",
+      "p236_schema_verdict": "schema_supported",
+      "represented_source_count": 3
+    },
+    {
+      "bucket_verdict": "rejected_endpoint_payload_missing",
+      "evidence_paths": "problem_216_factor_certificate_public_private_control_mutation_suite/workstreams/P216-W01-factor-certificate-control-mutation-suite/mutation_suite_report.json",
+      "fail_closed_reason": "endpoint_payload_present=false after required payload removal",
+      "p227_allowed_control_count": 0,
+      "p227_denied_row_count": 3,
+      "p227_family": "P216_factor_certificate_mutation_controls:rejected_endpoint_payload_missing",
+      "p236_bucket_id": "P236-W01:bucket:0145",
+      "p236_mapped_constructors": "blocker_reason_present",
+      "p236_schema_verdict": "schema_denied",
+      "represented_source_count": 3
+    },
+    {
+      "bucket_verdict": "rejected_private_seeded_only",
+      "evidence_paths": "problem_216_factor_certificate_public_private_control_mutation_suite/workstreams/P216-W01-factor-certificate-control-mutation-suite/mutation_suite_report.json",
+      "fail_closed_reason": "private_seeded_only controls are verification-only, not public discovery",
+      "p227_allowed_control_count": 0,
+      "p227_denied_row_count": 6,
+      "p227_family": "P216_factor_certificate_mutation_controls:rejected_private_seeded_only",
+      "p236_bucket_id": "P236-W01:bucket:0146",
+      "p236_mapped_constructors": "blocker_reason_present",
+      "p236_schema_verdict": "schema_denied",
+      "represented_source_count": 6
+    },
+    {
+      "bucket_verdict": "rejected_schema_invalid",
+      "evidence_paths": "problem_216_factor_certificate_public_private_control_mutation_suite/workstreams/P216-W01-factor-certificate-control-mutation-suite/mutation_suite_report.json",
+      "fail_closed_reason": "schema_valid=false",
+      "p227_allowed_control_count": 0,
+      "p227_denied_row_count": 27,
+      "p227_family": "P216_factor_certificate_mutation_controls:rejected_schema_invalid",
+      "p236_bucket_id": "P236-W01:bucket:0147",
+      "p236_mapped_constructors": "blocker_reason_present|unsupported_public_factor_claim",
+      "p236_schema_verdict": "schema_denied",
+      "represented_source_count": 27
+    },
+    {
+      "bucket_verdict": "rejected_unsupported_public_claim",
+      "evidence_paths": "problem_216_factor_certificate_public_private_control_mutation_suite/workstreams/P216-W01-factor-certificate-control-mutation-suite/mutation_suite_report.json",
+      "fail_closed_reason": "unsupported_public_claim=true",
+      "p227_allowed_control_count": 0,
+      "p227_denied_row_count": 3,
+      "p227_family": "P216_factor_certificate_mutation_controls:rejected_unsupported_public_claim",
+      "p236_bucket_id": "P236-W01:bucket:0148",
+      "p236_mapped_constructors": "blocker_reason_present|unsupported_public_factor_claim",
+      "p236_schema_verdict": "schema_denied",
+      "represented_source_count": 3
+    }
+  ],
+  "claim_boundary": "Finite CPU-local source-union audit over named P216/P224/P227/P232/P236 predecessor artifacts only; no new factorization, factor discovery, relation generation, row join, asymptotic improvement, or practical RSA break is claimed.",
+  "drift_counters": {
+    "p216_p232_mutation_id_symmetric_difference": 0,
+    "p216_p232_row_count_drift": 0,
+    "p224_invented_join_markers": 0,
+    "p224_p216_row_count_drift": 0,
+    "p224_unsupported_endpoint_promotions": 0,
+    "p227_p216_bucket_represented_count_drift_total": 0,
+    "p227_unsupported_factor_claim_promoted_count": 0,
+    "p236_p227_bucket_represented_count_drift_total": 0,
+    "p236_unsupported_public_factor_promotions": 0,
+    "schema_supported_denied_bucket_record_count": 0,
+    "schema_supported_denied_row_count": 0,
+    "schema_supported_public_control_without_payload_count": 0,
+    "unmapped_certificate_labels": 0
+  },
+  "generated_at": "deterministic_no_runtime_timestamp",
+  "granularity_boundary": "P216 and P232 are reconciled at mutation_id row level. P227 and P236 are reconciled only at their P216 verdict-bucket granularity. P224 exposes deterministic P216 mutation row keys and is used for source-count and endpoint-payload deletion vocabulary compatibility.",
+  "input_paths": {
+    "p216_report": "problem_216_factor_certificate_public_private_control_mutation_suite/workstreams/P216-W01-factor-certificate-control-mutation-suite/mutation_suite_report.json",
+    "p216_table": "problem_216_factor_certificate_public_private_control_mutation_suite/workstreams/P216-W01-factor-certificate-control-mutation-suite/mutation_table.csv",
+    "p224_report": "problem_224_endpoint_payload_deletion_monotonicity_formal_barrier/workstreams/P224-W01-endpoint-payload-deletion-monotonicity/p224_endpoint_payload_deletion_monotonicity_report.json",
+    "p224_table": "problem_224_endpoint_payload_deletion_monotonicity_formal_barrier/workstreams/P224-W01-endpoint-payload-deletion-monotonicity/p224_endpoint_payload_deletion_monotonicity_table.csv",
+    "p227_report": "problem_227_cross_family_endpoint_evidence_triage_refresh/workstreams/P227-W01-cross-family-endpoint-evidence-refresh-matrix/p227_cross_family_endpoint_evidence_refresh_report.json",
+    "p227_table": "problem_227_cross_family_endpoint_evidence_triage_refresh/workstreams/P227-W01-cross-family-endpoint-evidence-refresh-matrix/p227_cross_family_endpoint_evidence_refresh_matrix.csv",
+    "p232_report": "problem_232_factor_certificate_mutation_lean_guard/workstreams/P232-W01-factor-certificate-mutation-lean-guard/mutation_guard_report.json",
+    "p232_table": "problem_232_factor_certificate_mutation_lean_guard/workstreams/P232-W01-factor-certificate-mutation-lean-guard/mutation_verdict_table.csv",
+    "p236_report": "problem_236_cross_family_endpoint_schema_lean_core/workstreams/P236-W01-cross-family-endpoint-schema-lean-core/p236_endpoint_schema_report.json",
+    "p236_table": "problem_236_cross_family_endpoint_schema_lean_core/workstreams/P236-W01-cross-family-endpoint-schema-lean-core/p236_constructor_table.csv"
+  },
+  "lean_theorem_names_cited_from_predecessors": {
+    "p232": [
+      "schema_invalid_rows_denied",
+      "private_seeded_only_rows_denied",
+      "unsupported_public_claim_rows_denied",
+      "public_discovery_without_endpoint_payload_denied",
+      "retained_claim_requires_endpoint_payload",
+      "retained_claim_requires_no_blocking_mutation",
+      "retained_direct_divisor_certificate_constructor_guarded",
+      "retained_square_congruence_certificate_constructor_guarded",
+      "retained_public_claim_branch_permitted",
+      "retained_direct_divisor_certificate_branch_permitted",
+      "retained_square_congruence_certificate_branch_permitted"
+    ],
+    "p236": [
+      "endpoint_schema_supported_iff_has_accepted",
+      "schema_supported_with_accepted",
+      "schema_denied_without_accepted",
+      "direct_divisibility_supported",
+      "exact_square_endpoint_supported",
+      "nontrivial_gcd_endpoint_supported",
+      "endpoint_payload_present_supported",
+      "certificate_retained_supported",
+      "payload_deleted_denied",
+      "source_only_denied",
+      "blocker_reason_present_denied",
+      "unsupported_public_factor_claim_denied",
+      "malformed_or_drifted_denied",
+      "accepted_constructor_in_mixed_row_supported"
+    ]
+  },
+  "output_paths": {
+    "audit_table": "problem_246_factor_certificate_mutation_source_union_audit/workstreams/P246-W01-factor-certificate-source-union-audit/p246_factor_certificate_source_union_audit_table.csv",
+    "checker": "problem_246_factor_certificate_mutation_source_union_audit/workstreams/P246-W01-factor-certificate-source-union-audit/p246_factor_certificate_source_union_audit.py",
+    "report": "problem_246_factor_certificate_mutation_source_union_audit/workstreams/P246-W01-factor-certificate-source-union-audit/p246_factor_certificate_source_union_audit_report.json",
+    "result": "problem_246_factor_certificate_mutation_source_union_audit/workstreams/P246-W01-factor-certificate-source-union-audit/RESULT.md"
+  },
+  "p224_compatibility": {
+    "deterministic_row_keys_exposed": true,
+    "invented_join_markers": [],
+    "p216_source_rows": 42,
+    "remaining_constructor_counts": {
+      "endpoint_payload_present": 3,
+      "malformed_or_drifted": 27,
+      "payload_deleted": 3,
+      "private_seeded_only": 6,
+      "unsupported_after_deletion": 3
+    },
+    "represented_source_records": 42,
+    "row_join_limitation": "P224 exposes P216 mutation row keys for this source, but no row-level joins are inferred for P227/P236 aggregate buckets.",
+    "unsupported_endpoint_promotions": []
+  },
+  "p236_schema_record_counts_for_p216_p227_buckets": {
+    "schema_denied": 39,
+    "schema_supported": 3
+  },
+  "problem_id": "problem_246",
+  "row_counts": {
+    "bucket_level_records": 5,
+    "csv_records_total": 47,
+    "row_level_records": 42
+  },
+  "row_label_counts": {
+    "invalid_certificate_mutation": 27,
+    "payload_deleted": 3,
+    "positive_local_control": 3,
+    "private_control_only": 6,
+    "unsupported_certificate_claim": 3
+  },
+  "row_level_permission_counts": {
+    "allowed_positive_local_control": 3,
+    "denied": 39
+  },
+  "schema": "p246_factor_certificate_source_union_audit_v1",
+  "self_test": {
+    "closed_bucket_label_vocabulary": [
+      "public_discovery",
+      "rejected_endpoint_payload_missing",
+      "rejected_private_seeded_only",
+      "rejected_schema_invalid",
+      "rejected_unsupported_public_claim"
+    ],
+    "closed_row_label_vocabulary": [
+      "invalid_certificate_mutation",
+      "payload_deleted",
+      "positive_local_control",
+      "private_control_only",
+      "unsupported_certificate_claim"
+    ],
+    "deterministic_output": "checked_by_self_test_mode",
+    "exact_source_counts": "passed",
+    "json_csv_parseability": "checked_after_write",
+    "manifest_consistency": "checked_when_update_manifest_is_used"
+  },
+  "source_digests": {
+    "p216_report": "4dcde64a4face1d48efc92fd64e5f71edaec8a3c8e0526954305664616e255cf",
+    "p216_table": "dbd73ab72b51668a5a63d125de49b5e947b88e25029c530c4dc4d1338ea26467",
+    "p224_report": "157ea283ae75feebc125d7c052347f1955ad90da0d7ede04dddec58867d80774",
+    "p224_table": "14544c9f8553129d9aa25a01b07b51cfea9a14fd68bada911c3d29de0710ad9a",
+    "p227_report": "dd83bb2b00b9eace35cdb2f1fd277a72f126899a56bf3420254e5d93c0088ea6",
+    "p227_table": "b2aed9890046bf2006566e12debefddfa95c917ec002bdd0f5b643d28336fbc1",
+    "p232_report": "f5bf3b50d685491abd89ce30452733278b43550d0cdfc0c1cdfa1340c0add9fa",
+    "p232_table": "a2d5742d4b9a1502f9645d65040d4a85c8d8b421fbae2a0b0fcd512838b005c2",
+    "p236_report": "f59c29c7d08cb0a3f2abd5c4755730da17000091a33a4417bcca0aef2df927c5",
+    "p236_table": "d2d038c5253a8c2cf99e9e137aa4431a99cef67190d9d71d1ab9a15ae8b61bc5"
+  },
+  "status": "passed",
+  "verdict_counts": {
+    "p216": {
+      "public_discovery": 3,
+      "rejected_endpoint_payload_missing": 3,
+      "rejected_private_seeded_only": 6,
+      "rejected_schema_invalid": 27,
+      "rejected_unsupported_public_claim": 3
+    },
+    "p232": {
+      "public_discovery": 3,
+      "rejected_endpoint_payload_missing": 3,
+      "rejected_private_seeded_only": 6,
+      "rejected_schema_invalid": 27,
+      "rejected_unsupported_public_claim": 3
+    }
+  },
+  "work_order_id": "P246-W01-factor-certificate-source-union-audit"
+}

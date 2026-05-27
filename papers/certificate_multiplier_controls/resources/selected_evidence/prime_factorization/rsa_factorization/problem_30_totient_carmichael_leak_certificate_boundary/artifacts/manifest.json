@@ -1,0 +1,123 @@
+{
+  "artifacts": [
+    {
+      "commands": [
+        "lean problem_30_totient_carmichael_leak_certificate_boundary/workstreams/P030-W01-phi-lambda-bridge-certificate/PhiLambdaBridge.lean",
+        "rg -n \"s[o]rry|adm[i]t|ax[i]om|uns[a]fe\" problem_30_totient_carmichael_leak_certificate_boundary/workstreams/P030-W01-phi-lambda-bridge-certificate"
+      ],
+      "parameters": {
+        "lean_version": "Lean 4.29.1",
+        "scope": "fixed-N supplied phi and lambda-with-cofactor certificate bridge to exact-D recovery side conditions"
+      },
+      "path": "problem_30_totient_carmichael_leak_certificate_boundary/workstreams/P030-W01-phi-lambda-bridge-certificate/PhiLambdaBridge.lean",
+      "sha256": "f14ee97d30fb1964b250d9ea06f772cc6b4aa02d8c76926a01a4dfb8b454d701",
+      "type": "lean_certificate",
+      "work_order_id": "P030-W01-phi-lambda-bridge-certificate"
+    },
+    {
+      "command": "python3 problem_30_totient_carmichael_leak_certificate_boundary/workstreams/P030-W01-phi-lambda-bridge-certificate/phi_lambda_bridge_validator.py --self-test",
+      "parameters": {
+        "fixture_count": 4,
+        "expected_accepted": 2,
+        "expected_rejected": 2,
+        "expected_mismatches": 0
+      },
+      "path": "problem_30_totient_carmichael_leak_certificate_boundary/workstreams/P030-W01-phi-lambda-bridge-certificate/phi_lambda_bridge_validator.py",
+      "sha256": "e63b06041ac2fbd80b295b9cd4d9ad5c7bdf24ef5ea57005187e10f761710899",
+      "type": "cpu_fixture_validator",
+      "work_order_id": "P030-W01-phi-lambda-bridge-certificate"
+    },
+    {
+      "command": "python3 problem_30_totient_carmichael_leak_certificate_boundary/workstreams/P030-W01-phi-lambda-bridge-certificate/phi_lambda_bridge_validator.py --self-test",
+      "parameters": {
+        "records": [
+          "valid phi",
+          "valid lambda with supplied cofactor",
+          "invalid non-square discriminant",
+          "invalid factor side condition"
+        ]
+      },
+      "path": "problem_30_totient_carmichael_leak_certificate_boundary/workstreams/P030-W01-phi-lambda-bridge-certificate/fixtures.json",
+      "sha256": "24a842480f71046a53e7a013955bc998108331a7325e13bacd22be2b8723bbd1",
+      "type": "fixture_json",
+      "work_order_id": "P030-W01-phi-lambda-bridge-certificate"
+    },
+    {
+      "command": "python3 problem_30_totient_carmichael_leak_certificate_boundary/workstreams/P030-W01-phi-lambda-bridge-certificate/phi_lambda_bridge_validator.py --self-test",
+      "parameters": {
+        "accepted": 2,
+        "mismatches": 0,
+        "records": 4,
+        "rejected": 2
+      },
+      "path": "problem_30_totient_carmichael_leak_certificate_boundary/workstreams/P030-W01-phi-lambda-bridge-certificate/results.json",
+      "sha256": "304bc8e5e39d611eba88daadc4ef09f41768b0be9688442433432b9d8b20b5a3",
+      "type": "fixture_result_json",
+      "work_order_id": "P030-W01-phi-lambda-bridge-certificate"
+    },
+    {
+      "path": "problem_30_totient_carmichael_leak_certificate_boundary/workstreams/P030-W01-phi-lambda-bridge-certificate/RESULT.md",
+      "sha256": "ea672d4c23943c08c6eba853a6d0cd3b94d5c590f282add370f5999b0f8aff5b",
+      "type": "result_note",
+      "work_order_id": "P030-W01-phi-lambda-bridge-certificate"
+    },
+    {
+      "commands": [
+        "python3 -m json.tool problem_30_totient_carmichael_leak_certificate_boundary/workstreams/P030-W02-paper-integration-boundary-note/fixture_table_summary.json >/dev/null",
+        "rg -n \"public N reveals|breaks RSA|factors public RSA|recovers private key|lambda alone factors\" problem_30_totient_carmichael_leak_certificate_boundary/workstreams/P030-W02-paper-integration-boundary-note"
+      ],
+      "parameters": {
+        "source_work_order_id": "P030-W01-phi-lambda-bridge-certificate",
+        "checked_theorems": [
+          "P030.discriminant_sub_to_sum_square",
+          "P030.phi_bridge_exact_d_recovers_product",
+          "P030.lambda_cofactor_bridge_exact_d_recovers_product"
+        ],
+        "scope": "paper-ready boundary note for supplied phi and lambda-with-supplied-cofactor records only"
+      },
+      "path": "problem_30_totient_carmichael_leak_certificate_boundary/workstreams/P030-W02-paper-integration-boundary-note/THEOREM_TABLE_BOUNDARY_NOTE.md",
+      "sha256": "df5fa377060430b5bca1019fb9053cd98a1afb0d7e2851bbac1888e6bafaf184",
+      "type": "paper_boundary_note",
+      "work_order_id": "P030-W02-paper-integration-boundary-note"
+    },
+    {
+      "commands": [
+        "python3 -m json.tool problem_30_totient_carmichael_leak_certificate_boundary/workstreams/P030-W02-paper-integration-boundary-note/fixture_table_summary.json >/dev/null"
+      ],
+      "parameters": {
+        "source_fixture_rows": 4,
+        "accepted": 2,
+        "rejected": 2,
+        "mismatches": 0,
+        "dispositions": [
+          "valid phi",
+          "valid lambda-with-cofactor",
+          "invalid non-square discriminant",
+          "invalid factor side condition"
+        ]
+      },
+      "path": "problem_30_totient_carmichael_leak_certificate_boundary/workstreams/P030-W02-paper-integration-boundary-note/fixture_table_summary.json",
+      "sha256": "fcf2b3d32f8f4986f36a4da4e662646c031b714c8970239cdaebd3c844097ee9",
+      "type": "paper_fixture_summary_json",
+      "work_order_id": "P030-W02-paper-integration-boundary-note"
+    },
+    {
+      "commands": [
+        "python3 -m json.tool problem_30_totient_carmichael_leak_certificate_boundary/artifacts/manifest.json >/dev/null",
+        "rg -n \"public N reveals|breaks RSA|factors public RSA|recovers private key|lambda alone factors\" problem_30_totient_carmichael_leak_certificate_boundary/workstreams/P030-W02-paper-integration-boundary-note"
+      ],
+      "parameters": {
+        "source_work_order_id": "P030-W01-phi-lambda-bridge-certificate",
+        "paper_effect": "adds theorem/table section and reviewer-risk boundary note",
+        "claim_boundary": "no bare lambda recovery without supplied cofactor certificate"
+      },
+      "path": "problem_30_totient_carmichael_leak_certificate_boundary/workstreams/P030-W02-paper-integration-boundary-note/RESULT.md",
+      "sha256": "8583db68dbba7eb91c194bd0756be310025621674892825bbbd619c23fc96931",
+      "type": "result_note",
+      "work_order_id": "P030-W02-paper-integration-boundary-note"
+    }
+  ],
+  "created_at": "2026-05-22T04:07:12Z",
+  "problem": "problem_30",
+  "updated_at": "2026-05-22T04:32:49Z"
+}

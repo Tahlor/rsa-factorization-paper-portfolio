@@ -1,0 +1,61 @@
+problem:
+  id: problem_67
+  title: "Supplied Balance-Ratio Fermat Lower-Bound Gate"
+  slug: supplied_balance_ratio_fermat_lower_bound
+  created_at: 2026-05-22T08:49:17Z
+  source_candidate: "candidate_supplied_balance_ratio_fermat_lower_bound_20260522T083854Z"
+  contribution_route: "barrier_result"
+  source_type: "self_originated"
+  summary: |-
+    Measure and bound what explicitly supplied balance-ratio intervals imply for Fermat scan offsets on RSA-style semiprimes.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "empirical_demo"
+  success_metric: |-
+    A reproducible benchmark covers at least 80 supplied-ratio toy rows, reports exact offset-lower-bound and first-offset metrics, and records zero arithmetic mismatches.
+  baseline: |-
+    P025 balanced-gap Fermat offset lower bound, P005 interval-leakage Fermat baseline, and P009 explicit gap identity.
+  selection_score: "8"
+  selection_rationale: |-
+    This is not another close-prime benchmark; it turns explicit balance side information into falsifiable offset lower-bound accounting.
+  first_artifact: |-
+    Generate a reproducible benchmark table for supplied q/p or p-interval bounds, recording induced minimum Fermat offset, exact first offset, and comparison to P005 direct Fermat baseline.
+  claim_boundary: |-
+    Claims are limited to explicitly supplied balance-ratio or factor-interval records and induced lower bounds on Fermat offsets. No average-case RSA prime-gap assumption, public-N-only leakage, Coppersmith handoff, or practical break is claimed.
+  stop_condition: |-
+    Stop if supplied ratio bands produce no statement beyond direct Fermat enumeration or if exact first-offset replay mismatches generated fixtures.
+  paper_potential: |-
+    A finite barrier table showing how supplied balance intervals translate to lower bounds, not speed-ups, for Fermat scans.
+  next_thread_to_tug: |-
+    Start with P005 midpoint/gap interval rows and add a single supplied ratio band per row before expanding to generated controls.
+  right_problem_rationale: |-
+    Fits the frontier as a precise Fermat/barrier candidate with CPU-local start and named baselines.
+  deprecation_check: |-
+    Deprecate if every row is already covered by P025's fixed balanced-gap theorem or if the route requires assumptions about random RSA prime gaps.
+  source_motivation: |-
+    P005 and P025 show interval and balanced-gap Fermat dominance barriers. Supplied balance-ratio claims remain a precise adjacent side-information boundary.
+  data_and_compute_plan: |-
+    CPU-local exact integer bound catalogue over generated toy semiprimes plus optional Lean theorem skeleton for interval-to-offset implication. No broad prime-distribution experiments, remote compute, GPU work, paid APIs, private credentials, or GNFS tuning.
+  source_paths_or_urls:
+    - problem_25_balanced_gap_fermat_offset_lower_bound/STATUS.md
+    - problem_25_balanced_gap_fermat_offset_lower_bound/workstreams/P025-W01-balanced-gap-offset-lower-bound/balanced_gap_offset_lower_bound.lean
+    - problem_5_interval_leakage_coppersmith_bridge/STATUS.md
+    - problem_9_fermat_gap_interval_density_barrier/workstreams/P009-W01-fermat-step-gap-lower-bound/fermat_step_gap_certificate.lean
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: 2026-05-22T09:17:33Z
+  closed_by: "problem_67_manager"
+  close_reason: "finite supplied-band barrier table complete; no distinct successor solver work"
+  close_decision_basis: |-
+    P067-W01 completed the required CPU-local supplied balance-ratio/factor-interval
+    Fermat catalogue. The worker artifact contains 90 deterministic rows, split
+    evenly between explicitly supplied q/p ratio bands and direct p-interval
+    bands, with exact first offsets, certified lower-bound accounting, direct
+    supplied-interval enumeration comparisons, and zero arithmetic mismatches.
+    Every row is already recovered by enumerating the induced supplied p
+    interval, so the artifact supports finite side-information accounting and a
+    barrier statement, not a speed-up or public-N-only factoring route. A
+    successor proof note would be paper packaging rather than a distinct
+    CPU-local RSA-factorization work order.

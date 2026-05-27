@@ -1,0 +1,24 @@
+claims:
+  - id: P185-W01-retained-positive-constructor-absence
+    status: checked
+    evidence:
+      - problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_absence_report.json
+      - problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_prerequisite_matrix.csv
+      - problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_positive_constructor_absence_proof_note.md
+      - problem_185_cfrac_positive_constructor_absence_audit/artifacts/manifest.json
+    checked_by:
+      - python3 problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_absence_audit.py --self-test
+      - python3 problem_185_cfrac_positive_constructor_absence_audit/workstreams/P185-W01-cfrac-positive-constructor-absence-audit/p185_cfrac_positive_constructor_absence_audit.py --self-test --update-manifest
+    claim: |-
+      W01 validates the expected local P120/P136/P143/P155 predecessor counts,
+      emits a closed prerequisite matrix with zero silent drops, separates the
+      one P155 synthetic positive constructor from retained rows, and finds
+      zero retained rows instantiating every prerequisite of the P155 positive
+      public endpoint constructor.
+    boundary: |-
+      Finite retained CFRAC row classification over the named local artifacts
+      only. The claim does not assert relation generation, dependency
+      discovery, factor recovery, practical RSA breakage, asymptotic speed-up,
+      Coppersmith/lattice/GNFS improvement, GPU or remote compute relevance,
+      paid API use, private credentials, bounties, leaderboards, or routine
+      parameter tuning.

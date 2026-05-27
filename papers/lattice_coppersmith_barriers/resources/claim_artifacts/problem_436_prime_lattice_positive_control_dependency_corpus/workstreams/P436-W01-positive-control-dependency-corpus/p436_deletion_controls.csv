@@ -1,0 +1,145 @@
+control_id,source_row_id,family,verifier_verdict,accepted_as_factor_evidence,fail_closed_reason
+P436-PC-001::delete_relation_stream,P436-PC-001,delete_relation_stream,fail_closed,False,missing relation_stream
+P436-PC-001::delete_dependency_vector,P436-PC-001,delete_dependency_vector,fail_closed,False,missing dependency_vector
+P436-PC-001::delete_parity_payload,P436-PC-001,delete_parity_payload,fail_closed,False,missing relation parity_vector
+P436-PC-001::delete_factorization_payload,P436-PC-001,delete_factorization_payload,fail_closed,False,missing relation factorization
+P436-PC-001::delete_square_congruence_payload,P436-PC-001,delete_square_congruence_payload,fail_closed,False,missing aggregate_X
+P436-PC-001::delete_gcd_certificate_payload,P436-PC-001,delete_gcd_certificate_payload,fail_closed,False,missing gcd_minus
+P436-PC-002::delete_relation_stream,P436-PC-002,delete_relation_stream,fail_closed,False,missing relation_stream
+P436-PC-002::delete_dependency_vector,P436-PC-002,delete_dependency_vector,fail_closed,False,missing dependency_vector
+P436-PC-002::delete_parity_payload,P436-PC-002,delete_parity_payload,fail_closed,False,missing relation parity_vector
+P436-PC-002::delete_factorization_payload,P436-PC-002,delete_factorization_payload,fail_closed,False,missing relation factorization
+P436-PC-002::delete_square_congruence_payload,P436-PC-002,delete_square_congruence_payload,fail_closed,False,missing aggregate_X
+P436-PC-002::delete_gcd_certificate_payload,P436-PC-002,delete_gcd_certificate_payload,fail_closed,False,missing gcd_minus
+P436-PC-003::delete_relation_stream,P436-PC-003,delete_relation_stream,fail_closed,False,missing relation_stream
+P436-PC-003::delete_dependency_vector,P436-PC-003,delete_dependency_vector,fail_closed,False,missing dependency_vector
+P436-PC-003::delete_parity_payload,P436-PC-003,delete_parity_payload,fail_closed,False,missing relation parity_vector
+P436-PC-003::delete_factorization_payload,P436-PC-003,delete_factorization_payload,fail_closed,False,missing relation factorization
+P436-PC-003::delete_square_congruence_payload,P436-PC-003,delete_square_congruence_payload,fail_closed,False,missing aggregate_X
+P436-PC-003::delete_gcd_certificate_payload,P436-PC-003,delete_gcd_certificate_payload,fail_closed,False,missing gcd_minus
+P436-PC-004::delete_relation_stream,P436-PC-004,delete_relation_stream,fail_closed,False,missing relation_stream
+P436-PC-004::delete_dependency_vector,P436-PC-004,delete_dependency_vector,fail_closed,False,missing dependency_vector
+P436-PC-004::delete_parity_payload,P436-PC-004,delete_parity_payload,fail_closed,False,missing relation parity_vector
+P436-PC-004::delete_factorization_payload,P436-PC-004,delete_factorization_payload,fail_closed,False,missing relation factorization
+P436-PC-004::delete_square_congruence_payload,P436-PC-004,delete_square_congruence_payload,fail_closed,False,missing aggregate_X
+P436-PC-004::delete_gcd_certificate_payload,P436-PC-004,delete_gcd_certificate_payload,fail_closed,False,missing gcd_minus
+P436-PC-005::delete_relation_stream,P436-PC-005,delete_relation_stream,fail_closed,False,missing relation_stream
+P436-PC-005::delete_dependency_vector,P436-PC-005,delete_dependency_vector,fail_closed,False,missing dependency_vector
+P436-PC-005::delete_parity_payload,P436-PC-005,delete_parity_payload,fail_closed,False,missing relation parity_vector
+P436-PC-005::delete_factorization_payload,P436-PC-005,delete_factorization_payload,fail_closed,False,missing relation factorization
+P436-PC-005::delete_square_congruence_payload,P436-PC-005,delete_square_congruence_payload,fail_closed,False,missing aggregate_X
+P436-PC-005::delete_gcd_certificate_payload,P436-PC-005,delete_gcd_certificate_payload,fail_closed,False,missing gcd_minus
+P436-PC-006::delete_relation_stream,P436-PC-006,delete_relation_stream,fail_closed,False,missing relation_stream
+P436-PC-006::delete_dependency_vector,P436-PC-006,delete_dependency_vector,fail_closed,False,missing dependency_vector
+P436-PC-006::delete_parity_payload,P436-PC-006,delete_parity_payload,fail_closed,False,missing relation parity_vector
+P436-PC-006::delete_factorization_payload,P436-PC-006,delete_factorization_payload,fail_closed,False,missing relation factorization
+P436-PC-006::delete_square_congruence_payload,P436-PC-006,delete_square_congruence_payload,fail_closed,False,missing aggregate_X
+P436-PC-006::delete_gcd_certificate_payload,P436-PC-006,delete_gcd_certificate_payload,fail_closed,False,missing gcd_minus
+P436-PC-007::delete_relation_stream,P436-PC-007,delete_relation_stream,fail_closed,False,missing relation_stream
+P436-PC-007::delete_dependency_vector,P436-PC-007,delete_dependency_vector,fail_closed,False,missing dependency_vector
+P436-PC-007::delete_parity_payload,P436-PC-007,delete_parity_payload,fail_closed,False,missing relation parity_vector
+P436-PC-007::delete_factorization_payload,P436-PC-007,delete_factorization_payload,fail_closed,False,missing relation factorization
+P436-PC-007::delete_square_congruence_payload,P436-PC-007,delete_square_congruence_payload,fail_closed,False,missing aggregate_X
+P436-PC-007::delete_gcd_certificate_payload,P436-PC-007,delete_gcd_certificate_payload,fail_closed,False,missing gcd_minus
+P436-PC-008::delete_relation_stream,P436-PC-008,delete_relation_stream,fail_closed,False,missing relation_stream
+P436-PC-008::delete_dependency_vector,P436-PC-008,delete_dependency_vector,fail_closed,False,missing dependency_vector
+P436-PC-008::delete_parity_payload,P436-PC-008,delete_parity_payload,fail_closed,False,missing relation parity_vector
+P436-PC-008::delete_factorization_payload,P436-PC-008,delete_factorization_payload,fail_closed,False,missing relation factorization
+P436-PC-008::delete_square_congruence_payload,P436-PC-008,delete_square_congruence_payload,fail_closed,False,missing aggregate_X
+P436-PC-008::delete_gcd_certificate_payload,P436-PC-008,delete_gcd_certificate_payload,fail_closed,False,missing gcd_minus
+P436-PC-009::delete_relation_stream,P436-PC-009,delete_relation_stream,fail_closed,False,missing relation_stream
+P436-PC-009::delete_dependency_vector,P436-PC-009,delete_dependency_vector,fail_closed,False,missing dependency_vector
+P436-PC-009::delete_parity_payload,P436-PC-009,delete_parity_payload,fail_closed,False,missing relation parity_vector
+P436-PC-009::delete_factorization_payload,P436-PC-009,delete_factorization_payload,fail_closed,False,missing relation factorization
+P436-PC-009::delete_square_congruence_payload,P436-PC-009,delete_square_congruence_payload,fail_closed,False,missing aggregate_X
+P436-PC-009::delete_gcd_certificate_payload,P436-PC-009,delete_gcd_certificate_payload,fail_closed,False,missing gcd_minus
+P436-PC-010::delete_relation_stream,P436-PC-010,delete_relation_stream,fail_closed,False,missing relation_stream
+P436-PC-010::delete_dependency_vector,P436-PC-010,delete_dependency_vector,fail_closed,False,missing dependency_vector
+P436-PC-010::delete_parity_payload,P436-PC-010,delete_parity_payload,fail_closed,False,missing relation parity_vector
+P436-PC-010::delete_factorization_payload,P436-PC-010,delete_factorization_payload,fail_closed,False,missing relation factorization
+P436-PC-010::delete_square_congruence_payload,P436-PC-010,delete_square_congruence_payload,fail_closed,False,missing aggregate_X
+P436-PC-010::delete_gcd_certificate_payload,P436-PC-010,delete_gcd_certificate_payload,fail_closed,False,missing gcd_minus
+P436-PC-011::delete_relation_stream,P436-PC-011,delete_relation_stream,fail_closed,False,missing relation_stream
+P436-PC-011::delete_dependency_vector,P436-PC-011,delete_dependency_vector,fail_closed,False,missing dependency_vector
+P436-PC-011::delete_parity_payload,P436-PC-011,delete_parity_payload,fail_closed,False,missing relation parity_vector
+P436-PC-011::delete_factorization_payload,P436-PC-011,delete_factorization_payload,fail_closed,False,missing relation factorization
+P436-PC-011::delete_square_congruence_payload,P436-PC-011,delete_square_congruence_payload,fail_closed,False,missing aggregate_X
+P436-PC-011::delete_gcd_certificate_payload,P436-PC-011,delete_gcd_certificate_payload,fail_closed,False,missing gcd_minus
+P436-PC-012::delete_relation_stream,P436-PC-012,delete_relation_stream,fail_closed,False,missing relation_stream
+P436-PC-012::delete_dependency_vector,P436-PC-012,delete_dependency_vector,fail_closed,False,missing dependency_vector
+P436-PC-012::delete_parity_payload,P436-PC-012,delete_parity_payload,fail_closed,False,missing relation parity_vector
+P436-PC-012::delete_factorization_payload,P436-PC-012,delete_factorization_payload,fail_closed,False,missing relation factorization
+P436-PC-012::delete_square_congruence_payload,P436-PC-012,delete_square_congruence_payload,fail_closed,False,missing aggregate_X
+P436-PC-012::delete_gcd_certificate_payload,P436-PC-012,delete_gcd_certificate_payload,fail_closed,False,missing gcd_minus
+P436-PC-013::delete_relation_stream,P436-PC-013,delete_relation_stream,fail_closed,False,missing relation_stream
+P436-PC-013::delete_dependency_vector,P436-PC-013,delete_dependency_vector,fail_closed,False,missing dependency_vector
+P436-PC-013::delete_parity_payload,P436-PC-013,delete_parity_payload,fail_closed,False,missing relation parity_vector
+P436-PC-013::delete_factorization_payload,P436-PC-013,delete_factorization_payload,fail_closed,False,missing relation factorization
+P436-PC-013::delete_square_congruence_payload,P436-PC-013,delete_square_congruence_payload,fail_closed,False,missing aggregate_X
+P436-PC-013::delete_gcd_certificate_payload,P436-PC-013,delete_gcd_certificate_payload,fail_closed,False,missing gcd_minus
+P436-PC-014::delete_relation_stream,P436-PC-014,delete_relation_stream,fail_closed,False,missing relation_stream
+P436-PC-014::delete_dependency_vector,P436-PC-014,delete_dependency_vector,fail_closed,False,missing dependency_vector
+P436-PC-014::delete_parity_payload,P436-PC-014,delete_parity_payload,fail_closed,False,missing relation parity_vector
+P436-PC-014::delete_factorization_payload,P436-PC-014,delete_factorization_payload,fail_closed,False,missing relation factorization
+P436-PC-014::delete_square_congruence_payload,P436-PC-014,delete_square_congruence_payload,fail_closed,False,missing aggregate_X
+P436-PC-014::delete_gcd_certificate_payload,P436-PC-014,delete_gcd_certificate_payload,fail_closed,False,missing gcd_minus
+P436-PC-015::delete_relation_stream,P436-PC-015,delete_relation_stream,fail_closed,False,missing relation_stream
+P436-PC-015::delete_dependency_vector,P436-PC-015,delete_dependency_vector,fail_closed,False,missing dependency_vector
+P436-PC-015::delete_parity_payload,P436-PC-015,delete_parity_payload,fail_closed,False,missing relation parity_vector
+P436-PC-015::delete_factorization_payload,P436-PC-015,delete_factorization_payload,fail_closed,False,missing relation factorization
+P436-PC-015::delete_square_congruence_payload,P436-PC-015,delete_square_congruence_payload,fail_closed,False,missing aggregate_X
+P436-PC-015::delete_gcd_certificate_payload,P436-PC-015,delete_gcd_certificate_payload,fail_closed,False,missing gcd_minus
+P436-PC-016::delete_relation_stream,P436-PC-016,delete_relation_stream,fail_closed,False,missing relation_stream
+P436-PC-016::delete_dependency_vector,P436-PC-016,delete_dependency_vector,fail_closed,False,missing dependency_vector
+P436-PC-016::delete_parity_payload,P436-PC-016,delete_parity_payload,fail_closed,False,missing relation parity_vector
+P436-PC-016::delete_factorization_payload,P436-PC-016,delete_factorization_payload,fail_closed,False,missing relation factorization
+P436-PC-016::delete_square_congruence_payload,P436-PC-016,delete_square_congruence_payload,fail_closed,False,missing aggregate_X
+P436-PC-016::delete_gcd_certificate_payload,P436-PC-016,delete_gcd_certificate_payload,fail_closed,False,missing gcd_minus
+P436-PC-017::delete_relation_stream,P436-PC-017,delete_relation_stream,fail_closed,False,missing relation_stream
+P436-PC-017::delete_dependency_vector,P436-PC-017,delete_dependency_vector,fail_closed,False,missing dependency_vector
+P436-PC-017::delete_parity_payload,P436-PC-017,delete_parity_payload,fail_closed,False,missing relation parity_vector
+P436-PC-017::delete_factorization_payload,P436-PC-017,delete_factorization_payload,fail_closed,False,missing relation factorization
+P436-PC-017::delete_square_congruence_payload,P436-PC-017,delete_square_congruence_payload,fail_closed,False,missing aggregate_X
+P436-PC-017::delete_gcd_certificate_payload,P436-PC-017,delete_gcd_certificate_payload,fail_closed,False,missing gcd_minus
+P436-PC-018::delete_relation_stream,P436-PC-018,delete_relation_stream,fail_closed,False,missing relation_stream
+P436-PC-018::delete_dependency_vector,P436-PC-018,delete_dependency_vector,fail_closed,False,missing dependency_vector
+P436-PC-018::delete_parity_payload,P436-PC-018,delete_parity_payload,fail_closed,False,missing relation parity_vector
+P436-PC-018::delete_factorization_payload,P436-PC-018,delete_factorization_payload,fail_closed,False,missing relation factorization
+P436-PC-018::delete_square_congruence_payload,P436-PC-018,delete_square_congruence_payload,fail_closed,False,missing aggregate_X
+P436-PC-018::delete_gcd_certificate_payload,P436-PC-018,delete_gcd_certificate_payload,fail_closed,False,missing gcd_minus
+P436-PC-019::delete_relation_stream,P436-PC-019,delete_relation_stream,fail_closed,False,missing relation_stream
+P436-PC-019::delete_dependency_vector,P436-PC-019,delete_dependency_vector,fail_closed,False,missing dependency_vector
+P436-PC-019::delete_parity_payload,P436-PC-019,delete_parity_payload,fail_closed,False,missing relation parity_vector
+P436-PC-019::delete_factorization_payload,P436-PC-019,delete_factorization_payload,fail_closed,False,missing relation factorization
+P436-PC-019::delete_square_congruence_payload,P436-PC-019,delete_square_congruence_payload,fail_closed,False,missing aggregate_X
+P436-PC-019::delete_gcd_certificate_payload,P436-PC-019,delete_gcd_certificate_payload,fail_closed,False,missing gcd_minus
+P436-PC-020::delete_relation_stream,P436-PC-020,delete_relation_stream,fail_closed,False,missing relation_stream
+P436-PC-020::delete_dependency_vector,P436-PC-020,delete_dependency_vector,fail_closed,False,missing dependency_vector
+P436-PC-020::delete_parity_payload,P436-PC-020,delete_parity_payload,fail_closed,False,missing relation parity_vector
+P436-PC-020::delete_factorization_payload,P436-PC-020,delete_factorization_payload,fail_closed,False,missing relation factorization
+P436-PC-020::delete_square_congruence_payload,P436-PC-020,delete_square_congruence_payload,fail_closed,False,missing aggregate_X
+P436-PC-020::delete_gcd_certificate_payload,P436-PC-020,delete_gcd_certificate_payload,fail_closed,False,missing gcd_minus
+P436-PC-021::delete_relation_stream,P436-PC-021,delete_relation_stream,fail_closed,False,missing relation_stream
+P436-PC-021::delete_dependency_vector,P436-PC-021,delete_dependency_vector,fail_closed,False,missing dependency_vector
+P436-PC-021::delete_parity_payload,P436-PC-021,delete_parity_payload,fail_closed,False,missing relation parity_vector
+P436-PC-021::delete_factorization_payload,P436-PC-021,delete_factorization_payload,fail_closed,False,missing relation factorization
+P436-PC-021::delete_square_congruence_payload,P436-PC-021,delete_square_congruence_payload,fail_closed,False,missing aggregate_X
+P436-PC-021::delete_gcd_certificate_payload,P436-PC-021,delete_gcd_certificate_payload,fail_closed,False,missing gcd_minus
+P436-PC-022::delete_relation_stream,P436-PC-022,delete_relation_stream,fail_closed,False,missing relation_stream
+P436-PC-022::delete_dependency_vector,P436-PC-022,delete_dependency_vector,fail_closed,False,missing dependency_vector
+P436-PC-022::delete_parity_payload,P436-PC-022,delete_parity_payload,fail_closed,False,missing relation parity_vector
+P436-PC-022::delete_factorization_payload,P436-PC-022,delete_factorization_payload,fail_closed,False,missing relation factorization
+P436-PC-022::delete_square_congruence_payload,P436-PC-022,delete_square_congruence_payload,fail_closed,False,missing aggregate_X
+P436-PC-022::delete_gcd_certificate_payload,P436-PC-022,delete_gcd_certificate_payload,fail_closed,False,missing gcd_minus
+P436-PC-023::delete_relation_stream,P436-PC-023,delete_relation_stream,fail_closed,False,missing relation_stream
+P436-PC-023::delete_dependency_vector,P436-PC-023,delete_dependency_vector,fail_closed,False,missing dependency_vector
+P436-PC-023::delete_parity_payload,P436-PC-023,delete_parity_payload,fail_closed,False,missing relation parity_vector
+P436-PC-023::delete_factorization_payload,P436-PC-023,delete_factorization_payload,fail_closed,False,missing relation factorization
+P436-PC-023::delete_square_congruence_payload,P436-PC-023,delete_square_congruence_payload,fail_closed,False,missing aggregate_X
+P436-PC-023::delete_gcd_certificate_payload,P436-PC-023,delete_gcd_certificate_payload,fail_closed,False,missing gcd_minus
+P436-PC-024::delete_relation_stream,P436-PC-024,delete_relation_stream,fail_closed,False,missing relation_stream
+P436-PC-024::delete_dependency_vector,P436-PC-024,delete_dependency_vector,fail_closed,False,missing dependency_vector
+P436-PC-024::delete_parity_payload,P436-PC-024,delete_parity_payload,fail_closed,False,missing relation parity_vector
+P436-PC-024::delete_factorization_payload,P436-PC-024,delete_factorization_payload,fail_closed,False,missing relation factorization
+P436-PC-024::delete_square_congruence_payload,P436-PC-024,delete_square_congruence_payload,fail_closed,False,missing aggregate_X
+P436-PC-024::delete_gcd_certificate_payload,P436-PC-024,delete_gcd_certificate_payload,fail_closed,False,missing gcd_minus

@@ -1,0 +1,194 @@
+{
+  "bounded_claim_statement": "Exact CPU replay over the five P055 deterministic close-prime toy-family rows recomputes ceil_sqrt_N, Fermat offset, first recurrence-square offset, and recurrence candidate counts with zero mismatches against the P055 recurrence fields; this supports only the finite P055 recurrence bridge.",
+  "command_lines": [
+    "python3 problem_78_close_prime_square_method_first_success_lean_gate/workstreams/P078-W01-close-prime-first-success-lean-replay/replay_p055_close_prime_square_gate.py --write-json"
+  ],
+  "families": [
+    "constant_half_gap",
+    "fixed_bit_window_half_gap",
+    "logarithmic_half_gap",
+    "power_of_two_half_gap",
+    "square_root_scale_toy_half_gap"
+  ],
+  "first_success_offsets": {
+    "constant_half_gap": 0,
+    "fixed_bit_window_half_gap": 32,
+    "logarithmic_half_gap": 0,
+    "power_of_two_half_gap": 8,
+    "square_root_scale_toy_half_gap": 18
+  },
+  "generated_at": "deterministic_no_runtime_timestamp",
+  "mismatch_count": 0,
+  "problem_id": "problem_78",
+  "row_count": 5,
+  "rows": [
+    {
+      "A": 16777221,
+      "N": 281475144478217,
+      "bits": 49,
+      "comparisons": {
+        "ceil_sqrt_N": true,
+        "certificate_ok": true,
+        "fermat_offset": true,
+        "recurrence_candidates": true,
+        "recurrence_decision": true,
+        "strict_reduction_over_fermat": true
+      },
+      "family": "constant_half_gap",
+      "half_gap": 68,
+      "mismatches": [],
+      "recomputed": {
+        "ceil_sqrt_N": 16777221,
+        "certificate_ok": true,
+        "fermat_offset": 0,
+        "first_square_offset": 0,
+        "recurrence_candidates": 1,
+        "recurrence_decision": "fermat_equivalent: first square occurs at k=A-ceil_sqrt_N and candidate count equals inclusive Fermat replay",
+        "strict_reduction_over_fermat": false
+      },
+      "source": {
+        "ceil_sqrt_N": 16777221,
+        "certificate_ok": true,
+        "fermat_offset": 0,
+        "recurrence_candidates": 1,
+        "recurrence_decision": "fermat_equivalent: first square occurs at k=A-ceil_sqrt_N and candidate count equals inclusive Fermat replay",
+        "strict_reduction_over_fermat": false
+      }
+    },
+    {
+      "A": 16777224,
+      "N": 281475245107367,
+      "bits": 49,
+      "comparisons": {
+        "ceil_sqrt_N": true,
+        "certificate_ok": true,
+        "fermat_offset": true,
+        "recurrence_candidates": true,
+        "recurrence_decision": true,
+        "strict_reduction_over_fermat": true
+      },
+      "family": "logarithmic_half_gap",
+      "half_gap": 197,
+      "mismatches": [],
+      "recomputed": {
+        "ceil_sqrt_N": 16777224,
+        "certificate_ok": true,
+        "fermat_offset": 0,
+        "first_square_offset": 0,
+        "recurrence_candidates": 1,
+        "recurrence_decision": "fermat_equivalent: first square occurs at k=A-ceil_sqrt_N and candidate count equals inclusive Fermat replay",
+        "strict_reduction_over_fermat": false
+      },
+      "source": {
+        "ceil_sqrt_N": 16777224,
+        "certificate_ok": true,
+        "fermat_offset": 0,
+        "recurrence_candidates": 1,
+        "recurrence_decision": "fermat_equivalent: first square occurs at k=A-ceil_sqrt_N and candidate count equals inclusive Fermat replay",
+        "strict_reduction_over_fermat": false
+      }
+    },
+    {
+      "A": 16777236,
+      "N": 281475377756207,
+      "bits": 49,
+      "comparisons": {
+        "ceil_sqrt_N": true,
+        "certificate_ok": true,
+        "fermat_offset": true,
+        "recurrence_candidates": true,
+        "recurrence_decision": true,
+        "strict_reduction_over_fermat": true
+      },
+      "family": "power_of_two_half_gap",
+      "half_gap": 16433,
+      "mismatches": [],
+      "recomputed": {
+        "ceil_sqrt_N": 16777228,
+        "certificate_ok": true,
+        "fermat_offset": 8,
+        "first_square_offset": 8,
+        "recurrence_candidates": 9,
+        "recurrence_decision": "fermat_equivalent: first square occurs at k=A-ceil_sqrt_N and candidate count equals inclusive Fermat replay",
+        "strict_reduction_over_fermat": false
+      },
+      "source": {
+        "ceil_sqrt_N": 16777228,
+        "certificate_ok": true,
+        "fermat_offset": 8,
+        "recurrence_candidates": 9,
+        "recurrence_decision": "fermat_equivalent: first square occurs at k=A-ceil_sqrt_N and candidate count equals inclusive Fermat replay",
+        "strict_reduction_over_fermat": false
+      }
+    },
+    {
+      "A": 16777203,
+      "N": 281473934555753,
+      "bits": 48,
+      "comparisons": {
+        "ceil_sqrt_N": true,
+        "certificate_ok": true,
+        "fermat_offset": true,
+        "recurrence_candidates": true,
+        "recurrence_decision": true,
+        "strict_reduction_over_fermat": true
+      },
+      "family": "square_root_scale_toy_half_gap",
+      "half_gap": 24616,
+      "mismatches": [],
+      "recomputed": {
+        "ceil_sqrt_N": 16777185,
+        "certificate_ok": true,
+        "fermat_offset": 18,
+        "first_square_offset": 18,
+        "recurrence_candidates": 19,
+        "recurrence_decision": "fermat_equivalent: first square occurs at k=A-ceil_sqrt_N and candidate count equals inclusive Fermat replay",
+        "strict_reduction_over_fermat": false
+      },
+      "source": {
+        "ceil_sqrt_N": 16777185,
+        "certificate_ok": true,
+        "fermat_offset": 18,
+        "recurrence_candidates": 19,
+        "recurrence_decision": "fermat_equivalent: first square occurs at k=A-ceil_sqrt_N and candidate count equals inclusive Fermat replay",
+        "strict_reduction_over_fermat": false
+      }
+    },
+    {
+      "A": 16777220,
+      "N": 281474027662831,
+      "bits": 48,
+      "comparisons": {
+        "ceil_sqrt_N": true,
+        "certificate_ok": true,
+        "fermat_offset": true,
+        "recurrence_candidates": true,
+        "recurrence_decision": true,
+        "strict_reduction_over_fermat": true
+      },
+      "family": "fixed_bit_window_half_gap",
+      "half_gap": 32913,
+      "mismatches": [],
+      "recomputed": {
+        "ceil_sqrt_N": 16777188,
+        "certificate_ok": true,
+        "fermat_offset": 32,
+        "first_square_offset": 32,
+        "recurrence_candidates": 33,
+        "recurrence_decision": "fermat_equivalent: first square occurs at k=A-ceil_sqrt_N and candidate count equals inclusive Fermat replay",
+        "strict_reduction_over_fermat": false
+      },
+      "source": {
+        "ceil_sqrt_N": 16777188,
+        "certificate_ok": true,
+        "fermat_offset": 32,
+        "recurrence_candidates": 33,
+        "recurrence_decision": "fermat_equivalent: first square occurs at k=A-ceil_sqrt_N and candidate count equals inclusive Fermat replay",
+        "strict_reduction_over_fermat": false
+      }
+    }
+  ],
+  "source_report": "problem_55_close_prime_square_method_fermat_gate/workstreams/P055-W01-close-prime-square-method-fermat-gate/close_prime_square_gate_report.json",
+  "source_report_sha256": "12e4495cfe37e256d0ad8fba492f97b78f77e940320ae806e6591aab483f2d46",
+  "work_order_id": "P078-W01-close-prime-first-success-lean-replay"
+}

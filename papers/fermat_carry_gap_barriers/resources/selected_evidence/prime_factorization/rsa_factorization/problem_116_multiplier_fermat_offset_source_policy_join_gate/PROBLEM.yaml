@@ -1,0 +1,93 @@
+problem:
+  id: problem_116
+  title: "Multiplier-Fermat Offset Source-Policy Join Gate"
+  slug: multiplier_fermat_offset_source_policy_join_gate
+  created_at: 2026-05-22T22:23:00Z
+  source_candidate: "candidate_multiplier_fermat_offset_source_policy_join_gate_20260522T215707Z"
+  contribution_route: "barrier_result"
+  source_type: "self_originated"
+  summary: |-
+    Join multiplier-offset payload classes to Fermat endpoint source policies to block unsupported public speedup claims.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "empirical_demo"
+  success_metric: |-
+    Replay P105's 12 P033 fixture rows, 5 P033 emitted precondition rows, 51 selected square-found rows, and aggregate 240 P034/P069 joined rows alongside all 405 P111 endpoint variants with zero inherited drift; success requires zero transfer-only, supplied-window, or factor-seeded rows labelled public strict reductions.
+  baseline: |-
+    P087 multiplier certificate offset normal form, P105 multiplier payload completeness linter, P111 Fermat endpoint-rounding policy linter, P092 Fermat policy normal form, and P090 close-prime source classifier.
+  selection_score: "8"
+  selection_rationale: |-
+    This candidate is precise enough for promotion because it asks one bounded question: do multiplier-offset payloads and Fermat endpoint policies agree on what counts as public evidence?
+  first_artifact: |-
+    Build a CPU-local linter that joins P105/P087 multiplier verdict classes to P111/P092 endpoint policy classes and emits exact_offset_fixture, transfer_only_not_fermat_endpoint, parity_obstruction, scan_cap_exhausted, supplied_window_endpoint, factor_seeded_endpoint, public_inclusive_baseline, and unsupported_public_strict_reduction verdicts.
+  claim_boundary: |-
+    Claims are limited to finite retained multiplier-offset and Fermat-window policy rows for toy RSA-style semiprimes. No new multiplier search, close-prime detector, public-N strict reduction theorem, GNFS tuning, GPU or remote compute, paid/private resource, or practical RSA break is claimed.
+  stop_condition: |-
+    Stop if no common source-policy join can be defined without invented row keys, if every joined class is already present in P105/P111, or if the route requires new multiplier scans or endpoint benchmarks.
+  paper_potential: |-
+    Section potential: a source-policy table for multiplier-assisted Fermat claims. A non-specialist abstract can say that multiplier rows may verify offsets or transfer certificates, but public Fermat speedup claims require consistent endpoint accounting and cannot borrow supplied-window or factor-seeded evidence.
+  next_thread_to_tug: |-
+    Map multiplier square-found and transfer-only rows to Fermat endpoint-source labels, then check whether any apparent strict reduction is public-only rather than supplied-window or factor-seeded.
+  right_problem_rationale: |-
+    Fits close-prime, multiplier-certificate, and semiprime square-gap barrier tracks with a local first artifact.
+  deprecation_check: |-
+    Deprecate before promotion if P105 or P111 already expose an identical joined verdict, if multiplier rows cannot be mapped to endpoint policy classes without invented keys, or if the work would require new kN square scans.
+  source_motivation: |-
+    P105 shows transfer-only multiplier rows are not exact Fermat-offset evidence, while P111 shows generated endpoint variants have zero public-only strict reductions and strict reductions only under supplied-window labels. A joined gate would prevent future multiplier-Fermat proposals from mixing these source classes.
+  data_and_compute_plan: |-
+    CPU-local join/linter over retained JSON policy and multiplier reports plus optional Lean source-label predicate; no broad factoring benchmark, new multiplier scan, remote compute, GPU, paid APIs, private credentials, bounties, or leaderboard work.
+  source_paths_or_urls:
+    - problem_87_multiplier_certificate_offset_normal_form_gate/STATUS.md
+    - problem_105_multiplier_certificate_payload_completeness_gate/workstreams/P105-W01-multiplier-payload-completeness-linter/multiplier_payload_completeness_report.json
+    - problem_111_fermat_window_rounding_endpoint_policy_gate/workstreams/P111-W01-rounding-endpoint-policy-linter/rounding_endpoint_linter_report.json
+    - problem_92_public_fermat_window_policy_normal_form_gate/workstreams/P092-W01-policy-normal-form-gate/policy_normal_form_replay_report.json
+    - problem_90_close_prime_public_window_source_gate/STATUS.md
+  publication_triage:
+    schema_version: publication_triage_v1
+    source: manager_closure_20260522T223452Z
+    abstract: |-
+      Problem 116 produced a deterministic CPU-local source-policy join table
+      for multiplier-assisted Fermat claims. The W01 linter validates P105's
+      retained multiplier payload classes and P111's Fermat endpoint-policy
+      labels with zero inherited drift, then emits a 20-row source-class matrix
+      with zero fail-closed guard violations and zero public strict-reduction
+      promotions from transfer-only multiplier rows, supplied-window endpoints,
+      or factor-seeded endpoints. The result does not factor a modulus or prove
+      a public speed-up; it is a bounded reviewer guard for keeping source
+      classes separate.
+    what_happened: "W01 completed the finite multiplier-Fermat source-policy join: 20 source-class matrix rows, zero inherited drift, zero unsupported public strict reductions, and row-level provenance explicitly unavailable."
+    why_it_matters: |-
+      Multiplier rows can verify offsets or transfer certificates, while Fermat
+      endpoint policies can be public, supplied-window, or factor-seeded. A
+      joined source-policy table gives reviewers a compact guard against
+      mixing these evidence classes when evaluating multiplier-assisted Fermat
+      speedup claims.
+    stopped_because: "The finite source-class join gate met its success metric; a row-level join would require provenance keys absent from P105/P111, and W01 records that boundary fail-closed instead of inventing keys."
+    stop_category: goal_achieved
+    stop_label: "source-class join gate complete"
+    recommendation: section_in_publication
+    recommendation_label: "Use as multiplier-Fermat source-policy table"
+    meta_review_score_100: 70
+    novelty_usefulness_score_100: 76
+    progress_score_100: 82
+    confidence_score_100: 76
+    evidence_kind: empirical_evaluation
+    evidence_label: "Deterministic CPU linter over 20 joined source-class rows"
+    started_at: "2026-05-22T22:23:00Z"
+    stopped_at: "2026-05-22T22:34:52Z"
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: "2026-05-22T22:34:52Z"
+  closed_by: "problem_116_manager"
+  close_reason: "success metric met; multiplier-Fermat source-policy join gate complete"
+  close_decision_basis: |-
+    P116-W01 validates the required P105 and P111 retained source summaries
+    with zero inherited drift, emits the requested source-class matrix over five
+    multiplier classes and four endpoint source labels, and reports zero
+    fail-closed guard violations. It records `row_level_join_not_available`
+    because the upstream artifacts expose no shared row key. No second solver
+    work order is opened because further work would either package the table
+    for a manuscript or require new upstream provenance/scans outside P116's
+    bounded source-policy objective.

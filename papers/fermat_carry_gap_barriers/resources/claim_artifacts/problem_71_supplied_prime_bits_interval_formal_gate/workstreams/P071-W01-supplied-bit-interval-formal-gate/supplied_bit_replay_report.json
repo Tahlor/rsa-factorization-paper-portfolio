@@ -1,0 +1,102 @@
+{
+  "artifact": "P071-W01 supplied-bit interval formal gate replay",
+  "blocker_count": 0,
+  "claim_boundary": "CPU-local direct baseline replay for three explicitly supplied prime-bit audit rows only.",
+  "mismatch_count": 0,
+  "mixed_selection_note": "P043 mixed rows are across-prime, so the selected mixed same-prime row is from P038.",
+  "rows": [
+    {
+      "blockers": [],
+      "count_bits_match": null,
+      "exact_count_match": null,
+      "formula_match": true,
+      "mismatch": false,
+      "mismatch_fields": [],
+      "polynomial_shape": "p = p_top_256*2^768 + x; x is the unknown low suffix",
+      "recomputed_count_bits": 768,
+      "recomputed_symbolic_count": "2^768",
+      "recorded_count_bits": null,
+      "recorded_exact_count": null,
+      "recorded_formulas": [
+        "2^768 suffixes before parity/divisibility filters; at most 2^767 odd candidates",
+        "2^768 suffixes before parity/divisibility filters; at most 2^767 odd candidates"
+      ],
+      "role": "high_p",
+      "row_name": "supplied_p_high_256_bits",
+      "selection_reason": "required P038 high-bit p row",
+      "source_path": "problem_38_supplied_prime_bits_coppersmith_boundary/workstreams/P038-W01-supplied-prime-bit-boundary-audit/supplied_prime_bit_boundary_audit_report.json",
+      "source_problem": "P038",
+      "supplied_widths": {
+        "p_high_bits": 256
+      },
+      "template": "supplied_high_bits_of_p",
+      "unknown_width_bits": [
+        768
+      ]
+    },
+    {
+      "blockers": [],
+      "count_bits_match": true,
+      "exact_count_match": true,
+      "formula_match": true,
+      "mismatch": false,
+      "mismatch_fields": [],
+      "polynomial_shape": "p = p_low_16 + 2^16*x; require p | N",
+      "recomputed_count_bits": 16,
+      "recomputed_symbolic_count": "2^16",
+      "recorded_count_bits": 16,
+      "recorded_exact_count": 65536,
+      "recorded_formulas": [
+        "2^16"
+      ],
+      "role": "low_p",
+      "row_name": "supplied_low_bits_p_univariate",
+      "selection_reason": "required P043 low-bit p row",
+      "source_path": "problem_43_supplied_prime_bits_coppersmith_boundary/workstreams/P043-W01-supplied-prime-bit-boundary-audit/supplied_prime_bit_boundary_audit_report.json",
+      "source_problem": "P043",
+      "supplied_widths": {
+        "p_low_bits": 16
+      },
+      "template": "supplied_low_bits_one_prime",
+      "unknown_width_bits": [
+        16
+      ]
+    },
+    {
+      "blockers": [],
+      "count_bits_match": null,
+      "exact_count_match": null,
+      "formula_match": true,
+      "mismatch": false,
+      "mismatch_fields": [],
+      "polynomial_shape": "p = p_top_256*2^768 + y*2^256 + p_low_256; y is the unknown middle block",
+      "recomputed_count_bits": 512,
+      "recomputed_symbolic_count": "2^512",
+      "recorded_count_bits": null,
+      "recorded_exact_count": null,
+      "recorded_formulas": [
+        "2^512 middle-block candidates after the supplied high/low blocks are fixed",
+        "2^512 middle-block candidates after the supplied high/low blocks are fixed"
+      ],
+      "role": "mixed_same_prime_high_low_p",
+      "row_name": "supplied_p_high_256_low_256_mixed_bits",
+      "selection_reason": "P043 mixed rows are across-prime; selected P038 same-prime high/low p row",
+      "source_path": "problem_38_supplied_prime_bits_coppersmith_boundary/workstreams/P038-W01-supplied-prime-bit-boundary-audit/supplied_prime_bit_boundary_audit_report.json",
+      "source_problem": "P038",
+      "supplied_widths": {
+        "p_high_bits": 256,
+        "p_low_bits": 256
+      },
+      "template": "supplied_mixed_high_low_bits_of_p",
+      "unknown_width_bits": [
+        512
+      ]
+    }
+  ],
+  "selected_roles": [
+    "high_p",
+    "low_p",
+    "mixed_same_prime_high_low_p"
+  ],
+  "selected_row_count": 3
+}

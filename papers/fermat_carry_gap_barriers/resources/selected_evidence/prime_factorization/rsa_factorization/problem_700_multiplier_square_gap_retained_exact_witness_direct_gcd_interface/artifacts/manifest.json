@@ -1,0 +1,147 @@
+{
+  "artifacts": [
+    {
+      "blockers": [],
+      "claim_boundary": "Finite multiplier/square-gap retained exact-witness direct-GCD interface over completed toy RSA-semiprime P643/P673/P676/P679 artifacts only. No multiplier search, square-gap search, Fermat scan, exact gap discovery, factor search, Coppersmith/lattice/GNFS execution, GPU, remote compute, paid APIs, private credentials, bounties, leaderboards, or practical RSA-break claim.",
+      "command_lines": [
+        "python3 problem_700_multiplier_square_gap_retained_exact_witness_direct_gcd_interface/workstreams/P700-W01-multiplier-square-gap-retained-exact-witness-direct-gcd-interface/build_multiplier_square_gap_interface.py --p643-report problem_643_retained_certificate_minimal_field_schema/workstreams/P643-W01-retained-certificate-minimal-field-schema/report.json --p673-report problem_673_multiplier_retained_direct_gcd_boundary_theorem/workstreams/P673-W01-multiplier-retained-direct-gcd-boundary-theorem/report.json --p673-rows problem_673_multiplier_retained_direct_gcd_boundary_theorem/workstreams/P673-W01-multiplier-retained-direct-gcd-boundary-theorem/direct_gcd_boundary_rows.csv --p676-report problem_676_square_gap_retained_exact_witness_boundary_theorem/workstreams/P676-W01-square-gap-retained-exact-witness-boundary-theorem/report.json --p676-rows problem_676_square_gap_retained_exact_witness_boundary_theorem/workstreams/P676-W01-square-gap-retained-exact-witness-boundary-theorem/square_gap_exact_witness_boundary_rows.csv --p679-report problem_679_family_boundary_p011_factor_certificate_witness_checker/workstreams/P679-W01-family-boundary-p011-witness-checker/report.json --p679-rows problem_679_family_boundary_p011_factor_certificate_witness_checker/workstreams/P679-W01-family-boundary-p011-witness-checker/p011_witness_rows.csv --out-json problem_700_multiplier_square_gap_retained_exact_witness_direct_gcd_interface/workstreams/P700-W01-multiplier-square-gap-retained-exact-witness-direct-gcd-interface/report.json --out-csv problem_700_multiplier_square_gap_retained_exact_witness_direct_gcd_interface/workstreams/P700-W01-multiplier-square-gap-retained-exact-witness-direct-gcd-interface/multiplier_square_gap_common_witness_rows.csv --out-lean problem_700_multiplier_square_gap_retained_exact_witness_direct_gcd_interface/workstreams/P700-W01-multiplier-square-gap-retained-exact-witness-direct-gcd-interface/MultiplierSquareGapRetainedInterface.lean",
+        "python3 -m json.tool problem_700_multiplier_square_gap_retained_exact_witness_direct_gcd_interface/workstreams/P700-W01-multiplier-square-gap-retained-exact-witness-direct-gcd-interface/report.json >/tmp/p700_multiplier_square_gap_retained_interface_report_check.json",
+        "python3 - <<'PY' ... csv DictReader header/nonempty check ... PY",
+        "lean problem_700_multiplier_square_gap_retained_exact_witness_direct_gcd_interface/workstreams/P700-W01-multiplier-square-gap-retained-exact-witness-direct-gcd-interface/MultiplierSquareGapRetainedInterface.lean",
+        "python3 -m json.tool problem_700_multiplier_square_gap_retained_exact_witness_direct_gcd_interface/artifacts/manifest.json >/tmp/p700_manifest_check.json",
+        "rg -n \"s[o]rry|adm[i]t|ax[i]om|uns[a]fe\" problem_700_multiplier_square_gap_retained_exact_witness_direct_gcd_interface/workstreams/P700-W01-multiplier-square-gap-retained-exact-witness-direct-gcd-interface || true"
+      ],
+      "counters": {
+        "accepted_rows_missing_common_field_count": 0,
+        "aggregate_count_acceptance_count": 0,
+        "branch_or_gap_summary_acceptance_count": 0,
+        "branch_summary_acceptance_count": 0,
+        "coppersmith_execution_count": 0,
+        "duplicate_predecessor_rows_promoted": 0,
+        "exact_witness_family_count": 2,
+        "factor_search_count": 0,
+        "fermat_search_count": 0,
+        "field_inference_count": 0,
+        "filename_hash_or_row_order_acceptance_count": 0,
+        "gnfs_execution_count": 0,
+        "graph_adjacency_acceptance_count": 0,
+        "invented_direct_gcd_payload_count": 0,
+        "invented_p011_witness_link_count": 0,
+        "invented_product_payload_count": 0,
+        "invented_row_identity_count": 0,
+        "invented_source_identity_count": 0,
+        "invented_square_gap_witness_payload_count": 0,
+        "lattice_reduction_execution_count": 0,
+        "missing_input_count": 0,
+        "multiplier_retained_positive_controls": 24,
+        "multiplier_search_count": 0,
+        "mutation_summary_acceptance_count": 0,
+        "offset_count_summary_acceptance_count": 0,
+        "p011_witness_link_count": 48,
+        "p679_witness_rows_promoted_as_new_evidence": 0,
+        "p686_proximity_acceptance_count": 0,
+        "p686_rows_or_theorems_promoted_as_new_evidence": 0,
+        "p692_proximity_acceptance_count": 0,
+        "p692_rows_or_theorems_promoted_as_new_evidence": 0,
+        "p695_proximity_acceptance_count": 0,
+        "p695_rows_or_theorems_promoted_as_new_evidence": 0,
+        "public_gap_or_residue_label_acceptance_count": 0,
+        "remote_or_gpu_execution_count": 0,
+        "retained_positive_count": 48,
+        "solver_execution_count": 0,
+        "source_union_summary_acceptance_count": 0,
+        "square_gap_retained_positive_controls": 24,
+        "square_gap_search_count": 0,
+        "square_gap_summary_acceptance_count": 0,
+        "summary_negative_controls": 240,
+        "theorem_label_acceptance_count": 0,
+        "unparsable_input_count": 0,
+        "unsupported_factor_claims": 0
+      },
+      "kind": "workstream_bundle",
+      "paths": [
+        {
+          "kind": "builder",
+          "path": "problem_700_multiplier_square_gap_retained_exact_witness_direct_gcd_interface/workstreams/P700-W01-multiplier-square-gap-retained-exact-witness-direct-gcd-interface/build_multiplier_square_gap_interface.py",
+          "sha256": "c58e4ef4a25a9675758f89b6e4ae1d433778726060d875824ae442e4b1ec741e"
+        },
+        {
+          "kind": "report",
+          "path": "problem_700_multiplier_square_gap_retained_exact_witness_direct_gcd_interface/workstreams/P700-W01-multiplier-square-gap-retained-exact-witness-direct-gcd-interface/report.json",
+          "sha256": "a7fde26fb7c62d8b9b6a09a4b5f601c99964c1d25e26e52b1f62205974b527a5"
+        },
+        {
+          "kind": "normalized_csv",
+          "path": "problem_700_multiplier_square_gap_retained_exact_witness_direct_gcd_interface/workstreams/P700-W01-multiplier-square-gap-retained-exact-witness-direct-gcd-interface/multiplier_square_gap_common_witness_rows.csv",
+          "sha256": "7eb6d94d4a48cec230677228721901d6d0cdc45434773af7e4cd55ec7676dec4"
+        },
+        {
+          "kind": "lean_skeleton",
+          "path": "problem_700_multiplier_square_gap_retained_exact_witness_direct_gcd_interface/workstreams/P700-W01-multiplier-square-gap-retained-exact-witness-direct-gcd-interface/MultiplierSquareGapRetainedInterface.lean",
+          "sha256": "5b7cd9e70d7bb13f0c3283f06a5d1682d3ca28a3faeee0fe1cac10b847437f28"
+        },
+        {
+          "kind": "result_note",
+          "path": "problem_700_multiplier_square_gap_retained_exact_witness_direct_gcd_interface/workstreams/P700-W01-multiplier-square-gap-retained-exact-witness-direct-gcd-interface/RESULT.md",
+          "sha256": "4e6e4d6f89fdaf116820e50d31413ce7e7f8989b17fbca782d3324daddd2c1be"
+        },
+        {
+          "kind": "claim_ledger",
+          "path": "problem_700_multiplier_square_gap_retained_exact_witness_direct_gcd_interface/CLAIMS.yaml",
+          "sha256": "638a6e3f4dc135feebcd59c88e68f476bf72ce2b049ef002ed07e822888cb8e3"
+        },
+        {
+          "kind": "status",
+          "path": "problem_700_multiplier_square_gap_retained_exact_witness_direct_gcd_interface/STATUS.md",
+          "sha256": "31347124615a304d81cace0f88070b5f8deac5717af36c182632f1b9d8baddbf"
+        },
+        {
+          "kind": "backlog",
+          "path": "problem_700_multiplier_square_gap_retained_exact_witness_direct_gcd_interface/BACKLOG.md",
+          "sha256": "57469124865d471eda06fd95100d1681cd83fc12e05659dbbd9f69fd5acfd74b"
+        },
+        {
+          "kind": "handoff",
+          "path": "problem_700_multiplier_square_gap_retained_exact_witness_direct_gcd_interface/HANDOFF.md",
+          "sha256": "7d8ed61a3ff70c6294c4b2db55b8859b3a2123c41fc0f4e6e3f26695b22c6529"
+        },
+        {
+          "kind": "paper_plan",
+          "path": "problem_700_multiplier_square_gap_retained_exact_witness_direct_gcd_interface/PAPER_PLAN.md",
+          "sha256": "a6239ef2f1ca5098fc4db6cd4e321da1653228338733037e7afd551b37499f3d"
+        },
+        {
+          "kind": "working_paper",
+          "path": "problem_700_multiplier_square_gap_retained_exact_witness_direct_gcd_interface/WORKING_PAPER.md",
+          "sha256": "4734126056208d2203cd89fdc9fa1c197fb4a648ddb72e4bae86b5a38c83633a"
+        },
+        {
+          "kind": "dead_end_ledger",
+          "path": "problem_700_multiplier_square_gap_retained_exact_witness_direct_gcd_interface/DEAD_END_LEDGER.md",
+          "sha256": "3fe6d48900a0727c0adb5be777ab709808b9ebab1e98ab86e8e0ed7f9151f4ce"
+        },
+        {
+          "kind": "problem_state",
+          "path": "problem_700_multiplier_square_gap_retained_exact_witness_direct_gcd_interface/PROBLEM.yaml",
+          "sha256": "63967bf0117852cbc7b0455f9014474aa0d8704ed107058c3a34b43734ef7d1f"
+        },
+        {
+          "kind": "work_order",
+          "path": "problem_700_multiplier_square_gap_retained_exact_witness_direct_gcd_interface/work_orders/P700-W01-multiplier-square-gap-retained-exact-witness-direct-gcd-interface.yaml",
+          "sha256": "a227743f4e8c1db7f72dc06e3ef0f73c961a1c794824a5907b9267e33ff0c19d"
+        },
+        {
+          "kind": "manager_review",
+          "path": "problem_700_multiplier_square_gap_retained_exact_witness_direct_gcd_interface/manager_reviews/20260525T054422Z_consolidation_review.md",
+          "sha256": "a8b37655f2a0e6831ec26a9646dc9f29275aa356cea80eac225952a099107ace"
+        }
+      ],
+      "status": "pass",
+      "work_order_id": "P700-W01-multiplier-square-gap-retained-exact-witness-direct-gcd-interface"
+    }
+  ],
+  "created_at": "2026-05-25T04:50:43Z",
+  "problem": "problem_700",
+  "updated_at": "2026-05-25T05:44:22Z",
+  "work_order_id": "P700-W01-multiplier-square-gap-retained-exact-witness-direct-gcd-interface"
+}

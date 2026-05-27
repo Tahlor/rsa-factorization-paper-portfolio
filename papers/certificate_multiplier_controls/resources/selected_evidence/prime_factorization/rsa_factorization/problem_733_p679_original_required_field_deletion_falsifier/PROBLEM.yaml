@@ -1,0 +1,112 @@
+problem:
+  id: problem_733
+  title: "P679 Original Required-Field Deletion Falsifier"
+  slug: p679_original_required_field_deletion_falsifier
+  created_at: 2026-05-25T12:39:21Z
+  source_candidate: "candidate_p679_original_required_field_deletion_falsifier_20260525T123130Z"
+  contribution_route: "barrier_result"
+  source_type: "self_originated"
+  summary: |-
+    Mutate each original accepted P679/P722 row by deleting one required admission field at a time and verify that no mutated original row remains admissible certificate evidence.
+  domain: "cryptanalysis"
+  field: "cryptanalysis"
+  progress_mode: "empirical_demo"
+  success_metric: |-
+    Report records original_accepted_rows=136, required_fields_tested>=9, generated_single_field_mutations>=1224, mutation_acceptance_count=0, p011_validator_acceptance_after_deletion_count=0, invented_field_count=0, inferred_row_identity_count=0, predecessor_rows_promoted_as_new_factor_evidence=0, solver_execution_count=0, unsupported_factor_claims=0, and Lean checks representative deletion-implies-denial lemmas for source path, row identity, witness/payload status, source provenance, validator acceptance, and no-inference guard.
+  baseline: |-
+    P722 accepted-witness validator replay, P729 original P679 partition theorem, P731 extension-only deletion falsifier, and P732 combined original-plus-extension admission surface.
+  selection_score: "9"
+  selection_rationale: |-
+    The active frontier has one live slot and no scheduler-eligible candidate rows. The latest graph keeps P722 active and records P729/P731/P732 as completed certificate-lane artifacts; P731 proves required-field deletion only for extension rows, while P722/P729/P732 leave the analogous original-accepted-row deletion shortcut untested. This gives the certificate-control paper a falsifiable negative result: original P679 certificate evidence is row-local and fails closed when any required fact is removed.
+  first_artifact: |-
+    CPU-local mutation report/CSV plus Std-only Lean skeleton over original accepted P679 rows from P722/P729/P732.
+  claim_boundary: |-
+    Finite fail-closed mutation test over completed toy RSA-semiprime original P679 accepted rows only; no certificate discovery, factor search, leakage discovery, Coppersmith/lattice/GNFS execution, GPU/remote compute, or practical RSA-break claim.
+  stop_condition: |-
+    Stop after one mutation report/CSV/Lean skeleton, or earlier if a refreshed graph already contains a single-required-field deletion falsifier for original P679 accepted rows; also stop if mutation identities require inference, if any mutated row remains admissible, or if the work becomes a prose/table rollup without mutations.
+  paper_potential: |-
+    Short negative-result section for the certificate_multiplier_controls lane: validator-backed original P679 rows are not transferable summaries. A non-specialist reader can see that deleting the source, identity, payload, provenance, or validator fact destroys certificate admissibility instead of producing an RSA factor claim.
+  next_thread_to_tug: |-
+    Open W01 for P679 Original Required-Field Deletion Falsifier: load P722 replay rows, P729 partition rows, and P732 admission rows; select the 136 original_accepted rows; generate one deletion mutation per required admission field; re-evaluate the original admission predicate; emit report.json, original_required_field_mutation_rows.csv, and P679OriginalDeletionFalsifier.lean.
+  right_problem_rationale: |-
+    This is a precise RSA-semiprime factor-certificate barrier around a plausible shortcut: keeping original P679 rows admissible after deleting the row-local facts that made them P011-checkable.
+  deprecation_check: |-
+    Not already solved: P731 covers only P730 extension rows, P723 covers denied controls, and P722 validates intact accepted rows but does not mutate required original fields. Deprecate if W01 only restates P722/P729/P732 counters, if a refreshed graph already contains this original-row deletion corpus, or if any mutated row needs inferred fields to classify.
+  source_motivation: |-
+    P732 defines original_accepted admission using P729 partition_class=accepted, P729/P722 validator acceptance, and explicit original P679 row keys; P731 shows extension admission fails under required-field deletions. The generated 2026-05-25T12:31 graph lists no corresponding original accepted-row deletion falsifier.
+  data_and_compute_plan: |-
+    Create workstreams/W01-p679-original-required-field-deletion-falsifier/build_p679_original_deletion_falsifier.py, then run python3 workstreams/W01-p679-original-required-field-deletion-falsifier/build_p679_original_deletion_falsifier.py --p722-report problem_722_p679_accepted_witness_validator_replay_manifest/workstreams/P722-W01-p679-accepted-witness-validator-replay/report.json --p722-rows problem_722_p679_accepted_witness_validator_replay_manifest/workstreams/P722-W01-p679-accepted-witness-validator-replay/p679_validator_replay_rows.csv --p729-rows problem_729_p679_certificate_boundary_partition_theorem/workstreams/P729-W01-p679-certificate-boundary-partition-theorem/p679_certificate_boundary_partition_rows.csv --p732-report problem_732_p679_original_extension_certificate_admission_surface/workstreams/P732-W01-p679-original-extension-certificate-admission-surface/report.json --p732-rows problem_732_p679_original_extension_certificate_admission_surface/workstreams/P732-W01-p679-original-extension-certificate-admission-surface/p679_admission_surface_rows.csv --out-json workstreams/W01-p679-original-required-field-deletion-falsifier/report.json --out-csv workstreams/W01-p679-original-required-field-deletion-falsifier/original_required_field_mutation_rows.csv --out-lean workstreams/W01-p679-original-required-field-deletion-falsifier/P679OriginalDeletionFalsifier.lean; python3 -m json.tool workstreams/W01-p679-original-required-field-deletion-falsifier/report.json >/tmp/p679_original_deletion_falsifier.json; lean workstreams/W01-p679-original-required-field-deletion-falsifier/P679OriginalDeletionFalsifier.lean.
+  graph_family: |-
+    multiplier_factor_certificate
+  predecessor_spine: |-
+    P011, P643, P679, P722, P729, P731, P732
+  graph_duplicate_check: |-
+    Manager review 2026-05-25T12:39:40Z compared P733's multiplier_factor_certificate family, predecessor spine, proposed artifact delta, assigned certificate_multiplier_controls lane, and context pack against the generated 2026-05-25T12:31:16+00:00 portfolio graph, duplicate-risk report, watch status, research directions, archive index, and research_directions.json. The graph indexes P722 as the active retained-independent certificate lane and records P723/P729/P731/P732 as separate nearby completed/archive evidence. P731 is extension-only, P723 is a denied-row corpus, P729 partitions intact original P679 rows, P722 validates intact accepted rows, and P732 combines intact original-plus-extension admission classes. No inspected graph, duplicate-risk, research-direction, archive, or lane row emits a single-required-field deletion mutation corpus over the 136 original accepted P679 rows. Keep P733 active only for that bounded W01 delta and close/block if it collapses into predecessor counters, theorem labels, graph adjacency, filenames, hashes, row order, schema labels, or prose packaging.
+  graph_new_artifact_delta: |-
+    New mutation corpus and Lean skeleton over the 136 original accepted P679 rows proving single required-field deletions fail closed with zero mutated-row acceptances.
+  paper_lane: certificate_multiplier_controls
+  manager_decision: continue_current_paper_lane
+  manager_action: retain_independent
+  main_search_effort: priority
+  research_direction_priority: 100
+  priority: 100
+  manager_decision_at: "2026-05-25T12:39:40Z"
+  manager_decision_basis: |-
+    Continue the certificate_multiplier_controls paper lane and retain P733 as an independent W01 because the current graph/lane context lacks the original accepted-row analogue of P731's extension required-field deletion falsifier. The work is RSA-factorization specific and claim-bounded: mutate only the explicit original P679/P722 accepted rows, require row-local fields from P722/P729/P732, forbid inferred identities or field reconstruction, and report only finite fail-closed certificate-admission evidence. Stop after one JSON/CSV/Lean artifact, or earlier if any input is missing, a mutated row remains admissible, or the route becomes P722/P729/P732 packaging.
+  source_paths_or_urls:
+    - agent_system.yaml
+    - agent_scheduler/RESEARCH_AGENT_SYSTEM.md
+    - agent_scheduler/PROBLEM_SELECTION_STANDARDS.md
+    - agent_scheduler/prompts/researcher_turn.md
+    - ../reports/portfolio_graph/portfolio_graph.md
+    - ../reports/portfolio_graph/duplicate_risk_report.md
+    - ../reports/portfolio_graph/watch_status.json
+    - ../reports/research_directions/research_directions.md
+    - ../reports/research_directions/archive_index.md
+    - ../reports/research_directions/research_directions.json
+    - ../reports/research_directions/papers/certificate_multiplier_controls.md
+    - problem_722_p679_accepted_witness_validator_replay_manifest/workstreams/P722-W01-p679-accepted-witness-validator-replay/report.json
+    - problem_722_p679_accepted_witness_validator_replay_manifest/workstreams/P722-W01-p679-accepted-witness-validator-replay/p679_validator_replay_rows.csv
+    - problem_729_p679_certificate_boundary_partition_theorem/workstreams/P729-W01-p679-certificate-boundary-partition-theorem/p679_certificate_boundary_partition_rows.csv
+    - problem_731_p679_extension_required_field_deletion_falsifier/workstreams/P731-W01-p679-extension-required-field-deletion-falsifier/report.json
+    - problem_732_p679_original_extension_certificate_admission_surface/workstreams/P732-W01-p679-original-extension-certificate-admission-surface/report.json
+    - problem_732_p679_original_extension_certificate_admission_surface/workstreams/P732-W01-p679-original-extension-certificate-admission-surface/p679_admission_surface_rows.csv
+  publication_triage:
+    schema_version: publication_triage_v1
+    source: manager_review_20260525T123940Z
+    abstract: |-
+      P733-W01 completed the retained-independent CPU-local artifact for the certificate_multiplier_controls paper lane. It selected exactly 136 original accepted P679/P722 rows by explicit P732/P729/P722 row-local keys, deleted one of 14 required original admission fields per mutation, and verified that all 1,904 mutated rows fail closed with concrete missing-required-field reasons. This is not a factorization claim: it is bounded fail-closed evidence that original P679 validator-backed rows are not transferable summaries after source, identity, payload, provenance, validator, partition-key, or no-inference facts are removed.
+    what_happened: "Worker W01 built and checked report.json, original_required_field_mutation_rows.csv, P679OriginalDeletionFalsifier.lean, RESULT.md, and the artifact manifest. The report records 136 original accepted rows, 14 required fields, 1904 denied single-field deletion mutations, zero accepted mutations, zero P011 validator acceptance after deletion, zero invented/inferred identities, zero predecessor-row promotion, zero solver/search/GPU/remote execution, zero unsupported factor claims, and zero missing or unparsable inputs."
+    why_it_matters: |-
+      Short negative-result section for the certificate_multiplier_controls lane: validator-backed original P679 rows are not transferable summaries. A non-specialist reader can see that deleting the source, identity, payload, provenance, or validator fact destroys certificate admissibility instead of producing an RSA factor claim.
+    stopped_because: "The single authorized W01 original-row required-field deletion mutation corpus is complete and checked; further P733 work without a new graph-backed row-local delta would be packaging."
+    stop_category: goal_achieved
+    stop_label: "W01 original required-field deletion falsifier complete"
+    recommendation: section_in_publication
+    recommendation_label: "Use as a negative-result section in certificate_multiplier_controls"
+    meta_review_score_100: 78
+    novelty_usefulness_score_100: 90
+    progress_score_100: 100
+    confidence_score_100: 86
+    evidence_kind: mixed_evidence
+    evidence_label: "CPU-local mutation corpus plus Std-only Lean skeleton"
+    started_at: "2026-05-25T12:39:21Z"
+    stopped_at: "2026-05-25T12:56:00Z"
+    paper_lane: certificate_multiplier_controls
+    manager_decision: continue_current_paper_lane
+    manager_action: retain_independent
+    manager_decision_at: "2026-05-25T12:39:40Z"
+    evidence_paths:
+      - problem_733_p679_original_required_field_deletion_falsifier/manager_reviews/20260525T123940Z_initial_manager_review.md
+      - problem_733_p679_original_required_field_deletion_falsifier/work_orders/P733-W01-p679-original-required-field-deletion-falsifier.yaml
+      - problem_733_p679_original_required_field_deletion_falsifier/workstreams/P733-W01-p679-original-required-field-deletion-falsifier/report.json
+      - problem_733_p679_original_required_field_deletion_falsifier/workstreams/P733-W01-p679-original-required-field-deletion-falsifier/original_required_field_mutation_rows.csv
+      - problem_733_p679_original_required_field_deletion_falsifier/workstreams/P733-W01-p679-original-required-field-deletion-falsifier/P679OriginalDeletionFalsifier.lean
+      - problem_733_p679_original_required_field_deletion_falsifier/workstreams/P733-W01-p679-original-required-field-deletion-falsifier/RESULT.md
+      - problem_733_p679_original_required_field_deletion_falsifier/artifacts/manifest.json
+
+status:
+  lifecycle: complete
+  manager_review_required: false
+  active_work_order: ""
+  last_manager_review_at: "2026-05-25T12:39:40Z"

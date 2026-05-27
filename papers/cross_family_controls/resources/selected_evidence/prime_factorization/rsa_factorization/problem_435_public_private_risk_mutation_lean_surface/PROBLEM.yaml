@@ -1,0 +1,109 @@
+problem:
+  id: problem_435
+  title: "Public/Private Risk Mutation Lean Surface"
+  slug: public_private_risk_mutation_lean_surface
+  created_at: 2026-05-24T06:48:52Z
+  source_candidate: "candidate_public_private_risk_mutation_lean_surface_20260524T064527Z"
+  contribution_route: "unpublished_formalization"
+  source_type: "self_originated"
+  summary: |-
+    Formalize P427 public/private reviewer-risk mutation outcomes as a checked no-factor-evidence surface.
+  domain: "formal_methods"
+  field: "formal_methods"
+  progress_mode: "lean_proof"
+  success_metric: |-
+    Lean checks with no sorry/admit/axiom/unsafe and represents row_count=143, mutation_families=5, mutated_cases=715, fail_closed_mutations=715, risk_class_rows=6, p376_rows=101, source_union_rows=42, p314_allowed=3, p314_denied=39, duplicate_positive_control_identity_keys=0, unsupported_promotion_rows=0, endpoint_promotion_acceptances=0, factor_promotion_acceptances=0, unsupported_public_payload_promotions=0, inferred_cross_family_identity_promotions=0, missing_source_family_key_acceptances=0, incompatible_source_union_join_acceptances=0, ambiguous_attachment_promotions=0, invented_row_identity_count=0, and silent_row_drops=0.
+  baseline: |-
+    P427 public/private reviewer-risk mutation suite, P409 public/private positive-control risk Lean surface, P383 independent join replay/reviewer-risk table, P376 positive-control ledger, P377/P360 factor-certificate source-union held-out and Lean surfaces, P403/P411/P425 positive-control theorem mutation surfaces, and P420/P428 factor-certificate agreement-bridge mutation surfaces as nearby non-overlapping work.
+  selection_score: "8"
+  selection_rationale: |-
+    Rank 1 remaining backlog item after the P433/P434 promotions because it is the only unpromoted local candidate with a concrete new checkable delta rather than duplicate packaging. Non-specialist triage abstract: when evidence bookkeeping around public/private labels is perturbed in 715 controlled ways, the intended theorem would prove every corrupted row remains non-factor evidence.
+  first_artifact: |-
+    A Std-only Lean file plus theorem-index CSV encoding P427 five mutation families, six reviewer-risk classes, 143 retained P409 rows, 715 fail-closed mutation cases, and zero endpoint/factor/unsupported-promotion guards.
+  claim_boundary: |-
+    Finite public/private positive-control row-class, reviewer-risk, source-family, attachment-status, mutation-family, and unsupported-promotion semantics over named local artifacts only. No bounties, generic math intake, leaderboard work, routine GNFS tuning, GPU-dependent work, paid APIs, private credentials, remote accelerators, relation/factor discovery, hidden leakage search, public-N factor recovery, endpoint discovery, cross-family identity inference, asymptotic speed-up, or practical RSA-break claim is in scope.
+  stop_condition: |-
+    Stop if P427/P409/P383/P376/P377/P360/P403/P425/P428 counters or digests drift, if P425 or P428 already subsumes the exact P427 reviewer-risk mutation theorem surface, if any mutation is accepted as endpoint/factor evidence, or if the work becomes a positive-control catalogue/prose package rather than a checked mutation boundary.
+  paper_potential: |-
+    Appendix potential: public/private reviewer-risk mutation Lean surface. For a non-specialist reader, the result would show that positive controls and reviewer-risk labels are safeguards around evidence handling, not factor certificates; even systematic mutations of those fields fail closed instead of producing RSA factor evidence.
+  next_thread_to_tug: |-
+    Validate the P427 report and matrix digests, encode the five mutation families and six reviewer-risk classes, then prove each corrupted public/private/source/attachment/risk case remains denied with zero endpoint or factor promotion.
+  right_problem_rationale: |-
+    Fits the four-slot frontier as a precise factorization-barrier formalization with a CPU-local validation start and Lean-checkable first artifact. It is ranked as a future replacement candidate because the current dashboard already has four active problems and the graph marks neighboring multiplier/factor-certificate work duplicate-sensitive.
+  deprecation_check: |-
+    Deprecate if a later node already formalizes the exact P427 five-family 715-case reviewer-risk/public-private mutation matrix, if P409 is extended with the same mutation theorem surface, or if promotion would only repackage P409/P403/P425/P428 prose or tables.
+  source_motivation: |-
+    P427 validates fixed P409/P383 inputs and generates five deterministic mutation families over 143 P409 projection rows: public_private_label_flip=143, source_family_key_deletion=143, positive_control_identity_collision=143, attachment_status_ambiguation=143, and reviewer_risk_class_swap=143. The report records mutated_cases=715, fail_closed_mutations=715, endpoint_promotion_acceptances=0, factor_promotion_acceptances=0, unsupported_public_payload_promotions=0, inferred_cross_family_identity_promotions=0, missing_source_family_key_acceptances=0, incompatible_source_union_join_acceptances=0, ambiguous_attachment_promotions=0, invented_row_identity_count=0, and silent_row_drops=0; P409 supplies row_count=143, p376_rows=101, source_union_rows=42, p314_allowed=3, p314_denied=39, and zero unsupported promotions.
+  data_and_compute_plan: |-
+    CPU-local JSON/CSV validation followed by a Std-only Lean proof skeleton and theorem-index CSV; no endpoint discovery, factor witness creation, Coppersmith/lattice/GNFS execution, or cross-family identity inference.
+  graph_family: |-
+    other
+  predecessor_spine: |-
+    P427, P409, P383, P376, P377, P360, P319, P330, P403, P411, P425, P420, P428
+  graph_duplicate_check: |-
+    The 2026-05-24T06:45:30 generated graph lists dashboard-active P431/P432/P433/P434 and marks multiplier_factor_certificate as crowded, while the duplicate-risk report records P427 as complete in the `other` family and P409/P403/P425/P428 as nearby completed theorem or mutation surfaces. This candidate is nonduplicate only as a P427-owned Lean theorem surface over its completed 715-case reviewer-risk/public-private mutation matrix; it must not restate the P409 base risk surface, the P403/P425 positive-control theorem mutation surface, the P420/P428 agreement-bridge mutation surface, or a prose appendix package.
+  graph_new_artifact_delta: |-
+    New artifact is a P427-specific Lean theorem surface and theorem-index CSV for the five-family reviewer-risk/public-private mutation matrix, distinct from the P427 CPU matrix/report and from P409, P425, and P428 Lean surfaces.
+  source_paths_or_urls:
+    - problem_427_public_private_positive_control_risk_mutation_suite/workstreams/P427-W01-p409-risk-public-private-mutation-suite/p427_p409_risk_public_private_mutation_report.json
+    - problem_427_public_private_positive_control_risk_mutation_suite/workstreams/P427-W01-p409-risk-public-private-mutation-suite/p427_p409_risk_public_private_mutation_matrix.csv
+    - problem_427_public_private_positive_control_risk_mutation_suite/workstreams/P427-W01-p409-risk-public-private-mutation-suite/p427_p409_risk_class_summary.csv
+    - problem_409_public_private_positive_control_risk_lean_surface/workstreams/P409-W01-p383-public-private-risk-lean-surface/P409PublicPrivateRiskSurface.lean
+    - problem_409_public_private_positive_control_risk_lean_surface/workstreams/P409-W01-p383-public-private-risk-lean-surface/p409_p383_public_private_risk_surface_report.json
+    - problem_409_public_private_positive_control_risk_lean_surface/workstreams/P409-W01-p383-public-private-risk-lean-surface/p409_p383_row_class_projection.csv
+    - problem_409_public_private_positive_control_risk_lean_surface/workstreams/P409-W01-p383-public-private-risk-lean-surface/p409_p383_reviewer_risk_table.csv
+    - problem_383_cross_family_public_private_positive_control_join_audit/workstreams/P383-W02-independent-join-replay-review/p383_w02_independent_join_replay_review_summary.json
+    - problem_403_cross_family_positive_control_theorem_index/workstreams/P403-W01-positive-control-theorem-index/P403PositiveControlTheoremIndex.lean
+    - problem_425_cross_family_positive_control_theorem_mutation_lean_surface/workstreams/P425-W01-p411-theorem-mutation-lean-surface/P425CrossFamilyPositiveControlTheoremMutationLeanSurface.lean
+    - problem_428_factor_certificate_agreement_bridge_mutation_lean_surface/workstreams/P428-W01-p420-agreement-bridge-mutation-lean-surface/P428AgreementBridgeMutationLeanSurface.lean
+  publication_triage:
+    schema_version: publication_triage_v1
+    source: worker_result_20260524T070002Z
+    abstract: |-
+      W01 turned P427's completed 715-case public/private reviewer-risk mutation
+      matrix into a P435-owned theorem-index CSV and checked Std-only Lean
+      surface. The worker validated the fixed P427 report, mutation matrix,
+      risk-class summary, result note, and manifest directly, used P409 only as
+      base-surface comparison evidence, preserved 143 represented source rows,
+      five 143-case mutation families, six reviewer-risk classes, P314 3/39
+      counters, and public payload ids mut_006/mut_017/mut_028, and checked zero
+      endpoint/factor/unsupported-promotion, invented-row, and silent-drop
+      guards. The result is finite no-factor-evidence formalization, not a
+      factorization result.
+    what_happened: "W01 completed the P427-specific theorem-index CSV and Lean surface, with no blocker recorded."
+    why_it_matters: |-
+      Appendix potential: public/private reviewer-risk mutation Lean surface. For a non-specialist reader, the result would show that positive controls and reviewer-risk labels are safeguards around evidence handling, not factor certificates; even systematic mutations of those fields fail closed instead of producing RSA factor evidence.
+    stopped_because: "The narrow P427-specific theorem-surface objective completed; remaining value is appendix/footnote packaging unless a manager identifies a new nonduplicate theorem gap."
+    stop_category: goal_achieved
+    stop_label: "P427 mutation Lean surface complete"
+    recommendation: appendix_or_footnote
+    recommendation_label: "Use as appendix or footnote evidence"
+    meta_review_score_100: 62
+    novelty_usefulness_score_100: 80
+    progress_score_100: 100
+    confidence_score_100: 85
+    evidence_kind: formal_verification
+    evidence_label: "Checked Std-only Lean theorem surface over fixed P427 reviewer-risk mutation matrix"
+    started_at: "2026-05-24T06:48:52Z"
+    stopped_at: "2026-05-24T07:00:02Z"
+    graph_checked_at: "2026-05-24T06:50:45Z"
+    active_work_order: ""
+    evidence_paths:
+      - problem_435_public_private_risk_mutation_lean_surface/manager_reviews/20260524T065045Z_initial_manager_review.md
+      - problem_435_public_private_risk_mutation_lean_surface/work_orders/P435-W01-p427-risk-mutation-lean-surface.yaml
+      - problem_435_public_private_risk_mutation_lean_surface/workstreams/P435-W01-p427-risk-mutation-lean-surface/p435_p427_risk_mutation_lean_surface.py
+      - problem_435_public_private_risk_mutation_lean_surface/workstreams/P435-W01-p427-risk-mutation-lean-surface/p435_p427_risk_mutation_lean_surface_report.json
+      - problem_435_public_private_risk_mutation_lean_surface/workstreams/P435-W01-p427-risk-mutation-lean-surface/p435_p427_risk_mutation_theorem_index.csv
+      - problem_435_public_private_risk_mutation_lean_surface/workstreams/P435-W01-p427-risk-mutation-lean-surface/P435PublicPrivateRiskMutationLeanSurface.lean
+      - problem_435_public_private_risk_mutation_lean_surface/workstreams/P435-W01-p427-risk-mutation-lean-surface/RESULT.md
+      - problem_435_public_private_risk_mutation_lean_surface/artifacts/manifest.json
+      - problem_427_public_private_positive_control_risk_mutation_suite/workstreams/P427-W01-p409-risk-public-private-mutation-suite/p427_p409_risk_public_private_mutation_report.json
+      - problem_427_public_private_positive_control_risk_mutation_suite/workstreams/P427-W01-p409-risk-public-private-mutation-suite/p427_p409_risk_public_private_mutation_matrix.csv
+      - problem_427_public_private_positive_control_risk_mutation_suite/workstreams/P427-W01-p409-risk-public-private-mutation-suite/p427_p409_risk_class_summary.csv
+      - problem_409_public_private_positive_control_risk_lean_surface/workstreams/P409-W01-p383-public-private-risk-lean-surface/P409PublicPrivateRiskSurface.lean
+
+status:
+  lifecycle: complete
+  manager_review_required: true
+  active_work_order: ""
+  last_manager_reviewed_at: "2026-05-24T06:50:45Z"

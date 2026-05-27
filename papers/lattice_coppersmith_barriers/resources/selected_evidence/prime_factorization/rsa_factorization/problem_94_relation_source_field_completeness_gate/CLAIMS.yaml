@@ -1,0 +1,58 @@
+claims:
+  - id: P094-W01-retained-field-classifications
+    status: checked
+    statement: >-
+      The P094-W01 retained-field linter classifies the covered source artifacts
+      with zero expected-vs-observed mismatches against the manager decisions:
+      P018 W01 as aggregate-only relation yield, P036 W01 as bounded named-row
+      rank-threshold replay, P061 W01 as a supplied finite-list dependency
+      endpoint, and P073 W01/W02 as supplied-mask/minimality fixtures over named
+      rows.
+    evidence:
+      artifacts:
+        - problem_94_relation_source_field_completeness_gate/workstreams/P094-W01-source-field-completeness-linter/source_field_completeness_linter.py
+        - problem_94_relation_source_field_completeness_gate/workstreams/P094-W01-source-field-completeness-linter/source_field_completeness_report.json
+        - problem_94_relation_source_field_completeness_gate/workstreams/P094-W01-source-field-completeness-linter/RESULT.md
+      command: >-
+        python3 problem_94_relation_source_field_completeness_gate/workstreams/P094-W01-source-field-completeness-linter/source_field_completeness_linter.py --self-test
+    boundaries:
+      - Finite retained-field classification for named artifacts only.
+      - Source-code recomputation is not counted as retained-field evidence.
+      - No relation-generation, smoothness-yield, dependency-discovery speed-up, GNFS/lattice, asymptotic factoring, or practical RSA-break claim is asserted.
+  - id: P094-W01-strict-replay-missing-fields
+    status: checked
+    statement: >-
+      For P018 W01, the linter records the missing strict recorded-row replay
+      fields as an ordered relation stream, per-relation source labels,
+      per-relation x/residual endpoints, exponent or GF(2) parity vectors, a
+      parity sign convention, and dependency masks or relation-index lists for
+      the recorded stream. For P036 W01, the linter records that named
+      threshold endpoints are retained but the full ordered relation stream and
+      per-relation parity/exponent data are still absent.
+    evidence:
+      artifact: problem_94_relation_source_field_completeness_gate/workstreams/P094-W01-source-field-completeness-linter/source_field_completeness_report.json
+      fields:
+        - classifications[].strict_replay_missing_fields
+    boundaries:
+      - Missing-field audit only; no new replay or relation scan is performed.
+      - The result does not promote an aggregate P018 rank-threshold or factor-certificate claim.
+  - id: P094-W02-publication-table-package
+    status: checked
+    statement: >-
+      The P094-W02 packaging script derives a publication-facing Markdown table
+      and structured JSON companion only from checked W01 retained-field
+      artifacts. The package preserves all six W01 claim classes, the finite
+      P018/P036/P061/P073 classification summary, the zero expected-vs-observed
+      mismatch count, and the P018/P046 strict-replay missing-field boundary.
+    evidence:
+      artifacts:
+        - problem_94_relation_source_field_completeness_gate/workstreams/P094-W02-paper-table-packaging/package_w02_tables.py
+        - problem_94_relation_source_field_completeness_gate/workstreams/P094-W02-paper-table-packaging/publication_retained_field_gate.json
+        - problem_94_relation_source_field_completeness_gate/workstreams/P094-W02-paper-table-packaging/publication_retained_field_gate.md
+        - problem_94_relation_source_field_completeness_gate/workstreams/P094-W02-paper-table-packaging/RESULT.md
+      command: >-
+        python3 problem_94_relation_source_field_completeness_gate/workstreams/P094-W02-paper-table-packaging/package_w02_tables.py
+      inherited_invariant: "expected_vs_observed_mismatch_count = 0"
+    boundaries:
+      - Packaging invariant over checked W01 retained-field evidence only.
+      - No new relation generation, smoothness-yield, dependency-discovery, GNFS/lattice, asymptotic factoring, or practical RSA-break claim is asserted.

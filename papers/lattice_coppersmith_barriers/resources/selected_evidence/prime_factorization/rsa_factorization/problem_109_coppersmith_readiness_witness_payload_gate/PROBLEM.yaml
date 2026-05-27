@@ -1,0 +1,84 @@
+problem:
+  id: problem_109
+  title: "Coppersmith Readiness Witness-Payload Gate"
+  slug: coppersmith_readiness_witness_payload_gate
+  created_at: 2026-05-22T21:45:02Z
+  source_candidate: "candidate_coppersmith_readiness_witness_payload_gate_20260522T214312Z"
+  contribution_route: "barrier_result"
+  source_type: "self_originated"
+  summary: |-
+    Require Coppersmith-style readiness rows to carry explicit witness payloads before follow-up status.
+  domain: "number_theory"
+  field: "number_theory"
+  progress_mode: "empirical_demo"
+  success_metric: |-
+    Classify all 12 P085 rows, all 7 P097 fixture rows, and all 7 P079 formal-coverage rows with zero inherited drift; success requires zero declared-source-only or direct-baseline-dominated rows labelled root-recovery-ready and a machine-readable required-field table.
+  baseline: |-
+    P085 Coppersmith-template readiness linter, P097 positive-control fixture gate, P079 support/sumset lower-bound formal gate, and P091 payload normal form.
+  selection_score: "9"
+  selection_rationale: |-
+    This is a precise intake barrier for Coppersmith-style RSA rows: it tells managers exactly which finite payload fields distinguish a declared-source control from a real follow-up candidate.
+  first_artifact: |-
+    Build a CPU-local witness-payload linter over P085, P097, and P079 rows that requires explicit source label, monomial support, pair/triple sumset metrics, direct-baseline comparison, root-witness source, and endpoint certificate before any readiness-positive verdict.
+  claim_boundary: |-
+    Claims are limited to finite readiness/witness payload classification for named Coppersmith-style template rows and explicit controls. No ordinary public-N leakage, no hidden side-channel, no Coppersmith recovery theorem, no LLL/BKZ performance claim, no GNFS relevance, and no practical RSA break is claimed.
+  stop_condition: |-
+    Stop if the linter cannot distinguish witness payload fields from existing readiness labels, or if all positive controls remain declared-source-only with no new field boundary to record.
+  paper_potential: |-
+    Appendix potential: a witness-payload checklist for Coppersmith intake. For non-specialists, the abstract can say that support-shape and source labels are useful screens, but a row is not a small-root factorization route unless it carries an explicit witness and endpoint certificate.
+  next_thread_to_tug: |-
+    Extract P085/P097 verdict rows and P079 support metrics into one schema, then check that declared-source controls and direct-baseline-dominated rows cannot be labelled as root-recovery-ready.
+  right_problem_rationale: |-
+    Fits preferred Coppersmith automation/barrier tracks while staying CPU-local and avoiding routine lattice tuning.
+  deprecation_check: |-
+    Deprecate before promotion if the route only repeats P097 fixture verdicts, if no extra witness-payload field boundary is specified, or if success would depend on running a Coppersmith/LLL search instead of classifying retained finite rows.
+  source_motivation: |-
+    P085 and P097 both closed with zero rows ready for narrow Coppersmith follow-up, while P079 supplies formal support/sumset lower-bound coverage. A witness-payload gate would make the missing positive evidence explicit before future rows are promoted as small-root candidates.
+  data_and_compute_plan: |-
+    CPU-local linter over existing JSON fixtures and optional small Lean predicate for required witness fields; no lattice reduction, GPU, remote compute, paid APIs, private credentials, or routine parameter tuning.
+  source_paths_or_urls:
+    - problem_85_coppersmith_template_support_readiness_gate/workstreams/P085-W01-coppersmith-template-readiness-linter/coppersmith_template_readiness_verdicts.json
+    - problem_85_coppersmith_template_support_readiness_gate/STATUS.md
+    - problem_97_coppersmith_readiness_positive_control_fixture_gate/workstreams/P097-W01-positive-control-fixture-gate/p097_positive_control_fixture_report.json
+    - problem_97_coppersmith_readiness_positive_control_fixture_gate/STATUS.md
+    - problem_79_coppersmith_sumset_support_lower_bound_formal_gate/workstreams/P079-W01-support-sumset-lower-bound-formal-gate/support_sumset_replay_result.json
+    - problem_79_coppersmith_sumset_support_lower_bound_formal_gate/workstreams/P079-W01-support-sumset-lower-bound-formal-gate/SupportSumsetLowerBound.lean
+  publication_triage:
+    schema_version: publication_triage_v1
+    source: manager_closure_20260522T223137Z
+    abstract: |-
+      Problem 109 produced a CPU-local witness-payload linter for retained Coppersmith-readiness rows. It joins the closed P085 readiness table, P097 fixture controls, and P079 support/sumset replay rows, then requires an explicit root-witness source and endpoint certificate before any row can be called root-recovery-ready. The linter classified all 26 inherited rows and found 26 missing witness payloads, zero root-recovery-ready rows, zero declared-source-only readiness positives, and zero direct-baseline-dominated readiness positives. No RSA break, Coppersmith recovery theorem, lattice-performance claim, or public-N leakage claim is supported.
+    what_happened: "P109-W01 completed the witness-payload linter: 26 retained rows covered, all rejected as missing witness payload, and zero root_recovery_ready rows."
+    why_it_matters: |-
+      Prior readiness gates show that source labels, finite support, formal coverage, and direct baselines are useful screens, but they still do not make a row a small-root factorization route. This result records the missing witness-payload boundary: root-witness source and endpoint-certificate fields must be present before follow-up status.
+    stopped_because: "The finite success metric was met and no concrete root-witness source or endpoint-certificate fixture is available for a narrower follow-up inside P109."
+    stop_category: goal_achieved
+    stop_label: "success metric met; route closed as bounded barrier"
+    recommendation: appendix_or_footnote
+    recommendation_label: "Use as witness-payload checklist appendix"
+    meta_review_score_100: 70
+    novelty_usefulness_score_100: 82
+    progress_score_100: 82
+    confidence_score_100: 80
+    evidence_kind: empirical_evaluation
+    evidence_label: "Deterministic CPU linter over 26 retained Coppersmith-readiness rows"
+    started_at: "2026-05-22T21:45:02Z"
+    stopped_at: "2026-05-22T22:31:37Z"
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: "2026-05-22T22:31:37Z"
+  closed_by: "problem_109_manager"
+  close_reason: "success metric met; witness-payload readiness barrier complete"
+  close_decision_basis: |-
+    P109-W01 covers exactly the named 26 retained Coppersmith-readiness rows:
+    12 from P085, 7 from P097 fixtures, and 7 from P079 replay. The self-test
+    reports 26 `reject_missing_witness_payload` verdicts, zero
+    `root_recovery_ready` rows, zero declared-source-only rows labelled ready,
+    and zero direct-baseline-dominated rows labelled ready. Every row lacks an
+    explicit root-witness source and endpoint certificate. No second work order
+    is opened because there is no concrete witness source or endpoint
+    certificate fixture to add; widening into lattice reduction, Coppersmith
+    recovery, hidden leakage, public-N factor recovery, or practical RSA-break
+    claims would violate the problem boundary.

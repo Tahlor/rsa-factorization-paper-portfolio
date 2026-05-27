@@ -1,0 +1,218 @@
+{
+  "artifacts": [
+    {
+      "artifact_id": "P281-W01-relation-payload-deletion-minimality-bridge",
+      "claim_boundary": "Finite local P234/P248/P268 RSA-style relation-dependency replay/payload artifacts only; no relation generation, dependency solving, factor recovery, RSA break, asymptotic speed-up, Coppersmith/lattice/GNFS progress, GPU, remote compute, paid API, private credential, bounty, leaderboard, or routine tuning claim.",
+      "command_lines": [
+        "python3 problem_281_relation_dependency_payload_deletion_minimality_bridge/workstreams/P281-W01-relation-payload-deletion-minimality-bridge/p281_relation_payload_deletion_minimality_bridge.py --self-test",
+        "python3 problem_281_relation_dependency_payload_deletion_minimality_bridge/workstreams/P281-W01-relation-payload-deletion-minimality-bridge/p281_relation_payload_deletion_minimality_bridge.py --self-test --update-manifest",
+        "python3 -m json.tool problem_281_relation_dependency_payload_deletion_minimality_bridge/workstreams/P281-W01-relation-payload-deletion-minimality-bridge/p281_relation_payload_deletion_minimality_report.json >/dev/null",
+        "python3 -m json.tool problem_281_relation_dependency_payload_deletion_minimality_bridge/artifacts/manifest.json >/dev/null",
+        "lean problem_281_relation_dependency_payload_deletion_minimality_bridge/workstreams/P281-W01-relation-payload-deletion-minimality-bridge/P281RelationPayloadDeletionMinimality.lean",
+        "rg -n \"s[o]rry|adm[i]t|ax[i]om|const[a]nt|uns[a]fe\" problem_281_relation_dependency_payload_deletion_minimality_bridge/workstreams/P281-W01-relation-payload-deletion-minimality-bridge"
+      ],
+      "constructor_mapping_counts": {
+        "accepted_endpoint_rows_by_p281_constructor": {
+          "dependency_mask_only": 0,
+          "endpoint_permission_denied": 0,
+          "replay_payload_deleted": 0,
+          "retained_endpoint_payload": 18,
+          "retained_replay_payload": 18,
+          "unsupported_dependency_claim": 0
+        },
+        "family_rows_by_p281_constructor": {
+          "dependency_mask_only": 1,
+          "endpoint_permission_denied": 2,
+          "replay_payload_deleted": 2,
+          "retained_endpoint_payload": 1,
+          "retained_replay_payload": 1,
+          "unsupported_dependency_claim": 1
+        },
+        "represented_rows_by_p281_constructor": {
+          "dependency_mask_only": 959,
+          "endpoint_permission_denied": 1918,
+          "replay_payload_deleted": 1918,
+          "retained_endpoint_payload": 959,
+          "retained_replay_payload": 959,
+          "unsupported_dependency_claim": 959
+        }
+      },
+      "description": "P281 maps P234/P248/P268 relation-dependency replay/payload evidence into a six-constructor deletion-minimality vocabulary and checks the paired Std-only Lean theorem surface.",
+      "duplicate_subsumption_comparison": {
+        "exact_duplicate": false,
+        "p248_p268_role": "predecessors prove and independently verify the broader replay/payload guard",
+        "p281_adds": "a six-constructor deletion-minimality vocabulary and support iff theorem over the same finite evidence",
+        "subsumed_as_appendix_material": true
+      },
+      "guard_counters": {
+        "denied_row_endpoint_promotions": 0,
+        "inherited_drift": 0,
+        "invented_provenance_rows": 0,
+        "malformed_mutation_rows": 0,
+        "p234": {
+          "dependency_mask_only_acceptances": 0,
+          "endpoint_payload_only_acceptances": 0,
+          "inherited_drift": 0,
+          "invented_provenance_rows": 0,
+          "malformed_mutation_rows": 0,
+          "payload_join_missing_acceptances": 0,
+          "public_discovery_only_acceptances": 0,
+          "replay_field_missing_acceptances": 0,
+          "silent_drops": 0,
+          "total_accepted_retained_replay_payload_endpoints": 36,
+          "unsupported_claim_acceptances": 0
+        },
+        "p248": {
+          "denied_row_endpoint_promotions": 0,
+          "inherited_drift": 0,
+          "invented_provenance_rows": 0,
+          "malformed_mutation_rows": 0,
+          "p198_endpoint_payload_only_promotions": 0,
+          "p198_supplied_mask_promotions": 0,
+          "p236_unsupported_public_factor_promotions": 0,
+          "retained_replay_payload_acceptances": 36,
+          "silent_drops": 0,
+          "unmapped_mutation_labels": 0
+        },
+        "p268": {
+          "denied_row_endpoint_promotions": 0,
+          "inherited_drift": 0,
+          "invented_provenance_rows": 0,
+          "malformed_mutation_rows": 0,
+          "p198_endpoint_payload_only_promotions": 0,
+          "p198_supplied_mask_promotions": 0,
+          "p236_unsupported_public_factor_promotions": 0,
+          "retained_replay_payload_acceptances": 36,
+          "silent_drops": 0,
+          "unmapped_mutation_labels": 0
+        },
+        "silent_drops": 0,
+        "unmapped_labels": 0
+      },
+      "inputs": [
+        {
+          "bytes": 10540991,
+          "kind": "p234_json_report",
+          "path": "problem_234_relation_dependency_replay_payload_mutation_suite/workstreams/P234-W01-replay-payload-mutation-suite/p234_replay_payload_mutation_report.json",
+          "sha256": "3a854d03ea7a6e42ea1ef6ab23f575cf024fd34e65c6f66d3ed41cb677c614a2"
+        },
+        {
+          "bytes": 2222024,
+          "kind": "p234_csv_table",
+          "path": "problem_234_relation_dependency_replay_payload_mutation_suite/workstreams/P234-W01-replay-payload-mutation-suite/p234_replay_payload_mutation_table.csv",
+          "row_count": 7672,
+          "sha256": "ef0dea1f1619c89ef42f440bc9ac3b53900d694f88b28377f2726ca7deec42d7"
+        },
+        {
+          "bytes": 23171,
+          "kind": "p248_json_report",
+          "path": "problem_248_relation_dependency_replay_payload_lean_guard/workstreams/P248-W01-relation-dependency-replay-payload-lean-guard/p248_replay_payload_guard_report.json",
+          "sha256": "fce5f56981343bd87e6e041851c2f61194d97c6fc806a09f653db843949d4d6d"
+        },
+        {
+          "bytes": 10964,
+          "kind": "p248_csv_summary",
+          "path": "problem_248_relation_dependency_replay_payload_lean_guard/workstreams/P248-W01-relation-dependency-replay-payload-lean-guard/p248_replay_payload_guard_summary.csv",
+          "row_count": 8,
+          "sha256": "467cca14a565ba71df5fa883195fd03809792d152ca78ff80428dec3fd257892"
+        },
+        {
+          "bytes": 5779,
+          "kind": "p248_std_only_lean_input",
+          "path": "problem_248_relation_dependency_replay_payload_lean_guard/workstreams/P248-W01-relation-dependency-replay-payload-lean-guard/replay_payload_guard.lean",
+          "sha256": "c702f11e56ad761b43e6685677a0cb82e048ab2f8374c785f278071acde28a65"
+        },
+        {
+          "bytes": 20977,
+          "kind": "p268_json_report",
+          "path": "problem_268_relation_dependency_payload_guard_independent_verifier/workstreams/P268-W01-independent-replay-payload-guard-verifier/p268_independent_replay_payload_guard_report.json",
+          "sha256": "dbfcfa9b6776522d1df48d03cc1577724c65d2e3087afa699af544668da210f7"
+        },
+        {
+          "bytes": 2317,
+          "kind": "p268_csv_reconciliation",
+          "path": "problem_268_relation_dependency_payload_guard_independent_verifier/workstreams/P268-W01-independent-replay-payload-guard-verifier/p268_reconciliation_table.csv",
+          "row_count": 8,
+          "sha256": "74c2366754f0e9deca8fd46a902c18798e1e3fee5714e8e3d533cf6390925cb2"
+        }
+      ],
+      "kind": "deterministic_python_mapping_plus_std_only_lean_bridge",
+      "lean_status": "passed",
+      "lean_theorem_names": [
+        "relation_payload_deletion_supported_iff",
+        "retained_replay_payload_supported",
+        "retained_endpoint_payload_supported",
+        "dependency_mask_only_denied_without_retained_payload",
+        "replay_payload_deleted_denied_without_retained_payload",
+        "unsupported_dependency_claim_denied_without_retained_payload",
+        "endpoint_permission_denied_without_retained_payload",
+        "dependency_mask_only_forces_denial_even_with_retained_payload",
+        "replay_payload_deleted_forces_denial_even_with_retained_payload",
+        "p281_constructor_vocabulary_witness_length"
+      ],
+      "outputs": [
+        {
+          "bytes": 33193,
+          "kind": "deterministic_mapping_check_script",
+          "path": "problem_281_relation_dependency_payload_deletion_minimality_bridge/workstreams/P281-W01-relation-payload-deletion-minimality-bridge/p281_relation_payload_deletion_minimality_bridge.py",
+          "sha256": "6c88fd26aadbea9626e1a8c371b0614da04a52a96aeeaff8370e28691bf607ee"
+        },
+        {
+          "bytes": 29718,
+          "kind": "json_report",
+          "path": "problem_281_relation_dependency_payload_deletion_minimality_bridge/workstreams/P281-W01-relation-payload-deletion-minimality-bridge/p281_relation_payload_deletion_minimality_report.json",
+          "sha256": "a40a920d048b59bdf2a9cba015d6e78a42db156582734712d4fb3c0711c943a9"
+        },
+        {
+          "bytes": 10849,
+          "kind": "constructor_mapping_table",
+          "path": "problem_281_relation_dependency_payload_deletion_minimality_bridge/workstreams/P281-W01-relation-payload-deletion-minimality-bridge/p281_relation_payload_deletion_mapping.csv",
+          "row_count": 8,
+          "sha256": "649b9b3791f430935c6a5a0215b25f8011e62ff58364e79b0f383d49a26601f3"
+        },
+        {
+          "bytes": 4557,
+          "kind": "std_only_lean_bridge",
+          "path": "problem_281_relation_dependency_payload_deletion_minimality_bridge/workstreams/P281-W01-relation-payload-deletion-minimality-bridge/P281RelationPayloadDeletionMinimality.lean",
+          "sha256": "f848ea93a608278560f62af9ce5d032b072b20d7af0b1dab9b47d0f6149edffe"
+        },
+        {
+          "bytes": 4716,
+          "kind": "result_note",
+          "path": "problem_281_relation_dependency_payload_deletion_minimality_bridge/workstreams/P281-W01-relation-payload-deletion-minimality-bridge/RESULT.md",
+          "sha256": "761eb50b300b0ef8b48c5bad2eb8b62ec40f4e7f0f00d1a3a7b78352b80d0201"
+        }
+      ],
+      "predecessor_counts": {
+        "p234_family_counts": {
+          "dependency_mask_only": 959,
+          "endpoint_payload_present": 959,
+          "payload_join_missing": 959,
+          "payload_join_retained": 959,
+          "public_discovery_present": 959,
+          "replay_field_missing": 959,
+          "replay_field_retained": 959,
+          "unsupported_dependency_claim": 959
+        },
+        "p234_total_accepted_retained_replay_payload_endpoints": 36,
+        "p234_total_mutation_rows": 7672,
+        "p248_family_counts": {
+          "dependency_mask_only": 959,
+          "endpoint_payload_present": 959,
+          "payload_join_missing": 959,
+          "payload_join_retained": 959,
+          "public_discovery_present": 959,
+          "replay_field_missing": 959,
+          "replay_field_retained": 959,
+          "unsupported_dependency_claim": 959
+        },
+        "p268_reconciled_family_count": 8
+      },
+      "self_test_status": "passed",
+      "work_order_id": "P281-W01-relation-payload-deletion-minimality-bridge"
+    }
+  ],
+  "created_at": "2026-05-23T20:55:08Z",
+  "problem": "problem_281",
+  "updated_at": "2026-05-23T20:57:43Z"
+}

@@ -1,0 +1,90 @@
+problem:
+  id: problem_651
+  title: "Multiplier Retained Direct-GCD Summary Pairing"
+  slug: multiplier_retained_direct_gcd_summary_pairing
+  created_at: 2026-05-25T00:20:34Z
+  source_candidate: "candidate_multiplier_retained_direct_gcd_summary_pairing_20260525T001155Z"
+  contribution_route: "unpublished_formalization"
+  source_type: "self_originated"
+  summary: |-
+    Pair retained multiplier direct-GCD proof-carrying fixtures with P636 branch-summary noninjectivity classes to formalize why branch summaries and offset counts cannot stand in for retained direct-GCD/product certificate payloads.
+  domain: "formal_methods"
+  field: "formal_methods"
+  progress_mode: "lean_proof"
+  success_metric: |-
+    Report covers at least 12 retained P618/P627 positive direct-GCD fixtures and at least 12 P636 noninjectivity classes, with retained_direct_gcd_positive_count>=12, branch_summary_negative_count>=12, branch_summary_acceptances=0, offset_count_summary_acceptances=0, source_union_summary_acceptances=0, inferred_direct_gcd_field_count=0, multiplier_search_count=0, factor_search_count=0, duplicate_predecessor_rows_promoted=0, unsupported_factor_claims=0, and Lean checks retained-direct-GCD sufficiency and summary-only rejection stubs.
+  baseline: |-
+    P618 retained multiplier direct-GCD proof-carrying bridge, P627 direct-GCD mutation fail-closed suite, P636 branch-summary noninjectivity certificate, and P600/P606/P611 multiplier import-denial surfaces.
+  selection_score: "8"
+  selection_rationale: |-
+    The generated graph flags multiplier nodes as duplicate-prone and already contains branch collision, source-union, retained bridge, mutation, and noninjectivity artifacts. This candidate is scheduler-worthy because its first artifact is theorem-shaped: pair retained direct-GCD positives against public-summary collisions to state exactly why multiplier summaries cannot be promoted to factor certificates.
+  first_artifact: |-
+    A CPU-local paired report and Lean skeleton over P618/P627/P636/P600/P606/P611 that admits retained direct-GCD/product fixtures and rejects branch-summary, offset-count, and source-union summaries.
+  claim_boundary: |-
+    Finite multiplier_factor_certificate theorem surface over local toy artifacts only; no public multiplier discovery, multiplier search, factor search, Coppersmith/lattice/GNFS work, GPU, remote compute, paid APIs, bounties, leaderboards, routine tuning, or practical RSA-break claim.
+  stop_condition: |-
+    Stop after one paired report and Lean skeleton, or earlier if P636 or P643 already contains the same retained-positive pairing, if direct-GCD/product fields must be inferred, if any branch-summary row validates, or if the work becomes table/prose packaging.
+  paper_potential: |-
+    Section potential: a clear multiplier certificate boundary for non-specialists. Branch summaries, offset counts, and source-union labels can collide or mutate without identifying a factor certificate; retained direct-GCD/product payloads plus P011 validation mark the admissible evidence boundary.
+  next_thread_to_tug: |-
+    Open W01 for Multiplier Retained Direct-GCD Summary Pairing: join P618/P627 retained positive fixtures with P636 noninjectivity classes, emit JSON plus Lean skeleton, and fail closed on inferred direct-GCD fields or any summary-only certificate acceptance.
+  right_problem_rationale: |-
+    This is a precise RSA-semiprime factor-certificate theorem over local multiplier artifacts and avoids both solver tuning and duplicate governance work.
+  deprecation_check: |-
+    Not already solved or superseded: P618 emits retained direct-GCD positives, P627 mutates those fixtures, and P636 emits public branch-summary noninjectivity classes, but the generated graph does not show a paired retained-direct-GCD sufficiency versus branch-summary rejection theorem. Deprecate if W01 only republishes P636 classes, P627 mutation counters, or P611 import-denial rows.
+  source_motivation: |-
+    P636 closed with grouped public branch-summary noninjectivity classes, while P618/P627 provide retained proof-carrying positives and fail-closed mutations. The next nonduplicate artifact is not more branch enumeration; it is a retained-positive versus summary-negative proof skeleton.
+  data_and_compute_plan: |-
+    Run python3 workstreams/W01-multiplier-retained-direct-gcd-summary-pairing/build_multiplier_summary_pairing.py --p618-report problem_618_multiplier_retained_direct_gcd_proof_carrying_bridge/workstreams/P618-W01-multiplier-retained-direct-gcd-proof-carrying-bridge/report.json --p618-fixtures problem_618_multiplier_retained_direct_gcd_proof_carrying_bridge/workstreams/P618-W01-multiplier-retained-direct-gcd-proof-carrying-bridge/multiplier_p011_direct_product_fixtures.json --p627-report problem_627_multiplier_direct_gcd_proof_carrying_mutation_fail_closed_suite/workstreams/P627-W01-multiplier-direct-gcd-proof-carrying-mutation-fail-closed-suite/report.json --p636-report problem_636_multiplier_branch_summary_noninjectivity_certificate/workstreams/P636-W01-multiplier-branch-summary-noninjectivity-certificate/report.json --p600-report problem_600_multiplier_branch_count_cross_component_import_denial_lean_surface/workstreams/P600-W01-multiplier-branch-count-cross-component-import-denial-lean-surface/p600_branch_cross_component_import_denial_report.json --p606-report problem_606_multiplier_branch_collision_offset_count_import_denial_lean_surface/workstreams/P606-W01-multiplier-branch-collision-offset-count-import-denial-lean-surface/p606_branch_collision_offset_count_import_denial_report.json --p611-report problem_611_multiplier_branch_collision_source_union_import_denial_lean_surface/workstreams/P611-W01-multiplier-branch-collision-source-union-import-denial-lean-surface/p611_branch_collision_source_union_import_denial_report.json --out-json workstreams/W01-multiplier-retained-direct-gcd-summary-pairing/report.json --out-lean workstreams/W01-multiplier-retained-direct-gcd-summary-pairing/MultiplierRetainedDirectGcdSummaryPairing.lean; lean workstreams/W01-multiplier-retained-direct-gcd-summary-pairing/MultiplierRetainedDirectGcdSummaryPairing.lean; python3 -m json.tool workstreams/W01-multiplier-retained-direct-gcd-summary-pairing/report.json >/tmp/multiplier_summary_pairing_check.json.
+  graph_family: |-
+    multiplier_factor_certificate
+  predecessor_spine: |-
+    P011, P148, P216, P360, P600, P606, P611, P618, P627, P636, P643
+  graph_duplicate_check: |-
+    not duplicate: P636 provides grouped public-summary noninjectivity classes and P618/P627 provide retained positives and mutation guards, but no graph node pairs them into a retained-direct-GCD sufficiency and summary-only rejection theorem.
+  graph_new_artifact_delta: |-
+    New paired multiplier positive-negative report and Lean skeleton, not a replay of P636 noninjectivity classes or P600/P606/P611 import-denial matrices.
+  source_paths_or_urls:
+    - agent_system.yaml
+    - agent_scheduler/RESEARCH_AGENT_SYSTEM.md
+    - agent_scheduler/PROBLEM_SELECTION_STANDARDS.md
+    - agent_scheduler/prompts/researcher_turn.md
+    - ../reports/portfolio_graph/portfolio_graph.md
+    - ../reports/portfolio_graph/duplicate_risk_report.md
+    - ../reports/portfolio_graph/watch_status.json
+    - problem_618_multiplier_retained_direct_gcd_proof_carrying_bridge/workstreams/P618-W01-multiplier-retained-direct-gcd-proof-carrying-bridge/report.json
+    - problem_618_multiplier_retained_direct_gcd_proof_carrying_bridge/workstreams/P618-W01-multiplier-retained-direct-gcd-proof-carrying-bridge/multiplier_p011_direct_product_fixtures.json
+    - problem_627_multiplier_direct_gcd_proof_carrying_mutation_fail_closed_suite/workstreams/P627-W01-multiplier-direct-gcd-proof-carrying-mutation-fail-closed-suite/report.json
+    - problem_636_multiplier_branch_summary_noninjectivity_certificate/workstreams/P636-W01-multiplier-branch-summary-noninjectivity-certificate/report.json
+    - problem_600_multiplier_branch_count_cross_component_import_denial_lean_surface/workstreams/P600-W01-multiplier-branch-count-cross-component-import-denial-lean-surface/p600_branch_cross_component_import_denial_report.json
+    - problem_606_multiplier_branch_collision_offset_count_import_denial_lean_surface/workstreams/P606-W01-multiplier-branch-collision-offset-count-import-denial-lean-surface/p606_branch_collision_offset_count_import_denial_report.json
+    - problem_611_multiplier_branch_collision_source_union_import_denial_lean_surface/workstreams/P611-W01-multiplier-branch-collision-source-union-import-denial-lean-surface/p611_branch_collision_source_union_import_denial_report.json
+  publication_triage:
+    schema_version: publication_triage_v1
+    source: manager_close
+    abstract: |-
+      P651 now has a checked paired multiplier-factor-certificate artifact. W01 parses the named P618/P627/P636/P600/P606/P611 local inputs, accepts 24 row-local retained direct-GCD/product positive witnesses, and rejects 12 P636 branch-summary classes as summary-only evidence. The checked report records zero branch-summary, offset-count, or source-union summary acceptances, zero inferred or invented direct-GCD/product payloads, zero duplicate predecessor-row promotion, and zero search or unsupported factor claims.
+    what_happened: "W01 built and checked a paired JSON/CSV/Lean artifact for retained direct-GCD sufficiency versus branch/offset/source-summary rejection."
+    why_it_matters: |-
+      Section potential: a clear multiplier certificate boundary for non-specialists. Branch summaries, offset counts, and source-union labels can collide or mutate without identifying a factor certificate; retained direct-GCD/product payloads plus P011 validation mark the admissible evidence boundary.
+    stopped_because: "Declared stop condition met after one checked paired report and Lean skeleton; the 2026-05-25T00:34:06Z graph flags P651 as duplicate-sensitive, so additional solver work would only replay predecessor rows or package the same table."
+    stop_category: goal_achieved
+    stop_label: "closed after checked paired multiplier certificate-boundary artifact"
+    recommendation: section_in_publication
+    recommendation_label: "Use as a bounded multiplier certificate-boundary section"
+    meta_review_score_100: 78
+    novelty_usefulness_score_100: 80
+    progress_score_100: 100
+    confidence_score_100: 86
+    evidence_kind: mixed_evidence
+    evidence_label: "Checked CPU-local JSON/CSV report plus Std-only Lean skeleton"
+    started_at: "2026-05-25T00:20:34Z"
+    stopped_at: "2026-05-25T00:37:19Z"
+    decision_basis: |-
+      Manager review 2026-05-25T00:37:19Z compared the P651 predecessor spine and artifact delta against the generated 2026-05-25T00:34:06Z portfolio graph and duplicate-risk report. The graph now includes P651 and flags it as duplicate-sensitive, while the manifest and report show the only nonduplicate delta has been delivered: a combined retained-positive versus summary-negative checker with zero predecessor-row promotion and zero unsupported factor claims. No new solver work order is justified.
+
+status:
+  lifecycle: closed
+  manager_review_required: false
+  closed_at: 2026-05-25T00:37:19Z
+  close_reason: "goal achieved: checked paired retained direct-GCD summary-rejection artifact complete"

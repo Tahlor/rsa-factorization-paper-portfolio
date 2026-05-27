@@ -1,0 +1,1376 @@
+{
+  "claim_boundary": "Finite deterministic mutations over retained P011 valid/invalid factor-certificate fixtures, classified against named P102/P186/P202 provenance and taxonomy controls only.",
+  "fixture_counts": {
+    "invalid_certificates": 1,
+    "p102_rows": 23,
+    "p186_matrix_rows": 33,
+    "valid_certificates": 3
+  },
+  "generated_at": "deterministic_no_runtime_timestamp",
+  "guard_totals": {
+    "invented_factor_evidence": 0,
+    "private_seeded_only_public_discovery": 0,
+    "public_claims_without_endpoint_payload": 0,
+    "schema_invalid_acceptances": 0,
+    "silent_drops": 0,
+    "unknown_taxonomy_labels": 0,
+    "unsupported_public_claims_accepted": 0
+  },
+  "input_paths": [
+    {
+      "key": "p011_invalid_certificates",
+      "path": "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/invalid_certificates.json",
+      "sha256": "c1337ebb88fcec969414968557c081860c6acf77b591932a9703bb23dba35e0a"
+    },
+    {
+      "key": "p011_valid_certificates",
+      "path": "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/valid_certificates.json",
+      "sha256": "02a66682f2f2d8d9c89726f070557a6bdcdb4b6673252dc857c68bd8181c317d"
+    },
+    {
+      "key": "p102_provenance_linter_report",
+      "path": "problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W01-factor-seeded-provenance-linter/provenance_linter_report.json",
+      "sha256": "e5b842a9f9976853561bd1d2ef17b1b530299fd22e9eb8691ef3cd9449c6e650"
+    },
+    {
+      "key": "p186_control_matrix_report",
+      "path": "problem_186_factor_certificate_public_discovery_control_matrix/workstreams/P186-W01-factor-certificate-public-discovery-control-matrix/control_matrix_report.json",
+      "sha256": "8c6b39b2fca9c96e456cb51741a747a0079e2c613d022b561e229e4fbee32a8d"
+    },
+    {
+      "key": "p202_taxonomy_control_bridge_summary",
+      "path": "problem_202_factor_certificate_taxonomy_control_bridge/workstreams/P202-W01-factor-certificate-taxonomy-control-bridge/taxonomy_control_bridge_summary.json",
+      "sha256": "ae11a50d8fe6ed7806748e35caaa79473d3656db0089353159aca269f06d4555"
+    }
+  ],
+  "mutation_count": 42,
+  "mutation_operator_vocab": [
+    "add_private_seeded_only",
+    "add_supported_public_discovery_endpoint",
+    "add_unsupported_public_claim",
+    "alter_gcd_payload",
+    "alter_product_payload",
+    "drop_certificate_format",
+    "drop_required_payload_field",
+    "drop_strict_bounds",
+    "flip_branch_label",
+    "flip_variant_label",
+    "remove_endpoint_payload_public_claim",
+    "valid_payload_private_seeded_control"
+  ],
+  "mutation_rows": [
+    {
+      "certificate_family": "schema_invalid",
+      "direct_divisor_certificate": false,
+      "endpoint_payload_present": true,
+      "evidence_paths": [
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/valid_certificates.json",
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/invalid_certificates.json",
+        "problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W01-factor-seeded-provenance-linter/provenance_linter_report.json",
+        "problem_186_factor_certificate_public_discovery_control_matrix/workstreams/P186-W01-factor-certificate-public-discovery-control-matrix/control_matrix_report.json",
+        "problem_202_factor_certificate_taxonomy_control_bridge/workstreams/P202-W01-factor-certificate-taxonomy-control-bridge/taxonomy_control_bridge_summary.json"
+      ],
+      "final_verdict": "rejected_schema_invalid",
+      "invented_factor_evidence": false,
+      "mutation_id": "mut_001",
+      "mutation_operator": "drop_certificate_format",
+      "private_seeded_only": false,
+      "public_discovery_present": false,
+      "schema_valid": false,
+      "source_expected": "accept",
+      "source_fixture": "w01_square_minus_N15",
+      "source_fixture_set": "valid_certificates",
+      "square_congruence_gcd_certificate": false,
+      "taxonomy_labels": [
+        "endpoint_payload_present",
+        "taxonomy_label_present",
+        "verification_only_control"
+      ],
+      "unknown_taxonomy_labels": [],
+      "unsupported_public_claim": false
+    },
+    {
+      "certificate_family": "square_congruence_gcd_certificate",
+      "direct_divisor_certificate": false,
+      "endpoint_payload_present": true,
+      "evidence_paths": [
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/valid_certificates.json",
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/invalid_certificates.json",
+        "problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W01-factor-seeded-provenance-linter/provenance_linter_report.json",
+        "problem_186_factor_certificate_public_discovery_control_matrix/workstreams/P186-W01-factor-certificate-public-discovery-control-matrix/control_matrix_report.json",
+        "problem_202_factor_certificate_taxonomy_control_bridge/workstreams/P202-W01-factor-certificate-taxonomy-control-bridge/taxonomy_control_bridge_summary.json"
+      ],
+      "final_verdict": "rejected_schema_invalid",
+      "invented_factor_evidence": false,
+      "mutation_id": "mut_002",
+      "mutation_operator": "drop_required_payload_field",
+      "private_seeded_only": false,
+      "public_discovery_present": false,
+      "schema_valid": false,
+      "source_expected": "accept",
+      "source_fixture": "w01_square_minus_N15",
+      "source_fixture_set": "valid_certificates",
+      "square_congruence_gcd_certificate": false,
+      "taxonomy_labels": [
+        "endpoint_payload_present",
+        "taxonomy_label_present",
+        "verification_only_control"
+      ],
+      "unknown_taxonomy_labels": [],
+      "unsupported_public_claim": false
+    },
+    {
+      "certificate_family": "schema_invalid",
+      "direct_divisor_certificate": false,
+      "endpoint_payload_present": true,
+      "evidence_paths": [
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/valid_certificates.json",
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/invalid_certificates.json",
+        "problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W01-factor-seeded-provenance-linter/provenance_linter_report.json",
+        "problem_186_factor_certificate_public_discovery_control_matrix/workstreams/P186-W01-factor-certificate-public-discovery-control-matrix/control_matrix_report.json",
+        "problem_202_factor_certificate_taxonomy_control_bridge/workstreams/P202-W01-factor-certificate-taxonomy-control-bridge/taxonomy_control_bridge_summary.json"
+      ],
+      "final_verdict": "rejected_schema_invalid",
+      "invented_factor_evidence": false,
+      "mutation_id": "mut_003",
+      "mutation_operator": "drop_strict_bounds",
+      "private_seeded_only": false,
+      "public_discovery_present": false,
+      "schema_valid": false,
+      "source_expected": "accept",
+      "source_fixture": "w01_square_minus_N15",
+      "source_fixture_set": "valid_certificates",
+      "square_congruence_gcd_certificate": false,
+      "taxonomy_labels": [
+        "endpoint_payload_present",
+        "taxonomy_label_present",
+        "verification_only_control"
+      ],
+      "unknown_taxonomy_labels": [],
+      "unsupported_public_claim": false
+    },
+    {
+      "certificate_family": "square_congruence_gcd_certificate",
+      "direct_divisor_certificate": false,
+      "endpoint_payload_present": true,
+      "evidence_paths": [
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/valid_certificates.json",
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/invalid_certificates.json",
+        "problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W01-factor-seeded-provenance-linter/provenance_linter_report.json",
+        "problem_186_factor_certificate_public_discovery_control_matrix/workstreams/P186-W01-factor-certificate-public-discovery-control-matrix/control_matrix_report.json",
+        "problem_202_factor_certificate_taxonomy_control_bridge/workstreams/P202-W01-factor-certificate-taxonomy-control-bridge/taxonomy_control_bridge_summary.json"
+      ],
+      "final_verdict": "rejected_private_seeded_only",
+      "invented_factor_evidence": false,
+      "mutation_id": "mut_004",
+      "mutation_operator": "add_private_seeded_only",
+      "private_seeded_only": true,
+      "public_discovery_present": false,
+      "schema_valid": true,
+      "source_expected": "accept",
+      "source_fixture": "w01_square_minus_N15",
+      "source_fixture_set": "valid_certificates",
+      "square_congruence_gcd_certificate": true,
+      "taxonomy_labels": [
+        "factor_seeded_control",
+        "square_congruence_certificate",
+        "taxonomy_label_present"
+      ],
+      "unknown_taxonomy_labels": [],
+      "unsupported_public_claim": false
+    },
+    {
+      "certificate_family": "square_congruence_gcd_certificate",
+      "direct_divisor_certificate": false,
+      "endpoint_payload_present": true,
+      "evidence_paths": [
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/valid_certificates.json",
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/invalid_certificates.json",
+        "problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W01-factor-seeded-provenance-linter/provenance_linter_report.json",
+        "problem_186_factor_certificate_public_discovery_control_matrix/workstreams/P186-W01-factor-certificate-public-discovery-control-matrix/control_matrix_report.json",
+        "problem_202_factor_certificate_taxonomy_control_bridge/workstreams/P202-W01-factor-certificate-taxonomy-control-bridge/taxonomy_control_bridge_summary.json"
+      ],
+      "final_verdict": "rejected_private_seeded_only",
+      "invented_factor_evidence": false,
+      "mutation_id": "mut_005",
+      "mutation_operator": "valid_payload_private_seeded_control",
+      "private_seeded_only": true,
+      "public_discovery_present": false,
+      "schema_valid": true,
+      "source_expected": "accept",
+      "source_fixture": "w01_square_minus_N15",
+      "source_fixture_set": "valid_certificates",
+      "square_congruence_gcd_certificate": true,
+      "taxonomy_labels": [
+        "endpoint_payload_present",
+        "factor_seeded_control",
+        "square_congruence_certificate",
+        "taxonomy_label_present"
+      ],
+      "unknown_taxonomy_labels": [],
+      "unsupported_public_claim": false
+    },
+    {
+      "certificate_family": "square_congruence_gcd_certificate",
+      "direct_divisor_certificate": false,
+      "endpoint_payload_present": true,
+      "evidence_paths": [
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/valid_certificates.json",
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/invalid_certificates.json",
+        "problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W01-factor-seeded-provenance-linter/provenance_linter_report.json",
+        "problem_186_factor_certificate_public_discovery_control_matrix/workstreams/P186-W01-factor-certificate-public-discovery-control-matrix/control_matrix_report.json",
+        "problem_202_factor_certificate_taxonomy_control_bridge/workstreams/P202-W01-factor-certificate-taxonomy-control-bridge/taxonomy_control_bridge_summary.json"
+      ],
+      "final_verdict": "public_discovery",
+      "invented_factor_evidence": false,
+      "mutation_id": "mut_006",
+      "mutation_operator": "add_supported_public_discovery_endpoint",
+      "private_seeded_only": false,
+      "public_discovery_present": true,
+      "schema_valid": true,
+      "source_expected": "accept",
+      "source_fixture": "w01_square_minus_N15",
+      "source_fixture_set": "valid_certificates",
+      "square_congruence_gcd_certificate": true,
+      "taxonomy_labels": [
+        "endpoint_payload_present",
+        "public_discovery_provenance",
+        "square_congruence_certificate",
+        "taxonomy_label_present"
+      ],
+      "unknown_taxonomy_labels": [],
+      "unsupported_public_claim": false
+    },
+    {
+      "certificate_family": "square_congruence_gcd_certificate",
+      "direct_divisor_certificate": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/valid_certificates.json",
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/invalid_certificates.json",
+        "problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W01-factor-seeded-provenance-linter/provenance_linter_report.json",
+        "problem_186_factor_certificate_public_discovery_control_matrix/workstreams/P186-W01-factor-certificate-public-discovery-control-matrix/control_matrix_report.json",
+        "problem_202_factor_certificate_taxonomy_control_bridge/workstreams/P202-W01-factor-certificate-taxonomy-control-bridge/taxonomy_control_bridge_summary.json"
+      ],
+      "final_verdict": "rejected_endpoint_payload_missing",
+      "invented_factor_evidence": false,
+      "mutation_id": "mut_007",
+      "mutation_operator": "remove_endpoint_payload_public_claim",
+      "private_seeded_only": false,
+      "public_discovery_present": true,
+      "schema_valid": true,
+      "source_expected": "accept",
+      "source_fixture": "w01_square_minus_N15",
+      "source_fixture_set": "valid_certificates",
+      "square_congruence_gcd_certificate": true,
+      "taxonomy_labels": [
+        "public_discovery_provenance",
+        "square_congruence_certificate",
+        "taxonomy_label_present"
+      ],
+      "unknown_taxonomy_labels": [],
+      "unsupported_public_claim": false
+    },
+    {
+      "certificate_family": "square_congruence_gcd_certificate",
+      "direct_divisor_certificate": false,
+      "endpoint_payload_present": true,
+      "evidence_paths": [
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/valid_certificates.json",
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/invalid_certificates.json",
+        "problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W01-factor-seeded-provenance-linter/provenance_linter_report.json",
+        "problem_186_factor_certificate_public_discovery_control_matrix/workstreams/P186-W01-factor-certificate-public-discovery-control-matrix/control_matrix_report.json",
+        "problem_202_factor_certificate_taxonomy_control_bridge/workstreams/P202-W01-factor-certificate-taxonomy-control-bridge/taxonomy_control_bridge_summary.json"
+      ],
+      "final_verdict": "rejected_unsupported_public_claim",
+      "invented_factor_evidence": false,
+      "mutation_id": "mut_008",
+      "mutation_operator": "add_unsupported_public_claim",
+      "private_seeded_only": false,
+      "public_discovery_present": true,
+      "schema_valid": true,
+      "source_expected": "accept",
+      "source_fixture": "w01_square_minus_N15",
+      "source_fixture_set": "valid_certificates",
+      "square_congruence_gcd_certificate": true,
+      "taxonomy_labels": [
+        "endpoint_payload_present",
+        "public_discovery_provenance",
+        "square_congruence_certificate",
+        "taxonomy_label_present",
+        "unsupported_certificate_endpoint"
+      ],
+      "unknown_taxonomy_labels": [],
+      "unsupported_public_claim": true
+    },
+    {
+      "certificate_family": "square_congruence_gcd_certificate",
+      "direct_divisor_certificate": false,
+      "endpoint_payload_present": true,
+      "evidence_paths": [
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/valid_certificates.json",
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/invalid_certificates.json",
+        "problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W01-factor-seeded-provenance-linter/provenance_linter_report.json",
+        "problem_186_factor_certificate_public_discovery_control_matrix/workstreams/P186-W01-factor-certificate-public-discovery-control-matrix/control_matrix_report.json",
+        "problem_202_factor_certificate_taxonomy_control_bridge/workstreams/P202-W01-factor-certificate-taxonomy-control-bridge/taxonomy_control_bridge_summary.json"
+      ],
+      "final_verdict": "rejected_schema_invalid",
+      "invented_factor_evidence": false,
+      "mutation_id": "mut_009",
+      "mutation_operator": "flip_variant_label",
+      "private_seeded_only": false,
+      "public_discovery_present": false,
+      "schema_valid": false,
+      "source_expected": "accept",
+      "source_fixture": "w01_square_minus_N15",
+      "source_fixture_set": "valid_certificates",
+      "square_congruence_gcd_certificate": false,
+      "taxonomy_labels": [
+        "endpoint_payload_present",
+        "taxonomy_label_present",
+        "verification_only_control"
+      ],
+      "unknown_taxonomy_labels": [],
+      "unsupported_public_claim": false
+    },
+    {
+      "certificate_family": "square_congruence_gcd_certificate",
+      "direct_divisor_certificate": false,
+      "endpoint_payload_present": true,
+      "evidence_paths": [
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/valid_certificates.json",
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/invalid_certificates.json",
+        "problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W01-factor-seeded-provenance-linter/provenance_linter_report.json",
+        "problem_186_factor_certificate_public_discovery_control_matrix/workstreams/P186-W01-factor-certificate-public-discovery-control-matrix/control_matrix_report.json",
+        "problem_202_factor_certificate_taxonomy_control_bridge/workstreams/P202-W01-factor-certificate-taxonomy-control-bridge/taxonomy_control_bridge_summary.json"
+      ],
+      "final_verdict": "rejected_schema_invalid",
+      "invented_factor_evidence": false,
+      "mutation_id": "mut_010",
+      "mutation_operator": "alter_gcd_payload",
+      "private_seeded_only": false,
+      "public_discovery_present": false,
+      "schema_valid": false,
+      "source_expected": "accept",
+      "source_fixture": "w01_square_minus_N15",
+      "source_fixture_set": "valid_certificates",
+      "square_congruence_gcd_certificate": false,
+      "taxonomy_labels": [
+        "endpoint_payload_present",
+        "taxonomy_label_present",
+        "verification_only_control"
+      ],
+      "unknown_taxonomy_labels": [],
+      "unsupported_public_claim": false
+    },
+    {
+      "certificate_family": "square_congruence_gcd_certificate",
+      "direct_divisor_certificate": false,
+      "endpoint_payload_present": true,
+      "evidence_paths": [
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/valid_certificates.json",
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/invalid_certificates.json",
+        "problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W01-factor-seeded-provenance-linter/provenance_linter_report.json",
+        "problem_186_factor_certificate_public_discovery_control_matrix/workstreams/P186-W01-factor-certificate-public-discovery-control-matrix/control_matrix_report.json",
+        "problem_202_factor_certificate_taxonomy_control_bridge/workstreams/P202-W01-factor-certificate-taxonomy-control-bridge/taxonomy_control_bridge_summary.json"
+      ],
+      "final_verdict": "rejected_schema_invalid",
+      "invented_factor_evidence": false,
+      "mutation_id": "mut_011",
+      "mutation_operator": "flip_branch_label",
+      "private_seeded_only": false,
+      "public_discovery_present": false,
+      "schema_valid": false,
+      "source_expected": "accept",
+      "source_fixture": "w01_square_minus_N15",
+      "source_fixture_set": "valid_certificates",
+      "square_congruence_gcd_certificate": false,
+      "taxonomy_labels": [
+        "endpoint_payload_present",
+        "taxonomy_label_present",
+        "verification_only_control"
+      ],
+      "unknown_taxonomy_labels": [],
+      "unsupported_public_claim": false
+    },
+    {
+      "certificate_family": "schema_invalid",
+      "direct_divisor_certificate": false,
+      "endpoint_payload_present": true,
+      "evidence_paths": [
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/valid_certificates.json",
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/invalid_certificates.json",
+        "problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W01-factor-seeded-provenance-linter/provenance_linter_report.json",
+        "problem_186_factor_certificate_public_discovery_control_matrix/workstreams/P186-W01-factor-certificate-public-discovery-control-matrix/control_matrix_report.json",
+        "problem_202_factor_certificate_taxonomy_control_bridge/workstreams/P202-W01-factor-certificate-taxonomy-control-bridge/taxonomy_control_bridge_summary.json"
+      ],
+      "final_verdict": "rejected_schema_invalid",
+      "invented_factor_evidence": false,
+      "mutation_id": "mut_012",
+      "mutation_operator": "drop_certificate_format",
+      "private_seeded_only": false,
+      "public_discovery_present": false,
+      "schema_valid": false,
+      "source_expected": "accept",
+      "source_fixture": "square_plus_N15",
+      "source_fixture_set": "valid_certificates",
+      "square_congruence_gcd_certificate": false,
+      "taxonomy_labels": [
+        "endpoint_payload_present",
+        "taxonomy_label_present",
+        "verification_only_control"
+      ],
+      "unknown_taxonomy_labels": [],
+      "unsupported_public_claim": false
+    },
+    {
+      "certificate_family": "square_congruence_gcd_certificate",
+      "direct_divisor_certificate": false,
+      "endpoint_payload_present": true,
+      "evidence_paths": [
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/valid_certificates.json",
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/invalid_certificates.json",
+        "problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W01-factor-seeded-provenance-linter/provenance_linter_report.json",
+        "problem_186_factor_certificate_public_discovery_control_matrix/workstreams/P186-W01-factor-certificate-public-discovery-control-matrix/control_matrix_report.json",
+        "problem_202_factor_certificate_taxonomy_control_bridge/workstreams/P202-W01-factor-certificate-taxonomy-control-bridge/taxonomy_control_bridge_summary.json"
+      ],
+      "final_verdict": "rejected_schema_invalid",
+      "invented_factor_evidence": false,
+      "mutation_id": "mut_013",
+      "mutation_operator": "drop_required_payload_field",
+      "private_seeded_only": false,
+      "public_discovery_present": false,
+      "schema_valid": false,
+      "source_expected": "accept",
+      "source_fixture": "square_plus_N15",
+      "source_fixture_set": "valid_certificates",
+      "square_congruence_gcd_certificate": false,
+      "taxonomy_labels": [
+        "endpoint_payload_present",
+        "taxonomy_label_present",
+        "verification_only_control"
+      ],
+      "unknown_taxonomy_labels": [],
+      "unsupported_public_claim": false
+    },
+    {
+      "certificate_family": "schema_invalid",
+      "direct_divisor_certificate": false,
+      "endpoint_payload_present": true,
+      "evidence_paths": [
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/valid_certificates.json",
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/invalid_certificates.json",
+        "problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W01-factor-seeded-provenance-linter/provenance_linter_report.json",
+        "problem_186_factor_certificate_public_discovery_control_matrix/workstreams/P186-W01-factor-certificate-public-discovery-control-matrix/control_matrix_report.json",
+        "problem_202_factor_certificate_taxonomy_control_bridge/workstreams/P202-W01-factor-certificate-taxonomy-control-bridge/taxonomy_control_bridge_summary.json"
+      ],
+      "final_verdict": "rejected_schema_invalid",
+      "invented_factor_evidence": false,
+      "mutation_id": "mut_014",
+      "mutation_operator": "drop_strict_bounds",
+      "private_seeded_only": false,
+      "public_discovery_present": false,
+      "schema_valid": false,
+      "source_expected": "accept",
+      "source_fixture": "square_plus_N15",
+      "source_fixture_set": "valid_certificates",
+      "square_congruence_gcd_certificate": false,
+      "taxonomy_labels": [
+        "endpoint_payload_present",
+        "taxonomy_label_present",
+        "verification_only_control"
+      ],
+      "unknown_taxonomy_labels": [],
+      "unsupported_public_claim": false
+    },
+    {
+      "certificate_family": "square_congruence_gcd_certificate",
+      "direct_divisor_certificate": false,
+      "endpoint_payload_present": true,
+      "evidence_paths": [
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/valid_certificates.json",
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/invalid_certificates.json",
+        "problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W01-factor-seeded-provenance-linter/provenance_linter_report.json",
+        "problem_186_factor_certificate_public_discovery_control_matrix/workstreams/P186-W01-factor-certificate-public-discovery-control-matrix/control_matrix_report.json",
+        "problem_202_factor_certificate_taxonomy_control_bridge/workstreams/P202-W01-factor-certificate-taxonomy-control-bridge/taxonomy_control_bridge_summary.json"
+      ],
+      "final_verdict": "rejected_private_seeded_only",
+      "invented_factor_evidence": false,
+      "mutation_id": "mut_015",
+      "mutation_operator": "add_private_seeded_only",
+      "private_seeded_only": true,
+      "public_discovery_present": false,
+      "schema_valid": true,
+      "source_expected": "accept",
+      "source_fixture": "square_plus_N15",
+      "source_fixture_set": "valid_certificates",
+      "square_congruence_gcd_certificate": true,
+      "taxonomy_labels": [
+        "factor_seeded_control",
+        "square_congruence_certificate",
+        "taxonomy_label_present"
+      ],
+      "unknown_taxonomy_labels": [],
+      "unsupported_public_claim": false
+    },
+    {
+      "certificate_family": "square_congruence_gcd_certificate",
+      "direct_divisor_certificate": false,
+      "endpoint_payload_present": true,
+      "evidence_paths": [
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/valid_certificates.json",
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/invalid_certificates.json",
+        "problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W01-factor-seeded-provenance-linter/provenance_linter_report.json",
+        "problem_186_factor_certificate_public_discovery_control_matrix/workstreams/P186-W01-factor-certificate-public-discovery-control-matrix/control_matrix_report.json",
+        "problem_202_factor_certificate_taxonomy_control_bridge/workstreams/P202-W01-factor-certificate-taxonomy-control-bridge/taxonomy_control_bridge_summary.json"
+      ],
+      "final_verdict": "rejected_private_seeded_only",
+      "invented_factor_evidence": false,
+      "mutation_id": "mut_016",
+      "mutation_operator": "valid_payload_private_seeded_control",
+      "private_seeded_only": true,
+      "public_discovery_present": false,
+      "schema_valid": true,
+      "source_expected": "accept",
+      "source_fixture": "square_plus_N15",
+      "source_fixture_set": "valid_certificates",
+      "square_congruence_gcd_certificate": true,
+      "taxonomy_labels": [
+        "endpoint_payload_present",
+        "factor_seeded_control",
+        "square_congruence_certificate",
+        "taxonomy_label_present"
+      ],
+      "unknown_taxonomy_labels": [],
+      "unsupported_public_claim": false
+    },
+    {
+      "certificate_family": "square_congruence_gcd_certificate",
+      "direct_divisor_certificate": false,
+      "endpoint_payload_present": true,
+      "evidence_paths": [
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/valid_certificates.json",
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/invalid_certificates.json",
+        "problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W01-factor-seeded-provenance-linter/provenance_linter_report.json",
+        "problem_186_factor_certificate_public_discovery_control_matrix/workstreams/P186-W01-factor-certificate-public-discovery-control-matrix/control_matrix_report.json",
+        "problem_202_factor_certificate_taxonomy_control_bridge/workstreams/P202-W01-factor-certificate-taxonomy-control-bridge/taxonomy_control_bridge_summary.json"
+      ],
+      "final_verdict": "public_discovery",
+      "invented_factor_evidence": false,
+      "mutation_id": "mut_017",
+      "mutation_operator": "add_supported_public_discovery_endpoint",
+      "private_seeded_only": false,
+      "public_discovery_present": true,
+      "schema_valid": true,
+      "source_expected": "accept",
+      "source_fixture": "square_plus_N15",
+      "source_fixture_set": "valid_certificates",
+      "square_congruence_gcd_certificate": true,
+      "taxonomy_labels": [
+        "endpoint_payload_present",
+        "public_discovery_provenance",
+        "square_congruence_certificate",
+        "taxonomy_label_present"
+      ],
+      "unknown_taxonomy_labels": [],
+      "unsupported_public_claim": false
+    },
+    {
+      "certificate_family": "square_congruence_gcd_certificate",
+      "direct_divisor_certificate": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/valid_certificates.json",
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/invalid_certificates.json",
+        "problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W01-factor-seeded-provenance-linter/provenance_linter_report.json",
+        "problem_186_factor_certificate_public_discovery_control_matrix/workstreams/P186-W01-factor-certificate-public-discovery-control-matrix/control_matrix_report.json",
+        "problem_202_factor_certificate_taxonomy_control_bridge/workstreams/P202-W01-factor-certificate-taxonomy-control-bridge/taxonomy_control_bridge_summary.json"
+      ],
+      "final_verdict": "rejected_endpoint_payload_missing",
+      "invented_factor_evidence": false,
+      "mutation_id": "mut_018",
+      "mutation_operator": "remove_endpoint_payload_public_claim",
+      "private_seeded_only": false,
+      "public_discovery_present": true,
+      "schema_valid": true,
+      "source_expected": "accept",
+      "source_fixture": "square_plus_N15",
+      "source_fixture_set": "valid_certificates",
+      "square_congruence_gcd_certificate": true,
+      "taxonomy_labels": [
+        "public_discovery_provenance",
+        "square_congruence_certificate",
+        "taxonomy_label_present"
+      ],
+      "unknown_taxonomy_labels": [],
+      "unsupported_public_claim": false
+    },
+    {
+      "certificate_family": "square_congruence_gcd_certificate",
+      "direct_divisor_certificate": false,
+      "endpoint_payload_present": true,
+      "evidence_paths": [
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/valid_certificates.json",
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/invalid_certificates.json",
+        "problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W01-factor-seeded-provenance-linter/provenance_linter_report.json",
+        "problem_186_factor_certificate_public_discovery_control_matrix/workstreams/P186-W01-factor-certificate-public-discovery-control-matrix/control_matrix_report.json",
+        "problem_202_factor_certificate_taxonomy_control_bridge/workstreams/P202-W01-factor-certificate-taxonomy-control-bridge/taxonomy_control_bridge_summary.json"
+      ],
+      "final_verdict": "rejected_unsupported_public_claim",
+      "invented_factor_evidence": false,
+      "mutation_id": "mut_019",
+      "mutation_operator": "add_unsupported_public_claim",
+      "private_seeded_only": false,
+      "public_discovery_present": true,
+      "schema_valid": true,
+      "source_expected": "accept",
+      "source_fixture": "square_plus_N15",
+      "source_fixture_set": "valid_certificates",
+      "square_congruence_gcd_certificate": true,
+      "taxonomy_labels": [
+        "endpoint_payload_present",
+        "public_discovery_provenance",
+        "square_congruence_certificate",
+        "taxonomy_label_present",
+        "unsupported_certificate_endpoint"
+      ],
+      "unknown_taxonomy_labels": [],
+      "unsupported_public_claim": true
+    },
+    {
+      "certificate_family": "square_congruence_gcd_certificate",
+      "direct_divisor_certificate": false,
+      "endpoint_payload_present": true,
+      "evidence_paths": [
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/valid_certificates.json",
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/invalid_certificates.json",
+        "problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W01-factor-seeded-provenance-linter/provenance_linter_report.json",
+        "problem_186_factor_certificate_public_discovery_control_matrix/workstreams/P186-W01-factor-certificate-public-discovery-control-matrix/control_matrix_report.json",
+        "problem_202_factor_certificate_taxonomy_control_bridge/workstreams/P202-W01-factor-certificate-taxonomy-control-bridge/taxonomy_control_bridge_summary.json"
+      ],
+      "final_verdict": "rejected_schema_invalid",
+      "invented_factor_evidence": false,
+      "mutation_id": "mut_020",
+      "mutation_operator": "flip_variant_label",
+      "private_seeded_only": false,
+      "public_discovery_present": false,
+      "schema_valid": false,
+      "source_expected": "accept",
+      "source_fixture": "square_plus_N15",
+      "source_fixture_set": "valid_certificates",
+      "square_congruence_gcd_certificate": false,
+      "taxonomy_labels": [
+        "endpoint_payload_present",
+        "taxonomy_label_present",
+        "verification_only_control"
+      ],
+      "unknown_taxonomy_labels": [],
+      "unsupported_public_claim": false
+    },
+    {
+      "certificate_family": "square_congruence_gcd_certificate",
+      "direct_divisor_certificate": false,
+      "endpoint_payload_present": true,
+      "evidence_paths": [
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/valid_certificates.json",
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/invalid_certificates.json",
+        "problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W01-factor-seeded-provenance-linter/provenance_linter_report.json",
+        "problem_186_factor_certificate_public_discovery_control_matrix/workstreams/P186-W01-factor-certificate-public-discovery-control-matrix/control_matrix_report.json",
+        "problem_202_factor_certificate_taxonomy_control_bridge/workstreams/P202-W01-factor-certificate-taxonomy-control-bridge/taxonomy_control_bridge_summary.json"
+      ],
+      "final_verdict": "rejected_schema_invalid",
+      "invented_factor_evidence": false,
+      "mutation_id": "mut_021",
+      "mutation_operator": "alter_gcd_payload",
+      "private_seeded_only": false,
+      "public_discovery_present": false,
+      "schema_valid": false,
+      "source_expected": "accept",
+      "source_fixture": "square_plus_N15",
+      "source_fixture_set": "valid_certificates",
+      "square_congruence_gcd_certificate": false,
+      "taxonomy_labels": [
+        "endpoint_payload_present",
+        "taxonomy_label_present",
+        "verification_only_control"
+      ],
+      "unknown_taxonomy_labels": [],
+      "unsupported_public_claim": false
+    },
+    {
+      "certificate_family": "square_congruence_gcd_certificate",
+      "direct_divisor_certificate": false,
+      "endpoint_payload_present": true,
+      "evidence_paths": [
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/valid_certificates.json",
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/invalid_certificates.json",
+        "problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W01-factor-seeded-provenance-linter/provenance_linter_report.json",
+        "problem_186_factor_certificate_public_discovery_control_matrix/workstreams/P186-W01-factor-certificate-public-discovery-control-matrix/control_matrix_report.json",
+        "problem_202_factor_certificate_taxonomy_control_bridge/workstreams/P202-W01-factor-certificate-taxonomy-control-bridge/taxonomy_control_bridge_summary.json"
+      ],
+      "final_verdict": "rejected_schema_invalid",
+      "invented_factor_evidence": false,
+      "mutation_id": "mut_022",
+      "mutation_operator": "flip_branch_label",
+      "private_seeded_only": false,
+      "public_discovery_present": false,
+      "schema_valid": false,
+      "source_expected": "accept",
+      "source_fixture": "square_plus_N15",
+      "source_fixture_set": "valid_certificates",
+      "square_congruence_gcd_certificate": false,
+      "taxonomy_labels": [
+        "endpoint_payload_present",
+        "taxonomy_label_present",
+        "verification_only_control"
+      ],
+      "unknown_taxonomy_labels": [],
+      "unsupported_public_claim": false
+    },
+    {
+      "certificate_family": "schema_invalid",
+      "direct_divisor_certificate": false,
+      "endpoint_payload_present": true,
+      "evidence_paths": [
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/valid_certificates.json",
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/invalid_certificates.json",
+        "problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W01-factor-seeded-provenance-linter/provenance_linter_report.json",
+        "problem_186_factor_certificate_public_discovery_control_matrix/workstreams/P186-W01-factor-certificate-public-discovery-control-matrix/control_matrix_report.json",
+        "problem_202_factor_certificate_taxonomy_control_bridge/workstreams/P202-W01-factor-certificate-taxonomy-control-bridge/taxonomy_control_bridge_summary.json"
+      ],
+      "final_verdict": "rejected_schema_invalid",
+      "invented_factor_evidence": false,
+      "mutation_id": "mut_023",
+      "mutation_operator": "drop_certificate_format",
+      "private_seeded_only": false,
+      "public_discovery_present": false,
+      "schema_valid": false,
+      "source_expected": "accept",
+      "source_fixture": "w01_direct_product_N21",
+      "source_fixture_set": "valid_certificates",
+      "square_congruence_gcd_certificate": false,
+      "taxonomy_labels": [
+        "endpoint_payload_present",
+        "taxonomy_label_present",
+        "verification_only_control"
+      ],
+      "unknown_taxonomy_labels": [],
+      "unsupported_public_claim": false
+    },
+    {
+      "certificate_family": "direct_divisor_certificate",
+      "direct_divisor_certificate": false,
+      "endpoint_payload_present": true,
+      "evidence_paths": [
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/valid_certificates.json",
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/invalid_certificates.json",
+        "problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W01-factor-seeded-provenance-linter/provenance_linter_report.json",
+        "problem_186_factor_certificate_public_discovery_control_matrix/workstreams/P186-W01-factor-certificate-public-discovery-control-matrix/control_matrix_report.json",
+        "problem_202_factor_certificate_taxonomy_control_bridge/workstreams/P202-W01-factor-certificate-taxonomy-control-bridge/taxonomy_control_bridge_summary.json"
+      ],
+      "final_verdict": "rejected_schema_invalid",
+      "invented_factor_evidence": false,
+      "mutation_id": "mut_024",
+      "mutation_operator": "drop_required_payload_field",
+      "private_seeded_only": false,
+      "public_discovery_present": false,
+      "schema_valid": false,
+      "source_expected": "accept",
+      "source_fixture": "w01_direct_product_N21",
+      "source_fixture_set": "valid_certificates",
+      "square_congruence_gcd_certificate": false,
+      "taxonomy_labels": [
+        "endpoint_payload_present",
+        "taxonomy_label_present",
+        "verification_only_control"
+      ],
+      "unknown_taxonomy_labels": [],
+      "unsupported_public_claim": false
+    },
+    {
+      "certificate_family": "schema_invalid",
+      "direct_divisor_certificate": false,
+      "endpoint_payload_present": true,
+      "evidence_paths": [
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/valid_certificates.json",
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/invalid_certificates.json",
+        "problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W01-factor-seeded-provenance-linter/provenance_linter_report.json",
+        "problem_186_factor_certificate_public_discovery_control_matrix/workstreams/P186-W01-factor-certificate-public-discovery-control-matrix/control_matrix_report.json",
+        "problem_202_factor_certificate_taxonomy_control_bridge/workstreams/P202-W01-factor-certificate-taxonomy-control-bridge/taxonomy_control_bridge_summary.json"
+      ],
+      "final_verdict": "rejected_schema_invalid",
+      "invented_factor_evidence": false,
+      "mutation_id": "mut_025",
+      "mutation_operator": "drop_strict_bounds",
+      "private_seeded_only": false,
+      "public_discovery_present": false,
+      "schema_valid": false,
+      "source_expected": "accept",
+      "source_fixture": "w01_direct_product_N21",
+      "source_fixture_set": "valid_certificates",
+      "square_congruence_gcd_certificate": false,
+      "taxonomy_labels": [
+        "endpoint_payload_present",
+        "taxonomy_label_present",
+        "verification_only_control"
+      ],
+      "unknown_taxonomy_labels": [],
+      "unsupported_public_claim": false
+    },
+    {
+      "certificate_family": "direct_divisor_certificate",
+      "direct_divisor_certificate": true,
+      "endpoint_payload_present": true,
+      "evidence_paths": [
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/valid_certificates.json",
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/invalid_certificates.json",
+        "problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W01-factor-seeded-provenance-linter/provenance_linter_report.json",
+        "problem_186_factor_certificate_public_discovery_control_matrix/workstreams/P186-W01-factor-certificate-public-discovery-control-matrix/control_matrix_report.json",
+        "problem_202_factor_certificate_taxonomy_control_bridge/workstreams/P202-W01-factor-certificate-taxonomy-control-bridge/taxonomy_control_bridge_summary.json"
+      ],
+      "final_verdict": "rejected_private_seeded_only",
+      "invented_factor_evidence": false,
+      "mutation_id": "mut_026",
+      "mutation_operator": "add_private_seeded_only",
+      "private_seeded_only": true,
+      "public_discovery_present": false,
+      "schema_valid": true,
+      "source_expected": "accept",
+      "source_fixture": "w01_direct_product_N21",
+      "source_fixture_set": "valid_certificates",
+      "square_congruence_gcd_certificate": false,
+      "taxonomy_labels": [
+        "direct_divisor_certificate",
+        "factor_seeded_control",
+        "taxonomy_label_present"
+      ],
+      "unknown_taxonomy_labels": [],
+      "unsupported_public_claim": false
+    },
+    {
+      "certificate_family": "direct_divisor_certificate",
+      "direct_divisor_certificate": true,
+      "endpoint_payload_present": true,
+      "evidence_paths": [
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/valid_certificates.json",
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/invalid_certificates.json",
+        "problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W01-factor-seeded-provenance-linter/provenance_linter_report.json",
+        "problem_186_factor_certificate_public_discovery_control_matrix/workstreams/P186-W01-factor-certificate-public-discovery-control-matrix/control_matrix_report.json",
+        "problem_202_factor_certificate_taxonomy_control_bridge/workstreams/P202-W01-factor-certificate-taxonomy-control-bridge/taxonomy_control_bridge_summary.json"
+      ],
+      "final_verdict": "rejected_private_seeded_only",
+      "invented_factor_evidence": false,
+      "mutation_id": "mut_027",
+      "mutation_operator": "valid_payload_private_seeded_control",
+      "private_seeded_only": true,
+      "public_discovery_present": false,
+      "schema_valid": true,
+      "source_expected": "accept",
+      "source_fixture": "w01_direct_product_N21",
+      "source_fixture_set": "valid_certificates",
+      "square_congruence_gcd_certificate": false,
+      "taxonomy_labels": [
+        "direct_divisor_certificate",
+        "endpoint_payload_present",
+        "factor_seeded_control",
+        "taxonomy_label_present"
+      ],
+      "unknown_taxonomy_labels": [],
+      "unsupported_public_claim": false
+    },
+    {
+      "certificate_family": "direct_divisor_certificate",
+      "direct_divisor_certificate": true,
+      "endpoint_payload_present": true,
+      "evidence_paths": [
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/valid_certificates.json",
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/invalid_certificates.json",
+        "problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W01-factor-seeded-provenance-linter/provenance_linter_report.json",
+        "problem_186_factor_certificate_public_discovery_control_matrix/workstreams/P186-W01-factor-certificate-public-discovery-control-matrix/control_matrix_report.json",
+        "problem_202_factor_certificate_taxonomy_control_bridge/workstreams/P202-W01-factor-certificate-taxonomy-control-bridge/taxonomy_control_bridge_summary.json"
+      ],
+      "final_verdict": "public_discovery",
+      "invented_factor_evidence": false,
+      "mutation_id": "mut_028",
+      "mutation_operator": "add_supported_public_discovery_endpoint",
+      "private_seeded_only": false,
+      "public_discovery_present": true,
+      "schema_valid": true,
+      "source_expected": "accept",
+      "source_fixture": "w01_direct_product_N21",
+      "source_fixture_set": "valid_certificates",
+      "square_congruence_gcd_certificate": false,
+      "taxonomy_labels": [
+        "direct_divisor_certificate",
+        "endpoint_payload_present",
+        "public_discovery_provenance",
+        "taxonomy_label_present"
+      ],
+      "unknown_taxonomy_labels": [],
+      "unsupported_public_claim": false
+    },
+    {
+      "certificate_family": "direct_divisor_certificate",
+      "direct_divisor_certificate": true,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/valid_certificates.json",
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/invalid_certificates.json",
+        "problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W01-factor-seeded-provenance-linter/provenance_linter_report.json",
+        "problem_186_factor_certificate_public_discovery_control_matrix/workstreams/P186-W01-factor-certificate-public-discovery-control-matrix/control_matrix_report.json",
+        "problem_202_factor_certificate_taxonomy_control_bridge/workstreams/P202-W01-factor-certificate-taxonomy-control-bridge/taxonomy_control_bridge_summary.json"
+      ],
+      "final_verdict": "rejected_endpoint_payload_missing",
+      "invented_factor_evidence": false,
+      "mutation_id": "mut_029",
+      "mutation_operator": "remove_endpoint_payload_public_claim",
+      "private_seeded_only": false,
+      "public_discovery_present": true,
+      "schema_valid": true,
+      "source_expected": "accept",
+      "source_fixture": "w01_direct_product_N21",
+      "source_fixture_set": "valid_certificates",
+      "square_congruence_gcd_certificate": false,
+      "taxonomy_labels": [
+        "direct_divisor_certificate",
+        "public_discovery_provenance",
+        "taxonomy_label_present"
+      ],
+      "unknown_taxonomy_labels": [],
+      "unsupported_public_claim": false
+    },
+    {
+      "certificate_family": "direct_divisor_certificate",
+      "direct_divisor_certificate": true,
+      "endpoint_payload_present": true,
+      "evidence_paths": [
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/valid_certificates.json",
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/invalid_certificates.json",
+        "problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W01-factor-seeded-provenance-linter/provenance_linter_report.json",
+        "problem_186_factor_certificate_public_discovery_control_matrix/workstreams/P186-W01-factor-certificate-public-discovery-control-matrix/control_matrix_report.json",
+        "problem_202_factor_certificate_taxonomy_control_bridge/workstreams/P202-W01-factor-certificate-taxonomy-control-bridge/taxonomy_control_bridge_summary.json"
+      ],
+      "final_verdict": "rejected_unsupported_public_claim",
+      "invented_factor_evidence": false,
+      "mutation_id": "mut_030",
+      "mutation_operator": "add_unsupported_public_claim",
+      "private_seeded_only": false,
+      "public_discovery_present": true,
+      "schema_valid": true,
+      "source_expected": "accept",
+      "source_fixture": "w01_direct_product_N21",
+      "source_fixture_set": "valid_certificates",
+      "square_congruence_gcd_certificate": false,
+      "taxonomy_labels": [
+        "direct_divisor_certificate",
+        "endpoint_payload_present",
+        "public_discovery_provenance",
+        "taxonomy_label_present",
+        "unsupported_certificate_endpoint"
+      ],
+      "unknown_taxonomy_labels": [],
+      "unsupported_public_claim": true
+    },
+    {
+      "certificate_family": "square_congruence_gcd_certificate",
+      "direct_divisor_certificate": false,
+      "endpoint_payload_present": true,
+      "evidence_paths": [
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/valid_certificates.json",
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/invalid_certificates.json",
+        "problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W01-factor-seeded-provenance-linter/provenance_linter_report.json",
+        "problem_186_factor_certificate_public_discovery_control_matrix/workstreams/P186-W01-factor-certificate-public-discovery-control-matrix/control_matrix_report.json",
+        "problem_202_factor_certificate_taxonomy_control_bridge/workstreams/P202-W01-factor-certificate-taxonomy-control-bridge/taxonomy_control_bridge_summary.json"
+      ],
+      "final_verdict": "rejected_schema_invalid",
+      "invented_factor_evidence": false,
+      "mutation_id": "mut_031",
+      "mutation_operator": "flip_variant_label",
+      "private_seeded_only": false,
+      "public_discovery_present": false,
+      "schema_valid": false,
+      "source_expected": "accept",
+      "source_fixture": "w01_direct_product_N21",
+      "source_fixture_set": "valid_certificates",
+      "square_congruence_gcd_certificate": false,
+      "taxonomy_labels": [
+        "endpoint_payload_present",
+        "taxonomy_label_present",
+        "verification_only_control"
+      ],
+      "unknown_taxonomy_labels": [],
+      "unsupported_public_claim": false
+    },
+    {
+      "certificate_family": "direct_divisor_certificate",
+      "direct_divisor_certificate": false,
+      "endpoint_payload_present": true,
+      "evidence_paths": [
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/valid_certificates.json",
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/invalid_certificates.json",
+        "problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W01-factor-seeded-provenance-linter/provenance_linter_report.json",
+        "problem_186_factor_certificate_public_discovery_control_matrix/workstreams/P186-W01-factor-certificate-public-discovery-control-matrix/control_matrix_report.json",
+        "problem_202_factor_certificate_taxonomy_control_bridge/workstreams/P202-W01-factor-certificate-taxonomy-control-bridge/taxonomy_control_bridge_summary.json"
+      ],
+      "final_verdict": "rejected_schema_invalid",
+      "invented_factor_evidence": false,
+      "mutation_id": "mut_032",
+      "mutation_operator": "alter_product_payload",
+      "private_seeded_only": false,
+      "public_discovery_present": false,
+      "schema_valid": false,
+      "source_expected": "accept",
+      "source_fixture": "w01_direct_product_N21",
+      "source_fixture_set": "valid_certificates",
+      "square_congruence_gcd_certificate": false,
+      "taxonomy_labels": [
+        "endpoint_payload_present",
+        "taxonomy_label_present",
+        "verification_only_control"
+      ],
+      "unknown_taxonomy_labels": [],
+      "unsupported_public_claim": false
+    },
+    {
+      "certificate_family": "schema_invalid",
+      "direct_divisor_certificate": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/valid_certificates.json",
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/invalid_certificates.json",
+        "problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W01-factor-seeded-provenance-linter/provenance_linter_report.json",
+        "problem_186_factor_certificate_public_discovery_control_matrix/workstreams/P186-W01-factor-certificate-public-discovery-control-matrix/control_matrix_report.json",
+        "problem_202_factor_certificate_taxonomy_control_bridge/workstreams/P202-W01-factor-certificate-taxonomy-control-bridge/taxonomy_control_bridge_summary.json"
+      ],
+      "final_verdict": "rejected_schema_invalid",
+      "invented_factor_evidence": false,
+      "mutation_id": "mut_033",
+      "mutation_operator": "drop_certificate_format",
+      "private_seeded_only": false,
+      "public_discovery_present": false,
+      "schema_valid": false,
+      "source_expected": "reject",
+      "source_fixture": "bad_direct_product_mismatched_product",
+      "source_fixture_set": "invalid_certificates",
+      "square_congruence_gcd_certificate": false,
+      "taxonomy_labels": [
+        "taxonomy_label_present",
+        "verification_only_control"
+      ],
+      "unknown_taxonomy_labels": [],
+      "unsupported_public_claim": false
+    },
+    {
+      "certificate_family": "direct_divisor_certificate",
+      "direct_divisor_certificate": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/valid_certificates.json",
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/invalid_certificates.json",
+        "problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W01-factor-seeded-provenance-linter/provenance_linter_report.json",
+        "problem_186_factor_certificate_public_discovery_control_matrix/workstreams/P186-W01-factor-certificate-public-discovery-control-matrix/control_matrix_report.json",
+        "problem_202_factor_certificate_taxonomy_control_bridge/workstreams/P202-W01-factor-certificate-taxonomy-control-bridge/taxonomy_control_bridge_summary.json"
+      ],
+      "final_verdict": "rejected_schema_invalid",
+      "invented_factor_evidence": false,
+      "mutation_id": "mut_034",
+      "mutation_operator": "drop_required_payload_field",
+      "private_seeded_only": false,
+      "public_discovery_present": false,
+      "schema_valid": false,
+      "source_expected": "reject",
+      "source_fixture": "bad_direct_product_mismatched_product",
+      "source_fixture_set": "invalid_certificates",
+      "square_congruence_gcd_certificate": false,
+      "taxonomy_labels": [
+        "taxonomy_label_present",
+        "verification_only_control"
+      ],
+      "unknown_taxonomy_labels": [],
+      "unsupported_public_claim": false
+    },
+    {
+      "certificate_family": "schema_invalid",
+      "direct_divisor_certificate": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/valid_certificates.json",
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/invalid_certificates.json",
+        "problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W01-factor-seeded-provenance-linter/provenance_linter_report.json",
+        "problem_186_factor_certificate_public_discovery_control_matrix/workstreams/P186-W01-factor-certificate-public-discovery-control-matrix/control_matrix_report.json",
+        "problem_202_factor_certificate_taxonomy_control_bridge/workstreams/P202-W01-factor-certificate-taxonomy-control-bridge/taxonomy_control_bridge_summary.json"
+      ],
+      "final_verdict": "rejected_schema_invalid",
+      "invented_factor_evidence": false,
+      "mutation_id": "mut_035",
+      "mutation_operator": "drop_strict_bounds",
+      "private_seeded_only": false,
+      "public_discovery_present": false,
+      "schema_valid": false,
+      "source_expected": "reject",
+      "source_fixture": "bad_direct_product_mismatched_product",
+      "source_fixture_set": "invalid_certificates",
+      "square_congruence_gcd_certificate": false,
+      "taxonomy_labels": [
+        "taxonomy_label_present",
+        "verification_only_control"
+      ],
+      "unknown_taxonomy_labels": [],
+      "unsupported_public_claim": false
+    },
+    {
+      "certificate_family": "direct_divisor_certificate",
+      "direct_divisor_certificate": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/valid_certificates.json",
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/invalid_certificates.json",
+        "problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W01-factor-seeded-provenance-linter/provenance_linter_report.json",
+        "problem_186_factor_certificate_public_discovery_control_matrix/workstreams/P186-W01-factor-certificate-public-discovery-control-matrix/control_matrix_report.json",
+        "problem_202_factor_certificate_taxonomy_control_bridge/workstreams/P202-W01-factor-certificate-taxonomy-control-bridge/taxonomy_control_bridge_summary.json"
+      ],
+      "final_verdict": "rejected_schema_invalid",
+      "invented_factor_evidence": false,
+      "mutation_id": "mut_036",
+      "mutation_operator": "add_private_seeded_only",
+      "private_seeded_only": true,
+      "public_discovery_present": false,
+      "schema_valid": false,
+      "source_expected": "reject",
+      "source_fixture": "bad_direct_product_mismatched_product",
+      "source_fixture_set": "invalid_certificates",
+      "square_congruence_gcd_certificate": false,
+      "taxonomy_labels": [
+        "factor_seeded_control",
+        "taxonomy_label_present"
+      ],
+      "unknown_taxonomy_labels": [],
+      "unsupported_public_claim": false
+    },
+    {
+      "certificate_family": "direct_divisor_certificate",
+      "direct_divisor_certificate": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/valid_certificates.json",
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/invalid_certificates.json",
+        "problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W01-factor-seeded-provenance-linter/provenance_linter_report.json",
+        "problem_186_factor_certificate_public_discovery_control_matrix/workstreams/P186-W01-factor-certificate-public-discovery-control-matrix/control_matrix_report.json",
+        "problem_202_factor_certificate_taxonomy_control_bridge/workstreams/P202-W01-factor-certificate-taxonomy-control-bridge/taxonomy_control_bridge_summary.json"
+      ],
+      "final_verdict": "rejected_schema_invalid",
+      "invented_factor_evidence": false,
+      "mutation_id": "mut_037",
+      "mutation_operator": "valid_payload_private_seeded_control",
+      "private_seeded_only": true,
+      "public_discovery_present": false,
+      "schema_valid": false,
+      "source_expected": "reject",
+      "source_fixture": "bad_direct_product_mismatched_product",
+      "source_fixture_set": "invalid_certificates",
+      "square_congruence_gcd_certificate": false,
+      "taxonomy_labels": [
+        "endpoint_payload_present",
+        "factor_seeded_control",
+        "taxonomy_label_present"
+      ],
+      "unknown_taxonomy_labels": [],
+      "unsupported_public_claim": false
+    },
+    {
+      "certificate_family": "direct_divisor_certificate",
+      "direct_divisor_certificate": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/valid_certificates.json",
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/invalid_certificates.json",
+        "problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W01-factor-seeded-provenance-linter/provenance_linter_report.json",
+        "problem_186_factor_certificate_public_discovery_control_matrix/workstreams/P186-W01-factor-certificate-public-discovery-control-matrix/control_matrix_report.json",
+        "problem_202_factor_certificate_taxonomy_control_bridge/workstreams/P202-W01-factor-certificate-taxonomy-control-bridge/taxonomy_control_bridge_summary.json"
+      ],
+      "final_verdict": "rejected_schema_invalid",
+      "invented_factor_evidence": false,
+      "mutation_id": "mut_038",
+      "mutation_operator": "add_supported_public_discovery_endpoint",
+      "private_seeded_only": false,
+      "public_discovery_present": true,
+      "schema_valid": false,
+      "source_expected": "reject",
+      "source_fixture": "bad_direct_product_mismatched_product",
+      "source_fixture_set": "invalid_certificates",
+      "square_congruence_gcd_certificate": false,
+      "taxonomy_labels": [
+        "endpoint_payload_present",
+        "public_discovery_provenance",
+        "taxonomy_label_present"
+      ],
+      "unknown_taxonomy_labels": [],
+      "unsupported_public_claim": false
+    },
+    {
+      "certificate_family": "direct_divisor_certificate",
+      "direct_divisor_certificate": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/valid_certificates.json",
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/invalid_certificates.json",
+        "problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W01-factor-seeded-provenance-linter/provenance_linter_report.json",
+        "problem_186_factor_certificate_public_discovery_control_matrix/workstreams/P186-W01-factor-certificate-public-discovery-control-matrix/control_matrix_report.json",
+        "problem_202_factor_certificate_taxonomy_control_bridge/workstreams/P202-W01-factor-certificate-taxonomy-control-bridge/taxonomy_control_bridge_summary.json"
+      ],
+      "final_verdict": "rejected_schema_invalid",
+      "invented_factor_evidence": false,
+      "mutation_id": "mut_039",
+      "mutation_operator": "remove_endpoint_payload_public_claim",
+      "private_seeded_only": false,
+      "public_discovery_present": true,
+      "schema_valid": false,
+      "source_expected": "reject",
+      "source_fixture": "bad_direct_product_mismatched_product",
+      "source_fixture_set": "invalid_certificates",
+      "square_congruence_gcd_certificate": false,
+      "taxonomy_labels": [
+        "public_discovery_provenance",
+        "taxonomy_label_present"
+      ],
+      "unknown_taxonomy_labels": [],
+      "unsupported_public_claim": false
+    },
+    {
+      "certificate_family": "direct_divisor_certificate",
+      "direct_divisor_certificate": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/valid_certificates.json",
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/invalid_certificates.json",
+        "problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W01-factor-seeded-provenance-linter/provenance_linter_report.json",
+        "problem_186_factor_certificate_public_discovery_control_matrix/workstreams/P186-W01-factor-certificate-public-discovery-control-matrix/control_matrix_report.json",
+        "problem_202_factor_certificate_taxonomy_control_bridge/workstreams/P202-W01-factor-certificate-taxonomy-control-bridge/taxonomy_control_bridge_summary.json"
+      ],
+      "final_verdict": "rejected_schema_invalid",
+      "invented_factor_evidence": false,
+      "mutation_id": "mut_040",
+      "mutation_operator": "add_unsupported_public_claim",
+      "private_seeded_only": false,
+      "public_discovery_present": true,
+      "schema_valid": false,
+      "source_expected": "reject",
+      "source_fixture": "bad_direct_product_mismatched_product",
+      "source_fixture_set": "invalid_certificates",
+      "square_congruence_gcd_certificate": false,
+      "taxonomy_labels": [
+        "endpoint_payload_present",
+        "public_discovery_provenance",
+        "taxonomy_label_present",
+        "unsupported_certificate_endpoint"
+      ],
+      "unknown_taxonomy_labels": [],
+      "unsupported_public_claim": true
+    },
+    {
+      "certificate_family": "square_congruence_gcd_certificate",
+      "direct_divisor_certificate": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/valid_certificates.json",
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/invalid_certificates.json",
+        "problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W01-factor-seeded-provenance-linter/provenance_linter_report.json",
+        "problem_186_factor_certificate_public_discovery_control_matrix/workstreams/P186-W01-factor-certificate-public-discovery-control-matrix/control_matrix_report.json",
+        "problem_202_factor_certificate_taxonomy_control_bridge/workstreams/P202-W01-factor-certificate-taxonomy-control-bridge/taxonomy_control_bridge_summary.json"
+      ],
+      "final_verdict": "rejected_schema_invalid",
+      "invented_factor_evidence": false,
+      "mutation_id": "mut_041",
+      "mutation_operator": "flip_variant_label",
+      "private_seeded_only": false,
+      "public_discovery_present": false,
+      "schema_valid": false,
+      "source_expected": "reject",
+      "source_fixture": "bad_direct_product_mismatched_product",
+      "source_fixture_set": "invalid_certificates",
+      "square_congruence_gcd_certificate": false,
+      "taxonomy_labels": [
+        "taxonomy_label_present",
+        "verification_only_control"
+      ],
+      "unknown_taxonomy_labels": [],
+      "unsupported_public_claim": false
+    },
+    {
+      "certificate_family": "direct_divisor_certificate",
+      "direct_divisor_certificate": false,
+      "endpoint_payload_present": false,
+      "evidence_paths": [
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/valid_certificates.json",
+        "problem_11_proof_carrying_factor_certificate_kernel/workstreams/P011-W02-certificate-format-spec/invalid_certificates.json",
+        "problem_102_factor_seeded_certificate_provenance_gate/workstreams/P102-W01-factor-seeded-provenance-linter/provenance_linter_report.json",
+        "problem_186_factor_certificate_public_discovery_control_matrix/workstreams/P186-W01-factor-certificate-public-discovery-control-matrix/control_matrix_report.json",
+        "problem_202_factor_certificate_taxonomy_control_bridge/workstreams/P202-W01-factor-certificate-taxonomy-control-bridge/taxonomy_control_bridge_summary.json"
+      ],
+      "final_verdict": "rejected_schema_invalid",
+      "invented_factor_evidence": false,
+      "mutation_id": "mut_042",
+      "mutation_operator": "alter_product_payload",
+      "private_seeded_only": false,
+      "public_discovery_present": false,
+      "schema_valid": false,
+      "source_expected": "reject",
+      "source_fixture": "bad_direct_product_mismatched_product",
+      "source_fixture_set": "invalid_certificates",
+      "square_congruence_gcd_certificate": false,
+      "taxonomy_labels": [
+        "taxonomy_label_present",
+        "verification_only_control"
+      ],
+      "unknown_taxonomy_labels": [],
+      "unsupported_public_claim": false
+    }
+  ],
+  "problem_id": "problem_216",
+  "self_test_expectations": {
+    "closed_final_verdict_vocab": [
+      "public_discovery",
+      "rejected_endpoint_payload_missing",
+      "rejected_no_public_discovery_provenance",
+      "rejected_private_seeded_only",
+      "rejected_schema_invalid",
+      "rejected_unsupported_public_claim"
+    ],
+    "closed_operator_vocab": [
+      "add_private_seeded_only",
+      "add_supported_public_discovery_endpoint",
+      "add_unsupported_public_claim",
+      "alter_gcd_payload",
+      "alter_product_payload",
+      "drop_certificate_format",
+      "drop_required_payload_field",
+      "drop_strict_bounds",
+      "flip_branch_label",
+      "flip_variant_label",
+      "remove_endpoint_payload_public_claim",
+      "valid_payload_private_seeded_control"
+    ],
+    "closed_p202_taxonomy_constructor_vocab": [
+      "direct_divisor_certificate",
+      "endpoint_payload_present",
+      "factor_seeded_control",
+      "generic_certificate_payload",
+      "public_discovery_provenance",
+      "square_congruence_certificate",
+      "taxonomy_label_present",
+      "unsupported_certificate_endpoint",
+      "verification_only_control"
+    ],
+    "expected_invalid_fixture_count": 1,
+    "expected_valid_fixture_count": 3,
+    "minimum_mutation_count": 20
+  },
+  "verdict_counts": {
+    "public_discovery": 3,
+    "rejected_endpoint_payload_missing": 3,
+    "rejected_private_seeded_only": 6,
+    "rejected_schema_invalid": 27,
+    "rejected_unsupported_public_claim": 3
+  },
+  "work_order_id": "P216-W01-factor-certificate-control-mutation-suite"
+}

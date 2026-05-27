@@ -1,0 +1,721 @@
+{
+  "accepted_positive_constructors": [
+    "certificate_retained",
+    "direct_divisibility",
+    "endpoint_payload_present",
+    "exact_square_endpoint",
+    "nontrivial_gcd_endpoint"
+  ],
+  "claim_boundary": "Finite rollup over the named local P304/P284/P271/P224 endpoint artifacts only; deleted-payload, last-positive-deleted, and unsupported post-deletion rows are denied as endpoint RSA factor evidence. No factor recovery, hidden leakage, endpoint discovery, new endpoint family, asymptotic speed-up, Coppersmith/lattice/GNFS progress, GPU or remote compute relevance, paid API use, private credentials, bounties, leaderboards, routine tuning, or practical RSA breakage is claimed.",
+  "duplicate_subsumption_note": "P364 is a compact rollup theorem surface over existing P304 constructor groups, P284 positive-constructor coverage, and P271/P224 theorem names. It does not replace P304's 911-row index, P284's coverage refresh, or P271/P224 proofs; it makes their finite support/denial counters appendix-facing under one P364-owned Lean file.",
+  "guard_counters": {
+    "deleted_payload_promotions": 0,
+    "predecessor_drift": 0,
+    "stale_row_joins": 0,
+    "theorem_name_drift": 0,
+    "unmapped_constructors": 0,
+    "unmapped_positive_rows": 0,
+    "unsupported_post_deletion_promotions": 0
+  },
+  "inputs": [
+    {
+      "key": "p304_report",
+      "path": "problem_304_endpoint_payload_deletion_monotonicity_constructor_index/workstreams/P304-W01-constructor-monotonicity-index/p304_constructor_monotonicity_index_report.json",
+      "sha256": "0c8bc0a9463bdcd1ccd68318dc84368dca02897b532d5006c742938b98c2cb1e"
+    },
+    {
+      "key": "p304_table",
+      "path": "problem_304_endpoint_payload_deletion_monotonicity_constructor_index/workstreams/P304-W01-constructor-monotonicity-index/p304_constructor_monotonicity_index.csv",
+      "sha256": "87d7a6e00a0063b88aa7fc9a74d65cd281e3059e28b8379607d802390e68db52"
+    },
+    {
+      "key": "p284_report",
+      "path": "problem_284_endpoint_positive_constructor_coverage_refresh/workstreams/P284-W01-positive-constructor-coverage-refresh/p284_positive_constructor_coverage_report.json",
+      "sha256": "a9612f5944f0580e1f4f4f0845e8b349276828cb8e992355a59916fa32c4a1ad"
+    },
+    {
+      "key": "p284_table",
+      "path": "problem_284_endpoint_positive_constructor_coverage_refresh/workstreams/P284-W01-positive-constructor-coverage-refresh/p284_positive_constructor_coverage_table.csv",
+      "sha256": "94cfc5ad650a60ea06df609a116627760c7e85bfa8b00df5155ae7fcd177e87c"
+    },
+    {
+      "key": "p271_lean",
+      "path": "problem_271_endpoint_schema_positive_constructor_lean_minimality/workstreams/P271-W01-positive-constructor-minimality-lean-bridge/p271_positive_constructor_minimality_bridge.lean",
+      "sha256": "6f8953ed094a47fd51ea844141304f674d669a40af8745f382e4e47ce07b341b"
+    },
+    {
+      "key": "p271_report",
+      "path": "problem_271_endpoint_schema_positive_constructor_lean_minimality/workstreams/P271-W01-positive-constructor-minimality-lean-bridge/p271_positive_constructor_minimality_bridge_report.json",
+      "sha256": "56c6305b9c9196442362eff152a8fb6f18ecef158dc2c328846ce4ddc05ac7bf"
+    },
+    {
+      "key": "p271_table",
+      "path": "problem_271_endpoint_schema_positive_constructor_lean_minimality/workstreams/P271-W01-positive-constructor-minimality-lean-bridge/p271_positive_constructor_minimality_mapping.csv",
+      "sha256": "95ce040c996f060635d5fec0fbe2332a6cf23022f5f75666e96196e842b80cac"
+    },
+    {
+      "key": "p224_lean",
+      "path": "problem_224_endpoint_payload_deletion_monotonicity_formal_barrier/workstreams/P224-W01-endpoint-payload-deletion-monotonicity/p224_endpoint_payload_deletion_monotonicity.lean",
+      "sha256": "403741b666c4375525d852ea55b536fc8922f0f6f3a902351655c6eadb5d5101"
+    },
+    {
+      "key": "p224_report",
+      "path": "problem_224_endpoint_payload_deletion_monotonicity_formal_barrier/workstreams/P224-W01-endpoint-payload-deletion-monotonicity/p224_endpoint_payload_deletion_monotonicity_report.json",
+      "sha256": "157ea283ae75feebc125d7c052347f1955ad90da0d7ede04dddec58867d80774"
+    },
+    {
+      "key": "p224_table",
+      "path": "problem_224_endpoint_payload_deletion_monotonicity_formal_barrier/workstreams/P224-W01-endpoint-payload-deletion-monotonicity/p224_endpoint_payload_deletion_monotonicity_table.csv",
+      "sha256": "14544c9f8553129d9aa25a01b07b51cfea9a14fd68bada911c3d29de0710ad9a"
+    }
+  ],
+  "lean_checks": {
+    "p224": {
+      "command": "lean problem_224_endpoint_payload_deletion_monotonicity_formal_barrier/workstreams/P224-W01-endpoint-payload-deletion-monotonicity/p224_endpoint_payload_deletion_monotonicity.lean",
+      "returncode": 0,
+      "status": "passed",
+      "stderr": "",
+      "stdout": ""
+    },
+    "p271": {
+      "command": "lean problem_271_endpoint_schema_positive_constructor_lean_minimality/workstreams/P271-W01-positive-constructor-minimality-lean-bridge/p271_positive_constructor_minimality_bridge.lean",
+      "returncode": 0,
+      "status": "passed",
+      "stderr": "",
+      "stdout": ""
+    },
+    "p364": {
+      "command": "lean problem_364_endpoint_positive_constructor_deletion_rollup_lean_surface/workstreams/P364-W01-endpoint-positive-constructor-deletion-rollup-lean-surface/P364EndpointPositiveConstructorDeletionRollup.lean",
+      "returncode": 0,
+      "status": "passed",
+      "stderr": "",
+      "stdout": ""
+    }
+  },
+  "outputs": [
+    {
+      "key": "verifier",
+      "path": "problem_364_endpoint_positive_constructor_deletion_rollup_lean_surface/workstreams/P364-W01-endpoint-positive-constructor-deletion-rollup-lean-surface/p364_endpoint_positive_constructor_deletion_rollup.py"
+    },
+    {
+      "key": "report",
+      "path": "problem_364_endpoint_positive_constructor_deletion_rollup_lean_surface/workstreams/P364-W01-endpoint-positive-constructor-deletion-rollup-lean-surface/p364_endpoint_positive_constructor_deletion_rollup_report.json"
+    },
+    {
+      "key": "rollup_table",
+      "path": "problem_364_endpoint_positive_constructor_deletion_rollup_lean_surface/workstreams/P364-W01-endpoint-positive-constructor-deletion-rollup-lean-surface/p364_endpoint_positive_constructor_deletion_rollup_table.csv"
+    },
+    {
+      "key": "lean_surface",
+      "path": "problem_364_endpoint_positive_constructor_deletion_rollup_lean_surface/workstreams/P364-W01-endpoint-positive-constructor-deletion-rollup-lean-surface/P364EndpointPositiveConstructorDeletionRollup.lean"
+    },
+    {
+      "key": "result",
+      "path": "problem_364_endpoint_positive_constructor_deletion_rollup_lean_surface/workstreams/P364-W01-endpoint-positive-constructor-deletion-rollup-lean-surface/RESULT.md"
+    }
+  ],
+  "p224_theorem_names_required": [
+    "denied_without_retained_endpoint",
+    "payload_deleted_denied",
+    "retained_endpoint_payload_supported",
+    "retained_direct_divisibility_supported",
+    "retained_exact_square_supported",
+    "retained_certificate_supported"
+  ],
+  "p271_theorem_names_required": [
+    "last_positive_deleted_denies_support",
+    "retained_positive_support_witness",
+    "unsupported_post_deletion_claim_denied"
+  ],
+  "problem_id": "problem_364",
+  "proof_token_scan": {
+    "command": "rg -n s[o]rry|adm[i]t|ax[i]om|const[a]nt|uns[a]fe problem_364_endpoint_positive_constructor_deletion_rollup_lean_surface/workstreams/P364-W01-endpoint-positive-constructor-deletion-rollup-lean-surface problem_224_endpoint_payload_deletion_monotonicity_formal_barrier/workstreams/P224-W01-endpoint-payload-deletion-monotonicity/p224_endpoint_payload_deletion_monotonicity.lean problem_271_endpoint_schema_positive_constructor_lean_minimality/workstreams/P271-W01-positive-constructor-minimality-lean-bridge/p271_positive_constructor_minimality_bridge.lean",
+    "returncode": 1,
+    "status": "passed",
+    "stderr": "",
+    "stdout": ""
+  },
+  "rollup_counters": {
+    "deleted_payload_rows_total": 327,
+    "index_rows": 911,
+    "last_positive_deleted_denials": 101,
+    "p284_positive_constructor_counts": {
+      "direct_divisibility": 3,
+      "endpoint_payload_present": 3,
+      "exact_square_endpoint": 1,
+      "nontrivial_gcd_endpoint": 2
+    },
+    "p304_constructor_groups": {
+      "blocker_reason_present_denied": 6,
+      "branch_only_denied": 8,
+      "certificate_retained": 2,
+      "deleted_payload_denied": 327,
+      "denied_endpoint_payload_present": 42,
+      "direct_divisibility": 15,
+      "endpoint_payload_present": 20,
+      "exact_square_endpoint": 6,
+      "last_positive_deleted_certificate_retained": 13,
+      "last_positive_deleted_direct_divisibility": 10,
+      "last_positive_deleted_endpoint_payload_present": 62,
+      "last_positive_deleted_exact_square_endpoint": 6,
+      "last_positive_deleted_nontrivial_gcd_endpoint": 10,
+      "nontrivial_gcd_endpoint": 2,
+      "other_denied_non_positive": 10,
+      "private_seeded_only_denied": 2,
+      "provenance_only_denied": 8,
+      "source_only_denied": 18,
+      "source_policy_only_denied": 154,
+      "transfer_only_denied": 36,
+      "unsupported_after_deletion_denied": 148,
+      "unsupported_public_factor_claim_denied": 6
+    },
+    "retained_positive_rows": {
+      "p224_supported_after_deletion": 26,
+      "p244_retained_positive_supports": 10,
+      "p271_retained_positive_supports": 10,
+      "p284_positive_rows_covered": 9
+    }
+  },
+  "schema_version": "p364_endpoint_positive_constructor_deletion_rollup_v1",
+  "self_test": {
+    "compact_output_limits": {
+      "report_bytes": 24453,
+      "report_limit": 80000,
+      "table_bytes": 3740,
+      "table_limit": 20000
+    },
+    "manifest_consistency": {
+      "checked": false,
+      "status": "not_run"
+    },
+    "status": "passed",
+    "update_manifest_requested": false
+  },
+  "validation": {
+    "checks": [
+      {
+        "check": "p304_report.problem_id",
+        "expected": "problem_304",
+        "observed": "problem_304",
+        "passed": true
+      },
+      {
+        "check": "p304_report.schema_version",
+        "expected": "p304_constructor_monotonicity_index_v1",
+        "observed": "p304_constructor_monotonicity_index_v1",
+        "passed": true
+      },
+      {
+        "check": "p304_table.rows",
+        "expected": 911,
+        "observed": 911,
+        "passed": true
+      },
+      {
+        "check": "p304_table.index_row_id.duplicates",
+        "expected": [],
+        "observed": [],
+        "passed": true
+      },
+      {
+        "check": "p304.index_rows",
+        "expected": 911,
+        "observed": 911,
+        "passed": true
+      },
+      {
+        "check": "p304.p224_rows",
+        "expected": 752,
+        "observed": 752,
+        "passed": true
+      },
+      {
+        "check": "p304.p244_rows",
+        "expected": 111,
+        "observed": 111,
+        "passed": true
+      },
+      {
+        "check": "p304.p271_rows",
+        "expected": 111,
+        "observed": 111,
+        "passed": true
+      },
+      {
+        "check": "p304.p284_rows",
+        "expected": 48,
+        "observed": 48,
+        "passed": true
+      },
+      {
+        "check": "p304.deleted_payload_rows_total",
+        "expected": 327,
+        "observed": 327,
+        "passed": true
+      },
+      {
+        "check": "p304.last_positive_deleted_denials",
+        "expected": 101,
+        "observed": 101,
+        "passed": true
+      },
+      {
+        "check": "p304.retained_positive_rows",
+        "expected": {
+          "p224_supported_after_deletion": 26,
+          "p244_retained_positive_supports": 10,
+          "p271_retained_positive_supports": 10,
+          "p284_positive_rows_covered": 9
+        },
+        "observed": {
+          "p224_supported_after_deletion": 26,
+          "p244_retained_positive_supports": 10,
+          "p271_retained_positive_supports": 10,
+          "p284_positive_rows_covered": 9
+        },
+        "passed": true
+      },
+      {
+        "check": "p304.constructor_groups",
+        "expected": {
+          "blocker_reason_present_denied": 6,
+          "branch_only_denied": 8,
+          "certificate_retained": 2,
+          "deleted_payload_denied": 327,
+          "denied_endpoint_payload_present": 42,
+          "direct_divisibility": 15,
+          "endpoint_payload_present": 20,
+          "exact_square_endpoint": 6,
+          "last_positive_deleted_certificate_retained": 13,
+          "last_positive_deleted_direct_divisibility": 10,
+          "last_positive_deleted_endpoint_payload_present": 62,
+          "last_positive_deleted_exact_square_endpoint": 6,
+          "last_positive_deleted_nontrivial_gcd_endpoint": 10,
+          "nontrivial_gcd_endpoint": 2,
+          "other_denied_non_positive": 10,
+          "private_seeded_only_denied": 2,
+          "provenance_only_denied": 8,
+          "source_only_denied": 18,
+          "source_policy_only_denied": 154,
+          "transfer_only_denied": 36,
+          "unsupported_after_deletion_denied": 148,
+          "unsupported_public_factor_claim_denied": 6
+        },
+        "observed": {
+          "blocker_reason_present_denied": 6,
+          "branch_only_denied": 8,
+          "certificate_retained": 2,
+          "deleted_payload_denied": 327,
+          "denied_endpoint_payload_present": 42,
+          "direct_divisibility": 15,
+          "endpoint_payload_present": 20,
+          "exact_square_endpoint": 6,
+          "last_positive_deleted_certificate_retained": 13,
+          "last_positive_deleted_direct_divisibility": 10,
+          "last_positive_deleted_endpoint_payload_present": 62,
+          "last_positive_deleted_exact_square_endpoint": 6,
+          "last_positive_deleted_nontrivial_gcd_endpoint": 10,
+          "nontrivial_gcd_endpoint": 2,
+          "other_denied_non_positive": 10,
+          "private_seeded_only_denied": 2,
+          "provenance_only_denied": 8,
+          "source_only_denied": 18,
+          "source_policy_only_denied": 154,
+          "transfer_only_denied": 36,
+          "unsupported_after_deletion_denied": 148,
+          "unsupported_public_factor_claim_denied": 6
+        },
+        "passed": true
+      },
+      {
+        "check": "p304.table.constructor_groups",
+        "expected": {
+          "blocker_reason_present_denied": 6,
+          "branch_only_denied": 8,
+          "certificate_retained": 2,
+          "deleted_payload_denied": 327,
+          "denied_endpoint_payload_present": 42,
+          "direct_divisibility": 15,
+          "endpoint_payload_present": 20,
+          "exact_square_endpoint": 6,
+          "last_positive_deleted_certificate_retained": 13,
+          "last_positive_deleted_direct_divisibility": 10,
+          "last_positive_deleted_endpoint_payload_present": 62,
+          "last_positive_deleted_exact_square_endpoint": 6,
+          "last_positive_deleted_nontrivial_gcd_endpoint": 10,
+          "nontrivial_gcd_endpoint": 2,
+          "other_denied_non_positive": 10,
+          "private_seeded_only_denied": 2,
+          "provenance_only_denied": 8,
+          "source_only_denied": 18,
+          "source_policy_only_denied": 154,
+          "transfer_only_denied": 36,
+          "unsupported_after_deletion_denied": 148,
+          "unsupported_public_factor_claim_denied": 6
+        },
+        "observed": {
+          "blocker_reason_present_denied": 6,
+          "branch_only_denied": 8,
+          "certificate_retained": 2,
+          "deleted_payload_denied": 327,
+          "denied_endpoint_payload_present": 42,
+          "direct_divisibility": 15,
+          "endpoint_payload_present": 20,
+          "exact_square_endpoint": 6,
+          "last_positive_deleted_certificate_retained": 13,
+          "last_positive_deleted_direct_divisibility": 10,
+          "last_positive_deleted_endpoint_payload_present": 62,
+          "last_positive_deleted_exact_square_endpoint": 6,
+          "last_positive_deleted_nontrivial_gcd_endpoint": 10,
+          "nontrivial_gcd_endpoint": 2,
+          "other_denied_non_positive": 10,
+          "private_seeded_only_denied": 2,
+          "provenance_only_denied": 8,
+          "source_only_denied": 18,
+          "source_policy_only_denied": 154,
+          "transfer_only_denied": 36,
+          "unsupported_after_deletion_denied": 148,
+          "unsupported_public_factor_claim_denied": 6
+        },
+        "passed": true
+      },
+      {
+        "check": "p304.accepted_positive_constructors",
+        "expected": [
+          "certificate_retained",
+          "direct_divisibility",
+          "endpoint_payload_present",
+          "exact_square_endpoint",
+          "nontrivial_gcd_endpoint"
+        ],
+        "observed": [
+          "certificate_retained",
+          "direct_divisibility",
+          "endpoint_payload_present",
+          "exact_square_endpoint",
+          "nontrivial_gcd_endpoint"
+        ],
+        "passed": true
+      },
+      {
+        "check": "p304.deleted_payload_promotions",
+        "expected": 0,
+        "observed": 0,
+        "passed": true
+      },
+      {
+        "check": "p304.unsupported_post_deletion_promotions",
+        "expected": 0,
+        "observed": 0,
+        "passed": true
+      },
+      {
+        "check": "p304.unmapped_constructors",
+        "expected": 0,
+        "observed": 0,
+        "passed": true
+      },
+      {
+        "check": "p304.predecessor_drift",
+        "expected": 0,
+        "observed": 0,
+        "passed": true
+      },
+      {
+        "check": "p304.p224_lean_status",
+        "expected": "passed",
+        "observed": "passed",
+        "passed": true
+      },
+      {
+        "check": "p304.p271_lean_status",
+        "expected": "passed",
+        "observed": "passed",
+        "passed": true
+      },
+      {
+        "check": "p284_report.problem_id",
+        "expected": "problem_284",
+        "observed": "problem_284",
+        "passed": true
+      },
+      {
+        "check": "p284_table.rows",
+        "expected": 48,
+        "observed": 48,
+        "passed": true
+      },
+      {
+        "check": "p284_table.p247_row_index.duplicates",
+        "expected": [],
+        "observed": [],
+        "passed": true
+      },
+      {
+        "check": "p284.total_p247_rows",
+        "expected": 48,
+        "observed": 48,
+        "passed": true
+      },
+      {
+        "check": "p284.total_p261_rows",
+        "expected": 48,
+        "observed": 48,
+        "passed": true
+      },
+      {
+        "check": "p284.positive_rows",
+        "expected": 9,
+        "observed": 9,
+        "passed": true
+      },
+      {
+        "check": "p284.positive_rows_covered_by_p271",
+        "expected": 9,
+        "observed": 9,
+        "passed": true
+      },
+      {
+        "check": "p284.non_positive_or_denied_rows",
+        "expected": 39,
+        "observed": 39,
+        "passed": true
+      },
+      {
+        "check": "p284.positive_constructor_counts",
+        "expected": {
+          "direct_divisibility": 3,
+          "endpoint_payload_present": 3,
+          "exact_square_endpoint": 1,
+          "nontrivial_gcd_endpoint": 2
+        },
+        "observed": {
+          "direct_divisibility": 3,
+          "endpoint_payload_present": 3,
+          "exact_square_endpoint": 1,
+          "nontrivial_gcd_endpoint": 2
+        },
+        "passed": true
+      },
+      {
+        "check": "p284.table.positive_constructor_counts",
+        "expected": {
+          "direct_divisibility": 3,
+          "endpoint_payload_present": 3,
+          "exact_square_endpoint": 1,
+          "nontrivial_gcd_endpoint": 2
+        },
+        "observed": {
+          "direct_divisibility": 3,
+          "endpoint_payload_present": 3,
+          "exact_square_endpoint": 1,
+          "nontrivial_gcd_endpoint": 2
+        },
+        "passed": true
+      },
+      {
+        "check": "p284.unmapped_positive_rows",
+        "expected": 0,
+        "observed": 0,
+        "passed": true
+      },
+      {
+        "check": "p284.unsupported_post_deletion_promotions",
+        "expected": 0,
+        "observed": 0,
+        "passed": true
+      },
+      {
+        "check": "p284.predecessor_drift",
+        "expected": 0,
+        "observed": 0,
+        "passed": true
+      },
+      {
+        "check": "p284.stale_row_joins",
+        "expected": 0,
+        "observed": 0,
+        "passed": true
+      },
+      {
+        "check": "p271_report.problem_id",
+        "expected": "problem_271",
+        "observed": "problem_271",
+        "passed": true
+      },
+      {
+        "check": "p271_table.rows",
+        "expected": 111,
+        "observed": 111,
+        "passed": true
+      },
+      {
+        "check": "p271_table.p244_row_index.duplicates",
+        "expected": [],
+        "observed": [],
+        "passed": true
+      },
+      {
+        "check": "p271.accepted_constructor_vocabulary",
+        "expected": [
+          "certificate_retained",
+          "direct_divisibility",
+          "endpoint_payload_present",
+          "exact_square_endpoint",
+          "nontrivial_gcd_endpoint"
+        ],
+        "observed": [
+          "certificate_retained",
+          "direct_divisibility",
+          "endpoint_payload_present",
+          "exact_square_endpoint",
+          "nontrivial_gcd_endpoint"
+        ],
+        "passed": true
+      },
+      {
+        "check": "p271.last_positive_deleted_rows",
+        "expected": 101,
+        "observed": 101,
+        "passed": true
+      },
+      {
+        "check": "p271.retained_positive_support_rows",
+        "expected": 10,
+        "observed": 10,
+        "passed": true
+      },
+      {
+        "check": "p271.unsupported_post_deletion_promotion_count",
+        "expected": 0,
+        "observed": 0,
+        "passed": true
+      },
+      {
+        "check": "p271.self_test.status",
+        "expected": "passed",
+        "observed": "passed",
+        "passed": true
+      },
+      {
+        "check": "p224_report.problem_id",
+        "expected": "problem_224",
+        "observed": "problem_224",
+        "passed": true
+      },
+      {
+        "check": "p224_table.rows",
+        "expected": 752,
+        "observed": 752,
+        "passed": true
+      },
+      {
+        "check": "p224.closed_constructor_vocabulary",
+        "expected": [
+          "endpoint_payload_present",
+          "direct_divisibility",
+          "exact_square_endpoint",
+          "certificate_retained",
+          "payload_deleted",
+          "private_seeded_only",
+          "transfer_only",
+          "source_policy_only",
+          "provenance_only",
+          "branch_only",
+          "unsupported_after_deletion",
+          "malformed_or_drifted",
+          "unjoined_fail_closed"
+        ],
+        "observed": [
+          "endpoint_payload_present",
+          "direct_divisibility",
+          "exact_square_endpoint",
+          "certificate_retained",
+          "payload_deleted",
+          "private_seeded_only",
+          "transfer_only",
+          "source_policy_only",
+          "provenance_only",
+          "branch_only",
+          "unsupported_after_deletion",
+          "malformed_or_drifted",
+          "unjoined_fail_closed"
+        ],
+        "passed": true
+      },
+      {
+        "check": "p224.self_test.status",
+        "expected": "passed",
+        "observed": "passed",
+        "passed": true
+      },
+      {
+        "check": "p224.unsupported_endpoint_promotions",
+        "expected": [],
+        "observed": [],
+        "passed": true
+      },
+      {
+        "check": "p271.required_theorem_names",
+        "expected": [],
+        "observed": [],
+        "passed": true
+      },
+      {
+        "check": "p224.required_theorem_names",
+        "expected": [],
+        "observed": [],
+        "passed": true
+      },
+      {
+        "check": "p271.report.required_theorem_names",
+        "expected": [],
+        "observed": [],
+        "passed": true
+      },
+      {
+        "check": "p224.report.required_theorem_names",
+        "expected": [],
+        "observed": [],
+        "passed": true
+      },
+      {
+        "check": "p364.lean.status",
+        "expected": "passed",
+        "observed": "passed",
+        "passed": true
+      },
+      {
+        "check": "p224.lean.status",
+        "expected": "passed",
+        "observed": "passed",
+        "passed": true
+      },
+      {
+        "check": "p271.lean.status",
+        "expected": "passed",
+        "observed": "passed",
+        "passed": true
+      },
+      {
+        "check": "proof_token_scan.status",
+        "expected": "passed",
+        "observed": "passed",
+        "passed": true
+      },
+      {
+        "check": "report.size_under_limit",
+        "expected": true,
+        "observed": true,
+        "passed": true
+      },
+      {
+        "check": "table.size_under_limit",
+        "expected": true,
+        "observed": true,
+        "passed": true
+      }
+    ]
+  },
+  "work_order_id": "P364-W01-endpoint-positive-constructor-deletion-rollup-lean-surface"
+}

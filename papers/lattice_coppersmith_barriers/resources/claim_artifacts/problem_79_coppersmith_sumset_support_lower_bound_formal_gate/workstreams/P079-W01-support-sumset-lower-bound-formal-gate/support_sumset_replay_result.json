@@ -1,0 +1,157 @@
+{
+  "artifact": "P079-W01-support-sumset-lower-bound-formal-gate",
+  "claim_boundary": "Finite support/sumset accounting for named P057 rows only; no lattice follow-up, root recovery, ordinary-RSA leakage, or RSA break is claimed.",
+  "lean_artifact": {
+    "checked_theorem_names": [
+      "P079.support_card_le_pair_sumset_card",
+      "P079.support_card_le_triple_sumset_card"
+    ],
+    "path": "problem_79_coppersmith_sumset_support_lower_bound_formal_gate/workstreams/P079-W01-support-sumset-lower-bound-formal-gate/SupportSumsetLowerBound.lean",
+    "row_instantiations": [
+      "P079.p020_public_pair_lower_bound",
+      "P079.p020_public_triple_lower_bound",
+      "P079.p020_gap_declared_pair_lower_bound",
+      "P079.p020_gap_declared_triple_lower_bound"
+    ]
+  },
+  "metric_mismatch_count": 0,
+  "missing_selected_rows": [],
+  "problem_id": "problem_79",
+  "replay_status": "pass",
+  "rows": [
+    {
+      "duplicate_support": false,
+      "duplicate_support_status": "duplicate_free",
+      "mismatch_status": "pass",
+      "mismatches": {},
+      "name": "known_low_bits_p_univariate",
+      "nonempty_support": true,
+      "p057_decision_label": "allow_declared_source_control_only",
+      "pair_sumset_size": 7,
+      "source_class": "explicit_leak_system",
+      "support_size": 4,
+      "taxonomy_class": null,
+      "triple_sumset_size": 10,
+      "variables": [
+        "x"
+      ]
+    },
+    {
+      "duplicate_support": false,
+      "duplicate_support_status": "duplicate_free",
+      "mismatch_status": "pass",
+      "mismatches": {},
+      "name": "sqrt_factor_offsets_rs",
+      "nonempty_support": true,
+      "p057_decision_label": "reject_public_rewrite",
+      "pair_sumset_size": 46,
+      "source_class": "public_product_rewrite",
+      "support_size": 15,
+      "taxonomy_class": null,
+      "triple_sumset_size": 94,
+      "variables": [
+        "r",
+        "s"
+      ]
+    },
+    {
+      "duplicate_support": false,
+      "duplicate_support_status": "duplicate_free",
+      "mismatch_status": "pass",
+      "mismatches": {},
+      "name": "residue_lifted_fermat_with_external_rho",
+      "nonempty_support": true,
+      "p057_decision_label": "reject_direct_enumeration_dominated",
+      "pair_sumset_size": 9,
+      "source_class": "independent_small_root_input",
+      "support_size": 4,
+      "taxonomy_class": null,
+      "triple_sumset_size": 16,
+      "variables": [
+        "z",
+        "v"
+      ]
+    },
+    {
+      "duplicate_support": false,
+      "duplicate_support_status": "duplicate_free",
+      "mismatch_status": "pass",
+      "mismatches": {},
+      "name": "synthetic_declared_independent_source_accounting_control",
+      "nonempty_support": true,
+      "p057_decision_label": "allow_declared_source_control_only",
+      "pair_sumset_size": 9,
+      "source_class": "independent_small_root_input",
+      "support_size": 4,
+      "taxonomy_class": null,
+      "triple_sumset_size": 16,
+      "variables": [
+        "z",
+        "v"
+      ]
+    },
+    {
+      "duplicate_support": false,
+      "duplicate_support_status": "duplicate_free",
+      "mismatch_status": "pass",
+      "mismatches": {},
+      "name": "P020_gap_mod_257_external_source",
+      "nonempty_support": true,
+      "p057_decision_label": "allow_declared_source_control_only",
+      "pair_sumset_size": 3,
+      "source_class": "independent_small_root_input",
+      "support_size": 2,
+      "taxonomy_class": "declared_independent_source",
+      "triple_sumset_size": 4,
+      "variables": [
+        "d"
+      ]
+    },
+    {
+      "duplicate_support": false,
+      "duplicate_support_status": "duplicate_free",
+      "mismatch_status": "pass",
+      "mismatches": {},
+      "name": "P020_public_sum_gap_identity",
+      "nonempty_support": true,
+      "p057_decision_label": "reject_public_rewrite",
+      "pair_sumset_size": 6,
+      "source_class": "public_product_rewrite",
+      "support_size": 3,
+      "taxonomy_class": "public_product_rewrite",
+      "triple_sumset_size": 10,
+      "variables": [
+        "s",
+        "g"
+      ]
+    },
+    {
+      "duplicate_support": false,
+      "duplicate_support_status": "duplicate_free",
+      "mismatch_status": "pass",
+      "mismatches": {},
+      "name": "P020_midpoint_interval_leak",
+      "nonempty_support": true,
+      "p057_decision_label": "reject_direct_enumeration_dominated",
+      "pair_sumset_size": 3,
+      "source_class": "explicit_leak_system",
+      "support_size": 2,
+      "taxonomy_class": "direct_interval_enumeration",
+      "triple_sumset_size": 4,
+      "variables": [
+        "u"
+      ]
+    }
+  ],
+  "selected_row_names": [
+    "known_low_bits_p_univariate",
+    "sqrt_factor_offsets_rs",
+    "residue_lifted_fermat_with_external_rho",
+    "synthetic_declared_independent_source_accounting_control",
+    "P020_gap_mod_257_external_source",
+    "P020_public_sum_gap_identity",
+    "P020_midpoint_interval_leak"
+  ],
+  "selected_rows_replayed": 7,
+  "source_report": "problem_57_coppersmith_sumset_monomial_budget_gate/workstreams/P057-W01-sumset-monomial-budget-audit/sumset_monomial_budget_audit_report.json"
+}

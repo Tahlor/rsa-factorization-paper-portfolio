@@ -1,0 +1,152 @@
+{
+  "artifacts": [
+    {
+      "blockers": [],
+      "commands": [
+        "python3 problem_403_cross_family_positive_control_theorem_index/workstreams/P403-W01-positive-control-theorem-index/p403_positive_control_theorem_index.py --self-test",
+        "python3 problem_403_cross_family_positive_control_theorem_index/workstreams/P403-W01-positive-control-theorem-index/p403_positive_control_theorem_index.py --self-test --update-manifest",
+        "lean problem_403_cross_family_positive_control_theorem_index/workstreams/P403-W01-positive-control-theorem-index/P403PositiveControlTheoremIndex.lean"
+      ],
+      "duplicate_or_supersession_assessment": {
+        "basis": "Graph flags P376 as duplicate-packaging risk because it already emits the ledger; P403-W01 validates P376 and adds a theorem/citation table plus P403-owned Std-only no-promotion surface, not a P383 join audit.",
+        "status": "not_duplicate_within_allowed_delta"
+      },
+      "family_totals": {
+        "problem_319": {
+          "denied": 381,
+          "positive": 25
+        },
+        "problem_330": {
+          "denied": 0,
+          "positive": 0
+        },
+        "problem_360": {
+          "denied": 39,
+          "positive": 3
+        },
+        "problem_364": {
+          "denied": 875,
+          "positive": 45
+        },
+        "problem_371": {
+          "denied": 4929,
+          "positive": 90
+        },
+        "problem_372": {
+          "denied": 149,
+          "positive": 7
+        }
+      },
+      "input_paths": {
+        "p319_report": "problem_319_cross_family_endpoint_evidence_publication_spine/workstreams/P319-W01-publication-spine-index/p319_publication_spine_report.json",
+        "p319_table": "problem_319_cross_family_endpoint_evidence_publication_spine/workstreams/P319-W01-publication-spine-index/p319_publication_spine_table.csv",
+        "p330_report": "problem_330_cross_family_endpoint_publication_boundary_independent_replay/workstreams/P330-W01-cross-family-boundary-replay/p330_cross_family_boundary_replay_report.json",
+        "p330_table": "problem_330_cross_family_endpoint_publication_boundary_independent_replay/workstreams/P330-W01-cross-family-boundary-replay/p330_cross_family_boundary_table.csv",
+        "p360_lean": "problem_360_factor_certificate_public_private_source_union_lean_surface/workstreams/P360-W01-lean-source-union-surface/P360SourceUnionSurface.lean",
+        "p360_report": "problem_360_factor_certificate_public_private_source_union_lean_surface/workstreams/P360-W01-lean-source-union-surface/p360_source_union_surface_report.json",
+        "p360_table": "problem_360_factor_certificate_public_private_source_union_lean_surface/workstreams/P360-W01-lean-source-union-surface/p360_source_union_surface.csv",
+        "p364_report": "problem_364_endpoint_positive_constructor_deletion_rollup_lean_surface/workstreams/P364-W01-endpoint-positive-constructor-deletion-rollup-lean-surface/p364_endpoint_positive_constructor_deletion_rollup_report.json",
+        "p364_table": "problem_364_endpoint_positive_constructor_deletion_rollup_lean_surface/workstreams/P364-W01-endpoint-positive-constructor-deletion-rollup-lean-surface/p364_endpoint_positive_constructor_deletion_rollup_table.csv",
+        "p371_lean": "problem_371_supplied_bit_mixed_radix_source_boundary_lean_surface/workstreams/P371-W01-supplied-bit-mixed-radix-denial-surface/p371_denial_surface.lean",
+        "p371_report": "problem_371_supplied_bit_mixed_radix_source_boundary_lean_surface/workstreams/P371-W01-supplied-bit-mixed-radix-denial-surface/p371_denial_surface_report.json",
+        "p371_table": "problem_371_supplied_bit_mixed_radix_source_boundary_lean_surface/workstreams/P371-W01-supplied-bit-mixed-radix-denial-surface/p371_endpoint_verdict_crosswalk.csv",
+        "p372_label_summary": "problem_372_prime_lattice_forbidden_label_independent_lean_surface/workstreams/P372-W01-forbidden-label-independent-lean-surface/p372_label_summary.csv",
+        "p372_lean": "problem_372_prime_lattice_forbidden_label_independent_lean_surface/workstreams/P372-W01-forbidden-label-independent-lean-surface/p372_forbidden_label_independent_surface.lean",
+        "p372_report": "problem_372_prime_lattice_forbidden_label_independent_lean_surface/workstreams/P372-W01-forbidden-label-independent-lean-surface/p372_forbidden_label_independent_report.json",
+        "p372_row_crosswalk": "problem_372_prime_lattice_forbidden_label_independent_lean_surface/workstreams/P372-W01-forbidden-label-independent-lean-surface/p372_row_id_crosswalk.csv",
+        "p376_report": "problem_376_cross_family_endpoint_positive_control_ledger/workstreams/P376-W01-cross-family-positive-control-ledger/p376_cross_family_positive_control_ledger_report.json",
+        "p376_table": "problem_376_cross_family_endpoint_positive_control_ledger/workstreams/P376-W01-cross-family-positive-control-ledger/p376_cross_family_positive_control_ledger.csv"
+      },
+      "input_sha256": {
+        "p319_report": "7803beb12010951e174d6b4f57f06d406dc2bf975cd9bbdde0a9c464388462dc",
+        "p319_table": "7f30d960fa7d6ac1c8e5b4f8b68e772b8e9eb28180892910bab96425c57bc6b9",
+        "p330_report": "3d4b14d2f053ad323a32fa49e8f091bad23ef8420c3864f376ec1fd9d8b6d481",
+        "p330_table": "beee3bf042515889471f30f2a2c042f15e454c25e46b403ec8970a72596a5ce8",
+        "p360_lean": "df13fbafb06a78b66b22b3cea76d8bb8f311e1d222b5f9498656cb3252e96ce9",
+        "p360_report": "d848a811a4edcf619b745208bb4958e3b7a6efb5f66598f895b96ddd167cbad6",
+        "p360_table": "fa702caeff6d3020487c5dce28f6b0b294dab93e99c5335c3c43b2070222b6fa",
+        "p364_report": "573f34499e1c5c4442e0edd90de687711d0d6b9d14e1edd671ea0ba61cc10178",
+        "p364_table": "20b36e160fc14f09f209084836e1fa66c83067ed99f3bdfba1bf04e3c84a75c2",
+        "p371_lean": "ca6fa8efccb57a4b6fb4a7638a6bce10192dacf959c44698051f03786b825497",
+        "p371_report": "f7e959d920186ca02c7b9b7c017f7687f75e514ac914fe78d3a1c8a78a1a7cdb",
+        "p371_table": "fe33709d610b0b49e487bac0b72d8725289986bce723546a519ee258ed39510a",
+        "p372_label_summary": "486db5637084407b87231d49e147d16b1bb54ecdc857fbb89049fe14775aa2a9",
+        "p372_lean": "ceddf4e7cc2548e1b9d96f11301867413aa1b47b09da908fca2a4bd33316317e",
+        "p372_report": "63c78f853c3e23351dff1f9274e95a2efb637c5c648757a2b95f2e389500b842",
+        "p372_row_crosswalk": "626a1fb72514ef5a0d3fc9e36409562387f69e2b8617f5612d96e7c39d587719",
+        "p376_report": "1052dfc22e20bed3dc92c834f69207b19594e409bba223775727497bb4b33470",
+        "p376_table": "3e31ae2aa7089f271fe3c526c2e35cd99c5ab6529f8c559ef4efd0a36336d483"
+      },
+      "lean_theorem_names": [
+        "valid_row_cannot_promote_unsupported_endpoint",
+        "valid_row_cannot_promote_unsupported_factor",
+        "valid_row_has_no_unsupported_promotion",
+        "missing_attachment_remains_fail_closed",
+        "ambiguous_attachment_remains_fail_closed",
+        "structural_attachment_remains_fail_closed",
+        "fail_closed_attachment_is_not_promotion_evidence"
+      ],
+      "output_paths": {
+        "lean_surface": "problem_403_cross_family_positive_control_theorem_index/workstreams/P403-W01-positive-control-theorem-index/P403PositiveControlTheoremIndex.lean",
+        "manifest": "problem_403_cross_family_positive_control_theorem_index/artifacts/manifest.json",
+        "report": "problem_403_cross_family_positive_control_theorem_index/workstreams/P403-W01-positive-control-theorem-index/p403_positive_control_theorem_index_report.json",
+        "result": "problem_403_cross_family_positive_control_theorem_index/workstreams/P403-W01-positive-control-theorem-index/RESULT.md",
+        "script": "problem_403_cross_family_positive_control_theorem_index/workstreams/P403-W01-positive-control-theorem-index/p403_positive_control_theorem_index.py",
+        "table": "problem_403_cross_family_positive_control_theorem_index/workstreams/P403-W01-positive-control-theorem-index/p403_positive_control_theorem_index.csv"
+      },
+      "output_sha256": {
+        "lean_surface": "4f9e3e96b45c3f5e2085701691c5343e640e79f3d6708698158345d95ce30ff4",
+        "report": "ac35c1abbc2f50f3b879f90b61a3ff41e6ddefcc902c0a81807ca472874cfa25",
+        "result": "95f6da8a6d0f50f862c0eb1809813ad466bf3f5e0bf1d496372569dc0b910016",
+        "script": "7c1e06f322db6c8c26618b13cbc69cd98ef9849050819486193c064f9ef6cbe9",
+        "table": "8e27556ca643d59fddeecfbaca7035a506e63f58d9052d7f65a5201358b1db38"
+      },
+      "problem_id": "problem_403",
+      "row_counts": {
+        "p376_ledger_rows": 101,
+        "p403_theorem_index_rows": 101
+      },
+      "self_test_status": "passed",
+      "status": "passed",
+      "theorem_label_coverage": {
+        "duplicate_citation_keys": [],
+        "fail_closed_attachment_status_counts": {
+          "ambiguous_attachment_fail_closed": 8,
+          "explicit_constructor_class_fail_closed": 18,
+          "missing_or_gap_attachment_fail_closed": 48
+        },
+        "label_rows_by_source_problem": {
+          "problem_319": 3,
+          "problem_330": 28,
+          "problem_360": 5,
+          "problem_364": 27,
+          "problem_371": 5,
+          "problem_372": 8
+        },
+        "missing_label_rows_by_source_problem": {
+          "problem_319": 25
+        },
+        "row_drops": [],
+        "rows_missing_explicit_labels": 25,
+        "rows_with_direct_or_source_labels": 76,
+        "rows_with_intentionally_structural_or_fail_closed_labels": 48,
+        "silent_row_additions": [],
+        "structural_or_fail_closed_rows_by_source_problem": {
+          "problem_319": 28,
+          "problem_330": 20
+        }
+      },
+      "work_order_id": "P403-W01-positive-control-theorem-index",
+      "zero_counter_status": {
+        "duplicate_citation_keys": true,
+        "inferred_cross_family_identities": true,
+        "row_drops": true,
+        "silent_row_additions": true,
+        "source_path_drift": true,
+        "unsupported_endpoint_or_factor_promotions": true
+      }
+    }
+  ],
+  "created_at": "2026-05-24T04:53:24Z",
+  "problem": "problem_403"
+}

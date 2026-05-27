@@ -1,0 +1,132 @@
+{
+  "artifacts": [
+    {
+      "blockers": [],
+      "command_lines": [
+        "python3 problem_677_residue_square_gap_summary_collision_corpus/workstreams/P677-W01-residue-square-gap-summary-collision-corpus/build_residue_square_gap_summary_collision_corpus.py --p639-report problem_639_residue_crt_lift_ambiguity_corpus/workstreams/P639-W01-residue-crt-lift-ambiguity-corpus/report.json --p639-corpus problem_639_residue_crt_lift_ambiguity_corpus/workstreams/P639-W01-residue-crt-lift-ambiguity-corpus/ambiguity_corpus.json --p653-report problem_653_residue_retained_crt_lift_summary_pairing/workstreams/P653-W01-residue-retained-crt-lift-summary-pairing/report.json --p653-positives problem_653_residue_retained_crt_lift_summary_pairing/workstreams/P653-W01-residue-retained-crt-lift-summary-pairing/retained_crt_positive_rows.csv --p659-report problem_659_residue_heldout_crt_lift_summary_falsifier/workstreams/P659-W01-residue-heldout-crt-lift-summary-falsifier/report.json --p659-heldout problem_659_residue_heldout_crt_lift_summary_falsifier/workstreams/P659-W01-residue-heldout-crt-lift-summary-falsifier/heldout_crt_summary_rows.json --p650-report problem_650_square_gap_retained_exact_witness_pairing/workstreams/P650-W01-square-gap-retained-exact-witness-pairing/report.json --p650-pairs problem_650_square_gap_retained_exact_witness_pairing/workstreams/P650-W01-square-gap-retained-exact-witness-pairing/paired_witness_rows.json --p663-report problem_663_square_gap_heldout_residue_gap_collision_falsifier/workstreams/P663-W01-square-gap-heldout-residue-gap-collision-falsifier/report.json --p663-heldout problem_663_square_gap_heldout_residue_gap_collision_falsifier/workstreams/P663-W01-square-gap-heldout-residue-gap-collision-falsifier/heldout_collision_rows.csv --out-json problem_677_residue_square_gap_summary_collision_corpus/workstreams/P677-W01-residue-square-gap-summary-collision-corpus/report.json --out-csv problem_677_residue_square_gap_summary_collision_corpus/workstreams/P677-W01-residue-square-gap-summary-collision-corpus/residue_square_gap_collision_rows.csv --out-lean problem_677_residue_square_gap_summary_collision_corpus/workstreams/P677-W01-residue-square-gap-summary-collision-corpus/ResidueSquareGapSummaryCollisionCorpus.lean --bound 25000",
+        "python3 -m json.tool problem_677_residue_square_gap_summary_collision_corpus/workstreams/P677-W01-residue-square-gap-summary-collision-corpus/report.json >/tmp/p677_residue_square_gap_collision_report_check.json",
+        "python3 - <<'PY' ... csv DictReader header/nonempty check ... PY",
+        "lean problem_677_residue_square_gap_summary_collision_corpus/workstreams/P677-W01-residue-square-gap-summary-collision-corpus/ResidueSquareGapSummaryCollisionCorpus.lean",
+        "python3 -m json.tool problem_677_residue_square_gap_summary_collision_corpus/artifacts/manifest.json >/tmp/p677_manifest_check.json",
+        "rg -n \"s[o]rry|adm[i]t|ax[i]om|uns[a]fe\" problem_677_residue_square_gap_summary_collision_corpus/workstreams/P677-W01-residue-square-gap-summary-collision-corpus || true"
+      ],
+      "counters": {
+        "coppersmith_execution_count": 0,
+        "cross_family_summary_collision_pair_count": 48,
+        "duplicate_predecessor_rows_promoted": 0,
+        "exact_square_gap_witness_disagreement_count": 48,
+        "factor_search_count": 0,
+        "fermat_search_count": 0,
+        "field_inference_count": 0,
+        "generated_semiprime_count": 4773,
+        "gnfs_execution_count": 0,
+        "invented_crt_payload_count": 0,
+        "invented_exact_witness_count": 0,
+        "invented_product_payload_count": 0,
+        "invented_row_identity_count": 0,
+        "invented_source_identity_count": 0,
+        "lattice_reduction_execution_count": 0,
+        "missing_input_count": 0,
+        "modular_sqrt_search_count": 0,
+        "new_square_gap_search_count": 0,
+        "p639_boundary_mismatch_count": 0,
+        "p650_boundary_mismatch_count": 0,
+        "p653_boundary_mismatch_count": 0,
+        "p659_boundary_mismatch_count": 0,
+        "p663_boundary_mismatch_count": 0,
+        "remote_or_gpu_execution_count": 0,
+        "residue_gap_pair_acceptances": 0,
+        "residue_oracle_count": 0,
+        "residue_summary_only_acceptances": 0,
+        "retained_crt_payload_disagreement_count": 48,
+        "retained_crt_positive_control_count": 24,
+        "retained_exact_witness_positive_control_count": 24,
+        "solver_execution_count": 0,
+        "square_gap_summary_only_acceptances": 0,
+        "summary_only_acceptances": 0,
+        "unparsable_input_count": 0,
+        "unsupported_factor_claims": 0
+      },
+      "duplicate_boundary": {
+        "nonduplicate_delta": "generated cross-family toy semiprime corpus sharing public residue and square-gap summary tokens while retained CRT and exact square-gap witness fields disagree",
+        "p639_rows_replayed_as_new_evidence": 0,
+        "p650_rows_replayed_as_new_evidence": 0,
+        "p653_rows_replayed_as_new_evidence": 0,
+        "p659_rows_replayed_as_new_evidence": 0,
+        "p663_rows_replayed_as_new_evidence": 0,
+        "p676_theorem_packaging_replayed": 0
+      },
+      "id": "P677-W01-residue-square-gap-summary-collision-corpus",
+      "input_digests": {
+        "problem_639_residue_crt_lift_ambiguity_corpus/workstreams/P639-W01-residue-crt-lift-ambiguity-corpus/ambiguity_corpus.json": "671a68c8277c6322ae544ae9eaa69fe85601f924e487ac6b4dbb44a12310c2ac",
+        "problem_639_residue_crt_lift_ambiguity_corpus/workstreams/P639-W01-residue-crt-lift-ambiguity-corpus/report.json": "a5dae0b66010bc5ed019a793f328f61ed432db6b3013441bb3868d6ee2bb02dc",
+        "problem_650_square_gap_retained_exact_witness_pairing/workstreams/P650-W01-square-gap-retained-exact-witness-pairing/paired_witness_rows.json": "89ea911ed13b4cdb8235e2ed44a3d3c605107416518f3d2446528c03e0d1d99c",
+        "problem_650_square_gap_retained_exact_witness_pairing/workstreams/P650-W01-square-gap-retained-exact-witness-pairing/report.json": "d764c15fce6b99bb2b889db19c0e4d7a3263a5f762a66fbda2e02bc9176a5e93",
+        "problem_653_residue_retained_crt_lift_summary_pairing/workstreams/P653-W01-residue-retained-crt-lift-summary-pairing/report.json": "ca8f6b4fd69ab35725005d316f5e68bb854b9e2e82500cb54ef0de2acfe8fb37",
+        "problem_653_residue_retained_crt_lift_summary_pairing/workstreams/P653-W01-residue-retained-crt-lift-summary-pairing/retained_crt_positive_rows.csv": "60b4d2d61e922ee0ce8873f9e118b83730582a1846191719e91753214b4677b9",
+        "problem_659_residue_heldout_crt_lift_summary_falsifier/workstreams/P659-W01-residue-heldout-crt-lift-summary-falsifier/heldout_crt_summary_rows.json": "42cbd576a3abe45e239f9d067737bb62d55f2c6c5558d16f3334e95c8fcc6c8d",
+        "problem_659_residue_heldout_crt_lift_summary_falsifier/workstreams/P659-W01-residue-heldout-crt-lift-summary-falsifier/report.json": "69b6bc319b1d773608f04cb3d6981b1387a8712ac6ab9c19bf60f846e2186460",
+        "problem_663_square_gap_heldout_residue_gap_collision_falsifier/workstreams/P663-W01-square-gap-heldout-residue-gap-collision-falsifier/heldout_collision_rows.csv": "a4d31f0fc35a33ec62bf8ac3da20aaef59ca785f3e26633e9c7e1ffbef5edc4b",
+        "problem_663_square_gap_heldout_residue_gap_collision_falsifier/workstreams/P663-W01-square-gap-heldout-residue-gap-collision-falsifier/report.json": "5baf111d086d4b6e39e00a47d403a0bac0c4e5d6a9663e03e36c644985f9f441"
+      },
+      "input_paths": [
+        "problem_639_residue_crt_lift_ambiguity_corpus/workstreams/P639-W01-residue-crt-lift-ambiguity-corpus/report.json",
+        "problem_639_residue_crt_lift_ambiguity_corpus/workstreams/P639-W01-residue-crt-lift-ambiguity-corpus/ambiguity_corpus.json",
+        "problem_653_residue_retained_crt_lift_summary_pairing/workstreams/P653-W01-residue-retained-crt-lift-summary-pairing/report.json",
+        "problem_653_residue_retained_crt_lift_summary_pairing/workstreams/P653-W01-residue-retained-crt-lift-summary-pairing/retained_crt_positive_rows.csv",
+        "problem_659_residue_heldout_crt_lift_summary_falsifier/workstreams/P659-W01-residue-heldout-crt-lift-summary-falsifier/report.json",
+        "problem_659_residue_heldout_crt_lift_summary_falsifier/workstreams/P659-W01-residue-heldout-crt-lift-summary-falsifier/heldout_crt_summary_rows.json",
+        "problem_650_square_gap_retained_exact_witness_pairing/workstreams/P650-W01-square-gap-retained-exact-witness-pairing/report.json",
+        "problem_650_square_gap_retained_exact_witness_pairing/workstreams/P650-W01-square-gap-retained-exact-witness-pairing/paired_witness_rows.json",
+        "problem_663_square_gap_heldout_residue_gap_collision_falsifier/workstreams/P663-W01-square-gap-heldout-residue-gap-collision-falsifier/report.json",
+        "problem_663_square_gap_heldout_residue_gap_collision_falsifier/workstreams/P663-W01-square-gap-heldout-residue-gap-collision-falsifier/heldout_collision_rows.csv"
+      ],
+      "manifest_consistency_status": "complete",
+      "output_digests": {
+        "problem_677_residue_square_gap_summary_collision_corpus/workstreams/P677-W01-residue-square-gap-summary-collision-corpus/RESULT.md": "5d5311e6108617b2d9a92b9d04a8a0c466b9a6c58d8ff25092692e6cfd651df7",
+        "problem_677_residue_square_gap_summary_collision_corpus/workstreams/P677-W01-residue-square-gap-summary-collision-corpus/ResidueSquareGapSummaryCollisionCorpus.lean": "b2cd63b2bdf69c6077308e459c7cd756d1fb85c197ec3ae16bd81cd6f5d5666c",
+        "problem_677_residue_square_gap_summary_collision_corpus/workstreams/P677-W01-residue-square-gap-summary-collision-corpus/build_residue_square_gap_summary_collision_corpus.py": "eec5d71bd15a6cb24999d278f698ef66355ee131789ca5b413feea144c1a2623",
+        "problem_677_residue_square_gap_summary_collision_corpus/workstreams/P677-W01-residue-square-gap-summary-collision-corpus/report.json": "62b93d34b980ad00e3fb99c29b468046b7bf90ee50d06a94a6982602ee11afd7",
+        "problem_677_residue_square_gap_summary_collision_corpus/workstreams/P677-W01-residue-square-gap-summary-collision-corpus/residue_square_gap_collision_rows.csv": "ae3f2830885f2eebb0be00beac838ea1d845889dbc588d7932e4e7df0319b7ff"
+      },
+      "output_paths": [
+        "problem_677_residue_square_gap_summary_collision_corpus/workstreams/P677-W01-residue-square-gap-summary-collision-corpus/build_residue_square_gap_summary_collision_corpus.py",
+        "problem_677_residue_square_gap_summary_collision_corpus/workstreams/P677-W01-residue-square-gap-summary-collision-corpus/report.json",
+        "problem_677_residue_square_gap_summary_collision_corpus/workstreams/P677-W01-residue-square-gap-summary-collision-corpus/residue_square_gap_collision_rows.csv",
+        "problem_677_residue_square_gap_summary_collision_corpus/workstreams/P677-W01-residue-square-gap-summary-collision-corpus/ResidueSquareGapSummaryCollisionCorpus.lean",
+        "problem_677_residue_square_gap_summary_collision_corpus/workstreams/P677-W01-residue-square-gap-summary-collision-corpus/RESULT.md"
+      ],
+      "publication_effect": "finite_residue_square_gap_summary_collision_appendix_candidate",
+      "schema_version": "p677_residue_square_gap_summary_collision_corpus_v1",
+      "state_digests": {
+        "problem_677_residue_square_gap_summary_collision_corpus/BACKLOG.md": "a6b93d49e4f2ad84db9711a04804356ddd286a82b3308c870bb64c9aaa730374",
+        "problem_677_residue_square_gap_summary_collision_corpus/CLAIMS.yaml": "fa01782e6c2aa1183653a37e809ee129638b9108b1a764b8852ed49860d6a8f3",
+        "problem_677_residue_square_gap_summary_collision_corpus/DEAD_END_LEDGER.md": "8b62d02ab91ae877e6f1c91a7325137eb78088657f5d9091c5bd7b547eca0e82",
+        "problem_677_residue_square_gap_summary_collision_corpus/HANDOFF.md": "3768a59daeeaea62d8b9e020f01328c406261aa7e5e437156f5d01a30d96cf3e",
+        "problem_677_residue_square_gap_summary_collision_corpus/PAPER_PLAN.md": "1df893395c9eb226fcd2bcc9ef7bac0c1bf6aef1b6c1abc276b4cf6db600f617",
+        "problem_677_residue_square_gap_summary_collision_corpus/PROBLEM.yaml": "9db1f3a11e48403786feed25cc92624a53febe98cbd728930b386bfd14aacb08",
+        "problem_677_residue_square_gap_summary_collision_corpus/STATUS.md": "60121daad542d6dd385568fa7379ca2e1066d93c75c888d717566d8852f14d42",
+        "problem_677_residue_square_gap_summary_collision_corpus/WORKING_PAPER.md": "e52752d637d57cc3165d81bd58fc33e65f674e93f5897424df3046e49abdc54e",
+        "problem_677_residue_square_gap_summary_collision_corpus/manager_reviews/20260525T030537Z_close_review.md": "242262dd7f09800ddbec492e7745280d2e34c26fd26953503d789cdbe85d687c",
+        "problem_677_residue_square_gap_summary_collision_corpus/work_orders/P677-W01-residue-square-gap-summary-collision-corpus.yaml": "89399b609da959c4326b281f3e9112fe3152ebdbc54a64c77e6b484f1bd777f7"
+      },
+      "state_paths": [
+        "problem_677_residue_square_gap_summary_collision_corpus/PROBLEM.yaml",
+        "problem_677_residue_square_gap_summary_collision_corpus/STATUS.md",
+        "problem_677_residue_square_gap_summary_collision_corpus/HANDOFF.md",
+        "problem_677_residue_square_gap_summary_collision_corpus/CLAIMS.yaml",
+        "problem_677_residue_square_gap_summary_collision_corpus/PAPER_PLAN.md",
+        "problem_677_residue_square_gap_summary_collision_corpus/WORKING_PAPER.md",
+        "problem_677_residue_square_gap_summary_collision_corpus/DEAD_END_LEDGER.md",
+        "problem_677_residue_square_gap_summary_collision_corpus/BACKLOG.md",
+        "problem_677_residue_square_gap_summary_collision_corpus/manager_reviews/20260525T030537Z_close_review.md",
+        "problem_677_residue_square_gap_summary_collision_corpus/work_orders/P677-W01-residue-square-gap-summary-collision-corpus.yaml"
+      ],
+      "status": "pass",
+      "type": "generated_residue_square_gap_summary_collision_corpus"
+    }
+  ],
+  "created_at": "2026-05-25T02:48:43Z",
+  "problem": "problem_677",
+  "updated_at": "2026-05-25T03:05:37+00:00"
+}

@@ -1,0 +1,59 @@
+{
+  "artifacts": [
+    {
+      "description": "CPU-local exact replay script for the P064-W01 grouped lower-bound table.",
+      "path": "problem_64_sum_residue_discriminant_lower_bound_gate/workstreams/P064-W01-sum-residue-discriminant-lower-bound-table/sum_residue_discriminant_lower_bound_table.py",
+      "sha256": "64a171df4d441a8e94de5c837b1a6813ed9cbd0d1281fde7e55f18fbe04e9465",
+      "type": "script",
+      "work_order_id": "P064-W01-sum-residue-discriminant-lower-bound-table"
+    },
+    {
+      "description": "Compact JSON report with row recomputation checks and grouped modulus summaries.",
+      "path": "problem_64_sum_residue_discriminant_lower_bound_gate/workstreams/P064-W01-sum-residue-discriminant-lower-bound-table/sum_residue_discriminant_lower_bound_report.json",
+      "sha256": "e50f7c82ab1dfa432a0c501619821cfb627828bfc26d4708a2c88716e2956e5f",
+      "type": "report_json",
+      "work_order_id": "P064-W01-sum-residue-discriminant-lower-bound-table"
+    },
+    {
+      "description": "Markdown grouped lower-bound table highlighting moduli 105, 256, and 1155.",
+      "path": "problem_64_sum_residue_discriminant_lower_bound_gate/workstreams/P064-W01-sum-residue-discriminant-lower-bound-table/sum_residue_discriminant_lower_bound_table.md",
+      "sha256": "4d7eff6db18614ec8d89a95477cb27b82aad93135ab5f23982520189a3d62d3a",
+      "type": "grouped_table_markdown",
+      "work_order_id": "P064-W01-sum-residue-discriminant-lower-bound-table"
+    },
+    {
+      "description": "CSV grouped lower-bound table by modulus.",
+      "path": "problem_64_sum_residue_discriminant_lower_bound_gate/workstreams/P064-W01-sum-residue-discriminant-lower-bound-table/sum_residue_discriminant_lower_bound_table.csv",
+      "sha256": "a6bc280f044d0b372536007d43eb339a17557924047455bcaee8f92991e14b87",
+      "type": "grouped_table_csv",
+      "work_order_id": "P064-W01-sum-residue-discriminant-lower-bound-table"
+    },
+    {
+      "description": "Structured result note with commands, pass/fail criteria, highlighted moduli, and claim boundaries.",
+      "path": "problem_64_sum_residue_discriminant_lower_bound_gate/workstreams/P064-W01-sum-residue-discriminant-lower-bound-table/RESULT.md",
+      "sha256": "2c09d214e7e6e8726432c50b9a65e310fc67ff3419d690da191a0ef42bfb0e3e",
+      "type": "result_note",
+      "work_order_id": "P064-W01-sum-residue-discriminant-lower-bound-table"
+    }
+  ],
+  "commands": [
+    "python3 problem_64_sum_residue_discriminant_lower_bound_gate/workstreams/P064-W01-sum-residue-discriminant-lower-bound-table/sum_residue_discriminant_lower_bound_table.py --self-test",
+    "python3 problem_64_sum_residue_discriminant_lower_bound_gate/workstreams/P064-W01-sum-residue-discriminant-lower-bound-table/sum_residue_discriminant_lower_bound_table.py --update-manifest",
+    "python3 -m json.tool problem_64_sum_residue_discriminant_lower_bound_gate/workstreams/P064-W01-sum-residue-discriminant-lower-bound-table/sum_residue_discriminant_lower_bound_report.json >/dev/null",
+    "python3 -m json.tool problem_64_sum_residue_discriminant_lower_bound_gate/artifacts/manifest.json >/dev/null"
+  ],
+  "created_at": "2026-05-22T08:42:40Z",
+  "parameters": {
+    "candidate_count_formula": "count d in candidate_d_bounds with d == (s_mod_M^2 - 4*N) mod M",
+    "direct_crt_formula": "unit roots r of r^2 - s_mod_M*r + N == 0 mod M, counted over the factor_bits interval",
+    "highlight_moduli": [
+      105,
+      256,
+      1155
+    ],
+    "required_min_rows": 100,
+    "row_generation": "no new rows; fixed P058 rows only"
+  },
+  "problem": "problem_64",
+  "updated_at": "2026-05-22T08:58:52Z"
+}
